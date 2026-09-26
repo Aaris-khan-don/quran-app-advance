@@ -56,11 +56,21 @@ def title_key(value: str) -> str:
     return "".join(ch for ch in value if ch.isalnum())
 
 
+LANGUAGE_ALIASES = {
+    "ara": "ar", "arabic": "ar",
+    "eng": "en", "english": "en",
+    "urd": "ur", "urdu": "ur",
+    "ben": "bn", "bangla": "bn", "bengali": "bn",
+    "hin": "hi", "hindi": "hi",
+}
+
+
 def language_map(items):
     out = {}
     for item in items or []:
-        lang = str(item.get("lang") or "").lower()
-        if lang:
+        lang = str(item.get("lang") or "").strip().lower().replace("_", "-")
+        lang = LANGUAGE_ALIASES.get(lang, lang)
+        if lang and all(ch.isalnum() or ch == "-" for ch in lang):
             out[lang] = item
     return out
 
@@ -318,15 +328,30 @@ def normalize_collection(folder: Path, group_by_title, edition, source_version, 
             arabic = text_for(languages, "ar", "ara", "arabic")
             if not arabic:
                 raise ValueError(f"{slug}:{number}: official API response has no Arabic body")
-            english = text_for(languages, "en", "eng", "english")
-            urdu = text_for(languages, "ur", "urd", "urdu")
-            bangla = text_for(languages, "bn", "ben", "bangla", "bengali")
+            english = text_for(languages, "en")
+            urdu = text_for(languages, "ur")
+            bangla = text_for(languages, "bn")
             if english:
                 language_coverage.add("en")
             if urdu:
                 language_coverage.add("ur")
             if bangla:
                 language_coverage.add("bn")
+
+            # Preserve every additional official API language (including Hindi if exposed)
+            # in the generic translation layer rather than changing the stable Hadith table.
+            supplemental = {}
+            for language, variant in sorted(languages.items()):
+                if language in {"ar", "en", "ur", "bn"}:
+                    continue
+                body = variant.get("body")
+                if not isinstance(body, str) or not body.strip():
+                    continue
+                rendered = body_text(body)
+                if not rendered:
+                    continue
+                supplemental[language] = rendered
+                language_coverage.add(language)
 
             references = [{"scheme": "sunnah-api-ref", "value": f"{slug}:{number}"}]
             grades = []
@@ -351,6 +376,17 @@ def normalize_collection(folder: Path, group_by_title, edition, source_version, 
                 chapter_fk = f"{slug}:book:{book_number}:chapter:{chapter_id}"
             book_fk = f"{slug}:book:{book_number}" if book_number else None
             hid = f"H:{slug}:{edition}:{book_number or '0'}:{number}"
+            editorial = [
+                {
+                    "id": f"{hid}:T:{language}:{source_version}",
+                    "language": language,
+                    "text": text,
+                    "revision": source_version,
+                    "status": "released",
+                    "source_ref": f"sunnah-api:{slug}:{number}:{language}",
+                }
+                for language, text in supplemental.items()
+            ]
             out.write(compact({
                 "type": "hadith", "id": hid, "collection_id": slug,
                 "book_id": book_fk, "chapter_id": chapter_fk, "record_number": number,
@@ -360,6 +396,7 @@ def normalize_collection(folder: Path, group_by_title, edition, source_version, 
                 "bangla": bangla,
                 "source_ref": f"sunnah-api:{slug}:{number}",
                 "references": references, "grades": grades,
+                "editorial_translations": editorial,
             }) + "\n")
             count += 1
     return slug, title_en, count, sorted(language_coverage)
@@ -447,6 +484,9 @@ def main():
     for item in imported:
         language_coverage.update(item[3])
 
+    preferred_languages = [code for code in ("ar", "en", "ur", "hi", "bn") if code in language_coverage]
+    preferred_languages.extend(sorted(language_coverage - set(preferred_languages)))
+
     manifest = {
         "pack_id": f"sunnah-official-api-{edition}",
         "content_version": datetime.now(timezone.utc).strftime("%Y.%m.%d"),
@@ -460,7 +500,7 @@ def main():
         "require_catalog_complete": not args.allow_partial_catalog,
         "catalog_complete": not missing_titles,
         "catalog_missing_titles": missing_titles,
-        "language_coverage": [code for code in ("ar", "en", "ur", "bn") if code in language_coverage],
+        "language_coverage": preferred_languages,
         "acquired_at": datetime.now(timezone.utc).isoformat(),
         "runtime_network_required": False,
     }
