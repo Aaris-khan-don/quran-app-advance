@@ -1,0 +1,28 @@
+name: Probe Hadith translation mapping
+
+on:
+  push:
+    branches:
+      - 'hadith-bukhari-muslim-local-translations-2026-09-26'
+    paths:
+      - '.github/workflows/probe-hadith-translation-mapping.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Build and report strict translation mapping
+        run: |
+          set -euo pipefail
+          python3 tools/prepare_open_hadith_data.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          m=json.loads(Path("build/generated/hadith-source/manifest.json").read_text())
+          print(json.dumps(m["hadith_api_translation_mapping"], ensure_ascii=False, indent=2))
+          PY
