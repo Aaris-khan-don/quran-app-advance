@@ -253,6 +253,29 @@ def main():
                 "SELECT count(*) FROM hadith WHERE collection_id<>'hadeethenc' "
                 "AND source_ref LIKE 'HadeethEnc.com%'"
             ).fetchone()[0] == 0
+
+            accepted_layout = hmanifest.get('hadeethenc_accepted_layout_drift_ids', {})
+            assert {code: len(accepted_layout.get(code, [])) for code in ('en','ur','hi')} == {
+                'en': 0, 'ur': 15, 'hi': 5
+            }, 'HadeethEnc layout-only recovery set changed; review the new official source before accepting it'
+            assert hmanifest.get('hadeethenc_translation_record_counts') == {
+                'en': 2327, 'ur': 2113, 'hi': 2257
+            }, 'HadeethEnc installed translation coverage drift'
+            assert 'no fuzzy threshold is used' in hmanifest.get('hadeethenc_identity_policy','').lower()
+            assert hdb.execute(
+                "SELECT count(*) FROM hadith_reference r JOIN hadith h ON h.id=r.hadith_id "
+                "WHERE h.collection_id='hadeethenc' AND r.scheme='hadeethenc-takhrij-ar'"
+            ).fetchone()[0] > 0, 'HadeethEnc Arabic takhrij references are missing'
+            assert hdb.execute(
+                "SELECT count(*) FROM hadith_reference r JOIN hadith h ON h.id=r.hadith_id "
+                "WHERE h.collection_id='hadeethenc' AND r.scheme='hadeethenc-takhrij-ar' "
+                "AND r.value LIKE '%البخاري%'"
+            ).fetchone()[0] > 0, 'HadeethEnc Bukhari takhrij citations are missing'
+            assert hdb.execute(
+                "SELECT count(*) FROM hadith_reference r JOIN hadith h ON h.id=r.hadith_id "
+                "WHERE h.collection_id='hadeethenc' AND r.scheme='hadeethenc-takhrij-ar' "
+                "AND r.value LIKE '%مسلم%'"
+            ).fetchone()[0] > 0, 'HadeethEnc Muslim takhrij citations are missing'
         hdb.close()
     android = '{http://schemas.android.com/apk/res/android}'
     android_manifest = ET.parse(ROOT / 'app/src/main/AndroidManifest.xml').getroot()

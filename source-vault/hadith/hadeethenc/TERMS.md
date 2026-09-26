@@ -1,7 +1,7 @@
 # HadeethEnc source-use record
 
 Source: https://hadeethenc.com/en  
-Checked: 2026-09-25
+Checked: 2026-09-26
 
 HadeethEnc states that its translated Hadith content may be downloaded and republished subject to
 conditions. Aaris preserves the downloaded wording without modification, identifies HadeethEnc.com

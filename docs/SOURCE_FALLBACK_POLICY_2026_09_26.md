@@ -25,39 +25,41 @@ not treated as proof of correctness.
 
 Source priority is a provenance policy, **not an authenticity ranking**.
 
-1. **Preferred acquisition:** official Sunnah.com API, only with an API key and applicable
-   offline/redistribution permission evidence. Website scraping is not used.
-2. Raw official responses are archived before normalization. Collection, book, chapter, Hadith
-   number, language bodies, URNs, grades, source version and checksums are preserved.
-3. The importer stores English, Urdu and Bangla in their stable source columns. Any additional
-   official API language — including Hindi if Sunnah.com exposes it — is stored in the existing
-   source-attributed translation layer, without a schema fork.
-4. **Fallback when no official Sunnah pack is installed:** pinned Open-Hadith-Data supplies the
-   core-nine Arabic corpus and official HadeethEnc snapshots supply their own English/Urdu/Hindi
-   translated encyclopedia collection. These remain distinct evidence collections; no fuzzy
-   narration-to-narration translation attachment is allowed.
-5. HadeethEnc translations are joined across its language workbooks only by HadeethEnc's own
-   numeric ID plus Arabic identity gate. Mismatches are quarantined.
-6. Grades remain attributed assertions with grader/source version; translation presence never
+1. Pinned Open-Hadith-Data remains the vocalized Arabic core-nine spine.
+2. Official HadeethEnc snapshots remain the verified multilingual translated encyclopedia lane
+   (English, Urdu, Hindi), joined only by HadeethEnc's own numeric ID plus Arabic identity gate.
+3. Complete third-party Bukhari/Muslim translations are bundled only when the underlying
+   translation itself has an explicit redistribution/publication basis. An open-source wrapper,
+   mirror or API license is not treated as permission for translator-owned text.
+4. Machine-readable editions may be used as comparison/reference metadata, but their full text is
+   not copied into the APK/source vault when translator or publisher redistribution rights are
+   unclear.
+5. Urdu/Hindi text is never filled by machine translation or by guessing a translator. Until a
+   complete, named, redistribution-cleared edition is captured, HadeethEnc remains the trusted
+   Urdu/Hindi lane.
+6. HadeethEnc cross-language version drift is accepted only for the same official HadeethEnc ID
+   when removing diacritics, punctuation and layout leaves an identical Arabic letter sequence.
+   Any letter/word drift stays quarantined; no fuzzy similarity threshold is used.
+7. HadeethEnc takhrij/source citations are preserved as record references, including Bukhari and
+   Muslim attribution where the publisher supplies it.
+8. Grades remain attributed assertions with grader/source version; translation presence never
    changes a Hadith grade.
 
 ## Release selection
 
-The release builder already implements the desired failover:
+Normal builds are network-free:
 
 ```text
-verified source-vault/hadith/active manifest
-        -> build official active pack
-otherwise
-pinned Open-Hadith-Data + HadeethEnc
-        -> build verified offline fallback pack
+pinned Open-Hadith-Data Arabic core
+        + pinned HadeethEnc multilingual evidence
+        -> verified offline Hadith SQLite pack
 ```
 
-A broken or incomplete explicit pack must fail verification; it must not silently downgrade after
-being selected.
+A broken, incomplete, hash-mismatched or identity-mismatched source fails the build. It never
+silently falls back to a guessed narration or generated translation.
 
-## Sunnah.com access
+## Sunnah.com
 
-Official API access was requested on 2026-09-26 in `sunnah-com/api#3930`. The API key must stay
-outside Git and outside the Android APK. When permission is granted, acquisition is a maintainer-side
-snapshot step; normal builds and runtime remain offline.
+Sunnah.com is **not a required source or runtime dependency**. The earlier API request
+`sunnah-com/api#3930` was closed on 2026-09-26 and is not part of the release plan. The optional
+API importer may remain as a maintainer utility, but releases do not wait for or depend on it.

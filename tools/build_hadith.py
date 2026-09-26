@@ -661,6 +661,8 @@ def build(source_dir: Path, output: Path):
             "vocalized_required_collection_ids": manifest.get("require_vowel_marks_collection_ids", []),
             "hadeethenc_translation_record_counts": manifest.get("hadeethenc_translation_record_counts", {}),
             "hadeethenc_withheld_translation_ids": manifest.get("hadeethenc_withheld_translation_ids", {}),
+            "hadeethenc_accepted_layout_drift_ids": manifest.get("hadeethenc_accepted_layout_drift_ids", {}),
+            "hadeethenc_identity_policy": manifest.get("hadeethenc_identity_policy"),
             "source_files": {rel: digest(safe_source_path(source_dir, rel)) for rel in manifest["files"]},
             "license_files": list(manifest["license_files"]),
             "runtime_network_required": False,
