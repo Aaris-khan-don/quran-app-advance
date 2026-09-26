@@ -19,6 +19,7 @@ import re
 import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
+from fawaz_translations import prepare as prepare_fawaz_translations
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -225,6 +226,11 @@ def main():
     shutil.copyfile(inventory_path, meta_dir / "SOURCE.json")
     shutil.copyfile(source / "UPSTREAM_README.md", meta_dir / "UPSTREAM_README.md")
 
+    # Optional local translation snapshot. It is independently captured and hash-pinned.
+    # The adapter never joins by record number; only a unique Arabic narration identity may attach
+    # Bukhari/Muslim translations to this core-nine spine.
+    fawaz = prepare_fawaz_translations(output)
+
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
     records_path = records_dir / "open-hadith-data.jsonl"
@@ -262,6 +268,7 @@ def main():
                 last_number = number
 
                 hid = f"H:{collection_id}:{edition}:0:{number}"
+                editorial = fawaz.match(collection_id, arabic, hid) if fawaz is not None else []
                 out.write(compact({
                     "type": "hadith",
                     "id": hid,
@@ -275,6 +282,7 @@ def main():
                     "references": [
                         {"scheme": "open-hadith-data", "value": f"{collection_id}:{number}"}
                     ],
+                    "editorial_translations": editorial,
                 }) + "\n")
                 count += 1
 
@@ -311,6 +319,10 @@ def main():
         "META/SOURCE.json": sha256(meta_dir / "SOURCE.json"),
         "META/UPSTREAM_README.md": sha256(meta_dir / "UPSTREAM_README.md"),
     }
+    fawaz_stats = None
+    if fawaz is not None:
+        files.update(fawaz.files)
+        fawaz_stats = fawaz.stats()
 
     # HadeethEnc stays a distinct source collection. Its official ids align its language
     # workbooks safely; no fuzzy/textual join is allowed to mutate the core-nine records.
@@ -327,6 +339,9 @@ def main():
         upstream_commit[:12] + "-he-" +
         "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
     )
+    if fawaz is not None:
+        source_versions += "; fawazahmed0/hadith-api " + fawaz.revision
+        content_version += "-fw-" + fawaz.revision[:12]
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
         "provider": "HadeethEnc.com",
@@ -336,18 +351,32 @@ def main():
         "withheld_translation_ids": hadeethenc["withheld_translation_ids"],
         "snapshot": hadeethenc["source_manifest"],
     }
+    if fawaz is not None:
+        source_inventory["fawaz_hadith_api"] = {
+            "provider": "fawazahmed0/hadith-api",
+            "upstream_commit": fawaz.revision,
+            "join_policy": fawaz_stats["join_policy"],
+            "match_stats": fawaz_stats,
+            "snapshot": fawaz.source_manifest,
+        }
 
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com",
+        "source_name": "Open-Hadith-Data + HadeethEnc.com" + (" + fawazahmed0/hadith-api translations" if fawaz is not None else ""),
         "source_version": source_versions,
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
             "HadeethEnc: official download/republication policy with unchanged source text, "
             "source/version attribution and current-version maintenance."
+            + (
+                " fawazahmed0/hadith-api: pinned upstream snapshot from its Unlicense repository; "
+                "translation authorship/source attribution retained; Aaris use scope is non-commercial preview."
+                if fawaz is not None else ""
+            )
         ),
-        "license_files": ["LICENSES/ODBL.txt", hadeethenc["license_file"]],
+        "license_files": ["LICENSES/ODBL.txt", hadeethenc["license_file"]]
+            + (["LICENSES/FAWAZ_UPSTREAM_UNLICENSE.txt"] if fawaz is not None else []),
         "files": files,
         "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
         "exact_collection_set": True,
@@ -368,6 +397,7 @@ def main():
         "hadeethenc_translation_record_counts": hadeethenc["translation_counts"],
         "hadeethenc_search_context_counts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld_translation_ids": hadeethenc["withheld_translation_ids"],
+        "fawaz_translation_match_stats": fawaz_stats,
         "source_inventory": source_inventory,
     }
     (output / "manifest.json").write_text(
@@ -382,6 +412,7 @@ def main():
         "hadeethenc_translations": hadeethenc["translation_counts"],
         "hadeethenc_search_contexts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld": hadeethenc["withheld_translation_ids"],
+        "fawaz_translation_matches": fawaz_stats,
         "output": str(output),
     }, ensure_ascii=False, indent=2))
 
