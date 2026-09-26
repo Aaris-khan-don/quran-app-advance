@@ -1,0 +1,100 @@
+name: Vendor pinned Bukhari Muslim translations
+
+on:
+  push:
+    branches:
+      - 'hadith-bukhari-muslim-local-translations-2026-09-26'
+    paths:
+      - '.github/workflows/vendor-hadith-bukhari-muslim.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  vendor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - name: Download immutable upstream blobs and gzip
+        env:
+          SOURCE_COMMIT: df57907be35291c91ad6a6691180e22ca9920784
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import gzip, hashlib, json, os, urllib.request
+          from pathlib import Path
+
+          commit=os.environ["SOURCE_COMMIT"]
+          root=Path("source-vault/hadith/hadith-api-v1")
+          root.mkdir(parents=True, exist_ok=True)
+          base=f"https://raw.githubusercontent.com/fawazahmed0/hadith-api/{commit}/"
+
+          specs={
+            "ara-bukhari.txt":"e62d3ae163a0132b083494ebd95859749e33e56a",
+            "eng-bukhari.txt":"396bfa11f732d9f0097037bbc7daaebec3e1093c",
+            "urd-bukhari.txt":"e02e6c423a58d5ac4452807996d0a9b3e851ec3e",
+            "ara-muslim.txt":"a0f3faed1e8e2d90e5ccc65e96fad4237b7e0e22",
+            "eng-muslim.txt":"e96a69e173f84291c57fb62ab3b733f5cc39de67",
+            "urd-muslim.txt":"a7bd01a9f6095e947e20622d17b3235f174b927e",
+          }
+
+          def blob_sha(data):
+              header=f"blob {len(data)}\0".encode("ascii")
+              return hashlib.sha1(header+data).hexdigest()
+
+          files={}
+          for name, expected in specs.items():
+              url=base+"database/originals/"+name
+              with urllib.request.urlopen(url, timeout=120) as response:
+                  data=response.read()
+              actual=blob_sha(data)
+              if actual != expected:
+                  raise SystemExit(f"{name}: Git blob mismatch {actual} != {expected}")
+              target=root/(name+".gz")
+              target.write_bytes(gzip.compress(data, compresslevel=9, mtime=0))
+              files[target.name]={
+                  "upstream_path":"database/originals/"+name,
+                  "git_blob_sha1":expected,
+                  "raw_sha256":hashlib.sha256(data).hexdigest(),
+                  "gzip_sha256":hashlib.sha256(target.read_bytes()).hexdigest(),
+                  "raw_bytes":len(data),
+                  "gzip_bytes":target.stat().st_size,
+              }
+
+          with urllib.request.urlopen(base+"LICENSE", timeout=60) as response:
+              license_data=response.read()
+          if blob_sha(license_data) != "fdddb29aa445bf3d6a5d843d6dd77e10a9f99657":
+              raise SystemExit("Upstream LICENSE blob mismatch")
+          (root/"LICENSE").write_bytes(license_data)
+
+          manifest={
+              "schema":1,
+              "provider":"fawazahmed0/hadith-api",
+              "upstream_repo":"https://github.com/fawazahmed0/hadith-api",
+              "upstream_commit":commit,
+              "license":"Unlicense / public-domain dedication recorded in upstream LICENSE",
+              "license_blob_sha1":"fdddb29aa445bf3d6a5d843d6dd77e10a9f99657",
+              "purpose":"Offline Bukhari/Muslim translation candidate lane; Arabic twin editions are mandatory identity witnesses.",
+              "editions":{
+                  "eng-bukhari":{"collection":"bukhari","language":"en","translator":"Muhsin Khan","metadata_status":"upstream_named"},
+                  "urd-bukhari":{"collection":"bukhari","language":"ur","translator":"Muhammad Dawood Raz","metadata_status":"independently_verified_text_identity"},
+                  "eng-muslim":{"collection":"muslim","language":"en","translator":"Abdul Hamid Siddiqui","metadata_status":"upstream_named"},
+                  "urd-muslim":{"collection":"muslim","language":"ur","translator":"Prof. Muhammad Yahya Sultan Mahmood Jalalpuri","metadata_status":"independently_verified_text_identity"},
+              },
+              "identity_policy":"Never join by translated-edition number alone. Arabic twin text must uniquely map to the pinned Open-Hadith-Data Arabic record.",
+              "files":files,
+          }
+          (root/"SOURCE.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+          PY
+
+      - name: Commit vendored snapshot
+        run: |
+          set -euo pipefail
+          git config user.name "Aaris evidence vendor"
+          git config user.email "actions@users.noreply.github.com"
+          git add source-vault/hadith/hadith-api-v1
+          git commit -m "Vendor pinned Bukhari Muslim translation sources [skip ci]"
+          git push origin HEAD:${GITHUB_REF_NAME}
