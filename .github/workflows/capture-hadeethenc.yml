@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - upgrade/offline-trusted-translations-20260925
+      - translated-sahih-editions-2026-09-26
     paths:
       - .github/workflows/capture-hadeethenc.yml
   workflow_dispatch:
