@@ -334,6 +334,8 @@ def main():
         "translation_record_counts": hadeethenc["translation_counts"],
         "search_context_counts": hadeethenc["search_context_counts"],
         "withheld_translation_ids": hadeethenc["withheld_translation_ids"],
+        "accepted_layout_drift_ids": hadeethenc["accepted_layout_drift_ids"],
+        "identity_policy": hadeethenc["identity_policy"],
         "snapshot": hadeethenc["source_manifest"],
     }
 
@@ -368,6 +370,8 @@ def main():
         "hadeethenc_translation_record_counts": hadeethenc["translation_counts"],
         "hadeethenc_search_context_counts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld_translation_ids": hadeethenc["withheld_translation_ids"],
+        "hadeethenc_accepted_layout_drift_ids": hadeethenc["accepted_layout_drift_ids"],
+        "hadeethenc_identity_policy": hadeethenc["identity_policy"],
         "source_inventory": source_inventory,
     }
     (output / "manifest.json").write_text(
@@ -382,6 +386,7 @@ def main():
         "hadeethenc_translations": hadeethenc["translation_counts"],
         "hadeethenc_search_contexts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld": hadeethenc["withheld_translation_ids"],
+        "hadeethenc_layout_drift_accepted": hadeethenc["accepted_layout_drift_ids"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))
 
