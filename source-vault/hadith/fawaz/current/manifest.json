@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "provider": "fawazahmed0/hadith-api",
+  "upstream_repo": "fawazahmed0/hadith-api",
+  "upstream_commit": "df57907be35291c91ad6a6691180e22ca9920784",
+  "capture_mode": "PINNED_GITHUB_RAW",
+  "runtime_network_required": false,
+  "use_scope": "NON_COMMERCIAL_PREVIEW_WITH_SOURCE_ATTRIBUTION",
+  "rights_note": "The upstream repository publishes its software/data tree under the Unlicense, while individual translation authorship may carry separate rights. Aaris preserves author/source attribution and uses this lane only in the non-commercial preview build.",
+  "join_policy": "UNIQUE_ARABIC_IDENTITY_ONLY; NEVER NUMBER_ONLY; NEVER_FUZZY",
+  "sources": {
+    "arabic/bukhari.txt.gz": {
+      "path": "database/originals/ara-bukhari1.txt",
+      "blob": "3169878b5f0519872662e8ad1de029f3468806df",
+      "edition": "ara-bukhari1",
+      "language": "ar",
+      "upstream_raw_sha256": "84c047d46d2f5bff998b7ccfb512828f594b1480191ad7316dffc6adeee59130",
+      "compressed_sha256": "f243367c599085ae37dbda9dba9624d0bd4305cc9618de3ab955b4560c193784",
+      "raw_bytes": 5106680
+    },
+    "translations/bukhari-en.txt.gz": {
+      "path": "database/originals/eng-bukhari.txt",
+      "blob": "396bfa11f732d9f0097037bbc7daaebec3e1093c",
+      "edition": "eng-bukhari",
+      "language": "en",
+      "translator": "Muhsin Khan",
+      "upstream_raw_sha256": "5e4e7f76d61c1e80c39a2b0ce9af5c2760ec2260a5b8e9880c3bcfc8f411c53e",
+      "compressed_sha256": "683266de44540b7f7213db29bbc6094652da56df72f023aa6d6e916ce649030d",
+      "raw_bytes": 4092405
+    },
+    "translations/bukhari-ur.txt.gz": {
+      "path": "database/originals/urd-bukhari.txt",
+      "blob": "e02e6c423a58d5ac4452807996d0a9b3e851ec3e",
+      "edition": "urd-bukhari",
+      "language": "ur",
+      "translator": null,
+      "translator_identity_note": "Pinned upstream edition metadata says author=Unknown. Aaris preserves the source text but does not infer a translator.",
+      "upstream_raw_sha256": "b60a017ae1f64da2525b9d6077fd44f9098a1543445a4f0ba9d4c0a24d4c4de0",
+      "compressed_sha256": "ed5e1bbbb1d5e2ef71a5b361517514dea087bc5f64187a421b704fe7aec87199",
+      "raw_bytes": 8869472
+    },
+    "arabic/muslim.txt.gz": {
+      "path": "database/originals/ara-muslim1.txt",
+      "blob": "df2f635b69fd4e7cae8aaddb12fc929de5ad5daa",
+      "edition": "ara-muslim1",
+      "language": "ar",
+      "upstream_raw_sha256": "a31a9ac0dd3a2fa3c1443c033b885f8c62e6e58e5ef35e8c487a40d67bc88f23",
+      "compressed_sha256": "766a10824c41a561814e9f06afe050ef48ba9ceafba951e302206a301c3a2b7d",
+      "raw_bytes": 4438638
+    },
+    "translations/muslim-en.txt.gz": {
+      "path": "database/originals/eng-muslim.txt",
+      "blob": "e96a69e173f84291c57fb62ab3b733f5cc39de67",
+      "edition": "eng-muslim",
+      "language": "en",
+      "translator": "Abdul Hamid Siddiqui",
+      "upstream_raw_sha256": "63b18a6f15baa4aff1a134ddf0fe34c0e82b60c6818294967ef65999f526bd2c",
+      "compressed_sha256": "ce352830a285acf20a57dd0495a57d18d6880329de2c39e1f31fe0a7cb13dc59",
+      "raw_bytes": 3208406
+    },
+    "translations/muslim-ur.txt.gz": {
+      "path": "database/originals/urd-muslim.txt",
+      "blob": "a7bd01a9f6095e947e20622d17b3235f174b927e",
+      "edition": "urd-muslim",
+      "language": "ur",
+      "translator": null,
+      "translator_identity_note": "Upstream machine-readable edition does not name its Urdu translator; Aaris must not invent one.",
+      "upstream_raw_sha256": "4fa9e7337e28d2b1cdaf891d6a77768f03dc52e90ac57c41f71889ce8adc4174",
+      "compressed_sha256": "18e1d9e840aa8615b61961a8a6b285d0a877e2d2206cbf8bc71e3dbb8e209721",
+      "raw_bytes": 6563837
+    }
+  },
+  "files": {
+    "arabic/bukhari.txt.gz": "f243367c599085ae37dbda9dba9624d0bd4305cc9618de3ab955b4560c193784",
+    "translations/bukhari-en.txt.gz": "683266de44540b7f7213db29bbc6094652da56df72f023aa6d6e916ce649030d",
+    "translations/bukhari-ur.txt.gz": "ed5e1bbbb1d5e2ef71a5b361517514dea087bc5f64187a421b704fe7aec87199",
+    "arabic/muslim.txt.gz": "766a10824c41a561814e9f06afe050ef48ba9ceafba951e302206a301c3a2b7d",
+    "translations/muslim-en.txt.gz": "ce352830a285acf20a57dd0495a57d18d6880329de2c39e1f31fe0a7cb13dc59",
+    "translations/muslim-ur.txt.gz": "18e1d9e840aa8615b61961a8a6b285d0a877e2d2206cbf8bc71e3dbb8e209721",
+    "LICENSES/UPSTREAM_UNLICENSE.txt": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "META/UPSTREAM_REFERENCES.md": "00d51c7d58ec4d90106fc792ca0f1e400eaaad6a51527a4a69dd1d062a4f8283"
+  }
+}
