@@ -37,12 +37,11 @@ SOURCES = {
         "blob": "e02e6c423a58d5ac4452807996d0a9b3e851ec3e",
         "edition": "urd-bukhari",
         "language": "ur",
-        "translator": "Muhammad Dawood Raz",
-        "translator_evidence": [
-            "https://islamicurdubooks.com/hadith/hadith-.php?bookid=1&hadith_number=54",
-            "https://forum.mohaddis.com/threads/17442/",
-        ],
-        "translator_identity_note": "Known-anchor wording matches the Muhammad Dawood Raz Bukhari edition; source rows remain byte-preserved.",
+        "translator": None,
+        "translator_identity_note": (
+            "Pinned upstream edition metadata says author=Unknown. "
+            "Aaris preserves the source text but does not infer a translator."
+        ),
     },
     "arabic/muslim.txt.gz": {
         "path": "database/originals/ara-muslim1.txt",
