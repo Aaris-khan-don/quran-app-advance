@@ -17,8 +17,10 @@ import hashlib
 import json
 import re
 import shutil
+from collections import Counter
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
+from hadith_api_translations import TranslationWitnesses, arabic_identity
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -212,6 +214,23 @@ def main():
             "vocalized": item["vocalized"],
         }
 
+    # Build a strict Arabic-to-Arabic identity gate for the locally vendored Bukhari/Muslim
+    # translations. Their published numbering differs from this canonical core, so numbers alone
+    # are never accepted as identity evidence.
+    translation_witnesses = TranslationWitnesses()
+    core_translation_identity_counts = {}
+    for collection_id in translation_witnesses.collections:
+        baseline = plain_records(resolved[collection_id])
+        identities = Counter()
+        for _, arabic in vocalized_records(
+                vocalized[collection_id],
+                definitions[collection_id]["vocalized"]["columns"],
+                baseline):
+            key = arabic_identity(arabic)
+            if key:
+                identities[key] += 1
+        core_translation_identity_counts[collection_id] = identities
+
     if output.exists():
         shutil.rmtree(output)
     records_dir = output / "records"
@@ -224,6 +243,8 @@ def main():
     shutil.copyfile(license_path, licenses_dir / "ODBL.txt")
     shutil.copyfile(inventory_path, meta_dir / "SOURCE.json")
     shutil.copyfile(source / "UPSTREAM_README.md", meta_dir / "UPSTREAM_README.md")
+    shutil.copyfile(translation_witnesses.license_path, licenses_dir / "HADITH-API-UNLICENSE.txt")
+    shutil.copyfile(translation_witnesses.manifest_path, meta_dir / "HADITH-API-SOURCE.json")
 
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
@@ -262,6 +283,11 @@ def main():
                 last_number = number
 
                 hid = f"H:{collection_id}:{edition}:0:{number}"
+                editorial, witness_refs = [], []
+                if collection_id in core_translation_identity_counts:
+                    editorial, witness_refs = translation_witnesses.translations_for(
+                        collection_id, hid, arabic,
+                        core_translation_identity_counts[collection_id])
                 out.write(compact({
                     "type": "hadith",
                     "id": hid,
@@ -274,7 +300,8 @@ def main():
                     "source_ref": f"Open-Hadith-Data:{collection_id}:{number}",
                     "references": [
                         {"scheme": "open-hadith-data", "value": f"{collection_id}:{number}"}
-                    ],
+                    ] + witness_refs,
+                    "editorial_translations": editorial,
                 }) + "\n")
                 count += 1
 
@@ -308,8 +335,10 @@ def main():
     files = {
         "records/open-hadith-data.jsonl": sha256(records_path),
         "LICENSES/ODBL.txt": sha256(licenses_dir / "ODBL.txt"),
+        "LICENSES/HADITH-API-UNLICENSE.txt": sha256(licenses_dir / "HADITH-API-UNLICENSE.txt"),
         "META/SOURCE.json": sha256(meta_dir / "SOURCE.json"),
         "META/UPSTREAM_README.md": sha256(meta_dir / "UPSTREAM_README.md"),
+        "META/HADITH-API-SOURCE.json": sha256(meta_dir / "HADITH-API-SOURCE.json"),
     }
 
     # HadeethEnc stays a distinct source collection. Its official ids align its language
@@ -319,13 +348,17 @@ def main():
     counts[hadeethenc["collection_id"]] = hadeethenc["records"]
     mark_counts[hadeethenc["collection_id"]] = hadeethenc["vowel_marked_records"]
     versions = hadeethenc["versions"]
+    hadith_api_summary = translation_witnesses.summary()
+    hadith_api_commit = hadith_api_summary["upstream_commit"]
     source_versions = (
         upstream_commit + "; HadeethEnc " +
-        ", ".join(f"{code}=v{versions[code]}" for code in ("ar", "en", "ur", "hi"))
+        ", ".join(f"{code}=v{versions[code]}" for code in ("ar", "en", "ur", "hi")) +
+        "; hadith-api " + hadith_api_commit
     )
     content_version = (
         upstream_commit[:12] + "-he-" +
-        "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
+        "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi")) +
+        "-ha-" + hadith_api_commit[:12]
     )
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
@@ -336,18 +369,26 @@ def main():
         "withheld_translation_ids": hadeethenc["withheld_translation_ids"],
         "snapshot": hadeethenc["source_manifest"],
     }
+    source_inventory["hadith-api-v1"] = hadith_api_summary
 
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com",
+        "source_name": "Open-Hadith-Data + HadeethEnc.com + pinned Bukhari/Muslim translation witnesses",
         "source_version": source_versions,
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
             "HadeethEnc: official download/republication policy with unchanged source text, "
-            "source/version attribution and current-version maintenance."
+            "source/version attribution and current-version maintenance. "
+            "Pinned fawazahmed0/hadith-api source snapshot: Unlicense/public-domain dedication "
+            "as recorded in its vendored LICENSE; Bukhari/Muslim translations are attached only "
+            "after a unique Arabic-twin identity match."
         ),
-        "license_files": ["LICENSES/ODBL.txt", hadeethenc["license_file"]],
+        "license_files": [
+            "LICENSES/ODBL.txt",
+            hadeethenc["license_file"],
+            "LICENSES/HADITH-API-UNLICENSE.txt",
+        ],
         "files": files,
         "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
         "exact_collection_set": True,
@@ -368,6 +409,7 @@ def main():
         "hadeethenc_translation_record_counts": hadeethenc["translation_counts"],
         "hadeethenc_search_context_counts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld_translation_ids": hadeethenc["withheld_translation_ids"],
+        "hadith_api_translation_mapping": hadith_api_summary,
         "source_inventory": source_inventory,
     }
     (output / "manifest.json").write_text(
@@ -382,6 +424,7 @@ def main():
         "hadeethenc_translations": hadeethenc["translation_counts"],
         "hadeethenc_search_contexts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld": hadeethenc["withheld_translation_ids"],
+        "hadith_api_translation_mapping": hadith_api_summary,
         "output": str(output),
     }, ensure_ascii=False, indent=2))
 
