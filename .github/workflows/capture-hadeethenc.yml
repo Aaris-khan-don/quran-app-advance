@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - upgrade/offline-trusted-translations-20260925
-      - translated-sahih-editions-2026-09-26
     paths:
       - .github/workflows/capture-hadeethenc.yml
   workflow_dispatch:
@@ -23,8 +22,6 @@ jobs:
           fetch-depth: 1
       - name: Capture official current HadeethEnc workbooks
         run: python3 tools/acquire_hadeethenc.py
-      - name: Inspect official HadeethEnc source drift and citation formats
-        run: python3 tools/_analyze_hadeethenc_takhrij.py
       - name: Commit immutable source snapshot
         shell: bash
         run: |
