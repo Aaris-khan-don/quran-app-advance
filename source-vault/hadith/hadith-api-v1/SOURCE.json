@@ -11,25 +11,40 @@
       "collection": "bukhari",
       "language": "en",
       "translator": "Muhsin Khan",
-      "metadata_status": "upstream_named"
+      "metadata_status": "upstream_named",
+      "attribution_evidence": [
+        "Pinned upstream edition metadata names Muhsin Khan."
+      ]
     },
     "urd-bukhari": {
       "collection": "bukhari",
       "language": "ur",
       "translator": "Muhammad Dawood Raz",
-      "metadata_status": "independently_verified_text_identity"
+      "metadata_status": "independently_verified_text_identity",
+      "attribution_evidence": [
+        "https://islamone.app/hadith-books-english-urdu.html",
+        "https://abdulbarishafique.blogspot.com/2017/12/blog-post_21.html"
+      ]
     },
     "eng-muslim": {
       "collection": "muslim",
       "language": "en",
       "translator": "Abdul Hamid Siddiqui",
-      "metadata_status": "upstream_named"
+      "metadata_status": "upstream_named",
+      "attribution_evidence": [
+        "Pinned upstream edition metadata names Abdul Hamid Siddiqui.",
+        "https://islamhouse.com/en/books/70896/"
+      ]
     },
     "urd-muslim": {
       "collection": "muslim",
       "language": "ur",
       "translator": "Prof. Muhammad Yahya Sultan Mahmood Jalalpuri",
-      "metadata_status": "independently_verified_text_identity"
+      "metadata_status": "independently_verified_text_identity",
+      "attribution_evidence": [
+        "https://www.mohaddis.com/View/Muslim/1",
+        "https://dar-us-salam.com/urdu/hadith-books/u105-urdu-sahih-muslim-5-vol-set.html"
+      ]
     }
   },
   "identity_policy": "Never join by translated-edition number alone. Arabic twin text must uniquely map to the pinned Open-Hadith-Data Arabic record.",
@@ -82,5 +97,6 @@
       "raw_bytes": 6563837,
       "gzip_bytes": 1217090
     }
-  }
+  },
+  "attribution_policy": "Upstream-named translators are reported as upstream metadata. Urdu translator names are reported only where external edition evidence matches the pinned source wording; attribution evidence is kept separate from Hadith authenticity or grading."
 }
