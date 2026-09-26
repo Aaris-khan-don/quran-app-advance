@@ -23,7 +23,7 @@ jobs:
           fetch-depth: 1
       - name: Capture official current HadeethEnc workbooks
         run: python3 tools/acquire_hadeethenc.py
-      - name: Inspect official HadeethEnc takhrij citation formats
+      - name: Inspect official HadeethEnc source drift and citation formats
         run: python3 tools/_analyze_hadeethenc_takhrij.py
       - name: Commit immutable source snapshot
         shell: bash
