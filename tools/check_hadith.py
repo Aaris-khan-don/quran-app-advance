@@ -21,6 +21,7 @@ from prepare_open_hadith_data import (
 )
 from build_hadith import normalize_arabic, search_text
 from hadeethenc_xlsx import parse_workbook, source_identity
+from hadeethenc_core_links import exact_word_span, explicit_core_references
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -155,6 +156,14 @@ def main():
         assert prepared_manifest["required_collection_ids"] == CORE_IDS + ["hadeethenc"]
         assert prepared_manifest["require_vowel_marks_collection_ids"] == CORE_IDS
         assert prepared_manifest["hadeethenc_translation_record_counts"] == he_translation_counts
+        core_link_counts = prepared_manifest["core_linked_translation_record_counts"]
+        assert set(core_link_counts) == set(CORE_IDS)
+        assert all(set(values) == {"en", "ur", "hi"} for values in core_link_counts.values())
+        core_link_total = sum(sum(int(v) for v in values.values()) for values in core_link_counts.values())
+        link_stats = prepared_manifest["hadeethenc_core_link_stats"]
+        assert int(link_stats["candidate_hadeethenc_rows"]) > 0
+        assert int(link_stats["linked_core_records"]) >= 0
+        assert "fuzzy/semantic mapping is forbidden" in link_stats["match_policy"]
         context_counts = prepared_manifest["hadeethenc_search_context_counts"]
         assert set(context_counts) == {"ar","en","ur","hi"} and all(int(v)>0 for v in context_counts.values())
         assert prepared_manifest["hadeethenc_withheld_translation_ids"] == he_withheld
@@ -175,10 +184,12 @@ def main():
         assert generated["vocalized_required_collection_ids"] == CORE_IDS
         assert generated["arabic_records_with_vowel_marks"] >= core_total
         assert generated["vocalization"]["origin"] == "published-upstream"
-        assert generated["editorial_translations"] == sum(he_translation_counts.values())
+        assert generated["editorial_translations"] == sum(he_translation_counts.values()) + core_link_total
         assert generated["search_contexts"] == sum(int(v) for v in context_counts.values())
         assert generated["hadeethenc_translation_record_counts"] == he_translation_counts
         assert generated["hadeethenc_withheld_translation_ids"] == he_withheld
+        assert generated["core_linked_translation_record_counts"] == core_link_counts
+        assert generated["hadeethenc_core_link_stats"] == link_stats
         assert hashlib.sha256(sqlite_path.read_bytes()).hexdigest() == generated["sqlite_sha256"]
         assert sqlite_path.stat().st_size == int(generated["sqlite_bytes"]) and int(generated["sqlite_bytes"]) > 0
 
@@ -212,11 +223,37 @@ def main():
                 ).fetchone()[0]
                 assert installed == count, (language, installed, count)
 
-            # Imported translations must never leak onto a core-nine record by inferred text match.
-            assert db.execute(
-                "SELECT count(*) FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
-                "WHERE h.collection_id<>'hadeethenc'"
-            ).fetchone()[0] == 0
+            # Core-nine translations are allowed only through the strict HadeethEnc link gate.
+            installed_core_links = db.execute(
+                "SELECT h.id,h.collection_id,h.record_number,h.arabic,t.id,t.language,t.text,t.source_ref "
+                "FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
+                "WHERE h.collection_id<>'hadeethenc' ORDER BY h.collection_id,h.record_number,t.language"
+            ).fetchall()
+            assert len(installed_core_links) == core_link_total
+            actual_core_counts = {
+                collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in CORE_IDS
+            }
+            for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
+                assert language in {"en", "ur", "hi"}
+                match = re.search(r":hadeethenc:(\\d+):v", translation_id)
+                assert match, ("Core translation has no HadeethEnc identity", translation_id)
+                he_id = match.group(1)
+                assert he_id in hadeethenc["ar"]["records"]
+                source_row = hadeethenc["ar"]["records"][he_id]
+                assert (collection_id, number) in explicit_core_references(source_row), (
+                    "Core translation lacks an explicit HadeethEnc numbered reference",
+                    collection_id, number, he_id,
+                )
+                assert exact_word_span(source_row["arabic"], core_arabic), (
+                    "Core translation Arabic identity gate failed",
+                    collection_id, number, he_id,
+                )
+                upstream = hadeethenc[language]["records"].get(he_id)
+                assert upstream and he_id not in he_withheld[language]
+                assert text == upstream["translation"]
+                assert "explicit HadeethEnc numbered reference + strict Arabic word-sequence identity" in source_ref
+                actual_core_counts[collection_id][language] += 1
+            assert actual_core_counts == core_link_counts
 
             for collection_id, count in expected_core.items():
                 first = db.execute(
@@ -317,6 +354,8 @@ def main():
         "hadeethenc_records": he_count,
         "records": final_total,
         "hadeethenc_translation_records": he_translation_counts,
+        "core_linked_translation_records": core_link_counts,
+        "hadeethenc_core_link_stats": link_stats,
         "hadeethenc_withheld_translation_ids": he_withheld,
         "hadeethenc_versions": {
             item["language"]: item["version"] for item in hadeethenc_manifest["languages"]
