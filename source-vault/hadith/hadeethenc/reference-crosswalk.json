@@ -1,0 +1,9869 @@
+{
+  "schema": 1,
+  "provider": "HadeethEnc.com",
+  "purpose": "Reference-only crosswalk metadata. No mirrored Hadith or translation text is stored here.",
+  "captured_on": "2026-09-26",
+  "provenance": {
+    "mirror_repository": "TheAbubakrAbu/Hadith-JSON-Engine",
+    "mirror_commit": "c27ddea9357022591c1a77bc4b2bd6b0587cd20b",
+    "mirror_path": "db/hadeethenc/narrations.json",
+    "mirror_blob_sha1": "0ac1a7d3252532c101375d50acbfe82854fcdb99",
+    "origin": "HadeethEnc API/dump reference metadata as documented by the mirror",
+    "translation_source": "The app continues to use only its separately SHA-256 locked official HadeethEnc XLSX snapshots for Arabic and translations."
+  },
+  "parsing_policy": "Only terminal pure-numeric Hadith citation parentheses after recognized collection names are retained; volume/page coordinates containing '/' are ignored. Short numeric ranges are expanded. Core attachment still requires strict Arabic identity and a unique match.",
+  "rows_source_count": 2328,
+  "rows_with_machine_refs": 815,
+  "collection_candidate_counts": {
+    "bukhari": 421,
+    "muslim": 561,
+    "abudawud": 99,
+    "tirmidhi": 122,
+    "nasai": 37,
+    "ibnmajah": 79,
+    "malik": 0,
+    "ahmad": 122,
+    "darimi": 0
+  },
+  "rows": [
+    {
+      "id": "1751",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1258"
+        },
+        {
+          "collection": "bukhari",
+          "number": "1259"
+        },
+        {
+          "collection": "muslim",
+          "number": "939"
+        }
+      ]
+    },
+    {
+      "id": "2753",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1863"
+        },
+        {
+          "collection": "muslim",
+          "number": "1256"
+        }
+      ]
+    },
+    {
+      "id": "2758",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1521"
+        },
+        {
+          "collection": "muslim",
+          "number": "1350"
+        }
+      ]
+    },
+    {
+      "id": "2759",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1520"
+        }
+      ]
+    },
+    {
+      "id": "2932",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3514"
+        },
+        {
+          "collection": "ahmad",
+          "number": "1783"
+        }
+      ]
+    },
+    {
+      "id": "2936",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3188"
+        },
+        {
+          "collection": "muslim",
+          "number": "1735"
+        }
+      ]
+    },
+    {
+      "id": "2941",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6273"
+        },
+        {
+          "collection": "bukhari",
+          "number": "6274"
+        },
+        {
+          "collection": "muslim",
+          "number": "87"
+        }
+      ]
+    },
+    {
+      "id": "2944",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1239"
+        },
+        {
+          "collection": "muslim",
+          "number": "2066"
+        }
+      ]
+    },
+    {
+      "id": "2945",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6647"
+        },
+        {
+          "collection": "muslim",
+          "number": "1646"
+        }
+      ]
+    },
+    {
+      "id": "2949",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3014"
+        },
+        {
+          "collection": "muslim",
+          "number": "1744"
+        }
+      ]
+    },
+    {
+      "id": "2960",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6608"
+        },
+        {
+          "collection": "muslim",
+          "number": "1639"
+        }
+      ]
+    },
+    {
+      "id": "2961",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6718"
+        },
+        {
+          "collection": "muslim",
+          "number": "1649"
+        }
+      ]
+    },
+    {
+      "id": "2962",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6864"
+        },
+        {
+          "collection": "muslim",
+          "number": "1678"
+        }
+      ]
+    },
+    {
+      "id": "2964",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6789"
+        },
+        {
+          "collection": "muslim",
+          "number": "1684"
+        }
+      ]
+    },
+    {
+      "id": "2965",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2211"
+        },
+        {
+          "collection": "muslim",
+          "number": "1714"
+        }
+      ]
+    },
+    {
+      "id": "2967",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2892"
+        },
+        {
+          "collection": "muslim",
+          "number": "1881"
+        }
+      ]
+    },
+    {
+      "id": "2969",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7458"
+        },
+        {
+          "collection": "muslim",
+          "number": "1904"
+        }
+      ]
+    },
+    {
+      "id": "2971",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5565"
+        },
+        {
+          "collection": "muslim",
+          "number": "1966"
+        }
+      ]
+    },
+    {
+      "id": "2980",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2416"
+        },
+        {
+          "collection": "muslim",
+          "number": "138"
+        }
+      ]
+    },
+    {
+      "id": "2981",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3463"
+        },
+        {
+          "collection": "muslim",
+          "number": "113"
+        }
+      ]
+    },
+    {
+      "id": "2984",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2488"
+        },
+        {
+          "collection": "muslim",
+          "number": "1968"
+        }
+      ]
+    },
+    {
+      "id": "2985",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5426"
+        },
+        {
+          "collection": "muslim",
+          "number": "2067"
+        }
+      ]
+    },
+    {
+      "id": "2986",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5834"
+        },
+        {
+          "collection": "muslim",
+          "number": "2069"
+        }
+      ]
+    },
+    {
+      "id": "2987",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6850"
+        },
+        {
+          "collection": "muslim",
+          "number": "1708"
+        }
+      ]
+    },
+    {
+      "id": "2990",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3551"
+        },
+        {
+          "collection": "muslim",
+          "number": "2337"
+        }
+      ]
+    },
+    {
+      "id": "2994",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5480"
+        },
+        {
+          "collection": "muslim",
+          "number": "1574"
+        }
+      ]
+    },
+    {
+      "id": "2997",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7071"
+        },
+        {
+          "collection": "muslim",
+          "number": "100"
+        }
+      ]
+    },
+    {
+      "id": "3007",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2701"
+        }
+      ]
+    },
+    {
+      "id": "3010",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "218"
+        },
+        {
+          "collection": "muslim",
+          "number": "292"
+        }
+      ]
+    },
+    {
+      "id": "3013",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "611"
+        },
+        {
+          "collection": "muslim",
+          "number": "383"
+        }
+      ]
+    },
+    {
+      "id": "3014",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "206"
+        },
+        {
+          "collection": "muslim",
+          "number": "274"
+        }
+      ]
+    },
+    {
+      "id": "3017",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5124"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2392"
+        },
+        {
+          "collection": "ahmad",
+          "number": "17171"
+        }
+      ]
+    },
+    {
+      "id": "3018",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "168"
+        },
+        {
+          "collection": "muslim",
+          "number": "268"
+        }
+      ]
+    },
+    {
+      "id": "3024",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1597"
+        },
+        {
+          "collection": "muslim",
+          "number": "1270"
+        }
+      ]
+    },
+    {
+      "id": "3029",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "325"
+        },
+        {
+          "collection": "muslim",
+          "number": "333"
+        }
+      ]
+    },
+    {
+      "id": "3030",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "152"
+        },
+        {
+          "collection": "muslim",
+          "number": "271"
+        }
+      ]
+    },
+    {
+      "id": "3031",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "723"
+        },
+        {
+          "collection": "muslim",
+          "number": "433"
+        }
+      ]
+    },
+    {
+      "id": "3033",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "162"
+        },
+        {
+          "collection": "muslim",
+          "number": "278"
+        }
+      ]
+    },
+    {
+      "id": "3037",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2018"
+        }
+      ]
+    },
+    {
+      "id": "3044",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6675"
+        }
+      ]
+    },
+    {
+      "id": "3045",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2174"
+        },
+        {
+          "collection": "abudawud",
+          "number": "4344"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4011"
+        },
+        {
+          "collection": "ahmad",
+          "number": "11143"
+        }
+      ]
+    },
+    {
+      "id": "3053",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2742"
+        }
+      ]
+    },
+    {
+      "id": "3056",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7383"
+        },
+        {
+          "collection": "muslim",
+          "number": "2717"
+        }
+      ]
+    },
+    {
+      "id": "3060",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6092"
+        },
+        {
+          "collection": "muslim",
+          "number": "899"
+        }
+      ]
+    },
+    {
+      "id": "3061",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7055"
+        },
+        {
+          "collection": "bukhari",
+          "number": "7056"
+        },
+        {
+          "collection": "muslim",
+          "number": "1709"
+        }
+      ]
+    },
+    {
+      "id": "3062",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "882"
+        }
+      ]
+    },
+    {
+      "id": "3063",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "245"
+        },
+        {
+          "collection": "muslim",
+          "number": "255"
+        }
+      ]
+    },
+    {
+      "id": "3071",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1469"
+        }
+      ]
+    },
+    {
+      "id": "3075",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "224"
+        },
+        {
+          "collection": "muslim",
+          "number": "273"
+        }
+      ]
+    },
+    {
+      "id": "3076",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "285"
+        },
+        {
+          "collection": "muslim",
+          "number": "371"
+        }
+      ]
+    },
+    {
+      "id": "3078",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "394"
+        },
+        {
+          "collection": "muslim",
+          "number": "264"
+        }
+      ]
+    },
+    {
+      "id": "3079",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "154"
+        },
+        {
+          "collection": "muslim",
+          "number": "267"
+        }
+      ]
+    },
+    {
+      "id": "3086",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "691"
+        },
+        {
+          "collection": "muslim",
+          "number": "427"
+        }
+      ]
+    },
+    {
+      "id": "3087",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3688"
+        },
+        {
+          "collection": "muslim",
+          "number": "2639"
+        }
+      ]
+    },
+    {
+      "id": "3088",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "560"
+        }
+      ]
+    },
+    {
+      "id": "3095",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "735"
+        },
+        {
+          "collection": "muslim",
+          "number": "390"
+        }
+      ]
+    },
+    {
+      "id": "3096",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6265"
+        },
+        {
+          "collection": "muslim",
+          "number": "402"
+        }
+      ]
+    },
+    {
+      "id": "3103",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1377"
+        },
+        {
+          "collection": "muslim",
+          "number": "588"
+        }
+      ]
+    },
+    {
+      "id": "3104",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "744"
+        },
+        {
+          "collection": "muslim",
+          "number": "598"
+        }
+      ]
+    },
+    {
+      "id": "3107",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "934"
+        },
+        {
+          "collection": "muslim",
+          "number": "851"
+        }
+      ]
+    },
+    {
+      "id": "3109",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1315"
+        },
+        {
+          "collection": "muslim",
+          "number": "944"
+        }
+      ]
+    },
+    {
+      "id": "3110",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3338"
+        },
+        {
+          "collection": "muslim",
+          "number": "2936"
+        }
+      ]
+    },
+    {
+      "id": "3122",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4833"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2378"
+        },
+        {
+          "collection": "ahmad",
+          "number": "8028"
+        }
+      ]
+    },
+    {
+      "id": "3127",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5534"
+        },
+        {
+          "collection": "muslim",
+          "number": "2628"
+        }
+      ]
+    },
+    {
+      "id": "3133",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2630"
+        }
+      ]
+    },
+    {
+      "id": "3135",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5353"
+        },
+        {
+          "collection": "muslim",
+          "number": "2982"
+        }
+      ]
+    },
+    {
+      "id": "3138",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "118"
+        }
+      ]
+    },
+    {
+      "id": "3142",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2140"
+        },
+        {
+          "collection": "ahmad",
+          "number": "12107"
+        }
+      ]
+    },
+    {
+      "id": "3143",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "172"
+        },
+        {
+          "collection": "muslim",
+          "number": "279"
+        }
+      ]
+    },
+    {
+      "id": "3144",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5891"
+        },
+        {
+          "collection": "muslim",
+          "number": "257"
+        }
+      ]
+    },
+    {
+      "id": "3145",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3346"
+        },
+        {
+          "collection": "muslim",
+          "number": "2880"
+        }
+      ]
+    },
+    {
+      "id": "3150",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "142"
+        },
+        {
+          "collection": "muslim",
+          "number": "375"
+        }
+      ]
+    },
+    {
+      "id": "3153",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6102"
+        },
+        {
+          "collection": "muslim",
+          "number": "2320"
+        }
+      ]
+    },
+    {
+      "id": "3156",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3603"
+        },
+        {
+          "collection": "muslim",
+          "number": "1843"
+        }
+      ]
+    },
+    {
+      "id": "3157",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1909"
+        }
+      ]
+    },
+    {
+      "id": "3159",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2399"
+        },
+        {
+          "collection": "ahmad",
+          "number": "7859"
+        }
+      ]
+    },
+    {
+      "id": "3160",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5652"
+        },
+        {
+          "collection": "muslim",
+          "number": "2576"
+        }
+      ]
+    },
+    {
+      "id": "3173",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5208"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2706"
+        },
+        {
+          "collection": "ahmad",
+          "number": "7142"
+        }
+      ]
+    },
+    {
+      "id": "3174",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1014"
+        },
+        {
+          "collection": "muslim",
+          "number": "897"
+        }
+      ]
+    },
+    {
+      "id": "3185",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "757"
+        },
+        {
+          "collection": "muslim",
+          "number": "397"
+        }
+      ]
+    },
+    {
+      "id": "3219",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2733"
+        }
+      ]
+    },
+    {
+      "id": "3220",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "390"
+        },
+        {
+          "collection": "muslim",
+          "number": "495"
+        }
+      ]
+    },
+    {
+      "id": "3228",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1278"
+        },
+        {
+          "collection": "muslim",
+          "number": "938"
+        }
+      ]
+    },
+    {
+      "id": "3236",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3579"
+        },
+        {
+          "collection": "abudawud",
+          "number": "1277"
+        },
+        {
+          "collection": "nasai",
+          "number": "572"
+        }
+      ]
+    },
+    {
+      "id": "3267",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "994"
+        }
+      ]
+    },
+    {
+      "id": "3272",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "153"
+        }
+      ]
+    },
+    {
+      "id": "3279",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5892"
+        },
+        {
+          "collection": "muslim",
+          "number": "259"
+        }
+      ]
+    },
+    {
+      "id": "3284",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "244"
+        }
+      ]
+    },
+    {
+      "id": "3285",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7045"
+        }
+      ]
+    },
+    {
+      "id": "3293",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6382"
+        }
+      ]
+    },
+    {
+      "id": "3298",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2999"
+        }
+      ]
+    },
+    {
+      "id": "3303",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "3005"
+        }
+      ]
+    },
+    {
+      "id": "3310",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "276"
+        },
+        {
+          "collection": "muslim",
+          "number": "317"
+        }
+      ]
+    },
+    {
+      "id": "3313",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "164"
+        },
+        {
+          "collection": "muslim",
+          "number": "226"
+        }
+      ]
+    },
+    {
+      "id": "3317",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5029"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2745"
+        }
+      ]
+    },
+    {
+      "id": "3330",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1390"
+        },
+        {
+          "collection": "muslim",
+          "number": "529"
+        }
+      ]
+    },
+    {
+      "id": "3331",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2766"
+        },
+        {
+          "collection": "muslim",
+          "number": "89"
+        }
+      ]
+    },
+    {
+      "id": "3336",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "7358"
+        }
+      ]
+    },
+    {
+      "id": "3341",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2493"
+        }
+      ]
+    },
+    {
+      "id": "3342",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2985"
+        }
+      ]
+    },
+    {
+      "id": "3345",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3267"
+        },
+        {
+          "collection": "muslim",
+          "number": "2989"
+        }
+      ]
+    },
+    {
+      "id": "3347",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "532"
+        }
+      ]
+    },
+    {
+      "id": "3348",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "269"
+        },
+        {
+          "collection": "muslim",
+          "number": "303"
+        }
+      ]
+    },
+    {
+      "id": "3350",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2042"
+        }
+      ]
+    },
+    {
+      "id": "3352",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4980"
+        },
+        {
+          "collection": "ahmad",
+          "number": "23339"
+        }
+      ]
+    },
+    {
+      "id": "3354",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5223"
+        },
+        {
+          "collection": "muslim",
+          "number": "2761"
+        }
+      ]
+    },
+    {
+      "id": "3355",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7320"
+        },
+        {
+          "collection": "muslim",
+          "number": "2669"
+        }
+      ]
+    },
+    {
+      "id": "3358",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5995"
+        },
+        {
+          "collection": "muslim",
+          "number": "2629"
+        }
+      ]
+    },
+    {
+      "id": "3359",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "1535"
+        },
+        {
+          "collection": "abudawud",
+          "number": "3251"
+        },
+        {
+          "collection": "ahmad",
+          "number": "6072"
+        }
+      ]
+    },
+    {
+      "id": "3360",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2631"
+        }
+      ]
+    },
+    {
+      "id": "3361",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "54"
+        }
+      ]
+    },
+    {
+      "id": "3364",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "252"
+        },
+        {
+          "collection": "bukhari",
+          "number": "887"
+        }
+      ]
+    },
+    {
+      "id": "3365",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "527"
+        },
+        {
+          "collection": "muslim",
+          "number": "85"
+        }
+      ]
+    },
+    {
+      "id": "3366",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "651"
+        },
+        {
+          "collection": "bukhari",
+          "number": "657"
+        }
+      ]
+    },
+    {
+      "id": "3367",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2896"
+        }
+      ]
+    },
+    {
+      "id": "3370",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2844"
+        }
+      ]
+    },
+    {
+      "id": "3372",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2021"
+        }
+      ]
+    },
+    {
+      "id": "3373",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2674"
+        }
+      ]
+    },
+    {
+      "id": "3375",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "3844"
+        }
+      ]
+    },
+    {
+      "id": "3379",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1442"
+        },
+        {
+          "collection": "muslim",
+          "number": "1010"
+        }
+      ]
+    },
+    {
+      "id": "3381",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "23630"
+        }
+      ]
+    },
+    {
+      "id": "3383",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3915"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3538"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1614"
+        },
+        {
+          "collection": "ahmad",
+          "number": "3687"
+        }
+      ]
+    },
+    {
+      "id": "3389",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4806"
+        },
+        {
+          "collection": "ahmad",
+          "number": "16307"
+        }
+      ]
+    },
+    {
+      "id": "3390",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7372"
+        },
+        {
+          "collection": "muslim",
+          "number": "19"
+        }
+      ]
+    },
+    {
+      "id": "3395",
+      "refs": [
+        {
+          "collection": "nasai",
+          "number": "3057"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3029"
+        },
+        {
+          "collection": "ahmad",
+          "number": "3248"
+        }
+      ]
+    },
+    {
+      "id": "3406",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3445"
+        }
+      ]
+    },
+    {
+      "id": "3407",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5707"
+        },
+        {
+          "collection": "muslim",
+          "number": "2220"
+        }
+      ]
+    },
+    {
+      "id": "3409",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4210"
+        },
+        {
+          "collection": "muslim",
+          "number": "2406"
+        }
+      ]
+    },
+    {
+      "id": "3410",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4772"
+        },
+        {
+          "collection": "muslim",
+          "number": "24"
+        }
+      ]
+    },
+    {
+      "id": "3414",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "99"
+        }
+      ]
+    },
+    {
+      "id": "3417",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3435"
+        },
+        {
+          "collection": "muslim",
+          "number": "28"
+        }
+      ]
+    },
+    {
+      "id": "3418",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "93"
+        }
+      ]
+    },
+    {
+      "id": "3419",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4497"
+        },
+        {
+          "collection": "muslim",
+          "number": "92"
+        }
+      ]
+    },
+    {
+      "id": "3420",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2670"
+        }
+      ]
+    },
+    {
+      "id": "3422",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5756"
+        },
+        {
+          "collection": "muslim",
+          "number": "2224"
+        }
+      ]
+    },
+    {
+      "id": "3437",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2843"
+        },
+        {
+          "collection": "muslim",
+          "number": "1895"
+        }
+      ]
+    },
+    {
+      "id": "3438",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3783"
+        },
+        {
+          "collection": "muslim",
+          "number": "75"
+        }
+      ]
+    },
+    {
+      "id": "3440",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1169"
+        },
+        {
+          "collection": "muslim",
+          "number": "724"
+        }
+      ]
+    },
+    {
+      "id": "3444",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "186"
+        },
+        {
+          "collection": "muslim",
+          "number": "235"
+        }
+      ]
+    },
+    {
+      "id": "3447",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3653"
+        },
+        {
+          "collection": "muslim",
+          "number": "2381"
+        }
+      ]
+    },
+    {
+      "id": "3449",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "321"
+        },
+        {
+          "collection": "muslim",
+          "number": "335"
+        }
+      ]
+    },
+    {
+      "id": "3461",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "347"
+        },
+        {
+          "collection": "muslim",
+          "number": "368"
+        }
+      ]
+    },
+    {
+      "id": "3469",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5673"
+        },
+        {
+          "collection": "muslim",
+          "number": "2816"
+        }
+      ]
+    },
+    {
+      "id": "3470",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2168"
+        },
+        {
+          "collection": "abudawud",
+          "number": "4338"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4005"
+        },
+        {
+          "collection": "ahmad",
+          "number": "16"
+        }
+      ]
+    },
+    {
+      "id": "3475",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6474"
+        }
+      ]
+    },
+    {
+      "id": "3476",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "299"
+        },
+        {
+          "collection": "bukhari",
+          "number": "300"
+        },
+        {
+          "collection": "bukhari",
+          "number": "301"
+        },
+        {
+          "collection": "muslim",
+          "number": "319"
+        }
+      ]
+    },
+    {
+      "id": "3480",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "50"
+        }
+      ]
+    },
+    {
+      "id": "3481",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1854"
+        }
+      ]
+    },
+    {
+      "id": "3503",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "335"
+        },
+        {
+          "collection": "muslim",
+          "number": "521"
+        }
+      ]
+    },
+    {
+      "id": "3507",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2017"
+        }
+      ]
+    },
+    {
+      "id": "3512",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2157"
+        },
+        {
+          "collection": "muslim",
+          "number": "56"
+        }
+      ]
+    },
+    {
+      "id": "3518",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1522"
+        },
+        {
+          "collection": "nasai",
+          "number": "1303"
+        },
+        {
+          "collection": "ahmad",
+          "number": "22119"
+        }
+      ]
+    },
+    {
+      "id": "3520",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "616"
+        },
+        {
+          "collection": "ahmad",
+          "number": "22161"
+        }
+      ]
+    },
+    {
+      "id": "3529",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "223"
+        },
+        {
+          "collection": "muslim",
+          "number": "287"
+        }
+      ]
+    },
+    {
+      "id": "3534",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6954"
+        },
+        {
+          "collection": "muslim",
+          "number": "225"
+        }
+      ]
+    },
+    {
+      "id": "3546",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1904"
+        },
+        {
+          "collection": "muslim",
+          "number": "1151"
+        }
+      ]
+    },
+    {
+      "id": "3552",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5200"
+        }
+      ]
+    },
+    {
+      "id": "3553",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2996"
+        }
+      ]
+    },
+    {
+      "id": "3554",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1314"
+        }
+      ]
+    },
+    {
+      "id": "3557",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "140"
+        }
+      ]
+    },
+    {
+      "id": "3561",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "663"
+        }
+      ]
+    },
+    {
+      "id": "3566",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "486"
+        }
+      ]
+    },
+    {
+      "id": "3567",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3383"
+        }
+      ]
+    },
+    {
+      "id": "3571",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5050"
+        },
+        {
+          "collection": "muslim",
+          "number": "800"
+        }
+      ]
+    },
+    {
+      "id": "3573",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4918"
+        },
+        {
+          "collection": "muslim",
+          "number": "2853"
+        }
+      ]
+    },
+    {
+      "id": "3574",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "251"
+        }
+      ]
+    },
+    {
+      "id": "3575",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3377"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3790"
+        },
+        {
+          "collection": "ahmad",
+          "number": "21702"
+        }
+      ]
+    },
+    {
+      "id": "3578",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3282"
+        },
+        {
+          "collection": "muslim",
+          "number": "2610"
+        }
+      ]
+    },
+    {
+      "id": "3581",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6488"
+        }
+      ]
+    },
+    {
+      "id": "3584",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2956"
+        }
+      ]
+    },
+    {
+      "id": "3586",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3292"
+        },
+        {
+          "collection": "muslim",
+          "number": "2261"
+        }
+      ]
+    },
+    {
+      "id": "3587",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5195"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2689"
+        },
+        {
+          "collection": "ahmad",
+          "number": "19948"
+        }
+      ]
+    },
+    {
+      "id": "3588",
+      "refs": [
+        {
+          "collection": "nasai",
+          "number": "5"
+        },
+        {
+          "collection": "ahmad",
+          "number": "24203"
+        }
+      ]
+    },
+    {
+      "id": "3591",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "233"
+        }
+      ]
+    },
+    {
+      "id": "3596",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2721"
+        }
+      ]
+    },
+    {
+      "id": "3599",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1429"
+        },
+        {
+          "collection": "muslim",
+          "number": "1033"
+        }
+      ]
+    },
+    {
+      "id": "3602",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2406"
+        },
+        {
+          "collection": "ahmad",
+          "number": "17452"
+        }
+      ]
+    },
+    {
+      "id": "3636",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7405"
+        },
+        {
+          "collection": "muslim",
+          "number": "2675"
+        }
+      ]
+    },
+    {
+      "id": "3652",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "253"
+        }
+      ]
+    },
+    {
+      "id": "3686",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3461"
+        }
+      ]
+    },
+    {
+      "id": "3689",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1397"
+        },
+        {
+          "collection": "muslim",
+          "number": "14"
+        }
+      ]
+    },
+    {
+      "id": "3700",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "46"
+        },
+        {
+          "collection": "muslim",
+          "number": "11"
+        }
+      ]
+    },
+    {
+      "id": "3701",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5641"
+        },
+        {
+          "collection": "muslim",
+          "number": "2572"
+        }
+      ]
+    },
+    {
+      "id": "3702",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6487"
+        },
+        {
+          "collection": "muslim",
+          "number": "2822"
+        },
+        {
+          "collection": "abudawud",
+          "number": "4744"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2560"
+        },
+        {
+          "collection": "nasai",
+          "number": "3763"
+        }
+      ]
+    },
+    {
+      "id": "3703",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2750"
+        },
+        {
+          "collection": "muslim",
+          "number": "1035"
+        }
+      ]
+    },
+    {
+      "id": "3705",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4875"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2502"
+        },
+        {
+          "collection": "ahmad",
+          "number": "24964"
+        }
+      ]
+    },
+    {
+      "id": "3706",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1240"
+        },
+        {
+          "collection": "muslim",
+          "number": "2162"
+        }
+      ]
+    },
+    {
+      "id": "3711",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "854"
+        }
+      ]
+    },
+    {
+      "id": "3714",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3270"
+        },
+        {
+          "collection": "muslim",
+          "number": "774"
+        }
+      ]
+    },
+    {
+      "id": "3715",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2622"
+        }
+      ]
+    },
+    {
+      "id": "3716",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2076"
+        }
+      ]
+    },
+    {
+      "id": "3718",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2551"
+        }
+      ]
+    },
+    {
+      "id": "3719",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2676"
+        }
+      ]
+    },
+    {
+      "id": "3731",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1142"
+        },
+        {
+          "collection": "muslim",
+          "number": "776"
+        }
+      ]
+    },
+    {
+      "id": "3732",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "488"
+        }
+      ]
+    },
+    {
+      "id": "3738",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1896"
+        },
+        {
+          "collection": "muslim",
+          "number": "1152"
+        }
+      ]
+    },
+    {
+      "id": "3753",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3480"
+        },
+        {
+          "collection": "muslim",
+          "number": "1562"
+        }
+      ]
+    },
+    {
+      "id": "3755",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1175"
+        }
+      ]
+    },
+    {
+      "id": "3756",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6069"
+        },
+        {
+          "collection": "muslim",
+          "number": "2990"
+        }
+      ]
+    },
+    {
+      "id": "3762",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2698"
+        }
+      ]
+    },
+    {
+      "id": "3773",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6413"
+        },
+        {
+          "collection": "muslim",
+          "number": "1805"
+        }
+      ]
+    },
+    {
+      "id": "3777",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2590"
+        }
+      ]
+    },
+    {
+      "id": "3779",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2877"
+        }
+      ]
+    },
+    {
+      "id": "3785",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1471"
+        }
+      ]
+    },
+    {
+      "id": "3788",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2322"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4112"
+        }
+      ]
+    },
+    {
+      "id": "3791",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3462"
+        }
+      ]
+    },
+    {
+      "id": "3854",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5991"
+        }
+      ]
+    },
+    {
+      "id": "3863",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2558"
+        }
+      ]
+    },
+    {
+      "id": "3868",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "907"
+        }
+      ]
+    },
+    {
+      "id": "3910",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4855"
+        }
+      ]
+    },
+    {
+      "id": "4176",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1043"
+        }
+      ]
+    },
+    {
+      "id": "4177",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6407"
+        },
+        {
+          "collection": "muslim",
+          "number": "779"
+        }
+      ]
+    },
+    {
+      "id": "4180",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1465"
+        },
+        {
+          "collection": "muslim",
+          "number": "1052"
+        }
+      ]
+    },
+    {
+      "id": "4186",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "1306"
+        },
+        {
+          "collection": "ahmad",
+          "number": "8711"
+        }
+      ]
+    },
+    {
+      "id": "4193",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1884"
+        }
+      ]
+    },
+    {
+      "id": "4195",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1563"
+        }
+      ]
+    },
+    {
+      "id": "4196",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "38"
+        },
+        {
+          "collection": "muslim",
+          "number": "760"
+        }
+      ]
+    },
+    {
+      "id": "4198",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "574"
+        },
+        {
+          "collection": "muslim",
+          "number": "635"
+        }
+      ]
+    },
+    {
+      "id": "4201",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3464"
+        }
+      ]
+    },
+    {
+      "id": "4202",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "35"
+        },
+        {
+          "collection": "muslim",
+          "number": "760"
+        }
+      ]
+    },
+    {
+      "id": "4204",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5645"
+        }
+      ]
+    },
+    {
+      "id": "4206",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4699"
+        },
+        {
+          "collection": "muslim",
+          "number": "2871"
+        }
+      ]
+    },
+    {
+      "id": "4211",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "25"
+        },
+        {
+          "collection": "muslim",
+          "number": "22"
+        }
+      ]
+    },
+    {
+      "id": "4212",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3764"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3286"
+        },
+        {
+          "collection": "ahmad",
+          "number": "16078"
+        }
+      ]
+    },
+    {
+      "id": "4216",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "2045"
+        }
+      ]
+    },
+    {
+      "id": "4220",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6561"
+        },
+        {
+          "collection": "muslim",
+          "number": "213"
+        }
+      ]
+    },
+    {
+      "id": "4233",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "79"
+        },
+        {
+          "collection": "muslim",
+          "number": "2282"
+        }
+      ]
+    },
+    {
+      "id": "4236",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2443"
+        }
+      ]
+    },
+    {
+      "id": "4242",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4685"
+        },
+        {
+          "collection": "muslim",
+          "number": "2768"
+        }
+      ]
+    },
+    {
+      "id": "4243",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6232"
+        },
+        {
+          "collection": "muslim",
+          "number": "2160"
+        }
+      ]
+    },
+    {
+      "id": "4244",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2977"
+        }
+      ]
+    },
+    {
+      "id": "4251",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "14915"
+        }
+      ]
+    },
+    {
+      "id": "4289",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2863"
+        }
+      ]
+    },
+    {
+      "id": "4292",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4057"
+        },
+        {
+          "collection": "nasai",
+          "number": "5144"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3595"
+        }
+      ]
+    },
+    {
+      "id": "4295",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7288"
+        },
+        {
+          "collection": "muslim",
+          "number": "1337"
+        }
+      ]
+    },
+    {
+      "id": "4302",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "1987"
+        }
+      ]
+    },
+    {
+      "id": "4303",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2616"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3973"
+        },
+        {
+          "collection": "ahmad",
+          "number": "22016"
+        }
+      ]
+    },
+    {
+      "id": "4304",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "31"
+        },
+        {
+          "collection": "muslim",
+          "number": "2888"
+        }
+      ]
+    },
+    {
+      "id": "4307",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "4102"
+        }
+      ]
+    },
+    {
+      "id": "4308",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2553"
+        }
+      ]
+    },
+    {
+      "id": "4309",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "55"
+        }
+      ]
+    },
+    {
+      "id": "4311",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2646"
+        },
+        {
+          "collection": "muslim",
+          "number": "1444"
+        }
+      ]
+    },
+    {
+      "id": "4314",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "52"
+        },
+        {
+          "collection": "muslim",
+          "number": "1599"
+        }
+      ]
+    },
+    {
+      "id": "4316",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1015"
+        }
+      ]
+    },
+    {
+      "id": "4318",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2759"
+        }
+      ]
+    },
+    {
+      "id": "4319",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1955"
+        }
+      ]
+    },
+    {
+      "id": "4322",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6491"
+        },
+        {
+          "collection": "muslim",
+          "number": "131"
+        }
+      ]
+    },
+    {
+      "id": "4436",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2840"
+        },
+        {
+          "collection": "muslim",
+          "number": "1153"
+        }
+      ]
+    },
+    {
+      "id": "4438",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1957"
+        },
+        {
+          "collection": "muslim",
+          "number": "1098"
+        }
+      ]
+    },
+    {
+      "id": "4454",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1508"
+        },
+        {
+          "collection": "muslim",
+          "number": "985"
+        }
+      ]
+    },
+    {
+      "id": "4457",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1921"
+        },
+        {
+          "collection": "muslim",
+          "number": "1097"
+        }
+      ]
+    },
+    {
+      "id": "4495",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2026"
+        },
+        {
+          "collection": "muslim",
+          "number": "1172"
+        }
+      ]
+    },
+    {
+      "id": "4498",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1923"
+        },
+        {
+          "collection": "muslim",
+          "number": "1095"
+        }
+      ]
+    },
+    {
+      "id": "4503",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1946"
+        },
+        {
+          "collection": "muslim",
+          "number": "1115"
+        }
+      ]
+    },
+    {
+      "id": "4508",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1914"
+        },
+        {
+          "collection": "muslim",
+          "number": "1082"
+        }
+      ]
+    },
+    {
+      "id": "4520",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1503"
+        },
+        {
+          "collection": "muslim",
+          "number": "986"
+        }
+      ]
+    },
+    {
+      "id": "4521",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1088"
+        },
+        {
+          "collection": "muslim",
+          "number": "1339"
+        }
+      ]
+    },
+    {
+      "id": "4525",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1933"
+        },
+        {
+          "collection": "muslim",
+          "number": "1155"
+        }
+      ]
+    },
+    {
+      "id": "4527",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1990"
+        },
+        {
+          "collection": "muslim",
+          "number": "1137"
+        }
+      ]
+    },
+    {
+      "id": "4535",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1549"
+        },
+        {
+          "collection": "muslim",
+          "number": "1184"
+        }
+      ]
+    },
+    {
+      "id": "4538",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1981"
+        },
+        {
+          "collection": "muslim",
+          "number": "721"
+        }
+      ]
+    },
+    {
+      "id": "4540",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2017"
+        },
+        {
+          "collection": "muslim",
+          "number": "1169"
+        }
+      ]
+    },
+    {
+      "id": "4545",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2015"
+        },
+        {
+          "collection": "muslim",
+          "number": "1165"
+        }
+      ]
+    },
+    {
+      "id": "4549",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1900"
+        },
+        {
+          "collection": "muslim",
+          "number": "1080"
+        }
+      ]
+    },
+    {
+      "id": "4555",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2564"
+        }
+      ]
+    },
+    {
+      "id": "4556",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2236"
+        },
+        {
+          "collection": "muslim",
+          "number": "1581"
+        }
+      ]
+    },
+    {
+      "id": "4558",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1006"
+        }
+      ]
+    },
+    {
+      "id": "4559",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6120"
+        }
+      ]
+    },
+    {
+      "id": "4560",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1"
+        },
+        {
+          "collection": "muslim",
+          "number": "1907"
+        }
+      ]
+    },
+    {
+      "id": "4563",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "8"
+        }
+      ]
+    },
+    {
+      "id": "4564",
+      "refs": [
+        {
+          "collection": "nasai",
+          "number": "5711"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2518"
+        },
+        {
+          "collection": "ahmad",
+          "number": "1723"
+        }
+      ]
+    },
+    {
+      "id": "4565",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3535"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "478"
+        },
+        {
+          "collection": "ahmad",
+          "number": "18095"
+        }
+      ]
+    },
+    {
+      "id": "4566",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "477"
+        },
+        {
+          "collection": "muslim",
+          "number": "649"
+        }
+      ]
+    },
+    {
+      "id": "4568",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2989"
+        },
+        {
+          "collection": "muslim",
+          "number": "720"
+        }
+      ]
+    },
+    {
+      "id": "4704",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6416"
+        }
+      ]
+    },
+    {
+      "id": "4706",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2564"
+        }
+      ]
+    },
+    {
+      "id": "4709",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6116"
+        }
+      ]
+    },
+    {
+      "id": "4714",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6878"
+        },
+        {
+          "collection": "muslim",
+          "number": "1676"
+        }
+      ]
+    },
+    {
+      "id": "4716",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3375"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3793"
+        },
+        {
+          "collection": "ahmad",
+          "number": "17680"
+        }
+      ]
+    },
+    {
+      "id": "4717",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "13"
+        },
+        {
+          "collection": "muslim",
+          "number": "45"
+        }
+      ]
+    },
+    {
+      "id": "4721",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2344"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4164"
+        },
+        {
+          "collection": "ahmad",
+          "number": "205"
+        }
+      ]
+    },
+    {
+      "id": "4723",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2380"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3349"
+        },
+        {
+          "collection": "ahmad",
+          "number": "17186"
+        }
+      ]
+    },
+    {
+      "id": "4792",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2697"
+        },
+        {
+          "collection": "muslim",
+          "number": "1718"
+        }
+      ]
+    },
+    {
+      "id": "4801",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2699"
+        }
+      ]
+    },
+    {
+      "id": "4809",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2702"
+        }
+      ]
+    },
+    {
+      "id": "4810",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2577"
+        }
+      ]
+    },
+    {
+      "id": "4811",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2516"
+        }
+      ]
+    },
+    {
+      "id": "4814",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4621"
+        },
+        {
+          "collection": "muslim",
+          "number": "2359"
+        }
+      ]
+    },
+    {
+      "id": "4815",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4019"
+        },
+        {
+          "collection": "muslim",
+          "number": "95"
+        }
+      ]
+    },
+    {
+      "id": "4817",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7507"
+        },
+        {
+          "collection": "muslim",
+          "number": "2758"
+        }
+      ]
+    },
+    {
+      "id": "4849",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1296"
+        },
+        {
+          "collection": "muslim",
+          "number": "104"
+        }
+      ]
+    },
+    {
+      "id": "4850",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "855"
+        },
+        {
+          "collection": "muslim",
+          "number": "564"
+        }
+      ]
+    },
+    {
+      "id": "4933",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "671"
+        }
+      ]
+    },
+    {
+      "id": "4935",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1827"
+        }
+      ]
+    },
+    {
+      "id": "4936",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3455"
+        },
+        {
+          "collection": "muslim",
+          "number": "1842"
+        }
+      ]
+    },
+    {
+      "id": "4939",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2592"
+        }
+      ]
+    },
+    {
+      "id": "4944",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2024"
+        },
+        {
+          "collection": "muslim",
+          "number": "1174"
+        }
+      ]
+    },
+    {
+      "id": "4947",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7280"
+        }
+      ]
+    },
+    {
+      "id": "4950",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2417"
+        }
+      ]
+    },
+    {
+      "id": "4958",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2405"
+        }
+      ]
+    },
+    {
+      "id": "4963",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6439"
+        },
+        {
+          "collection": "muslim",
+          "number": "1048"
+        }
+      ]
+    },
+    {
+      "id": "4964",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4093"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3573"
+        },
+        {
+          "collection": "ahmad",
+          "number": "11010"
+        }
+      ]
+    },
+    {
+      "id": "4965",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6015"
+        },
+        {
+          "collection": "muslim",
+          "number": "2625"
+        }
+      ]
+    },
+    {
+      "id": "4968",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "528"
+        },
+        {
+          "collection": "muslim",
+          "number": "667"
+        }
+      ]
+    },
+    {
+      "id": "4969",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6011"
+        },
+        {
+          "collection": "muslim",
+          "number": "2586"
+        }
+      ]
+    },
+    {
+      "id": "5020",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2948"
+        }
+      ]
+    },
+    {
+      "id": "5037",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1846"
+        }
+      ]
+    },
+    {
+      "id": "5100",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "11133"
+        }
+      ]
+    },
+    {
+      "id": "5141",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6346"
+        },
+        {
+          "collection": "muslim",
+          "number": "2730"
+        }
+      ]
+    },
+    {
+      "id": "5212",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "484"
+        }
+      ]
+    },
+    {
+      "id": "5273",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3883"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3530"
+        },
+        {
+          "collection": "ahmad",
+          "number": "3615"
+        }
+      ]
+    },
+    {
+      "id": "5280",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2995"
+        }
+      ]
+    },
+    {
+      "id": "5326",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2589"
+        }
+      ]
+    },
+    {
+      "id": "5329",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3591"
+        }
+      ]
+    },
+    {
+      "id": "5330",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1828"
+        }
+      ]
+    },
+    {
+      "id": "5331",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3118"
+        }
+      ]
+    },
+    {
+      "id": "5332",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6064"
+        },
+        {
+          "collection": "muslim",
+          "number": "2563"
+        }
+      ]
+    },
+    {
+      "id": "5333",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "48"
+        },
+        {
+          "collection": "muslim",
+          "number": "64"
+        }
+      ]
+    },
+    {
+      "id": "5335",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7150"
+        },
+        {
+          "collection": "muslim",
+          "number": "142"
+        }
+      ]
+    },
+    {
+      "id": "5336",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2625"
+        }
+      ]
+    },
+    {
+      "id": "5341",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6490"
+        },
+        {
+          "collection": "muslim",
+          "number": "2963"
+        }
+      ]
+    },
+    {
+      "id": "5343",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2162"
+        }
+      ]
+    },
+    {
+      "id": "5346",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6021"
+        },
+        {
+          "collection": "muslim",
+          "number": "1005"
+        }
+      ]
+    },
+    {
+      "id": "5347",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2167"
+        }
+      ]
+    },
+    {
+      "id": "5348",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2626"
+        }
+      ]
+    },
+    {
+      "id": "5351",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6114"
+        },
+        {
+          "collection": "muslim",
+          "number": "2609"
+        }
+      ]
+    },
+    {
+      "id": "5353",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4031"
+        },
+        {
+          "collection": "ahmad",
+          "number": "5115"
+        }
+      ]
+    },
+    {
+      "id": "5354",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1893"
+        }
+      ]
+    },
+    {
+      "id": "5359",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4477"
+        },
+        {
+          "collection": "muslim",
+          "number": "86"
+        }
+      ]
+    },
+    {
+      "id": "5364",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1393"
+        }
+      ]
+    },
+    {
+      "id": "5365",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6077"
+        },
+        {
+          "collection": "muslim",
+          "number": "2560"
+        }
+      ]
+    },
+    {
+      "id": "5367",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2556"
+        },
+        {
+          "collection": "bukhari",
+          "number": "5984"
+        }
+      ]
+    },
+    {
+      "id": "5368",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6056"
+        },
+        {
+          "collection": "muslim",
+          "number": "105"
+        }
+      ]
+    },
+    {
+      "id": "5370",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5783"
+        },
+        {
+          "collection": "muslim",
+          "number": "2085"
+        }
+      ]
+    },
+    {
+      "id": "5371",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4799"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2002"
+        }
+      ]
+    },
+    {
+      "id": "5372",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5986"
+        },
+        {
+          "collection": "muslim",
+          "number": "2557"
+        }
+      ]
+    },
+    {
+      "id": "5375",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3635"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1940"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "2342"
+        },
+        {
+          "collection": "ahmad",
+          "number": "15755"
+        }
+      ]
+    },
+    {
+      "id": "5377",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6357"
+        },
+        {
+          "collection": "muslim",
+          "number": "406"
+        }
+      ]
+    },
+    {
+      "id": "5378",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "756"
+        },
+        {
+          "collection": "muslim",
+          "number": "394"
+        }
+      ]
+    },
+    {
+      "id": "5379",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1390"
+        },
+        {
+          "collection": "muslim",
+          "number": "529"
+        }
+      ]
+    },
+    {
+      "id": "5380",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1294"
+        },
+        {
+          "collection": "muslim",
+          "number": "103"
+        }
+      ]
+    },
+    {
+      "id": "5382",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "482"
+        }
+      ]
+    },
+    {
+      "id": "5393",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "881"
+        },
+        {
+          "collection": "muslim",
+          "number": "850"
+        }
+      ]
+    },
+    {
+      "id": "5394",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1294"
+        },
+        {
+          "collection": "muslim",
+          "number": "103"
+        }
+      ]
+    },
+    {
+      "id": "5403",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3546"
+        },
+        {
+          "collection": "ahmad",
+          "number": "1736"
+        }
+      ]
+    },
+    {
+      "id": "5430",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "137"
+        }
+      ]
+    },
+    {
+      "id": "5431",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3458"
+        },
+        {
+          "collection": "abudawud",
+          "number": "4023"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3285"
+        },
+        {
+          "collection": "ahmad",
+          "number": "15632"
+        }
+      ]
+    },
+    {
+      "id": "5433",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "857"
+        }
+      ]
+    },
+    {
+      "id": "5435",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "657"
+        }
+      ]
+    },
+    {
+      "id": "5436",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "662"
+        },
+        {
+          "collection": "muslim",
+          "number": "669"
+        }
+      ]
+    },
+    {
+      "id": "5437",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6018"
+        },
+        {
+          "collection": "muslim",
+          "number": "47"
+        }
+      ]
+    },
+    {
+      "id": "5438",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2449"
+        }
+      ]
+    },
+    {
+      "id": "5439",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6013"
+        },
+        {
+          "collection": "muslim",
+          "number": "2319"
+        }
+      ]
+    },
+    {
+      "id": "5449",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6412"
+        }
+      ]
+    },
+    {
+      "id": "5456",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3540"
+        }
+      ]
+    },
+    {
+      "id": "5460",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6527"
+        },
+        {
+          "collection": "muslim",
+          "number": "2859"
+        }
+      ]
+    },
+    {
+      "id": "5470",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "483"
+        }
+      ]
+    },
+    {
+      "id": "5474",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2457"
+        },
+        {
+          "collection": "muslim",
+          "number": "2668"
+        }
+      ]
+    },
+    {
+      "id": "5475",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2695"
+        }
+      ]
+    },
+    {
+      "id": "5476",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2004"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4246"
+        },
+        {
+          "collection": "ahmad",
+          "number": "7907"
+        }
+      ]
+    },
+    {
+      "id": "5478",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "24"
+        },
+        {
+          "collection": "muslim",
+          "number": "36"
+        }
+      ]
+    },
+    {
+      "id": "5479",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "212"
+        },
+        {
+          "collection": "abudawud",
+          "number": "521"
+        }
+      ]
+    },
+    {
+      "id": "5482",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2720"
+        }
+      ]
+    },
+    {
+      "id": "5483",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6398"
+        },
+        {
+          "collection": "muslim",
+          "number": "2719"
+        }
+      ]
+    },
+    {
+      "id": "5485",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5074"
+        },
+        {
+          "collection": "nasai",
+          "number": "5529"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3871"
+        },
+        {
+          "collection": "ahmad",
+          "number": "4785"
+        }
+      ]
+    },
+    {
+      "id": "5487",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "3846"
+        },
+        {
+          "collection": "ahmad",
+          "number": "25019"
+        }
+      ]
+    },
+    {
+      "id": "5488",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2739"
+        }
+      ]
+    },
+    {
+      "id": "5489",
+      "refs": [
+        {
+          "collection": "nasai",
+          "number": "5475"
+        },
+        {
+          "collection": "ahmad",
+          "number": "6618"
+        }
+      ]
+    },
+    {
+      "id": "5490",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5068"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "3391"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3868"
+        },
+        {
+          "collection": "ahmad",
+          "number": "8649"
+        }
+      ]
+    },
+    {
+      "id": "5493",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2664"
+        }
+      ]
+    },
+    {
+      "id": "5495",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2598"
+        }
+      ]
+    },
+    {
+      "id": "5496",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1479"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "3247"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3828"
+        },
+        {
+          "collection": "ahmad",
+          "number": "18352"
+        }
+      ]
+    },
+    {
+      "id": "5497",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2865"
+        }
+      ]
+    },
+    {
+      "id": "5499",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1488"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "3556"
+        }
+      ]
+    },
+    {
+      "id": "5502",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6389"
+        },
+        {
+          "collection": "muslim",
+          "number": "2690"
+        }
+      ]
+    },
+    {
+      "id": "5503",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6306"
+        }
+      ]
+    },
+    {
+      "id": "5504",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6094"
+        },
+        {
+          "collection": "muslim",
+          "number": "2607"
+        }
+      ]
+    },
+    {
+      "id": "5507",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6406"
+        },
+        {
+          "collection": "muslim",
+          "number": "2694"
+        }
+      ]
+    },
+    {
+      "id": "5508",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2726"
+        }
+      ]
+    },
+    {
+      "id": "5509",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3370"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3829"
+        },
+        {
+          "collection": "ahmad",
+          "number": "8748"
+        }
+      ]
+    },
+    {
+      "id": "5511",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4855"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "3380"
+        }
+      ]
+    },
+    {
+      "id": "5512",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2588"
+        }
+      ]
+    },
+    {
+      "id": "5514",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "1931"
+        },
+        {
+          "collection": "ahmad",
+          "number": "27543"
+        }
+      ]
+    },
+    {
+      "id": "5516",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6405"
+        },
+        {
+          "collection": "muslim",
+          "number": "2691"
+        }
+      ]
+    },
+    {
+      "id": "5517",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6404"
+        },
+        {
+          "collection": "muslim",
+          "number": "2693"
+        }
+      ]
+    },
+    {
+      "id": "5518",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "71"
+        },
+        {
+          "collection": "muslim",
+          "number": "1037"
+        }
+      ]
+    },
+    {
+      "id": "5520",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "3251"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2485"
+        },
+        {
+          "collection": "ahmad",
+          "number": "23784"
+        }
+      ]
+    },
+    {
+      "id": "5542",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5750"
+        },
+        {
+          "collection": "muslim",
+          "number": "2191"
+        }
+      ]
+    },
+    {
+      "id": "5545",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2965"
+        }
+      ]
+    },
+    {
+      "id": "5650",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2186"
+        }
+      ]
+    },
+    {
+      "id": "5657",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4851"
+        },
+        {
+          "collection": "muslim",
+          "number": "633"
+        }
+      ]
+    },
+    {
+      "id": "5658",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5031"
+        },
+        {
+          "collection": "muslim",
+          "number": "789"
+        }
+      ]
+    },
+    {
+      "id": "5733",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2582"
+        }
+      ]
+    },
+    {
+      "id": "5775",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "806"
+        }
+      ]
+    },
+    {
+      "id": "5787",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2578"
+        }
+      ]
+    },
+    {
+      "id": "5791",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6979"
+        },
+        {
+          "collection": "muslim",
+          "number": "1832"
+        }
+      ]
+    },
+    {
+      "id": "5792",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4682"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1162"
+        },
+        {
+          "collection": "ahmad",
+          "number": "7402"
+        }
+      ]
+    },
+    {
+      "id": "5794",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1467"
+        }
+      ]
+    },
+    {
+      "id": "5795",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "39"
+        }
+      ]
+    },
+    {
+      "id": "5796",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2594"
+        }
+      ]
+    },
+    {
+      "id": "5797",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2593"
+        }
+      ]
+    },
+    {
+      "id": "5798",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2734"
+        }
+      ]
+    },
+    {
+      "id": "5799",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4798"
+        },
+        {
+          "collection": "ahmad",
+          "number": "24355"
+        }
+      ]
+    },
+    {
+      "id": "5800",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "17"
+        }
+      ]
+    },
+    {
+      "id": "5802",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2018"
+        }
+      ]
+    },
+    {
+      "id": "5803",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3559"
+        },
+        {
+          "collection": "muslim",
+          "number": "2321"
+        }
+      ]
+    },
+    {
+      "id": "5805",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5352"
+        },
+        {
+          "collection": "muslim",
+          "number": "993"
+        }
+      ]
+    },
+    {
+      "id": "5808",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "12"
+        },
+        {
+          "collection": "muslim",
+          "number": "39"
+        }
+      ]
+    },
+    {
+      "id": "5811",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4686"
+        },
+        {
+          "collection": "muslim",
+          "number": "2583"
+        }
+      ]
+    },
+    {
+      "id": "5813",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "995"
+        }
+      ]
+    },
+    {
+      "id": "5814",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1054"
+        }
+      ]
+    },
+    {
+      "id": "5819",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2554"
+        },
+        {
+          "collection": "muslim",
+          "number": "1829"
+        }
+      ]
+    },
+    {
+      "id": "5821",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2146"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1985"
+        }
+      ]
+    },
+    {
+      "id": "5830",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5096"
+        },
+        {
+          "collection": "muslim",
+          "number": "2740"
+        }
+      ]
+    },
+    {
+      "id": "5831",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2738"
+        },
+        {
+          "collection": "muslim",
+          "number": "1627"
+        }
+      ]
+    },
+    {
+      "id": "5840",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2346"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4141"
+        }
+      ]
+    },
+    {
+      "id": "5863",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1905"
+        },
+        {
+          "collection": "muslim",
+          "number": "1400"
+        }
+      ]
+    },
+    {
+      "id": "5866",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "69"
+        },
+        {
+          "collection": "muslim",
+          "number": "1732"
+        }
+      ]
+    },
+    {
+      "id": "5878",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2722"
+        }
+      ]
+    },
+    {
+      "id": "5884",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3563"
+        }
+      ]
+    },
+    {
+      "id": "5886",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1482"
+        },
+        {
+          "collection": "ahmad",
+          "number": "25151"
+        }
+      ]
+    },
+    {
+      "id": "5887",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6737"
+        },
+        {
+          "collection": "muslim",
+          "number": "1615"
+        }
+      ]
+    },
+    {
+      "id": "5888",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5232"
+        },
+        {
+          "collection": "muslim",
+          "number": "2172"
+        }
+      ]
+    },
+    {
+      "id": "5889",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2134"
+        },
+        {
+          "collection": "muslim",
+          "number": "1586"
+        }
+      ]
+    },
+    {
+      "id": "5907",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "791"
+        }
+      ]
+    },
+    {
+      "id": "5913",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5027"
+        }
+      ]
+    },
+    {
+      "id": "5915",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2725"
+        }
+      ]
+    },
+    {
+      "id": "5927",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2180"
+        },
+        {
+          "collection": "ahmad",
+          "number": "21897"
+        }
+      ]
+    },
+    {
+      "id": "5928",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "2117"
+        },
+        {
+          "collection": "ahmad",
+          "number": "3247"
+        }
+      ]
+    },
+    {
+      "id": "5931",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5954"
+        },
+        {
+          "collection": "muslim",
+          "number": "2107"
+        }
+      ]
+    },
+    {
+      "id": "5932",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2708"
+        }
+      ]
+    },
+    {
+      "id": "5934",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "969"
+        }
+      ]
+    },
+    {
+      "id": "5936",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2087"
+        },
+        {
+          "collection": "muslim",
+          "number": "1606"
+        }
+      ]
+    },
+    {
+      "id": "5953",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "15"
+        },
+        {
+          "collection": "muslim",
+          "number": "44"
+        }
+      ]
+    },
+    {
+      "id": "5976",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2252"
+        }
+      ]
+    },
+    {
+      "id": "5978",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7477"
+        },
+        {
+          "collection": "muslim",
+          "number": "2679"
+        }
+      ]
+    },
+    {
+      "id": "5986",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2230"
+        },
+        {
+          "collection": "ahmad",
+          "number": "16638"
+        }
+      ]
+    },
+    {
+      "id": "5989",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3905"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3726"
+        },
+        {
+          "collection": "ahmad",
+          "number": "2000"
+        }
+      ]
+    },
+    {
+      "id": "6014",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3545"
+        },
+        {
+          "collection": "ahmad",
+          "number": "7451"
+        }
+      ]
+    },
+    {
+      "id": "6017",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1979"
+        },
+        {
+          "collection": "muslim",
+          "number": "1159"
+        }
+      ]
+    },
+    {
+      "id": "6018",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2202"
+        }
+      ]
+    },
+    {
+      "id": "6021",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2721"
+        },
+        {
+          "collection": "muslim",
+          "number": "1418"
+        }
+      ]
+    },
+    {
+      "id": "6035",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2650"
+        },
+        {
+          "collection": "muslim",
+          "number": "1623"
+        }
+      ]
+    },
+    {
+      "id": "6076",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5361"
+        },
+        {
+          "collection": "muslim",
+          "number": "2727"
+        }
+      ]
+    },
+    {
+      "id": "6078",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5063"
+        },
+        {
+          "collection": "muslim",
+          "number": "1401"
+        }
+      ]
+    },
+    {
+      "id": "6082",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5082"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "3575"
+        },
+        {
+          "collection": "nasai",
+          "number": "5428"
+        }
+      ]
+    },
+    {
+      "id": "6086",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5342"
+        },
+        {
+          "collection": "bukhari",
+          "number": "5343"
+        },
+        {
+          "collection": "muslim",
+          "number": "938"
+        }
+      ]
+    },
+    {
+      "id": "6093",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5088"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "3388"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3869"
+        },
+        {
+          "collection": "ahmad",
+          "number": "446"
+        }
+      ]
+    },
+    {
+      "id": "6097",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "690"
+        },
+        {
+          "collection": "muslim",
+          "number": "474"
+        }
+      ]
+    },
+    {
+      "id": "6103",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5373"
+        }
+      ]
+    },
+    {
+      "id": "6106",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2685"
+        }
+      ]
+    },
+    {
+      "id": "6112",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2696"
+        }
+      ]
+    },
+    {
+      "id": "6167",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3398"
+        }
+      ]
+    },
+    {
+      "id": "6179",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6"
+        },
+        {
+          "collection": "muslim",
+          "number": "2308"
+        }
+      ]
+    },
+    {
+      "id": "6180",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6203"
+        },
+        {
+          "collection": "muslim",
+          "number": "2310"
+        }
+      ]
+    },
+    {
+      "id": "6203",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "594"
+        }
+      ]
+    },
+    {
+      "id": "6208",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "780"
+        }
+      ]
+    },
+    {
+      "id": "6211",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2695"
+        }
+      ]
+    },
+    {
+      "id": "6215",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "634"
+        }
+      ]
+    },
+    {
+      "id": "6220",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "676"
+        }
+      ]
+    },
+    {
+      "id": "6222",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2041"
+        },
+        {
+          "collection": "ahmad",
+          "number": "10815"
+        }
+      ]
+    },
+    {
+      "id": "6254",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "228"
+        }
+      ]
+    },
+    {
+      "id": "6255",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "969"
+        },
+        {
+          "collection": "abudawud",
+          "number": "2438"
+        }
+      ]
+    },
+    {
+      "id": "6257",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5212"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2727"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3703"
+        },
+        {
+          "collection": "ahmad",
+          "number": "18547"
+        }
+      ]
+    },
+    {
+      "id": "6258",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5427"
+        },
+        {
+          "collection": "muslim",
+          "number": "797"
+        }
+      ]
+    },
+    {
+      "id": "6259",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "596"
+        }
+      ]
+    },
+    {
+      "id": "6261",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "553"
+        },
+        {
+          "collection": "ahmad",
+          "number": "23045"
+        }
+      ]
+    },
+    {
+      "id": "6262",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3664"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "252"
+        },
+        {
+          "collection": "ahmad",
+          "number": "8457"
+        }
+      ]
+    },
+    {
+      "id": "6263",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "245"
+        }
+      ]
+    },
+    {
+      "id": "6265",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "809"
+        }
+      ]
+    },
+    {
+      "id": "6270",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3106"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2083"
+        },
+        {
+          "collection": "ahmad",
+          "number": "2137"
+        }
+      ]
+    },
+    {
+      "id": "6272",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "386"
+        }
+      ]
+    },
+    {
+      "id": "6274",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5008"
+        },
+        {
+          "collection": "bukhari",
+          "number": "5009"
+        },
+        {
+          "collection": "muslim",
+          "number": "807"
+        }
+      ]
+    },
+    {
+      "id": "6275",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2910"
+        }
+      ]
+    },
+    {
+      "id": "6327",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4974"
+        }
+      ]
+    },
+    {
+      "id": "6331",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2654"
+        }
+      ]
+    },
+    {
+      "id": "6337",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6502"
+        }
+      ]
+    },
+    {
+      "id": "6361",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "67"
+        }
+      ]
+    },
+    {
+      "id": "6379",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4860"
+        },
+        {
+          "collection": "muslim",
+          "number": "1647"
+        }
+      ]
+    },
+    {
+      "id": "6389",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3560"
+        },
+        {
+          "collection": "muslim",
+          "number": "2327"
+        }
+      ]
+    },
+    {
+      "id": "6454",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2581"
+        }
+      ]
+    },
+    {
+      "id": "6458",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3209"
+        },
+        {
+          "collection": "muslim",
+          "number": "2637"
+        }
+      ]
+    },
+    {
+      "id": "6460",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "55"
+        },
+        {
+          "collection": "muslim",
+          "number": "1002"
+        }
+      ]
+    },
+    {
+      "id": "6468",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "9"
+        },
+        {
+          "collection": "muslim",
+          "number": "35"
+        }
+      ]
+    },
+    {
+      "id": "6469",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "652"
+        },
+        {
+          "collection": "muslim",
+          "number": "1914"
+        }
+      ]
+    },
+    {
+      "id": "6611",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4962"
+        },
+        {
+          "collection": "muslim",
+          "number": "987"
+        }
+      ]
+    },
+    {
+      "id": "6614",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2328"
+        },
+        {
+          "collection": "ahmad",
+          "number": "3579"
+        }
+      ]
+    },
+    {
+      "id": "6615",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7512"
+        },
+        {
+          "collection": "muslim",
+          "number": "1016"
+        }
+      ]
+    },
+    {
+      "id": "6761",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3005"
+        },
+        {
+          "collection": "muslim",
+          "number": "2115"
+        }
+      ]
+    },
+    {
+      "id": "6762",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "17422"
+        }
+      ]
+    },
+    {
+      "id": "6765",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "23"
+        }
+      ]
+    },
+    {
+      "id": "6820",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2657"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "232"
+        },
+        {
+          "collection": "ahmad",
+          "number": "4157"
+        }
+      ]
+    },
+    {
+      "id": "7191",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "510"
+        },
+        {
+          "collection": "muslim",
+          "number": "507"
+        }
+      ]
+    },
+    {
+      "id": "8265",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "746"
+        }
+      ]
+    },
+    {
+      "id": "8289",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4941"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1924"
+        },
+        {
+          "collection": "ahmad",
+          "number": "6494"
+        }
+      ]
+    },
+    {
+      "id": "8294",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "466"
+        }
+      ]
+    },
+    {
+      "id": "8307",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4351"
+        },
+        {
+          "collection": "muslim",
+          "number": "1064"
+        }
+      ]
+    },
+    {
+      "id": "8315",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6557"
+        },
+        {
+          "collection": "muslim",
+          "number": "2805"
+        }
+      ]
+    },
+    {
+      "id": "8341",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2837"
+        }
+      ]
+    },
+    {
+      "id": "8342",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "182"
+        }
+      ]
+    },
+    {
+      "id": "8343",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6549"
+        },
+        {
+          "collection": "muslim",
+          "number": "2829"
+        }
+      ]
+    },
+    {
+      "id": "8344",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "181"
+        }
+      ]
+    },
+    {
+      "id": "8345",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4712"
+        },
+        {
+          "collection": "muslim",
+          "number": "194"
+        }
+      ]
+    },
+    {
+      "id": "8350",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6553"
+        },
+        {
+          "collection": "muslim",
+          "number": "2828"
+        }
+      ]
+    },
+    {
+      "id": "8353",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2833"
+        }
+      ]
+    },
+    {
+      "id": "8355",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "83"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "69"
+        },
+        {
+          "collection": "nasai",
+          "number": "59"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "386"
+        },
+        {
+          "collection": "ahmad",
+          "number": "7233"
+        }
+      ]
+    },
+    {
+      "id": "8357",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "63"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "67"
+        },
+        {
+          "collection": "nasai",
+          "number": "52"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "517"
+        },
+        {
+          "collection": "ahmad",
+          "number": "4605"
+        }
+      ]
+    },
+    {
+      "id": "8377",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3295"
+        },
+        {
+          "collection": "muslim",
+          "number": "238"
+        }
+      ]
+    },
+    {
+      "id": "8378",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "142"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "788"
+        },
+        {
+          "collection": "nasai",
+          "number": "87"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "407"
+        }
+      ]
+    },
+    {
+      "id": "8386",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "243"
+        }
+      ]
+    },
+    {
+      "id": "8387",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "201"
+        },
+        {
+          "collection": "muslim",
+          "number": "325"
+        }
+      ]
+    },
+    {
+      "id": "8388",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "234"
+        }
+      ]
+    },
+    {
+      "id": "8402",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "373"
+        }
+      ]
+    },
+    {
+      "id": "8883",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6045"
+        },
+        {
+          "collection": "muslim",
+          "number": "61"
+        }
+      ]
+    },
+    {
+      "id": "8886",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2812"
+        }
+      ]
+    },
+    {
+      "id": "8888",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2613"
+        }
+      ]
+    },
+    {
+      "id": "8892",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2675"
+        }
+      ]
+    },
+    {
+      "id": "8902",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2159"
+        }
+      ]
+    },
+    {
+      "id": "8903",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2128"
+        }
+      ]
+    },
+    {
+      "id": "8904",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "338"
+        }
+      ]
+    },
+    {
+      "id": "8905",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4098"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1903"
+        },
+        {
+          "collection": "ahmad",
+          "number": "8309"
+        }
+      ]
+    },
+    {
+      "id": "8914",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5921"
+        },
+        {
+          "collection": "muslim",
+          "number": "2120"
+        }
+      ]
+    },
+    {
+      "id": "8918",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6213"
+        },
+        {
+          "collection": "muslim",
+          "number": "2228"
+        }
+      ]
+    },
+    {
+      "id": "8945",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7293"
+        }
+      ]
+    },
+    {
+      "id": "8948",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "221"
+        },
+        {
+          "collection": "muslim",
+          "number": "285"
+        }
+      ]
+    },
+    {
+      "id": "8950",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3322"
+        },
+        {
+          "collection": "muslim",
+          "number": "2104"
+        }
+      ]
+    },
+    {
+      "id": "8951",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2113"
+        }
+      ]
+    },
+    {
+      "id": "8954",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1977"
+        }
+      ]
+    },
+    {
+      "id": "8964",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3253"
+        },
+        {
+          "collection": "ahmad",
+          "number": "22980"
+        }
+      ]
+    },
+    {
+      "id": "10011",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "304"
+        },
+        {
+          "collection": "muslim",
+          "number": "889"
+        }
+      ]
+    },
+    {
+      "id": "10014",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "326"
+        },
+        {
+          "collection": "abudawud",
+          "number": "307"
+        }
+      ]
+    },
+    {
+      "id": "10015",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "334"
+        }
+      ]
+    },
+    {
+      "id": "10036",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "880"
+        },
+        {
+          "collection": "muslim",
+          "number": "846"
+        }
+      ]
+    },
+    {
+      "id": "10046",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "30"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "7"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "300"
+        },
+        {
+          "collection": "ahmad",
+          "number": "25220"
+        }
+      ]
+    },
+    {
+      "id": "10048",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "262"
+        }
+      ]
+    },
+    {
+      "id": "10094",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "31"
+        }
+      ]
+    },
+    {
+      "id": "10095",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5999"
+        },
+        {
+          "collection": "muslim",
+          "number": "2754"
+        }
+      ]
+    },
+    {
+      "id": "10098",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "128"
+        },
+        {
+          "collection": "muslim",
+          "number": "32"
+        }
+      ]
+    },
+    {
+      "id": "10101",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "10"
+        },
+        {
+          "collection": "muslim",
+          "number": "40"
+        }
+      ]
+    },
+    {
+      "id": "10107",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1899"
+        },
+        {
+          "collection": "muslim",
+          "number": "1079"
+        }
+      ]
+    },
+    {
+      "id": "10113",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4937"
+        },
+        {
+          "collection": "muslim",
+          "number": "798"
+        }
+      ]
+    },
+    {
+      "id": "10115",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "387"
+        }
+      ]
+    },
+    {
+      "id": "10404",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4779"
+        },
+        {
+          "collection": "muslim",
+          "number": "2824"
+        }
+      ]
+    },
+    {
+      "id": "10411",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "43"
+        },
+        {
+          "collection": "muslim",
+          "number": "785"
+        }
+      ]
+    },
+    {
+      "id": "10412",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1145"
+        },
+        {
+          "collection": "muslim",
+          "number": "758"
+        }
+      ]
+    },
+    {
+      "id": "10603",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1995"
+        },
+        {
+          "collection": "muslim",
+          "number": "827"
+        }
+      ]
+    },
+    {
+      "id": "10604",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "831"
+        }
+      ]
+    },
+    {
+      "id": "10635",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "614"
+        }
+      ]
+    },
+    {
+      "id": "10639",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "359"
+        },
+        {
+          "collection": "muslim",
+          "number": "516"
+        }
+      ]
+    },
+    {
+      "id": "10647",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "972"
+        }
+      ]
+    },
+    {
+      "id": "10851",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "804"
+        }
+      ]
+    },
+    {
+      "id": "10883",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "750"
+        }
+      ]
+    },
+    {
+      "id": "10887",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "434"
+        },
+        {
+          "collection": "muslim",
+          "number": "528"
+        }
+      ]
+    },
+    {
+      "id": "10897",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "449"
+        },
+        {
+          "collection": "nasai",
+          "number": "689"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "739"
+        }
+      ]
+    },
+    {
+      "id": "10906",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "498"
+        }
+      ]
+    },
+    {
+      "id": "10925",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "812"
+        },
+        {
+          "collection": "muslim",
+          "number": "490"
+        }
+      ]
+    },
+    {
+      "id": "10927",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "494"
+        }
+      ]
+    },
+    {
+      "id": "10930",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "850"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "284"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "898"
+        },
+        {
+          "collection": "ahmad",
+          "number": "2895"
+        }
+      ]
+    },
+    {
+      "id": "10945",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "997"
+        }
+      ]
+    },
+    {
+      "id": "10947",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "591"
+        }
+      ]
+    },
+    {
+      "id": "10948",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "597"
+        }
+      ]
+    },
+    {
+      "id": "10951",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1117"
+        }
+      ]
+    },
+    {
+      "id": "10974",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2016"
+        },
+        {
+          "collection": "ahmad",
+          "number": "25417"
+        }
+      ]
+    },
+    {
+      "id": "11000",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3673"
+        },
+        {
+          "collection": "muslim",
+          "number": "2540"
+        }
+      ]
+    },
+    {
+      "id": "11148",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2495"
+        },
+        {
+          "collection": "ahmad",
+          "number": "15262"
+        }
+      ]
+    },
+    {
+      "id": "11161",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3664"
+        }
+      ]
+    },
+    {
+      "id": "11169",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3768"
+        },
+        {
+          "collection": "ahmad",
+          "number": "10999"
+        }
+      ]
+    },
+    {
+      "id": "11205",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2308"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4267"
+        }
+      ]
+    },
+    {
+      "id": "11210",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1379"
+        },
+        {
+          "collection": "muslim",
+          "number": "2866"
+        }
+      ]
+    },
+    {
+      "id": "11220",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "16957"
+        }
+      ]
+    },
+    {
+      "id": "11231",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "571"
+        }
+      ]
+    },
+    {
+      "id": "11249",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1182"
+        }
+      ]
+    },
+    {
+      "id": "11251",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1269"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "428"
+        },
+        {
+          "collection": "nasai",
+          "number": "1816"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1160"
+        },
+        {
+          "collection": "ahmad",
+          "number": "26772"
+        }
+      ]
+    },
+    {
+      "id": "11256",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "726"
+        }
+      ]
+    },
+    {
+      "id": "11259",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "472"
+        },
+        {
+          "collection": "muslim",
+          "number": "751"
+        }
+      ]
+    },
+    {
+      "id": "11286",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "648"
+        },
+        {
+          "collection": "muslim",
+          "number": "649"
+        }
+      ]
+    },
+    {
+      "id": "11287",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "653"
+        }
+      ]
+    },
+    {
+      "id": "11299",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "440"
+        }
+      ]
+    },
+    {
+      "id": "11303",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "682"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "230"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1004"
+        },
+        {
+          "collection": "ahmad",
+          "number": "18000"
+        }
+      ]
+    },
+    {
+      "id": "11306",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "554"
+        },
+        {
+          "collection": "nasai",
+          "number": "843"
+        },
+        {
+          "collection": "ahmad",
+          "number": "21265"
+        }
+      ]
+    },
+    {
+      "id": "58060",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2118"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1105"
+        },
+        {
+          "collection": "nasai",
+          "number": "1404"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1892"
+        },
+        {
+          "collection": "ahmad",
+          "number": "3720"
+        }
+      ]
+    },
+    {
+      "id": "58066",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2085"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1101"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1881"
+        },
+        {
+          "collection": "ahmad",
+          "number": "19518"
+        }
+      ]
+    },
+    {
+      "id": "58067",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2083"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1102"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1879"
+        },
+        {
+          "collection": "ahmad",
+          "number": "25326"
+        }
+      ]
+    },
+    {
+      "id": "58090",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2162"
+        },
+        {
+          "collection": "ahmad",
+          "number": "9733"
+        }
+      ]
+    },
+    {
+      "id": "58091",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "1165"
+        }
+      ]
+    },
+    {
+      "id": "58093",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2142"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1850"
+        },
+        {
+          "collection": "ahmad",
+          "number": "20011"
+        }
+      ]
+    },
+    {
+      "id": "58099",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5947"
+        },
+        {
+          "collection": "muslim",
+          "number": "2124"
+        }
+      ]
+    },
+    {
+      "id": "58120",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2092"
+        },
+        {
+          "collection": "muslim",
+          "number": "2022"
+        }
+      ]
+    },
+    {
+      "id": "58122",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2020"
+        }
+      ]
+    },
+    {
+      "id": "58125",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2133"
+        },
+        {
+          "collection": "nasai",
+          "number": "3942"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1141"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1969"
+        },
+        {
+          "collection": "ahmad",
+          "number": "7936"
+        }
+      ]
+    },
+    {
+      "id": "58144",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5269"
+        },
+        {
+          "collection": "muslim",
+          "number": "127"
+        }
+      ]
+    },
+    {
+      "id": "58148",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4403"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1423"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "2042"
+        },
+        {
+          "collection": "ahmad",
+          "number": "940"
+        }
+      ]
+    },
+    {
+      "id": "58188",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "5139"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1897"
+        },
+        {
+          "collection": "ahmad",
+          "number": "20028"
+        }
+      ]
+    },
+    {
+      "id": "58223",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1852"
+        }
+      ]
+    },
+    {
+      "id": "58227",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3017"
+        }
+      ]
+    },
+    {
+      "id": "58259",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5575"
+        },
+        {
+          "collection": "muslim",
+          "number": "2003"
+        }
+      ]
+    },
+    {
+      "id": "64597",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2504"
+        },
+        {
+          "collection": "nasai",
+          "number": "3096"
+        },
+        {
+          "collection": "ahmad",
+          "number": "12246"
+        },
+        {
+          "collection": "muslim",
+          "number": "2490"
+        }
+      ]
+    },
+    {
+      "id": "64632",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1576"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "623"
+        },
+        {
+          "collection": "nasai",
+          "number": "2450"
+        },
+        {
+          "collection": "nasai",
+          "number": "2451"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1803"
+        }
+      ]
+    },
+    {
+      "id": "64643",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1934"
+        }
+      ]
+    },
+    {
+      "id": "64675",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1645"
+        }
+      ]
+    },
+    {
+      "id": "64687",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4425"
+        }
+      ]
+    },
+    {
+      "id": "64689",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "1336"
+        },
+        {
+          "collection": "ahmad",
+          "number": "9023"
+        }
+      ]
+    },
+    {
+      "id": "65000",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "82"
+        },
+        {
+          "collection": "muslim",
+          "number": "82"
+        }
+      ]
+    },
+    {
+      "id": "65002",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6921"
+        },
+        {
+          "collection": "muslim",
+          "number": "120"
+        }
+      ]
+    },
+    {
+      "id": "65003",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "15"
+        }
+      ]
+    },
+    {
+      "id": "65004",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "223"
+        }
+      ]
+    },
+    {
+      "id": "65005",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "12"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "12"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "12"
+        }
+      ]
+    },
+    {
+      "id": "65007",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "30"
+        },
+        {
+          "collection": "muslim",
+          "number": "30"
+        }
+      ]
+    },
+    {
+      "id": "65008",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "93"
+        }
+      ]
+    },
+    {
+      "id": "65009",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "214"
+        },
+        {
+          "collection": "muslim",
+          "number": "214"
+        }
+      ]
+    },
+    {
+      "id": "65010",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "71"
+        },
+        {
+          "collection": "muslim",
+          "number": "71"
+        }
+      ]
+    },
+    {
+      "id": "65011",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "132"
+        }
+      ]
+    },
+    {
+      "id": "65012",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "132"
+        },
+        {
+          "collection": "abudawud",
+          "number": "132"
+        }
+      ]
+    },
+    {
+      "id": "65013",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "134"
+        },
+        {
+          "collection": "muslim",
+          "number": "134"
+        }
+      ]
+    },
+    {
+      "id": "65014",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "18900"
+        }
+      ]
+    },
+    {
+      "id": "65015",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2808"
+        }
+      ]
+    },
+    {
+      "id": "65016",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "123"
+        },
+        {
+          "collection": "muslim",
+          "number": "123"
+        }
+      ]
+    },
+    {
+      "id": "65018",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "15416"
+        },
+        {
+          "collection": "ahmad",
+          "number": "15416"
+        }
+      ]
+    },
+    {
+      "id": "65019",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2784"
+        },
+        {
+          "collection": "muslim",
+          "number": "2784"
+        }
+      ]
+    },
+    {
+      "id": "65021",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2671"
+        },
+        {
+          "collection": "muslim",
+          "number": "2671"
+        }
+      ]
+    },
+    {
+      "id": "65022",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "157"
+        },
+        {
+          "collection": "muslim",
+          "number": "157"
+        }
+      ]
+    },
+    {
+      "id": "65023",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2921"
+        },
+        {
+          "collection": "muslim",
+          "number": "2921"
+        }
+      ]
+    },
+    {
+      "id": "65025",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "155"
+        },
+        {
+          "collection": "muslim",
+          "number": "155"
+        }
+      ]
+    },
+    {
+      "id": "65026",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "157"
+        },
+        {
+          "collection": "muslim",
+          "number": "157"
+        }
+      ]
+    },
+    {
+      "id": "65027",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "10943"
+        },
+        {
+          "collection": "ahmad",
+          "number": "10943"
+        }
+      ]
+    },
+    {
+      "id": "65028",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2787"
+        },
+        {
+          "collection": "muslim",
+          "number": "2787"
+        }
+      ]
+    },
+    {
+      "id": "65030",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2292"
+        },
+        {
+          "collection": "muslim",
+          "number": "2292"
+        }
+      ]
+    },
+    {
+      "id": "65031",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2292"
+        },
+        {
+          "collection": "muslim",
+          "number": "2292"
+        }
+      ]
+    },
+    {
+      "id": "65032",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2300"
+        }
+      ]
+    },
+    {
+      "id": "65033",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "4300"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4300"
+        }
+      ]
+    },
+    {
+      "id": "65034",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3763"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "3763"
+        },
+        {
+          "collection": "nasai",
+          "number": "3763"
+        }
+      ]
+    },
+    {
+      "id": "65035",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2849"
+        },
+        {
+          "collection": "muslim",
+          "number": "2849"
+        }
+      ]
+    },
+    {
+      "id": "65036",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2843"
+        },
+        {
+          "collection": "muslim",
+          "number": "2843"
+        }
+      ]
+    },
+    {
+      "id": "65037",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2643"
+        },
+        {
+          "collection": "muslim",
+          "number": "2643"
+        }
+      ]
+    },
+    {
+      "id": "65038",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2653"
+        }
+      ]
+    },
+    {
+      "id": "65039",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2655"
+        },
+        {
+          "collection": "ahmad",
+          "number": "2655"
+        }
+      ]
+    },
+    {
+      "id": "65040",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2146"
+        }
+      ]
+    },
+    {
+      "id": "65043",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3"
+        },
+        {
+          "collection": "muslim",
+          "number": "3"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3"
+        }
+      ]
+    },
+    {
+      "id": "65044",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "12"
+        },
+        {
+          "collection": "muslim",
+          "number": "12"
+        }
+      ]
+    },
+    {
+      "id": "65045",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "23990"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "23990"
+        },
+        {
+          "collection": "ahmad",
+          "number": "23990"
+        }
+      ]
+    },
+    {
+      "id": "65046",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4485"
+        }
+      ]
+    },
+    {
+      "id": "65047",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "254"
+        }
+      ]
+    },
+    {
+      "id": "65049",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "17634"
+        },
+        {
+          "collection": "ahmad",
+          "number": "17634"
+        }
+      ]
+    },
+    {
+      "id": "65050",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2351"
+        },
+        {
+          "collection": "muslim",
+          "number": "2351"
+        }
+      ]
+    },
+    {
+      "id": "65051",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "788"
+        }
+      ]
+    },
+    {
+      "id": "65053",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "802"
+        }
+      ]
+    },
+    {
+      "id": "65054",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "8002"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "8002"
+        },
+        {
+          "collection": "ahmad",
+          "number": "8002"
+        }
+      ]
+    },
+    {
+      "id": "65055",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2561"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2561"
+        },
+        {
+          "collection": "nasai",
+          "number": "2561"
+        }
+      ]
+    },
+    {
+      "id": "65057",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "17142"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "17142"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "17142"
+        },
+        {
+          "collection": "ahmad",
+          "number": "17142"
+        }
+      ]
+    },
+    {
+      "id": "65058",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "23482"
+        }
+      ]
+    },
+    {
+      "id": "65059",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "810"
+        }
+      ]
+    },
+    {
+      "id": "65060",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5748"
+        },
+        {
+          "collection": "abudawud",
+          "number": "5748"
+        }
+      ]
+    },
+    {
+      "id": "65061",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2954"
+        }
+      ]
+    },
+    {
+      "id": "65062",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2665"
+        },
+        {
+          "collection": "muslim",
+          "number": "2665"
+        },
+        {
+          "collection": "abudawud",
+          "number": "2665"
+        }
+      ]
+    },
+    {
+      "id": "65063",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "2"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "2"
+        },
+        {
+          "collection": "ahmad",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "id": "65065",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3165"
+        }
+      ]
+    },
+    {
+      "id": "65068",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2806"
+        },
+        {
+          "collection": "muslim",
+          "number": "2806"
+        }
+      ]
+    },
+    {
+      "id": "65069",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "25"
+        }
+      ]
+    },
+    {
+      "id": "65071",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "122"
+        },
+        {
+          "collection": "muslim",
+          "number": "122"
+        }
+      ]
+    },
+    {
+      "id": "65073",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "119"
+        },
+        {
+          "collection": "muslim",
+          "number": "119"
+        }
+      ]
+    },
+    {
+      "id": "65074",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3828"
+        }
+      ]
+    },
+    {
+      "id": "65075",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "4158"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4158"
+        }
+      ]
+    },
+    {
+      "id": "65076",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "6"
+        }
+      ]
+    },
+    {
+      "id": "65077",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3646"
+        }
+      ]
+    },
+    {
+      "id": "65080",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "214"
+        }
+      ]
+    },
+    {
+      "id": "65081",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "157"
+        }
+      ]
+    },
+    {
+      "id": "65082",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "158"
+        }
+      ]
+    },
+    {
+      "id": "65083",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "362"
+        }
+      ]
+    },
+    {
+      "id": "65084",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "849"
+        },
+        {
+          "collection": "muslim",
+          "number": "849"
+        }
+      ]
+    },
+    {
+      "id": "65085",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "188"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "188"
+        },
+        {
+          "collection": "nasai",
+          "number": "188"
+        }
+      ]
+    },
+    {
+      "id": "65086",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "385"
+        }
+      ]
+    },
+    {
+      "id": "65087",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "384"
+        }
+      ]
+    },
+    {
+      "id": "65088",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "684"
+        },
+        {
+          "collection": "muslim",
+          "number": "684"
+        }
+      ]
+    },
+    {
+      "id": "65089",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "533"
+        },
+        {
+          "collection": "muslim",
+          "number": "533"
+        }
+      ]
+    },
+    {
+      "id": "65090",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1394"
+        },
+        {
+          "collection": "muslim",
+          "number": "1394"
+        }
+      ]
+    },
+    {
+      "id": "65091",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "714"
+        },
+        {
+          "collection": "muslim",
+          "number": "714"
+        }
+      ]
+    },
+    {
+      "id": "65092",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "713"
+        }
+      ]
+    },
+    {
+      "id": "65093",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "82"
+        }
+      ]
+    },
+    {
+      "id": "65094",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "22937"
+        },
+        {
+          "collection": "nasai",
+          "number": "22937"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "22937"
+        },
+        {
+          "collection": "ahmad",
+          "number": "22937"
+        }
+      ]
+    },
+    {
+      "id": "65095",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4985"
+        }
+      ]
+    },
+    {
+      "id": "65096",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "544"
+        },
+        {
+          "collection": "muslim",
+          "number": "544"
+        }
+      ]
+    },
+    {
+      "id": "65097",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "87"
+        }
+      ]
+    },
+    {
+      "id": "65098",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "392"
+        },
+        {
+          "collection": "muslim",
+          "number": "392"
+        }
+      ]
+    },
+    {
+      "id": "65099",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "395"
+        }
+      ]
+    },
+    {
+      "id": "65101",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "476"
+        }
+      ]
+    },
+    {
+      "id": "65102",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "593"
+        },
+        {
+          "collection": "muslim",
+          "number": "593"
+        }
+      ]
+    },
+    {
+      "id": "65104",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "23375"
+        },
+        {
+          "collection": "nasai",
+          "number": "23375"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "23375"
+        },
+        {
+          "collection": "ahmad",
+          "number": "23375"
+        }
+      ]
+    },
+    {
+      "id": "65105",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2203"
+        }
+      ]
+    },
+    {
+      "id": "65107",
+      "refs": [
+        {
+          "collection": "nasai",
+          "number": "3140"
+        }
+      ]
+    },
+    {
+      "id": "65109",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "6586"
+        }
+      ]
+    },
+    {
+      "id": "65114",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "179"
+        }
+      ]
+    },
+    {
+      "id": "65116",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "34"
+        }
+      ]
+    },
+    {
+      "id": "65121",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "20"
+        }
+      ]
+    },
+    {
+      "id": "65124",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "58"
+        },
+        {
+          "collection": "muslim",
+          "number": "58"
+        }
+      ]
+    },
+    {
+      "id": "65183",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3327"
+        },
+        {
+          "collection": "muslim",
+          "number": "2834"
+        }
+      ]
+    },
+    {
+      "id": "65188",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2538"
+        }
+      ]
+    },
+    {
+      "id": "65218",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "61"
+        }
+      ]
+    },
+    {
+      "id": "65231",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4981"
+        },
+        {
+          "collection": "muslim",
+          "number": "152"
+        }
+      ]
+    },
+    {
+      "id": "65245",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5046"
+        }
+      ]
+    },
+    {
+      "id": "65247",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "26470"
+        }
+      ]
+    },
+    {
+      "id": "65252",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1332"
+        }
+      ]
+    },
+    {
+      "id": "65255",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2317"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3976"
+        }
+      ]
+    },
+    {
+      "id": "65258",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "146"
+        },
+        {
+          "collection": "abudawud",
+          "number": "229"
+        },
+        {
+          "collection": "nasai",
+          "number": "265"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "594"
+        },
+        {
+          "collection": "ahmad",
+          "number": "627"
+        }
+      ]
+    },
+    {
+      "id": "65261",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5013"
+        }
+      ]
+    },
+    {
+      "id": "65285",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "125"
+        }
+      ]
+    },
+    {
+      "id": "65298",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "45"
+        }
+      ]
+    },
+    {
+      "id": "65300",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "2212"
+        }
+      ]
+    },
+    {
+      "id": "65303",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4627"
+        }
+      ]
+    },
+    {
+      "id": "65312",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1879"
+        }
+      ]
+    },
+    {
+      "id": "65331",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "4071"
+        }
+      ]
+    },
+    {
+      "id": "65371",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "326"
+        }
+      ]
+    },
+    {
+      "id": "65378",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "387"
+        },
+        {
+          "collection": "muslim",
+          "number": "272"
+        }
+      ]
+    },
+    {
+      "id": "65411",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "670"
+        }
+      ]
+    },
+    {
+      "id": "65416",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "565"
+        }
+      ]
+    },
+    {
+      "id": "65418",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "773"
+        }
+      ]
+    },
+    {
+      "id": "65426",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "391"
+        }
+      ]
+    },
+    {
+      "id": "65448",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "814"
+        },
+        {
+          "collection": "nasai",
+          "number": "952"
+        }
+      ]
+    },
+    {
+      "id": "65463",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "582"
+        }
+      ]
+    },
+    {
+      "id": "65468",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "796"
+        }
+      ]
+    },
+    {
+      "id": "65479",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "31"
+        },
+        {
+          "collection": "muslim",
+          "number": "31"
+        }
+      ]
+    },
+    {
+      "id": "65546",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "916"
+        }
+      ]
+    },
+    {
+      "id": "65553",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3878"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "994"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1472"
+        }
+      ]
+    },
+    {
+      "id": "65566",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1631"
+        }
+      ]
+    },
+    {
+      "id": "65613",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3684"
+        },
+        {
+          "collection": "nasai",
+          "number": "3684"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3684"
+        }
+      ]
+    },
+    {
+      "id": "65620",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1633"
+        },
+        {
+          "collection": "nasai",
+          "number": "2598"
+        }
+      ]
+    },
+    {
+      "id": "65627",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "810"
+        },
+        {
+          "collection": "nasai",
+          "number": "2631"
+        },
+        {
+          "collection": "ahmad",
+          "number": "3669"
+        }
+      ]
+    },
+    {
+      "id": "65735",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "615"
+        },
+        {
+          "collection": "muslim",
+          "number": "437"
+        }
+      ]
+    },
+    {
+      "id": "65738",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "671"
+        },
+        {
+          "collection": "nasai",
+          "number": "818"
+        }
+      ]
+    },
+    {
+      "id": "65739",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "710"
+        }
+      ]
+    },
+    {
+      "id": "65767",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "865"
+        }
+      ]
+    },
+    {
+      "id": "65768",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1052"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "500"
+        },
+        {
+          "collection": "nasai",
+          "number": "1369"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "1125"
+        },
+        {
+          "collection": "ahmad",
+          "number": "15498"
+        }
+      ]
+    },
+    {
+      "id": "65772",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "918"
+        }
+      ]
+    },
+    {
+      "id": "65783",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4907"
+        },
+        {
+          "collection": "muslim",
+          "number": "2584"
+        }
+      ]
+    },
+    {
+      "id": "65787",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1786"
+        }
+      ]
+    },
+    {
+      "id": "65789",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1774"
+        }
+      ]
+    },
+    {
+      "id": "65812",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6361"
+        },
+        {
+          "collection": "muslim",
+          "number": "2601"
+        }
+      ]
+    },
+    {
+      "id": "65814",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2377"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4109"
+        }
+      ]
+    },
+    {
+      "id": "65815",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6455"
+        },
+        {
+          "collection": "muslim",
+          "number": "2971"
+        }
+      ]
+    },
+    {
+      "id": "65816",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5416"
+        },
+        {
+          "collection": "muslim",
+          "number": "2970"
+        }
+      ]
+    },
+    {
+      "id": "65820",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6456"
+        },
+        {
+          "collection": "muslim",
+          "number": "2082"
+        }
+      ]
+    },
+    {
+      "id": "65821",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2739"
+        }
+      ]
+    },
+    {
+      "id": "65849",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1149"
+        },
+        {
+          "collection": "muslim",
+          "number": "2458"
+        }
+      ]
+    },
+    {
+      "id": "65868",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3611"
+        },
+        {
+          "collection": "muslim",
+          "number": "1066"
+        }
+      ]
+    },
+    {
+      "id": "65869",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "1977"
+        }
+      ]
+    },
+    {
+      "id": "65879",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7311"
+        },
+        {
+          "collection": "muslim",
+          "number": "1921"
+        }
+      ]
+    },
+    {
+      "id": "65884",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "2105"
+        }
+      ]
+    },
+    {
+      "id": "65905",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3293"
+        },
+        {
+          "collection": "muslim",
+          "number": "2691"
+        }
+      ]
+    },
+    {
+      "id": "65906",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "1529"
+        }
+      ]
+    },
+    {
+      "id": "65978",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2132"
+        }
+      ]
+    },
+    {
+      "id": "66034",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2464"
+        },
+        {
+          "collection": "muslim",
+          "number": "1980"
+        }
+      ]
+    },
+    {
+      "id": "66036",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "3681"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1865"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3393"
+        },
+        {
+          "collection": "ahmad",
+          "number": "14703"
+        }
+      ]
+    },
+    {
+      "id": "66049",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "258"
+        }
+      ]
+    },
+    {
+      "id": "66163",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2270"
+        }
+      ]
+    },
+    {
+      "id": "66184",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4340"
+        },
+        {
+          "collection": "muslim",
+          "number": "1840"
+        }
+      ]
+    },
+    {
+      "id": "66196",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "1597"
+        },
+        {
+          "collection": "nasai",
+          "number": "4181"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "2874"
+        }
+      ]
+    },
+    {
+      "id": "66197",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "23260"
+        }
+      ]
+    },
+    {
+      "id": "66203",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6862"
+        }
+      ]
+    },
+    {
+      "id": "66204",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5778"
+        },
+        {
+          "collection": "muslim",
+          "number": "109"
+        }
+      ]
+    },
+    {
+      "id": "66205",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "233"
+        },
+        {
+          "collection": "muslim",
+          "number": "1671"
+        }
+      ]
+    },
+    {
+      "id": "66210",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "18"
+        },
+        {
+          "collection": "muslim",
+          "number": "1709"
+        }
+      ]
+    },
+    {
+      "id": "66211",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2626"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "2604"
+        }
+      ]
+    },
+    {
+      "id": "66214",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6780"
+        }
+      ]
+    },
+    {
+      "id": "66219",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "145"
+        }
+      ]
+    },
+    {
+      "id": "66221",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6420"
+        }
+      ]
+    },
+    {
+      "id": "66224",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "22808"
+        }
+      ]
+    },
+    {
+      "id": "66232",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2307"
+        },
+        {
+          "collection": "nasai",
+          "number": "1824"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4258"
+        }
+      ]
+    },
+    {
+      "id": "66233",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "8952"
+        }
+      ]
+    },
+    {
+      "id": "66234",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1423"
+        },
+        {
+          "collection": "muslim",
+          "number": "1031"
+        }
+      ]
+    },
+    {
+      "id": "66236",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1715"
+        }
+      ]
+    },
+    {
+      "id": "66246",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7072"
+        },
+        {
+          "collection": "muslim",
+          "number": "2617"
+        }
+      ]
+    },
+    {
+      "id": "66251",
+      "refs": [
+        {
+          "collection": "ahmad",
+          "number": "12383"
+        }
+      ]
+    },
+    {
+      "id": "66252",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4919"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2509"
+        }
+      ]
+    },
+    {
+      "id": "66254",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2263"
+        }
+      ]
+    },
+    {
+      "id": "66255",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4811"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "1954"
+        },
+        {
+          "collection": "ahmad",
+          "number": "7939"
+        }
+      ]
+    },
+    {
+      "id": "66268",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6016"
+        }
+      ]
+    },
+    {
+      "id": "66271",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6104"
+        },
+        {
+          "collection": "muslim",
+          "number": "60"
+        }
+      ]
+    },
+    {
+      "id": "66272",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2599"
+        }
+      ]
+    },
+    {
+      "id": "66273",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2191"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4007"
+        },
+        {
+          "collection": "ahmad",
+          "number": "11403"
+        }
+      ]
+    },
+    {
+      "id": "66284",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4826"
+        },
+        {
+          "collection": "muslim",
+          "number": "2246"
+        }
+      ]
+    },
+    {
+      "id": "66294",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3380"
+        },
+        {
+          "collection": "muslim",
+          "number": "2980"
+        }
+      ]
+    },
+    {
+      "id": "66303",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3"
+        },
+        {
+          "collection": "muslim",
+          "number": "160"
+        }
+      ]
+    },
+    {
+      "id": "66304",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "4"
+        },
+        {
+          "collection": "muslim",
+          "number": "161"
+        }
+      ]
+    },
+    {
+      "id": "66359",
+      "refs": [
+        {
+          "collection": "ibnmajah",
+          "number": "2697"
+        },
+        {
+          "collection": "ahmad",
+          "number": "12169"
+        }
+      ]
+    },
+    {
+      "id": "66370",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2651"
+        },
+        {
+          "collection": "muslim",
+          "number": "1719"
+        }
+      ]
+    },
+    {
+      "id": "66382",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "144"
+        }
+      ]
+    },
+    {
+      "id": "66383",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2887"
+        }
+      ]
+    },
+    {
+      "id": "66385",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1587"
+        }
+      ]
+    },
+    {
+      "id": "66386",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5787"
+        }
+      ]
+    },
+    {
+      "id": "66392",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "163"
+        },
+        {
+          "collection": "muslim",
+          "number": "241"
+        }
+      ]
+    },
+    {
+      "id": "66511",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "1"
+        },
+        {
+          "collection": "muslim",
+          "number": "1907"
+        }
+      ]
+    },
+    {
+      "id": "66512",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "8"
+        },
+        {
+          "collection": "muslim",
+          "number": "82"
+        }
+      ]
+    },
+    {
+      "id": "66513",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "3208"
+        },
+        {
+          "collection": "muslim",
+          "number": "2643"
+        }
+      ]
+    },
+    {
+      "id": "66514",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2697"
+        },
+        {
+          "collection": "muslim",
+          "number": "1718"
+        }
+      ]
+    },
+    {
+      "id": "66515",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "52"
+        },
+        {
+          "collection": "muslim",
+          "number": "1599"
+        }
+      ]
+    },
+    {
+      "id": "66516",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "55"
+        }
+      ]
+    },
+    {
+      "id": "66517",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "7288"
+        },
+        {
+          "collection": "muslim",
+          "number": "1337"
+        }
+      ]
+    },
+    {
+      "id": "66518",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1015"
+        }
+      ]
+    },
+    {
+      "id": "66519",
+      "refs": [
+        {
+          "collection": "nasai",
+          "number": "5711"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2518"
+        },
+        {
+          "collection": "ahmad",
+          "number": "1723"
+        }
+      ]
+    },
+    {
+      "id": "66520",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "13"
+        },
+        {
+          "collection": "muslim",
+          "number": "45"
+        }
+      ]
+    },
+    {
+      "id": "66521",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "1955"
+        }
+      ]
+    },
+    {
+      "id": "66522",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2516"
+        }
+      ]
+    },
+    {
+      "id": "66523",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6120"
+        }
+      ]
+    },
+    {
+      "id": "66524",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "38"
+        },
+        {
+          "collection": "ahmad",
+          "number": "15416"
+        }
+      ]
+    },
+    {
+      "id": "66525",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "15"
+        }
+      ]
+    },
+    {
+      "id": "66526",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "223"
+        }
+      ]
+    },
+    {
+      "id": "66527",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "2989"
+        },
+        {
+          "collection": "muslim",
+          "number": "720"
+        }
+      ]
+    },
+    {
+      "id": "66529",
+      "refs": [
+        {
+          "collection": "abudawud",
+          "number": "4607"
+        },
+        {
+          "collection": "tirmidhi",
+          "number": "2676"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "42"
+        },
+        {
+          "collection": "ahmad",
+          "number": "17142"
+        }
+      ]
+    },
+    {
+      "id": "66530",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2616"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3973"
+        },
+        {
+          "collection": "ahmad",
+          "number": "22016"
+        }
+      ]
+    },
+    {
+      "id": "66533",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6491"
+        },
+        {
+          "collection": "muslim",
+          "number": "131"
+        }
+      ]
+    },
+    {
+      "id": "66534",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "6502"
+        }
+      ]
+    },
+    {
+      "id": "66536",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "5575"
+        },
+        {
+          "collection": "muslim",
+          "number": "2003"
+        }
+      ]
+    },
+    {
+      "id": "66537",
+      "refs": [
+        {
+          "collection": "bukhari",
+          "number": "34"
+        },
+        {
+          "collection": "muslim",
+          "number": "58"
+        }
+      ]
+    },
+    {
+      "id": "66538",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "2344"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "4164"
+        },
+        {
+          "collection": "ahmad",
+          "number": "205"
+        }
+      ]
+    },
+    {
+      "id": "66540",
+      "refs": [
+        {
+          "collection": "muslim",
+          "number": "2553"
+        }
+      ]
+    },
+    {
+      "id": "66541",
+      "refs": [
+        {
+          "collection": "tirmidhi",
+          "number": "3375"
+        },
+        {
+          "collection": "ibnmajah",
+          "number": "3793"
+        },
+        {
+          "collection": "ahmad",
+          "number": "17680"
+        }
+      ]
+    }
+  ]
+}
