@@ -37,7 +37,12 @@ Source priority is a provenance policy, **not an authenticity ranking**.
 5. Urdu/Hindi text is never filled by machine translation or by guessing a translator. Until a
    complete, named, redistribution-cleared edition is captured, HadeethEnc remains the trusted
    Urdu/Hindi lane.
-6. Grades remain attributed assertions with grader/source version; translation presence never
+6. HadeethEnc cross-language version drift is accepted only for the same official HadeethEnc ID
+   when removing diacritics, punctuation and layout leaves an identical Arabic letter sequence.
+   Any letter/word drift stays quarantined; no fuzzy similarity threshold is used.
+7. HadeethEnc takhrij/source citations are preserved as record references, including Bukhari and
+   Muslim attribution where the publisher supplies it.
+8. Grades remain attributed assertions with grader/source version; translation presence never
    changes a Hadith grade.
 
 ## Release selection
