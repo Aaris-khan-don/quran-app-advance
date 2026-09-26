@@ -35,6 +35,9 @@ Arabic workbook for the same HadeethEnc id after layout-only normalization. A mi
 auto-corrected, fuzzy-mapped or silently accepted. The row remains in the archived source snapshot
 and its id is recorded in the generated manifest's quarantine list.
 
-For the snapshot pinned on 2026-09-25, the installed translation counts are English 2,327,
-Urdu 2,098 and Hindi 2,252. These counts may change only when a newer official snapshot is
-captured and passes the same verification.
+For the official snapshot re-checked on 2026-09-26, the installed translation counts are English
+2,327, Urdu 2,113 and Hindi 2,257. The Urdu gain of 15 and Hindi gain of 5 comes only from rows
+with the same official HadeethEnc id whose Arabic differs from the current Arabic workbook solely
+by diacritics, punctuation or layout; the Arabic letter sequence must remain identical. Rows with
+any letter/word drift remain quarantined. These counts may change only when a newer official
+snapshot is captured and passes the same verification.
