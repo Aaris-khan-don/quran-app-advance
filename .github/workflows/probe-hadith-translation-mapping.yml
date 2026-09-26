@@ -1,5 +1,5 @@
 name: Probe Hadith translation mapping
-# rerun: 2
+# rerun: 3
 
 on:
   push:
@@ -27,3 +27,5 @@ jobs:
           m=json.loads(Path("build/generated/hadith-source/manifest.json").read_text())
           print(json.dumps(m["hadith_api_translation_mapping"], ensure_ascii=False, indent=2))
           PY
+          echo "=== Conservative identity bridge diagnostic ==="
+          python3 tools/probe_hadith_identity_bridge.py --min-ratio 0.90 --window 10
