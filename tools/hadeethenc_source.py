@@ -34,6 +34,15 @@ def compact(value) -> str:
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
 
 
+def source_letters_identity(value: str) -> str:
+    """Comparison-only identity that ignores marks, punctuation and layout, never letters."""
+    normalized = unicodedata.normalize("NFC", str(value or ""))
+    return "".join(
+        ch for ch in normalized
+        if not unicodedata.category(ch).startswith(("M", "P", "Z")) and ch != "ـ"
+    )
+
+
 def official_url(value: str) -> bool:
     parsed = urlparse(str(value or ""))
     return parsed.scheme == "https" and parsed.hostname == "hadeethenc.com"
@@ -78,6 +87,7 @@ def prepare(output: Path) -> dict:
 
     canonical = parsed["ar"]
     withheld = {}
+    accepted_layout_drift = {}
     for language in ("en", "ur", "hi"):
         translated = parsed[language]
         extra = sorted(set(translated) - set(canonical), key=int)
@@ -85,13 +95,20 @@ def prepare(output: Path) -> dict:
             raise ValueError(
                 f"HadeethEnc {language} contains ids absent from Arabic source: {extra[:10]}"
             )
-        # A translated row is attached only when the Arabic evidence embedded in that same
-        # official workbook agrees with the current official Arabic workbook. Source snapshots
-        # are still archived losslessly, but mismatching rows are withheld rather than guessed.
-        withheld[language] = [
-            hid for hid, row in translated.items()
-            if source_identity(row["arabic"]) != source_identity(canonical[hid]["arabic"])
-        ]
+        # Same official id is necessary but not sufficient. Cross-version Arabic may differ only
+        # in typography/diacritics. Accept that narrow case when the Arabic letter sequence stays
+        # exact; any letter/word drift remains quarantined. No fuzzy threshold is used.
+        accepted_layout_drift[language] = []
+        withheld[language] = []
+        for hid, row in translated.items():
+            current = canonical[hid]["arabic"]
+            embedded = row["arabic"]
+            if source_identity(embedded) == source_identity(current):
+                continue
+            if source_letters_identity(embedded) == source_letters_identity(current):
+                accepted_layout_drift[language].append(hid)
+                continue
+            withheld[language].append(hid)
 
     records_dir = output / "records"
     licenses_dir = output / "LICENSES"
@@ -128,6 +145,13 @@ def prepare(output: Path) -> dict:
 
             editorial = []
             search_contexts = []
+            references = [{"scheme": "hadeethenc", "value": hid}]
+            source_takhrij = str(source.get("takhrij") or "").strip()
+            if source_takhrij:
+                references.append({
+                    "scheme": "hadeethenc-takhrij-ar",
+                    "value": source_takhrij,
+                })
 
             # Arabic context is useful for remembered wording but is never displayed as the matn.
             arabic_link = source.get("link") or f"https://hadeethenc.com/ar/browse/hadith/{hid}"
@@ -162,6 +186,12 @@ def prepare(output: Path) -> dict:
                         "revision": "v" + versions[language],
                         "status": "released",
                         "source_ref": f"HadeethEnc.com · v{versions[language]} · {link}",
+                    })
+                translated_takhrij = str(translated.get("takhrij") or "").strip()
+                if translated_takhrij:
+                    references.append({
+                        "scheme": f"hadeethenc-takhrij-{language}",
+                        "value": translated_takhrij,
                     })
                 for kind, value in (
                     ("title", translated.get("title")),
@@ -202,7 +232,7 @@ def prepare(output: Path) -> dict:
                 "record_kind": "translated_hadith",
                 "arabic": arabic,
                 "source_ref": f"HadeethEnc.com · ar v{versions['ar']} · {source_link}",
-                "references": [{"scheme": "hadeethenc", "value": hid}],
+                "references": references,
                 "grades": grades,
                 "editorial_translations": editorial,
                 "search_contexts": search_contexts,
@@ -214,6 +244,12 @@ def prepare(output: Path) -> dict:
         "translation_counts": translation_counts,
         "search_context_counts": context_counts,
         "withheld_translation_ids": withheld,
+        "accepted_layout_drift_ids": accepted_layout_drift,
+        "identity_policy": (
+            "Same official HadeethEnc id required. Exact source Arabic accepted; otherwise only "
+            "mark/punctuation/layout drift is accepted when the Arabic letter sequence is identical. "
+            "Any letter/word drift is withheld; no fuzzy threshold is used."
+        ),
         "versions": versions,
         "vowel_marked_records": vowel_marked,
         "files": {
