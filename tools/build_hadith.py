@@ -200,6 +200,18 @@ def load_manifest(source_dir: Path):
     if not isinstance(license_files, list) or not license_files:
         raise ValueError("At least one license/permission file must be declared")
 
+    languages={str(code).lower() for code in manifest.get("language_coverage", []) if str(code).strip()}
+    if any(code!="ar" for code in languages):
+        rights=manifest.get("translation_rights")
+        if not isinstance(rights, dict) or rights.get("status")!="ADMITTED":
+            raise ValueError("Non-Arabic Hadith full text requires an ADMITTED translation_rights manifest")
+        evidence=rights.get("evidence_files")
+        if not isinstance(evidence, list) or not evidence:
+            raise ValueError("Translation rights admission must name source-specific evidence files")
+        missing=[rel for rel in evidence if rel not in license_files]
+        if missing:
+            raise ValueError("Translation-rights evidence must be declared as license files: "+", ".join(missing))
+
     declared = set(files)
     for rel in license_files:
         if not isinstance(rel, str) or not rel:
