@@ -35,6 +35,14 @@ CORE_IDS = [
 
 def check_rejections(scratch):
     """Swapped narrations and dropped marks must not be accepted as a source update."""
+    # HadeethEnc bibliography coordinates are not Hadith numbers. The terminal pure-number
+    # parenthesis is the record number; compact colon/dash references remain supported too.
+    assert explicit_core_references({
+        "takhrij": "صحيح مسلم (4/ 1994) (2577)، سنن الترمذي (4/ 312) (2626)."
+    }) == [("muslim", "2577"), ("tirmidhi", "2626")]
+    assert explicit_core_references({
+        "takhrij": "صحيح البخاري: 676، سنن أبي داود - 1234"
+    }) == [("bukhari", "676"), ("abudawud", "1234")]
     path = scratch / "fixture.csv.gz"
     baseline = {"1": "إنما الأعمال بالنيات"}
     correct = "\u200f إِنَّمَا  الْأَعْمَالُ بِالنِّيَّاتِ \u200f"
