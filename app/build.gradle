@@ -176,6 +176,7 @@ def prepareVendoredHadithSource = tasks.register('prepareVendoredHadithSource') 
     inputs.files rootProject.file('tools/prepare_open_hadith_data.py'),
         rootProject.file('tools/hadeethenc_source.py'),
         rootProject.file('tools/hadeethenc_xlsx.py'),
+        rootProject.file('tools/hadeethenc_core_links.py'),
         rootProject.file('tools/hadith-catalog.json')
     inputs.files rootProject.fileTree(activeHadithSource)
     inputs.dir vendoredHadithSource
