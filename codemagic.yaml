@@ -1,0 +1,69 @@
+workflows:
+  aaris-quran-release:
+    name: Aaris Quran - Signed APK + AAB
+    max_build_duration: 120
+    instance_type: mac_mini_m2
+
+    environment:
+      java: 17
+      android_signing:
+        - aaris_upload
+      vars:
+        PACKAGE_NAME: "com.aaris.quran"
+
+    scripts:
+      - name: Set Android SDK location
+        script: |
+          set -euo pipefail
+          echo "sdk.dir=$ANDROID_SDK_ROOT" > "$CM_BUILD_DIR/local.properties"
+          chmod +x "$CM_BUILD_DIR/gradlew"
+
+      - name: Verify permanent signing identity
+        script: |
+          set -euo pipefail
+          export AARIS_KEYSTORE_PATH="$CM_KEYSTORE_PATH"
+          export AARIS_KEYSTORE_PASSWORD="$CM_KEYSTORE_PASSWORD"
+          export AARIS_KEY_ALIAS="$CM_KEY_ALIAS"
+          export AARIS_KEY_PASSWORD="$CM_KEY_PASSWORD"
+
+          ./gradlew --no-daemon --no-parallel --max-workers=2             :app:verifyReleaseSigningIdentity
+
+      - name: Build signed release APK
+        script: |
+          set -euo pipefail
+          export AARIS_KEYSTORE_PATH="$CM_KEYSTORE_PATH"
+          export AARIS_KEYSTORE_PASSWORD="$CM_KEYSTORE_PASSWORD"
+          export AARIS_KEY_ALIAS="$CM_KEY_ALIAS"
+          export AARIS_KEY_PASSWORD="$CM_KEY_PASSWORD"
+
+          ./gradlew --no-daemon --no-parallel --max-workers=2 --stacktrace             :app:assembleRelease -PrequireReleaseSigning=true
+
+      - name: Build signed release AAB
+        script: |
+          set -euo pipefail
+          export AARIS_KEYSTORE_PATH="$CM_KEYSTORE_PATH"
+          export AARIS_KEYSTORE_PASSWORD="$CM_KEYSTORE_PASSWORD"
+          export AARIS_KEY_ALIAS="$CM_KEY_ALIAS"
+          export AARIS_KEY_PASSWORD="$CM_KEY_PASSWORD"
+
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace             :app:bundleRelease -PrequireReleaseSigning=true
+
+      - name: Verify signed packages
+        script: |
+          set -euo pipefail
+          APK="app/build/outputs/apk/release/app-release.apk"
+          AAB="app/build/outputs/bundle/release/app-release.aab"
+
+          test -s "$APK"
+          test -s "$AAB"
+
+          "$ANDROID_SDK_ROOT/build-tools/35.0.0/apksigner"             verify --verbose --print-certs "$APK"
+
+          jarsigner -verify "$AAB"
+
+          sha256sum "$APK" "$AAB" > release-sha256.txt
+
+    artifacts:
+      - app/build/outputs/apk/release/app-release.apk
+      - app/build/outputs/bundle/release/app-release.aab
+      - release-sha256.txt
