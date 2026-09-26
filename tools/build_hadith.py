@@ -183,6 +183,31 @@ def safe_source_path(source_dir: Path, rel: str) -> Path:
     return path
 
 
+def require_translation_rights(manifest, languages):
+    actual={str(code).strip().lower() for code in languages if str(code).strip()}
+    needed=actual-{"ar"}
+    if not needed:
+        return
+    rights=manifest.get("translation_rights")
+    if not isinstance(rights, dict) or rights.get("status")!="ADMITTED":
+        raise ValueError("Non-Arabic Hadith full text requires an ADMITTED translation_rights manifest")
+    admitted={str(code).strip().lower() for code in rights.get("languages", []) if str(code).strip()}
+    missing_languages=sorted(needed-admitted)
+    if missing_languages:
+        raise ValueError(
+            "Translation-rights admission does not cover imported languages: " +
+            ", ".join(missing_languages))
+    evidence=rights.get("evidence_files")
+    if not isinstance(evidence, list) or not evidence:
+        raise ValueError("Translation rights admission must name source-specific evidence files")
+    license_files=manifest.get("license_files") or []
+    missing_evidence=[rel for rel in evidence if rel not in license_files]
+    if missing_evidence:
+        raise ValueError(
+            "Translation-rights evidence must be declared as license files: " +
+            ", ".join(missing_evidence))
+
+
 def load_manifest(source_dir: Path):
     path = source_dir / "manifest.json"
     if not path.is_file():
@@ -200,17 +225,7 @@ def load_manifest(source_dir: Path):
     if not isinstance(license_files, list) or not license_files:
         raise ValueError("At least one license/permission file must be declared")
 
-    languages={str(code).lower() for code in manifest.get("language_coverage", []) if str(code).strip()}
-    if any(code!="ar" for code in languages):
-        rights=manifest.get("translation_rights")
-        if not isinstance(rights, dict) or rights.get("status")!="ADMITTED":
-            raise ValueError("Non-Arabic Hadith full text requires an ADMITTED translation_rights manifest")
-        evidence=rights.get("evidence_files")
-        if not isinstance(evidence, list) or not evidence:
-            raise ValueError("Translation rights admission must name source-specific evidence files")
-        missing=[rel for rel in evidence if rel not in license_files]
-        if missing:
-            raise ValueError("Translation-rights evidence must be declared as license files: "+", ".join(missing))
+    require_translation_rights(manifest, manifest.get("language_coverage", []))
 
     declared = set(files)
     for rel in license_files:
@@ -623,6 +638,10 @@ def build(source_dir: Path, output: Path):
                 if total < 1 or vocalized != total:
                     raise ValueError(f"{collection_id}: required source vowel marks are incomplete")
         languages = {code for code, count in coverage.items() if count}
+        # Enforce rights against what was actually imported, not only what the source manifest
+        # claimed. This closes the fail-open case where a pack omitted language_coverage while
+        # still carrying English/Urdu/Hindi source or editorial text.
+        require_translation_rights(manifest, languages)
         provenance = {
             "pack_id": manifest["pack_id"],
             "content_version": manifest["content_version"],
