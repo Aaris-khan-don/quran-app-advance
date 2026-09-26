@@ -143,7 +143,7 @@ def main():
         catalog.get("canonical_quran_alignment_sha256")!=alignment or
         int(catalog.get("canonical_quran_audio_words") or 0)!=77326 or
         int(catalog.get("surahs") or 0)!=114 or
-        not release_base.startswith("https://github.com/warishakhan3548-hash/updating-repository/releases/download/")):
+        not release_base.startswith("https://github.com/Aaris-khan/quran-app-advance/releases/download/")):
         fail("isolated-word Surah catalog binding is invalid")
     packs=catalog.get("packs")
     if not isinstance(packs,dict) or len(packs)!=114:

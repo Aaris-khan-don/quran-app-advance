@@ -156,7 +156,7 @@ def main():
     for surah in range(1,115):
         key=f'{surah:03d}'; meta=audio_catalog['packs'][key]
         assert len(meta['sha256']) == 64 and int(meta['bytes']) > 64 and int(meta['words']) > 0
-        assert meta['url'].startswith('https://github.com/warishakhan3548-hash/updating-repository/releases/download/')
+        assert meta['url'].startswith('https://github.com/Aaris-khan/quran-app-advance/releases/download/')
         assert meta['url'].endswith('/'+key+'.aqp')
 
     # Hadith is a separate optional immutable pack. A build must contain both files or neither.
