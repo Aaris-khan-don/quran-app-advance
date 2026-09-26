@@ -1,0 +1,38 @@
+name: Mirror missing legacy release
+
+on:
+  push:
+    branches:
+      - 'audit/mirror-aarish-release-20260926'
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify legacy APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          SRC="warishakhan3548-hash/updating-repository"
+          TAG="aarish-kingdom-latest"
+          mkdir release
+          gh release download "$TAG" -R "$SRC" -p 'Aarish-Kingdom-release.apk' -D release
+          echo "68876b3c9b3060fbc3c8c73fcc5cc048fae1a82b6e7f6a55842811d059c9d78d  release/Aarish-Kingdom-release.apk" | sha256sum -c -
+
+      - name: Create exact destination release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="aarish-kingdom-latest"
+          TITLE="Aarish Kingdom — Latest APK"
+          BODY="Validated reproducible release build from committed source. SHA-256: 68876b3c9b3060fbc3c8c73fcc5cc048fae1a82b6e7f6a55842811d059c9d78d"
+          if gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" release/Aarish-Kingdom-release.apk -R "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --verify-tag --title "$TITLE" --notes "$BODY" release/Aarish-Kingdom-release.apk
+          fi
