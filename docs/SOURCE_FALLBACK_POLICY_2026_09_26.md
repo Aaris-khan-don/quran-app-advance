@@ -28,17 +28,15 @@ Source priority is a provenance policy, **not an authenticity ranking**.
 1. Pinned Open-Hadith-Data remains the vocalized Arabic core-nine spine.
 2. Official HadeethEnc snapshots remain the verified multilingual translated encyclopedia lane
    (English, Urdu, Hindi), joined only by HadeethEnc's own numeric ID plus Arabic identity gate.
-3. Complete English Sahih al-Bukhari and Sahih Muslim are bundled as **separate translated
-   editions**, not attached to the Open-Hadith-Data records because the edition numbering differs:
-   - Sahih al-Bukhari — 7,580 aligned Arabic/English records; translator metadata: Muhsin Khan.
-   - Sahih Muslim — 7,360 aligned Arabic/English records; translator metadata: Abdul Hamid Siddiqui.
-4. Those complete translated editions are pinned to
-   `fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784`. Arabic and English
-   record-ID sets must match exactly before the build accepts them; no fuzzy cross-edition mapping
-   is allowed.
+3. Complete third-party Bukhari/Muslim translations are bundled only when the underlying
+   translation itself has an explicit redistribution/publication basis. An open-source wrapper,
+   mirror or API license is not treated as permission for translator-owned text.
+4. Machine-readable editions may be used as comparison/reference metadata, but their full text is
+   not copied into the APK/source vault when translator or publisher redistribution rights are
+   unclear.
 5. Urdu/Hindi text is never filled by machine translation or by guessing a translator. Until a
-   complete, named, license-recorded edition is captured, HadeethEnc remains the trusted Urdu/Hindi
-   lane.
+   complete, named, redistribution-cleared edition is captured, HadeethEnc remains the trusted
+   Urdu/Hindi lane.
 6. Grades remain attributed assertions with grader/source version; translation presence never
    changes a Hadith grade.
 
@@ -49,7 +47,6 @@ Normal builds are network-free:
 ```text
 pinned Open-Hadith-Data Arabic core
         + pinned HadeethEnc multilingual evidence
-        + pinned complete English Bukhari/Muslim translated editions
         -> verified offline Hadith SQLite pack
 ```
 
