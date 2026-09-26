@@ -10,6 +10,7 @@ import csv
 import gzip
 import hashlib
 import json
+import re
 from pathlib import Path
 import sqlite3
 import subprocess
