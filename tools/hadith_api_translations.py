@@ -104,6 +104,7 @@ class TranslationWitnesses:
         self.editions = self.manifest.get("editions") or {}
         self.arabic = {}
         self.translated = {}
+        self.orphan_translation_numbers = {}
         self.identity_index = {}
         self.source_identity_counts = {}
         self.stats = {
@@ -130,10 +131,13 @@ class TranslationWitnesses:
             for language, prefix in (("en", "eng"), ("ur", "urd")):
                 name = f"{prefix}-{collection}.txt.gz"
                 rows = _records(_read_checked(name, files[name]), name)
-                if not set(rows) <= set(arabic_rows):
-                    extra = sorted(set(rows) - set(arabic_rows))[:10]
-                    raise ValueError(f"{name}: translation numbers missing from Arabic twin: {extra}")
-                self.translated[(collection, language)] = rows
+                orphan = sorted(set(rows) - set(arabic_rows))
+                self.orphan_translation_numbers[f"{collection}:{language}"] = orphan
+                # A translation without its same-edition Arabic witness cannot pass the
+                # identity gate, so quarantine it instead of rejecting the whole snapshot.
+                self.translated[(collection, language)] = {
+                    number: text for number, text in rows.items() if number in arabic_rows
+                }
 
     @property
     def collections(self):
@@ -205,6 +209,7 @@ class TranslationWitnesses:
             "upstream_commit": self.manifest["upstream_commit"],
             "source_record_counts": source_counts,
             "source_translation_counts": translation_counts,
+            "orphan_translation_numbers": self.orphan_translation_numbers,
             "mapped_core_records": dict(self.stats["mapped_records"]),
             "installed_translation_counts": dict(self.stats["translations"]),
             "withheld_counts": dict(self.stats["withheld"]),
