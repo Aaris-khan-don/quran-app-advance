@@ -23,41 +23,52 @@ not treated as proof of correctness.
 
 ## Hadith
 
-Source priority is a provenance policy, **not an authenticity ranking**.
+Source priority is a provenance-and-rights policy, **not an authenticity ranking**.
 
-1. **Preferred acquisition:** official Sunnah.com API, only with an API key and applicable
-   offline/redistribution permission evidence. Website scraping is not used.
-2. Raw official responses are archived before normalization. Collection, book, chapter, Hadith
-   number, language bodies, URNs, grades, source version and checksums are preserved.
-3. The importer stores English, Urdu and Bangla in their stable source columns. Any additional
-   official API language — including Hindi if Sunnah.com exposes it — is stored in the existing
-   source-attributed translation layer, without a schema fork.
-4. **Fallback when no official Sunnah pack is installed:** pinned Open-Hadith-Data supplies the
-   core-nine Arabic corpus and official HadeethEnc snapshots supply their own English/Urdu/Hindi
-   translated encyclopedia collection. These remain distinct evidence collections; no fuzzy
-   narration-to-narration translation attachment is allowed.
-5. HadeethEnc translations are joined across its language workbooks only by HadeethEnc's own
-   numeric ID plus Arabic identity gate. Mismatches are quarantined.
+1. **Canonical Arabic core:** pinned Open-Hadith-Data supplies the local vocalized core-nine corpus.
+2. **Verified multilingual lane:** official HadeethEnc snapshots supply source-attributed
+   English, Urdu and Hindi translations as their own translated-Hadith collection. Language
+   workbooks are joined only by HadeethEnc's own numeric ID plus its Arabic identity gate;
+   mismatches are withheld.
+3. Full Bukhari/Muslim translations from modern translators are **not copied merely because they
+   are public on a website or GitHub**. A repository-level software licence does not prove that the
+   repository author owns a third-party translator's text.
+4. Every pack containing non-Arabic Hadith full text must declare `translation_rights.status =
+   ADMITTED` and name source-specific evidence files. Those files must also be SHA-256 locked in
+   the pack manifest. The build fails closed otherwise.
+5. A future full Bukhari/Muslim translation may be admitted when Aaris has one of: an explicit
+   compatible open licence from the translation rights holder, a verified public-domain edition
+   with reliable machine-readable text and stable identity, or written redistribution permission.
 6. Grades remain attributed assertions with grader/source version; translation presence never
    changes a Hadith grade.
 
 ## Release selection
 
-The release builder already implements the desired failover:
+Normal releases are built entirely from checked-in evidence:
 
 ```text
-verified source-vault/hadith/active manifest
-        -> build official active pack
-otherwise
-pinned Open-Hadith-Data + HadeethEnc
-        -> build verified offline fallback pack
+Open-Hadith-Data vocalized Arabic core
+        + HadeethEnc Arabic/English/Urdu/Hindi
+        + source-specific translation-rights evidence
+        -> verified offline Hadith pack
 ```
 
-A broken or incomplete explicit pack must fail verification; it must not silently downgrade after
-being selected.
+A broken or incomplete source pack fails verification. A web-visible translation is never used as
+an automatic fallback.
 
 ## Sunnah.com access
 
-Official API access was requested on 2026-09-26 in `sunnah-com/api#3930`. The API key must stay
-outside Git and outside the Android APK. When permission is granted, acquisition is a maintainer-side
-snapshot step; normal builds and runtime remain offline.
+Sunnah.com is **not a dependency** for the app, normal build, or runtime. The API-access issue opened
+during investigation was closed on 2026-09-26. The existing maintainer importer remains dormant and
+can produce an admissible pack only when an operator supplies explicit offline/redistribution
+permission evidence; website scraping is not used and the app does not wait for API access.
+
+## Translation-source investigation note
+
+The 2026-09-26 audit found that datasets based on the common fawazahmed0/Sunnah-aligned Bukhari and
+Muslim translations provide useful edition metadata and Arabic alignment, but independent licence
+catalogues describe the modern non-Arabic full-collection translations as translator-held
+copyrighted text. They therefore remain research/metadata references, not distributable APK text.
+HadeethEnc is the current admitted English/Urdu/Hindi source. Public-domain classical Arabic remains
+separate from translation rights.
+

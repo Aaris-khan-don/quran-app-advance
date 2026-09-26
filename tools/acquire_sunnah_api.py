@@ -501,6 +501,13 @@ def main():
         "catalog_complete": not missing_titles,
         "catalog_missing_titles": missing_titles,
         "language_coverage": preferred_languages,
+        "translation_rights": {
+            "status": "ADMITTED",
+            "source": "Sunnah.com official API",
+            "languages": [code for code in preferred_languages if code != "ar"],
+            "evidence_files": [str(permission_copy.relative_to(output))],
+            "rule": "Only valid when the operator supplied explicit offline/redistribution permission evidence."
+        },
         "acquired_at": datetime.now(timezone.utc).isoformat(),
         "runtime_network_required": False,
     }

@@ -599,6 +599,14 @@ def main():
             'source_name': 'Aaris synthetic fixture',
             'source_version': 'fixture-1',
             'redistribution_basis': 'Synthetic engineering fixture authored in this repository.',
+            'language_coverage': ['ar', 'en'],
+            'translation_rights': {
+                'status': 'ADMITTED',
+                'source': 'Aaris synthetic engineering fixture',
+                'languages': ['en'],
+                'evidence_files': ['LICENSES/PERMISSION.txt'],
+                'rule': 'Synthetic fixture text authored for repository regression tests.',
+            },
             'license_files': ['LICENSES/PERMISSION.txt'],
             'files': {
                 'records/fixture.jsonl': hashlib.sha256(fixture_records.read_bytes()).hexdigest(),
@@ -626,6 +634,22 @@ def main():
         assert {row[1] for row in fixture_db.execute('PRAGMA table_info(search_context)')} >= {'hadith_id','language','kind','text','roman','source_ref'}
         assert not fixture_db.execute('PRAGMA foreign_key_check').fetchall()
         fixture_db.close()
+
+        # A manifest may not hide its actual English payload by omitting language_coverage.
+        # The post-import gate must detect the real language and reject absent rights evidence.
+        hidden_rights_manifest = dict(fixture_manifest)
+        hidden_rights_manifest.pop('language_coverage')
+        hidden_rights_manifest.pop('translation_rights')
+        (fixture_source / 'manifest.json').write_text(
+            json.dumps(hidden_rights_manifest, indent=2) + '\n')
+        rejected_output = Path(scratch) / 'hadith-rights-rejection' / 'hadith.sqlite'
+        rejected = subprocess.run([
+            sys.executable, str(ROOT / 'tools/build_hadith.py'),
+            '--source', str(fixture_source), '--output', str(rejected_output)
+        ], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        assert rejected.returncode != 0, 'Builder accepted hidden non-Arabic text without translation rights'
+        assert 'Non-Arabic Hadith full text requires an ADMITTED translation_rights manifest' in rejected.stderr
+        (fixture_source / 'manifest.json').write_text(json.dumps(fixture_manifest, indent=2) + '\n')
 
         classes = Path(scratch) / 'classes'
         classes.mkdir()

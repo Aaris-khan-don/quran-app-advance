@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "policy": "FULL_TRANSLATION_TEXT_REQUIRES_SOURCE_SPECIFIC_REDISTRIBUTION_RIGHTS",
+  "admitted_full_text_sources": {
+    "hadeethenc": {
+      "provider": "HadeethEnc.com",
+      "languages": [
+        "ar",
+        "en",
+        "ur",
+        "hi"
+      ],
+      "evidence_files": [
+        "source-vault/hadith/hadeethenc/TERMS.md",
+        "source-vault/hadith/hadeethenc/current/manifest.json"
+      ],
+      "status": "ADMITTED",
+      "rule": "Use official numeric HadeethEnc identity only; preserve wording, version, source and grade attribution."
+    }
+  },
+  "metadata_only_or_blocked": {
+    "sunnah.com": {
+      "status": "NOT_A_RUNTIME_OR_BUILD_DEPENDENCY",
+      "reason": "No directly redistributable local full-corpus grant is installed. Website scraping is forbidden by Aaris policy."
+    },
+    "fawazahmed0/hadith-api": {
+      "status": "FULL_NON_ARABIC_TEXT_BLOCKED",
+      "reason": "Repository packaging licence does not establish redistribution rights for third-party modern Bukhari/Muslim translations; independent datasets classify those rows as translator-held proprietary text."
+    },
+    "quranlab/hadith-full-collection-translations": {
+      "status": "FULL_NON_ARABIC_TEXT_BLOCKED",
+      "reason": "Dataset licence notice describes full-collection translations as copyrighted/reference material rather than open full text."
+    }
+  },
+  "eligible_future_sources": [
+    "Explicit CC0/CC-BY/compatible grant from the translation rights holder",
+    "Verified public-domain translation with machine-readable source and stable edition identity",
+    "Publisher/translator redistribution permission recorded verbatim in the source vault"
+  ],
+  "rule": "Popularity, public web access, a repository-level software licence, or a download button is not sufficient evidence to redistribute a translation in the APK."
+}

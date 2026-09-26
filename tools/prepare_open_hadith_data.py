@@ -355,6 +355,13 @@ def main():
         "require_catalog_complete": False,
         "runtime_network_required": False,
         "language_coverage": ["ar", "en", "ur", "hi"],
+        "translation_rights": {
+            "status": "ADMITTED",
+            "source": "HadeethEnc.com",
+            "languages": ["en", "ur", "hi"],
+            "evidence_files": [hadeethenc["license_file"]],
+            "rule": "Official HadeethEnc source wording is preserved unchanged with source/version attribution."
+        },
         "require_vowel_marks_collection_ids": expected_ids,
         "vocalization": {
             "origin": "published-upstream",

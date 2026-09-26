@@ -8,6 +8,7 @@ clips; timestamp slicing of a full-Surah recording is forbidden.
 import json
 import re
 from pathlib import Path
+from check_hadith_translation_rights import main as check_hadith_translation_rights
 
 ROOT=Path(__file__).resolve().parents[1]
 MANIFEST=ROOT/"app/src/main/AndroidManifest.xml"
@@ -39,6 +40,7 @@ def fail(message):
 
 
 def main():
+    check_hadith_translation_rights()
     manifest=MANIFEST.read_text(encoding="utf-8")
     if manifest.count("android.permission.INTERNET")!=1:
         fail("on-demand pronunciation requires exactly one INTERNET permission")

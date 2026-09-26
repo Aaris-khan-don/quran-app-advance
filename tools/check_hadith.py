@@ -150,6 +150,11 @@ def main():
         assert counts == expected_all, (counts, expected_all)
         assert prepared_manifest["runtime_network_required"] is False
         assert set(prepared_manifest["language_coverage"]) == {"ar", "en", "hi", "ur"}
+        rights=prepared_manifest["translation_rights"]
+        assert rights["status"] == "ADMITTED"
+        assert rights["source"] == "HadeethEnc.com"
+        assert set(rights["languages"]) == {"en", "ur", "hi"}
+        assert rights["evidence_files"] == [prepared_manifest["license_files"][1]]
         assert prepared_manifest["vocalization"]["generated"] is False
         assert prepared_manifest["vocalization"]["records_with_vowel_marks"] == core_total
         assert prepared_manifest["required_collection_ids"] == CORE_IDS + ["hadeethenc"]
@@ -171,6 +176,7 @@ def main():
         assert generated["collections"] == 10
         assert generated["records"] == final_total
         assert set(generated["language_coverage"]) == {"ar", "en", "hi", "ur"}
+        assert generated["translation_rights"] == rights
         assert generated["runtime_network_required"] is False
         assert generated["vocalized_required_collection_ids"] == CORE_IDS
         assert generated["arabic_records_with_vowel_marks"] >= core_total
