@@ -253,6 +253,53 @@ def main():
                 "SELECT count(*) FROM hadith WHERE collection_id<>'hadeethenc' "
                 "AND source_ref LIKE 'HadeethEnc.com%'"
             ).fetchone()[0] == 0
+
+        translated_expected = {
+            'bukhari_fawaz_en': (7580, 'Muhsin Khan'),
+            'muslim_fawaz_en': (7360, 'Abdul Hamid Siddiqui'),
+        }
+        assert hmanifest.get('translated_sahih_record_counts') == {
+            key: value[0] for key, value in translated_expected.items()
+        }, 'Translated Sahih record-count contract drift'
+        assert hmanifest.get('translated_sahih_translators') == {
+            key: value[1] for key, value in translated_expected.items()
+        }, 'Translated Sahih translator attribution drift'
+        assert hmanifest.get('translated_sahih_identity_policy') == (
+            'Separate edition spine; exact Arabic/English record-id parity only; '
+            'never fuzzy-map onto Open-Hadith-Data.'
+        )
+        for collection_id, (expected_count, translator) in translated_expected.items():
+            assert hdb.execute(
+                'SELECT count(*) FROM collection WHERE id=?', (collection_id,)
+            ).fetchone()[0] == 1
+            assert hdb.execute(
+                'SELECT count(*) FROM hadith WHERE collection_id=?', (collection_id,)
+            ).fetchone()[0] == expected_count
+            assert hdb.execute(
+                "SELECT count(*) FROM hadith WHERE collection_id=? AND trim(coalesce(english,''))<>''",
+                (collection_id,)
+            ).fetchone()[0] == expected_count
+            assert hdb.execute(
+                "SELECT count(*) FROM hadith WHERE collection_id=? "
+                "AND source_ref NOT LIKE ?",
+                (collection_id, f'%English translation: {translator}%')
+            ).fetchone()[0] == 0
+            sample = hdb.execute(
+                "SELECT rowid,english FROM hadith WHERE collection_id=? "
+                "AND trim(coalesce(english,''))<>'' ORDER BY rowid LIMIT 1",
+                (collection_id,)
+            ).fetchone()
+            assert sample is not None
+            tokens = [token for token in hadith_search_text(sample[1]).split() if len(token) >= 3]
+            assert tokens and any(hdb.execute(
+                'SELECT 1 FROM search_token WHERE hadith_rowid=? AND token=? LIMIT 1',
+                (sample[0], token)
+            ).fetchone() for token in tokens[:12]), f'{collection_id} English translation missing from search index'
+
+        assert hdb.execute(
+            "SELECT count(*) FROM hadith WHERE collection_id IN ('bukhari','muslim') "
+            "AND source_ref LIKE 'fawazahmed0/hadith-api%'"
+        ).fetchone()[0] == 0, 'Translated edition text must never overwrite core Bukhari/Muslim rows'
         hdb.close()
     android = '{http://schemas.android.com/apk/res/android}'
     android_manifest = ET.parse(ROOT / 'app/src/main/AndroidManifest.xml').getroot()
