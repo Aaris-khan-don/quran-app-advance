@@ -110,7 +110,7 @@ def build():
                      grader TEXT NOT NULL, source_version TEXT NOT NULL);
     ''')
     db.executemany('INSERT INTO surah VALUES(?,?,?,?,?,?)', suras)
-    unmatched, mapped, word_count = [], 0, 0
+    unmatched, mapped, word_count, backup_verified_ayahs = [], 0, 0, 0
     bismillah = rows[0][2]
     bismillah_shadow = [shadow(token[2]) for token in source_words(bismillah)]
     if len(bismillah_shadow) != 4:
@@ -138,7 +138,12 @@ def build():
         valid = len(body) == len(candidates) and all(
             shadow(tok[2]) == shadow(arabic.get(key, ''))
             for tok, (_, key) in zip(body, candidates))
-        if not valid:
+        if valid:
+            # Second-source verification lane: the hash-locked Quran.com/Data-Quran
+            # Uthmani word coordinates agree with this Tanzil ayah body after comparison-only
+            # mark folding. Verification never replaces or rewrites canonical Tanzil display text.
+            backup_verified_ayahs += 1
+        else:
             unmatched.append({'ayah': aid, 'source_words': len(body), 'gloss_words': len(candidates),
                               'reason': 'word count or Arabic parity mismatch; no body gloss attached'})
         for i, (start, end, token) in enumerate(tokens):
@@ -161,6 +166,11 @@ def build():
                         f'data-quran:023b2f59:{key}' if key else None,
                         mapping_state))
             word_count += 1
+    if backup_verified_ayahs + len(unmatched) != 6236:
+        raise ValueError(
+            f'Quran second-source accounting failed: '
+            f'{backup_verified_ayahs}+{len(unmatched)} != 6236'
+        )
     (ASSETS/'licenses').mkdir(exist_ok=True)
     copyright_start = raw.read_text().index('#  Tanzil Quran Text')
     notice = '\n'.join(line.removeprefix('#').removeprefix(' ') for line in raw.read_text()[copyright_start:].splitlines()
@@ -177,6 +187,10 @@ def build():
     (ASSETS/'licenses/ATTRIBUTION.txt').write_text(attribution)
     for k, v in {'pack_id':'quran-core-1', 'raw_sha256':RAW_SHA,'quran_source':'https://tanzil.net/',
                  'gloss_status':'SOURCE_IMPORTED_NOT_INDEPENDENTLY_REVIEWED',
+                 'backup_quran_source':'Data Quran mirror of Quran.com Uthmani word text',
+                 'backup_quran_policy':'SECOND_SOURCE_VERIFICATION_ONLY; TANZIL_REMAINS_CANONICAL',
+                 'backup_quran_verified_ayahs':str(backup_verified_ayahs),
+                 'backup_quran_unverified_ayahs':str(len(unmatched)),
                  'distribution':'NON_COMMERCIAL_PREVIEW','attribution':attribution}.items():
         db.execute('INSERT INTO provenance VALUES(?,?)', (k, v))
     db.commit()
@@ -213,12 +227,26 @@ def build():
                 'unmapped_ayah_count':len(unmatched), 'distribution':'NON_COMMERCIAL_PREVIEW',
                 'review_status':'SOURCE_IMPORTED; linguistic review pending',
                 'gloss_source_commit':'023b2f59edcf5cea0f4218a50039c6e6fc7154bc',
-                'builder_version':'1','signature':None,'update_policy':'APK_BUNDLED_ONLY',
+                'backup_quran_source':'Data Quran mirror of Quran.com Uthmani word text',
+                'backup_quran_source_commit':'023b2f59edcf5cea0f4218a50039c6e6fc7154bc',
+                'backup_quran_word_text_sha256':lock['source_sha256']['data-quran/word-text/uthmani-qurancom.json'],
+                'backup_quran_verified_ayahs':backup_verified_ayahs,
+                'backup_quran_unverified_ayahs':len(unmatched),
+                'backup_quran_policy':'SECOND_SOURCE_VERIFICATION_ONLY; TANZIL_REMAINS_CANONICAL',
+                'builder_version':'2','signature':None,'update_policy':'APK_BUNDLED_ONLY',
                 'sources':{relative:digest(VAULT/relative) for relative in sorted(lock['source_sha256'])}}
     (ASSETS/'content-manifest.json').write_text(json.dumps(manifest, indent=2)+'\n')
-    report = {'summary':{k:manifest[k] for k in ('surahs','ayahs','words','source_aligned_words','audio_alignment_words','audio_deferred_text_aligned_words','unmapped_ayah_count')},
+    report = {'summary':{k:manifest[k] for k in (
+                  'surahs','ayahs','words','source_aligned_words','audio_alignment_words',
+                  'audio_deferred_text_aligned_words','unmapped_ayah_count',
+                  'backup_quran_verified_ayahs','backup_quran_unverified_ayahs')},
+              'backup_source':{
+                  'name':manifest['backup_quran_source'],
+                  'commit':manifest['backup_quran_source_commit'],
+                  'sha256':manifest['backup_quran_word_text_sha256'],
+                  'policy':manifest['backup_quran_policy']},
               'unmapped':unmatched,
-              'policy':'Fail closed per ayah; never shift word mappings after a mismatch. Text-aligned words excluded from the pinned audio v1 identity remain explicitly marked until replacement audio containers are published.'}
+              'policy':'Fail closed per ayah; never shift word mappings after a mismatch. The Quran.com/Data-Quran word text is a second-source verification lane only and never overwrites canonical Tanzil display text. Text-aligned words excluded from the pinned audio v1 identity remain explicitly marked until replacement audio containers are published.'}
     (ROOT/'docs/content-validation.json').write_text(json.dumps(report, indent=2)+'\n')
     print(json.dumps(report['summary']))
     print('Pack SHA-256:', manifest['sqlite_sha256'])

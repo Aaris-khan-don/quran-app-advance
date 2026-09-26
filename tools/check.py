@@ -107,6 +107,14 @@ def main():
     assert audio_words == 77326, 'Canonical Quran audio word count changed'
     assert manifest.get('audio_alignment_words') == audio_words, 'Audio alignment word metadata mismatch'
     assert manifest.get('audio_alignment_sha256') == audio_alignment.hexdigest(), 'Audio semantic alignment hash mismatch'
+    assert manifest.get('backup_quran_policy') == 'SECOND_SOURCE_VERIFICATION_ONLY; TANZIL_REMAINS_CANONICAL', 'Quran backup source must remain verification-only'
+    assert manifest.get('backup_quran_source') == 'Data Quran mirror of Quran.com Uthmani word text', 'Quran backup source identity drift'
+    assert manifest.get('backup_quran_word_text_sha256') == manifest['sources']['data-quran/word-text/uthmani-qurancom.json'], 'Quran backup source hash drift'
+    assert manifest.get('backup_quran_verified_ayahs', -1) + manifest.get('backup_quran_unverified_ayahs', -1) == 6236, 'Quran second-source coverage accounting must span all ayahs'
+    assert manifest.get('backup_quran_unverified_ayahs') == manifest.get('unmapped_ayah_count'), 'Second-source mismatches must stay fail-closed with word alignment'
+    subprocess.run(
+        [sys.executable, str(ROOT / 'tools/check_sunnah_importer.py')],
+        check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
 
     translation_manifest = json.loads((assets / 'translations-manifest.json').read_text())
     translation_pack = assets / 'translations.sqlite'
