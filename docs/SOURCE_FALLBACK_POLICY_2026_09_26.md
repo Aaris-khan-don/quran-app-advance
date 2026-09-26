@@ -25,39 +25,40 @@ not treated as proof of correctness.
 
 Source priority is a provenance policy, **not an authenticity ranking**.
 
-1. **Preferred acquisition:** official Sunnah.com API, only with an API key and applicable
-   offline/redistribution permission evidence. Website scraping is not used.
-2. Raw official responses are archived before normalization. Collection, book, chapter, Hadith
-   number, language bodies, URNs, grades, source version and checksums are preserved.
-3. The importer stores English, Urdu and Bangla in their stable source columns. Any additional
-   official API language — including Hindi if Sunnah.com exposes it — is stored in the existing
-   source-attributed translation layer, without a schema fork.
-4. **Fallback when no official Sunnah pack is installed:** pinned Open-Hadith-Data supplies the
-   core-nine Arabic corpus and official HadeethEnc snapshots supply their own English/Urdu/Hindi
-   translated encyclopedia collection. These remain distinct evidence collections; no fuzzy
-   narration-to-narration translation attachment is allowed.
-5. HadeethEnc translations are joined across its language workbooks only by HadeethEnc's own
-   numeric ID plus Arabic identity gate. Mismatches are quarantined.
+1. **Canonical Arabic core:** pinned Open-Hadith-Data supplies the local vocalized core-nine corpus.
+2. **Bukhari/Muslim translation expansion:** a pinned, locally vendored
+   `fawazahmed0/hadith-api` snapshot supplies Arabic witness editions plus English/Urdu editions.
+   Translation rows are never joined by edition number alone because numbering schemes differ.
+   The translated edition's Arabic row must uniquely match one canonical Arabic record before its
+   translation is attached.
+3. Bukhari English is attributed to Muhsin Khan and Muslim English to Abdul Hamid Siddiqui from
+   pinned upstream edition metadata. Urdu attribution evidence is recorded separately in the source
+   manifest; it is never inferred merely from popularity.
+4. **Hindi and curated multilingual fallback:** official HadeethEnc snapshots remain the verified
+   English/Urdu/Hindi translated encyclopedia lane. HadeethEnc records stay distinct unless an
+   explicit source identity is available; no fuzzy narration-to-narration join is permitted.
+5. Any translated row without an Arabic witness, any non-unique Arabic match, or any ambiguous
+   identity is quarantined rather than displayed on a core record.
 6. Grades remain attributed assertions with grader/source version; translation presence never
    changes a Hadith grade.
 
 ## Release selection
 
-The release builder already implements the desired failover:
+Normal releases are built entirely from checked-in local evidence:
 
 ```text
-verified source-vault/hadith/active manifest
-        -> build official active pack
-otherwise
-pinned Open-Hadith-Data + HadeethEnc
-        -> build verified offline fallback pack
+Open-Hadith-Data vocalized Arabic core
+        + pinned Bukhari/Muslim Arabic-witness translation snapshot
+        + HadeethEnc Arabic/English/Urdu/Hindi
+        -> verified offline Hadith pack
 ```
 
-A broken or incomplete explicit pack must fail verification; it must not silently downgrade after
-being selected.
+A broken or incomplete source pack fails verification. There is no runtime translation fetch and no
+silent downgrade to an unverified web source.
 
 ## Sunnah.com access
 
-Official API access was requested on 2026-09-26 in `sunnah-com/api#3930`. The API key must stay
-outside Git and outside the Android APK. When permission is granted, acquisition is a maintainer-side
-snapshot step; normal builds and runtime remain offline.
+Sunnah.com is **not a dependency** for the app or release build. The earlier API-access request was
+closed on 2026-09-26. A Sunnah.com source would be considered again only if a directly usable local
+dataset with clear redistribution terms becomes available; Aaris does not scrape the website and
+does not wait for API access.
