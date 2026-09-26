@@ -666,6 +666,7 @@ def build(source_dir: Path, output: Path):
             "editorial_translations": counters["translation"],
             "search_contexts": counters["context"],
             "language_coverage": sorted(languages),
+            "translation_rights": manifest.get("translation_rights"),
             "imported_translation_record_counts": coverage,
             "arabic_records_with_vowel_marks": marked,
             "vocalization_note": "Presence of some marks does not establish complete or reviewed vocalization.",
