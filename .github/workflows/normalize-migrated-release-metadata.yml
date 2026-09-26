@@ -1,0 +1,25 @@
+name: Normalize migrated release metadata
+
+on:
+  push:
+    branches:
+      - 'audit/normalize-release-metadata-20260926'
+
+permissions:
+  contents: write
+
+jobs:
+  normalize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Match source release metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          AUDIO_ID="$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/quran-word-audio-muallim-v1-9796e08" --jq '.id')"
+          gh api --method PATCH "repos/$GITHUB_REPOSITORY/releases/$AUDIO_ID"             -f name='Aaris Quran isolated Muallim word audio v1'             -f body='114 on-demand Surah containers built byte-for-byte from pinned isolated Ogg/Opus word clips. No full-Surah timestamp slicing and no re-encoding.'             -f target_commitish='b9627755d9a0cba4aaa69da64aebfbbcfdfc7fd8' >/dev/null
+
+          APK_ID="$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/aarish-kingdom-latest" --jq '.id')"
+          gh api --method PATCH "repos/$GITHUB_REPOSITORY/releases/$APK_ID"             -f name='Aarish Kingdom — Latest APK'             -f body='Validated reproducible release build from committed source. SHA-256: 68876b3c9b3060fbc3c8c73fcc5cc048fae1a82b6e7f6a55842811d059c9d78d'             -f target_commitish='47ca35d502a808124cfdc06e9c7dd8f6d88cb9f6' >/dev/null
