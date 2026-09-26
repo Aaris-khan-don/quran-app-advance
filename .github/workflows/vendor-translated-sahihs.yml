@@ -37,7 +37,7 @@ jobs:
       - name: Commit immutable source snapshot
         run: |
           set -euo pipefail
-          if git diff --quiet -- source-vault/hadith/fawaz-translated-sahihs; then
+          if [[ -z "$(git status --porcelain -- source-vault/hadith/fawaz-translated-sahihs)" ]]; then
             echo "Pinned source snapshot already present."
             exit 0
           fi
