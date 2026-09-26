@@ -19,6 +19,7 @@ import re
 import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
+from translated_sahih_source import prepare as prepare_translated_sahihs
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -337,19 +338,45 @@ def main():
         "snapshot": hadeethenc["source_manifest"],
     }
 
+    # Complete English Bukhari/Muslim translations use a separate edition spine because
+    # their published numbering differs from Open-Hadith-Data. Arabic/English are aligned
+    # only within the same pinned upstream edition; never fuzzy-joined onto core-nine rows.
+    translated_sahihs = prepare_translated_sahihs(output)
+    files.update(translated_sahihs["files"])
+    for collection_id, record_count in translated_sahihs["record_counts"].items():
+        counts[collection_id] = record_count
+        mark_counts[collection_id] = 0
+    source_inventory["translated_sahih_english"] = {
+        "provider": "fawazahmed0/hadith-api",
+        "upstream_commit": translated_sahihs["upstream_commit"],
+        "record_counts": translated_sahihs["record_counts"],
+        "translators": translated_sahihs["translators"],
+        "collections": translated_sahihs["source_inventory"],
+    }
+    source_versions += "; translated Sahih " + translated_sahihs["upstream_commit"]
+    content_version += "-ts-" + translated_sahihs["upstream_commit"][:12]
+
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com",
+        "source_name": "Open-Hadith-Data + HadeethEnc.com + translated Sahih editions",
         "source_version": source_versions,
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
             "HadeethEnc: official download/republication policy with unchanged source text, "
-            "source/version attribution and current-version maintenance."
+            "source/version attribution and current-version maintenance. "
+            "Translated Sahih editions: pinned fawazahmed0/hadith-api source repository "
+            "with its recorded Unlicense file; translator attribution preserved from edition metadata."
         ),
-        "license_files": ["LICENSES/ODBL.txt", hadeethenc["license_file"]],
+        "license_files": [
+            "LICENSES/ODBL.txt",
+            hadeethenc["license_file"],
+            translated_sahihs["license_file"],
+        ],
         "files": files,
-        "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
+        "required_collection_ids": (
+            expected_ids + [hadeethenc["collection_id"]] + translated_sahihs["collection_ids"]
+        ),
         "exact_collection_set": True,
         "record_number_unique_within_collection": True,
         "require_catalog_complete": False,
@@ -368,6 +395,12 @@ def main():
         "hadeethenc_translation_record_counts": hadeethenc["translation_counts"],
         "hadeethenc_search_context_counts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld_translation_ids": hadeethenc["withheld_translation_ids"],
+        "translated_sahih_record_counts": translated_sahihs["record_counts"],
+        "translated_sahih_translators": translated_sahihs["translators"],
+        "translated_sahih_identity_policy": (
+            "Separate edition spine; exact Arabic/English record-id parity only; "
+            "never fuzzy-map onto Open-Hadith-Data."
+        ),
         "source_inventory": source_inventory,
     }
     (output / "manifest.json").write_text(
@@ -382,6 +415,8 @@ def main():
         "hadeethenc_translations": hadeethenc["translation_counts"],
         "hadeethenc_search_contexts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld": hadeethenc["withheld_translation_ids"],
+        "translated_sahih_records": translated_sahihs["record_counts"],
+        "translated_sahih_translators": translated_sahihs["translators"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))
 
