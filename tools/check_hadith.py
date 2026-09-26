@@ -22,7 +22,7 @@ from prepare_open_hadith_data import (
 )
 from build_hadith import normalize_arabic, search_text
 from hadeethenc_xlsx import parse_workbook, source_identity
-from hadeethenc_core_links import exact_word_span, explicit_core_references
+from hadeethenc_core_links import exact_word_span, load_reference_crosswalk
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -35,14 +35,6 @@ CORE_IDS = [
 
 def check_rejections(scratch):
     """Swapped narrations and dropped marks must not be accepted as a source update."""
-    # HadeethEnc bibliography coordinates are not Hadith numbers. The terminal pure-number
-    # parenthesis is the record number; compact colon/dash references remain supported too.
-    assert explicit_core_references({
-        "takhrij": "صحيح مسلم (4/ 1994) (2577)، سنن الترمذي (4/ 312) (2626)."
-    }) == [("muslim", "2577"), ("tirmidhi", "2626")]
-    assert explicit_core_references({
-        "takhrij": "صحيح البخاري: 676، سنن أبي داود - 1234"
-    }) == [("bukhari", "676"), ("abudawud", "1234")]
     path = scratch / "fixture.csv.gz"
     baseline = {"1": "إنما الأعمال بالنيات"}
     correct = "\u200f إِنَّمَا  الْأَعْمَالُ بِالنِّيَّاتِ \u200f"
@@ -133,6 +125,9 @@ def main():
         raise SystemExit(f"Unexpected pinned record total: {core_total}")
 
     hadeethenc_manifest, hadeethenc, he_withheld = checked_hadeethenc()
+    reference_crosswalk, reference_crosswalk_stats = load_reference_crosswalk()
+    assert set(reference_crosswalk) <= set(hadeethenc["ar"]["records"])
+    assert reference_crosswalk_stats["crosswalk_rows"] > 0
     he_count = len(hadeethenc["ar"]["records"])
     he_translation_counts = {
         language: len(hadeethenc[language]["records"]) - len(he_withheld[language])
@@ -249,8 +244,8 @@ def main():
                 he_id = match.group(1)
                 assert he_id in hadeethenc["ar"]["records"]
                 source_row = hadeethenc["ar"]["records"][he_id]
-                assert (collection_id, number) in explicit_core_references(source_row), (
-                    "Core translation lacks an explicit HadeethEnc numbered reference",
+                assert (collection_id, number) in reference_crosswalk[he_id], (
+                    "Core translation lacks a pinned HadeethEnc numbered reference",
                     collection_id, number, he_id,
                 )
                 assert exact_word_span(source_row["arabic"], core_arabic), (
@@ -260,7 +255,7 @@ def main():
                 upstream = hadeethenc[language]["records"].get(he_id)
                 assert upstream and he_id not in he_withheld[language]
                 assert text == upstream["translation"]
-                assert "explicit HadeethEnc numbered reference + strict Arabic word-sequence identity" in source_ref
+                assert "pinned HadeethEnc reference metadata + strict Arabic word-sequence identity" in source_ref
                 actual_core_counts[collection_id][language] += 1
             assert actual_core_counts == core_link_counts
 
