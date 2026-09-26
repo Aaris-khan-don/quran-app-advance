@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
 """Safely link official HadeethEnc translations onto matching core-nine Hadith records.
 
-This module is a network-free build helper. It never fuzzy-matches translations. A link is
-accepted only when HadeethEnc itself gives an explicit numbered reference to a supported
-collection and the referenced core record contains the same Arabic word sequence after
-layout-only/punctuation/vowel-mark normalization. Ambiguous or mismatching candidates are
-withheld.
+This module is a network-free build helper. Translation and Arabic wording always come from the
+checked-in, SHA-256 locked official HadeethEnc XLSX snapshots. A small checked-in reference-only
+crosswalk supplies collection/number metadata that the XLSX export omits. The crosswalk contains no
+Hadith or translation text.
+
+A core link is accepted only when:
+1. the crosswalk names an explicit supported collection + record number for that HadeethEnc id;
+2. that id exists in the current official Arabic workbook;
+3. the referenced core record contains the same Arabic word sequence after layout-only,
+   punctuation and vowel-mark normalization; and
+4. exactly one candidate matches.
+
+There is no fuzzy, semantic or guessed cross-edition mapping.
 """
 from __future__ import annotations
 
@@ -21,50 +29,12 @@ from hadeethenc_xlsx import parse_workbook, source_identity
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "source-vault" / "hadith" / "hadeethenc" / "current"
 TERMS = ROOT / "source-vault" / "hadith" / "hadeethenc" / "TERMS.md"
+CROSSWALK = ROOT / "source-vault" / "hadith" / "hadeethenc" / "reference-crosswalk.json"
 LANGS = ("ar", "en", "ur", "hi")
-
-REFERENCE_PATTERNS = {
-    # HadeethEnc renders compact references as "[صحيح مسلم: 2577]" on some surfaces,
-    # while the source workbook/reference list commonly uses "صحيح مسلم (4/ 1994) (2577)".
-    # The second pattern deliberately accepts only a final pure-numeric parenthesis before a
-    # reference separator/end, so page coordinates such as "(4/ 1994)" cannot become Hadith ids.
-    "bukhari": (
-        r"صحيح\s+البخاري\s*[-–—:]\s*(\d+)",
-        r"صحيح\s+البخاري[^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-    "muslim": (
-        r"صحيح\s+مسلم\s*[-–—:]\s*(\d+)",
-        r"صحيح\s+مسلم[^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-    "abudawud": (
-        r"سنن\s+(?:أبي|ابي)\s+داود\s*[-–—:]\s*(\d+)",
-        r"سنن\s+(?:أبي|ابي)\s+داود[^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-    "tirmidhi": (
-        r"(?:سنن|جامع)\s+الترمذي\s*[-–—:]\s*(\d+)",
-        r"(?:سنن|جامع)\s+الترمذي[^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-    "nasai": (
-        r"(?:سنن\s+)?(?:النسائي|النسائى)\s*[-–—:]\s*(\d+)",
-        r"(?:سنن\s+)?(?:النسائي|النسائى)[^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-    "ibnmajah": (
-        r"سنن\s+ابن\s+ماج[هة]\s*[-–—:]\s*(\d+)",
-        r"سنن\s+ابن\s+ماج[هة][^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-    "malik": (
-        r"موطأ\s+(?:الإمام\s+)?مالك\s*[-–—:]\s*(\d+)",
-        r"موطأ\s+(?:الإمام\s+)?مالك[^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-    "ahmad": (
-        r"مسند\s+(?:الإمام\s+)?أحمد\s*[-–—:]\s*(\d+)",
-        r"مسند\s+(?:الإمام\s+)?أحمد[^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-    "darimi": (
-        r"سنن\s+الدارمي\s*[-–—:]\s*(\d+)",
-        r"سنن\s+الدارمي[^،؛,.;\n]{0,120}?\((\d+)\)(?=\s*(?:[،؛,.;]|$))",
-    ),
-}
+CORE_IDS = (
+    "bukhari", "muslim", "nasai", "abudawud", "tirmidhi",
+    "ibnmajah", "malik", "ahmad", "darimi",
+)
 
 
 def sha256(path: Path) -> str:
@@ -110,16 +80,62 @@ def exact_word_span(source_arabic: str, core_arabic: str) -> bool:
     return f" {shorter} " in f" {longer} "
 
 
-def explicit_core_references(row: dict) -> list[tuple[str, str]]:
-    takhrij = str(row.get("takhrij") or "").strip()
-    found = []
-    for collection_id, patterns in REFERENCE_PATTERNS.items():
-        for pattern in patterns:
-            for match in re.finditer(pattern, takhrij):
-                ref = (collection_id, str(int(match.group(1))))
-                if ref not in found:
-                    found.append(ref)
-    return found
+def load_reference_crosswalk() -> tuple[dict[str, list[tuple[str, str]]], dict]:
+    if not CROSSWALK.is_file():
+        raise ValueError("HadeethEnc reference crosswalk is missing")
+    data = json.loads(CROSSWALK.read_text(encoding="utf-8"))
+    if data.get("schema") != 1 or data.get("provider") != "HadeethEnc.com":
+        raise ValueError("Unsupported HadeethEnc reference crosswalk")
+    provenance = data.get("provenance") or {}
+    for key in ("mirror_repository", "mirror_commit", "mirror_path", "mirror_blob_sha1", "origin"):
+        if not str(provenance.get(key) or "").strip():
+            raise ValueError(f"HadeethEnc reference crosswalk provenance missing {key}")
+    if not re.fullmatch(r"[0-9a-f]{40}", str(provenance["mirror_commit"])):
+        raise ValueError("HadeethEnc reference crosswalk has invalid upstream commit")
+    if not re.fullmatch(r"[0-9a-f]{40}", str(provenance["mirror_blob_sha1"])):
+        raise ValueError("HadeethEnc reference crosswalk has invalid upstream blob SHA")
+
+    rows = data.get("rows")
+    if not isinstance(rows, list) or not rows:
+        raise ValueError("HadeethEnc reference crosswalk contains no rows")
+    if int(data.get("rows_with_machine_refs") or 0) != len(rows):
+        raise ValueError("HadeethEnc reference crosswalk row count mismatch")
+
+    by_id: dict[str, list[tuple[str, str]]] = {}
+    candidate_counts = {collection_id: 0 for collection_id in CORE_IDS}
+    for row in rows:
+        hid = str(row.get("id") or "").strip()
+        if not re.fullmatch(r"\d+", hid) or hid in by_id:
+            raise ValueError(f"Invalid/duplicate HadeethEnc crosswalk id {hid!r}")
+        refs = row.get("refs")
+        if not isinstance(refs, list) or not refs:
+            raise ValueError(f"HadeethEnc crosswalk id {hid} has no references")
+        parsed = []
+        seen = set()
+        for ref in refs:
+            collection_id = str(ref.get("collection") or "").strip()
+            number = str(ref.get("number") or "").strip()
+            if collection_id not in CORE_IDS or not re.fullmatch(r"\d+", number) or int(number) < 1:
+                raise ValueError(f"Invalid HadeethEnc crosswalk reference for id {hid}: {ref!r}")
+            key = (collection_id, str(int(number)))
+            if key in seen:
+                raise ValueError(f"Duplicate HadeethEnc crosswalk reference for id {hid}: {key}")
+            seen.add(key)
+            parsed.append(key)
+            candidate_counts[collection_id] += 1
+        by_id[hid] = parsed
+
+    declared_counts = data.get("collection_candidate_counts") or {}
+    if {key: int(declared_counts.get(key, -1)) for key in CORE_IDS} != candidate_counts:
+        raise ValueError("HadeethEnc reference crosswalk collection counts changed")
+
+    return by_id, {
+        "crosswalk_rows": len(rows),
+        "crosswalk_candidate_counts": candidate_counts,
+        "crosswalk_provenance": provenance,
+        "crosswalk_sha256": sha256(CROSSWALK),
+        "rows_source_count": int(data.get("rows_source_count") or 0),
+    }
 
 
 def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
@@ -175,13 +191,21 @@ def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
             if source_identity(row["arabic"]) != source_identity(canonical[hid]["arabic"])
         }
 
+    crosswalk, crosswalk_stats = load_reference_crosswalk()
+    extra_crosswalk_ids = sorted(set(crosswalk) - set(canonical), key=int)
+    if extra_crosswalk_ids:
+        raise ValueError(
+            "HadeethEnc reference crosswalk has ids absent from the official Arabic workbook: "
+            + ", ".join(extra_crosswalk_ids[:10])
+        )
+
     candidates: dict[tuple[str, str], list[dict]] = {}
     referenced_rows = 0
-    for hid in sorted(canonical, key=int):
+    translated_rows = 0
+    for hid in sorted(crosswalk, key=int):
+        refs = crosswalk[hid]
         source = canonical[hid]
-        refs = explicit_core_references(source)
-        if not refs:
-            continue
+        referenced_rows += 1
         translations = []
         for language in ("en", "ur", "hi"):
             translated = parsed[language].get(hid)
@@ -200,7 +224,7 @@ def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
             })
         if not translations:
             continue
-        referenced_rows += 1
+        translated_rows += 1
         for key in refs:
             candidates.setdefault(key, []).append({
                 "hadeethenc_id": hid,
@@ -210,8 +234,10 @@ def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
 
     return candidates, {
         "candidate_reference_keys": len(candidates),
-        "candidate_hadeethenc_rows": referenced_rows,
+        "candidate_hadeethenc_rows": translated_rows,
+        "reference_crosswalk_rows": referenced_rows,
         "versions": versions,
+        **crosswalk_stats,
     }
 
 
@@ -243,8 +269,8 @@ def link_for_core_record(
             "status": item["status"],
             "source_ref": (
                 item["source_ref"]
-                + f" · linked to {collection_id}:{record_number} by explicit HadeethEnc "
-                  "numbered reference + strict Arabic word-sequence identity"
+                + f" · linked to {collection_id}:{record_number} by pinned HadeethEnc "
+                  "reference metadata + strict Arabic word-sequence identity"
             ),
         })
     return {
