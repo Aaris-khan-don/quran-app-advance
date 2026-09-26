@@ -19,6 +19,7 @@ import re
 import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
+from hadeethenc_core_links import link_for_core_record, verified_candidates
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -212,6 +213,18 @@ def main():
             "vocalized": item["vocalized"],
         }
 
+    # HadeethEnc may explicitly cite a core-nine collection + record number. Those official
+    # references become translation candidates, but they are attached only after the referenced
+    # Open-Hadith-Data narration passes a strict Arabic word-sequence identity check.
+    core_translation_candidates, core_translation_source_stats = verified_candidates()
+    core_translation_counts = {
+        collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in expected_ids
+    }
+    core_translation_linked_records = 0
+    core_translation_unmatched_records = 0
+    core_translation_ambiguous_records = 0
+    core_translation_candidate_keys_seen = set()
+
     if output.exists():
         shutil.rmtree(output)
     records_dir = output / "records"
@@ -262,7 +275,18 @@ def main():
                 last_number = number
 
                 hid = f"H:{collection_id}:{edition}:0:{number}"
-                out.write(compact({
+                candidate_key = (collection_id, number)
+                candidates = core_translation_candidates.get(candidate_key, [])
+                if candidates:
+                    core_translation_candidate_keys_seen.add(candidate_key)
+                linked = link_for_core_record(
+                    candidates, hid, collection_id, number, arabic
+                )
+                references = [
+                    {"scheme": "open-hadith-data", "value": f"{collection_id}:{number}"}
+                ]
+                references.extend(linked["references"])
+                row = {
                     "type": "hadith",
                     "id": hid,
                     "collection_id": collection_id,
@@ -272,10 +296,20 @@ def main():
                     "record_kind": "hadith",
                     "arabic": arabic,
                     "source_ref": f"Open-Hadith-Data:{collection_id}:{number}",
-                    "references": [
-                        {"scheme": "open-hadith-data", "value": f"{collection_id}:{number}"}
-                    ],
-                }) + "\n")
+                    "references": references,
+                }
+                editorial = linked["editorial_translations"]
+                if editorial:
+                    row["editorial_translations"] = editorial
+                    core_translation_linked_records += 1
+                    for translation in editorial:
+                        core_translation_counts[collection_id][translation["language"]] += 1
+                elif candidates:
+                    if linked["status"] == "ambiguous":
+                        core_translation_ambiguous_records += 1
+                    else:
+                        core_translation_unmatched_records += 1
+                out.write(compact(row) + "\n")
                 count += 1
 
             if count == 0:
@@ -368,6 +402,20 @@ def main():
         "hadeethenc_translation_record_counts": hadeethenc["translation_counts"],
         "hadeethenc_search_context_counts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld_translation_ids": hadeethenc["withheld_translation_ids"],
+        "core_linked_translation_record_counts": core_translation_counts,
+        "hadeethenc_core_link_stats": {
+            **core_translation_source_stats,
+            "linked_core_records": core_translation_linked_records,
+            "unmatched_core_records": core_translation_unmatched_records,
+            "ambiguous_core_records": core_translation_ambiguous_records,
+            "candidate_keys_not_present_in_core_edition": (
+                len(core_translation_candidates) - len(core_translation_candidate_keys_seen)
+            ),
+            "match_policy": (
+                "Explicit numbered HadeethEnc core reference plus strict Arabic word-sequence "
+                "identity; fuzzy/semantic mapping is forbidden."
+            ),
+        },
         "source_inventory": source_inventory,
     }
     (output / "manifest.json").write_text(
@@ -382,6 +430,8 @@ def main():
         "hadeethenc_translations": hadeethenc["translation_counts"],
         "hadeethenc_search_contexts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld": hadeethenc["withheld_translation_ids"],
+        "core_linked_translations": core_translation_counts,
+        "hadeethenc_core_link_stats": manifest["hadeethenc_core_link_stats"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))
 
