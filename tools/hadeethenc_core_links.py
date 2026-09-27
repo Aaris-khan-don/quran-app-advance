@@ -23,6 +23,7 @@ import re
 import unicodedata
 from collections import Counter
 from difflib import SequenceMatcher
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -258,6 +259,131 @@ def resolve_core_links(
     return resolved, stats
 
 
+
+def resolve_global_identity_links(
+    rows: dict[str, dict],
+    core_records: dict[str, dict[str, str]],
+    existing_links: dict[tuple[str, str], dict] | None = None,
+) -> tuple[dict[tuple[str, str], dict], dict]:
+    """Add only whole-text/near-whole exact Arabic matches outside reference metadata.
+
+    This second lane exists to recover HadeethEnc translations whose workbook/reference metadata
+    does not name a core-nine collection. It is deliberately stricter than the cited-collection
+    resolver: no SequenceMatcher score, semantic similarity or fuzzy edit distance is accepted.
+
+    Accepted methods:
+    - global_exact: complete normalized Arabic identity is equal.
+    - global_near_exact: one complete normalized text is a contiguous span of the other and covers
+      at least 92% of the longer record, with at least 12 Arabic tokens.
+
+    If more than one HadeethEnc row proposes the same core record, the record is quarantined.
+    """
+    existing_links = existing_links or {}
+    proposals: dict[tuple[str, str], list[dict]] = {}
+    stats = {
+        "global_exact": {cid: 0 for cid in CORE_IDS},
+        "global_near_exact": {cid: 0 for cid in CORE_IDS},
+        "global_collisions": {cid: 0 for cid in CORE_IDS},
+        "global_existing_skipped": {cid: 0 for cid in CORE_IDS},
+        "global_source_rows": len(rows),
+    }
+
+    # Whole-text identity is cheap and strongest. Multiple HadeethEnc rows with the same Arabic
+    # are left as multiple proposals so the collision gate, rather than arbitrary ordering, wins.
+    source_identity_index: dict[str, list[dict]] = {}
+    for item in rows.values():
+        identity = match_identity(item["arabic"])
+        if len(identity.split()) < 5:
+            continue
+        source_identity_index.setdefault(identity, []).append(item)
+
+    # A seven-word anchor keeps the near-full lane linear-ish without relaxing acceptance.
+    core_anchor_index: dict[tuple[str, ...], list[tuple[str, str]]] = {}
+    core_tokens: dict[tuple[str, str], list[str]] = {}
+    for collection_id in CORE_IDS:
+        for number, arabic in (core_records.get(collection_id) or {}).items():
+            key = (collection_id, number)
+            tokens = match_tokens(arabic)
+            core_tokens[key] = tokens
+            if len(tokens) >= 7:
+                for gram in _ngrams(tokens, 7):
+                    core_anchor_index.setdefault(gram, []).append(key)
+
+            identity = " ".join(tokens)
+            for item in source_identity_index.get(identity, ()):
+                if key in existing_links:
+                    stats["global_existing_skipped"][collection_id] += 1
+                    continue
+                proposals.setdefault(key, []).append({
+                    "hadeethenc_id": item["hadeethenc_id"],
+                    "reference_numbers": [],
+                    "match_method": "global_exact",
+                    "match_metrics": {
+                        "source_tokens": len(match_tokens(item["arabic"])),
+                        "core_tokens": len(tokens),
+                        "coverage": 1.0,
+                    },
+                    "translations": item["translations"],
+                })
+
+    # Near-full exact span recovers tiny edition differences (for example a narrator prefix) but
+    # never accepts a merely similar narration. Exact matches above are not proposed again.
+    for item in rows.values():
+        source_tokens = match_tokens(item["arabic"])
+        if len(source_tokens) < 12:
+            continue
+        anchors = list(_ngrams(source_tokens, 7))
+        if not anchors:
+            continue
+        candidate_votes = Counter()
+        for gram in anchors:
+            for key in core_anchor_index.get(gram, ()):
+                candidate_votes[key] += 1
+        for key, hits in candidate_votes.items():
+            if key in existing_links:
+                continue
+            # If this core key already has an exact proposal, the stricter lane owns it.
+            if any(p["match_method"] == "global_exact" for p in proposals.get(key, ())):
+                continue
+            collection_id, number = key
+            target_tokens = core_tokens[key]
+            shorter = min(len(source_tokens), len(target_tokens))
+            longer = max(len(source_tokens), len(target_tokens))
+            ratio = shorter / max(1, longer)
+            if ratio < 0.92 or hits < 2:
+                continue
+            target_arabic = core_records[collection_id][number]
+            if not exact_word_span(item["arabic"], target_arabic):
+                continue
+            proposals.setdefault(key, []).append({
+                "hadeethenc_id": item["hadeethenc_id"],
+                "reference_numbers": [],
+                "match_method": "global_near_exact",
+                "match_metrics": {
+                    "source_tokens": len(source_tokens),
+                    "core_tokens": len(target_tokens),
+                    "coverage": ratio,
+                    "anchor_hits": hits,
+                },
+                "translations": item["translations"],
+            })
+
+    resolved = {}
+    for key, items in proposals.items():
+        collection_id, _ = key
+        # Deduplicate the same HadeethEnc id if two anchors happened to reach the same proposal.
+        unique = {item["hadeethenc_id"]: item for item in items}
+        if len(unique) != 1:
+            stats["global_collisions"][collection_id] += 1
+            continue
+        item = next(iter(unique.values()))
+        resolved[key] = item
+        stats[item["match_method"]][collection_id] += 1
+
+    stats["global_resolved_core_records"] = len(resolved)
+    return resolved, stats
+
+
 def load_reference_crosswalk() -> tuple[dict[str, list[tuple[str, str]]], dict]:
     if not CROSSWALK.is_file():
         raise ValueError("HadeethEnc reference crosswalk is missing")
@@ -316,7 +442,8 @@ def load_reference_crosswalk() -> tuple[dict[str, list[tuple[str, str]]], dict]:
     }
 
 
-def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
+@lru_cache(maxsize=1)
+def _verified_source_bundle() -> tuple[dict, dict, dict, dict, dict, dict]:
     manifest_path = SOURCE / "manifest.json"
     if not manifest_path.is_file() or not TERMS.is_file():
         raise ValueError("HadeethEnc source snapshot/terms evidence is missing")
@@ -376,39 +503,70 @@ def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
             "HadeethEnc reference crosswalk has ids absent from the official Arabic workbook: "
             + ", ".join(extra_crosswalk_ids[:10])
         )
+    return canonical, parsed, versions, withheld, crosswalk, crosswalk_stats
+
+
+def _translation_item(
+    hid: str,
+    canonical: dict,
+    parsed: dict,
+    versions: dict,
+    withheld: dict,
+) -> dict | None:
+    translations = []
+    for language in ("en", "ur", "hi"):
+        translated = parsed[language].get(hid)
+        if not translated or hid in withheld[language]:
+            continue
+        text = str(translated.get("translation") or "").strip()
+        if not text:
+            continue
+        link = translated.get("link") or f"https://hadeethenc.com/{language}/browse/hadith/{hid}"
+        translations.append({
+            "language": language,
+            "text": text,
+            "revision": "v" + versions[language],
+            "status": "released",
+            "source_ref": f"HadeethEnc.com · v{versions[language]} · {link}",
+        })
+    if not translations:
+        return None
+    return {
+        "hadeethenc_id": hid,
+        "arabic": canonical[hid]["arabic"],
+        "translations": translations,
+    }
+
+
+def verified_translation_rows() -> tuple[dict[str, dict], dict]:
+    """Return every official HadeethEnc row that has at least one identity-verified translation."""
+    canonical, parsed, versions, withheld, crosswalk, _ = _verified_source_bundle()
+    rows = {}
+    for hid in sorted(canonical, key=int):
+        item = _translation_item(hid, canonical, parsed, versions, withheld)
+        if item is not None:
+            rows[hid] = item
+    return rows, {
+        "all_translated_hadeethenc_rows": len(rows),
+        "translated_rows_without_reference_crosswalk": len(set(rows) - set(crosswalk)),
+    }
+
+
+def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
+    canonical, parsed, versions, withheld, crosswalk, crosswalk_stats = _verified_source_bundle()
 
     candidates: dict[tuple[str, str], list[dict]] = {}
     referenced_rows = 0
     translated_rows = 0
     for hid in sorted(crosswalk, key=int):
         refs = crosswalk[hid]
-        source = canonical[hid]
         referenced_rows += 1
-        translations = []
-        for language in ("en", "ur", "hi"):
-            translated = parsed[language].get(hid)
-            if not translated or hid in withheld[language]:
-                continue
-            text = str(translated.get("translation") or "").strip()
-            if not text:
-                continue
-            link = translated.get("link") or f"https://hadeethenc.com/{language}/browse/hadith/{hid}"
-            translations.append({
-                "language": language,
-                "text": text,
-                "revision": "v" + versions[language],
-                "status": "released",
-                "source_ref": f"HadeethEnc.com · v{versions[language]} · {link}",
-            })
-        if not translations:
+        item = _translation_item(hid, canonical, parsed, versions, withheld)
+        if item is None:
             continue
         translated_rows += 1
         for key in refs:
-            candidates.setdefault(key, []).append({
-                "hadeethenc_id": hid,
-                "arabic": source["arabic"],
-                "translations": translations,
-            })
+            candidates.setdefault(key, []).append(item)
 
     return candidates, {
         "candidate_reference_keys": len(candidates),
@@ -417,3 +575,4 @@ def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
         "versions": versions,
         **crosswalk_stats,
     }
+
