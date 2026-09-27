@@ -20,37 +20,34 @@ public final class HadithRecallQuery {
     public static final class Plan {
         public final List<String> probes;
         public final boolean segmented;
-        public final int sourceTokens;
-        Plan(List<String> probes,boolean segmented,int sourceTokens){
+        public final int sourceTokens,sourceWindows;
+        Plan(List<String> probes,boolean segmented,int sourceTokens,int sourceWindows){
             this.probes=Collections.unmodifiableList(new ArrayList<>(probes));
-            this.segmented=segmented;this.sourceTokens=sourceTokens;
+            this.segmented=segmented;this.sourceTokens=sourceTokens;this.sourceWindows=sourceWindows;
         }
     }
 
     public static Plan plan(String text){
         List<String> tokens=TextMatch.tokens(text);
-        if(tokens.isEmpty())return new Plan(Collections.emptyList(),false,0);
+        if(tokens.isEmpty())return new Plan(Collections.emptyList(),false,0,0);
         if(tokens.size()<=DIRECT_TOKENS)
-            return new Plan(Collections.singletonList(String.join(" ",tokens)),false,tokens.size());
+            return new Plan(Collections.singletonList(String.join(" ",tokens)),false,tokens.size(),1);
 
-        int windows=1+(Math.max(0,tokens.size()-1))/WINDOW_STEP;
+        int maxStart=Math.max(0,tokens.size()-WINDOW_TOKENS);
+        int sourceWindows=1+(maxStart+WINDOW_STEP-1)/WINDOW_STEP;
+        int wanted=Math.min(MAX_PROBES,sourceWindows);
         LinkedHashSet<Integer> starts=new LinkedHashSet<>();
-        // Reserve beginning, middle and end coverage before filling the remaining bounded slots.
-        starts.add(0);
-        starts.add(Math.max(0,(tokens.size()-WINDOW_TOKENS)/2));
-        starts.add(Math.max(0,tokens.size()-WINDOW_TOKENS));
-        for(int i=0;i<windows&&starts.size()<MAX_PROBES;i++)
-            starts.add(Math.min(Math.max(0,tokens.size()-WINDOW_TOKENS),i*WINDOW_STEP));
+        if(wanted==1)starts.add(0);
+        else for(int i=0;i<wanted;i++)
+            starts.add((int)Math.round((double)i*maxStart/(wanted-1)));
 
-        List<Integer> ordered=new ArrayList<>(starts);
-        Collections.sort(ordered);
         List<String> probes=new ArrayList<>();
-        for(int start:ordered){
+        for(int start:starts){
             int end=Math.min(tokens.size(),start+WINDOW_TOKENS);
             if(end-start<3)continue;
             String probe=String.join(" ",tokens.subList(start,end));
             if(!probe.isEmpty()&&!probes.contains(probe))probes.add(probe);
         }
-        return new Plan(probes,true,tokens.size());
+        return new Plan(probes,true,tokens.size(),sourceWindows);
     }
 }
