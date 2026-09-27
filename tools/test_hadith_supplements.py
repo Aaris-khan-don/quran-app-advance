@@ -8,7 +8,8 @@ import tempfile
 import unittest
 
 from hadith_english_supplements import (
-    CTAN_PARALLEL, GURGUTAN, load_ctan_parallel, load_gurgutan,
+    CTAN_PARALLEL, GURGUTAN, IBNMAJAH_COMPLETION, IBNMAJAH_COMPLETION_NUMBERS,
+    load_ctan_parallel, load_gurgutan, load_ibnmajah_completion,
 )
 from hadeethenc_core_links import match_identity
 from prepare_open_hadith_data import DEFAULT_SOURCE, plain_records, source_paths
@@ -48,6 +49,14 @@ class SupplementalEvidenceTests(unittest.TestCase):
         for row in parallel["records"]["darimi"].values():
             self.assertIn("outer chain differs; not an darimi-edition translation", row["source_ref"])
 
+        completion = load_ibnmajah_completion(DEFAULT_SOURCE, self.core)
+        self.assertEqual(list(completion["records"]["ibnmajah"]), list(IBNMAJAH_COMPLETION_NUMBERS))
+        self.assertEqual(len(completion["records"]["ibnmajah"]), 36)
+        for row in completion["records"]["ibnmajah"].values():
+            self.assertEqual(row["translation_kind"], "aaris_editorial_english")
+            self.assertFalse(row["verification"]["grade_transferred"])
+            self.assertIn("project-authored English rendering", row["source_ref"])
+
     def test_source_checksum_cannot_hide_a_swapped_arabic(self):
         def change(rows):
             rows[0]["source_arabic"] = rows[1]["source_arabic"]
@@ -72,6 +81,13 @@ class SupplementalEvidenceTests(unittest.TestCase):
         target = self.changed_snapshot(GURGUTAN, lambda rows: rows.append(rows[0]))
         with self.assertRaisesRegex(ValueError, "Invalid/duplicate"):
             load_gurgutan(DEFAULT_SOURCE, self.core, target)
+
+    def test_ibnmajah_editorial_text_cannot_change_after_outer_checksum_is_recomputed(self):
+        target = self.changed_snapshot(
+            IBNMAJAH_COMPLETION, lambda rows: rows[0].update(text="Changed editorial wording")
+        )
+        with self.assertRaisesRegex(ValueError, "translation hash mismatch"):
+            load_ibnmajah_completion(DEFAULT_SOURCE, self.core, target)
 
 
 if __name__ == "__main__":

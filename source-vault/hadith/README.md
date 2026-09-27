@@ -104,8 +104,14 @@ narrations. A lower-priority source never replaces an existing English translati
   collection/record and differing outer chain remain visible, and source grades are not copied.
   These are labelled parallel-narration English, not direct translations of the target edition.
 
-Both snapshots include original Arabic evidence, unchanged published English, pinned upstream
-hashes, core hashes and license evidence. Acquisition scripts are maintainer-only; normal
+- `aaris-editorial/ibnmajah-en-completion/` fills the final 36 English gaps in the pinned local
+  Ibn Majah edition with Aaris project-authored editorial renderings. These rows are explicitly
+  labelled as editorial rather than an external edition translation, transfer no grade, and are
+  fallback-only so a future verified source translation can supersede them without changing Arabic.
+
+The source-backed snapshots include original Arabic evidence, unchanged published English, pinned upstream
+hashes, core hashes and license evidence. The editorial snapshot instead pins every English body to
+its immutable local record number and records its project authorship. Acquisition scripts are maintainer-only; normal
 `prepare_open_hadith_data.py`, `build_hadith.py`, Android builds and app reading/search consume
 checked-in files without downloading Hadith data. See `docs/hadith-translation-audit-20260927.md`
 for actual installed counts after overlap removal and the remaining translation gaps.
