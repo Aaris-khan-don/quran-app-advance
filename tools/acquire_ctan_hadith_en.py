@@ -30,6 +30,12 @@ from prepare_open_hadith_data import plain_records, source_paths
 from hadeethenc_core_links import _best_collection_match, _build_core_index, match_identity, match_tokens
 
 CTAN_URL="https://mirrors.ctan.org/macros/unicodetex/latex/hadith.zip"
+CTAN_URLS=(
+    CTAN_URL,
+    "https://ctan.math.illinois.edu/macros/unicodetex/latex/hadith.zip",
+    "https://ctan.math.washington.edu/tex-archive/macros/unicodetex/latex/hadith.zip",
+    "https://mirror.math.princeton.edu/pub/CTAN/macros/unicodetex/latex/hadith.zip",
+)
 CTAN_EXPECTED_SHA256="3e8588b67dcf1766b6648042e2625df83807ef4ac8f418e06bbdf050f065cd1d"
 CTAN_PACKAGE_VERSION="1.1.0"
 CTAN_PACKAGE_PAGE="https://ctan.org/pkg/hadith"
@@ -42,13 +48,26 @@ def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def fetch(url: str) -> bytes:
-    req=urllib.request.Request(url,headers={"User-Agent":"Aaris-Quran-SourceVault/1.0"})
-    with urllib.request.urlopen(req,timeout=120) as response:
-        data=response.read()
-    if not data:
-        raise ValueError("empty CTAN source")
-    return data
+def fetch_ctan() -> tuple[bytes,str]:
+    errors=[]
+    for url in CTAN_URLS:
+        try:
+            req=urllib.request.Request(
+                url,headers={"User-Agent":"Aaris-Quran-SourceVault/1.0"}
+            )
+            with urllib.request.urlopen(req,timeout=120) as response:
+                data=response.read()
+            if not data:
+                errors.append(f"{url}: empty response")
+                continue
+            digest=sha(data)
+            if digest != CTAN_EXPECTED_SHA256:
+                errors.append(f"{url}: unexpected sha256 {digest}")
+                continue
+            return data,url
+        except Exception as exc:
+            errors.append(f"{url}: {type(exc).__name__}: {exc}")
+    raise ValueError("No verified CTAN mirror succeeded: " + " | ".join(errors))
 
 
 def parse_braced(text: str, pos: int) -> tuple[str,int]:
@@ -158,12 +177,8 @@ def main():
     parser.add_argument("--output",type=Path,default=OUT)
     args=parser.parse_args()
 
-    raw=fetch(CTAN_URL)
+    raw,resolved_url=fetch_ctan()
     actual_sha=sha(raw)
-    if actual_sha != CTAN_EXPECTED_SHA256:
-        raise ValueError(
-            f"CTAN archive changed: expected {CTAN_EXPECTED_SHA256}, got {actual_sha}"
-        )
 
     zf=zipfile.ZipFile(io.BytesIO(raw))
     names=zf.namelist()
@@ -290,6 +305,7 @@ def main():
         "runtime_network_required":False,
         "normal_build_network_required":False,
         "source_url":CTAN_URL,
+        "resolved_acquisition_url":resolved_url,
         "source_page":CTAN_PACKAGE_PAGE,
         "source_archive_sha256":actual_sha,
         "license_declaration":"Hadith text data (.def files): Public domain (source: The Unlicense)",
