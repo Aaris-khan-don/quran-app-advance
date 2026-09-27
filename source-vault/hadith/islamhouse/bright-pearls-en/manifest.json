@@ -14,12 +14,14 @@
   "bridge_commit": "df57907be35291c91ad6a6691180e22ca9920784",
   "docx_paragraph_count": 3448,
   "parsed_hadith_blocks": 268,
-  "translation_record_count": 454,
+  "translation_record_count": 979,
   "collection_record_counts": {
     "abudawud": 209,
-    "tirmidhi": 245
+    "tirmidhi": 245,
+    "nasai": 261,
+    "ibnmajah": 264
   },
-  "translations_sha256": "878a0c64b5f57352c472d974db88c853eb3d9f22c068bdbc626dc872a5561134",
+  "translations_sha256": "213f5f9996ea3443cce768737e5011e93f4725756faa3399ed9729092c1c93ea",
   "bridge": {
     "abudawud": {
       "arabic_path": "database/linebyline/ara-abudawud.txt",
@@ -30,9 +32,19 @@
       "arabic_path": "database/linebyline/ara-tirmidhi.txt",
       "arabic_sha256": "229fcb012aba71144947aa2f21008e0cd6da96a1732738866816dcc37a8dd3f4",
       "arabic_rows": 3889
+    },
+    "nasai": {
+      "arabic_path": "database/linebyline/ara-nasai.txt",
+      "arabic_sha256": "18ac8a6f1afb2dcaf434e323314e17743592755b05e4464b6beac0d85b38c3bf",
+      "arabic_rows": 5672
+    },
+    "ibnmajah": {
+      "arabic_path": "database/linebyline/ara-ibnmajah.txt",
+      "arabic_sha256": "d22af892e7ac182519736ecf7e3be92c6c6a10c86fde870fa918f104f7e8153c",
+      "arabic_rows": 4336
     }
   },
-  "verification_policy": "Final text is unchanged IslamHouse Bright Pearls English. The source explicitly states that its displayed wording is al-Bukhari's wording while each accepted reference block names all Six Books and gives the Abu Dawud/Tirmidhi Hadith number. That explicit reference selects a pinned Arabic bridge row, which must map uniquely to the local target collection Arabic with >=72% length ratio. Emitted rows are labelled six-books-parallel-bukhari-wording, not exact target-edition wording. Number-only mapping without Arabic identity, semantic matching, AI, split/merge and collisions are rejected.",
+  "verification_policy": "Final text is unchanged IslamHouse Bright Pearls English. The source explicitly states that its displayed wording is al-Bukhari's wording while each accepted reference block names all Six Books and gives the Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah Hadith numbers. That explicit reference selects a pinned Arabic bridge row, which must map uniquely to the local target collection Arabic with >=72% length ratio. Emitted rows are labelled six-books-parallel-bukhari-wording, not exact target-edition wording. Number-only mapping without Arabic identity, semantic matching, AI, split/merge and collisions are rejected.",
   "stats": {
     "abudawud": {
       "accepted_rows": 209,
@@ -45,6 +57,18 @@
       "accepted_rows": 245,
       "arabic_split_or_length_rejected": 15,
       "bridge_missing": 8,
+      "referenced": 268
+    },
+    "nasai": {
+      "accepted_rows": 261,
+      "arabic_split_or_length_rejected": 4,
+      "bridge_missing": 3,
+      "referenced": 268
+    },
+    "ibnmajah": {
+      "accepted_rows": 264,
+      "arabic_split_or_length_rejected": 2,
+      "bridge_missing": 2,
       "referenced": 268
     }
   }

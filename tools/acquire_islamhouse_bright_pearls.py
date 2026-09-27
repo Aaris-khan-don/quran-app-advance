@@ -4,7 +4,7 @@
 Maintainer-only network tool. Normal Android/content builds MUST NOT call this script.
 
 Final app wording comes only from IslamHouse's Bright Pearls DOCX. A pinned external
-Arabic edition is used only as an identity bridge. For Abu Dawud and Tirmidhi, an
+Arabic edition is used only as an identity bridge. For Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah, an
 explicit Bright Pearls reference number selects the cited Arabic bridge row, which must
 map uniquely to the pinned local Arabic core. Bright Pearls explicitly says its displayed
 wording is al-Bukhari's wording, so emitted rows are labelled as a Six-Books parallel
@@ -49,6 +49,14 @@ TARGETS={
     "tirmidhi":{
         "ara":"database/linebyline/ara-tirmidhi.txt",
         "label":"Jami At-Tirmidhi",
+    },
+    "nasai":{
+        "ara":"database/linebyline/ara-nasai.txt",
+        "label":"Sunan An-Nasa'i",
+    },
+    "ibnmajah":{
+        "ara":"database/linebyline/ara-ibnmajah.txt",
+        "label":"Sunan Ibn Majah",
     },
 }
 NS="{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
@@ -100,10 +108,13 @@ def ascii_fold(value):
 
 def extract_reference(text,collection):
     t=ascii_fold(text)
-    if collection=="abudawud":
-        pat=r"Sunan\s+Abu\s+Dawud.*?Hadith\s+no\.?\s*(\d+)"
-    else:
-        pat=r"Jami[^A-Za-z0-9]*At-Tirmidhi.*?Hadith\s+no\.?\s*(\d+)"
+    patterns={
+        "abudawud": r"Sunan\s+Abu\s+Dawud.*?Hadith\s+no\.?\s*(\d+)",
+        "tirmidhi": r"Jami[^A-Za-z0-9]*At-Tirmidhi.*?Hadith\s+no\.?\s*(\d+)",
+        "nasai": r"Sunan\s+An[-\s]+Nasa'?i.*?Hadith\s+no\.?\s*(\d+)",
+        "ibnmajah": r"Sunan\s+Ibn\s+Majah.*?Hadith\s+no\.?\s*(\d+)",
+    }
+    pat=patterns[collection]
     m=re.search(pat,t,re.I|re.S)
     return int(m.group(1)) if m else None
 
@@ -120,9 +131,8 @@ def bright_records(data):
     )
     for i,p in enumerate(ps):
         folded=re.sub(r"[^a-z]+"," ",ascii_fold(p).lower()).strip()
-        ad=extract_reference(p,"abudawud")
-        ti=extract_reference(p,"tirmidhi")
-        if ad is None and ti is None: continue
+        refs={collection_id:extract_reference(p,collection_id) for collection_id in TARGETS}
+        if not any(value is not None for value in refs.values()): continue
         # The book's core claim is agreement of all Six Books. Require the actual reference
         # paragraph to name all six before using its English rendering as parallel evidence.
         if not all(re.search(pattern, folded) for pattern in required_patterns):
@@ -135,7 +145,7 @@ def bright_records(data):
             or "Hadith no." in ascii_fold(text)
         ):
             continue
-        out.append({"text":text,"refs":{"abudawud":ad,"tirmidhi":ti},"reference_block":p})
+        out.append({"text":text,"refs":refs,"reference_block":p})
     return out,ps
 
 def english_tokens(value):
@@ -271,13 +281,13 @@ def main():
         "collection_record_counts":accepted_counts,
         "translations_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),
         "bridge":bridge_hashes,
-        "verification_policy":"Final text is unchanged IslamHouse Bright Pearls English. The source explicitly states that its displayed wording is al-Bukhari's wording while each accepted reference block names all Six Books and gives the Abu Dawud/Tirmidhi Hadith number. That explicit reference selects a pinned Arabic bridge row, which must map uniquely to the local target collection Arabic with >=72% length ratio. Emitted rows are labelled six-books-parallel-bukhari-wording, not exact target-edition wording. Number-only mapping without Arabic identity, semantic matching, AI, split/merge and collisions are rejected.",
+        "verification_policy":"Final text is unchanged IslamHouse Bright Pearls English. The source explicitly states that its displayed wording is al-Bukhari's wording while each accepted reference block names all Six Books and gives the Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah Hadith numbers. That explicit reference selects a pinned Arabic bridge row, which must map uniquely to the local target collection Arabic with >=72% length ratio. Emitted rows are labelled six-books-parallel-bukhari-wording, not exact target-edition wording. Number-only mapping without Arabic identity, semantic matching, AI, split/merge and collisions are rejected.",
         "stats":{cid:dict(sorted(stats[cid].items())) for cid in TARGETS},
     }
     (out/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (out/"README.md").write_text(
         "# IslamHouse Bright Pearls English local snapshot\n\n"
-        "Verified build-local English rows for Abu Dawud and Tirmidhi from IslamHouse Bright Pearls. "
+        "Verified build-local English rows for Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah from IslamHouse Bright Pearls. "
         "Normal builds are offline; ambiguous or weak mappings are withheld.\n",
         encoding="utf-8")
     (out/"POLICY.md").write_text(
