@@ -846,7 +846,7 @@ def main():
             "cross-edition Arabic identity verification. "
             "CTAN hadith package: generated Hadith text data declared Public Domain (The Unlicense); "
             "English is installed only after same-row Arabic maps uniquely to the pinned local "
-            "Abu Dawud/Tirmidhi core, with higher-priority English preserved."
+            "core across all seven CTAN-supported collections, with higher-priority English preserved."
         ),
         "license_files": [
             "LICENSES/ODBL.txt",
