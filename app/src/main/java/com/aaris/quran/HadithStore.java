@@ -348,11 +348,46 @@ final class HadithStore implements AutoCloseable {
         int from=Math.min(offset,page.hits.size()),to=Math.min(from+cap,page.hits.size());
         return new SearchPage(page.query,new ArrayList<>(page.hits.subList(from,to)),page.total,offset,page.limited,to);
     }
+    private String corpusAnchorProbe(String text,CancellationSignal signal){
+        List<String> tokens=TextMatch.tokens(text);
+        LinkedHashMap<String,Integer> first=new LinkedHashMap<>();
+        for(int i=0;i<tokens.size();i++){
+            String token=tokens.get(i);
+            if(token.codePointCount(0,token.length())>=3)first.putIfAbsent(token,i);
+        }
+        if(first.size()<2)return "";
+        List<String> unique=new ArrayList<>(first.keySet());
+        Map<String,Integer> frequency=new HashMap<>();
+        for(int start=0;start<unique.size();start+=300){
+            cancelSearch(signal);
+            List<String> part=unique.subList(start,Math.min(unique.size(),start+300));
+            String marks=String.join(",",Collections.nCopies(part.size(),"?"));
+            try(Cursor cursor=db.rawQuery(
+                "SELECT token,df FROM search_vocabulary WHERE token IN ("+marks+")",
+                part.toArray(new String[0]),signal)){
+                while(cursor.moveToNext())frequency.put(cursor.getString(0),cursor.getInt(1));
+            }
+        }
+        if(frequency.size()<2)return "";
+        List<String> selected=new ArrayList<>(frequency.keySet());
+        selected.sort(Comparator.comparingInt((String t)->TextMatch.negative(t)?0:1)
+            .thenComparingInt(t->frequency.getOrDefault(t,Integer.MAX_VALUE))
+            .thenComparing(Comparator.comparingInt((String t)->t.codePointCount(0,t.length())).reversed())
+            .thenComparingInt(first::get));
+        if(selected.size()>8)selected=new ArrayList<>(selected.subList(0,8));
+        selected.sort(Comparator.comparingInt(first::get));
+        return String.join(" ",selected);
+    }
+
     private SearchPage recallSearchPage(String raw,HadithQuery intent,HadithRecallQuery.Plan plan,int cap,int offset,CancellationSignal signal){
         LinkedHashMap<String,Hit> best=new LinkedHashMap<>();
         Map<String,Integer> support=new HashMap<>();Map<String,Double> fusion=new HashMap<>();
         boolean limited=plan.sourceWindows>plan.probes.size();
-        for(String probe:plan.probes){
+        LinkedHashSet<String> probes=new LinkedHashSet<>();
+        String corpusAnchor=corpusAnchorProbe(intent.text,signal);
+        if(!corpusAnchor.isEmpty())probes.add(corpusAnchor);
+        probes.addAll(plan.probes);
+        for(String probe:probes){
             cancelSearch(signal);
             String scoped=intent.collectionId!=null?intent.collectionId+" "+probe:
                 intent.sahihCollections?"sahih "+probe:probe;
