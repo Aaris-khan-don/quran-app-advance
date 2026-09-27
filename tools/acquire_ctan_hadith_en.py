@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Acquire CTAN Hadith package English for Abu Dawud and Tirmidhi.
+"""Acquire CTAN Hadith package English for all seven available canonical collections.
 
 Maintainer-only network acquisition. Normal Android/content builds never call this tool.
 
@@ -41,7 +41,7 @@ CTAN_PACKAGE_VERSION="1.1.0"
 CTAN_PACKAGE_PAGE="https://ctan.org/pkg/hadith"
 CORE=ROOT/"source-vault"/"hadith"/"open-hadith-data"
 OUT=ROOT/"source-vault"/"hadith"/"ctan-hadith"/"en-core"
-TARGETS=("abudawud","tirmidhi")
+TARGETS=("bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik")
 
 
 def sha(data: bytes) -> str:
@@ -108,6 +108,9 @@ def parse_macro_arg(body: str, macro: str) -> str:
 
 
 def clean_translation(value: str) -> str:
+    # CTAN escapes a literal tilde with this standard TeX command in a few English rows.
+    # Normalize only this known display escape; unknown control sequences still fail closed.
+    value=value.replace("\\textasciitilde{}","~").replace("\\textasciitilde","~")
     value=value.replace("\\%","%").replace("\\&","&").replace("\\#","#")
     value=value.replace("\\_","_").replace("\\{","{").replace("\\}","}")
     value=re.sub(r"[ \t\r\f\v]+"," ",value)
@@ -140,7 +143,20 @@ def parse_def(text: str, expected_collection: str, source_file: str) -> list[dic
         if no_marker < 0:
             raise ValueError(f"{source_file}: row {number} has no hadithno")
         arabic=body[:no_marker].strip()
-        trans=clean_translation(parse_macro_arg(body,"hadithtrans"))
+        raw_trans=parse_macro_arg(body,"hadithtrans")
+        try:
+            trans=clean_translation(raw_trans)
+        except ValueError as exc:
+            controls=sorted(set(re.findall(r"\\[A-Za-z@]+",raw_trans)))
+            first=re.search(r"\\[A-Za-z@]+",raw_trans)
+            around=(
+                raw_trans[max(0,first.start()-120):min(len(raw_trans),first.end()+180)]
+                if first else raw_trans[:360]
+            )
+            raise ValueError(
+                f"{source_file}: row {number}: {exc}; controls={controls}; "
+                f"context={around!r}"
+            ) from exc
         grade=(
             parse_macro_arg(body,"hadithgrade").strip()
             if "\\hadithgrade" in body else ""
@@ -221,7 +237,7 @@ def main():
             "ctan_rows":len(rows),
         })
 
-    expected_min={"abudawud":5200,"tirmidhi":3900}
+    expected_min={"bukhari":7000,"muslim":7000,"abudawud":5000,"tirmidhi":3700,"nasai":5200,"ibnmajah":4000,"malik":1600}
     for collection,minimum in expected_min.items():
         if len(source_rows[collection]) < minimum:
             raise ValueError(
@@ -283,8 +299,18 @@ def main():
         collection_counts[collection]=len(rows)
         accepted.extend(rows)
 
-    if collection_counts["abudawud"]<2500 or collection_counts["tirmidhi"]<2500:
-        raise ValueError(f"suspiciously low verified CTAN coverage: {collection_counts}")
+    accepted_min={
+        "bukhari":4000,
+        "muslim":3000,
+        "abudawud":2500,
+        "tirmidhi":2500,
+        "nasai":3500,
+        "ibnmajah":3000,
+        "malik":900,
+    }
+    low={k:collection_counts.get(k,0) for k,v in accepted_min.items() if collection_counts.get(k,0)<v}
+    if low:
+        raise ValueError(f"suspiciously low verified CTAN coverage: {low}; all={collection_counts}")
 
     out=args.output.resolve()
     if out.exists():
@@ -331,9 +357,9 @@ def main():
         f"Version: {CTAN_PACKAGE_VERSION}\n\n"
         f"Archive SHA-256: {actual_sha}\n\n"
         "The CTAN package README declares the generated Hadith text data (.def files) Public "
-        "Domain (source: The Unlicense). This normalized snapshot contains only Abu Dawud and "
-        "Tirmidhi rows that independently map to the pinned local Arabic core. Normal builds "
-        "never contact CTAN.\n",
+        "Domain (source: The Unlicense). This normalized snapshot contains only rows from the seven "
+        "available CTAN collections that independently map to the pinned local Arabic core. "
+        "Normal builds never contact CTAN.\n",
         encoding="utf-8"
     )
     (out/"LICENSE-EVIDENCE.md").write_text(
