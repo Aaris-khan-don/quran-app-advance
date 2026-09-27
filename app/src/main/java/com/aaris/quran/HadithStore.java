@@ -459,10 +459,6 @@ final class HadithStore implements AutoCloseable {
         return out;
     }
 
-    boolean hasLanguage(String code){
-        return code!=null&&languageCoverage.contains(code.toLowerCase(Locale.ROOT));
-    }
-
     String searchHint(){
         return "Arabic Hadith text or collection/reference";
     }
