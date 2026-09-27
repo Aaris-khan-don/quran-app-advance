@@ -5,6 +5,7 @@ import com.aaris.quran.core.Arabic;
 import com.aaris.quran.core.TextMatch;
 import com.aaris.quran.core.HadithQuery;
 import com.aaris.quran.core.HadithSearchPlan;
+import com.aaris.quran.core.HadithRecallQuery;
 import com.aaris.quran.core.LongQuery;
 import android.os.CancellationSignal;
 import java.util.concurrent.CancellationException;
