@@ -89,7 +89,7 @@ def main():
             collection=None
             if book_id == 8 and "ahmad" in title_lower:
                 collection="ahmad"
-            elif book_id == 9 and "darimi" in title_lower:
+            elif book_id == 9 and ("darimi" in title_lower or "al-darimi" in title_lower):
                 collection="darimi"
             if not collection:
                 continue
