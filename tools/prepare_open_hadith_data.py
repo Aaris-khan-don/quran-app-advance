@@ -19,6 +19,7 @@ import re
 import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
+from fawaz_hadith_source import load as load_fawaz_hadith
 from hadeethenc_core_links import (
     match_identity, resolve_core_links, resolve_global_identity_links,
     resolve_repeated_exact_links, verified_candidates, verified_translation_rows,
@@ -326,6 +327,14 @@ def main():
     sunnah_sample_installed = 0
     sunnah_sample_overlap_with_hadeethenc = 0
 
+    fawaz_manifest, fawaz_records, fawaz_source_counts = load_fawaz_hadith()
+    fawaz_installed_counts = {
+        collection_id: {"en": 0, "ur": 0} for collection_id in fawaz_manifest["collections"]
+    }
+    fawaz_overlap_counts = {
+        collection_id: {"en": 0, "ur": 0} for collection_id in fawaz_manifest["collections"]
+    }
+
     if output.exists():
         shutil.rmtree(output)
     records_dir = output / "records"
@@ -340,6 +349,21 @@ def main():
     shutil.copyfile(source / "UPSTREAM_README.md", meta_dir / "UPSTREAM_README.md")
     shutil.copyfile(SUNNAH_SAMPLE / "manifest.json", meta_dir / "SUNNAH_OFFICIAL_SAMPLE.json")
     shutil.copyfile(SUNNAH_SAMPLE / "README.md", meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md")
+    fawaz_root = ROOT / "source-vault" / "hadith" / "fawaz-hadith-data" / "current"
+    shutil.copyfile(fawaz_root / "manifest.json", meta_dir / "FAWAZ_HADITH_DATA.json")
+    shutil.copyfile(fawaz_root / "README.md", meta_dir / "FAWAZ_HADITH_DATA_README.md")
+    shutil.copyfile(
+        fawaz_root / "HUGGINGFACE_DATASET_CARD.md",
+        meta_dir / "FAWAZ_HUGGINGFACE_DATASET_CARD.md",
+    )
+    shutil.copyfile(
+        fawaz_root / "UPSTREAM_REFERENCES.md",
+        meta_dir / "FAWAZ_UPSTREAM_REFERENCES.md",
+    )
+    shutil.copyfile(
+        fawaz_root / "UPSTREAM_LICENSE.txt",
+        licenses_dir / "FAWAZ_UNLICENSE.txt",
+    )
 
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
@@ -485,6 +509,60 @@ def main():
                             "value": english_urn,
                         })
                         sunnah_sample_installed += 1
+
+                # Full multilingual source is the last fallback lane. It is already Arabic-verified
+                # during acquisition, and the pinned local Arabic identity is checked again here.
+                for language in ("en", "ur"):
+                    fawaz = fawaz_records.get((collection_id, number, language))
+                    if fawaz is None:
+                        continue
+                    editorial = row.setdefault("editorial_translations", [])
+                    if any(item.get("language") == language for item in editorial):
+                        fawaz_overlap_counts[collection_id][language] += 1
+                        continue
+                    evidence = fawaz["verification"]
+                    core_hash = hashlib.sha256(
+                        match_identity(arabic).encode("utf-8")
+                    ).hexdigest()
+                    if evidence.get("core_arabic_sha256") != core_hash:
+                        raise ValueError(
+                            f"fawaz Hadith source core identity drift at "
+                            f"{collection_id}:{number}:{language}"
+                        )
+                    commit = fawaz_manifest["provider_commit"]
+                    source_number = str(fawaz["source_hadithnumber"])
+                    source_arabic_number = str(fawaz.get("source_arabicnumber") or "")
+                    source_reference = fawaz.get("source_reference") or {}
+                    source_book = str(source_reference.get("book") or "")
+                    source_inbook = str(source_reference.get("hadith") or "")
+                    editorial.append({
+                        "id": (
+                            f"{hid}:T:{language}:fawaz:"
+                            f"{source_number}:{commit[:12]}"
+                        ),
+                        "language": language,
+                        "text": fawaz["text"],
+                        "revision": "fawaz-" + commit[:12],
+                        "status": "reviewed",
+                        "source_ref": (
+                            "fawazahmed0/hadith-api"
+                            f" · commit {commit}"
+                            f" · edition {fawaz['source_edition']}"
+                            f" · source hadith {source_number}"
+                            + (f" · Arabic number {source_arabic_number}" if source_arabic_number else "")
+                            + (
+                                f" · reference {source_book}:{source_inbook}"
+                                if source_book or source_inbook else ""
+                            )
+                            + f" · verified local {collection_id}:{number} Arabic identity"
+                        ),
+                    })
+                    references.append({
+                        "scheme": f"fawaz-hadith-api-{language}",
+                        "value": f"{collection_id}:{source_number}",
+                    })
+                    fawaz_installed_counts[collection_id][language] += 1
+
                 out.write(compact(row) + "\n")
                 count += 1
 
@@ -524,6 +602,19 @@ def main():
         "META/SUNNAH_OFFICIAL_SAMPLE_README.md": sha256(
             meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md"
         ),
+        "META/FAWAZ_HADITH_DATA.json": sha256(meta_dir / "FAWAZ_HADITH_DATA.json"),
+        "META/FAWAZ_HADITH_DATA_README.md": sha256(
+            meta_dir / "FAWAZ_HADITH_DATA_README.md"
+        ),
+        "META/FAWAZ_HUGGINGFACE_DATASET_CARD.md": sha256(
+            meta_dir / "FAWAZ_HUGGINGFACE_DATASET_CARD.md"
+        ),
+        "META/FAWAZ_UPSTREAM_REFERENCES.md": sha256(
+            meta_dir / "FAWAZ_UPSTREAM_REFERENCES.md"
+        ),
+        "LICENSES/FAWAZ_UNLICENSE.txt": sha256(
+            licenses_dir / "FAWAZ_UNLICENSE.txt"
+        ),
     }
 
     # HadeethEnc stays a distinct source collection. Its official ids align its language
@@ -536,11 +627,14 @@ def main():
     source_versions = (
         upstream_commit + "; HadeethEnc " +
         ", ".join(f"{code}=v{versions[code]}" for code in ("ar", "en", "ur", "hi"))
+        + "; Sunnah official sample=" + sunnah_sample_manifest["source_commit"]
+        + "; fawaz hadith-data=" + fawaz_manifest["provider_commit"]
     )
     content_version = (
         upstream_commit[:12] + "-he-" +
         "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
         + "-so" + sunnah_sample_manifest["source_commit"][:12]
+        + "-fw" + fawaz_manifest["provider_commit"][:12]
     )
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
@@ -561,23 +655,41 @@ def main():
         "installed_fallback_rows": sunnah_sample_installed,
         "overlap_with_hadeethenc_english": sunnah_sample_overlap_with_hadeethenc,
     }
+    source_inventory["fawaz_hadith_data"] = {
+        "provider": fawaz_manifest["provider"],
+        "provider_commit": fawaz_manifest["provider_commit"],
+        "collections": fawaz_manifest["collections"],
+        "languages": fawaz_manifest["languages"],
+        "translation_record_count": fawaz_manifest["translation_record_count"],
+        "source_counts": fawaz_source_counts,
+        "installed_fallback_counts": fawaz_installed_counts,
+        "overlap_counts": fawaz_overlap_counts,
+        "redistribution_basis": fawaz_manifest["redistribution_basis"],
+    }
 
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample",
-        "source_version": (
-            source_versions + "; Sunnah official sample="
-            + sunnah_sample_manifest["source_commit"]
+        "source_name": (
+            "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample "
+            "+ fawazahmed0/hadith-api"
         ),
+        "source_version": source_versions,
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
             "HadeethEnc: official download/republication policy with unchanged source text, "
             "source/version attribution and current-version maintenance. "
             "Sunnah.com sample: pinned official public API repository sample database, used as "
-            "a Bukhari English fallback only after paired-URN and local Arabic identity checks."
+            "a Bukhari English fallback only after paired-URN and local Arabic identity checks. "
+            "fawaz hadith-data: pinned Arabic/English/Urdu source snapshot; upstream repository "
+            "carries an Unlicense/public-domain dedication and the same maintainer's Hugging Face "
+            "hadith-data release declares CC0-1.0; every installed row is Arabic-identity verified."
         ),
-        "license_files": ["LICENSES/ODBL.txt", hadeethenc["license_file"]],
+        "license_files": [
+            "LICENSES/ODBL.txt",
+            hadeethenc["license_file"],
+            "LICENSES/FAWAZ_UNLICENSE.txt",
+        ],
         "files": files,
         "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
         "exact_collection_set": True,
@@ -608,6 +720,17 @@ def main():
             "source_sha256": sunnah_sample_manifest["source_sha256"],
             "translations_sha256": sunnah_sample_manifest["translations_sha256"],
             "verification_policy": sunnah_sample_manifest["verification_policy"],
+        },
+        "fawaz_translation_record_counts": fawaz_source_counts,
+        "fawaz_fallback_installed_counts": fawaz_installed_counts,
+        "fawaz_overlap_counts": fawaz_overlap_counts,
+        "fawaz_source": {
+            "provider": fawaz_manifest["provider"],
+            "provider_repository": fawaz_manifest["provider_repository"],
+            "provider_commit": fawaz_manifest["provider_commit"],
+            "translation_record_count": fawaz_manifest["translation_record_count"],
+            "redistribution_basis": fawaz_manifest["redistribution_basis"],
+            "verification_policy": fawaz_manifest["verification_policy"],
         },
         "hadeethenc_core_link_stats": {
             **core_translation_source_stats,
@@ -645,6 +768,9 @@ def main():
         "core_linked_translations": core_translation_counts,
         "sunnah_official_sample_fallback_installed": sunnah_sample_installed,
         "sunnah_official_sample_overlap_with_hadeethenc": sunnah_sample_overlap_with_hadeethenc,
+        "fawaz_source_counts": fawaz_source_counts,
+        "fawaz_fallback_installed_counts": fawaz_installed_counts,
+        "fawaz_overlap_counts": fawaz_overlap_counts,
         "hadeethenc_core_link_stats": manifest["hadeethenc_core_link_stats"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))
