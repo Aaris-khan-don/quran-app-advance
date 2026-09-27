@@ -92,10 +92,10 @@ def parse_lines(data, expected_name):
         if stripped.startswith("{"):
             metadata_start=no-1
             break
-        m=re.match(r"^(\d+)\s*\|\s*(.*)$",stripped,re.S)
+        m=re.match(r"^(\d+(?:\.\d+)?)\s*\|\s*(.*)$",stripped,re.S)
         if not m:
             raise ValueError(f"bad bridge line {no}")
-        key=int(m.group(1)); val=m.group(2).strip()
+        key=m.group(1); val=m.group(2).strip()
         if not val or key in out:
             raise ValueError(f"empty/duplicate bridge line {no}")
         out[key]=val
@@ -169,8 +169,8 @@ def main():
     epub_bytes,eng_bytes,ar_bytes=fetch(EPUB),fetch(BRIDGE_EN),fetch(BRIDGE_AR)
     epub=parse_epub(epub_bytes)
     if len(epub)<5000: raise ValueError(f"EPUB parser found only {len(epub)} records")
-    eng,eng_meta=parse_lines(eng_bytes,"eng-muslim")
-    ara,ara_meta=parse_lines(ar_bytes,"ara-muslim")
+    eng,eng_meta=parse_lines(eng_bytes,"eng-bukhari")
+    ara,ara_meta=parse_lines(ar_bytes,"ara-bukhari")
     paired=sorted(set(eng)&set(ara))
     if len(paired)<5000: raise ValueError(f"only {len(paired)} bridge pairs")
     core=load_core(a.core_source.resolve()); aindex=_build_core_index(core); eindex=make_index(epub)
