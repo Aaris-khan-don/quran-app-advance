@@ -135,7 +135,7 @@ public final class HadithRuntimeChecks {
             int recallReads=SQLiteDatabase.fullRecordsRead.get();
             check(recallPlan.segmented&&recalled.hits.stream().anyMatch(h->h.record.number.equals("1")),
                 "Noisy medium-length memory failed to recover Bukhari 1");
-            check(recallReads<=recallPlan.probes.size()*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
+            check(recallReads<=(recallPlan.probes.size()+1)*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
                 "Memory fusion exceeded bounded full-record budget: "+recallReads);
             System.out.printf(Locale.ROOT,
                 "Arabic memory fusion: %d probes, %d matches, %d full records read%n",
@@ -144,6 +144,23 @@ public final class HadithRuntimeChecks {
             SQLiteDatabase.fullRecordsRead.set(0);
             store.searchPage(noisyMemory,50,50);
             check(SQLiteDatabase.fullRecordsRead.get()==0,"Paging reran memory-fusion scoring");
+
+            StringBuilder scatteredMemory=new StringBuilder("Bukhari ");
+            for(int i=0;i<70;i++){
+                if(i==4)scatteredMemory.append("بالنيات ");
+                else if(i==34)scatteredMemory.append("انما ");
+                else if(i==64)scatteredMemory.append("الاعمال ");
+                else scatteredMemory.append("زززز").append(i).append(' ');
+            }
+            HadithRecallQuery.Plan scatteredPlan=HadithRecallQuery.plan(
+                HadithQuery.parse(scatteredMemory.toString()).text);
+            SQLiteDatabase.fullRecordsRead.set(0);
+            HadithStore.SearchPage scattered=store.searchPage(scatteredMemory.toString(),50,0);
+            int scatteredReads=SQLiteDatabase.fullRecordsRead.get();
+            check(scatteredPlan.segmented&&scattered.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Far-apart out-of-order Arabic memory failed global-anchor recovery");
+            check(scatteredReads<=(scatteredPlan.probes.size()+1)*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
+                "Global-anchor recall exceeded bounded full-record budget: "+scatteredReads);
             check(store.searchPage("prophet ablution ritual",50,0).total==0,
                 "English prose unexpectedly matched Arabic-only Hadith text");
             check(store.searchPage("zzzzunfindable999xyz",50,0).total==0,
