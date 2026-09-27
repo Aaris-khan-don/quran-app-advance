@@ -76,23 +76,43 @@ def parse_epub(data):
         if key not in seen: seen.add(key); out.append(row)
     return out
 
-def parse_lines(data):
+def parse_lines(data, expected_name):
+    """Parse numbered Hadith rows plus the source file's JSON metadata trailer.
+
+    The trailer is accepted only after all numbered rows and must identify the expected
+    edition/book. Any malformed content before it, invalid JSON, or unexpected metadata fails.
+    """
+    lines=data.decode("utf-8-sig").splitlines()
     out={}
-    for no,raw in enumerate(data.decode("utf-8-sig").splitlines(),1):
-        raw=raw.strip()
-        if not raw:
+    metadata_start=None
+    for no,raw in enumerate(lines,1):
+        stripped=raw.strip()
+        if not stripped:
             continue
-        # fawaz line-by-line editions append one JSON metadata object after all numbered rows.
-        # It is not Hadith content and must never enter the identity bridge.
-        if raw.startswith("{"):
+        if stripped.startswith("{"):
+            metadata_start=no-1
             break
-        m=re.match(r"^(\d+)\s*\|\s*(.*)$",raw,re.S)
+        m=re.match(r"^(\d+)\s*\|\s*(.*)$",stripped,re.S)
         if not m:
             raise ValueError(f"bad bridge line {no}")
         key=int(m.group(1)); val=m.group(2).strip()
-        if not val or key in out: raise ValueError(f"empty/duplicate bridge line {no}")
+        if not val or key in out:
+            raise ValueError(f"empty/duplicate bridge line {no}")
         out[key]=val
-    return out
+
+    if metadata_start is None:
+        raise ValueError(f"bridge metadata trailer missing for {expected_name}")
+    trailer="\n".join(lines[metadata_start:]).strip()
+    try:
+        metadata=json.loads(trailer)
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"invalid bridge metadata trailer for {expected_name}: {exc}") from exc
+    if metadata.get("name") != expected_name or metadata.get("book") != "muslim":
+        raise ValueError(
+            f"unexpected bridge metadata for {expected_name}: "
+            f"{metadata.get('name')}/{metadata.get('book')}"
+        )
+    return out, metadata
 
 def etokens(value):
     value=html.unescape(str(value or ""))
@@ -149,10 +169,21 @@ def main():
     epub_bytes,eng_bytes,ar_bytes=fetch(EPUB),fetch(BRIDGE_EN),fetch(BRIDGE_AR)
     epub=parse_epub(epub_bytes)
     if len(epub)<5000: raise ValueError(f"EPUB parser found only {len(epub)} records")
-    eng,ara=parse_lines(eng_bytes),parse_lines(ar_bytes); paired=sorted(set(eng)&set(ara))
+    eng,eng_meta=parse_lines(eng_bytes,"eng-muslim")
+    ara,ara_meta=parse_lines(ar_bytes,"ara-muslim")
+    paired=sorted(set(eng)&set(ara))
     if len(paired)<5000: raise ValueError(f"only {len(paired)} bridge pairs")
     core=load_core(a.core_source.resolve()); aindex=_build_core_index(core); eindex=make_index(epub)
-    stats=Counter({"epub_records":len(epub),"bridge_english_rows":len(eng),"bridge_arabic_rows":len(ara),"bridge_paired_rows":len(paired)})
+    if eng_meta.get("author") != "Abdul Hamid Siddiqui":
+        raise ValueError("unexpected English bridge author metadata")
+    if eng_meta.get("language") != "English" or ara_meta.get("language") != "Arabic":
+        raise ValueError("unexpected bridge language metadata")
+    stats=Counter({
+        "epub_records":len(epub),
+        "bridge_english_rows":len(eng),
+        "bridge_arabic_rows":len(ara),
+        "bridge_paired_rows":len(paired),
+    })
     proposals=defaultdict(list)
     for bid in paired:
         ih,em=best_english(eng[bid],epub,eindex)
