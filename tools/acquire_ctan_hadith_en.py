@@ -127,8 +127,12 @@ def parse_def(text: str, expected_collection: str, source_file: str) -> list[dic
             if "\\hadithgrade" in body else ""
         )
         printed=parse_macro_arg(body,"hadithno").strip()
-        if printed != number:
-            raise ValueError(f"{source_file}: id/hadithno mismatch {number} != {printed}")
+        canonical_source_number=re.sub(r"p(?=\d+$)",".",number,flags=re.I)
+        if printed != canonical_source_number:
+            raise ValueError(
+                f"{source_file}: id/hadithno mismatch {number} -> "
+                f"{canonical_source_number} != {printed}"
+            )
         if not arabic or not trans:
             # Some generated source ids are placeholders. Without both source Arabic and
             # published English there is no safe identity-preserving row to import.
