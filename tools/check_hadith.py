@@ -320,7 +320,8 @@ def main():
             assert db.execute("SELECT count(*) FROM hadith").fetchone()[0] == final_total
             assert db.execute("SELECT count(*) FROM hadith_fts").fetchone()[0] == final_total
             assert db.execute("SELECT count(*) FROM editorial_translation").fetchone()[0] == (
-                sum(he_translation_counts.values()) + core_link_total + sample_fallback_count
+                sum(he_translation_counts.values()) + core_link_total
+                + sample_fallback_count + fawaz_installed_total
             )
             assert db.execute("SELECT count(*) FROM search_context").fetchone()[0] == sum(int(v) for v in context_counts.values())
             assert db.execute("SELECT count(*) FROM search_token WHERE token='aarisfieldboundaryx'").fetchone()[0] == 0
@@ -341,7 +342,8 @@ def main():
                 ).fetchone()[0]
                 assert installed == count, (language, installed, count)
 
-            # Core-nine translations are allowed only through the strict HadeethEnc link gate.
+            # Core-nine translations may come only from explicitly verified source lanes:
+            # HadeethEnc links, the official Sunnah Bukhari sample, or fawaz Arabic-verified fallback.
             installed_core_links = db.execute(
                 "SELECT h.id,h.collection_id,h.record_number,h.arabic,t.id,t.language,t.text,t.source_ref "
                 "FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
@@ -354,6 +356,10 @@ def main():
                 collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in CORE_IDS
             }
             sample_installed_seen = 0
+            actual_fawaz_installed = {
+                collection_id: {"en": 0, "ur": 0}
+                for collection_id in fawaz_source_counts
+            }
             for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
                 assert language in {"en", "ur", "hi"}
 
@@ -409,6 +415,7 @@ def main():
                         "fawaz translation was not fallback-only",
                         core_id, language, same_language_rows,
                     )
+                    actual_fawaz_installed[collection_id][language] += 1
                     continue
 
                 match = re.search(r":hadeethenc:(\d+):v", translation_id)
@@ -493,6 +500,7 @@ def main():
                 actual_core_counts[collection_id][language] += 1
             assert actual_core_counts == core_link_counts
             assert sample_installed_seen == sample_fallback_count
+            assert actual_fawaz_installed == fawaz_installed
 
             for collection_id, count in expected_core.items():
                 first = db.execute(
