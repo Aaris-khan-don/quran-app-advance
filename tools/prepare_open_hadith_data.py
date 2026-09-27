@@ -19,6 +19,7 @@ import re
 import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
+from hadeethenc_core_links import resolve_core_links, verified_candidates
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -212,6 +213,27 @@ def main():
             "vocalized": item["vocalized"],
         }
 
+    # HadeethEnc citations use a different numbering edition than Open-Hadith-Data.
+    # Build the complete verified local Arabic corpus first, then resolve each cited HadeethEnc
+    # narration inside the cited collection by deterministic Arabic lexical identity. The
+    # reference number is retained as provenance only; it is never treated as our local id.
+    core_translation_candidates, core_translation_source_stats = verified_candidates()
+    core_records = {}
+    for collection_id in expected_ids:
+        baseline = plain_records(resolved[collection_id])
+        core_records[collection_id] = dict(vocalized_records(
+            vocalized[collection_id],
+            definitions[collection_id]["vocalized"]["columns"],
+            baseline,
+        ))
+    core_translation_links, core_translation_match_stats = resolve_core_links(
+        core_translation_candidates, core_records
+    )
+    core_translation_counts = {
+        collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in expected_ids
+    }
+    core_translation_linked_records = len(core_translation_links)
+
     if output.exists():
         shutil.rmtree(output)
     records_dir = output / "records"
@@ -251,9 +273,7 @@ def main():
             first_number = None
             last_number = None
             marks = 0
-            baseline = plain_records(resolved[collection_id])
-            reader = vocalized_records(vocalized[collection_id],
-                definitions[collection_id]["vocalized"]["columns"], baseline)
+            reader = core_records[collection_id].items()
             for number, arabic in reader:
                 seen.add(number)
                 marks += len(VOWEL_MARKS.findall(arabic))
@@ -262,7 +282,11 @@ def main():
                 last_number = number
 
                 hid = f"H:{collection_id}:{edition}:0:{number}"
-                out.write(compact({
+                linked = core_translation_links.get((collection_id, number))
+                references = [
+                    {"scheme": "open-hadith-data", "value": f"{collection_id}:{number}"}
+                ]
+                row = {
                     "type": "hadith",
                     "id": hid,
                     "collection_id": collection_id,
@@ -272,10 +296,34 @@ def main():
                     "record_kind": "hadith",
                     "arabic": arabic,
                     "source_ref": f"Open-Hadith-Data:{collection_id}:{number}",
-                    "references": [
-                        {"scheme": "open-hadith-data", "value": f"{collection_id}:{number}"}
-                    ],
-                }) + "\n")
+                    "references": references,
+                }
+                if linked:
+                    hadeethenc_id = linked["hadeethenc_id"]
+                    references.append({"scheme": "hadeethenc-linked", "value": hadeethenc_id})
+                    references.extend({
+                        "scheme": "hadeethenc-source-reference",
+                        "value": f"{collection_id}:{reference_number}",
+                    } for reference_number in linked["reference_numbers"])
+                    editorial = []
+                    for translation in linked["translations"]:
+                        language = translation["language"]
+                        revision = translation["revision"]
+                        editorial.append({
+                            "id": f"{hid}:T:{language}:hadeethenc:{hadeethenc_id}:{revision}",
+                            "language": language,
+                            "text": translation["text"],
+                            "revision": revision,
+                            "status": translation["status"],
+                            "source_ref": (
+                                translation["source_ref"]
+                                + f" · linked to {collection_id}:{number} by cited-collection "
+                                  f"cross-edition Arabic {linked['match_method']} match"
+                            ),
+                        })
+                        core_translation_counts[collection_id][language] += 1
+                    row["editorial_translations"] = editorial
+                out.write(compact(row) + "\n")
                 count += 1
 
             if count == 0:
@@ -368,6 +416,17 @@ def main():
         "hadeethenc_translation_record_counts": hadeethenc["translation_counts"],
         "hadeethenc_search_context_counts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld_translation_ids": hadeethenc["withheld_translation_ids"],
+        "core_linked_translation_record_counts": core_translation_counts,
+        "hadeethenc_core_link_stats": {
+            **core_translation_source_stats,
+            **core_translation_match_stats,
+            "linked_core_records": core_translation_linked_records,
+            "match_policy": (
+                "HadeethEnc reference metadata restricts the collection; local record numbers "
+                "are resolved independently by deterministic Arabic lexical identity with a "
+                "unique-match margin. Reference numbers from another edition are provenance only."
+            ),
+        },
         "source_inventory": source_inventory,
     }
     (output / "manifest.json").write_text(
@@ -382,6 +441,8 @@ def main():
         "hadeethenc_translations": hadeethenc["translation_counts"],
         "hadeethenc_search_contexts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld": hadeethenc["withheld_translation_ids"],
+        "core_linked_translations": core_translation_counts,
+        "hadeethenc_core_link_stats": manifest["hadeethenc_core_link_stats"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))
 

@@ -194,8 +194,8 @@ def main():
         for arabic, expected in hdb.execute('SELECT arabic,source_sha256 FROM hadith'):
             assert hashlib.sha256(arabic.encode()).hexdigest() == expected
 
-        # The translated HadeethEnc lane is source-separated from the core-nine Arabic corpus.
-        # Never claim it is installed unless all archived official workbooks and local indexes agree.
+        # The HadeethEnc source lane remains independently verifiable even when a subset of its
+        # translations is also attached to lexically verified core-nine records.
         he_source = ROOT / 'source-vault/hadith/hadeethenc/current'
         he_manifest_path = he_source / 'manifest.json'
         if he_manifest_path.exists():
@@ -222,7 +222,7 @@ def main():
                     "AND t.status IN ('reviewed','released')", (code,)
                 ).fetchone()[0]
                 assert translated > 0, f'No installed HadeethEnc {code} translations'
-                assert translated == int(hmanifest['imported_translation_record_counts'][code])
+                assert translated == int(hmanifest['hadeethenc_translation_record_counts'][code])
                 bad_source = hdb.execute(
                     "SELECT count(*) FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
                     "WHERE h.collection_id='hadeethenc' AND t.language=? "
