@@ -12,7 +12,11 @@ import java.util.Map;
 final class Appearance {
     static final int TEXT_PLAIN=0,TEXT_SOFT=1,TEXT_GLASS=2,TEXT_FOIL=3;
     static final String[] TEXT_FINISHES={"Plain","Soft","Glass","Foil"};
-    static final String[] PRESETS={"Moonlit Emerald","Light Parchment","Rose Dusk","Ivory Mint","Moonlit Sapphire"};
+    static final String[] PRESETS={
+        "Moonlit Emerald","Light Parchment","Rose Dusk","Ivory Mint","Moonlit Sapphire",
+        "Amethyst Night","Copper Noir","Arctic Teal","Pearl Lilac","Sandstone Olive",
+        "Graphite Cyan","Plum Rose"
+    };
     static final String[] FONTS={"Amiri Quran","Amiri Naskh","Amiri Naskh Bold","Scheherazade New","Lateef","Harmattan","Noto Naskh Arabic","Noto Kufi Arabic"};
     private static final String[] FONT_FILES={"AmiriQuran.ttf","Amiri-Regular.ttf","Amiri-Bold.ttf","ScheherazadeNew-Regular.ttf","Lateef-Regular.ttf","Harmattan-Regular.ttf","NotoNaskhArabic.ttf","NotoKufiArabic.ttf"};
     int background=0xff021411,surface=0xff0b2a24,accent=0xffd8ba72,arabic=0xffffedcf,translation=0xffeee5d7,appText=0xfff5eddf;
@@ -72,7 +76,7 @@ final class Appearance {
                 glassStrength=90;borderStrength=68;glow=2;textSheen=34;
                 shadowStrength=14;shadowSoftness=6;corners=30;
                 break;
-            case 1: // Image 3: warm parchment courtyard with dark emerald Quran text.
+            case 1: // Light Parchment: warm paper with dark emerald Quran text.
                 palette(0xffe8c991,0xffffefd0,0xffb9852e,0xff123b2c,0xff39412d,0xfff6e3b5);
                 appText=0xff17372f;buttonColor=0xfff4dfb7;
                 font=0;arabicSize=38;translationSize=18;spacing=11;
@@ -80,7 +84,7 @@ final class Appearance {
                 glassStrength=12;borderStrength=46;glow=0;textSheen=0;
                 textDepth=0;shadowStrength=0;shadowSoftness=3;corners=28;
                 break;
-            case 2: // Selected Image 3: deep rose/burgundy sunset with warm cream scripture.
+            case 2: // Rose Dusk: burgundy sunset with warm cream scripture.
                 palette(0xff210d14,0xff4a202d,0xffff9b80,0xffffefd9,0xffffe8df,0xff6f273a);
                 appText=0xffffeee5;buttonColor=0xff552532;
                 font=0;arabicSize=38;translationSize=18;spacing=11;
@@ -88,7 +92,7 @@ final class Appearance {
                 glassStrength=90;borderStrength=66;glow=1;textSheen=26;
                 textDepth=1;shadowStrength=14;shadowSoftness=6;corners=30;
                 break;
-            case 3: // Selected Image 5: airy ivory/mint daylight with botanical calm.
+            case 3: // Ivory Mint: airy daylight with botanical calm.
                 palette(0xfff3f2e8,0xfffbfaf2,0xff2c8b6f,0xff07483b,0xff445c52,0xffe6eee3);
                 appText=0xff123f35;buttonColor=0xffedf3e9;
                 font=0;arabicSize=38;translationSize=18;spacing=12;
@@ -96,13 +100,69 @@ final class Appearance {
                 glassStrength=10;borderStrength=30;glow=0;textSheen=0;
                 textDepth=0;shadowStrength=0;shadowSoftness=3;corners=28;
                 break;
-            default: // Selected blue Image 1: sapphire night, white scripture, luminous blue glass.
+            case 4: // Moonlit Sapphire: luminous blue glass with clean white scripture.
                 palette(0xff03162f,0xff0b3f7a,0xff58b8ff,0xffffffff,0xffe7f3ff,0xff062656);
                 appText=0xfff5fbff;buttonColor=0xff0b4a8f;
                 font=0;arabicSize=39;translationSize=18;spacing=12;
                 glass=true;textGlass=true;gradient=true;scene=5;opacity=79;
                 glassStrength=94;borderStrength=86;glow=2;textSheen=28;
                 textDepth=1;shadowStrength=16;shadowSoftness=7;corners=30;
+                break;
+            case 5: // Amethyst Night: low-glare violet-black with soft pearl text.
+                palette(0xff120d24,0xff2b1c4f,0xffb99cff,0xfffff6eb,0xffe9defa,0xff1d123c);
+                appText=0xfff9f5ff;buttonColor=0xff332358;
+                font=0;arabicSize=39;translationSize=18;spacing=12;
+                glass=true;textGlass=true;gradient=true;scene=5;opacity=82;
+                glassStrength=92;borderStrength=78;glow=1;textSheen=24;
+                textDepth=1;shadowStrength=15;shadowSoftness=7;corners=30;
+                break;
+            case 6: // Copper Noir: charcoal-brown night with restrained copper warmth.
+                palette(0xff130d0a,0xff2b1b14,0xffe7a66b,0xfffff0df,0xfff0d7c4,0xff40251a);
+                appText=0xfffff2e8;buttonColor=0xff332017;
+                font=0;arabicSize=38;translationSize=18;spacing=11;
+                glass=true;textGlass=true;gradient=true;scene=3;opacity=87;
+                glassStrength=82;borderStrength=64;glow=0;textSheen=20;
+                textDepth=1;shadowStrength=13;shadowSoftness=6;corners=28;
+                break;
+            case 7: // Arctic Teal: cool deep teal with icy mint highlights.
+                palette(0xff061b20,0xff103941,0xff70e1d1,0xfff6ffff,0xffd9f1ef,0xff0a2930);
+                appText=0xfff1ffff;buttonColor=0xff164951;
+                font=0;arabicSize=39;translationSize=18;spacing=12;
+                glass=true;textGlass=true;gradient=true;scene=2;opacity=84;
+                glassStrength=90;borderStrength=74;glow=1;textSheen=22;
+                textDepth=1;shadowStrength=14;shadowSoftness=7;corners=30;
+                break;
+            case 8: // Pearl Lilac: calm pale lilac daylight with deep plum ink.
+                palette(0xfff0edf7,0xfffaf8ff,0xff7757b7,0xff261a3d,0xff4e4461,0xffe5e0f1);
+                appText=0xff241b32;buttonColor=0xffeee9f7;
+                font=0;arabicSize=38;translationSize=18;spacing=12;
+                glass=false;textGlass=false;gradient=true;scene=4;opacity=98;
+                glassStrength=8;borderStrength=28;glow=0;textSheen=0;
+                textDepth=0;shadowStrength=0;shadowSoftness=3;corners=28;
+                break;
+            case 9: // Sandstone Olive: warm neutral paper with olive-brown Quran ink.
+                palette(0xffeee5cf,0xfff9f3e4,0xff7f7338,0xff2f351d,0xff55523d,0xffe4d8bd);
+                appText=0xff303122;buttonColor=0xfff1e7d2;
+                font=0;arabicSize=38;translationSize=18;spacing=12;
+                glass=false;textGlass=false;gradient=true;scene=1;opacity=98;
+                glassStrength=6;borderStrength=32;glow=0;textSheen=0;
+                textDepth=0;shadowStrength=0;shadowSoftness=3;corners=26;
+                break;
+            case 10: // Graphite Cyan: neutral graphite night with crisp cyan accents.
+                palette(0xff0b1014,0xff1c272d,0xff64c9e7,0xfff3fbff,0xffd2e3ea,0xff12232b);
+                appText=0xffeff8fc;buttonColor=0xff22323a;
+                font=0;arabicSize=39;translationSize=18;spacing=12;
+                glass=true;textGlass=true;gradient=true;scene=5;opacity=88;
+                glassStrength=84;borderStrength=70;glow=1;textSheen=18;
+                textDepth=1;shadowStrength=14;shadowSoftness=6;corners=28;
+                break;
+            default: // Plum Rose: rich plum with rose accent and soft ivory scripture.
+                palette(0xff1b0c18,0xff3b1a35,0xfff08bb9,0xfffff0f8,0xfff2d7e7,0xff501f45);
+                appText=0xffffedf7;buttonColor=0xff48203f;
+                font=0;arabicSize=38;translationSize=18;spacing=11;
+                glass=true;textGlass=true;gradient=true;scene=3;opacity=84;
+                glassStrength=88;borderStrength=72;glow=1;textSheen=24;
+                textDepth=1;shadowStrength=14;shadowSoftness=7;corners=30;
                 break;
         }
         textFinish=textGlass?TEXT_GLASS:TEXT_PLAIN;
