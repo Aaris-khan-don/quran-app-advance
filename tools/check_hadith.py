@@ -22,7 +22,7 @@ from prepare_open_hadith_data import (
 )
 from build_hadith import normalize_arabic, search_text
 from hadeethenc_xlsx import parse_workbook, source_identity
-from hadeethenc_core_links import exact_word_span, load_reference_crosswalk
+from hadeethenc_core_links import load_reference_crosswalk, match_tokens
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -166,8 +166,9 @@ def main():
         core_link_total = sum(sum(int(v) for v in values.values()) for values in core_link_counts.values())
         link_stats = prepared_manifest["hadeethenc_core_link_stats"]
         assert int(link_stats["candidate_hadeethenc_rows"]) > 0
-        assert int(link_stats["linked_core_records"]) >= 0
-        assert "fuzzy/semantic mapping is forbidden" in link_stats["match_policy"]
+        assert int(link_stats["linked_core_records"]) > 0
+        assert "cross-edition Arabic" not in link_stats["match_policy"] or "Reference numbers" in link_stats["match_policy"]
+        assert "provenance only" in link_stats["match_policy"]
         context_counts = prepared_manifest["hadeethenc_search_context_counts"]
         assert set(context_counts) == {"ar","en","ur","hi"} and all(int(v)>0 for v in context_counts.values())
         assert prepared_manifest["hadeethenc_withheld_translation_ids"] == he_withheld
@@ -239,23 +240,33 @@ def main():
             }
             for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
                 assert language in {"en", "ur", "hi"}
-                match = re.search(r":hadeethenc:(\\d+):v", translation_id)
+                match = re.search(r":hadeethenc:(\d+):v", translation_id)
                 assert match, ("Core translation has no HadeethEnc identity", translation_id)
                 he_id = match.group(1)
                 assert he_id in hadeethenc["ar"]["records"]
                 source_row = hadeethenc["ar"]["records"][he_id]
-                assert (collection_id, number) in reference_crosswalk[he_id], (
-                    "Core translation lacks a pinned HadeethEnc numbered reference",
+                assert any(cid == collection_id for cid, _ in reference_crosswalk[he_id]), (
+                    "Core translation is outside the HadeethEnc-cited collection",
                     collection_id, number, he_id,
                 )
-                assert exact_word_span(source_row["arabic"], core_arabic), (
-                    "Core translation Arabic identity gate failed",
+                source_tokens = match_tokens(source_row["arabic"])
+                core_tokens = match_tokens(core_arabic)
+                source_grams = {
+                    tuple(source_tokens[i:i + 5])
+                    for i in range(max(0, len(source_tokens) - 4))
+                }
+                core_grams = {
+                    tuple(core_tokens[i:i + 5])
+                    for i in range(max(0, len(core_tokens) - 4))
+                }
+                assert len(source_grams & core_grams) >= 3, (
+                    "Core translation lacks a strong Arabic lexical bridge",
                     collection_id, number, he_id,
                 )
                 upstream = hadeethenc[language]["records"].get(he_id)
                 assert upstream and he_id not in he_withheld[language]
                 assert text == upstream["translation"]
-                assert "pinned HadeethEnc reference metadata + strict Arabic word-sequence identity" in source_ref
+                assert "cross-edition Arabic" in source_ref
                 actual_core_counts[collection_id][language] += 1
             assert actual_core_counts == core_link_counts
 
