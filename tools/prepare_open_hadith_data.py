@@ -540,6 +540,7 @@ def main():
     content_version = (
         upstream_commit[:12] + "-he-" +
         "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
+        + "-so" + sunnah_sample_manifest["source_commit"][:12]
     )
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
