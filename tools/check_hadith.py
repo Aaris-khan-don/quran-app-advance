@@ -394,7 +394,7 @@ def main():
             assert db.execute("SELECT count(*) FROM hadith_fts").fetchone()[0] == final_total
             assert db.execute("SELECT count(*) FROM editorial_translation").fetchone()[0] == (
                 sum(he_translation_counts.values()) + core_link_total
-                + sample_fallback_count + muslim_fallback_count
+                + sample_fallback_count + muslim_fallback_count + ctan_fallback_total
             )
             assert db.execute("SELECT count(*) FROM search_context").fetchone()[0] == sum(int(v) for v in context_counts.values())
             assert db.execute("SELECT count(*) FROM search_token WHERE token='aarisfieldboundaryx'").fetchone()[0] == 0
