@@ -167,35 +167,36 @@ def main():
         assert meta['url'].startswith('https://github.com/Aaris-khan/quran-app-advance/releases/download/')
         assert meta['url'].endswith('/'+key+'.aqp')
 
-    # Hadith is a separate optional immutable pack. A build must contain both files or neither.
+    # Hadith is a separate optional immutable Arabic-only pack. A build must contain both files or neither.
     hadith_manifest_path = assets / 'hadith-manifest.json'
     hadith_pack = assets / 'hadith.sqlite'
     assert hadith_manifest_path.exists() == hadith_pack.exists(), 'Incomplete generated Hadith pack'
     if hadith_pack.exists():
         hmanifest = json.loads(hadith_manifest_path.read_text())
-        assert hmanifest['schema_version'] == 2
+        assert hmanifest['schema_version'] == 3
+        assert hmanifest.get('arabic_only') is True
+        assert hmanifest.get('language_coverage') == ['ar']
         assert hashlib.sha256(hadith_pack.read_bytes()).hexdigest() == hmanifest['sqlite_sha256']
         assert hadith_pack.stat().st_size == int(hmanifest['sqlite_bytes']) and int(hmanifest['sqlite_bytes']) > 0
         hdb = sqlite3.connect(f'file:{hadith_pack}?mode=ro', uri=True)
         assert hdb.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'
-        assert hdb.execute('PRAGMA user_version').fetchone()[0] == 2
+        assert hdb.execute('PRAGMA user_version').fetchone()[0] == 3
         assert hdb.execute('SELECT count(*) FROM collection').fetchone()[0] == hmanifest['collections']
         assert hdb.execute('SELECT count(*) FROM hadith').fetchone()[0] == hmanifest['records']
         assert hdb.execute('SELECT count(*) FROM hadith_fts').fetchone()[0] == hmanifest['records']
-        assert hdb.execute('SELECT count(*) FROM search_context').fetchone()[0] == hmanifest.get('search_contexts', 0)
+        tables={row[0] for row in hdb.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+        assert 'editorial_translation' not in tables and 'search_context' not in tables
+        columns={row[1] for row in hdb.execute('PRAGMA table_info(hadith)')}
+        assert {'search_ar','source_sha256','record_kind','arabic','source_ref'} <= columns
+        for forbidden in ('english','urdu','bangla','narrator_en','isnad_en','matn_en','search_latin'):
+            assert forbidden not in columns, f'Non-Arabic Hadith column survived: {forbidden}'
         indexes={row[0] for row in hdb.execute("SELECT name FROM sqlite_master WHERE type='index'")}
         assert 'grade_assertion_lookup' in indexes, 'Hadith grade lookup index missing'
-        legacy_shadow_indexes = {row[0] for row in hdb.execute(
-            "SELECT name FROM sqlite_master WHERE type='index' AND name IN ('hadith_arabic_shadow','hadith_english_shadow')"
-        )}
-        assert not legacy_shadow_indexes, f'Unused duplicate Hadith shadow indexes returned: {legacy_shadow_indexes}'
         assert hdb.execute('SELECT count(DISTINCT hadith_rowid) FROM search_token').fetchone()[0] == hmanifest['records']
         assert not hdb.execute('PRAGMA foreign_key_check').fetchall()
         for arabic, expected in hdb.execute('SELECT arabic,source_sha256 FROM hadith'):
             assert hashlib.sha256(arabic.encode()).hexdigest() == expected
 
-        # The HadeethEnc source lane remains independently verifiable even when a subset of its
-        # translations is also attached to lexically verified core-nine records.
         he_source = ROOT / 'source-vault/hadith/hadeethenc/current'
         he_manifest_path = he_source / 'manifest.json'
         if he_manifest_path.exists():
@@ -203,52 +204,16 @@ def main():
             assert he_source_manifest['provider'] == 'HadeethEnc.com'
             assert he_source_manifest['runtime_network_required'] is False
             he_languages = {item['language']: item for item in he_source_manifest['languages']}
-            assert set(he_languages) == {'ar', 'en', 'ur', 'hi'}
-            for code, meta in he_languages.items():
-                raw = he_source / f'{code}.xlsx'
-                assert raw.is_file(), f'Missing archived HadeethEnc {code} workbook'
-                assert raw.stat().st_size == int(meta['bytes'])
-                assert hashlib.sha256(raw.read_bytes()).hexdigest() == meta['sha256']
-
+            assert set(he_languages) == {'ar'}
+            meta=he_languages['ar']; raw=he_source/'ar.xlsx'
+            assert raw.is_file() and raw.stat().st_size == int(meta['bytes'])
+            assert hashlib.sha256(raw.read_bytes()).hexdigest() == meta['sha256']
             assert hdb.execute("SELECT count(*) FROM collection WHERE id='hadeethenc'").fetchone()[0] == 1
-            assert {'ar', 'en', 'ur', 'hi'} <= set(hmanifest.get('language_coverage', []))
-            he_records = hdb.execute("SELECT count(*) FROM hadith WHERE collection_id='hadeethenc'").fetchone()[0]
-            assert he_records > 0
-            for code in ('en', 'ur', 'hi'):
-                translated = hdb.execute(
-                    "SELECT count(DISTINCT t.hadith_id) FROM editorial_translation t "
-                    "JOIN hadith h ON h.id=t.hadith_id "
-                    "WHERE h.collection_id='hadeethenc' AND t.language=? "
-                    "AND t.status IN ('reviewed','released')", (code,)
-                ).fetchone()[0]
-                assert translated > 0, f'No installed HadeethEnc {code} translations'
-                assert translated == int(hmanifest['hadeethenc_translation_record_counts'][code])
-                bad_source = hdb.execute(
-                    "SELECT count(*) FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
-                    "WHERE h.collection_id='hadeethenc' AND t.language=? "
-                    "AND t.source_ref NOT LIKE 'HadeethEnc.com%'", (code,)
-                ).fetchone()[0]
-                assert bad_source == 0, f'HadeethEnc {code} attribution drift'
-                if code == 'hi':
-                    assert hdb.execute(
-                        "SELECT count(*) FROM search_context WHERE language='hi' AND trim(roman)<>''"
-                    ).fetchone()[0] > 0, 'Hindi HadeethEnc context has no Hinglish search shadow'
-
-                # Prove a real translated token participates in the local inverted index.
-                sample = hdb.execute(
-                    "SELECT h.rowid,t.text FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
-                    "WHERE h.collection_id='hadeethenc' AND t.language=? "
-                    "AND t.status IN ('reviewed','released') ORDER BY h.rowid LIMIT 1", (code,)
-                ).fetchone()
-                assert sample is not None
-                tokens = [token for token in hadith_search_text(sample[1]).split() if len(token) >= 3]
-                assert tokens, f'No searchable HadeethEnc {code} token'
-                assert any(hdb.execute(
-                    "SELECT 1 FROM search_token WHERE hadith_rowid=? AND token=? LIMIT 1",
-                    (sample[0], token)
-                ).fetchone() for token in tokens[:12]), f'HadeethEnc {code} translation missing from search index'
-
-            # No guessed cross-edition attachment: core-nine records keep their own source identity.
+            assert hdb.execute("SELECT count(*) FROM hadith WHERE collection_id='hadeethenc'").fetchone()[0] > 0
+            assert hdb.execute(
+                "SELECT count(*) FROM hadith WHERE collection_id='hadeethenc' "
+                "AND source_ref NOT LIKE 'HadeethEnc.com · Arabic%'"
+            ).fetchone()[0] == 0
             assert hdb.execute(
                 "SELECT count(*) FROM hadith WHERE collection_id<>'hadeethenc' "
                 "AND source_ref LIKE 'HadeethEnc.com%'"
@@ -565,7 +530,7 @@ def main():
     assert 'metadata==null?store.translation' not in main_activity_text, 'Search cards must not query Hadith translation on the UI thread'
     assert 'metadata==null?store.grades' not in main_activity_text, 'Search cards must not query Hadith grades on the UI thread'
     assert 'hadith&&app.hadith.record(id)==null' not in main_activity_text, 'Saved Hadith shortcut validation must not query SQLite on the UI thread'
-    assert 'Loading local translations and grades' in main_activity_text and 'hadithBrowseWorker.submit' in research_pdf_share, 'Hadith comparison preview must load metadata off the UI thread'
+    assert 'Loading Arabic source evidence and grades' in main_activity_text and 'hadithBrowseWorker.submit' in research_pdf_share, 'Hadith comparison preview must load grades off the UI thread'
     assert permissions == {'android.permission.INTERNET', 'android.permission.SYSTEM_ALERT_WINDOW',
                            'android.permission.FOREGROUND_SERVICE',
                            'android.permission.FOREGROUND_SERVICE_SPECIAL_USE',
@@ -599,6 +564,7 @@ def main():
             'source_name': 'Aaris synthetic fixture',
             'source_version': 'fixture-1',
             'redistribution_basis': 'Synthetic engineering fixture authored in this repository.',
+            'language_coverage': ['ar'],
             'license_files': ['LICENSES/PERMISSION.txt'],
             'files': {
                 'records/fixture.jsonl': hashlib.sha256(fixture_records.read_bytes()).hexdigest(),
@@ -612,18 +578,22 @@ def main():
             '--source', str(fixture_source), '--output', str(fixture_output)
         ], check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
         fixture_generated = json.loads((fixture_output.parent / 'hadith-manifest.json').read_text())
-        assert fixture_generated['schema_version'] == 2
+        assert fixture_generated['schema_version'] == 3
+        assert fixture_generated['arabic_only'] is True
+        assert fixture_generated['language_coverage'] == ['ar']
         assert fixture_generated['records'] == 1
         fixture_db = sqlite3.connect(f'file:{fixture_output}?mode=ro', uri=True)
-        assert fixture_db.execute('PRAGMA user_version').fetchone()[0] == 2
+        assert fixture_db.execute('PRAGMA user_version').fetchone()[0] == 3
         columns = {row[1] for row in fixture_db.execute('PRAGMA table_info(hadith)')}
-        assert {'search_ar', 'search_latin', 'source_sha256', 'record_kind'} <= columns
+        assert {'search_ar', 'source_sha256', 'record_kind'} <= columns
+        assert not {'english','urdu','bangla','narrator_en','isnad_en','matn_en','search_latin'} & columns
         assert fixture_db.execute('SELECT count(*) FROM hadith').fetchone()[0] == 1
         assert fixture_db.execute('SELECT count(*) FROM hadith_fts').fetchone()[0] == 1
         assert fixture_db.execute("SELECT count(*) FROM hadith_fts WHERE hadith_fts MATCH 'تجريبي'").fetchone()[0] == 1
         assert fixture_db.execute("SELECT count(*) FROM search_token WHERE token='تجريبي'").fetchone()[0] == 1
         assert fixture_db.execute('SELECT count(*) FROM grade_assertion').fetchone()[0] == 1
-        assert {row[1] for row in fixture_db.execute('PRAGMA table_info(search_context)')} >= {'hadith_id','language','kind','text','roman','source_ref'}
+        fixture_tables={row[0] for row in fixture_db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+        assert 'editorial_translation' not in fixture_tables and 'search_context' not in fixture_tables
         assert not fixture_db.execute('PRAGMA foreign_key_check').fetchall()
         fixture_db.close()
 
