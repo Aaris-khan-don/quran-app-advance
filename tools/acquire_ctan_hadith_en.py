@@ -126,8 +126,11 @@ def parse_def(text: str, expected_collection: str, source_file: str) -> list[dic
         printed=parse_macro_arg(body,"hadithno").strip()
         if printed != number:
             raise ValueError(f"{source_file}: id/hadithno mismatch {number} != {printed}")
-        if not arabic or not trans:
-            raise ValueError(f"{source_file}: empty Arabic/translation at {number}")
+        if not arabic:
+            raise ValueError(f"{source_file}: empty Arabic at {number}")
+        if not trans:
+            # Do not invent text for a source row whose published English field is empty.
+            continue
         rows.append({
             "source_number":number,
             "arabic":arabic,
