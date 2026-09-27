@@ -114,8 +114,9 @@ def clean_translation(value: str) -> str:
     value=re.sub(r"[ \t\r\f\v]+"," ",value)
     value=re.sub(r" *\n *"," ",value)
     value=re.sub(r"\s+"," ",value).strip()
-    if re.search(r"\\[A-Za-z@]+",value):
-        raise ValueError("unexpected TeX control sequence in translation")
+    commands=sorted(set(re.findall(r"\\\\([A-Za-z@]+)",value)))
+    if commands:
+        raise ValueError("unexpected TeX control sequence(s) in translation: " + ",".join(commands[:12]))
     return value
 
 
