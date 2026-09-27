@@ -16,6 +16,7 @@ import sqlite3
 import subprocess
 import sys
 import tempfile
+from difflib import SequenceMatcher
 
 from prepare_open_hadith_data import (
     display_text, plain_identity, plain_records, source_paths, vocalized_records
@@ -26,6 +27,7 @@ from hadeethenc_core_links import (
     exact_word_span, load_reference_crosswalk, match_identity, match_tokens,
     official_collection_hints,
 )
+from hadith_english_supplements import load_supplements
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -197,6 +199,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
     args = parser.parse_args()
+    subprocess.run([sys.executable, str(ROOT / "tools/check_hadeethenc_link_identity.py")],
+                   check=True, cwd=ROOT)
+    subprocess.run([sys.executable, str(ROOT / "tools/check_ctan_parallel_identity.py")],
+                   check=True, cwd=ROOT)
+    subprocess.run([sys.executable, str(ROOT / "tools/test_hadith_supplements.py")],
+                   check=True, cwd=ROOT)
 
     # Lifecycle regression: a selected Hadith can live on a later search page. After Activity
     # recreation only the first search page is reloaded, so PDF/compare must resolve saved IDs from
@@ -234,6 +242,12 @@ def main():
     sunnah_sample_manifest, sunnah_sample_records = checked_sunnah_sample()
     islamhouse_muslim_manifest, islamhouse_muslim_records = checked_islamhouse_muslim()
     ctan_manifest, ctan_records = checked_ctan_hadith()
+    baseline_records = {
+        cid: plain_records(source_paths(source, meta["local"]))
+        for cid, meta in inventory["collections"].items()
+    }
+    supplements = load_supplements(source, baseline_records)
+    supplements_by_key = {item["key"]: item for item in supplements}
     reference_crosswalk, reference_crosswalk_stats = load_reference_crosswalk()
     assert set(reference_crosswalk) <= set(hadeethenc["ar"]["records"])
     assert reference_crosswalk_stats["crosswalk_rows"] > 0
@@ -263,6 +277,21 @@ def main():
         counts = {k: int(v) for k, v in prepared_manifest["collection_record_counts"].items()}
         assert counts == expected_all, (counts, expected_all)
         assert prepared_manifest["runtime_network_required"] is False
+        assert prepared_manifest["normal_build_network_required"] is False
+        supplement_stats = prepared_manifest["supplemental_english"]
+        assert set(supplement_stats) == set(supplements_by_key)
+        supplement_total = 0
+        for key, bundle in supplements_by_key.items():
+            stats = supplement_stats[key]
+            assert stats["source"] == bundle["manifest"]
+            assert stats["available_by_collection"] == bundle["manifest"]["collections"]
+            assert set(stats["installed_by_collection"]) == set(bundle["records"])
+            assert set(stats["overlap_with_higher_priority"]) == set(bundle["records"])
+            for cid, rows in bundle["records"].items():
+                installed = stats["installed_by_collection"][cid]
+                overlap = stats["overlap_with_higher_priority"][cid]
+                assert installed >= 0 and overlap >= 0 and installed + overlap == len(rows)
+                supplement_total += installed
         assert set(prepared_manifest["language_coverage"]) == {"ar", "en", "hi", "ur"}
         assert prepared_manifest["vocalization"]["generated"] is False
         assert prepared_manifest["vocalization"]["records_with_vowel_marks"] == core_total
@@ -358,12 +387,15 @@ def main():
         assert generated["records"] == final_total
         assert set(generated["language_coverage"]) == {"ar", "en", "hi", "ur"}
         assert generated["runtime_network_required"] is False
+        assert generated["normal_build_network_required"] is False
+        assert generated["supplemental_english"] == supplement_stats
         assert generated["vocalized_required_collection_ids"] == CORE_IDS
         assert generated["arabic_records_with_vowel_marks"] >= core_total
         assert generated["vocalization"]["origin"] == "published-upstream"
         assert generated["editorial_translations"] == (
             sum(he_translation_counts.values()) + core_link_total
             + sample_fallback_count + muslim_fallback_count + ctan_fallback_total
+            + supplement_total
         )
         assert generated["search_contexts"] == sum(int(v) for v in context_counts.values())
         assert generated["hadeethenc_translation_record_counts"] == he_translation_counts
@@ -397,6 +429,7 @@ def main():
             assert db.execute("SELECT count(*) FROM editorial_translation").fetchone()[0] == (
                 sum(he_translation_counts.values()) + core_link_total
                 + sample_fallback_count + muslim_fallback_count + ctan_fallback_total
+                + supplement_total
             )
             assert db.execute("SELECT count(*) FROM search_context").fetchone()[0] == sum(int(v) for v in context_counts.values())
             assert db.execute("SELECT count(*) FROM search_token WHERE token='aarisfieldboundaryx'").fetchone()[0] == 0
@@ -425,7 +458,7 @@ def main():
             ).fetchall()
             assert len(installed_core_links) == (
                 core_link_total + sample_fallback_count + muslim_fallback_count
-                + ctan_fallback_total
+                + ctan_fallback_total + supplement_total
             )
             actual_core_counts = {
                 collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in CORE_IDS
@@ -433,6 +466,10 @@ def main():
             sample_installed_seen = 0
             muslim_installed_seen = 0
             ctan_installed_seen = {collection: 0 for collection in ctan_manifest["collections"]}
+            supplement_seen = {
+                key: {cid: 0 for cid in item["records"]}
+                for key, item in supplements_by_key.items()
+            }
             for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
                 assert language in {"en", "ur", "hi"}
 
@@ -508,6 +545,29 @@ def main():
                     ctan_installed_seen[collection_id] += 1
                     continue
 
+                supplemental_match = re.search(r":T:en:([^:]+):([^:]+):([0-9a-f]{12})$", translation_id)
+                if supplemental_match and supplemental_match.group(1) in supplements_by_key:
+                    key = supplemental_match.group(1)
+                    bundle = supplements_by_key[key]
+                    assert language == "en" and collection_id in bundle["records"]
+                    sample = bundle["records"][collection_id][number]
+                    assert supplemental_match.group(2) == str(sample["source_record_number"])
+                    assert supplemental_match.group(3) == bundle["manifest"]["translations_sha256"][:12]
+                    assert text == sample["text"] and source_ref == sample["source_ref"]
+                    assert sample["verification"]["core_arabic_sha256"] == hashlib.sha256(
+                        match_identity(core_arabic).encode("utf-8")
+                    ).hexdigest()
+                    assert db.execute(
+                        "SELECT count(*) FROM editorial_translation WHERE hadith_id=? AND language='en'",
+                        (core_id,),
+                    ).fetchone()[0] == 1, ("Supplement replaced or duplicated earlier English", core_id)
+                    # The strongest original sources must still win at every overlap.
+                    assert not (collection_id == "bukhari" and number in sunnah_sample_records)
+                    assert not (collection_id == "muslim" and number in islamhouse_muslim_records)
+                    assert number not in ctan_records.get(collection_id, {})
+                    supplement_seen[key][collection_id] += 1
+                    continue
+
                 match = re.search(r":hadeethenc:(\d+):v", translation_id)
                 assert match, ("Core translation has no recognized source identity", translation_id)
                 he_id = match.group(1)
@@ -535,6 +595,13 @@ def main():
                         collection_id, number, he_id,
                     )
                 elif "cited-collection cross-edition Arabic" in source_ref:
+                    aligned = sum(block.size for block in SequenceMatcher(
+                        None, source_tokens, core_tokens, autojunk=False
+                    ).get_matching_blocks())
+                    assert aligned / max(1, len(source_tokens)) >= 0.58, (
+                        "Cited translation contains source variants absent from this Arabic record",
+                        collection_id, number, he_id,
+                    )
                     if "official-takhrij cited-collection" in source_ref:
                         assert collection_id in official_collection_hints(
                             source_row.get("takhrij") or ""
@@ -592,6 +659,8 @@ def main():
             assert sample_installed_seen == sample_fallback_count
             assert muslim_installed_seen == muslim_fallback_count
             assert ctan_installed_seen == {k: int(v) for k, v in ctan_fallback.items()}
+            for key, counts in supplement_seen.items():
+                assert counts == supplement_stats[key]["installed_by_collection"]
 
             for collection_id, count in expected_core.items():
                 first = db.execute(

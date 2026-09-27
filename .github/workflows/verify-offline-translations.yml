@@ -6,6 +6,7 @@ on:
       - main
       - 'upgrade/**'
       - 'audit/**'
+      - 'fix/**'
     paths:
       - '.github/workflows/verify-offline-translations.yml'
       - '.github/workflows/release-build.yml'
@@ -16,6 +17,7 @@ on:
       - 'source-vault/hadith/sunnah-official-sample/**'
       - 'source-vault/hadith/islamhouse/**'
       - 'source-vault/hadith/ctan-hadith/**'
+      - 'source-vault/hadith/gurgutan-sunnah-ar-en/**'
       - 'build.gradle'
       - 'settings.gradle'
       - 'gradle.properties'
@@ -40,6 +42,7 @@ on:
       - 'source-vault/hadith/sunnah-official-sample/**'
       - 'source-vault/hadith/islamhouse/**'
       - 'source-vault/hadith/ctan-hadith/**'
+      - 'source-vault/hadith/gurgutan-sunnah-ar-en/**'
       - 'build.gradle'
       - 'settings.gradle'
       - 'gradle.properties'
@@ -73,15 +76,44 @@ jobs:
           distribution: temurin
           java-version: '17'
           cache: gradle
-      - name: Rebuild all local evidence from checked-in sources
+      - name: Bootstrap pinned host search test dependencies
         run: |
           set -euo pipefail
+          # These are test tools, never content or APK inputs. Fetch and verify them before
+          # entering the network namespace so production HadithStore can be tested offline.
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          from urllib.request import urlopen
+
+          target = Path(os.environ['RUNNER_TEMP']) / 'hadith-host-search'
+          target.mkdir(parents=True, exist_ok=True)
+          lock = json.loads(Path('tools/host-search/dependencies.json').read_text())
+          for artifact in lock['artifacts']:
+              with urlopen(artifact['url'], timeout=60) as response:
+                  data = response.read()
+              if hashlib.sha256(data).hexdigest() != artifact['sha256']:
+                  raise SystemExit('Host dependency checksum mismatch: ' + artifact['file'])
+              (target / artifact['file']).write_bytes(data)
+          print('Verified all pinned host search test dependencies')
+          PY
+      - name: Rebuild and verify all evidence with networking disabled
+        run: |
+          set -euo pipefail
+          # A fresh network namespace has no external interfaces or routes. Drop back to the
+          # runner UID before writing outputs so subsequent Android tasks retain ownership.
+          # Gradle/Android tool dependencies bootstrap separately in the packaging step below.
+          sudo unshare --net -- setpriv \
+            --reuid="$(id -u)" --regid="$(id -g)" --init-groups -- \
+            env PATH="$PATH" JAVA_HOME="$JAVA_HOME" HOME="$HOME" \
+            ANDROID_HOME="${ANDROID_HOME:-}" RUNNER_TEMP="$RUNNER_TEMP" \
+            bash -euo pipefail <<'OFFLINE'
+          python3 tools/test_gurgutan_acquisition.py
           python3 tools/build_content.py
           python3 tools/prepare_open_hadith_data.py
           python3 tools/build_hadith.py --source build/generated/hadith-source
-      - name: Run offline integrity and search regressions
-        run: |
-          set -euo pipefail
           ANDROID_JAR="${ANDROID_HOME:-}/platforms/android-35/android.jar"
           AAPT2="${ANDROID_HOME:-}/build-tools/35.0.0/aapt2"
           if [[ -f "$ANDROID_JAR" && -x "$AAPT2" ]]; then
@@ -90,6 +122,8 @@ jobs:
             python3 tools/check.py
           fi
           python3 tools/check_hadith.py
+          python3 tools/check_hadith_runtime.py --dependencies "$RUNNER_TEMP/hadith-host-search"
+          OFFLINE
       - name: Verify Android debug and release packaging and lint
         run: |
           set -euo pipefail

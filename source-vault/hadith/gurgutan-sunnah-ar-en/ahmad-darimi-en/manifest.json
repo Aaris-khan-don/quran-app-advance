@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "provider": "gurgutan/sunnah_ar_en_dataset",
+  "provider_revision": "a498ab95ef469a0573b7c8255882cfc90aeb5c3d",
+  "captured_on": "2026-09-27",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "collections": {
+    "ahmad": 1337,
+    "darimi": 0
+  },
+  "runtime_network_required": false,
+  "normal_build_network_required": false,
+  "source_url": "https://huggingface.co/datasets/gurgutan/sunnah_ar_en_dataset/resolve/a498ab95ef469a0573b7c8255882cfc90aeb5c3d/sunnah_ar_en_dataset.jsonl.gz",
+  "source_file_sha256": "0f0fe24dde26c0f531cae220f5160865022cfd0d63acaf9a4166c6b55ef50a61",
+  "source_file_bytes": 16684525,
+  "dataset_card_url": "https://huggingface.co/datasets/gurgutan/sunnah_ar_en_dataset/raw/a498ab95ef469a0573b7c8255882cfc90aeb5c3d/README.md",
+  "dataset_card_sha256": "a90df98048bc1f6262b38907237da329eb6c32a9a62f589b021d36147c06d07d",
+  "source_diagnostics_sha256": "0fa9f5f1559cf642a33a2ca1d0382f46fba70b5580ac32e909532fd07634e894",
+  "license_declaration": "MIT (dataset card)",
+  "license_note": "The dataset publisher's declaration is retained; this is not an independent rights determination for every underlying translation.",
+  "translation_record_count": 1337,
+  "translations_sha256": "115de549365c19c82755065ec4851ce12b86cffc8825a381dda7ee7239155b29",
+  "source_diagnostics": {
+    "ahmad": {
+      "selected_rows": 1374,
+      "empty_arabic_rows": 0,
+      "empty_english_rows": 15,
+      "usable_rows": 1359
+    },
+    "darimi": {
+      "selected_rows": 3406,
+      "empty_arabic_rows": 0,
+      "empty_english_rows": 3406,
+      "usable_rows": 0
+    }
+  },
+  "stats": {
+    "ahmad": {
+      "accepted_rows": 1337,
+      "ambiguous_exact": 8,
+      "matched_exact": 1337,
+      "usable_source_rows": 1359,
+      "weak_or_split_merge": 14
+    },
+    "darimi": {
+      "usable_source_rows": 0,
+      "accepted_rows": 0
+    }
+  },
+  "core_upstream_commit": "1515f6cba21efed20d8916bf55acef1dffa0d2d5",
+  "core_source_sha256": "c679ed4e50f0ac93fee81a17b5580a493cc51c7e3e6a2139d18e294fbe05b2b1",
+  "core_files": [
+    {
+      "path": "ahmad.parts/part-000.txt",
+      "sha256": "fad4f5387ee35f4ad77cfeedcb4b8b8694b31188b8f082733a667a8781ff61cd"
+    },
+    {
+      "path": "ahmad.parts/part-001.txt",
+      "sha256": "746b73033ec1d9ad4c9bd61c8b0a39847a9ca13a468b2af45e45a7b8138cbc8e"
+    },
+    {
+      "path": "ahmad.parts/part-002.txt",
+      "sha256": "c36ad728c0e9912c0cf72850a5d8925e004040e9960e58f639e5ba1a1a0c1a23"
+    },
+    {
+      "path": "ahmad.parts/part-003.txt",
+      "sha256": "a1edcb86a1e01950d3450c0e71ba7821ceb1b8d5306a116d4a04881ae8d84d90"
+    },
+    {
+      "path": "ahmad.parts/part-004.txt",
+      "sha256": "2746fa932d4f8221c985e165c09f4e60051c84aa16a560b24eca4fdbd6f1881b"
+    },
+    {
+      "path": "ahmad.parts/part-005.txt",
+      "sha256": "b74063efc99fc448b0c951472ece74cd2af5706fb85e6c2ee9aa92b8badb7be4"
+    },
+    {
+      "path": "ahmad.parts/part-006.txt",
+      "sha256": "244e492270cb4b3152e45e1e554b6e2c8ab549508120d08428b48af43ab4a46b"
+    },
+    {
+      "path": "ahmad.parts/part-007.txt",
+      "sha256": "c01c08e787fe9d69b0b2ba5a63c03e0c65bba51f1cb87b2a786f6597a919f35f"
+    },
+    {
+      "path": "ahmad.parts/part-008.txt",
+      "sha256": "33c39f2f4e4d7c0256d0df465c5f1b3d1382d76c4751511f947b910c0d0f7dec"
+    },
+    {
+      "path": "ahmad.parts/part-009.txt",
+      "sha256": "d4961b82d4d106d5f2b9e69b690de5f83f3c74adabaa2a0c77d5b32219591c28"
+    },
+    {
+      "path": "ahmad.parts/part-010.txt",
+      "sha256": "cb266884a9ba2426d2d8020e29687171ef13679f3f6fb19bdab7d264b69a8cb3"
+    },
+    {
+      "path": "ahmad.parts/part-011.txt",
+      "sha256": "30c6a136b78e6b2705cdb948f1ed4d744d06f4654c7c77678e26ed8e9af638c3"
+    },
+    {
+      "path": "ahmad.parts/part-012.txt",
+      "sha256": "c1f5ff2f4ac399df66371555ed30d01a247fd2f3de5dd0b70e8109e8f33ab49f"
+    },
+    {
+      "path": "ahmad.parts/part-013.txt",
+      "sha256": "fa7346654c0bc5e002c3442cccc9fd841d4f035add54003a1071cd30d70f4ac1"
+    },
+    {
+      "path": "ahmad.parts/part-014.txt",
+      "sha256": "6a20032c41ce79e5deba72ce85b367c6a36069497d4e9260b0e569fb8f4dcb60"
+    },
+    {
+      "path": "ahmad.parts/part-015.txt",
+      "sha256": "3772b03f659d69126d63e6eb8ffce331accbdb6fae903f990494e9dca136e890"
+    },
+    {
+      "path": "ahmad.parts/part-016.txt",
+      "sha256": "223687075b966a7936dd624fd887aca95b2ba505a078409389ffc03b37761dc4"
+    },
+    {
+      "path": "ahmad.parts/part-017.txt",
+      "sha256": "fb18f5d80fdaae03f5edde2cfb27254df299c57c6b408e47da4ba0c1a6f83356"
+    },
+    {
+      "path": "ahmad.parts/part-018.txt",
+      "sha256": "42a272f773833e517038a1695cb72cba44fdad20adfafaf3b4578a5c31a1c3b2"
+    },
+    {
+      "path": "ahmad.parts/part-019.txt",
+      "sha256": "767e5a5ff322a41c98bc7f04e62922402fc90e27d7c44435793604b676ae2798"
+    },
+    {
+      "path": "ahmad.parts/part-020.txt",
+      "sha256": "6157380839df2c00bf13e9ac428b47e9cab15a0f59735442df85e0430baa2b1a"
+    },
+    {
+      "path": "ahmad.parts/part-021.txt",
+      "sha256": "fe31eeb682b3304b23b98e520d862c80a174b8aa0c67877e842fb9f321a456dc"
+    },
+    {
+      "path": "ahmad.parts/part-022.txt",
+      "sha256": "a5d35592998f4d941499620c5f38f1686a1274e4ac656d3270d67bcd21d513f3"
+    },
+    {
+      "path": "ahmad.parts/part-023.txt",
+      "sha256": "3f6895124303d76c274ccdbc2d158674f8a507ab171fde0c81dd7e238ed84935"
+    },
+    {
+      "path": "ahmad.parts/part-024.txt",
+      "sha256": "7c721c19523d5e8640196180c9a48cf457eda488d832777313bbb18e5f23bf4a"
+    },
+    {
+      "path": "darimi.csv",
+      "sha256": "de2ebe287de413450095f4e76ea60e111a1869ecb9e3e705528412ca0ab2ed3f"
+    }
+  ],
+  "verification_policy": "Source Arabic and unchanged English body come from one pinned dataset row. Full normalized Arabic equality must identify exactly one core record. Otherwise lexical identity permits differences only in complete known honorific formulas, with all remaining narration tokens equal. It additionally requires at least 92% ordered and multiset token coverage in both directions, 80% five-gram coverage in both directions, a 12-token contiguous span, and a score margin of at least 0.055 over plausible alternatives. Proper substring matches, ambiguous identities, number-only links, collisions, weak and split/merge mappings are rejected. These checks do not assert religious authenticity or independently certify translation quality.",
+  "limitations": [
+    "All 3406 selected Darimi rows have empty English; this source adds zero Darimi translations.",
+    "English availability in the dataset card is not a row-level completeness guarantee.",
+    "This partial fallback never overwrites an existing higher-priority English translation."
+  ]
+}

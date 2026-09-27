@@ -88,3 +88,24 @@ upstream Git blob SHA-1 before parsing it.
 This fallback intentionally imports **Arabic source text only**. It does not infer book/chapter
 boundaries, translations, grades or commentary that the pinned source does not contain. A future
 full-catalog active pack can replace this fallback without changing the Android runtime reader.
+
+## Offline English supplements
+
+The Arabic core is immutable; separately verified translation layers are attached below its
+records. The fallback order is HadeethEnc, the official Sunnah sample, IslamHouse Muslim, CTAN
+English, the pinned gurgutan bilingual snapshot, then explicitly attributed CTAN parallel
+narrations. A lower-priority source never replaces an existing English translation.
+
+- `gurgutan-sunnah-ar-en/ahmad-darimi-en/` freezes 1,337 Ahmad Arabic/English pairs with unique
+  complete normalized Arabic identity. The source's 3,406 Darimi rows all have empty English;
+  `source-diagnostics.json` records that limitation rather than treating Arabic rows as bilingual.
+- `ctan-hadith/en-parallel-exact/` contains 169 Ahmad and 12 Darimi candidates with the same final
+  narrator and complete narration wording in another named source collection. The original
+  collection/record and differing outer chain remain visible, and source grades are not copied.
+  These are labelled parallel-narration English, not direct translations of the target edition.
+
+Both snapshots include original Arabic evidence, unchanged published English, pinned upstream
+hashes, core hashes and license evidence. Acquisition scripts are maintainer-only; normal
+`prepare_open_hadith_data.py`, `build_hadith.py`, Android builds and app reading/search consume
+checked-in files without downloading Hadith data. See `docs/hadith-translation-audit-20260927.md`
+for actual installed counts after overlap removal and the remaining translation gaps.

@@ -549,7 +549,7 @@ public final class MainActivity extends Activity {
             if("ur".equals(translation.language)||"ar".equals(translation.language)){
                 translated.setTextDirection(View.TEXT_DIRECTION_RTL);translated.setGravity(Gravity.RIGHT);
             }
-            c.addView(translated);gap(c,6);caption(c,translation.provenance);
+            c.addView(translated);gap(c,6);caption(c,languageName(translation.language)+" translation · "+translation.provenance);
             if(!readingLanguage().equals(translation.language))caption(c,"Showing "+languageName(translation.language)+"; "+languageName(readingLanguage())+" is not installed for this record.");
         }
         else caption(c,languageName(readingLanguage())+" translation is not installed for this record.");
@@ -691,7 +691,7 @@ public final class MainActivity extends Activity {
                             if("ur".equals(translation.language)||"ar".equals(translation.language)){
                                 translated.setTextDirection(View.TEXT_DIRECTION_RTL);translated.setGravity(Gravity.RIGHT);
                             }
-                            page.addView(translated);gap(page,8);caption(page,translation.provenance);gap(page,10);
+                            page.addView(translated);gap(page,8);caption(page,languageName(translation.language)+" translation · "+translation.provenance);gap(page,10);
                             if(!preferredLanguage.equals(translation.language))caption(page,"Showing "+languageName(translation.language)+"; "+languageName(preferredLanguage)+" is not installed for this record.");
                         }else{
                             caption(page,languageName(preferredLanguage)+" translation is not installed for this record · Arabic source text only.");gap(page,10);
@@ -1572,7 +1572,7 @@ public final class MainActivity extends Activity {
     private static String quranMatchDescription(SearchEngine.Result result){
         return result.reference?"AYAH REFERENCE":result.match.band+(result.meaning?" MEANING MATCH":" TEXT MATCH")+" · "+result.match.explanation();
     }
-    private static String languageName(String language){return "hi".equals(language)?"Hindi":"ur".equals(language)?"Urdu":"en".equals(language)?"English":language;}
+    private static String languageName(String language){return "hi".equals(language)?"Hindi":"ur".equals(language)?"Urdu":"en".equals(language)?"English":"bn".equals(language)?"Bangla":"ar".equals(language)?"Arabic":language;}
     private String readingLanguage(){
         TranslationStore.Edition edition=app.translations==null?null:app.translations.edition(translationId);
         return edition==null?language:edition.language;
@@ -2280,7 +2280,8 @@ public final class MainActivity extends Activity {
                                     LinearLayout card=card(comparison,Surface.Kind.PANEL);card.addView(label((info==null?r.collectionId:info.nameEn)+" · "+r.number+" ["+r.id+"]"));
                                     caption(card,ResearchExport.hadithRetrievalLabel(hit));card.addView(hadithArabic(r.arabic,25));
                                     HadithStore.DisplayTranslation t=meta==null?null:meta.translation;
-                                    if(t!=null){TextView translated=text(this,t.text,appearance.translationSize,appearance.translationInk());translated.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);card.addView(translated);caption(card,languageName(t.language)+" · "+t.provenance);}
+                                    if(t!=null){TextView translated=text(this,t.text,appearance.translationSize,appearance.translationInk());translated.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);card.addView(translated);caption(card,languageName(t.language)+" translation · "+t.provenance);}
+                                    else caption(card,languageName(preferredLanguage)+" translation is not installed for this record · Arabic source text only.");
                                     List<String> grades=meta==null?Collections.emptyList():meta.grades;caption(card,grades.isEmpty()?"No individual grading is recorded in this pack.":String.join("\n",grades));
                                 }
                             });

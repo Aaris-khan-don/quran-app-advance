@@ -255,6 +255,8 @@ def resolve_core_links(
         "ambiguous": {cid: 0 for cid in CORE_IDS},
         "collisions": {cid: 0 for cid in CORE_IDS},
         "takhrij_low_source_coverage_rejected": {cid: 0 for cid in CORE_IDS},
+        "crosswalk_low_source_coverage_rejected": {cid: 0 for cid in CORE_IDS},
+        "low_source_coverage_rejected": {cid: 0 for cid in CORE_IDS},
     }
 
     for collection_id in CORE_IDS:
@@ -266,17 +268,19 @@ def resolve_core_links(
             if status not in {"exact", "lexical"}:
                 stats["ambiguous" if status == "ambiguous" else "weak_or_missing"][collection_id] += 1
                 continue
-            # A takhrij-only row may describe multiple variants/narrations in one HadeethEnc
-            # entry. If our core record is merely a small exact fragment of that larger source,
-            # attaching the full translation would be misleading. Crosswalk-backed rows retain
-            # their stronger explicit record provenance; takhrij-only rows must cover most of the
-            # HadeethEnc source wording even when exact_word_span() succeeded.
+            # A HadeethEnc entry can combine multiple variants/narrations. A crosswalk proves
+            # collection provenance, not that the complete translated entry is present in this
+            # local record. Apply the same minimum source coverage to every cited-collection
+            # link, even when exact_word_span() found a shorter core inside a longer source.
             evidence = set(item.get("collection_evidence") or ())
-            if (
-                evidence == {"official-takhrij"}
-                and float(match.get("best", {}).get("coverage") or 0.0) < 0.58
-            ):
-                stats["takhrij_low_source_coverage_rejected"][collection_id] += 1
+            if float(match.get("best", {}).get("coverage") or 0.0) < 0.58:
+                stats["low_source_coverage_rejected"][collection_id] += 1
+                kind = (
+                    "takhrij_low_source_coverage_rejected"
+                    if evidence == {"official-takhrij"}
+                    else "crosswalk_low_source_coverage_rejected"
+                )
+                stats[kind][collection_id] += 1
                 continue
 
             number = match["number"]
@@ -774,4 +778,3 @@ def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
         "versions": versions,
         **crosswalk_stats,
     }
-

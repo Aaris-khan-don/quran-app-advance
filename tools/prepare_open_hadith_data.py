@@ -23,6 +23,7 @@ from hadeethenc_core_links import (
     match_identity, resolve_core_links, resolve_global_identity_links,
     resolve_repeated_exact_links, verified_candidates, verified_translation_rows,
 )
+from hadith_english_supplements import load_supplements
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -464,6 +465,18 @@ def main():
     ctan_installed = {collection: 0 for collection in ctan_records}
     ctan_overlap_with_higher_priority = {collection: 0 for collection in ctan_records}
 
+    # Supplemental snapshots are verified in full, including rows hidden by a stronger source.
+    # They can only fill empty English slots; all existing source priorities remain intact.
+    supplements = load_supplements(source, core_records)
+    supplement_stats = {
+        item["key"]: {
+            "available_by_collection": item["manifest"]["collections"],
+            "installed_by_collection": {cid: 0 for cid in item["records"]},
+            "overlap_with_higher_priority": {cid: 0 for cid in item["records"]},
+            "source": item["manifest"],
+        } for item in supplements
+    }
+
     if output.exists():
         shutil.rmtree(output)
     records_dir = output / "records"
@@ -484,6 +497,17 @@ def main():
     shutil.copyfile(CTAN_HADITH / "manifest.json", meta_dir / "CTAN_HADITH.json")
     shutil.copyfile(CTAN_HADITH / "README.md", meta_dir / "CTAN_HADITH_README.md")
     shutil.copyfile(CTAN_HADITH / "LICENSE-EVIDENCE.md", licenses_dir / "CTAN_HADITH_LICENSE.md")
+    supplement_files = {}
+    supplement_licenses = []
+    for item in supplements:
+        for name in item["metadata_files"]:
+            relative = "META/" + item["key"] + "/" + name
+            target = output / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(item["path"] / name, target)
+            supplement_files[relative] = sha256(target)
+        relative = "META/" + item["key"] + "/" + item["license_file"]
+        supplement_licenses.append(relative)
 
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
@@ -718,6 +742,28 @@ def main():
                             "value": f"{collection_id}:{source_number}",
                         })
                         ctan_installed[collection_id] += 1
+                for supplement in supplements:
+                    sample = supplement["records"].get(collection_id, {}).get(number)
+                    if sample is None:
+                        continue
+                    key = supplement["key"]
+                    editorial = row.setdefault("editorial_translations", [])
+                    if any(item.get("language") == "en" for item in editorial):
+                        supplement_stats[key]["overlap_with_higher_priority"][collection_id] += 1
+                        continue
+                    core_hash = hashlib.sha256(match_identity(arabic).encode("utf-8")).hexdigest()
+                    if core_hash != sample["verification"]["core_arabic_sha256"]:
+                        raise ValueError(f"{key} Arabic identity drift at {collection_id}:{number}")
+                    source_tag = supplement["manifest"]["translations_sha256"][:12]
+                    source_number = str(sample["source_record_number"])
+                    editorial.append({
+                        "id": f"{hid}:T:en:{key}:{source_number}:{source_tag}",
+                        "language": "en", "text": sample["text"],
+                        "revision": key + "-" + source_tag,
+                        "status": "reviewed", "source_ref": sample["source_ref"],
+                    })
+                    references.append({"scheme": key + "-en", "value": source_number})
+                    supplement_stats[key]["installed_by_collection"][collection_id] += 1
                 out.write(compact(row) + "\n")
                 count += 1
 
@@ -767,6 +813,7 @@ def main():
 
     # HadeethEnc stays a distinct source collection. Its official ids align its language
     # workbooks safely; no fuzzy/textual join is allowed to mutate the core-nine records.
+    files.update(supplement_files)
     hadeethenc = prepare_hadeethenc(output)
     files.update(hadeethenc["files"])
     counts[hadeethenc["collection_id"]] = hadeethenc["records"]
@@ -782,6 +829,8 @@ def main():
         + "-so" + sunnah_sample_manifest["source_commit"][:12]
         + "-ihm" + islamhouse_muslim_manifest["translations_sha256"][:12]
         + "-ctan" + ctan_manifest["translations_sha256"][:12]
+        + "".join("-" + item["key"] + item["manifest"]["translations_sha256"][:12]
+                  for item in supplements)
     )
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
@@ -823,17 +872,21 @@ def main():
         "installed_fallback_rows": ctan_installed,
         "overlap_with_higher_priority_english": ctan_overlap_with_higher_priority,
     }
+    source_inventory["supplemental_english"] = supplement_stats
 
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample + IslamHouse Sahih Muslim English + CTAN hadith English",
+        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample + IslamHouse Sahih Muslim English + CTAN hadith English"
+            + "".join(" + " + item["manifest"]["provider"] for item in supplements),
         "source_version": (
             source_versions + "; Sunnah official sample="
             + sunnah_sample_manifest["source_commit"]
             + "; IslamHouse Muslim="
             + islamhouse_muslim_manifest["translations_sha256"][:16]
             + "; CTAN hadith=" + ctan_manifest["translations_sha256"][:16]
+            + "".join("; " + item["key"] + "=" + item["manifest"]["translations_sha256"][:16]
+                      for item in supplements)
         ),
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
@@ -846,20 +899,23 @@ def main():
             "cross-edition Arabic identity verification. "
             "CTAN hadith package: generated Hadith text data declared Public Domain (The Unlicense); "
             "English is installed only after same-row Arabic maps uniquely to the pinned local "
-            "core across all seven CTAN-supported collections, with higher-priority English preserved."
+            "core across all seven CTAN-supported collections, with higher-priority English preserved. "
+            + " ".join(item["redistribution_basis"] for item in supplements)
         ),
         "license_files": [
             "LICENSES/ODBL.txt",
             hadeethenc["license_file"],
             "LICENSES/ISLAMHOUSE_POLICY.md",
             "LICENSES/CTAN_HADITH_LICENSE.md",
-        ],
+        ] + supplement_licenses,
         "files": files,
         "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
         "exact_collection_set": True,
         "record_number_unique_within_collection": True,
         "require_catalog_complete": False,
         "runtime_network_required": False,
+        "normal_build_network_required": False,
+        "supplemental_english": supplement_stats,
         "language_coverage": ["ar", "en", "ur", "hi"],
         "require_vowel_marks_collection_ids": expected_ids,
         "vocalization": {

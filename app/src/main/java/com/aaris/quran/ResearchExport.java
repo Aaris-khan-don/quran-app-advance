@@ -68,7 +68,7 @@ final class ResearchExport {
         if(hit.selectionOnly)return "SELECTED SOURCE · restored selection; search-match details are unavailable after screen recreation.";
         if(hit.reference)return "REFERENCE MATCH";
         if(hit.match==null)return "SELECTED SOURCE · retrieval details unavailable.";
-        return hit.match.band+" TEXT MATCH · "+hit.match.explanation();
+        return hit.match.band+(hit.meaning?" MEANING MATCH · ":" TEXT MATCH · ")+hit.match.explanation();
     }
     private static void requireRecordCount(int count){
         if(count<1||count>MAX_RECORDS)throw new IllegalArgumentException("Research PDF supports 1–"+MAX_RECORDS+" records");

@@ -695,6 +695,8 @@ def build(source_dir: Path, output: Path):
                 "ctan_hadith_overlap_with_higher_priority", {}
             ),
             "ctan_hadith_source": manifest.get("ctan_hadith_source", {}),
+            "supplemental_english": manifest.get("supplemental_english", {}),
+            "normal_build_network_required": manifest.get("normal_build_network_required", False),
             "hadeethenc_core_link_stats": manifest.get("hadeethenc_core_link_stats", {}),
             "source_files": {rel: digest(safe_source_path(source_dir, rel)) for rel in manifest["files"]},
             "license_files": list(manifest["license_files"]),
