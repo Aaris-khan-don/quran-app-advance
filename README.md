@@ -46,13 +46,19 @@ one immutable local evidence pack from checked-in sources. The Open-Hadith-Data 
 edition. A separate HadeethEnc collection contributes 3,582 official Arabic records. Its hash-locked
 official workbooks contain 2,328 English, 2,220 Urdu and 2,314 Hindi translation rows; after
 cross-checking each translated row's embedded Arabic against the current official Arabic workbook,
-the installed pack safely includes 2,327 English, 2,098 Urdu and 2,252 Hindi translations.
-Rows with source-identity drift remain archived but are quarantined rather than guessed onto an
-Arabic record. HadeethEnc stays separate instead of guessing one-to-one mappings onto
-Bukhari/Muslim/etc. Normal builds use only
-these archived files: no Hadith website or API is contacted. Local phrase/token search indexes
-Arabic, Hindi, Urdu and English layers where present. This is not a claim that every collection in
-the wider Sunnah.com catalog is vendored.
+the installed HadeethEnc collection safely includes 2,327 English, 2,098 Urdu and 2,252 Hindi
+translations. Strict Arabic-identity gates also link verified translations onto matching core-book
+narrations without trusting foreign edition numbers.
+
+For broader core-book coverage, a pinned `fawazahmed0/hadith-api` snapshot supplies English and
+Urdu source editions for Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah and Muwatta Malik.
+The normalized source-vault snapshot contains **57,585 Arabic-verified translation rows**. Each row
+must first agree with its own source Arabic record and then map uniquely to the pinned local Arabic
+corpus; ambiguous, short, split/merge, collision and weak matches are withheld. Existing HadeethEnc
+translations and the official Sunnah Bukhari sample remain higher-priority, so the broad snapshot is
+fallback-only and never overwrites stronger evidence. Normal builds use only checked-in snapshots:
+no Hadith website, GitHub, Hugging Face or API is contacted. Local phrase/token search indexes
+Arabic, Hindi, Urdu and English layers where present.
 
 Today now opens the shared Appearance Studio: preset looks, independent card/button/highlight colors,
 live preview, Quran/Naskh/Bold fonts, size/spacing, text depth/shadows/glass sheen, saved styles and undo/redo.
@@ -148,7 +154,11 @@ Original vocalized CSVs and commentary are archived losslessly. The reader impor
 narration column, removing redundant whitespace and U+200F layout markers while retaining every
 Arabic letter and vowel mark. HadeethEnc official snapshots are separately archived at Arabic
 v1.7.0, English v1.25.0, Urdu v1.36.0 and Hindi v1.59.0; their text is kept source-attributed and
-indexed locally. No machine-generated Hadith translation or guessed cross-edition mapping is used.
+indexed locally. The broad English/Urdu fallback snapshot pins `fawazahmed0/hadith-api` at
+`df57907be35291c91ad6a6691180e22ca9920784`; the upstream repository carries an Unlicense/public-
+domain dedication and the same maintainer's Hugging Face `hadith-data` release declares CC0-1.0.
+Only Arabic-identity-verified rows are installed. No machine-generated Hadith translation or
+number-only/semantic guessed cross-edition mapping is used.
 
 ## Recovery
 
