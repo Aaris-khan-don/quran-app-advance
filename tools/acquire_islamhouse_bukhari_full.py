@@ -174,7 +174,7 @@ def main():
     paired=sorted(set(eng)&set(ara))
     if len(paired)<5000: raise ValueError(f"only {len(paired)} bridge pairs")
     core=load_core(a.core_source.resolve()); aindex=_build_core_index(core); eindex=make_index(epub)
-    if eng_meta.get("author") != "Abdul Hamid Siddiqui":
+    if eng_meta.get("author") != "Muhsin Khan":
         raise ValueError("unexpected English bridge author metadata")
     if eng_meta.get("language") != "English" or ara_meta.get("language") != "Arabic":
         raise ValueError("unexpected bridge language metadata")
@@ -225,7 +225,7 @@ def main():
         "bridge_english_path":"database/linebyline/eng-bukhari.txt","bridge_arabic_path":"database/linebyline/ara-bukhari.txt",
         "bridge_english_sha256":sha(eng_bytes),"bridge_arabic_sha256":sha(ar_bytes),
         "islamhouse_epub_record_count":len(epub),"translation_record_count":len(accepted),"translations_sha256":sha(p.read_bytes()),
-        "verification_policy":"Final text is unchanged IslamHouse M. Muhsin Khan English. Bridge English must uniquely match IslamHouse by >=72% bidirectional 5-gram coverage, >=72% token sequence ratio and uniqueness margin (or >=94% bidirectional coverage); paired bridge Arabic must uniquely map to pinned local Muslim Arabic with >=72% length ratio. Number-only, semantic, AI, split/merge and ambiguous mappings are rejected.",
+        "verification_policy":"Final text is unchanged IslamHouse M. Muhsin Khan English. Bridge English must uniquely match IslamHouse by >=72% bidirectional 5-gram coverage, >=72% token sequence ratio and uniqueness margin (or >=94% bidirectional coverage); paired bridge Arabic must uniquely map to pinned local Bukhari Arabic with >=72% length ratio. Number-only, semantic, AI, split/merge and ambiguous mappings are rejected.",
         "stats":dict(sorted(stats.items())),
     }
     (out/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
