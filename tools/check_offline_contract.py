@@ -31,11 +31,6 @@ ALLOWED_BUILD_SCRIPTS={
     # Network-free HadeethEnc source readers used only against checked-in, hash-locked XLSX files.
     "tools/hadeethenc_source.py",
     "tools/hadeethenc_xlsx.py",
-    "tools/hadeethenc_core_links.py",
-    # Frozen English supplements verify local Arabic identity and source hashes only.
-    "tools/hadith_english_supplements.py",
-    "tools/hadith_translation_identity.py",
-    "tools/ctan_parallel_identity.py",
 }
 
 
