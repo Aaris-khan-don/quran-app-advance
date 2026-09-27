@@ -14,3 +14,5 @@ This local source-vault overlay fills the exact Ibn Majah records left without E
 The complete source/mapping inventory is in `manifest.json`.
 
 The seven rows containing an AI-assisted literal component are cross-checked against their exact Sunnah.com Ibn Majah record pages listed in `manifest.json`; those pages are reference evidence only, not a claim that the AI wording is Sunnah.com's translation.
+
+The final verifier rechecks the exact 36-record set, frozen snapshot hash, pinned local Arabic identity, and 4,332/4,332 Ibn Majah English coverage.
