@@ -1,4 +1,4 @@
-name: Verify offline trusted translations
+name: Verify offline content
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
       - 'upgrade/**'
       - 'audit/**'
       - 'fix/**'
+      - 'change/**'
     paths:
       - '.github/workflows/verify-offline-translations.yml'
       - '.github/workflows/release-build.yml'
@@ -14,11 +15,6 @@ on:
       - 'source-vault/translations/**'
       - 'source-vault/hadith/hadeethenc/**'
       - 'source-vault/hadith/open-hadith-data/**'
-      - 'source-vault/hadith/sunnah-official-sample/**'
-      - 'source-vault/hadith/islamhouse/**'
-      - 'source-vault/hadith/ctan-hadith/**'
-      - 'source-vault/hadith/gurgutan-sunnah-ar-en/**'
-      - 'source-vault/hadith/ibnmajah-completion/**'
       - 'build.gradle'
       - 'settings.gradle'
       - 'gradle.properties'
@@ -40,11 +36,6 @@ on:
       - 'source-vault/translations/**'
       - 'source-vault/hadith/hadeethenc/**'
       - 'source-vault/hadith/open-hadith-data/**'
-      - 'source-vault/hadith/sunnah-official-sample/**'
-      - 'source-vault/hadith/islamhouse/**'
-      - 'source-vault/hadith/ctan-hadith/**'
-      - 'source-vault/hadith/gurgutan-sunnah-ar-en/**'
-      - 'source-vault/hadith/ibnmajah-completion/**'
       - 'build.gradle'
       - 'settings.gradle'
       - 'gradle.properties'
@@ -61,7 +52,7 @@ on:
 concurrency:
   # A branch push and its PR event describe the same code. Key both by the head branch so the
   # expensive evidence rebuild + Android verification runs once instead of twice per checkpoint.
-  group: offline-translations-${{ github.event.pull_request.head.ref || github.ref_name }}
+  group: offline-content-${{ github.event.pull_request.head.ref || github.ref_name }}
   cancel-in-progress: true
 
 permissions:
@@ -112,7 +103,6 @@ jobs:
             env PATH="$PATH" JAVA_HOME="$JAVA_HOME" HOME="$HOME" \
             ANDROID_HOME="${ANDROID_HOME:-}" RUNNER_TEMP="$RUNNER_TEMP" \
             bash -euo pipefail <<'OFFLINE'
-          python3 tools/test_gurgutan_acquisition.py
           python3 tools/build_content.py
           python3 tools/prepare_open_hadith_data.py
           python3 tools/build_hadith.py --source build/generated/hadith-source
