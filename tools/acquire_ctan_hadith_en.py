@@ -140,7 +140,15 @@ def parse_def(text: str, expected_collection: str, source_file: str) -> list[dic
         if no_marker < 0:
             raise ValueError(f"{source_file}: row {number} has no hadithno")
         arabic=body[:no_marker].strip()
-        trans=clean_translation(parse_macro_arg(body,"hadithtrans"))
+        raw_trans=parse_macro_arg(body,"hadithtrans")
+        try:
+            trans=clean_translation(raw_trans)
+        except ValueError as exc:
+            controls=sorted(set(re.findall(r"\\\\[A-Za-z@]+",raw_trans)))
+            raise ValueError(
+                f"{source_file}: row {number}: {exc}; controls={controls}; "
+                f"snippet={raw_trans[:240]!r}"
+            ) from exc
         grade=(
             parse_macro_arg(body,"hadithgrade").strip()
             if "\\hadithgrade" in body else ""
