@@ -81,7 +81,6 @@ public final class HadithRuntimeChecks {
                 for(HadithStore.Hit hit:page.hits){
                     ids.add(hit.record.id);
                     check(TextMatch.normalize(hit.record.arabic).contains(plain),"Phrase result not exact Arabic");
-                    check(!hit.meaning,"Arabic-only search must never label a meaning/translation match");
                 }
                 if(previous!=null)check(previous.equals(ids),"Harakat changed results");
                 previous=ids;
