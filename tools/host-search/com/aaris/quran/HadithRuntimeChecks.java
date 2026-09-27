@@ -150,7 +150,7 @@ public final class HadithRuntimeChecks {
                 if(i==4)scatteredMemory.append("بالنيات ");
                 else if(i==34)scatteredMemory.append("انما ");
                 else if(i==64)scatteredMemory.append("الاعمال ");
-                else scatteredMemory.append("زززز").append(i).append(' ');
+                else scatteredMemory.append("زززز ");
             }
             HadithRecallQuery.Plan scatteredPlan=HadithRecallQuery.plan(
                 HadithQuery.parse(scatteredMemory.toString()).text);
