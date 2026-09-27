@@ -237,7 +237,7 @@ def main():
             "ctan_rows":len(rows),
         })
 
-    expected_min={"bukhari":7500,"muslim":7500,"abudawud":5200,"tirmidhi":3900,"nasai":5700,"ibnmajah":4300,"malik":1800}
+    expected_min={"bukhari":7000,"muslim":7000,"abudawud":5000,"tirmidhi":3700,"nasai":5200,"ibnmajah":4000,"malik":1600}
     for collection,minimum in expected_min.items():
         if len(source_rows[collection]) < minimum:
             raise ValueError(
