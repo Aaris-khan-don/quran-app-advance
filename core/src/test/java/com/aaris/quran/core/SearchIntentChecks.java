@@ -130,6 +130,8 @@ public final class SearchIntentChecks {
         check(Arabic.lightFormRelated("النيات","وبالنيات"),"Arabic attached clitic should match its simple form");
         check(Arabic.lightFormRelated("الاعمال","فالاعمال"),"Arabic conjunction/article shadow missing");
         check(!Arabic.lightFormRelated("النيات","الصلاة"),"Arabic light stemming became over-aggressive");
+        check(Arabic.partialTokenRelated("بالنيا","بالنيات"),"Long remembered Arabic token fragment should be repairable");
+        check(!Arabic.partialTokenRelated("قال","وقال"),"Short Arabic fragments must not use broad substring repair");
 
         TextMatch reordered=TextMatch.compare(
             TextMatch.tokens("بالنيات انما الاعمال"),
@@ -152,6 +154,15 @@ public final class SearchIntentChecks {
             "Medium remembered Hadith passage must use bounded overlapping probes");
         for(String probe:recall.probes)check(TextMatch.tokens(probe).size()<=10,
             "Hadith recall probe exceeded bounded token window");
+
+        StringBuilder veryLongMemory=new StringBuilder();
+        for(int i=0;i<120;i++)veryLongMemory.append(" كلمة").append(i);
+        HadithRecallQuery.Plan longRecall=HadithRecallQuery.plan(veryLongMemory.toString());
+        check(longRecall.segmented&&longRecall.probes.size()==8&&longRecall.sourceTokens==120,
+            "Very long Hadith memory must stay bounded while sampling the full query");
+        check(longRecall.probes.get(0).contains("كلمة0")&&
+              longRecall.probes.get(longRecall.probes.size()-1).contains("كلمة119"),
+            "Hadith recall probes must preserve beginning-to-end coverage");
         check(RecitationAddress.globalNumber(new Ayah(1,1,"","",0))==1,"First ayah audio");
         check(RecitationAddress.globalNumber(new Ayah(1,3,"","",2))==3,"Third ayah audio");
         check(RecitationAddress.globalNumber(new Ayah(2,1,"","",7))==8,"Surah boundary audio");
