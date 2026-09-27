@@ -247,9 +247,12 @@ def main():
         "accepted_counts": accepted_counts,
         "stats": {cid: dict(sorted(stats[cid].items())) for cid in TARGETS},
     }
-    print("BRIGHT_PEARLS_DIAGNOSTIC=" + json.dumps(diagnostic, ensure_ascii=False))
+    print("BRIGHT_PEARLS_DIAGNOSTIC=" + json.dumps(diagnostic, ensure_ascii=False), flush=True)
     if sum(accepted_counts.values())<40:
-        raise ValueError(f"suspiciously low Bright Pearls acquisition: {accepted_counts}")
+        raise ValueError(
+            "suspiciously low Bright Pearls acquisition: "
+            + json.dumps(diagnostic, ensure_ascii=False, sort_keys=True)
+        )
 
     out=a.output.resolve()
     if out.exists(): shutil.rmtree(out)
