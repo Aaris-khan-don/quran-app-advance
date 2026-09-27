@@ -312,8 +312,8 @@ def load_ctan_hadith():
 
     allowed = {"bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik"}
     declared = manifest.get("collections") or {}
-    if not declared or not set(declared) <= allowed:
-        raise ValueError("CTAN Hadith manifest declares unsupported collections")
+    if set(declared) != allowed:
+        raise ValueError("CTAN Hadith manifest must declare exactly the seven pinned collections")
     records = {collection: {} for collection in declared}
     for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
         if not raw.strip():
@@ -674,8 +674,9 @@ def main():
                         })
                         islamhouse_muslim_installed += 1
 
-                # CTAN Public-Domain English is a lower-priority fallback for Abu Dawud/Tirmidhi.
-                # Never duplicate or override an already installed English translation.
+                # CTAN Public-Domain English is a lower-priority fallback across all seven
+                # collections in the pinned CTAN package. Never duplicate or override an
+                # already installed higher-priority English translation.
                 ctan_sample = (
                     ctan_records.get(collection_id, {}).get(number)
                     if collection_id in ctan_records else None
