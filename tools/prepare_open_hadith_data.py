@@ -20,8 +20,8 @@ import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
 from hadeethenc_core_links import (
-    resolve_core_links, resolve_global_identity_links, resolve_repeated_exact_links,
-    verified_candidates, verified_translation_rows,
+    match_identity, resolve_core_links, resolve_global_identity_links,
+    resolve_repeated_exact_links, verified_candidates, verified_translation_rows,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
