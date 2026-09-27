@@ -175,11 +175,14 @@ def main():
             print("Hindi HadeethEnc exact-phrase retrieval: PASS")
 
             layered_id = db.execute(
-                "SELECT hadith_id FROM editorial_translation GROUP BY hadith_id HAVING count(*)>=2 ORDER BY hadith_id LIMIT 1"
+                "SELECT hadith_id FROM editorial_translation "
+                "WHERE status IN ('released','reviewed') "
+                "GROUP BY hadith_id HAVING count(*)>=2 ORDER BY hadith_id LIMIT 1"
             ).fetchone()[0]
             layered_texts = [
                 search_text(row[0]) for row in db.execute(
-                    "SELECT text FROM editorial_translation WHERE hadith_id=? AND status='released' ORDER BY rowid",
+                    "SELECT text FROM editorial_translation "
+                    "WHERE hadith_id=? AND status IN ('released','reviewed') ORDER BY rowid",
                     (layered_id,)
                 ) if search_text(row[0])
             ]
