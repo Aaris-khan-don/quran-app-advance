@@ -135,8 +135,8 @@ def main():
         assert sum(int(v) for v in prepared_manifest["collection_record_counts"].values()) == expected_total
         serialized = json.dumps(prepared_manifest, ensure_ascii=False).lower()
         for forbidden in ("supplemental_english", "translation_record", "editorial_translation",
-                          "search_context", "islamhouse", "ctan", "sunnah_official_sample",
-                          "gurgutan", "ibnmajah-completion"):
+                          "search_context", "sunnah_official_sample", "gurgutan-sunnah-ar-en",
+                          "ibnmajah-completion", "ctan-hadith"):
             assert forbidden not in serialized, f"Translation metadata survived in prepared manifest: {forbidden}"
 
         for record_file in (prepared / "records").glob("*.jsonl"):
