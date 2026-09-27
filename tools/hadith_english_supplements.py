@@ -16,6 +16,13 @@ from hadeethenc_core_links import match_identity
 ROOT = Path(__file__).resolve().parents[1]
 GURGUTAN = ROOT / "source-vault/hadith/gurgutan-sunnah-ar-en/ahmad-darimi-en"
 CTAN_PARALLEL = ROOT / "source-vault/hadith/ctan-hadith/en-parallel-exact"
+IBNMAJAH_COMPLETION = ROOT / "source-vault/hadith/aaris-editorial/ibnmajah-en-completion"
+IBNMAJAH_COMPLETION_NUMBERS = (
+    "43", "72", "316", "444", "588", "826", "839", "1094", "1215", "1430", "1448",
+    "1619", "1620", "1642", "1726", "1918", "1919", "1945", "2070", "2071", "2481",
+    "2488", "2532", "2612", "2686", "2687", "2713", "2811", "2843", "2844", "3432",
+    "3574", "3575", "3577", "4227", "4303",
+)
 DATASET = "gurgutan/sunnah_ar_en_dataset"
 REVISION = "a498ab95ef469a0573b7c8255882cfc90aeb5c3d"
 DATA_SHA = "0f0fe24dde26c0f531cae220f5160865022cfd0d63acaf9a4166c6b55ef50a61"
@@ -243,6 +250,96 @@ def load_ctan_parallel(core_path: Path, core_records: dict, directory: Path = CT
     }
 
 
+
+def load_ibnmajah_completion(
+        core_path: Path, core_records: dict, directory: Path = IBNMAJAH_COMPLETION) -> dict:
+    """Load the project-authored fallback for the 36 source-translation gaps in Ibn Majah."""
+    manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
+    expected_numbers = list(IBNMAJAH_COMPLETION_NUMBERS)
+    expected_hashes = manifest.get("record_text_sha256")
+    if (manifest.get("schema") != 1
+            or manifest.get("provider") != "Aaris editorial Ibn Majah English completion"
+            or manifest.get("language") != "en"
+            or manifest.get("collection") != "ibnmajah"
+            or manifest.get("collections") != {"ibnmajah": len(expected_numbers)}
+            or manifest.get("translation_record_count") != len(expected_numbers)
+            or manifest.get("record_numbers") != expected_numbers
+            or manifest.get("translation_kind") != "aaris_editorial_english"
+            or manifest.get("authorship") != "Aaris project-authored editorial English"
+            or manifest.get("runtime_network_required") is not False
+            or manifest.get("normal_build_network_required") is not False
+            or not isinstance(expected_hashes, dict)
+            or set(expected_hashes) != set(expected_numbers)):
+        raise ValueError("Unsupported Ibn Majah editorial completion snapshot")
+    rows_path = checked_file(directory, "translations.jsonl", manifest["translations_sha256"])
+    checked_file(core_path, "SOURCE.json", manifest["core_source_sha256"])
+    inventory = json.loads((core_path / "SOURCE.json").read_text(encoding="utf-8"))
+    if manifest.get("core_upstream_commit") != inventory["upstream_commit"]:
+        raise ValueError("Ibn Majah completion targets a different Arabic edition")
+    if not (directory / "README.md").is_file() or not (directory / "LICENSE-EVIDENCE.md").is_file():
+        raise ValueError("Ibn Majah completion provenance is incomplete")
+    if "ibnmajah" not in core_records:
+        raise ValueError("Pinned Ibn Majah Arabic core is unavailable")
+
+    records = {"ibnmajah": {}}
+    for line_no, line in enumerate(rows_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        row = json.loads(line)
+        number = str(row.get("core_record_number", ""))
+        text = row.get("text")
+        verification = row.get("verification", {})
+        if (row.get("collection") != "ibnmajah"
+                or row.get("language") != "en"
+                or row.get("status") != "reviewed"
+                or row.get("translation_kind") != "aaris_editorial_english"
+                or row.get("source") != "Aaris editorial English"
+                or number not in IBNMAJAH_COMPLETION_NUMBERS
+                or number in records["ibnmajah"]
+                or number not in core_records["ibnmajah"]
+                or not isinstance(text, str) or not text.strip()
+                or verification.get("grade_transferred") is not False
+                or verification.get("external_source_translation_claimed") is not False):
+            raise ValueError(f"Invalid/duplicate Ibn Majah editorial row {line_no}")
+        text_hash = digest_text(text)
+        if (text_hash != expected_hashes.get(number)
+                or text_hash != verification.get("translation_sha256")):
+            raise ValueError(f"Ibn Majah editorial translation hash mismatch at {number}")
+        verification = dict(verification)
+        verification["core_arabic_sha256"] = digest_text(
+            match_identity(core_records["ibnmajah"][number])
+        )
+        row["verification"] = verification
+        row["source_record_number"] = number
+        row["source_ref"] = (
+            "Aaris project-authored English rendering"
+            f" · pinned local Ibn Majah Arabic record {number}"
+            " · editorial translation, not an external edition translation"
+            " · no external hadith grade transferred"
+        )
+        records["ibnmajah"][number] = row
+
+    if list(records["ibnmajah"]) != expected_numbers:
+        raise ValueError("Ibn Majah editorial completion record set/order mismatch")
+    return {
+        "key": "ibnmajah-completion",
+        "path": directory,
+        "manifest": manifest,
+        "records": records,
+        "metadata_files": ["manifest.json", "README.md", "LICENSE-EVIDENCE.md"],
+        "license_file": "LICENSE-EVIDENCE.md",
+        "redistribution_basis": (
+            "Ibn Majah completion: 36 Aaris project-authored editorial English renderings tied "
+            "to the pinned local Arabic record numbers. They are explicitly distinguished from "
+            "external source-edition translations, are fallback-only, and transfer no grade."
+        ),
+    }
+
+
 def load_supplements(core_path: Path, core_records: dict) -> list[dict]:
     """Order is explicit and stable; a later source can never replace an earlier one."""
-    return [load_gurgutan(core_path, core_records), load_ctan_parallel(core_path, core_records)]
+    return [
+        load_gurgutan(core_path, core_records),
+        load_ctan_parallel(core_path, core_records),
+        load_ibnmajah_completion(core_path, core_records),
+    ]
