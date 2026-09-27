@@ -281,7 +281,7 @@ def main():
         "collection_record_counts":accepted_counts,
         "translations_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),
         "bridge":bridge_hashes,
-        "verification_policy":"Final text is unchanged IslamHouse Bright Pearls English. The source explicitly states that its displayed wording is al-Bukhari's wording while each accepted reference block names all Six Books and gives the Abu Dawud/Tirmidhi Hadith number. That explicit reference selects a pinned Arabic bridge row, which must map uniquely to the local target collection Arabic with >=72% length ratio. Emitted rows are labelled six-books-parallel-bukhari-wording, not exact target-edition wording. Number-only mapping without Arabic identity, semantic matching, AI, split/merge and collisions are rejected.",
+        "verification_policy":"Final text is unchanged IslamHouse Bright Pearls English. The source explicitly states that its displayed wording is al-Bukhari's wording while each accepted reference block names all Six Books and gives the Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah Hadith numbers. That explicit reference selects a pinned Arabic bridge row, which must map uniquely to the local target collection Arabic with >=72% length ratio. Emitted rows are labelled six-books-parallel-bukhari-wording, not exact target-edition wording. Number-only mapping without Arabic identity, semantic matching, AI, split/merge and collisions are rejected.",
         "stats":{cid:dict(sorted(stats[cid].items())) for cid in TARGETS},
     }
     (out/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
