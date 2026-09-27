@@ -25,54 +25,24 @@ jobs:
           java-version: '17'
           cache: gradle
 
-      - name: Restore private Aaris upload keystore
-        env:
-          AARIS_KEYSTORE_BASE64: ${{ secrets.AARIS_KEYSTORE_BASE64 }}
-          AARIS_KEYSTORE_PASSWORD: ${{ secrets.AARIS_KEYSTORE_PASSWORD }}
+      - name: Build unsigned release APK
         run: |
           set -euo pipefail
-          if [[ -z "${AARIS_KEYSTORE_BASE64}" || -z "${AARIS_KEYSTORE_PASSWORD}" ]]; then
-            echo "Missing AARIS_KEYSTORE_BASE64 or AARIS_KEYSTORE_PASSWORD repository secret." >&2
-            exit 1
-          fi
-          umask 077
-          KEYSTORE_PATH="${RUNNER_TEMP}/Aarish-upload-keystore.jks"
-          printf '%s' "${AARIS_KEYSTORE_BASE64}" | base64 --decode > "${KEYSTORE_PATH}"
-          test -s "${KEYSTORE_PATH}"
-          echo "AARIS_KEYSTORE_PATH=${KEYSTORE_PATH}" >> "${GITHUB_ENV}"
-          echo "AARIS_KEY_ALIAS=upload" >> "${GITHUB_ENV}"
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace :app:assembleRelease
 
-      - name: Build signed release APK and AAB
-        env:
-          AARIS_KEYSTORE_PASSWORD: ${{ secrets.AARIS_KEYSTORE_PASSWORD }}
-          AARIS_KEY_PASSWORD: ${{ secrets.AARIS_KEY_PASSWORD }}
+      - name: Verify unsigned release APK exists
         run: |
           set -euo pipefail
-          # Keep the large offline Hadith asset from being compressed for APK and AAB in one JVM.
-          # Each no-daemon process releases its heap before the next publishable package is built.
-          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace \
-            :app:assembleRelease -PrequireReleaseSigning=true
-          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace \
-            :app:bundleRelease -PrequireReleaseSigning=true
-
-      - name: Verify release packages
-        run: |
-          set -euo pipefail
-          APK="app/build/outputs/apk/release/app-release.apk"
-          AAB="app/build/outputs/bundle/release/app-release.aab"
+          APK="app/build/outputs/apk/release/app-release-unsigned.apk"
           test -s "${APK}"
-          test -s "${AAB}"
-          "${ANDROID_HOME}/build-tools/35.0.0/apksigner" verify --verbose --print-certs "${APK}"
-          jarsigner -verify "${AAB}"
-          sha256sum "${APK}" "${AAB}" > release-sha256.txt
+          sha256sum "${APK}" > release-unsigned-sha256.txt
 
-      - name: Upload signed release packages
+      - name: Upload unsigned release APK
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: aaris-quran-signed-release-${{ github.sha }}
+          name: aaris-quran-unsigned-release-${{ github.sha }}
           path: |
-            app/build/outputs/apk/release/app-release.apk
-            app/build/outputs/bundle/release/app-release.aab
-            release-sha256.txt
+            app/build/outputs/apk/release/app-release-unsigned.apk
+            release-unsigned-sha256.txt
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 7
