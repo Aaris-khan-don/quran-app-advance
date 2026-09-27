@@ -195,6 +195,21 @@ fallback counts after applying source priority.
 Neither the baseline nor the integrated totals mean every narration is translated.
 Remaining gaps are disclosed above, and normal content builds remain network-free.
 
+### Follow-up acquisition queue (not installed)
+
+Five additional Ahmad candidates from the previously downloaded CTAN archive need
+a separate narrowly scoped identity review: local Ahmad 6872 / Abu Dawud 517;
+7623 / Muslim 1331; 19285 / Ibn Majah 2838; 20752 / Abu Dawud 2909; and
+22294 / Muslim 3995. Preliminary inspection found the complete normalized target
+Arabic as a source suffix, preceded only by a named outer-chain transmission.
+They are not accepted by the current general parallel-narration gate and are not
+included in the coverage totals. Review the full bilingual source, installed-source
+overlap and uniqueness, and add targeted rejection regressions before proposing
+any new acceptance rule. The old candidate records are retained in git object
+`e1c3439fb2879147be93e911918f29b8847fb1c0` at
+`source-vault/hadith/ctan-hadith/en-parallel-ahmad-darimi/translations.jsonl`.
+No additional verified Darimi English source was established at this checkpoint.
+
 ## Baseline mappings withheld by the coverage correction
 
 Numbers below use the pinned **local Open-Hadith-Data edition**, not a universal
