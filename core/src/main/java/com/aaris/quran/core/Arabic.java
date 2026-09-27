@@ -52,6 +52,41 @@ public final class Arabic {
     public static boolean hasArabic(String text) {
         return text.codePoints().anyMatch(c -> c >= 0x620 && c <= 0x6ff);
     }
+    private static final String[] LIGHT_PREFIXES={
+        "وبال","فبال","وال","فال","بال","كال","ولل","فلل","ال","لل","و","ف","ب","ك","ل","س"
+    };
+    private static final String[] LIGHT_SUFFIXES={"كما","هما","كم","كن","هم","هن","نا","ها","ه","ك","ي"};
+
+    /**
+     * Conservative Arabic retrieval shadows for attached conjunctions/prepositions/articles and
+     * common pronominal suffixes. This is deliberately much lighter than root stemming so unrelated
+     * words from the same triliteral root are not conflated.
+     */
+    public static Set<String> lightForms(String token) {
+        String value=tolerant(token).replace(" ","");
+        LinkedHashSet<String> out=new LinkedHashSet<>();
+        if(value.isEmpty()){return out;}
+        out.add(value);
+        if(!hasArabic(value))return out;
+        List<String> first=new ArrayList<>();first.add(value);
+        for(String prefix:LIGHT_PREFIXES)if(value.startsWith(prefix)){
+            String stem=value.substring(prefix.length());
+            if(stem.codePointCount(0,stem.length())>=3){out.add(stem);first.add(stem);}
+        }
+        for(String form:first)for(String suffix:LIGHT_SUFFIXES)if(form.endsWith(suffix)&&form.length()>suffix.length()){
+            String stem=form.substring(0,form.length()-suffix.length());
+            if(stem.codePointCount(0,stem.length())>=3)out.add(stem);
+        }
+        return out;
+    }
+    public static boolean lightFormRelated(String a,String b) {
+        if(a==null||b==null)return false;
+        Set<String> left=lightForms(a),right=lightForms(b);
+        if(left.isEmpty()||right.isEmpty())return false;
+        for(String form:left)if(right.contains(form))return true;
+        return false;
+    }
+
     public static String asciiDigits(String input) {
         StringBuilder b = new StringBuilder();
         input.codePoints().forEach(c -> { int d = Character.digit(c, 10); if (d >= 0) b.append(d); else b.appendCodePoint(c); });
