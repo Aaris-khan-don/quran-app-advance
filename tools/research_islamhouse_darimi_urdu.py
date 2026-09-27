@@ -33,18 +33,22 @@ for i,url in enumerate(URLS,1):
     text=txt.read_text(encoding="utf-8",errors="replace")
     arabic,urdu=count_script(text)
     nonempty=[line.strip() for line in text.splitlines() if line.strip()]
+    # IslamHouse PDFs expose RTL glyph order visually rather than logical Unicode order.
+    # Reverse each extracted line deterministically; this restores readable Urdu/Arabic without OCR.
+    repaired=[line[::-1].strip() for line in nonempty]
     numberish=[
-        line for line in nonempty
+        line for line in repaired
         if re.search(r"(?:حدیث|حديث|نمبر|رقم|\b(?:hadith|hadeeth)\b)",line,re.I)
         or re.search(r"[٠-٩۰-۹]{1,5}",line)
     ]
-    mixed=[line for line in nonempty if sum("\u0600"<=c<="\u06ff" for c in line)>=8]
+    mixed=[line for line in repaired if sum("\u0600"<=c<="\u06ff" for c in line)>=8]
     report["volumes"].append({
         "url":url,
         "bytes":pdf.stat().st_size,
         "sha256":sha256(pdf),
         "text_chars":len(text),
         "nonempty_lines":len(nonempty),
+        "repaired_lines":len(repaired),
         "arabic_script_chars":arabic,
         "urdu_specific_chars":urdu,
         "numberish_line_count":len(numberish),
