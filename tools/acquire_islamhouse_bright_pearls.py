@@ -158,7 +158,10 @@ def main():
 
     docx=fetch(DOCX_URL)
     records,paragraphs=bright_records(docx)
-    if len(records)<300: raise ValueError(f"only {len(records)} Bright Pearls records parsed")
+    # The DOCX contains ~410 paragraphs mentioning target collections, but many are
+    # introductory/context/reference-only paragraphs. The structural probe found 270 actual
+    # Hadith-text + reference-block pairs; fail only if that structure materially collapses.
+    if len(records)<250: raise ValueError(f"only {len(records)} Bright Pearls records parsed")
 
     core={cid:load_core(cid) for cid in TARGETS}
     indexes={cid:_build_core_index(core[cid]) for cid in TARGETS}
