@@ -83,13 +83,17 @@ def main():
             row=json.loads(bline.decode("utf-8"))
             title=clean(row.get("book_title_en"))
             title_lower=title.lower()
-            book_id=row.get("book_id")
+            book_id_raw=row.get("book_id")
+            try:
+                book_id=int(book_id_raw)
+            except (TypeError, ValueError):
+                book_id=None
             title_counts[title]+=1
-            id_title_counts[(str(book_id),title)]+=1
+            id_title_counts[(str(book_id_raw),title)]+=1
             collection=None
-            if book_id == 8 and "ahmad" in title_lower:
+            if book_id == 8 and title == "Musnad Ahmad ibn Hanbal":
                 collection="ahmad"
-            elif book_id == 9 and ("darimi" in title_lower or "al-darimi" in title_lower):
+            elif book_id == 9 and title == "Sunan al-Darimi":
                 collection="darimi"
             if not collection:
                 continue
