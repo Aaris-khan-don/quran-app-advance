@@ -21,6 +21,7 @@ from prepare_open_hadith_data import (
     display_text, plain_identity, plain_records, source_paths, vocalized_records
 )
 from build_hadith import normalize_arabic, search_text
+from fawaz_hadith_source import load as load_fawaz_hadith
 from hadeethenc_xlsx import parse_workbook, source_identity
 from hadeethenc_core_links import (
     exact_word_span, load_reference_crosswalk, match_identity, match_tokens,
@@ -160,6 +161,12 @@ def main():
 
     hadeethenc_manifest, hadeethenc, he_withheld = checked_hadeethenc()
     sunnah_sample_manifest, sunnah_sample_records = checked_sunnah_sample()
+    fawaz_manifest, fawaz_records, fawaz_source_counts = load_fawaz_hadith()
+    assert fawaz_manifest["provider_commit"] == "df57907be35291c91ad6a6691180e22ca9920784"
+    assert int(fawaz_manifest["translation_record_count"]) == sum(
+        sum(int(v) for v in values.values()) for values in fawaz_source_counts.values()
+    )
+    assert int(fawaz_manifest["translation_record_count"]) >= 50000
     reference_crosswalk, reference_crosswalk_stats = load_reference_crosswalk()
     assert set(reference_crosswalk) <= set(hadeethenc["ar"]["records"])
     assert reference_crosswalk_stats["crosswalk_rows"] > 0
@@ -210,6 +217,40 @@ def main():
         assert sample_source["source_commit"] == sunnah_sample_manifest["source_commit"]
         assert sample_source["source_sha256"] == sunnah_sample_manifest["source_sha256"]
         assert sample_source["translations_sha256"] == sunnah_sample_manifest["translations_sha256"]
+
+        fawaz_counts = prepared_manifest["fawaz_translation_record_counts"]
+        fawaz_installed = prepared_manifest["fawaz_fallback_installed_counts"]
+        fawaz_overlap = prepared_manifest["fawaz_overlap_counts"]
+        fawaz_source = prepared_manifest["fawaz_source"]
+        assert fawaz_counts == fawaz_source_counts
+        assert set(fawaz_counts) == set(fawaz_manifest["collections"])
+        assert all(set(values) == {"en", "ur"} for values in fawaz_counts.values())
+        assert all(set(values) == {"en", "ur"} for values in fawaz_installed.values())
+        assert all(set(values) == {"en", "ur"} for values in fawaz_overlap.values())
+        for collection_id in fawaz_counts:
+            for language in ("en", "ur"):
+                available = int(fawaz_counts[collection_id][language])
+                installed = int(fawaz_installed[collection_id][language])
+                overlap = int(fawaz_overlap[collection_id][language])
+                assert available > 0
+                assert installed >= 0 and overlap >= 0
+                assert installed + overlap == available, (
+                    "Every verified fawaz row must either install or overlap a stronger translation",
+                    collection_id, language, available, installed, overlap,
+                )
+        fawaz_installed_total = sum(
+            sum(int(v) for v in values.values()) for values in fawaz_installed.values()
+        )
+        assert fawaz_installed_total > 40000
+        assert fawaz_source["provider"] == fawaz_manifest["provider"]
+        assert fawaz_source["provider_repository"] == fawaz_manifest["provider_repository"]
+        assert fawaz_source["provider_commit"] == fawaz_manifest["provider_commit"]
+        assert int(fawaz_source["translation_record_count"]) == int(
+            fawaz_manifest["translation_record_count"]
+        )
+        assert fawaz_source["redistribution_basis"] == fawaz_manifest["redistribution_basis"]
+        assert fawaz_source["verification_policy"] == fawaz_manifest["verification_policy"]
+
         link_stats = prepared_manifest["hadeethenc_core_link_stats"]
         assert int(link_stats["candidate_hadeethenc_rows"]) > 0
         assert int(link_stats["linked_core_records"]) > 0
@@ -251,7 +292,8 @@ def main():
         assert generated["arabic_records_with_vowel_marks"] >= core_total
         assert generated["vocalization"]["origin"] == "published-upstream"
         assert generated["editorial_translations"] == (
-            sum(he_translation_counts.values()) + core_link_total + sample_fallback_count
+            sum(he_translation_counts.values()) + core_link_total
+            + sample_fallback_count + fawaz_installed_total
         )
         assert generated["search_contexts"] == sum(int(v) for v in context_counts.values())
         assert generated["hadeethenc_translation_record_counts"] == he_translation_counts
@@ -261,6 +303,10 @@ def main():
         assert generated["sunnah_official_sample_fallback_installed"] == sample_fallback_count
         assert generated["sunnah_official_sample_overlap_with_hadeethenc"] == sample_overlap_count
         assert generated["sunnah_official_sample_source"] == sample_source
+        assert generated["fawaz_translation_record_counts"] == fawaz_counts
+        assert generated["fawaz_fallback_installed_counts"] == fawaz_installed
+        assert generated["fawaz_overlap_counts"] == fawaz_overlap
+        assert generated["fawaz_source"] == fawaz_source
         assert generated["hadeethenc_core_link_stats"] == link_stats
         assert hashlib.sha256(sqlite_path.read_bytes()).hexdigest() == generated["sqlite_sha256"]
         assert sqlite_path.stat().st_size == int(generated["sqlite_bytes"]) and int(generated["sqlite_bytes"]) > 0
@@ -301,7 +347,9 @@ def main():
                 "FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
                 "WHERE h.collection_id<>'hadeethenc' ORDER BY h.collection_id,h.record_number,t.language"
             ).fetchall()
-            assert len(installed_core_links) == core_link_total + sample_fallback_count
+            assert len(installed_core_links) == (
+                core_link_total + sample_fallback_count + fawaz_installed_total
+            )
             actual_core_counts = {
                 collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in CORE_IDS
             }
@@ -332,6 +380,35 @@ def main():
                     ).fetchone()[0]
                     assert english_rows == 1, ("Sunnah sample was not fallback-only", core_id)
                     sample_installed_seen += 1
+                    continue
+
+                fawaz_match = re.search(
+                    r":fawaz:(\d+):([0-9a-f]{12})$", translation_id
+                )
+                if fawaz_match:
+                    assert collection_id in fawaz_source_counts
+                    assert language in {"en", "ur"}
+                    key = (collection_id, number, language)
+                    assert key in fawaz_records, ("Missing fawaz source row", key)
+                    source_row = fawaz_records[key]
+                    assert fawaz_match.group(1) == str(source_row["source_hadithnumber"])
+                    assert fawaz_match.group(2) == fawaz_manifest["provider_commit"][:12]
+                    assert text == source_row["text"]
+                    assert source_row["verification"]["core_arabic_sha256"] == hashlib.sha256(
+                        match_identity(core_arabic).encode("utf-8")
+                    ).hexdigest()
+                    assert fawaz_manifest["provider_commit"] in source_ref
+                    assert source_row["source_edition"] in source_ref
+                    assert f"source hadith {source_row['source_hadithnumber']}" in source_ref
+                    same_language_rows = db.execute(
+                        "SELECT count(*) FROM editorial_translation "
+                        "WHERE hadith_id=? AND language=? AND status IN ('reviewed','released')",
+                        (core_id, language),
+                    ).fetchone()[0]
+                    assert same_language_rows == 1, (
+                        "fawaz translation was not fallback-only",
+                        core_id, language, same_language_rows,
+                    )
                     continue
 
                 match = re.search(r":hadeethenc:(\d+):v", translation_id)
