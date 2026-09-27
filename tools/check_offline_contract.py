@@ -32,6 +32,8 @@ ALLOWED_BUILD_SCRIPTS={
     "tools/hadeethenc_source.py",
     "tools/hadeethenc_xlsx.py",
     "tools/hadeethenc_core_links.py",
+    # Network-free reader for the checked-in, hash-locked multilingual Hadith snapshot.
+    "tools/fawaz_hadith_source.py",
 }
 
 
