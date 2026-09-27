@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GURGUTAN = ROOT / "source-vault/hadith/gurgutan-sunnah-ar-en/ahmad-darimi-en"
 CTAN_PARALLEL = ROOT / "source-vault/hadith/ctan-hadith/en-parallel-exact"
 IBNMAJAH_COMPLETION = ROOT / "source-vault/hadith/ibnmajah-completion/en"
-IBNMAJAH_COMPLETION_SHA256 = "5a83c64b7bf0bda41b4d0d2f19e50b56e4c9667536358dac180ff9e1d4da8401"
+IBNMAJAH_COMPLETION_SHA256 = "98dc18564b0c90baf1a4a619dd0bc39070a588107e38e571c5cebabf8fe0a4fa"
 DATASET = "gurgutan/sunnah_ar_en_dataset"
 REVISION = "a498ab95ef469a0573b7c8255882cfc90aeb5c3d"
 DATA_SHA = "0f0fe24dde26c0f531cae220f5160865022cfd0d63acaf9a4166c6b55ef50a61"
@@ -251,7 +251,7 @@ def load_ibnmajah_completion(
     """Load the focused 36-row Ibn Majah completion overlay.
 
     The overlay is intentionally last in source priority. Most rows preserve or boundary-split
-    Public-Domain CTAN/Fawaz English. A small, explicitly labelled subset is a local literal
+    Public-Domain CTAN/Fawaz English. A small, explicitly labelled subset is an AI-assisted literal
     editorial rendering for edition-only continuations/gaps. No row is allowed unless the archived
     local Arabic is still the exact normalized identity of the pinned target record.
     """
@@ -266,8 +266,8 @@ def load_ibnmajah_completion(
     }
     allowed_origins = {
         "ctan-public-domain",
-        "mixed-public-domain-and-aaris-literal",
-        "aaris-literal-crosschecked",
+        "mixed-public-domain-and-ai-literal",
+        "ai-literal-crosschecked",
     }
     if (
         manifest.get("schema") != 1
@@ -337,13 +337,13 @@ def load_ibnmajah_completion(
         row["source_record_number"] = "+".join(map(str, source_numbers))
         if origin == "ctan-public-domain":
             source_label = "CTAN hadith v1.1.0 Public-Domain English"
-        elif origin == "mixed-public-domain-and-aaris-literal":
+        elif origin == "mixed-public-domain-and-ai-literal":
             source_label = (
-                "CTAN/Fawaz Public-Domain English plus explicit Aaris literal edition continuation"
+                "CTAN/Fawaz Public-Domain English plus explicit AI-assisted literal edition continuation"
             )
         else:
             source_label = (
-                "Aaris literal English derived from pinned local Arabic; public-reference "
+                "AI-assisted literal English derived from pinned local Arabic; Sunnah.com record-page "
                 "cross-check; not attributed to a named translator"
             )
         row["source_ref"] = (
@@ -372,7 +372,7 @@ def load_ibnmajah_completion(
         "license_file": "README.md",
         "redistribution_basis": (
             "Ibn Majah completion: Public-Domain CTAN/Fawaz wording is retained where available; "
-            "edition-only continuations/gaps use explicitly labelled Aaris literal editorial "
+            "edition-only continuations/gaps use explicitly labelled AI-assisted literal editorial "
             "English derived from the pinned local Arabic and are never attributed to a named "
             "translator. Every row is fallback-only and exact-target-Arabic verified."
         ),
