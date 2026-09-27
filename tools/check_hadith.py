@@ -292,6 +292,11 @@ def main():
                 overlap = stats["overlap_with_higher_priority"][cid]
                 assert installed >= 0 and overlap >= 0 and installed + overlap == len(rows)
                 supplement_total += installed
+        ibn_completion_stats = supplement_stats["ibnmajah-completion"]
+        assert ibn_completion_stats["available_by_collection"] == {"ibnmajah": 36}
+        assert ibn_completion_stats["installed_by_collection"] == {"ibnmajah": 36}
+        assert ibn_completion_stats["overlap_with_higher_priority"] == {"ibnmajah": 0}
+
         assert set(prepared_manifest["language_coverage"]) == {"ar", "en", "hi", "ur"}
         assert prepared_manifest["vocalization"]["generated"] is False
         assert prepared_manifest["vocalization"]["records_with_vowel_marks"] == core_total
@@ -440,6 +445,24 @@ def main():
                 "SELECT collection_id,COUNT(*) FROM hadith GROUP BY collection_id ORDER BY collection_id"
             ))
             assert actual == expected_all, (actual, expected_all)
+
+            ibnmajah_english = db.execute(
+                "SELECT count(DISTINCT h.id) "
+                "FROM hadith h JOIN editorial_translation t ON t.hadith_id=h.id "
+                "WHERE h.collection_id='ibnmajah' AND t.language='en' "
+                "AND t.status IN ('reviewed','released')"
+            ).fetchone()[0]
+            assert ibnmajah_english == expected_core["ibnmajah"] == 4332, (
+                "Ibn Majah English completion is not 100%", ibnmajah_english
+            )
+            missing_ibnmajah_english = db.execute(
+                "SELECT h.record_number FROM hadith h "
+                "WHERE h.collection_id='ibnmajah' AND NOT EXISTS ("
+                " SELECT 1 FROM editorial_translation t WHERE t.hadith_id=h.id "
+                " AND t.language='en' AND t.status IN ('reviewed','released')) "
+                "ORDER BY CAST(h.record_number AS INTEGER)"
+            ).fetchall()
+            assert not missing_ibnmajah_english, missing_ibnmajah_english
 
             for language, count in he_translation_counts.items():
                 installed = db.execute(

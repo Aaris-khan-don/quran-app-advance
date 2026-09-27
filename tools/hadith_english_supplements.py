@@ -16,6 +16,8 @@ from hadeethenc_core_links import match_identity
 ROOT = Path(__file__).resolve().parents[1]
 GURGUTAN = ROOT / "source-vault/hadith/gurgutan-sunnah-ar-en/ahmad-darimi-en"
 CTAN_PARALLEL = ROOT / "source-vault/hadith/ctan-hadith/en-parallel-exact"
+IBNMAJAH_COMPLETION = ROOT / "source-vault/hadith/ibnmajah-completion/en"
+IBNMAJAH_COMPLETION_SHA256 = "98dc18564b0c90baf1a4a619dd0bc39070a588107e38e571c5cebabf8fe0a4fa"
 DATASET = "gurgutan/sunnah_ar_en_dataset"
 REVISION = "a498ab95ef469a0573b7c8255882cfc90aeb5c3d"
 DATA_SHA = "0f0fe24dde26c0f531cae220f5160865022cfd0d63acaf9a4166c6b55ef50a61"
@@ -243,6 +245,144 @@ def load_ctan_parallel(core_path: Path, core_records: dict, directory: Path = CT
     }
 
 
+def load_ibnmajah_completion(
+    core_path: Path, core_records: dict, directory: Path = IBNMAJAH_COMPLETION
+) -> dict:
+    """Load the focused 36-row Ibn Majah completion overlay.
+
+    The overlay is intentionally last in source priority. Most rows preserve or boundary-split
+    Public-Domain CTAN/Fawaz English. A small, explicitly labelled subset is an AI-assisted literal
+    editorial rendering for edition-only continuations/gaps. No row is allowed unless the archived
+    local Arabic is still the exact normalized identity of the pinned target record.
+    """
+    manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
+    rows_path = directory / "translations.jsonl"
+    readme_path = directory / "README.md"
+    expected_numbers = {
+        "43","72","316","444","588","826","839","1094","1215","1430","1448",
+        "1619","1620","1642","1726","1918","1919","1945","2070","2071","2481",
+        "2488","2532","2612","2686","2687","2713","2811","2843","2844","3432",
+        "3574","3575","3577","4227","4303",
+    }
+    allowed_origins = {
+        "ctan-public-domain",
+        "mixed-public-domain-and-ai-literal",
+        "ai-literal-crosschecked",
+    }
+    if (
+        manifest.get("schema") != 1
+        or manifest.get("provider") != "Aaris Ibn Majah completion overlay"
+        or manifest.get("collection") != "ibnmajah"
+        or manifest.get("language") != "en"
+        or manifest.get("runtime_network_required") is not False
+        or manifest.get("normal_build_network_required") is not False
+        or int(manifest.get("record_count") or 0) != 36
+        or int(manifest.get("expected_core_record_count") or 0) != 4332
+        or set(map(str, manifest.get("completion_record_numbers") or [])) != expected_numbers
+        or manifest.get("translations_sha256") != IBNMAJAH_COMPLETION_SHA256
+        or not readme_path.is_file()
+        or not rows_path.is_file()
+        or digest_bytes(rows_path.read_bytes()) != IBNMAJAH_COMPLETION_SHA256
+    ):
+        raise ValueError("Unsupported or corrupted Ibn Majah completion snapshot")
+
+    primary = manifest.get("primary_source") or {}
+    if (
+        primary.get("provider") != "CTAN hadith package"
+        or primary.get("package_version") != "1.1.0"
+        or primary.get("source_archive_sha256")
+            != "3e8588b67dcf1766b6648042e2625df83807ef4ac8f418e06bbdf050f065cd1d"
+        or primary.get("license_declaration")
+            != "Hadith text data (.def files): Public domain (source: The Unlicense)"
+    ):
+        raise ValueError("Ibn Majah completion lost its pinned primary-source evidence")
+
+    records = {"ibnmajah": {}}
+    seen = set()
+    actual_origins = Counter()
+    for line_no, raw in enumerate(rows_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        number = str(row.get("core_record_number") or "")
+        text = str(row.get("text") or "").strip()
+        local_arabic = str(row.get("local_arabic") or "").strip()
+        origin = str(row.get("origin") or "")
+        source_numbers = row.get("source_record_numbers")
+        mapping = str(row.get("mapping") or "")
+        if (
+            row.get("collection") != "ibnmajah"
+            or row.get("language") != "en"
+            or number not in expected_numbers
+            or number in seen
+            or number not in core_records["ibnmajah"]
+            or not text
+            or len(text) < 20
+            or not local_arabic
+            or match_identity(local_arabic) != match_identity(core_records["ibnmajah"][number])
+            or origin not in allowed_origins
+            or not mapping
+            or not isinstance(source_numbers, list)
+            or not source_numbers
+            or any(not str(value).strip() for value in source_numbers)
+        ):
+            raise ValueError(f"Invalid Ibn Majah completion evidence at row {line_no}")
+
+        row["verification"] = {
+            "core_arabic_sha256": digest_text(match_identity(core_records["ibnmajah"][number])),
+            "translation_sha256": digest_text(text),
+            "mapping": mapping,
+            "origin": origin,
+        }
+        row["source_record_number"] = "+".join(map(str, source_numbers))
+        if origin == "ctan-public-domain":
+            source_label = "CTAN hadith v1.1.0 Public-Domain English"
+        elif origin == "mixed-public-domain-and-ai-literal":
+            source_label = (
+                "CTAN/Fawaz Public-Domain English plus explicit AI-assisted literal edition continuation"
+            )
+        else:
+            source_label = (
+                "AI-assisted literal English derived from pinned local Arabic; Sunnah.com record-page "
+                "cross-check; not attributed to a named translator"
+            )
+        row["source_ref"] = (
+            f"Ibn Majah completion overlay · {source_label}"
+            f" · mapping {mapping} · source record(s) {row['source_record_number']}"
+            f" · verified local Ibn Majah Arabic identity {number}"
+        )
+        records["ibnmajah"][number] = row
+        seen.add(number)
+        actual_origins[origin] += 1
+
+    if seen != expected_numbers or len(records["ibnmajah"]) != 36:
+        raise ValueError("Ibn Majah completion record set changed")
+    if dict(actual_origins) != manifest.get("origin_counts"):
+        raise ValueError("Ibn Majah completion origin counts changed")
+
+    return {
+        "key": "ibnmajah-completion",
+        "path": directory,
+        "manifest": {
+            **manifest,
+            "collections": {"ibnmajah": 36},
+        },
+        "records": records,
+        "metadata_files": ["manifest.json", "README.md"],
+        "license_file": "README.md",
+        "redistribution_basis": (
+            "Ibn Majah completion: Public-Domain CTAN/Fawaz wording is retained where available; "
+            "edition-only continuations/gaps use explicitly labelled AI-assisted literal editorial "
+            "English derived from the pinned local Arabic and are never attributed to a named "
+            "translator. Every row is fallback-only and exact-target-Arabic verified."
+        ),
+    }
+
+
 def load_supplements(core_path: Path, core_records: dict) -> list[dict]:
     """Order is explicit and stable; a later source can never replace an earlier one."""
-    return [load_gurgutan(core_path, core_records), load_ctan_parallel(core_path, core_records)]
+    return [
+        load_gurgutan(core_path, core_records),
+        load_ctan_parallel(core_path, core_records),
+        load_ibnmajah_completion(core_path, core_records),
+    ]
