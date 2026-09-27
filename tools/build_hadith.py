@@ -682,21 +682,19 @@ def build(source_dir: Path, output: Path):
                 "islamhouse_muslim_overlap_with_hadeethenc", 0
             ),
             "islamhouse_muslim_source": manifest.get("islamhouse_muslim_source", {}),
-            "islamhouse_bright_pearls_translation_record_count": manifest.get(
-                "islamhouse_bright_pearls_translation_record_count", 0
+            "ctan_hadith_translation_record_count": manifest.get(
+                "ctan_hadith_translation_record_count", 0
             ),
-            "islamhouse_bright_pearls_collection_record_counts": manifest.get(
-                "islamhouse_bright_pearls_collection_record_counts", {}
+            "ctan_hadith_available_by_collection": manifest.get(
+                "ctan_hadith_available_by_collection", {}
             ),
-            "islamhouse_bright_pearls_fallback_installed": manifest.get(
-                "islamhouse_bright_pearls_fallback_installed", {}
+            "ctan_hadith_fallback_installed": manifest.get(
+                "ctan_hadith_fallback_installed", {}
             ),
-            "islamhouse_bright_pearls_overlap_with_existing_english": manifest.get(
-                "islamhouse_bright_pearls_overlap_with_existing_english", {}
+            "ctan_hadith_overlap_with_higher_priority": manifest.get(
+                "ctan_hadith_overlap_with_higher_priority", {}
             ),
-            "islamhouse_bright_pearls_source": manifest.get(
-                "islamhouse_bright_pearls_source", {}
-            ),
+            "ctan_hadith_source": manifest.get("ctan_hadith_source", {}),
             "hadeethenc_core_link_stats": manifest.get("hadeethenc_core_link_stats", {}),
             "source_files": {rel: digest(safe_source_path(source_dir, rel)) for rel in manifest["files"]},
             "license_files": list(manifest["license_files"]),
