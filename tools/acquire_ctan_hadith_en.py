@@ -122,7 +122,10 @@ def parse_def(text: str, expected_collection: str, source_file: str) -> list[dic
             raise ValueError(f"{source_file}: row {number} has no hadithno")
         arabic=body[:no_marker].strip()
         trans=clean_translation(parse_macro_arg(body,"hadithtrans"))
-        grade=parse_macro_arg(body,"hadithgrade").strip()
+        grade=(
+            parse_macro_arg(body,"hadithgrade").strip()
+            if "\\hadithgrade" in body else ""
+        )
         printed=parse_macro_arg(body,"hadithno").strip()
         if printed != number:
             raise ValueError(f"{source_file}: id/hadithno mismatch {number} != {printed}")
