@@ -1,0 +1,56 @@
+name: Acquire full core Hadith translations
+
+on:
+  push:
+    branches:
+      - 'upgrade/full-core-english-urdu-20260927'
+    paths:
+      - 'tools/acquire_fawaz_hadith_translations.py'
+      - '.github/workflows/acquire-full-hadith-translations.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  acquire:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: '3.12'
+      - name: Acquire and Arabic-verify English and Urdu translations
+        run: |
+          set -euo pipefail
+          python3 tools/acquire_fawaz_hadith_translations.py
+          test -s source-vault/hadith/fawaz-hadith-data/current/manifest.json
+          test -s source-vault/hadith/fawaz-hadith-data/current/translations/bukhari.en.jsonl
+          test -s source-vault/hadith/fawaz-hadith-data/current/translations/muslim.ur.jsonl
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("source-vault/hadith/fawaz-hadith-data/current/manifest.json")
+          m=json.loads(p.read_text(encoding="utf-8"))
+          print(json.dumps({
+              "translation_record_count":m["translation_record_count"],
+              "provider_commit":m["provider_commit"],
+              "stats":m["stats"],
+          },ensure_ascii=False,indent=2))
+          PY
+      - name: Freeze normalized source snapshot in branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source-vault/hadith/fawaz-hadith-data/current
+          if git diff --cached --quiet; then
+            echo "No acquisition changes"
+            exit 0
+          fi
+          git commit -m "Freeze Arabic-verified full Hadith translations [skip ci]"
+          git push origin HEAD:${{ github.head_ref || github.ref_name }}
