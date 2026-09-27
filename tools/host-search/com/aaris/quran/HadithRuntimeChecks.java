@@ -30,8 +30,6 @@ public final class HadithRuntimeChecks {
                 new File(args[0],"hadith.sqlite").getAbsolutePath(),null,SQLiteDatabase.OPEN_READONLY)){
             check(store!=null,"Arabic source pack must open");
             check(store.languageCoverage.equals(Collections.singleton("ar")),"Hadith language coverage must be Arabic-only");
-            check(store.hasLanguage("ar")&&!store.hasLanguage("en")&&!store.hasLanguage("hi")&&!store.hasLanguage("ur"),
-                "Non-Arabic Hadith language unexpectedly installed");
 
             int allRecords=0,coreRecords=0;
             Set<String> coreCollections=new HashSet<>(Arrays.asList(
@@ -83,7 +81,6 @@ public final class HadithRuntimeChecks {
                 for(HadithStore.Hit hit:page.hits){
                     ids.add(hit.record.id);
                     check(TextMatch.normalize(hit.record.arabic).contains(plain),"Phrase result not exact Arabic");
-                    check(!hit.meaning,"Arabic-only search must never label a meaning/translation match");
                 }
                 if(previous!=null)check(previous.equals(ids),"Harakat changed results");
                 previous=ids;
@@ -116,6 +113,54 @@ public final class HadithRuntimeChecks {
             SQLiteDatabase.fullRecordsRead.set(0);
             store.searchPage("Tirmidhi حدثنا قتيبه بن سعيد حدثنا",50,50);
             check(SQLiteDatabase.fullRecordsRead.get()==0,"Paging reran fuzzy scoring");
+
+            HadithStore.SearchPage reordered=store.searchPage("Bukhari بالنيات انما الاعمال",50,0);
+            check(reordered.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Out-of-order Arabic memory failed to recover Bukhari 1");
+
+            HadithStore.SearchPage clitic=store.searchPage("Bukhari والاعمال بالنيات",50,0);
+            check(clitic.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Arabic clitic shadow failed to recover Bukhari 1");
+
+            HadithStore.SearchPage partial=store.searchPage("Bukhari الاعمال بالنيت",50,0);
+            check(partial.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Partial/typo Arabic token failed to recover Bukhari 1");
+
+            HadithStore.SearchPage tokenFragment=store.searchPage("Bukhari بالني",50,0);
+            check(tokenFragment.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Long Arabic token fragment failed to recover Bukhari 1");
+
+            SQLiteDatabase.fullRecordsRead.set(0);
+            String noisyMemory="Bukhari سماء طريق كتاب ماء رجل انما الاعمال بالنيات بحر شجر باب قلم جبل نور صوت بيت";
+            HadithRecallQuery.Plan recallPlan=HadithRecallQuery.plan(
+                HadithQuery.parse(noisyMemory).text);
+            HadithStore.SearchPage recalled=store.searchPage(noisyMemory,50,0);
+            int recallReads=SQLiteDatabase.fullRecordsRead.get();
+            check(recallPlan.segmented&&recalled.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Noisy medium-length memory failed to recover Bukhari 1");
+            check(recallReads<=(recallPlan.probes.size()+1)*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
+                "Memory fusion exceeded bounded full-record budget: "+recallReads);
+            System.out.printf(Locale.ROOT,
+                "Arabic memory fusion: %d probes, %d matches, %d full records read%n",
+                recallPlan.probes.size(),recalled.total,recallReads);
+
+            SQLiteDatabase.fullRecordsRead.set(0);
+            store.searchPage(noisyMemory,50,50);
+            check(SQLiteDatabase.fullRecordsRead.get()==0,"Paging reran memory-fusion scoring");
+
+            List<String> longTokens=new ArrayList<>();
+            for(int i=0;i<100;i++)longTokens.add("كلمة"+i);
+            longTokens.set(51,"انما");longTokens.set(52,"الاعمال");longTokens.set(53,"بالنيات");
+            String longMemory="Bukhari "+String.join(" ",longTokens);
+            HadithRecallQuery.Plan longRecallPlan=HadithRecallQuery.plan(HadithQuery.parse(longMemory).text);
+            SQLiteDatabase.fullRecordsRead.set(0);
+            HadithStore.SearchPage longRecalled=store.searchPage(longMemory,50,0);
+            int longRecallReads=SQLiteDatabase.fullRecordsRead.get();
+            check(longRecallPlan.segmented&&longRecallPlan.probes.size()<=8&&
+                longRecalled.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Very long remembered Arabic passage failed to recover Bukhari 1");
+            check(longRecallReads<=(longRecallPlan.probes.size()+1)*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
+                "Very long recall exceeded bounded scoring budget: "+longRecallReads);
             check(store.searchPage("prophet ablution ritual",50,0).total==0,
                 "English prose unexpectedly matched Arabic-only Hadith text");
             check(store.searchPage("zzzzunfindable999xyz",50,0).total==0,
