@@ -635,9 +635,12 @@ public final class MainActivity extends Activity {
         }
         if(visibleCount==0)caption(page,"No records in this section.");
         if(offset>0||hasNext){
-            gap(page,10);LinearLayout nav=row(this);
-            if(offset>0){TextView prev=button("← Previous",()->hadithRecordsPage(title,collectionId,bookId,chapterId,Math.max(0,offset-size)));nav.addView(prev,new LinearLayout.LayoutParams(0,-2,1));}
-            if(hasNext){TextView next=button("Next →",()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset+size));LinearLayout.LayoutParams np=new LinearLayout.LayoutParams(0,-2,1);np.leftMargin=dp(this,offset>0?8:0);nav.addView(next,np);}
+            gap(page,10);LinearLayout nav=row(this);nav.setGravity(Gravity.CENTER_VERTICAL);
+            View previous=iconButton("back",offset>0?"Previous Hadith page":"First Hadith page",()->hadithRecordsPage(title,collectionId,bookId,chapterId,Math.max(0,offset-size)));
+            previous.setEnabled(offset>0);previous.setAlpha(offset>0?1f:.42f);nav.addView(previous,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));
+            TextView pageNumber=text(this,"Page "+(offset/size+1),12,MUTED);pageNumber.setGravity(Gravity.CENTER);nav.addView(pageNumber,new LinearLayout.LayoutParams(0,-2,1));
+            View next=iconButton("next",hasNext?"Next Hadith page":"Last Hadith page",()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset+size));
+            next.setEnabled(hasNext);next.setAlpha(hasNext?1f:.42f);nav.addView(next,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));
             page.addView(nav);
         }
     }
