@@ -17,10 +17,11 @@ jobs:
       - name: Stage Android signing tools
         run: |
           set -euo pipefail
-          mkdir -p build/signing-tools/lib
+          mkdir -p build/signing-tools/lib build/signing-tools/lib64
           cp "${ANDROID_HOME}/build-tools/35.0.0/apksigner" build/signing-tools/apksigner
           cp "${ANDROID_HOME}/build-tools/35.0.0/lib/apksigner.jar" build/signing-tools/lib/apksigner.jar
           cp "${ANDROID_HOME}/build-tools/35.0.0/zipalign" build/signing-tools/zipalign
+          cp "${ANDROID_HOME}/build-tools/35.0.0/lib64/libc++.so" build/signing-tools/lib64/libc++.so
           chmod +x build/signing-tools/apksigner build/signing-tools/zipalign
       - name: Upload Android signing tools
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
