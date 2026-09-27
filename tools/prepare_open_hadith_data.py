@@ -30,6 +30,9 @@ DEFAULT_OUTPUT = ROOT / "build" / "generated" / "hadith-source"
 CATALOG = ROOT / "tools" / "hadith-catalog.json"
 SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
 ISLAMHOUSE_MUSLIM = ROOT / "source-vault" / "hadith" / "islamhouse" / "muslim-en"
+ISLAMHOUSE_BRIGHT_PEARLS = (
+    ROOT / "source-vault" / "hadith" / "islamhouse" / "bright-pearls-sixbooks-en"
+)
 VOWEL_MARKS = re.compile(r"[\u064b-\u0652\u0670]")
 
 
@@ -282,6 +285,74 @@ def load_islamhouse_muslim():
     return manifest, records
 
 
+def load_islamhouse_bright_pearls():
+    """Load the acquired Bright Pearls six-books snapshot; never use the network."""
+    manifest_path = ISLAMHOUSE_BRIGHT_PEARLS / "manifest.json"
+    records_path = ISLAMHOUSE_BRIGHT_PEARLS / "translations.jsonl"
+    readme_path = ISLAMHOUSE_BRIGHT_PEARLS / "README.md"
+    policy_path = ISLAMHOUSE_BRIGHT_PEARLS / "POLICY.md"
+    if not all(path.is_file() for path in (manifest_path, records_path, readme_path, policy_path)):
+        raise ValueError("Checked-in IslamHouse Bright Pearls snapshot is incomplete")
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    allowed = {"abudawud", "tirmidhi", "nasai", "ibnmajah"}
+    if (
+        manifest.get("schema") != 1
+        or manifest.get("provider") != "IslamHouse.com"
+        or manifest.get("work") != "The Bright Pearls that the Compilers of the Six Books Agreed Upon"
+        or manifest.get("language") != "en"
+        or manifest.get("runtime_network_required") is not False
+        or manifest.get("normal_build_network_required") is not False
+        or set(manifest.get("collection_translation_counts") or {}) != allowed
+    ):
+        raise ValueError("Unsupported IslamHouse Bright Pearls manifest")
+    for key in ("source_page_sha256", "bridge_english_sha256", "bridge_arabic_sha256",
+                "translations_sha256"):
+        if not re.fullmatch(r"[0-9a-f]{64}", str(manifest.get(key) or "")):
+            raise ValueError(f"Bright Pearls manifest missing valid {key}")
+    for key in ("source_policy_commit", "bridge_commit"):
+        if not re.fullmatch(r"[0-9a-f]{40}", str(manifest.get(key) or "")):
+            raise ValueError(f"Bright Pearls manifest missing valid {key}")
+    if sha256(records_path) != manifest["translations_sha256"]:
+        raise ValueError("Bright Pearls translations checksum mismatch")
+
+    records = {}
+    counts = {cid: 0 for cid in allowed}
+    for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        collection_id = str(row.get("collection") or "")
+        number = str(row.get("core_record_number") or "").strip()
+        text = str(row.get("text") or "").strip()
+        verification = row.get("verification") or {}
+        bridge = row.get("bridge_evidence") or {}
+        key = (collection_id, number)
+        if (
+            collection_id not in allowed
+            or row.get("language") != "en"
+            or not re.fullmatch(r"\d+", number)
+            or int(number) < 1
+            or key in records
+            or not text
+            or not isinstance(row.get("source_entry"), int)
+            or not str(row.get("source_reference_block") or "").strip()
+            or not isinstance(bridge.get("bukhari_bridge_id"), (str, int))
+            or hashlib.sha256(text.encode("utf-8")).hexdigest()
+                != verification.get("translation_sha256")
+            or not re.fullmatch(r"[0-9a-f]{64}", str(verification.get("core_arabic_sha256") or ""))
+        ):
+            raise ValueError(f"Invalid/duplicate Bright Pearls row {line_no}")
+        records[key] = row
+        counts[collection_id] += 1
+
+    if len(records) != int(manifest.get("translation_record_count") or 0):
+        raise ValueError("Bright Pearls row count mismatch")
+    if counts != {k: int(v) for k, v in manifest["collection_translation_counts"].items()}:
+        raise ValueError("Bright Pearls collection counts mismatch")
+    return manifest, records
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
@@ -396,6 +467,12 @@ def main():
     islamhouse_muslim_installed = 0
     islamhouse_muslim_overlap_with_hadeethenc = 0
 
+    bright_manifest, bright_records = load_islamhouse_bright_pearls()
+    bright_installed = {cid: 0 for cid in bright_manifest["collection_translation_counts"]}
+    bright_overlap_with_existing_english = {
+        cid: 0 for cid in bright_manifest["collection_translation_counts"]
+    }
+
     if output.exists():
         shutil.rmtree(output)
     records_dir = output / "records"
@@ -413,6 +490,14 @@ def main():
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "manifest.json", meta_dir / "ISLAMHOUSE_MUSLIM.json")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "README.md", meta_dir / "ISLAMHOUSE_MUSLIM_README.md")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "POLICY.md", licenses_dir / "ISLAMHOUSE_POLICY.md")
+    shutil.copyfile(
+        ISLAMHOUSE_BRIGHT_PEARLS / "manifest.json",
+        meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS.json",
+    )
+    shutil.copyfile(
+        ISLAMHOUSE_BRIGHT_PEARLS / "README.md",
+        meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_README.md",
+    )
 
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
@@ -602,6 +687,45 @@ def main():
                             "value": f"{source_record['book']}:{source_record['number']}",
                         })
                         islamhouse_muslim_installed += 1
+
+                bright_sample = bright_records.get((collection_id, number))
+                if bright_sample is not None:
+                    editorial = row.setdefault("editorial_translations", [])
+                    if any(item.get("language") == "en" for item in editorial):
+                        bright_overlap_with_existing_english[collection_id] += 1
+                    else:
+                        verification = bright_sample["verification"]
+                        core_hash = hashlib.sha256(
+                            match_identity(arabic).encode("utf-8")
+                        ).hexdigest()
+                        if verification.get("core_arabic_sha256") != core_hash:
+                            raise ValueError(
+                                f"Bright Pearls core identity drift at {collection_id}:{number}"
+                            )
+                        source_entry = int(bright_sample["source_entry"])
+                        source_tag = bright_manifest["translations_sha256"][:12]
+                        editorial.append({
+                            "id": (
+                                f"{hid}:T:en:islamhouse-bright-pearls:"
+                                f"{source_entry}:{source_tag}"
+                            ),
+                            "language": "en",
+                            "text": bright_sample["text"],
+                            "revision": "islamhouse-bright-pearls-" + source_tag,
+                            "status": "reviewed",
+                            "source_ref": (
+                                "IslamHouse.com · The Bright Pearls that the Compilers "
+                                "of the Six Books Agreed Upon"
+                                f" · source entry {source_entry}"
+                                f" · verified local {collection_id} Arabic identity {number}"
+                                f" · source {bright_manifest['source_page']}"
+                            ),
+                        })
+                        references.append({
+                            "scheme": "islamhouse-bright-pearls",
+                            "value": str(source_entry),
+                        })
+                        bright_installed[collection_id] += 1
                 out.write(compact(row) + "\n")
                 count += 1
 
@@ -643,6 +767,12 @@ def main():
         ),
         "META/ISLAMHOUSE_MUSLIM.json": sha256(meta_dir / "ISLAMHOUSE_MUSLIM.json"),
         "META/ISLAMHOUSE_MUSLIM_README.md": sha256(meta_dir / "ISLAMHOUSE_MUSLIM_README.md"),
+        "META/ISLAMHOUSE_BRIGHT_PEARLS.json": sha256(
+            meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS.json"
+        ),
+        "META/ISLAMHOUSE_BRIGHT_PEARLS_README.md": sha256(
+            meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_README.md"
+        ),
         "LICENSES/ISLAMHOUSE_POLICY.md": sha256(licenses_dir / "ISLAMHOUSE_POLICY.md"),
     }
 
@@ -662,6 +792,7 @@ def main():
         "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
         + "-so" + sunnah_sample_manifest["source_commit"][:12]
         + "-ihm" + islamhouse_muslim_manifest["translations_sha256"][:12]
+        + "-ihbp" + bright_manifest["translations_sha256"][:12]
     )
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
@@ -693,16 +824,32 @@ def main():
         "installed_fallback_rows": islamhouse_muslim_installed,
         "overlap_with_hadeethenc_english": islamhouse_muslim_overlap_with_hadeethenc,
     }
+    source_inventory["islamhouse_bright_pearls"] = {
+        "provider": bright_manifest["provider"],
+        "work": bright_manifest["work"],
+        "language": "en",
+        "source_page_sha256": bright_manifest["source_page_sha256"],
+        "translations_sha256": bright_manifest["translations_sha256"],
+        "available_verified_rows": len(bright_records),
+        "available_by_collection": bright_manifest["collection_translation_counts"],
+        "installed_fallback_rows": bright_installed,
+        "overlap_with_existing_english": bright_overlap_with_existing_english,
+    }
 
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample + IslamHouse Sahih Muslim English",
+        "source_name": (
+            "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample"
+            " + IslamHouse Sahih Muslim English + IslamHouse Bright Pearls"
+        ),
         "source_version": (
             source_versions + "; Sunnah official sample="
             + sunnah_sample_manifest["source_commit"]
             + "; IslamHouse Muslim="
             + islamhouse_muslim_manifest["translations_sha256"][:16]
+            + "; IslamHouse Bright Pearls="
+            + bright_manifest["translations_sha256"][:16]
         ),
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
@@ -712,7 +859,9 @@ def main():
             "a Bukhari English fallback only after paired-URN and local Arabic identity checks. "
             "IslamHouse Sahih Muslim English: official IslamHouse republication/offline-app policy; "
             "unchanged AbdulHamid Siddiqui text, pinned source/policy hashes, and deterministic "
-            "cross-edition Arabic identity verification."
+            "cross-edition Arabic identity verification. IslamHouse Bright Pearls: unchanged "
+            "official source wording used only as a conservative missing-English supplement for "
+            "Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah after dual English/Arabic identity gates."
         ),
         "license_files": [
             "LICENSES/ODBL.txt",
@@ -765,6 +914,24 @@ def main():
             "translations_sha256": islamhouse_muslim_manifest["translations_sha256"],
             "verification_policy": islamhouse_muslim_manifest["verification_policy"],
         },
+        "islamhouse_bright_pearls_translation_record_count": len(bright_records),
+        "islamhouse_bright_pearls_source_counts": bright_manifest["collection_translation_counts"],
+        "islamhouse_bright_pearls_fallback_installed": bright_installed,
+        "islamhouse_bright_pearls_overlap_with_existing_english": (
+            bright_overlap_with_existing_english
+        ),
+        "islamhouse_bright_pearls_source": {
+            "provider": bright_manifest["provider"],
+            "work": bright_manifest["work"],
+            "source_page": bright_manifest["source_page"],
+            "source_page_sha256": bright_manifest["source_page_sha256"],
+            "source_policy_commit": bright_manifest["source_policy_commit"],
+            "bridge_commit": bright_manifest["bridge_commit"],
+            "bridge_english_sha256": bright_manifest["bridge_english_sha256"],
+            "bridge_arabic_sha256": bright_manifest["bridge_arabic_sha256"],
+            "translations_sha256": bright_manifest["translations_sha256"],
+            "verification_policy": bright_manifest["verification_policy"],
+        },
         "hadeethenc_core_link_stats": {
             **core_translation_source_stats,
             **core_translation_match_stats,
@@ -803,6 +970,10 @@ def main():
         "sunnah_official_sample_overlap_with_hadeethenc": sunnah_sample_overlap_with_hadeethenc,
         "islamhouse_muslim_fallback_installed": islamhouse_muslim_installed,
         "islamhouse_muslim_overlap_with_hadeethenc": islamhouse_muslim_overlap_with_hadeethenc,
+        "islamhouse_bright_pearls_fallback_installed": bright_installed,
+        "islamhouse_bright_pearls_overlap_with_existing_english": (
+            bright_overlap_with_existing_english
+        ),
         "hadeethenc_core_link_stats": manifest["hadeethenc_core_link_stats"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))
