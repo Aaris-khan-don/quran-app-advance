@@ -210,7 +210,10 @@ def main():
     runtime = (ROOT / "app/src/main/java/com/aaris/quran/HadithStore.java").read_text(encoding="utf-8")
     ui = (ROOT / "app/src/main/java/com/aaris/quran/MainActivity.java").read_text(encoding="utf-8")
     export = (ROOT / "app/src/main/java/com/aaris/quran/ResearchExport.java").read_text(encoding="utf-8")
-    for forbidden in ("editorial_translation", "search_context", "DisplayTranslation"):
+    for forbidden in (
+        "editorial_translation", "search_context", "DisplayTranslation",
+        "MatchChoice", "boolean reference,meaning", ".meaning",
+    ):
         assert forbidden not in runtime
     assert "HadithStore.DisplayTranslation" not in ui
     assert "translation is not installed for this record" not in ui

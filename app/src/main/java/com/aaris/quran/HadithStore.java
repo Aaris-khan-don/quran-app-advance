@@ -250,19 +250,15 @@ final class HadithStore implements AutoCloseable {
     }
 
     static final class Hit {
-        final Record record;final TextMatch match;final boolean reference,meaning,selectionOnly;
-        Hit(Record record,TextMatch match,boolean reference,boolean meaning){this(record,match,reference,meaning,false);}
-        private Hit(Record record,TextMatch match,boolean reference,boolean meaning,boolean selectionOnly){
-            this.record=record;this.match=match;this.reference=reference;this.meaning=meaning;this.selectionOnly=selectionOnly;
+        final Record record;final TextMatch match;final boolean reference,selectionOnly;
+        Hit(Record record,TextMatch match,boolean reference){this(record,match,reference,false);}
+        private Hit(Record record,TextMatch match,boolean reference,boolean selectionOnly){
+            this.record=record;this.match=match;this.reference=reference;this.selectionOnly=selectionOnly;
         }
         static Hit selected(Record record){
             if(record==null)throw new IllegalArgumentException("Missing selected Hadith record");
-            return new Hit(record,null,false,false,true);
+            return new Hit(record,null,false,true);
         }
-    }
-    private static final class MatchChoice {
-        final TextMatch match;final boolean meaning;
-        MatchChoice(TextMatch match,boolean meaning){this.match=match;this.meaning=meaning;}
     }
     static final class SearchPage {
         final List<Hit> hits;final int total,offset,nextOffset;final String query;final boolean limited;
@@ -280,8 +276,7 @@ final class HadithStore implements AutoCloseable {
         }
         int c=Boolean.compare(b.reference,a.reference);if(c!=0)return c;
         c=TextMatch.compareHadith(a.match,a.record.collectionId,b.match,b.record.collectionId);if(c!=0)return c;
-        c=Boolean.compare(a.meaning,b.meaning);if(c!=0)return c; // direct text wins an otherwise equal tie
-        c=a.record.collectionId.compareTo(b.record.collectionId);if(c!=0)return c;
+         c=a.record.collectionId.compareTo(b.record.collectionId);if(c!=0)return c;
         return a.record.id.compareTo(b.record.id);
     };
     List<Record> search(String query,int limit){List<Record> out=new ArrayList<>();for(Hit hit:searchPage(query,limit,0).hits)out.add(hit.record);return out;}
@@ -316,8 +311,8 @@ final class HadithStore implements AutoCloseable {
             try(Cursor c=db.rawQuery("SELECT "+RECORD_COLUMNS+" FROM hadith h WHERE "+phrase.where+HadithSearchPlan.ORDER+" LIMIT ? OFFSET ?",args.toArray(new String[0]),signal)){
                 while(c.moveToNext()){
                     cancelSearch(signal);Record record=new Record(c);
-                    MatchChoice choice=bestMatch(record,terms,Collections.emptyMap(),Collections.emptyMap(),signal);
-                    if(choice.match.accepted)hits.add(new Hit(record,choice.match,false,choice.meaning));
+                    TextMatch match=bestMatch(record,terms,Collections.emptyMap(),Collections.emptyMap(),signal);
+                    if(match.accepted)hits.add(new Hit(record,match,false));
                 }
             }
             int consumed=Math.min(cap,Math.max(0,exact-start));
@@ -339,8 +334,8 @@ final class HadithStore implements AutoCloseable {
         try(Cursor c=db.rawQuery("SELECT "+RECORD_COLUMNS+" FROM hadith h WHERE "+plan.where,plan.args.toArray(new String[0]),signal)){
             while(c.moveToNext()){
                 cancelSearch(signal);scanned++;Record record=new Record(c);
-                MatchChoice choice=bestMatch(record,terms,repairs,weights,signal);
-                if(choice.match.accepted)matches.add(new Hit(record,choice.match,false,choice.meaning));
+                TextMatch match=bestMatch(record,terms,repairs,weights,signal);
+                if(match.accepted)matches.add(new Hit(record,match,false));
             }
         }
         cancelSearch(signal);matches.sort(ORDER);
@@ -417,10 +412,9 @@ final class HadithStore implements AutoCloseable {
         for(String term:first.keySet())if(selected.contains(term))ordered.add(term);
         return ordered.size()<3?"":String.join(" ",ordered);
     }
-    private MatchChoice bestMatch(Record record,List<String> terms,Map<String,List<String>> repairs,Map<String,Double> weights,CancellationSignal signal){
+    private TextMatch bestMatch(Record record,List<String> terms,Map<String,List<String>> repairs,Map<String,Double> weights,CancellationSignal signal){
         cancelSearch(signal);
-        TextMatch direct=TextMatch.compare(terms,TextMatch.tokens(record.arabic),repairs,weights);
-        return new MatchChoice(direct,false);
+        return TextMatch.compare(terms,TextMatch.tokens(record.arabic),repairs,weights);
     }
     private SearchPage referencePage(HadithQuery query,int cap,int offset,CancellationSignal signal){
         cancelSearch(signal);HadithQuery.Lookup lookup=query.lookup();
@@ -428,7 +422,7 @@ final class HadithStore implements AutoCloseable {
         int total;try(Cursor c=db.rawQuery("SELECT count(*) FROM hadith h WHERE "+predicate,args.toArray(new String[0]),signal)){c.moveToFirst();total=c.getInt(0);}
         args.add(""+cap);args.add(""+offset);List<Hit> hits=new ArrayList<>();
         try(Cursor c=db.rawQuery("SELECT "+RECORD_COLUMNS+" FROM hadith h WHERE "+predicate+HadithSearchPlan.ORDER+" LIMIT ? OFFSET ?",args.toArray(new String[0]),signal)){
-            while(c.moveToNext()){cancelSearch(signal);hits.add(new Hit(new Record(c),TextMatch.exactReference(),query.isReference()||query.raw.startsWith("H:"),false));}
+            while(c.moveToNext()){cancelSearch(signal);hits.add(new Hit(new Record(c),TextMatch.exactReference(),query.isReference()||query.raw.startsWith("H:")));}
         }
         return new SearchPage(query.raw,hits,total,offset);
     }
