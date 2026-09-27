@@ -30,8 +30,6 @@ public final class HadithRuntimeChecks {
                 new File(args[0],"hadith.sqlite").getAbsolutePath(),null,SQLiteDatabase.OPEN_READONLY)){
             check(store!=null,"Arabic source pack must open");
             check(store.languageCoverage.equals(Collections.singleton("ar")),"Hadith language coverage must be Arabic-only");
-            check(store.hasLanguage("ar")&&!store.hasLanguage("en")&&!store.hasLanguage("hi")&&!store.hasLanguage("ur"),
-                "Non-Arabic Hadith language unexpectedly installed");
 
             int allRecords=0,coreRecords=0;
             Set<String> coreCollections=new HashSet<>(Arrays.asList(
