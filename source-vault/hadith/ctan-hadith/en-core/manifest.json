@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "provider": "CTAN hadith package",
+  "package": "hadith",
+  "package_version": "1.1.0",
+  "captured_on": "2026-09-27",
+  "runtime_network_required": false,
+  "normal_build_network_required": false,
+  "source_url": "https://mirrors.ctan.org/macros/unicodetex/latex/hadith.zip",
+  "resolved_acquisition_url": "https://mirrors.ctan.org/macros/unicodetex/latex/hadith.zip",
+  "source_page": "https://ctan.org/pkg/hadith",
+  "source_archive_sha256": "3e8588b67dcf1766b6648042e2625df83807ef4ac8f418e06bbdf050f065cd1d",
+  "license_declaration": "Hadith text data (.def files): Public domain (source: The Unlicense)",
+  "upstream_data_source": "fawazahmed0/hadith-api, as declared by CTAN package README",
+  "collections": {
+    "abudawud": 4152,
+    "tirmidhi": 3643
+  },
+  "translation_record_count": 7795,
+  "translations_sha256": "8d57a6f0dac0127b5e39fec4fc41776cb009b74361d0676487757795a3bc8e69",
+  "verification_policy": "Arabic and English are read from the same CTAN hadithdefcmd row. The CTAN Arabic must map uniquely to the pinned local collection by deterministic Arabic identity, with source/core token-length ratio >=72%. Number-only, semantic, AI, split/merge and ambiguous collision mappings are rejected. Existing higher-priority translations are not overwritten at build time.",
+  "stats": {
+    "abudawud": {
+      "accepted_rows": 4152,
+      "arabic_matched": 4169,
+      "core_collision_quarantined": 8,
+      "ctan_chapter_files": 43,
+      "ctan_rows": 5272,
+      "rows_considered": 5272,
+      "split_or_length_rejected": 1103
+    },
+    "tirmidhi": {
+      "accepted_rows": 3643,
+      "arabic_matched": 3650,
+      "arabic_unmatched": 11,
+      "core_collision_quarantined": 3,
+      "ctan_chapter_files": 49,
+      "ctan_rows": 3924,
+      "rows_considered": 3924,
+      "split_or_length_rejected": 263
+    }
+  }
+}
