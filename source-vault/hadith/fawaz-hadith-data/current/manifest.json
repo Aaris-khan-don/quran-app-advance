@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "provider": "fawazahmed0/hadith-api",
+  "provider_repository": "https://github.com/fawazahmed0/hadith-api",
+  "provider_commit": "df57907be35291c91ad6a6691180e22ca9920784",
+  "captured_on": "2026-09-27",
+  "languages": [
+    "en",
+    "ur"
+  ],
+  "collections": [
+    "bukhari",
+    "muslim",
+    "abudawud",
+    "tirmidhi",
+    "nasai",
+    "ibnmajah",
+    "malik"
+  ],
+  "runtime_network_required": false,
+  "normal_build_network_required": false,
+  "redistribution_basis": {
+    "github_repository_license": "Unlicense/public-domain dedication",
+    "huggingface_dataset": "https://huggingface.co/datasets/fawazahmed0/hadith-data",
+    "huggingface_dataset_license": "cc0-1.0",
+    "huggingface_dataset_revision": "9bb26bde1d71efe9875aa54f9e00582774952e4b",
+    "note": "The same maintainer publishes hadith-data with license cc0-1.0 and its dataset card identifies fawazahmed0/hadith-api as the source. The exact GitHub source commit used for this snapshot is pinned separately."
+  },
+  "source_hashes": {
+    "LICENSE": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "References.md": "00d51c7d58ec4d90106fc792ca0f1e400eaaad6a51527a4a69dd1d062a4f8283",
+    "editions.json": "ef6eaefd10c348c500624091846d7bd7968056bea9bb15875a427d2cc2b2b3bf",
+    "huggingface_api": "acf13940f76e170ba37a2d6934def95020f0b4b011a87346db71921a7039cc73",
+    "huggingface_dataset_card": "23c26f61478a02aa4bf1a5608a7ab54e538ee315065c669c40832e466497bb1a",
+    "editions/ara-bukhari.json": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+    "editions/eng-bukhari.json": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+    "editions/urd-bukhari.json": "9b7a2741bc92714c7042e035749aaed1635168e9be72f8861020dc8c59ce873e",
+    "editions/ara-muslim.json": "194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0",
+    "editions/eng-muslim.json": "2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488",
+    "editions/urd-muslim.json": "5fb1f4c4a97a3ee282768ed48d7d97bc9dbc4223ac218307449849c1f7a09049",
+    "editions/ara-abudawud.json": "216139c5f40a8147e700d62ffa3b5b2fe45d0e034f86941a193c598c10056189",
+    "editions/eng-abudawud.json": "f6bcf73ad96d2f28296232e201e12963e7b3dd5325572fb88365edbbfb0ecd40",
+    "editions/urd-abudawud.json": "44b23f53065a4e4e8128f76aebaf129292410ad323897a8eeb4c5f82fceaa8bd",
+    "editions/ara-tirmidhi.json": "408028cd56329ed78edbe3ad443beb96b58e16c3e5bd49f9bc7b0eac77c8820f",
+    "editions/eng-tirmidhi.json": "f64f1a5e6f2614e164e3b10138412af322d3959011bf84d67f428f79b3858afb",
+    "editions/urd-tirmidhi.json": "e9e8b32660a8a9c4e25c6c344149e8c9429e1aa90e2d5414029b9727ffb53006",
+    "editions/ara-nasai.json": "c705983c19bb089c87cd6531aff609bd94d862183ed0859115b0ff991826a956",
+    "editions/eng-nasai.json": "4f2aaca4229b96210fdaa887915c69ba99dda8726816856cc8660e996b6b3a1f",
+    "editions/urd-nasai.json": "20259f08c643c56a8274416f21591ff880c685f4fa3e5712275750cca15bc5ae",
+    "editions/ara-ibnmajah.json": "b406e6be81588ab0ec1ddbed32f5fd95bbcdda242c460d88331e82eb5c2bc0aa",
+    "editions/eng-ibnmajah.json": "5e9479efd403e935ddcf746a709b2727d535a41fe1f496deadc8a43f1d103cd7",
+    "editions/urd-ibnmajah.json": "4dfa5332cb7cc1fafab2852c981798ed6a26718aeb6f23d267b810e640e6b7b5",
+    "editions/ara-malik.json": "088b1f354e110211da006d47e37dd8f8837368f318ed683271f0fdb0f09a3ab5",
+    "editions/eng-malik.json": "fb02a0ae16ebba1a658b107da3b93e72ecb59c2acd871819e2b1f3bd2e90d27b",
+    "editions/urd-malik.json": "eab4ebc8eedc5e27a5d41835706d314bb48531fbd77549f64503c9f6ebc18bc2"
+  },
+  "source_sizes": {
+    "editions/ara-bukhari.json": 9770083,
+    "editions/eng-bukhari.json": 5181725,
+    "editions/urd-bukhari.json": 9945297,
+    "editions/ara-muslim.json": 8685140,
+    "editions/eng-muslim.json": 4296152,
+    "editions/urd-muslim.json": 7657637,
+    "editions/ara-abudawud.json": 7345422,
+    "editions/eng-abudawud.json": 4311308,
+    "editions/urd-abudawud.json": 6068981,
+    "editions/ara-tirmidhi.json": 7120806,
+    "editions/eng-tirmidhi.json": 3124797,
+    "editions/urd-tirmidhi.json": 5751781,
+    "editions/ara-nasai.json": 7152291,
+    "editions/eng-nasai.json": 4033923,
+    "editions/urd-nasai.json": 4672980,
+    "editions/ara-ibnmajah.json": 5583102,
+    "editions/eng-ibnmajah.json": 3241088,
+    "editions/urd-ibnmajah.json": 4342459,
+    "editions/ara-malik.json": 2150337,
+    "editions/eng-malik.json": 1614960,
+    "editions/urd-malik.json": 1498465
+  },
+  "files": {
+    "translations/bukhari.en.jsonl": {
+      "sha256": "013ca849f1431b18811101a1e8880804611892d8cdbd6432db9cd4fc8ebcc6c0",
+      "records": 6371
+    },
+    "translations/bukhari.ur.jsonl": {
+      "sha256": "f2843d885b6853667b2741330e23b78e1215b9a4f71310835048ce17b3727360",
+      "records": 6366
+    },
+    "translations/muslim.en.jsonl": {
+      "sha256": "d5785a668adf5257444ef29b2f3a88cc15b8d678aca49d296cae2221861a4f9c",
+      "records": 4397
+    },
+    "translations/muslim.ur.jsonl": {
+      "sha256": "ed8333a0c83b87f742fc1df549d7e0d495c957cae88b544a51a153887c216d11",
+      "records": 4377
+    },
+    "translations/abudawud.en.jsonl": {
+      "sha256": "98b2d5303088e77bbdde7dc6c76f159e77f52b897ee3d9c74bd4ab9713fd203e",
+      "records": 4196
+    },
+    "translations/abudawud.ur.jsonl": {
+      "sha256": "261fc466ce07428e6a1a4ceaa29102b02122833df5a3882c49ab6eda171f25c5",
+      "records": 4195
+    },
+    "translations/tirmidhi.en.jsonl": {
+      "sha256": "75afbe3371245a9f8cd200141c7dc230f39c5fc73000cd70b4811424a9a3c9fe",
+      "records": 3669
+    },
+    "translations/tirmidhi.ur.jsonl": {
+      "sha256": "9c871dccff8e814d5d86defbc90a8b248d6aeb5ee378133fea4095ac7425dd67",
+      "records": 3651
+    },
+    "translations/nasai.en.jsonl": {
+      "sha256": "febe7e24f613e67df619fc598af0ab239962628939268a0709a7343bd5e4cae3",
+      "records": 5378
+    },
+    "translations/nasai.ur.jsonl": {
+      "sha256": "b13ffd3646cbca4ba7fbb1edbb62ef0459af27a989f9c8cf512846b1de590cd2",
+      "records": 3679
+    },
+    "translations/ibnmajah.en.jsonl": {
+      "sha256": "bb85c262b2f2e617ecffe8cda16962f4a3cbca2e57c4a49352d179cea1581b99",
+      "records": 4270
+    },
+    "translations/ibnmajah.ur.jsonl": {
+      "sha256": "837b3ec1ad5acc6a6dede1d9822001757f4e526c648644671aef459893dc43ce",
+      "records": 4262
+    },
+    "translations/malik.en.jsonl": {
+      "sha256": "284de6b268cbd9d2edcb1cd8a7676be228be27c3a540d04a81ee1e5e1341b163",
+      "records": 1424
+    },
+    "translations/malik.ur.jsonl": {
+      "sha256": "578390420e98c0763afc244218eb09a24260e2f7240832caa063ff5284f05100",
+      "records": 1350
+    },
+    "UPSTREAM_LICENSE.txt": {
+      "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+      "records": 0
+    },
+    "UPSTREAM_REFERENCES.md": {
+      "sha256": "00d51c7d58ec4d90106fc792ca0f1e400eaaad6a51527a4a69dd1d062a4f8283",
+      "records": 0
+    },
+    "HUGGINGFACE_DATASET_CARD.md": {
+      "sha256": "23c26f61478a02aa4bf1a5608a7ab54e538ee315065c669c40832e466497bb1a",
+      "records": 0
+    }
+  },
+  "translation_record_count": 57585,
+  "stats": {
+    "bukhari": {
+      "ambiguous_exact": 235,
+      "arabic_empty": 9,
+      "arabic_matched_exact": 4847,
+      "arabic_matched_lexical": 2326,
+      "arabic_unmatched": 60,
+      "en_accepted": 6371,
+      "en_collision_quarantined": 383,
+      "low_length_coverage": 112,
+      "ur_accepted": 6366,
+      "ur_collision_quarantined": 130,
+      "ur_missing_or_empty": 536
+    },
+    "muslim": {
+      "ambiguous_exact": 40,
+      "arabic_empty": 203,
+      "arabic_matched_exact": 2331,
+      "arabic_matched_lexical": 2578,
+      "arabic_unmatched": 22,
+      "en_accepted": 4397,
+      "en_collision_quarantined": 250,
+      "low_length_coverage": 2389,
+      "ur_accepted": 4377,
+      "ur_collision_quarantined": 250,
+      "ur_missing_or_empty": 20
+    },
+    "abudawud": {
+      "ambiguous_exact": 36,
+      "arabic_empty": 2,
+      "arabic_matched_exact": 3138,
+      "arabic_matched_lexical": 1660,
+      "en_accepted": 4196,
+      "en_collision_quarantined": 281,
+      "low_length_coverage": 438,
+      "ur_accepted": 4195,
+      "ur_collision_quarantined": 281,
+      "ur_missing_or_empty": 1
+    },
+    "tirmidhi": {
+      "ambiguous_exact": 14,
+      "arabic_empty": 74,
+      "arabic_matched_exact": 1378,
+      "arabic_matched_lexical": 2384,
+      "arabic_unmatched": 11,
+      "en_accepted": 3669,
+      "en_collision_quarantined": 46,
+      "low_length_coverage": 137,
+      "ur_accepted": 3651,
+      "ur_collision_quarantined": 36,
+      "ur_missing_or_empty": 39
+    },
+    "nasai": {
+      "ambiguous_exact": 110,
+      "arabic_empty": 86,
+      "arabic_matched_exact": 3952,
+      "arabic_matched_lexical": 1566,
+      "arabic_unmatched": 1,
+      "en_accepted": 5378,
+      "en_collision_quarantined": 68,
+      "low_length_coverage": 50,
+      "ur_accepted": 3679,
+      "ur_collision_quarantined": 43,
+      "ur_missing_or_empty": 1750
+    },
+    "ibnmajah": {
+      "ambiguous_exact": 37,
+      "arabic_empty": 5,
+      "arabic_matched_exact": 2694,
+      "arabic_matched_lexical": 1590,
+      "en_accepted": 4270,
+      "en_collision_quarantined": 7,
+      "low_length_coverage": 17,
+      "ur_accepted": 4262,
+      "ur_collision_quarantined": 6,
+      "ur_missing_or_empty": 10
+    },
+    "malik": {
+      "ambiguous_exact": 3,
+      "arabic_empty": 29,
+      "arabic_matched_exact": 448,
+      "arabic_matched_lexical": 993,
+      "arabic_unmatched": 315,
+      "en_accepted": 1424,
+      "en_collision_quarantined": 4,
+      "en_missing_or_empty": 9,
+      "low_length_coverage": 70,
+      "ur_accepted": 1350,
+      "ur_missing_or_empty": 91
+    }
+  },
+  "verification_policy": "Arabic source row and translation row must share the edition hadith number and agree on book/in-book reference and arabicnumber when both exist. The Arabic source must then map to one pinned local Open-Hadith-Data record using deterministic five-token lexical identity. Non-unique exact matches are accepted only when complete normalized Arabic is equal and source/local record numbers independently agree. Lexical matches require >=72% source/core token-length ratio. Collisions, short, ambiguous, weak, empty, split/merge and pair-mismatch rows are withheld. Number-only mapping and semantic/AI mapping are forbidden."
+}
