@@ -416,7 +416,7 @@ public final class MainActivity extends Activity {
         LinearLayout intro=card(page,Surface.Kind.HERO);
         intro.addView(label(store.collectionCount+" COLLECTIONS · "+store.recordCount+" RECORDS"));gap(intro,10);
         intro.addView(text(this,"Read Hadith,\nwithout leaving Aaris.",27,INK));gap(intro,10);
-        caption(intro,store.hasLanguage("en")?"Arabic with available translations · Offline":"Arabic edition · Translations are not installed in this pack.");
+        caption(intro,"Arabic-only Hadith evidence · Offline");
         intro.addView(button("About this edition",()->{
             LinearLayout details=sheet("Hadith edition");caption(details,store.sourceName+" · "+store.sourceVersion);
             caption(details,store.redistributionBasis);caption(details,"Reference numbering follows this edition. Other editions can use different numbers.");
