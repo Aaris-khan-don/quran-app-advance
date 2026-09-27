@@ -64,6 +64,10 @@ class SupplementalEvidenceTests(unittest.TestCase):
         self.assertTrue(any(
             row["origin"] == "ai-literal-crosschecked" for row in rows.values()
         ))
+        for number in ("43","72","316","444","588","826","839","1448","2532","2713"):
+            self.assertIn("\n\n", rows[number]["text"])
+            self.assertTrue(rows[number].get("editorial_cleanup"))
+        self.assertNotIn("(as no)", rows["43"]["text"])
 
     def test_ibnmajah_completion_rejects_wrong_target_arabic(self):
         target = self.changed_snapshot(
