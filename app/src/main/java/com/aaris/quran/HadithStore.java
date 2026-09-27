@@ -287,8 +287,12 @@ final class HadithStore implements AutoCloseable {
     };
     List<Record> search(String query,int limit){List<Record> out=new ArrayList<>();for(Hit hit:searchPage(query,limit,0).hits)out.add(hit.record);return out;}
     private volatile SearchPage cachedText;
+    private static final int RECALL_CANDIDATE_LIMIT=400;
     SearchPage searchPage(String query,int limit,int offset){return searchPage(query,limit,offset,new CancellationSignal());}
     SearchPage searchPage(String query,int limit,int offset,CancellationSignal signal){
+        return searchPage(query,limit,offset,signal,HadithSearchPlan.CANDIDATE_LIMIT);
+    }
+    private SearchPage searchPage(String query,int limit,int offset,CancellationSignal signal,int candidateLimit){
         cancelSearch(signal);
         String raw=query==null?"":query.trim();int start=Math.max(0,offset),cap=Math.max(1,Math.min(200,limit));
         if(raw.isEmpty()||db==null)return new SearchPage(raw,Collections.emptyList(),0,start);
@@ -333,7 +337,7 @@ final class HadithStore implements AutoCloseable {
         ranked.sort(Comparator.comparingDouble((String t)->weights.getOrDefault(t,1.)).reversed().thenComparing(t->t));
         for(String term:ranked.subList(0,Math.min(HadithSearchPlan.MAX_ANCHORS,ranked.size())))
             repairs.put(term,spellingCandidates(term,anchorTerms.size()>1,signal));
-        HadithSearchPlan plan=HadithSearchPlan.candidates(intent,anchorTerms,repairs,weights);
+        HadithSearchPlan plan=HadithSearchPlan.candidates(intent,anchorTerms,repairs,weights,candidateLimit);
         List<Hit> matches=new ArrayList<>();int scanned=0;
         try(Cursor c=db.rawQuery("SELECT "+RECORD_COLUMNS+" FROM hadith h WHERE "+plan.where,plan.args.toArray(new String[0]),signal)){
             while(c.moveToNext()){
@@ -343,7 +347,7 @@ final class HadithStore implements AutoCloseable {
             }
         }
         cancelSearch(signal);matches.sort(ORDER);
-        SearchPage complete=new SearchPage(raw,Collections.unmodifiableList(matches),matches.size(),0,scanned>HadithSearchPlan.CANDIDATE_LIMIT);
+        SearchPage complete=new SearchPage(raw,Collections.unmodifiableList(matches),matches.size(),0,scanned>candidateLimit);
         cachedText=complete;return slice(complete,cap,start);
     }
     private static SearchPage slice(SearchPage page,int cap,int offset){
@@ -358,7 +362,7 @@ final class HadithStore implements AutoCloseable {
             cancelSearch(signal);
             String scoped=intent.collectionId!=null?intent.collectionId+" "+probe:
                 intent.sahihCollections?"sahih "+probe:probe;
-            SearchPage page=searchPage(scoped,120,0,signal);
+            SearchPage page=searchPage(scoped,120,0,signal,RECALL_CANDIDATE_LIMIT);
             limited|=page.limited||page.total>page.hits.size();
             HashSet<String> counted=new HashSet<>();int rank=0;
             for(Hit hit:page.hits){
