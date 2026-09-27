@@ -42,6 +42,41 @@ languages and SHA-256
 `c5df7a2a639922db3f3cd63d3bfda219dac0d9f755734aa1f5dc7dfcbc971b0f`.
 Android packaging/lint results are separate from these content checks.
 
+## Final Android verification
+
+The implementation was merged through PR #22 as
+`2f70e9dcef270462e6fcc6caeaace9babcf77ec9`. Its source tree matches the locally
+verified tree `1487a30a999f0a33ee5754d40de545c65b296f98`.
+
+| Gate | Result |
+| --- | --- |
+| Full Hadith prepare/build/integrity/search | PASS |
+| Production HadithStore host runtime | PASS; 22 source/collection cases, language fallback, multilingual search, pagination and cancellation |
+| API 35 resource/Java compilation and 163 core checks | PASS |
+| Offline debug APK packaging | PASS; 176,711,487 bytes |
+| Offline release APK packaging | PASS; 148,277,755 bytes; unsigned |
+| Core lint | PASS; 0 errors, 0 warnings |
+| Debug and release lint | PASS; 0 errors and 62 warnings each |
+| Packaged Hadith database | Both APKs match the SQLite SHA-256 above; no temporary database assets |
+
+Packaging and lint used Gradle `--offline`, a 4 GiB heap and one worker, with
+separate JVMs for debug, release and lint. The final packaging runs reused the
+already rebuilt and hash-verified content outputs, excluding the two Hadith
+preparation tasks; full source preparation, content generation, integrity and
+runtime-search checks had passed separately. Build outputs were isolated from
+workspace synchronization. Android/Gradle tool dependencies must be installed
+before an offline build; Hadith source acquisition is never a normal build task.
+
+The 62 app lint warnings were not individually classified against the baseline;
+zero lint errors does not mean zero warnings. No physical-device or emulator
+visual test, release signing, or store publication is claimed here.
+
+The additional hosted check for the merged implementation is
+[GitHub Actions run 36298931242](https://github.com/Aaris-khan/quran-app-advance/actions/runs/36298931242).
+At this report checkpoint it was still running the network-disabled evidence
+rebuild, with no failed step. Its eventual conclusion is available at that link;
+the local results above do not imply that the hosted run has completed.
+
 ## Verified starting point
 
 Baseline: repository commit `0905fdaf3fd0f2ef278d7299cbe0d7c4f36aec82`, before this
@@ -159,6 +194,21 @@ fallback counts after applying source priority.
 
 Neither the baseline nor the integrated totals mean every narration is translated.
 Remaining gaps are disclosed above, and normal content builds remain network-free.
+
+### Follow-up acquisition queue (not installed)
+
+Five additional Ahmad candidates from the previously downloaded CTAN archive need
+a separate narrowly scoped identity review: local Ahmad 6872 / Abu Dawud 517;
+7623 / Muslim 1331; 19285 / Ibn Majah 2838; 20752 / Abu Dawud 2909; and
+22294 / Muslim 3995. Preliminary inspection found the complete normalized target
+Arabic as a source suffix, preceded only by a named outer-chain transmission.
+They are not accepted by the current general parallel-narration gate and are not
+included in the coverage totals. Review the full bilingual source, installed-source
+overlap and uniqueness, and add targeted rejection regressions before proposing
+any new acceptance rule. The old candidate records are retained in git object
+`e1c3439fb2879147be93e911918f29b8847fb1c0` at
+`source-vault/hadith/ctan-hadith/en-parallel-ahmad-darimi/translations.jsonl`.
+No additional verified Darimi English source was established at this checkpoint.
 
 ## Baseline mappings withheld by the coverage correction
 
