@@ -1,8 +1,8 @@
-name: Acquire CTAN Abu Dawud and Tirmidhi English
+name: Acquire CTAN seven-book English
 
 on:
   push:
-    branches: [acquire/ctan-abudawud-tirmidhi-20260927]
+    branches: [acquire/ctan-seven-books-20260927]
     paths:
       - 'tools/acquire_ctan_hadith_en.py'
       - '.github/workflows/acquire-ctan-hadith-en.yml'
@@ -40,5 +40,5 @@ jobs:
             echo "No acquisition changes"
             exit 0
           fi
-          git commit -m "Freeze verified CTAN Abu Dawud and Tirmidhi English [skip ci]"
+          git commit -m "Freeze verified CTAN seven-book English [skip ci]"
           git push origin HEAD:${{ github.head_ref || github.ref_name }}
