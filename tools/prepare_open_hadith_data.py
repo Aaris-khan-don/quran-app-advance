@@ -412,7 +412,7 @@ def main():
     shutil.copyfile(SUNNAH_SAMPLE / "README.md", meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "manifest.json", meta_dir / "ISLAMHOUSE_MUSLIM.json")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "README.md", meta_dir / "ISLAMHOUSE_MUSLIM_README.md")
-    shutil.copyfile(ISLAMHOUSE_MUSLIM / "POLICY.md", meta_dir / "ISLAMHOUSE_MUSLIM_POLICY.md")
+    shutil.copyfile(ISLAMHOUSE_MUSLIM / "POLICY.md", licenses_dir / "ISLAMHOUSE_POLICY.md")
 
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
@@ -643,7 +643,7 @@ def main():
         ),
         "META/ISLAMHOUSE_MUSLIM.json": sha256(meta_dir / "ISLAMHOUSE_MUSLIM.json"),
         "META/ISLAMHOUSE_MUSLIM_README.md": sha256(meta_dir / "ISLAMHOUSE_MUSLIM_README.md"),
-        "META/ISLAMHOUSE_MUSLIM_POLICY.md": sha256(meta_dir / "ISLAMHOUSE_MUSLIM_POLICY.md"),
+        "LICENSES/ISLAMHOUSE_POLICY.md": sha256(licenses_dir / "ISLAMHOUSE_POLICY.md"),
     }
 
     # HadeethEnc stays a distinct source collection. Its official ids align its language
@@ -714,7 +714,11 @@ def main():
             "unchanged AbdulHamid Siddiqui text, pinned source/policy hashes, and deterministic "
             "cross-edition Arabic identity verification."
         ),
-        "license_files": ["LICENSES/ODBL.txt", hadeethenc["license_file"]],
+        "license_files": [
+            "LICENSES/ODBL.txt",
+            hadeethenc["license_file"],
+            "LICENSES/ISLAMHOUSE_POLICY.md",
+        ],
         "files": files,
         "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
         "exact_collection_set": True,
