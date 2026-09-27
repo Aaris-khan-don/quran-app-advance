@@ -13,13 +13,38 @@
   "license_declaration": "Hadith text data (.def files): Public domain (source: The Unlicense)",
   "upstream_data_source": "fawazahmed0/hadith-api, as declared by CTAN package README",
   "collections": {
+    "bukhari": 6771,
+    "muslim": 4043,
     "abudawud": 4152,
-    "tirmidhi": 3643
+    "tirmidhi": 3643,
+    "nasai": 5473,
+    "ibnmajah": 4296,
+    "malik": 1379
   },
-  "translation_record_count": 7795,
-  "translations_sha256": "8d57a6f0dac0127b5e39fec4fc41776cb009b74361d0676487757795a3bc8e69",
+  "translation_record_count": 29757,
+  "translations_sha256": "b679a51ad6aba72fc75cae419d504dcabb3ea882a86e22da9c6d6963049cfe88",
   "verification_policy": "Arabic and English are read from the same CTAN hadithdefcmd row. The CTAN Arabic must map uniquely to the pinned local collection by deterministic Arabic identity, with source/core token-length ratio >=72%. Number-only, semantic, AI, split/merge and ambiguous collision mappings are rejected. Existing higher-priority translations are not overwritten at build time.",
   "stats": {
+    "bukhari": {
+      "accepted_rows": 6771,
+      "arabic_matched": 7123,
+      "arabic_unmatched": 60,
+      "core_collision_quarantined": 34,
+      "ctan_chapter_files": 98,
+      "ctan_rows": 7580,
+      "rows_considered": 7580,
+      "split_or_length_rejected": 397
+    },
+    "muslim": {
+      "accepted_rows": 4043,
+      "arabic_matched": 4094,
+      "arabic_unmatched": 22,
+      "core_collision_quarantined": 3,
+      "ctan_chapter_files": 57,
+      "ctan_rows": 7360,
+      "rows_considered": 7360,
+      "split_or_length_rejected": 3244
+    },
     "abudawud": {
       "accepted_rows": 4152,
       "arabic_matched": 4169,
@@ -38,6 +63,35 @@
       "ctan_rows": 3924,
       "rows_considered": 3924,
       "split_or_length_rejected": 263
+    },
+    "nasai": {
+      "accepted_rows": 5473,
+      "arabic_matched": 5502,
+      "arabic_unmatched": 1,
+      "core_collision_quarantined": 12,
+      "ctan_chapter_files": 52,
+      "ctan_rows": 5679,
+      "rows_considered": 5679,
+      "split_or_length_rejected": 176
+    },
+    "ibnmajah": {
+      "accepted_rows": 4296,
+      "arabic_matched": 4306,
+      "core_collision_quarantined": 4,
+      "ctan_chapter_files": 38,
+      "ctan_rows": 4338,
+      "rows_considered": 4338,
+      "split_or_length_rejected": 32
+    },
+    "malik": {
+      "accepted_rows": 1379,
+      "arabic_matched": 1383,
+      "arabic_unmatched": 314,
+      "core_collision_quarantined": 2,
+      "ctan_chapter_files": 62,
+      "ctan_rows": 1818,
+      "rows_considered": 1818,
+      "split_or_length_rejected": 121
     }
   }
 }
