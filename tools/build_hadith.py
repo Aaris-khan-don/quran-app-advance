@@ -672,6 +672,10 @@ def build(source_dir: Path, output: Path):
                 "sunnah_official_sample_overlap_with_hadeethenc", 0
             ),
             "sunnah_official_sample_source": manifest.get("sunnah_official_sample_source", {}),
+            "fawaz_translation_record_counts": manifest.get("fawaz_translation_record_counts", {}),
+            "fawaz_fallback_installed_counts": manifest.get("fawaz_fallback_installed_counts", {}),
+            "fawaz_overlap_counts": manifest.get("fawaz_overlap_counts", {}),
+            "fawaz_source": manifest.get("fawaz_source", {}),
             "hadeethenc_core_link_stats": manifest.get("hadeethenc_core_link_stats", {}),
             "source_files": {rel: digest(safe_source_path(source_dir, rel)) for rel in manifest["files"]},
             "license_files": list(manifest["license_files"]),
