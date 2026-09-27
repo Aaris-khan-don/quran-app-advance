@@ -309,6 +309,122 @@ def resolve_core_links(
 
 
 
+
+def resolve_repeated_exact_links(
+    candidates: dict[tuple[str, str], list[dict]],
+    core_records: dict[str, dict[str, str]],
+    existing_links: dict[tuple[str, str], dict] | None = None,
+) -> tuple[dict[tuple[str, str], dict], dict]:
+    """Propagate translations to repeated core narrations only by full source-text identity.
+
+    A HadeethEnc row is considered only inside a collection named by its official reference
+    crosswalk and/or official Arabic takhrij. The complete normalized HadeethEnc Arabic text must
+    appear as one contiguous word sequence inside the core record. This deliberately supports a
+    translated matn repeated under multiple isnads while refusing partial source fragments.
+
+    Short source texts (<12 normalized words) are not propagated because common short formulae can
+    legitimately occur in unrelated narrations. If two different HadeethEnc rows propose the same
+    core record, that record is quarantined rather than choosing one.
+    """
+    existing_links = existing_links or {}
+
+    by_collection: dict[str, dict[str, dict]] = {cid: {} for cid in CORE_IDS}
+    for (collection_id, reference_number), items in candidates.items():
+        for item in items:
+            hid = item["hadeethenc_id"]
+            existing = by_collection[collection_id].get(hid)
+            if existing is None:
+                existing = {
+                    "hadeethenc_id": hid,
+                    "arabic": item["arabic"],
+                    "translations": item["translations"],
+                    "reference_numbers": set(),
+                    "collection_evidence": set(),
+                }
+                by_collection[collection_id][hid] = existing
+            if reference_number != "0":
+                existing["reference_numbers"].add(reference_number)
+            existing["collection_evidence"].update(item.get("collection_evidence") or ())
+
+    proposals: dict[tuple[str, str], list[dict]] = {}
+    stats = {
+        "repeat_exact": {cid: 0 for cid in CORE_IDS},
+        "repeat_collisions": {cid: 0 for cid in CORE_IDS},
+        "repeat_existing_skipped": {cid: 0 for cid in CORE_IDS},
+        "repeat_short_source_rejected": {cid: 0 for cid in CORE_IDS},
+        "repeat_source_rows": {cid: len(by_collection[cid]) for cid in CORE_IDS},
+    }
+
+    for collection_id in CORE_IDS:
+        corpus = core_records.get(collection_id) or {}
+        token_index: dict[str, list[str]] = {}
+        normalized_core: dict[str, str] = {}
+        token_counts: dict[str, int] = {}
+        for number, arabic in corpus.items():
+            normalized = match_identity(arabic)
+            tokens = normalized.split()
+            normalized_core[number] = normalized
+            token_counts[number] = len(tokens)
+            for token in set(tokens):
+                if len(token) >= 3:
+                    token_index.setdefault(token, []).append(number)
+
+        for item in by_collection[collection_id].values():
+            source_norm = match_identity(item["arabic"])
+            source_tokens = source_norm.split()
+            if len(source_tokens) < 12:
+                stats["repeat_short_source_rejected"][collection_id] += 1
+                continue
+
+            usable = {token for token in source_tokens if len(token) >= 3 and token in token_index}
+            if not usable:
+                continue
+            anchor_token = min(usable, key=lambda token: (len(token_index[token]), token))
+
+            for number in token_index[anchor_token]:
+                key = (collection_id, number)
+                if key in existing_links:
+                    stats["repeat_existing_skipped"][collection_id] += 1
+                    continue
+
+                core_norm = normalized_core[number]
+                # Important asymmetry: the *entire HadeethEnc source narration* must occur inside
+                # the core record. We do not accept a shorter core fragment inside a longer source.
+                if f" {source_norm} " not in f" {core_norm} ":
+                    continue
+
+                proposal = {
+                    "hadeethenc_id": item["hadeethenc_id"],
+                    "reference_numbers": sorted(item["reference_numbers"], key=int),
+                    "collection_evidence": sorted(item["collection_evidence"]),
+                    "match_method": "collection_repeat_exact",
+                    "match_metrics": {
+                        "source_tokens": len(source_tokens),
+                        "core_tokens": token_counts[number],
+                        "source_coverage": 1.0,
+                        "anchor_token": anchor_token,
+                        "anchor_candidate_count": len(token_index[anchor_token]),
+                    },
+                    "translations": item["translations"],
+                }
+                proposals.setdefault(key, []).append(proposal)
+
+    resolved = {}
+    for key, items in proposals.items():
+        collection_id, _ = key
+        unique = {item["hadeethenc_id"]: item for item in items}
+        if len(unique) != 1:
+            stats["repeat_collisions"][collection_id] += 1
+            continue
+        item = next(iter(unique.values()))
+        resolved[key] = item
+        stats["repeat_exact"][collection_id] += 1
+
+    stats["repeat_resolved_core_records"] = len(resolved)
+    return resolved, stats
+
+
+
 def resolve_global_identity_links(
     rows: dict[str, dict],
     core_records: dict[str, dict[str, str]],
