@@ -28,7 +28,7 @@ public final class QuranApp extends Application {
     final ExecutorService recitationStatusWorker=worker("recitation-status");
     final ExecutorService readerWorker=worker("reader-prefetch");
     volatile RecitationDownloads recitationDownloads;
-    volatile boolean recitationActive;
+    volatile boolean recitationActive,recitationPaused;
     volatile int recitationSurah=1,recitationAyah=1;
     volatile String recitationLabel="";
     Runnable recitationChanged,hadithChanged,operationChanged,researchPdfChanged,preparedExportChanged,restoreImportChanged;
