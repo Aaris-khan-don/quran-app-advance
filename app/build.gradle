@@ -192,6 +192,7 @@ def prepareVendoredHadithSource = tasks.register('prepareVendoredHadithSource') 
     inputs.dir rootProject.file('source-vault/hadith/islamhouse')
     inputs.dir rootProject.file('source-vault/hadith/ctan-hadith')
     inputs.dir rootProject.file('source-vault/hadith/gurgutan-sunnah-ar-en')
+    inputs.dir rootProject.file('source-vault/hadith/ibnmajah-completion')
     outputs.dir generatedHadithSource
     doLast {
         if (new File(activeHadithSource, 'manifest.json').exists()) {
