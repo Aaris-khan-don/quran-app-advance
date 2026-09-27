@@ -89,7 +89,7 @@ public final class RecitationService extends Service {
         }catch(IllegalStateException ignored){}
         play();
     }
-    private void update(String message){app.recitationSurah=surah;app.recitationAyah=ayah;app.recitationLabel=message;app.main.post(()->{if(app.recitationChanged!=null)app.recitationChanged.run();});session.setMetadata(new MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE,message).build());
+    private void update(String message){app.recitationSurah=surah;app.recitationAyah=ayah;app.recitationPaused=paused;app.recitationLabel=message;app.main.post(()->{if(app.recitationChanged!=null)app.recitationChanged.run();});session.setMetadata(new MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE,message).build());
         int state=buffering?PlaybackState.STATE_BUFFERING:paused?PlaybackState.STATE_PAUSED:PlaybackState.STATE_PLAYING;
         session.setPlaybackState(new PlaybackState.Builder().setActions(PlaybackState.ACTION_PLAY|PlaybackState.ACTION_PAUSE|PlaybackState.ACTION_STOP|PlaybackState.ACTION_SKIP_TO_NEXT|PlaybackState.ACTION_SKIP_TO_PREVIOUS).setState(state,PlaybackState.PLAYBACK_POSITION_UNKNOWN,state==PlaybackState.STATE_PLAYING?1:0).build());getSystemService(NotificationManager.class).notify(42,notification(message));}
     private PendingIntent action(String action,int request){return PendingIntent.getService(this,request,new Intent(this,RecitationService.class).setAction(action),PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);}
@@ -107,6 +107,6 @@ public final class RecitationService extends Service {
     private void fail(String message){android.widget.Toast.makeText(this,message,android.widget.Toast.LENGTH_LONG).show();stopSelf();}
     private void abandonFocus(){if(audio!=null&&focus!=null)try{audio.abandonAudioFocusRequest(focus);}catch(RuntimeException ignored){}}
     private void releasePlayer(){MediaPlayer old=player;player=null;if(old!=null)try{old.release();}catch(RuntimeException ignored){}}
-    @Override public void onDestroy(){destroyed=true;generation++;mediaCommandGeneration++;buffering=false;app.recitationDownloads.cancelPlaybackFetch();if(pending!=null)pending.cancel(true);main.removeCallbacksAndMessages(null);if(noisyReceiverRegistered){unregisterReceiver(noisy);noisyReceiverRegistered=false;}releasePlayer();abandonFocus();if(session!=null){session.setActive(false);session.release();}app.recitationActive=false;app.recitationLabel="";app.main.post(()->{if(app.recitationChanged!=null)app.recitationChanged.run();});super.onDestroy();}
+    @Override public void onDestroy(){destroyed=true;generation++;mediaCommandGeneration++;buffering=false;app.recitationDownloads.cancelPlaybackFetch();if(pending!=null)pending.cancel(true);main.removeCallbacksAndMessages(null);if(noisyReceiverRegistered){unregisterReceiver(noisy);noisyReceiverRegistered=false;}releasePlayer();abandonFocus();if(session!=null){session.setActive(false);session.release();}app.recitationActive=false;app.recitationPaused=false;app.recitationLabel="";app.main.post(()->{if(app.recitationChanged!=null)app.recitationChanged.run();});super.onDestroy();}
     @Override public IBinder onBind(Intent intent){return null;}
 }

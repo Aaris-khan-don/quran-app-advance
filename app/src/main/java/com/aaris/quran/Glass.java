@@ -284,8 +284,9 @@ final class Glass {
         @Override public int getOpacity(){return PixelFormat.TRANSLUCENT;}
     }
     static final class Icon extends View {
-        final Paint p=new Paint(Paint.ANTI_ALIAS_FLAG);final Path path=new Path();final String type;int color=INK;
+        final Paint p=new Paint(Paint.ANTI_ALIAS_FLAG);final Path path=new Path();String type;int color=INK;
         Icon(Context c,String type){super(c);this.type=type;setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);}
+        void setType(String value){String next=value==null?"":value;if(next.equals(type))return;type=next;invalidate();}
         @Override protected void onDraw(Canvas canvas){
             Canvas c=canvas;c.save();float scale=Math.min(getWidth(),getHeight())/24f;c.translate((getWidth()-24*scale)/2,(getHeight()-24*scale)/2);c.scale(scale,scale);
             p.setColor(color);p.setStyle(Paint.Style.STROKE);p.setStrokeWidth(1.55f);p.setStrokeCap(Paint.Cap.ROUND);p.setStrokeJoin(Paint.Join.ROUND);

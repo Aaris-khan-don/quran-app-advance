@@ -43,6 +43,7 @@ public final class MainActivity extends Activity {
     private String renderedPage="";
     private ReadingPosition readingPosition;
     private final Map<String,QuranText> readerVerses=new LinkedHashMap<>();
+    private final Map<String,FrameLayout> readerPlayButtons=new LinkedHashMap<>();
     private QuranText selectedVerse;
     private Dialog activeDialog;
     private final Handler ui=new Handler(Looper.getMainLooper());
@@ -272,7 +273,7 @@ public final class MainActivity extends Activity {
         if(content==null||isDestroyed()||isFinishing())return;
         wordAudioPromptGeneration++;
         applyWindowAppearance();
-        captureReaderPosition();hideKeyboard();readerScroll=null;restoringReader=null;readerVerses.clear();evidenceControls.clear();searchGeneration.incrementAndGet();cancelSearchWork();cancelReaderPrefetch();if(debounce!=null)ui.removeCallbacks(debounce);hidePeek();layout.removeAllViews();searching=false;activeSearchRefresh=null;searchProgress=null;
+        captureReaderPosition();hideKeyboard();readerScroll=null;restoringReader=null;readerVerses.clear();readerPlayButtons.clear();evidenceControls.clear();searchGeneration.incrementAndGet();cancelSearchWork();cancelReaderPrefetch();if(debounce!=null)ui.removeCallbacks(debounce);hidePeek();layout.removeAllViews();searching=false;activeSearchRefresh=null;searchProgress=null;
         header=row(this);pad(header,20,10);layout.addView(header,new LinearLayout.LayoutParams(-1,-2));
         body=column(this);layout.addView(body,new LinearLayout.LayoutParams(-1,0,1));
         recitationBanner=button("",()->audioControls(content.ayah("Q:"+app.recitationSurah+":"+app.recitationAyah)));layout.addView(recitationBanner);refreshRecitation();
@@ -908,7 +909,8 @@ public final class MainActivity extends Activity {
             View.OnLongClickListener ayahLongPress=v->{v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);ayahActions(a);return true;};
             panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);
             LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
-            View play=primaryIconButton("play","Play ayah "+a.number+(recitationOffline?" · Surah downloaded":""),()->playAyah(a));
+            FrameLayout play=(FrameLayout)primaryIconButton("play","Play ayah "+a.number+(recitationOffline?" · Surah downloaded":""),()->toggleReaderPlayback(a));
+            readerPlayButtons.put(a.id,play);
             if(recitationOffline){Glass.Icon tick=new Glass.Icon(this,"check");tick.color=MINT;FrameLayout.LayoutParams badge=new FrameLayout.LayoutParams(dp(this,14),dp(this,14),Gravity.BOTTOM|Gravity.RIGHT);((FrameLayout)play).addView(tick,badge);}
             recitationPlayButtons.add(play);bar.addView(play);
             FrameLayout bookmark=(FrameLayout)iconButton("bookmark","Save ayah",()->{});
@@ -925,6 +927,7 @@ public final class MainActivity extends Activity {
                 gap(panel,12);TextView recall=button("Selected word · Review meaning",()->review(w.id));panel.addView(recall);break;
             }}
         }
+        refreshReaderPlaybackUi();
         if(recitationOfflineState<0)verifyReaderRecitationState(reciter,readerSurah,s.count,renderedPage,ayahs,recitationPlayButtons);
         LinearLayout pager=row(this);
         boolean hasPrevious=readerStart>1||readerSurah>1,hasNext=readerStart+8<=s.count||readerSurah<114;
@@ -941,7 +944,47 @@ public final class MainActivity extends Activity {
         restoreReaderPosition();prefetchReaderNeighbors();
     }
 
-    private void refreshRecitation(){if(recitationBanner==null||isDestroyed())return;recitationBanner.setText(app.recitationLabel+" · Controls");recitationBanner.setVisibility(app.recitationActive?View.VISIBLE:View.GONE);}
+    private void refreshRecitation(){
+        if(isDestroyed())return;
+        if(recitationBanner!=null){
+            recitationBanner.setText(app.recitationLabel+" · Controls");
+            recitationBanner.setVisibility(app.recitationActive?View.VISIBLE:View.GONE);
+        }
+        refreshReaderPlaybackUi();
+    }
+    private void toggleReaderPlayback(Ayah a){
+        if(a==null||app==null)return;
+        if(app.recitationActive&&app.recitationSurah==a.surah&&app.recitationAyah==a.number){
+            RecitationService.command(this,RecitationService.PAUSE,a.surah,a.number);
+            return;
+        }
+        playAyah(a);
+    }
+    private void refreshReaderPlaybackUi(){
+        if(app==null||readerPlayButtons.isEmpty())return;
+        String currentId=app.recitationActive?"Q:"+app.recitationSurah+":"+app.recitationAyah:"";
+        for(Map.Entry<String,FrameLayout> entry:readerPlayButtons.entrySet()){
+            FrameLayout button=entry.getValue();
+            if(button==null||!button.isAttachedToWindow())continue;
+            String id=entry.getKey();
+            boolean current=id.equals(currentId);
+            boolean paused=current&&app.recitationPaused;
+            View first=button.getChildCount()==0?null:button.getChildAt(0);
+            if(first instanceof Glass.Icon){
+                Glass.Icon icon=(Glass.Icon)first;
+                icon.setType(current&&!paused?"pause":"play");
+                icon.color=current?Appearance.readable(appearance.accent,appearance.buttonSurface()):appearance.buttonInk();
+            }
+            int split=id.lastIndexOf(':');
+            String number=split>=0?id.substring(split+1):id;
+            String action=current?(paused?"Resume":"Pause"):"Play";
+            String offline=button.getChildCount()>1?" · Surah downloaded":"";
+            String description=action+" ayah "+number+offline;
+            button.setContentDescription(description);
+            button.setTooltipText(description);
+            button.setSelected(current&&!paused);
+        }
+    }
 
     private void verifyReaderRecitationState(String reciter,int surah,int ayahCount,String pageId,List<Ayah> ayahs,List<View> playButtons){
         final RecitationDownloads downloads=app==null?null:app.recitationDownloads;
@@ -961,6 +1004,7 @@ public final class MainActivity extends Activity {
                         FrameLayout.LayoutParams badge=new FrameLayout.LayoutParams(dp(this,14),dp(this,14),Gravity.BOTTOM|Gravity.RIGHT);
                         ((FrameLayout)play).addView(tick,badge);
                     }
+                    refreshReaderPlaybackUi();
                 });
             });
         }catch(RejectedExecutionException ignored){}
@@ -1114,7 +1158,16 @@ public final class MainActivity extends Activity {
         Switch mode=new Switch(this);mode.setText("Continue to the end of this Surah");mode.setTextColor(INK);mode.setMinHeight(dp(this,48));mode.setChecked(preferences.getBoolean("continuous",true));mode.setOnCheckedChangeListener((b,v)->preferences.edit().putBoolean("continuous",v).apply());page.addView(mode);
         LinearLayout repeats=row(this);for(int n:new int[]{1,3,5})repeats.addView(button("Repeat "+n+(preferences.getInt("repeat",1)==n?" ✓":""),()->{preferences.edit().putInt("repeat",n).apply();audioControls(a);}));page.addView(repeats);gap(page,12);
         page.addView(primary("Play from "+a.surah+":"+a.number,()->{preferences.edit().putBoolean("chosen",true).apply();dialog.dismiss();playAyah(a);}));gap(page,8);
-        if(app.recitationActive){LinearLayout transport=row(this);transport.addView(iconButton("back","Previous ayah",()->RecitationService.command(this,RecitationService.PREVIOUS,a.surah,a.number)));transport.addView(button("Play / Pause",()->RecitationService.command(this,RecitationService.PAUSE,a.surah,a.number)));transport.addView(iconButton("next","Next ayah",()->RecitationService.command(this,RecitationService.NEXT,a.surah,a.number)));page.addView(transport);page.addView(button("Stop playback",()->stopService(new Intent(this,RecitationService.class))));}
+        if(app.recitationActive){
+            LinearLayout transport=row(this);transport.setGravity(Gravity.CENTER);
+            View previous=iconButton("back","Previous ayah",()->RecitationService.command(this,RecitationService.PREVIOUS,a.surah,a.number));
+            View toggle=primaryIconButton(app.recitationPaused?"play":"pause",app.recitationPaused?"Resume recitation":"Pause recitation",()->RecitationService.command(this,RecitationService.PAUSE,a.surah,a.number));
+            View next=iconButton("next","Next ayah",()->RecitationService.command(this,RecitationService.NEXT,a.surah,a.number));
+            LinearLayout.LayoutParams previousSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));previousSize.rightMargin=dp(this,10);transport.addView(previous,previousSize);
+            transport.addView(toggle,new LinearLayout.LayoutParams(dp(this,56),dp(this,56)));
+            LinearLayout.LayoutParams nextSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));nextSize.leftMargin=dp(this,10);transport.addView(next,nextSize);
+            page.addView(transport);gap(page,8);page.addView(button("Stop playback",()->stopService(new Intent(this,RecitationService.class))));
+        }
         gap(page,12);recitationDownloadStatus=text(this,app.recitationDownloads.progress,13,MUTED);page.addView(recitationDownloadStatus);
         recitationPauseButton=button("Pause reciter download",this::pauseRecitationDownload);page.addView(recitationPauseButton);
         int currentAyahCount=content.surah(a.surah).count;
@@ -1787,7 +1840,7 @@ public final class MainActivity extends Activity {
 
     private TextWatcher watcher(Runnable action){return new TextWatcher(){public void beforeTextChanged(CharSequence s,int start,int count,int after){}public void onTextChanged(CharSequence s,int start,int before,int count){action.run();}public void afterTextChanged(Editable e){}};}
     private void searchScreen(){
-        captureReaderPosition();readerScroll=null;restoringReader=null;readerVerses.clear();evidenceControls.clear();hidePeek();searching=true;layout.removeAllViews();operationBanner=null;wordAudioReaderButton=null;
+        captureReaderPosition();readerScroll=null;restoringReader=null;readerVerses.clear();readerPlayButtons.clear();evidenceControls.clear();hidePeek();searching=true;layout.removeAllViews();operationBanner=null;wordAudioReaderButton=null;
         header=row(this);pad(header,16,10);layout.addView(header);header.addView(iconButton("back","Back to reading",this::show));
         TextView title=text(this,"Search Quran & Hadith",20,INK);header.addView(title,new LinearLayout.LayoutParams(0,-2,1));
         header.addView(iconButton("share","Share search results as PDF",()->{
