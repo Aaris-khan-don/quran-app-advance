@@ -138,7 +138,15 @@ def checked_islamhouse_muslim():
     assert manifest["normal_build_network_required"] is False
     assert re.fullmatch(r"[0-9a-f]{40}", manifest["source_policy_commit"])
     assert re.fullmatch(r"[0-9a-f]{40}", manifest["bridge_commit"])
+    assert re.fullmatch(r"[0-9a-f]{64}", manifest["source_download_sha256"])
+    assert manifest["source_page"] == "https://islamhouse.com/en/books/2830581/"
+    assert manifest["source_download"].endswith("/en-the-bright-pearls.docx")
     assert hashlib.sha256(records_path.read_bytes()).hexdigest() == manifest["translations_sha256"]
+    assert set(manifest["bridge"]) == {"abudawud", "tirmidhi"}
+    for meta in manifest["bridge"].values():
+        assert str(meta["arabic_path"]).strip()
+        assert re.fullmatch(r"[0-9a-f]{64}", meta["arabic_sha256"])
+        assert int(meta["arabic_rows"]) > 0
 
     records = {}
     for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
@@ -327,7 +335,7 @@ def main():
             assert (
                 int(bright_fallback_counts[collection_id])
                 + int(bright_overlap_counts[collection_id])
-                <= int(bright_source_counts[collection_id])
+                == int(bright_source_counts[collection_id])
             )
         assert bright_source["provider"] == bright_pearls_manifest["provider"]
         assert bright_source["title"] == bright_pearls_manifest["title"]
