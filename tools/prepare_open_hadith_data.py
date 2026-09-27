@@ -30,6 +30,7 @@ DEFAULT_OUTPUT = ROOT / "build" / "generated" / "hadith-source"
 CATALOG = ROOT / "tools" / "hadith-catalog.json"
 SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
 ISLAMHOUSE_MUSLIM = ROOT / "source-vault" / "hadith" / "islamhouse" / "muslim-en"
+ISLAMHOUSE_BUKHARI_FULL = ROOT / "source-vault" / "hadith" / "islamhouse" / "bukhari-en-full"
 ISLAMHOUSE_BRIGHT_PEARLS = ROOT / "source-vault" / "hadith" / "islamhouse" / "bright-pearls-en"
 VOWEL_MARKS = re.compile(r"[\u064b-\u0652\u0670]")
 
@@ -283,6 +284,69 @@ def load_islamhouse_muslim():
     return manifest, records
 
 
+def load_islamhouse_bukhari_full():
+    """Load the checked-in full IslamHouse Sahih Bukhari English snapshot."""
+    manifest_path = ISLAMHOUSE_BUKHARI_FULL / "manifest.json"
+    records_path = ISLAMHOUSE_BUKHARI_FULL / "translations.jsonl"
+    readme_path = ISLAMHOUSE_BUKHARI_FULL / "README.md"
+    policy_path = ISLAMHOUSE_BUKHARI_FULL / "POLICY.md"
+    if not all(path.is_file() for path in (manifest_path, records_path, readme_path, policy_path)):
+        raise ValueError("Checked-in IslamHouse Bukhari full snapshot is incomplete")
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if (
+        manifest.get("schema") != 1
+        or manifest.get("provider") != "IslamHouse.com"
+        or manifest.get("collection") != "bukhari"
+        or manifest.get("language") != "en"
+        or manifest.get("translator") != "M. Muhsin Khan"
+        or manifest.get("runtime_network_required") is not False
+        or manifest.get("normal_build_network_required") is not False
+    ):
+        raise ValueError("Unsupported IslamHouse Bukhari full manifest")
+
+    expected_hash = str(manifest.get("translations_sha256") or "")
+    if not re.fullmatch(r"[0-9a-f]{64}", expected_hash) or sha256(records_path) != expected_hash:
+        raise ValueError("IslamHouse Bukhari full translations checksum mismatch")
+    for key in ("source_download_sha256", "bridge_english_sha256", "bridge_arabic_sha256"):
+        if not re.fullmatch(r"[0-9a-f]{64}", str(manifest.get(key) or "")):
+            raise ValueError(f"IslamHouse Bukhari full manifest missing valid {key}")
+    for key in ("source_policy_commit", "bridge_commit"):
+        if not re.fullmatch(r"[0-9a-f]{40}", str(manifest.get(key) or "")):
+            raise ValueError(f"IslamHouse Bukhari full manifest missing valid {key}")
+
+    records = {}
+    for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        number = str(row.get("core_record_number") or "").strip()
+        text = str(row.get("text") or "").strip()
+        verification = row.get("verification") or {}
+        source_record = row.get("source_record") or {}
+        if (
+            row.get("collection") != "bukhari"
+            or row.get("language") != "en"
+            or row.get("translator") != "M. Muhsin Khan"
+            or not re.fullmatch(r"\d+", number)
+            or int(number) < 1
+            or number in records
+            or not text
+            or not isinstance(source_record.get("volume"), int)
+            or not isinstance(source_record.get("book"), int)
+            or not isinstance(source_record.get("number"), int)
+            or hashlib.sha256(text.encode("utf-8")).hexdigest()
+                != verification.get("translation_sha256")
+            or not re.fullmatch(r"[0-9a-f]{64}", str(verification.get("core_arabic_sha256") or ""))
+        ):
+            raise ValueError(f"Invalid/duplicate IslamHouse Bukhari full row {line_no}")
+        records[number] = row
+
+    if len(records) != int(manifest.get("translation_record_count") or 0):
+        raise ValueError("IslamHouse Bukhari full row count mismatch")
+    return manifest, records
+
+
 def load_islamhouse_bright_pearls():
     """Load verified Six-Books parallel English renderings; never use the network."""
     manifest_path = ISLAMHOUSE_BRIGHT_PEARLS / "manifest.json"
@@ -456,6 +520,10 @@ def main():
     sunnah_sample_installed = 0
     sunnah_sample_overlap_with_hadeethenc = 0
 
+    islamhouse_bukhari_manifest, islamhouse_bukhari_records = load_islamhouse_bukhari_full()
+    islamhouse_bukhari_installed = 0
+    islamhouse_bukhari_overlap_with_existing = 0
+
     islamhouse_muslim_manifest, islamhouse_muslim_records = load_islamhouse_muslim()
     islamhouse_muslim_installed = 0
     islamhouse_muslim_overlap_with_hadeethenc = 0
@@ -478,6 +546,9 @@ def main():
     shutil.copyfile(source / "UPSTREAM_README.md", meta_dir / "UPSTREAM_README.md")
     shutil.copyfile(SUNNAH_SAMPLE / "manifest.json", meta_dir / "SUNNAH_OFFICIAL_SAMPLE.json")
     shutil.copyfile(SUNNAH_SAMPLE / "README.md", meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md")
+    shutil.copyfile(ISLAMHOUSE_BUKHARI_FULL / "manifest.json", meta_dir / "ISLAMHOUSE_BUKHARI_FULL.json")
+    shutil.copyfile(ISLAMHOUSE_BUKHARI_FULL / "README.md", meta_dir / "ISLAMHOUSE_BUKHARI_FULL_README.md")
+    shutil.copyfile(ISLAMHOUSE_BUKHARI_FULL / "POLICY.md", licenses_dir / "ISLAMHOUSE_BUKHARI_POLICY.md")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "manifest.json", meta_dir / "ISLAMHOUSE_MUSLIM.json")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "README.md", meta_dir / "ISLAMHOUSE_MUSLIM_README.md")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "POLICY.md", licenses_dir / "ISLAMHOUSE_POLICY.md")
@@ -639,6 +710,56 @@ def main():
                         })
                         sunnah_sample_installed += 1
 
+                # Full IslamHouse Sahih Bukhari English is a lower-priority fallback after
+                # HadeethEnc and the official Sunnah.com sample. Never duplicate existing English.
+                bukhari_full = (
+                    islamhouse_bukhari_records.get(number)
+                    if collection_id == "bukhari" else None
+                )
+                if bukhari_full is not None:
+                    editorial = row.setdefault("editorial_translations", [])
+                    if any(item.get("language") == "en" for item in editorial):
+                        islamhouse_bukhari_overlap_with_existing += 1
+                    else:
+                        verification = bukhari_full["verification"]
+                        core_hash = hashlib.sha256(
+                            match_identity(arabic).encode("utf-8")
+                        ).hexdigest()
+                        if verification.get("core_arabic_sha256") != core_hash:
+                            raise ValueError(
+                                f"IslamHouse Bukhari core identity drift at Bukhari {number}"
+                            )
+                        source_record = bukhari_full["source_record"]
+                        source_tag = islamhouse_bukhari_manifest["translations_sha256"][:12]
+                        editorial.append({
+                            "id": (
+                                f"{hid}:T:en:islamhouse-bukhari:"
+                                f"{source_record['volume']}:{source_record['book']}:"
+                                f"{source_record['number']}:{source_tag}"
+                            ),
+                            "language": "en",
+                            "text": bukhari_full["text"],
+                            "revision": "islamhouse-bukhari-" + source_tag,
+                            "status": "reviewed",
+                            "source_ref": (
+                                "IslamHouse.com · Sahih Bukhari English"
+                                " · translator M. Muhsin Khan"
+                                f" · source volume {source_record['volume']}"
+                                f" · source book {source_record['book']}"
+                                f" · source number {source_record['number']}"
+                                f" · verified local Bukhari Arabic identity {number}"
+                                f" · source {islamhouse_bukhari_manifest['source_page']}"
+                            ),
+                        })
+                        references.append({
+                            "scheme": "islamhouse-bukhari-en",
+                            "value": (
+                                f"{source_record['volume']}:{source_record['book']}:"
+                                f"{source_record['number']}"
+                            ),
+                        })
+                        islamhouse_bukhari_installed += 1
+
                 # IslamHouse Sahih Muslim English is another fallback-only layer. Preserve
                 # HadeethEnc English whenever it already exists for this core record.
                 muslim_sample = (
@@ -762,6 +883,9 @@ def main():
         "META/SUNNAH_OFFICIAL_SAMPLE_README.md": sha256(
             meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md"
         ),
+        "META/ISLAMHOUSE_BUKHARI_FULL.json": sha256(meta_dir / "ISLAMHOUSE_BUKHARI_FULL.json"),
+        "META/ISLAMHOUSE_BUKHARI_FULL_README.md": sha256(meta_dir / "ISLAMHOUSE_BUKHARI_FULL_README.md"),
+        "LICENSES/ISLAMHOUSE_BUKHARI_POLICY.md": sha256(licenses_dir / "ISLAMHOUSE_BUKHARI_POLICY.md"),
         "META/ISLAMHOUSE_MUSLIM.json": sha256(meta_dir / "ISLAMHOUSE_MUSLIM.json"),
         "META/ISLAMHOUSE_MUSLIM_README.md": sha256(meta_dir / "ISLAMHOUSE_MUSLIM_README.md"),
         "LICENSES/ISLAMHOUSE_POLICY.md": sha256(licenses_dir / "ISLAMHOUSE_POLICY.md"),
@@ -791,6 +915,7 @@ def main():
         upstream_commit[:12] + "-he-" +
         "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
         + "-so" + sunnah_sample_manifest["source_commit"][:12]
+        + "-ihb" + islamhouse_bukhari_manifest["translations_sha256"][:12]
         + "-ihm" + islamhouse_muslim_manifest["translations_sha256"][:12]
         + "-ihbp" + bright_manifest["translations_sha256"][:12]
     )
@@ -812,6 +937,17 @@ def main():
         "available_verified_rows": len(sunnah_sample_records),
         "installed_fallback_rows": sunnah_sample_installed,
         "overlap_with_hadeethenc_english": sunnah_sample_overlap_with_hadeethenc,
+    }
+    source_inventory["islamhouse_bukhari_full"] = {
+        "provider": islamhouse_bukhari_manifest["provider"],
+        "collection": "bukhari",
+        "language": "en",
+        "translator": islamhouse_bukhari_manifest["translator"],
+        "source_download_sha256": islamhouse_bukhari_manifest["source_download_sha256"],
+        "translations_sha256": islamhouse_bukhari_manifest["translations_sha256"],
+        "available_verified_rows": len(islamhouse_bukhari_records),
+        "installed_fallback_rows": islamhouse_bukhari_installed,
+        "overlap_with_existing_english": islamhouse_bukhari_overlap_with_existing,
     }
     source_inventory["islamhouse_muslim"] = {
         "provider": islamhouse_muslim_manifest["provider"],
@@ -840,10 +976,11 @@ def main():
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample + IslamHouse Sahih Muslim English + IslamHouse Bright Pearls",
+        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample + IslamHouse Sahih Bukhari English + IslamHouse Sahih Muslim English + IslamHouse Bright Pearls",
         "source_version": (
             source_versions + "; Sunnah official sample="
             + sunnah_sample_manifest["source_commit"]
+            + "; IslamHouse Bukhari=" + islamhouse_bukhari_manifest["translations_sha256"][:16]
             + "; IslamHouse Muslim="
             + islamhouse_muslim_manifest["translations_sha256"][:16]
             + "; IslamHouse Bright Pearls="
@@ -855,6 +992,9 @@ def main():
             "source/version attribution and current-version maintenance. "
             "Sunnah.com sample: pinned official public API repository sample database, used as "
             "a Bukhari English fallback only after paired-URN and local Arabic identity checks. "
+            "IslamHouse Sahih Bukhari English: official IslamHouse republication/offline-app policy; "
+            "unchanged M. Muhsin Khan text, pinned source/policy hashes, deterministic cross-edition "
+            "Arabic identity verification, and fallback-only installation. "
             "IslamHouse Sahih Muslim English: official IslamHouse republication/offline-app policy; "
             "unchanged AbdulHamid Siddiqui text, pinned source/policy hashes, and deterministic "
             "cross-edition Arabic identity verification. "
@@ -865,6 +1005,7 @@ def main():
         "license_files": [
             "LICENSES/ODBL.txt",
             hadeethenc["license_file"],
+            "LICENSES/ISLAMHOUSE_BUKHARI_POLICY.md",
             "LICENSES/ISLAMHOUSE_POLICY.md",
         ],
         "files": files,
@@ -898,7 +1039,24 @@ def main():
             "translations_sha256": sunnah_sample_manifest["translations_sha256"],
             "verification_policy": sunnah_sample_manifest["verification_policy"],
         },
+        "islamhouse_bukhari_translation_record_count": len(islamhouse_bukhari_records),
+        "islamhouse_bukhari_fallback_installed": islamhouse_bukhari_installed,
+        "islamhouse_bukhari_overlap_with_existing": islamhouse_bukhari_overlap_with_existing,
+        "islamhouse_bukhari_source": {
+            "provider": islamhouse_bukhari_manifest["provider"],
+            "translator": islamhouse_bukhari_manifest["translator"],
+            "source_page": islamhouse_bukhari_manifest["source_page"],
+            "source_download_sha256": islamhouse_bukhari_manifest["source_download_sha256"],
+            "source_policy_commit": islamhouse_bukhari_manifest["source_policy_commit"],
+            "bridge_commit": islamhouse_bukhari_manifest["bridge_commit"],
+            "bridge_english_sha256": islamhouse_bukhari_manifest["bridge_english_sha256"],
+            "bridge_arabic_sha256": islamhouse_bukhari_manifest["bridge_arabic_sha256"],
+            "translations_sha256": islamhouse_bukhari_manifest["translations_sha256"],
+            "verification_policy": islamhouse_bukhari_manifest["verification_policy"],
+        },
         "islamhouse_muslim_translation_record_count": len(islamhouse_muslim_records),
+        "islamhouse_bukhari_fallback_installed": islamhouse_bukhari_installed,
+        "islamhouse_bukhari_overlap_with_existing": islamhouse_bukhari_overlap_with_existing,
         "islamhouse_muslim_fallback_installed": islamhouse_muslim_installed,
         "islamhouse_muslim_overlap_with_hadeethenc": islamhouse_muslim_overlap_with_hadeethenc,
         "islamhouse_muslim_source": {

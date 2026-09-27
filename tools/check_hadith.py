@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
 HADEETHENC = ROOT / "source-vault" / "hadith" / "hadeethenc" / "current"
 SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
+ISLAMHOUSE_BUKHARI_FULL = ROOT / "source-vault" / "hadith" / "islamhouse" / "bukhari-en-full"
 ISLAMHOUSE_MUSLIM = ROOT / "source-vault" / "hadith" / "islamhouse" / "muslim-en"
 ISLAMHOUSE_BRIGHT_PEARLS = ROOT / "source-vault" / "hadith" / "islamhouse" / "bright-pearls-en"
 CORE_IDS = [
@@ -120,6 +121,43 @@ def checked_sunnah_sample():
         assert isinstance(row["arabic_urn"], int) and isinstance(row["english_urn"], int)
         records[number] = row
     assert len(records) == int(manifest["translation_record_count"]) == 552
+    return manifest, records
+
+
+def checked_islamhouse_bukhari_full():
+    manifest_path = ISLAMHOUSE_BUKHARI_FULL / "manifest.json"
+    records_path = ISLAMHOUSE_BUKHARI_FULL / "translations.jsonl"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert manifest["schema"] == 1
+    assert manifest["provider"] == "IslamHouse.com"
+    assert manifest["collection"] == "bukhari"
+    assert manifest["language"] == "en"
+    assert manifest["translator"] == "M. Muhsin Khan"
+    assert manifest["runtime_network_required"] is False
+    assert manifest["normal_build_network_required"] is False
+    assert re.fullmatch(r"[0-9a-f]{40}", manifest["source_policy_commit"])
+    assert re.fullmatch(r"[0-9a-f]{40}", manifest["bridge_commit"])
+    assert hashlib.sha256(records_path.read_bytes()).hexdigest() == manifest["translations_sha256"]
+
+    records = {}
+    for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        number = str(row["core_record_number"])
+        assert row["collection"] == "bukhari"
+        assert row["language"] == "en"
+        assert row["translator"] == "M. Muhsin Khan"
+        assert re.fullmatch(r"\d+", number) and number not in records
+        assert hashlib.sha256(row["text"].encode("utf-8")).hexdigest() == (
+            row["verification"]["translation_sha256"]
+        )
+        assert re.fullmatch(r"[0-9a-f]{64}", row["verification"]["core_arabic_sha256"])
+        assert isinstance(row["source_record"]["volume"], int)
+        assert isinstance(row["source_record"]["book"], int)
+        assert isinstance(row["source_record"]["number"], int)
+        records[number] = row
+    assert len(records) == int(manifest["translation_record_count"]) == 6120
     return manifest, records
 
 
@@ -237,6 +275,7 @@ def main():
 
     hadeethenc_manifest, hadeethenc, he_withheld = checked_hadeethenc()
     sunnah_sample_manifest, sunnah_sample_records = checked_sunnah_sample()
+    islamhouse_bukhari_manifest, islamhouse_bukhari_records = checked_islamhouse_bukhari_full()
     islamhouse_muslim_manifest, islamhouse_muslim_records = checked_islamhouse_muslim()
     bright_manifest, bright_records = checked_islamhouse_bright_pearls()
     reference_crosswalk, reference_crosswalk_stats = load_reference_crosswalk()
@@ -289,6 +328,22 @@ def main():
         assert sample_source["source_commit"] == sunnah_sample_manifest["source_commit"]
         assert sample_source["source_sha256"] == sunnah_sample_manifest["source_sha256"]
         assert sample_source["translations_sha256"] == sunnah_sample_manifest["translations_sha256"]
+
+        bukhari_source_count = int(prepared_manifest["islamhouse_bukhari_translation_record_count"])
+        bukhari_fallback_count = int(prepared_manifest["islamhouse_bukhari_fallback_installed"])
+        bukhari_overlap_count = int(prepared_manifest["islamhouse_bukhari_overlap_with_existing"])
+        bukhari_source = prepared_manifest["islamhouse_bukhari_source"]
+        assert bukhari_source_count == len(islamhouse_bukhari_records) == 6120
+        assert bukhari_fallback_count > 0
+        assert bukhari_fallback_count + bukhari_overlap_count <= bukhari_source_count
+        assert bukhari_source["provider"] == islamhouse_bukhari_manifest["provider"]
+        assert bukhari_source["translator"] == islamhouse_bukhari_manifest["translator"]
+        assert bukhari_source["source_download_sha256"] == islamhouse_bukhari_manifest["source_download_sha256"]
+        assert bukhari_source["source_policy_commit"] == islamhouse_bukhari_manifest["source_policy_commit"]
+        assert bukhari_source["bridge_commit"] == islamhouse_bukhari_manifest["bridge_commit"]
+        assert bukhari_source["bridge_english_sha256"] == islamhouse_bukhari_manifest["bridge_english_sha256"]
+        assert bukhari_source["bridge_arabic_sha256"] == islamhouse_bukhari_manifest["bridge_arabic_sha256"]
+        assert bukhari_source["translations_sha256"] == islamhouse_bukhari_manifest["translations_sha256"]
 
         muslim_source_count = int(prepared_manifest["islamhouse_muslim_translation_record_count"])
         muslim_fallback_count = int(prepared_manifest["islamhouse_muslim_fallback_installed"])
@@ -380,7 +435,7 @@ def main():
         assert generated["vocalization"]["origin"] == "published-upstream"
         assert generated["editorial_translations"] == (
             sum(he_translation_counts.values()) + core_link_total
-            + sample_fallback_count + muslim_fallback_count
+            + sample_fallback_count + bukhari_fallback_count + muslim_fallback_count
             + sum(int(v) for v in bright_fallback_counts.values())
         )
         assert generated["search_contexts"] == sum(int(v) for v in context_counts.values())
@@ -391,6 +446,10 @@ def main():
         assert generated["sunnah_official_sample_fallback_installed"] == sample_fallback_count
         assert generated["sunnah_official_sample_overlap_with_hadeethenc"] == sample_overlap_count
         assert generated["sunnah_official_sample_source"] == sample_source
+        assert generated["islamhouse_bukhari_translation_record_count"] == bukhari_source_count
+        assert generated["islamhouse_bukhari_fallback_installed"] == bukhari_fallback_count
+        assert generated["islamhouse_bukhari_overlap_with_existing"] == bukhari_overlap_count
+        assert generated["islamhouse_bukhari_source"] == bukhari_source
         assert generated["islamhouse_muslim_translation_record_count"] == muslim_source_count
         assert generated["islamhouse_muslim_fallback_installed"] == muslim_fallback_count
         assert generated["islamhouse_muslim_overlap_with_hadeethenc"] == muslim_overlap_count
@@ -450,6 +509,7 @@ def main():
                 collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in CORE_IDS
             }
             sample_installed_seen = 0
+            bukhari_full_installed_seen = 0
             muslim_installed_seen = 0
             bright_installed_seen = {"abudawud": 0, "tirmidhi": 0}
             for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
@@ -478,6 +538,35 @@ def main():
                     ).fetchone()[0]
                     assert english_rows == 1, ("Sunnah sample was not fallback-only", core_id)
                     sample_installed_seen += 1
+                    continue
+
+                bukhari_match = re.search(
+                    r":islamhouse-bukhari:(\d+):(\d+):(\d+):([0-9a-f]{12})$",
+                    translation_id,
+                )
+                if bukhari_match:
+                    assert collection_id == "bukhari" and language == "en"
+                    assert number in islamhouse_bukhari_records
+                    sample = islamhouse_bukhari_records[number]
+                    source_record = sample["source_record"]
+                    assert bukhari_match.group(1) == str(source_record["volume"])
+                    assert bukhari_match.group(2) == str(source_record["book"])
+                    assert bukhari_match.group(3) == str(source_record["number"])
+                    assert bukhari_match.group(4) == islamhouse_bukhari_manifest["translations_sha256"][:12]
+                    assert text == sample["text"]
+                    assert sample["verification"]["core_arabic_sha256"] == hashlib.sha256(
+                        match_identity(core_arabic).encode("utf-8")
+                    ).hexdigest()
+                    assert "IslamHouse.com · Sahih Bukhari English" in source_ref
+                    assert "translator M. Muhsin Khan" in source_ref
+                    assert islamhouse_bukhari_manifest["source_page"] in source_ref
+                    english_rows = db.execute(
+                        "SELECT count(*) FROM editorial_translation "
+                        "WHERE hadith_id=? AND language='en' AND status IN ('reviewed','released')",
+                        (core_id,),
+                    ).fetchone()[0]
+                    assert english_rows == 1, ("IslamHouse Bukhari was not fallback-only", core_id)
+                    bukhari_full_installed_seen += 1
                     continue
 
                 muslim_match = re.search(
@@ -613,6 +702,7 @@ def main():
                 actual_core_counts[collection_id][language] += 1
             assert actual_core_counts == core_link_counts
             assert sample_installed_seen == sample_fallback_count
+            assert bukhari_full_installed_seen == bukhari_fallback_count
             assert muslim_installed_seen == muslim_fallback_count
             assert bright_installed_seen == {
                 cid: int(bright_fallback_counts[cid]) for cid in ("abudawud", "tirmidhi")
