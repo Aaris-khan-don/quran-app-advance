@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "provider": "CTAN hadith package",
+  "package_version": "1.1.0",
+  "captured_on": "2026-09-27",
+  "runtime_network_required": false,
+  "normal_build_network_required": false,
+  "source_page": "https://ctan.org/pkg/hadith",
+  "resolved_acquisition_url": "https://mirrors.ctan.org/macros/unicodetex/latex/hadith.zip",
+  "source_archive_sha256": "3e8588b67dcf1766b6648042e2625df83807ef4ac8f418e06bbdf050f065cd1d",
+  "license_declaration": "Hadith text data (.def files): Public domain (source: The Unlicense)",
+  "target_collections": {
+    "ahmad": 14,
+    "darimi": 0
+  },
+  "translation_record_count": 14,
+  "translations_sha256": "088beb5dd5e40f80732f11640435a2bcf2988dc0bc5d8969adb24f4f0b2fc0a6",
+  "verification_policy": "CTAN Arabic+English rows from seven published collections are reused for Ahmad/Darimi only as explicitly labelled parallel-narration wording. The entire normalized source or target Arabic must be one exact contiguous span of the other, both must have at least 12 tokens, and shorter/longer token ratio must be >= 0.88. Distinct English collisions on one target record are quarantined. No number-only, semantic, AI or ordinary fuzzy mapping is accepted.",
+  "stats": {
+    "ahmad": {
+      "accepted_rows": 14,
+      "no_strong_candidate": 23782,
+      "not_near_full_exact_span": 12150,
+      "parallel_near_full_exact_span": 14,
+      "source_rows_considered": 35946
+    },
+    "darimi": {
+      "no_strong_candidate": 33142,
+      "not_near_full_exact_span": 2804,
+      "source_rows_considered": 35946
+    }
+  }
+}
