@@ -557,10 +557,11 @@ def main():
                             + f" · verified local {collection_id}:{number} Arabic identity"
                         ),
                     })
-                    references.append({
-                        "scheme": f"fawaz-hadith-api-{language}",
-                        "value": f"{collection_id}:{source_number}",
-                    })
+                    # The foreign-edition source number is provenance, not a canonical
+                    # Aaris reference alias. Keep it in editorial_translation.source_ref only;
+                    # putting it in hadith_reference would make queries such as "Bukhari 556"
+                    # resolve both the local 556 and an unrelated local record whose foreign
+                    # edition number happens to be 556.
                     fawaz_installed_counts[collection_id][language] += 1
 
                 out.write(compact(row) + "\n")
