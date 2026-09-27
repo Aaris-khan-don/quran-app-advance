@@ -19,7 +19,10 @@ import re
 import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
-from hadeethenc_core_links import resolve_core_links, verified_candidates
+from hadeethenc_core_links import (
+    resolve_core_links, resolve_global_identity_links, verified_candidates,
+    verified_translation_rows,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -229,6 +232,22 @@ def main():
     core_translation_links, core_translation_match_stats = resolve_core_links(
         core_translation_candidates, core_records
     )
+    all_translation_rows, all_translation_source_stats = verified_translation_rows()
+    global_translation_links, global_translation_match_stats = resolve_global_identity_links(
+        all_translation_rows, core_records, core_translation_links
+    )
+    overlap = set(core_translation_links) & set(global_translation_links)
+    if overlap:
+        raise SystemExit(f"Global HadeethEnc linker attempted to overwrite cited links: {sorted(overlap)[:5]}")
+    core_translation_links = {**core_translation_links, **global_translation_links}
+    core_translation_source_stats = {
+        **core_translation_source_stats,
+        **all_translation_source_stats,
+    }
+    core_translation_match_stats = {
+        **core_translation_match_stats,
+        **global_translation_match_stats,
+    }
     core_translation_counts = {
         collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in expected_ids
     }
@@ -305,6 +324,11 @@ def main():
                         "scheme": "hadeethenc-source-reference",
                         "value": f"{collection_id}:{reference_number}",
                     } for reference_number in linked["reference_numbers"])
+                    if "official-takhrij" in linked.get("collection_evidence", []):
+                        references.append({
+                            "scheme": "hadeethenc-takhrij-collection",
+                            "value": collection_id,
+                        })
                     editorial = []
                     for translation in linked["translations"]:
                         language = translation["language"]
@@ -317,8 +341,27 @@ def main():
                             "status": translation["status"],
                             "source_ref": (
                                 translation["source_ref"]
-                                + f" · linked to {collection_id}:{number} by cited-collection "
-                                  f"cross-edition Arabic {linked['match_method']} match"
+                                + (
+                                    f" · linked to {collection_id}:{number} by global Arabic "
+                                    + (
+                                        "exact identity match"
+                                        if linked["match_method"] == "global_exact"
+                                        else "near-full exact span match"
+                                    )
+                                    if linked["match_method"].startswith("global_")
+                                    else (
+                                        f" · linked to {collection_id}:{number} by "
+                                        + (
+                                            "official-takhrij cited-collection "
+                                            if (
+                                                "official-takhrij" in linked.get("collection_evidence", [])
+                                                and "reference-crosswalk" not in linked.get("collection_evidence", [])
+                                            )
+                                            else "reference-crosswalk cited-collection "
+                                        )
+                                        + f"cross-edition Arabic {linked['match_method']} match"
+                                    )
+                                )
                             ),
                         })
                         core_translation_counts[collection_id][language] += 1
@@ -422,9 +465,14 @@ def main():
             **core_translation_match_stats,
             "linked_core_records": core_translation_linked_records,
             "match_policy": (
-                "HadeethEnc reference metadata restricts the collection; local record numbers "
-                "are resolved independently by deterministic Arabic lexical identity with a "
-                "unique-match margin. Reference numbers from another edition are provenance only."
+                "First lane: official HadeethEnc source provenance (machine crosswalk and/or "
+                "the Arabic workbook takhrij field) restricts the collection, and local record "
+                "numbers are resolved by deterministic Arabic lexical identity with a unique-match "
+                "margin; foreign-edition reference numbers are provenance only. "
+                "Second lane: every remaining official translated HadeethEnc row may link across "
+                "the core corpus only by complete normalized Arabic identity or a near-full exact "
+                "contiguous span covering at least 92% of the longer narration. No fuzzy or "
+                "semantic global mapping is permitted; collisions are quarantined."
             ),
         },
         "source_inventory": source_inventory,
