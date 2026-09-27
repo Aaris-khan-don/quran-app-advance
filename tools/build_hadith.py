@@ -682,6 +682,21 @@ def build(source_dir: Path, output: Path):
                 "islamhouse_muslim_overlap_with_hadeethenc", 0
             ),
             "islamhouse_muslim_source": manifest.get("islamhouse_muslim_source", {}),
+            "islamhouse_bright_pearls_translation_record_count": manifest.get(
+                "islamhouse_bright_pearls_translation_record_count", 0
+            ),
+            "islamhouse_bright_pearls_collection_record_counts": manifest.get(
+                "islamhouse_bright_pearls_collection_record_counts", {}
+            ),
+            "islamhouse_bright_pearls_fallback_installed": manifest.get(
+                "islamhouse_bright_pearls_fallback_installed", {}
+            ),
+            "islamhouse_bright_pearls_overlap_with_existing_english": manifest.get(
+                "islamhouse_bright_pearls_overlap_with_existing_english", {}
+            ),
+            "islamhouse_bright_pearls_source": manifest.get(
+                "islamhouse_bright_pearls_source", {}
+            ),
             "hadeethenc_core_link_stats": manifest.get("hadeethenc_core_link_stats", {}),
             "source_files": {rel: digest(safe_source_path(source_dir, rel)) for rel in manifest["files"]},
             "license_files": list(manifest["license_files"]),
