@@ -323,7 +323,9 @@ final class HadithStore implements AutoCloseable {
         for(String term:new LinkedHashSet<>(terms)){
             cancelSearch(signal);int df=0;
             try(Cursor c=db.rawQuery("SELECT df FROM search_vocabulary WHERE token=?",new String[]{term},signal)){if(c.moveToFirst())df=c.getInt(0);}
-            weights.put(term,Math.max(.25,Math.log(1.+recordCount/(1.+df))));
+            // A token absent from the corpus is not "ultra-rare evidence"; it is usually
+            // memory noise or a typo. Keep it repairable, but do not let it dominate real hits.
+            weights.put(term,df==0?.25:Math.max(.25,Math.log(1.+recordCount/(1.+df))));
         }
         List<String> ranked=new ArrayList<>(new LinkedHashSet<>(anchorTerms));
         ranked.sort(Comparator.comparingDouble((String t)->weights.getOrDefault(t,1.)).reversed().thenComparing(t->t));
