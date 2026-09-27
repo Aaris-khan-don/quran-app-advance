@@ -22,7 +22,9 @@ from prepare_open_hadith_data import (
 )
 from build_hadith import normalize_arabic, search_text
 from hadeethenc_xlsx import parse_workbook, source_identity
-from hadeethenc_core_links import load_reference_crosswalk, match_tokens
+from hadeethenc_core_links import (
+    exact_word_span, load_reference_crosswalk, match_identity, match_tokens,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
@@ -169,6 +171,12 @@ def main():
         assert int(link_stats["linked_core_records"]) > 0
         assert "cross-edition Arabic" not in link_stats["match_policy"] or "Reference numbers" in link_stats["match_policy"]
         assert "provenance only" in link_stats["match_policy"]
+        assert int(link_stats["all_translated_hadeethenc_rows"]) >= int(link_stats["candidate_hadeethenc_rows"])
+        assert int(link_stats["translated_rows_without_reference_crosswalk"]) >= 0
+        assert int(link_stats["global_resolved_core_records"]) >= 0
+        assert set(link_stats["global_exact"]) == set(CORE_IDS)
+        assert set(link_stats["global_near_exact"]) == set(CORE_IDS)
+        assert set(link_stats["global_collisions"]) == set(CORE_IDS)
         context_counts = prepared_manifest["hadeethenc_search_context_counts"]
         assert set(context_counts) == {"ar","en","ur","hi"} and all(int(v)>0 for v in context_counts.values())
         assert prepared_manifest["hadeethenc_withheld_translation_ids"] == he_withheld
@@ -245,28 +253,51 @@ def main():
                 he_id = match.group(1)
                 assert he_id in hadeethenc["ar"]["records"]
                 source_row = hadeethenc["ar"]["records"][he_id]
-                assert any(cid == collection_id for cid, _ in reference_crosswalk[he_id]), (
-                    "Core translation is outside the HadeethEnc-cited collection",
-                    collection_id, number, he_id,
-                )
                 source_tokens = match_tokens(source_row["arabic"])
                 core_tokens = match_tokens(core_arabic)
-                source_grams = {
-                    tuple(source_tokens[i:i + 5])
-                    for i in range(max(0, len(source_tokens) - 4))
-                }
-                core_grams = {
-                    tuple(core_tokens[i:i + 5])
-                    for i in range(max(0, len(core_tokens) - 4))
-                }
-                assert len(source_grams & core_grams) >= 3, (
-                    "Core translation lacks a strong Arabic lexical bridge",
-                    collection_id, number, he_id,
-                )
+
+                if "by cited-collection cross-edition Arabic" in source_ref:
+                    assert he_id in reference_crosswalk
+                    assert any(cid == collection_id for cid, _ in reference_crosswalk[he_id]), (
+                        "Core translation is outside the HadeethEnc-cited collection",
+                        collection_id, number, he_id,
+                    )
+                    source_grams = {
+                        tuple(source_tokens[i:i + 5])
+                        for i in range(max(0, len(source_tokens) - 4))
+                    }
+                    core_grams = {
+                        tuple(core_tokens[i:i + 5])
+                        for i in range(max(0, len(core_tokens) - 4))
+                    }
+                    assert len(source_grams & core_grams) >= 3, (
+                        "Cited core translation lacks a strong Arabic lexical bridge",
+                        collection_id, number, he_id,
+                    )
+                elif "by global Arabic exact identity match" in source_ref:
+                    assert match_identity(source_row["arabic"]) == match_identity(core_arabic), (
+                        "Global exact translation identity failed",
+                        collection_id, number, he_id,
+                    )
+                elif "by global Arabic near-full exact span match" in source_ref:
+                    assert len(source_tokens) >= 12 and len(core_tokens) >= 12
+                    ratio = min(len(source_tokens), len(core_tokens)) / max(
+                        len(source_tokens), len(core_tokens)
+                    )
+                    assert ratio >= 0.92, (
+                        "Global near-full translation coverage fell below threshold",
+                        collection_id, number, he_id, ratio,
+                    )
+                    assert exact_word_span(source_row["arabic"], core_arabic), (
+                        "Global near-full translation lost exact contiguous Arabic identity",
+                        collection_id, number, he_id,
+                    )
+                else:
+                    raise AssertionError(("Unknown core translation link policy", source_ref))
+
                 upstream = hadeethenc[language]["records"].get(he_id)
                 assert upstream and he_id not in he_withheld[language]
                 assert text == upstream["translation"]
-                assert "cross-edition Arabic" in source_ref
                 actual_core_counts[collection_id][language] += 1
             assert actual_core_counts == core_link_counts
 
