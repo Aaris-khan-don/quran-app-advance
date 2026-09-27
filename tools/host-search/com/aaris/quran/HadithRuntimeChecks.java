@@ -126,6 +126,10 @@ public final class HadithRuntimeChecks {
             check(partial.hits.stream().anyMatch(h->h.record.number.equals("1")),
                 "Partial/typo Arabic token failed to recover Bukhari 1");
 
+            HadithStore.SearchPage tokenFragment=store.searchPage("Bukhari بالني",50,0);
+            check(tokenFragment.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Long Arabic token fragment failed to recover Bukhari 1");
+
             SQLiteDatabase.fullRecordsRead.set(0);
             String noisyMemory="Bukhari سماء طريق كتاب ماء رجل انما الاعمال بالنيات بحر شجر باب قلم جبل نور صوت بيت";
             HadithRecallQuery.Plan recallPlan=HadithRecallQuery.plan(
@@ -143,6 +147,20 @@ public final class HadithRuntimeChecks {
             SQLiteDatabase.fullRecordsRead.set(0);
             store.searchPage(noisyMemory,50,50);
             check(SQLiteDatabase.fullRecordsRead.get()==0,"Paging reran memory-fusion scoring");
+
+            List<String> longTokens=new ArrayList<>();
+            for(int i=0;i<100;i++)longTokens.add("كلمة"+i);
+            longTokens.set(51,"انما");longTokens.set(52,"الاعمال");longTokens.set(53,"بالنيات");
+            String longMemory="Bukhari "+String.join(" ",longTokens);
+            HadithRecallQuery.Plan longRecallPlan=HadithRecallQuery.plan(HadithQuery.parse(longMemory).text);
+            SQLiteDatabase.fullRecordsRead.set(0);
+            HadithStore.SearchPage longRecalled=store.searchPage(longMemory,50,0);
+            int longRecallReads=SQLiteDatabase.fullRecordsRead.get();
+            check(longRecallPlan.segmented&&longRecallPlan.probes.size()<=8&&
+                longRecalled.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Very long remembered Arabic passage failed to recover Bukhari 1");
+            check(longRecallReads<=longRecallPlan.probes.size()*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
+                "Very long recall exceeded bounded scoring budget: "+longRecallReads);
             check(store.searchPage("prophet ablution ritual",50,0).total==0,
                 "English prose unexpectedly matched Arabic-only Hadith text");
             check(store.searchPage("zzzzunfindable999xyz",50,0).total==0,
