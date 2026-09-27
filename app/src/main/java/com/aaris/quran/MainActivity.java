@@ -1783,7 +1783,7 @@ public final class MainActivity extends Activity {
         operationBanner=button("",this::openOperationStatus);layout.addView(operationBanner);refreshOperationUi();
         LinearLayout fieldContainer=column(this);pad(fieldContainer,20,0);layout.addView(fieldContainer);
         EditText query=new EditText(this);query.setTextColor(INK);query.setHintTextColor(MUTED);query.setTextSize(17);
-        query.setHint("Paste any remembered text · Arabic, Hindi, Hinglish, English or reference");query.setMinLines(1);query.setMaxLines(4);
+        query.setHint(searchScope==UnifiedQuery.HADITH?"Search Hadith Arabic text or reference · vowel marks optional":"Paste any remembered text · Arabic, Hindi, Hinglish, English or reference");query.setMinLines(1);query.setMaxLines(4);
         query.setInputType(InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_FLAG_MULTI_LINE);query.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);
         // Do not truncate pasted remembered text. LongQuery keeps retrieval work bounded instead.
         pad(query,16,8);query.setBackground(new Surface(this,Surface.Kind.PANEL,highContrast));fieldContainer.addView(query,new LinearLayout.LayoutParams(-1,-2));
@@ -1793,6 +1793,7 @@ public final class MainActivity extends Activity {
             final int scope=i;TextView chip=button((searchScope==i?"✓ ":"")+scopes[i],()->{
                 if(searchScope==scope)return;
                 searchScope=scope;
+                query.setHint(searchScope==UnifiedQuery.HADITH?"Search Hadith Arabic text or reference · vowel marks optional":"Paste any remembered text · Arabic, Hindi, Hinglish, English or reference");
                 for(int j=0;j<scopeChips.length;j++)if(scopeChips[j]!=null)
                     scopeChips[j].setText((searchScope==j?"✓ ":"")+scopes[j]);
                 Runnable rerun=rerunSearch[0];if(rerun!=null)rerun.run();
