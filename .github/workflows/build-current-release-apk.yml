@@ -1,0 +1,61 @@
+name: Build current installable release APK
+
+on:
+  push:
+    branches:
+      - 'build/current-release-apk-20260927'
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Build unsigned release variant
+        run: |
+          set -euo pipefail
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace :app:assembleRelease
+
+      - name: Sign release APK with isolated build key
+        run: |
+          set -euo pipefail
+          UNSIGNED="app/build/outputs/apk/release/app-release-unsigned.apk"
+          if [[ ! -s "${UNSIGNED}" ]]; then
+            UNSIGNED="app/build/outputs/apk/release/app-release.apk"
+          fi
+          test -s "${UNSIGNED}"
+          KEYSTORE="${RUNNER_TEMP}/temporary-release.jks"
+          keytool -genkeypair -v \
+            -keystore "${KEYSTORE}" \
+            -storepass "temporary-release-build-key" \
+            -keypass "temporary-release-build-key" \
+            -alias release \
+            -keyalg RSA -keysize 2048 -validity 3650 \
+            -dname "CN=Aaris Quran Temporary Release,O=Aaris Quran,C=IN"
+          OUT="app/build/outputs/apk/release/Aaris-Quran-Arabic-Only-release.apk"
+          "${ANDROID_HOME}/build-tools/35.0.0/apksigner" sign \
+            --ks "${KEYSTORE}" \
+            --ks-pass pass:temporary-release-build-key \
+            --key-pass pass:temporary-release-build-key \
+            --out "${OUT}" "${UNSIGNED}"
+          "${ANDROID_HOME}/build-tools/35.0.0/apksigner" verify --verbose --print-certs "${OUT}"
+          sha256sum "${OUT}" > release-apk-sha256.txt
+
+      - name: Upload APK
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Aaris-Quran-Arabic-Only-release
+          path: |
+            app/build/outputs/apk/release/Aaris-Quran-Arabic-Only-release.apk
+            release-apk-sha256.txt
+          if-no-files-found: error
+          retention-days: 30
