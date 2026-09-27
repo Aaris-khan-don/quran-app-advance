@@ -80,7 +80,13 @@ def main():
                 continue
             row=json.loads(bline.decode("utf-8"))
             title=clean(row.get("book_title_en"))
-            collection=TARGETS.get(title)
+            title_lower=title.lower()
+            book_id=row.get("book_id")
+            collection=None
+            if book_id == 8 and "ahmad" in title_lower:
+                collection="ahmad"
+            elif book_id == 9 and "darimi" in title_lower:
+                collection="darimi"
             if not collection:
                 continue
             arabic=clean(row.get("hadith_text_ar"))
