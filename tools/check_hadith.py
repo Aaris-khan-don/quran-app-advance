@@ -173,14 +173,14 @@ def checked_islamhouse_bright_pearls():
     manifest_path = ISLAMHOUSE_BRIGHT_PEARLS / "manifest.json"
     records_path = ISLAMHOUSE_BRIGHT_PEARLS / "translations.jsonl"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    expected_counts = {"abudawud": 209, "tirmidhi": 245}
+    expected_counts = {"abudawud": 209, "tirmidhi": 245, "nasai": 261, "ibnmajah": 264}
     assert manifest["schema"] == 1
     assert manifest["provider"] == "IslamHouse.com"
     assert manifest["title"] == "The Bright Pearls that the Compilers of the Six Books Agreed Upon"
     assert manifest["runtime_network_required"] is False
     assert manifest["normal_build_network_required"] is False
     assert manifest["collection_record_counts"] == expected_counts
-    assert int(manifest["translation_record_count"]) == 454
+    assert int(manifest["translation_record_count"]) == 979
     assert re.fullmatch(r"[0-9a-f]{40}", manifest["source_policy_commit"])
     assert re.fullmatch(r"[0-9a-f]{40}", manifest["bridge_commit"])
     assert hashlib.sha256(records_path.read_bytes()).hexdigest() == manifest["translations_sha256"]
@@ -208,7 +208,7 @@ def checked_islamhouse_bright_pearls():
         counts[collection_id] += 1
 
     assert counts == expected_counts
-    assert len(records) == int(manifest["translation_record_count"]) == 454
+    assert len(records) == int(manifest["translation_record_count"]) == 979
     return manifest, records
 
 
@@ -326,10 +326,12 @@ def main():
             "islamhouse_bright_pearls_overlap_with_existing_english_counts"
         ]
         bright_source = prepared_manifest["islamhouse_bright_pearls_source"]
-        assert bright_source_counts == {"abudawud": 209, "tirmidhi": 245}
+        assert bright_source_counts == {
+            "abudawud": 209, "tirmidhi": 245, "nasai": 261, "ibnmajah": 264
+        }
         assert bright_source_counts == bright_pearls_manifest["collection_record_counts"]
-        assert set(bright_fallback_counts) == {"abudawud", "tirmidhi"}
-        assert set(bright_overlap_counts) == {"abudawud", "tirmidhi"}
+        assert set(bright_fallback_counts) == {"abudawud", "tirmidhi", "nasai", "ibnmajah"}
+        assert set(bright_overlap_counts) == {"abudawud", "tirmidhi", "nasai", "ibnmajah"}
         assert sum(int(v) for v in bright_fallback_counts.values()) > 0
         for collection_id in bright_source_counts:
             assert (
@@ -521,7 +523,7 @@ def main():
                     r":islamhouse-bright-pearls:(\d+):([0-9a-f]{12})$", translation_id
                 )
                 if bright_match:
-                    assert collection_id in {"abudawud", "tirmidhi"} and language == "en"
+                    assert collection_id in {"abudawud", "tirmidhi", "nasai", "ibnmajah"} and language == "en"
                     key = (collection_id, number)
                     assert key in bright_pearls_records
                     sample = bright_pearls_records[key]
