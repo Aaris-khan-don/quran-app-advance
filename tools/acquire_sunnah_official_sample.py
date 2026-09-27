@@ -44,7 +44,7 @@ def value(raw):
     return raw
 
 def rows(sql,table):
-    marker=f"INSERT INTO \`{table}\` VALUES "
+    marker=f"INSERT INTO `{table}` VALUES "
     p=sql.find(marker)
     if p<0: raise ValueError(f"missing {table}")
     p+=len(marker); result=[]; row=[]; field=[]; quote=False; esc=False; depth=0
