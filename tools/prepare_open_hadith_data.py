@@ -295,7 +295,7 @@ def load_islamhouse_bright_pearls():
         raise ValueError("Checked-in Bright Pearls snapshot is incomplete")
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    expected_counts = {"abudawud": 209, "tirmidhi": 245}
+    expected_counts = {"abudawud": 209, "tirmidhi": 245, "nasai": 261, "ibnmajah": 264}
     if (
         manifest.get("schema") != 1
         or manifest.get("provider") != "IslamHouse.com"
@@ -481,8 +481,10 @@ def main():
     islamhouse_muslim_overlap_with_hadeethenc = 0
 
     bright_pearls_manifest, bright_pearls_records = load_islamhouse_bright_pearls()
-    bright_pearls_installed = {"abudawud": 0, "tirmidhi": 0}
-    bright_pearls_overlap_with_existing_english = {"abudawud": 0, "tirmidhi": 0}
+    bright_pearls_installed = {"abudawud": 0, "tirmidhi": 0, "nasai": 0, "ibnmajah": 0}
+    bright_pearls_overlap_with_existing_english = {
+        "abudawud": 0, "tirmidhi": 0, "nasai": 0, "ibnmajah": 0
+    }
 
     if output.exists():
         shutil.rmtree(output)
@@ -705,7 +707,7 @@ def main():
 
                 # Bright Pearls is a fallback-only parallel English rendering. The source states
                 # that its displayed wording is al-Bukhari's wording while its reference block
-                # explicitly cites all Six Books. Target Abu Dawud/Tirmidhi identity was proven
+                # explicitly cites all Six Books. Target collection identity was proven
                 # during acquisition through the cited Arabic bridge and is rechecked here.
                 bright_sample = bright_pearls_records.get((collection_id, number))
                 if bright_sample is not None:
