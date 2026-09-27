@@ -19,58 +19,37 @@ jobs:
       - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
         with:
           python-version: '3.12'
-      - name: Find full canonical Hadith collections
+      - name: Inspect official Bright Pearls DOCX structure
         run: |
           python3 - <<'PY'
-          import json, re, urllib.request
-          base="https://api3.islamhouse.com/v3/paV29H2gm56kvLPy"
-          patterns=[
-              re.compile(r"abu\s+(?:dawud|dawood|dawood|dawoud)",re.I),
-              re.compile(r"(?:jami.?|sunan.*?)?at.?tirmidhi|tirmidhi|termidhi",re.I),
-              re.compile(r"sunan\s+(?:abi|abu)",re.I),
-          ]
-          exact=[]
-          for page in range(1, 20):
-              url=f"{base}/main/books/en/en/{page}/100/json"
-              req=urllib.request.Request(url,headers={"User-Agent":"Aaris-Quran-SourceVault/1.0"})
-              try:
-                  with urllib.request.urlopen(req,timeout=60) as r:
-                      payload=json.load(r)
-              except Exception as exc:
-                  print("PAGE_ERROR",page,type(exc).__name__,str(exc))
-                  continue
-              rows=payload.get("data",payload if isinstance(payload,list) else [])
-              if not rows:
-                  print("EMPTY_PAGE",page)
-                  continue
-              for row in rows:
-                  title=str(row.get("title") or "")
-                  desc=str(row.get("description") or "")
-                  hay=title+" "+desc
-                  if not any(p.search(hay) for p in patterns):
-                      continue
-                  item={
-                      "id":row.get("id"),
-                      "title":title,
-                      "description":desc[:800],
-                      "attachments":row.get("attachments") or [],
-                      "api_url":row.get("api_url"),
-                  }
-                  item_id=row.get("id")
-                  if item_id:
-                      try:
-                          durl=f"{base}/main/get-item/{item_id}/en/json"
-                          req=urllib.request.Request(durl,headers={"User-Agent":"Aaris-Quran-SourceVault/1.0"})
-                          with urllib.request.urlopen(req,timeout=60) as r:
-                              details=json.load(r)
-                          item["details"]=details
-                      except Exception as exc:
-                          item["details_error"]=str(exc)
-                  exact.append(item)
-          print("EXACT_CANONICAL_MATCHES_BEGIN")
-          print(json.dumps(exact,ensure_ascii=False,indent=2))
-          print("EXACT_CANONICAL_MATCHES_END")
-          print("EXACT_MATCH_COUNT",len(exact))
+          import io, re, urllib.request, zipfile
+          import xml.etree.ElementTree as ET
+          url="https://d1.islamhouse.com/data/en/ih_books/single2/en-the-bright-pearls.docx"
+          req=urllib.request.Request(url,headers={"User-Agent":"Aaris-Quran-SourceVault/1.0"})
+          with urllib.request.urlopen(req,timeout=90) as r:
+              data=r.read()
+          print("DOCX_BYTES",len(data))
+          with zipfile.ZipFile(io.BytesIO(data)) as z:
+              xml=z.read("word/document.xml")
+          root=ET.fromstring(xml)
+          ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+          paras=[]
+          for p in root.findall(".//w:p",ns):
+              text="".join(t.text or "" for t in p.findall(".//w:t",ns))
+              text=re.sub(r"\s+"," ",text).strip()
+              if text: paras.append(text)
+          print("PARAGRAPHS",len(paras))
+          needles=("Sunan Abu Dāwud","Sunan Abu Dawud","Jāmi‘ At-Tirmidhi","Jami at-Tirmidhi","Jāmi’ At-Tirmidhi")
+          hits=[i for i,p in enumerate(paras) if any(n in p for n in needles)]
+          print("REFERENCE_PARAGRAPHS",len(hits))
+          shown=set()
+          for i in hits[:24]:
+              a=max(0,i-5); b=min(len(paras),i+5)
+              key=(a,b)
+              if key in shown: continue
+              shown.add(key)
+              print("BLOCK_BEGIN",i)
+              for j in range(a,b):
+                  print(f"P{j}: {paras[j]}")
+              print("BLOCK_END",i)
           PY
-
-# discovery-run: 2026-09-27
