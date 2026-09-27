@@ -130,9 +130,11 @@ jobs:
           # The bundled Hadith DB is large. Packaging debug APK, release APK/AAB and lint in one
           # parallel Gradle invocation can retain multiple ~430 MiB asset copies and exhaust the
           # hosted runner heap. Isolate packaging phases so each no-daemon JVM releases memory.
-          ./gradlew --no-daemon --no-parallel --max-workers=2 --stacktrace \
-            :core:lint :app:assembleDebug :app:lintDebug
-          ./gradlew --no-daemon --no-parallel --max-workers=2 --stacktrace \
-            :app:assembleRelease :app:lintRelease
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace \
+            :app:assembleDebug
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace \
+            :app:assembleRelease
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace \
+            :core:lint :app:lintDebug :app:lintRelease
           ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace \
             :app:bundleRelease
