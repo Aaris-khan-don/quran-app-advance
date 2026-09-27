@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GURGUTAN = ROOT / "source-vault/hadith/gurgutan-sunnah-ar-en/ahmad-darimi-en"
 CTAN_PARALLEL = ROOT / "source-vault/hadith/ctan-hadith/en-parallel-exact"
 IBNMAJAH_COMPLETION = ROOT / "source-vault/hadith/ibnmajah-completion/en"
-IBNMAJAH_COMPLETION_SHA256 = "98dc18564b0c90baf1a4a619dd0bc39070a588107e38e571c5cebabf8fe0a4fa"
+IBNMAJAH_COMPLETION_SHA256 = "30d27ccc549d0bb7de532a90f97fcdb546cf1bf4018397e095eddd50a2037824"
 DATASET = "gurgutan/sunnah_ar_en_dataset"
 REVISION = "a498ab95ef469a0573b7c8255882cfc90aeb5c3d"
 DATA_SHA = "0f0fe24dde26c0f531cae220f5160865022cfd0d63acaf9a4166c6b55ef50a61"
@@ -346,10 +346,17 @@ def load_ibnmajah_completion(
                 "AI-assisted literal English derived from pinned local Arabic; Sunnah.com record-page "
                 "cross-check; not attributed to a named translator"
             )
+        cleanup = str(row.get("editorial_cleanup") or "").strip()
+        if cleanup and cleanup not in {
+            "paragraph-and-punctuation-normalized",
+            "source-truncation-repaired-from-pinned-arabic",
+        }:
+            raise ValueError(f"Unsupported Ibn Majah editorial cleanup at row {line_no}")
         row["source_ref"] = (
             f"Ibn Majah completion overlay · {source_label}"
             f" · mapping {mapping} · source record(s) {row['source_record_number']}"
             f" · verified local Ibn Majah Arabic identity {number}"
+            + (f" · editorial cleanup: {cleanup}" if cleanup else "")
         )
         records["ibnmajah"][number] = row
         seen.add(number)
