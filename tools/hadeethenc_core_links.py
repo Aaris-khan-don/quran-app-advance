@@ -21,6 +21,7 @@ import hashlib
 import json
 import re
 import unicodedata
+from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -51,21 +52,29 @@ def official_url(value: str) -> bool:
 
 
 def match_identity(value: str) -> str:
-    """Preserve exact letters/digits/order while ignoring marks and layout punctuation."""
-    words = []
-    current = []
-    for ch in unicodedata.normalize("NFC", str(value or "")):
+    """Comparison form for cross-edition Arabic: marks/punctuation removed, letters normalized."""
+    out = []
+    for ch in unicodedata.normalize("NFD", str(value or "")):
         category = unicodedata.category(ch)
         if category.startswith("M") or ch in {"\u200e", "\u200f", "\u0640"}:
             continue
-        if category.startswith("L") or category.startswith("N"):
-            current.append(ch)
-        elif current:
-            words.append("".join(current))
-            current = []
-    if current:
-        words.append("".join(current))
-    return " ".join(words)
+        if ch in "إأآٱ":
+            ch = "ا"
+        elif ch == "ى":
+            ch = "ي"
+        elif ch == "ؤ":
+            ch = "و"
+        elif ch == "ئ":
+            ch = "ي"
+        if unicodedata.category(ch).startswith(("L", "N")):
+            out.append(ch)
+        else:
+            out.append(" ")
+    return " ".join("".join(out).split())
+
+
+def match_tokens(value: str) -> list[str]:
+    return match_identity(value).split()
 
 
 def exact_word_span(source_arabic: str, core_arabic: str) -> bool:
@@ -74,10 +83,160 @@ def exact_word_span(source_arabic: str, core_arabic: str) -> bool:
     if not left or not right:
         return False
     shorter, longer = (left, right) if len(left) <= len(right) else (right, left)
-    # Refuse tiny fragments even when the numbered reference happens to agree.
     if len(shorter.replace(" ", "")) < 18:
         return False
     return f" {shorter} " in f" {longer} "
+
+
+def _ngrams(tokens: list[str], size: int = 5) -> set[tuple[str, ...]]:
+    if len(tokens) < size:
+        return set()
+    return {tuple(tokens[i:i + size]) for i in range(len(tokens) - size + 1)}
+
+
+def _lexical_score(source_tokens: list[str], core_tokens: list[str], gram_hits: int) -> dict:
+    matcher = SequenceMatcher(None, source_tokens, core_tokens, autojunk=False)
+    blocks = matcher.get_matching_blocks()
+    matched = sum(block.size for block in blocks)
+    longest = max((block.size for block in blocks), default=0)
+    coverage = matched / max(1, len(source_tokens))
+    source_unique = set(source_tokens)
+    core_unique = set(core_tokens)
+    token_coverage = len(source_unique & core_unique) / max(1, len(source_unique))
+    # Coverage matters most; a long contiguous run protects against common isnad vocabulary.
+    score = coverage * 0.58 + token_coverage * 0.22 + min(longest / 24.0, 1.0) * 0.20
+    return {
+        "score": score,
+        "coverage": coverage,
+        "token_coverage": token_coverage,
+        "longest": longest,
+        "gram_hits": gram_hits,
+    }
+
+
+def _best_collection_match(source_arabic: str, core_records: dict[str, str]) -> dict:
+    source_tokens = match_tokens(source_arabic)
+    if len(source_tokens) < 5:
+        return {"status": "too_short"}
+
+    source_grams = _ngrams(source_tokens, 5)
+    if not source_grams:
+        return {"status": "too_short"}
+
+    ranked = []
+    for number, arabic in core_records.items():
+        core_tokens = match_tokens(arabic)
+        core_grams = _ngrams(core_tokens, 5)
+        gram_hits = len(source_grams & core_grams)
+        if gram_hits < 2:
+            continue
+        metrics = _lexical_score(source_tokens, core_tokens, gram_hits)
+        ranked.append((metrics["score"], int(number), number, metrics))
+
+    if not ranked:
+        return {"status": "no_candidate"}
+
+    ranked.sort(key=lambda item: (-item[0], item[1]))
+    best_score, _, best_number, best = ranked[0]
+    second = ranked[1][3] if len(ranked) > 1 else None
+    margin = best_score - (ranked[1][0] if len(ranked) > 1 else 0.0)
+
+    # Exact containment is strongest. Otherwise require both broad source coverage and a
+    # meaningful contiguous run, plus a separation from the next variant.
+    exact = exact_word_span(source_arabic, core_records[best_number])
+    strong = (
+        best["longest"] >= 8
+        and best["gram_hits"] >= 3
+        and (
+            best["coverage"] >= 0.58
+            or (best["coverage"] >= 0.42 and best["longest"] >= 12)
+        )
+        and best["token_coverage"] >= 0.58
+    )
+    unique = second is None or margin >= 0.055 or (
+        best["coverage"] >= 0.72 and best["longest"] >= 14
+    )
+    if not exact and not (strong and unique):
+        return {
+            "status": "ambiguous" if len(ranked) > 1 else "weak",
+            "best_number": best_number,
+            "best": best,
+            "second": second,
+            "margin": margin,
+        }
+
+    return {
+        "status": "exact" if exact else "lexical",
+        "number": best_number,
+        "best": best,
+        "second": second,
+        "margin": margin,
+    }
+
+
+def resolve_core_links(
+    candidates: dict[tuple[str, str], list[dict]],
+    core_records: dict[str, dict[str, str]],
+) -> tuple[dict[tuple[str, str], dict], dict]:
+    """Resolve HadeethEnc rows across numbering editions by Arabic identity, never by number alone."""
+    by_collection: dict[str, dict[str, dict]] = {cid: {} for cid in CORE_IDS}
+    for (collection_id, reference_number), items in candidates.items():
+        for item in items:
+            hid = item["hadeethenc_id"]
+            existing = by_collection[collection_id].get(hid)
+            if existing is None:
+                existing = {
+                    "hadeethenc_id": hid,
+                    "arabic": item["arabic"],
+                    "translations": item["translations"],
+                    "reference_numbers": set(),
+                }
+                by_collection[collection_id][hid] = existing
+            existing["reference_numbers"].add(reference_number)
+
+    proposed: dict[tuple[str, str], list[dict]] = {}
+    stats = {
+        "matched_exact": {cid: 0 for cid in CORE_IDS},
+        "matched_lexical": {cid: 0 for cid in CORE_IDS},
+        "weak_or_missing": {cid: 0 for cid in CORE_IDS},
+        "ambiguous": {cid: 0 for cid in CORE_IDS},
+        "collisions": {cid: 0 for cid in CORE_IDS},
+    }
+
+    for collection_id in CORE_IDS:
+        corpus = core_records.get(collection_id) or {}
+        for hid, item in by_collection[collection_id].items():
+            match = _best_collection_match(item["arabic"], corpus)
+            status = match["status"]
+            if status not in {"exact", "lexical"}:
+                stats["ambiguous" if status == "ambiguous" else "weak_or_missing"][collection_id] += 1
+                continue
+            number = match["number"]
+            stats["matched_exact" if status == "exact" else "matched_lexical"][collection_id] += 1
+            proposal = dict(item)
+            proposal["core_number"] = number
+            proposal["match"] = match
+            proposed.setdefault((collection_id, number), []).append(proposal)
+
+    resolved = {}
+    for key, items in proposed.items():
+        collection_id, number = key
+        if len(items) != 1:
+            stats["collisions"][collection_id] += 1
+            continue
+        item = items[0]
+        hid = item["hadeethenc_id"]
+        match = item["match"]
+        resolved[key] = {
+            "hadeethenc_id": hid,
+            "reference_numbers": sorted(item["reference_numbers"], key=int),
+            "match_method": match["status"],
+            "match_metrics": match["best"],
+            "translations": item["translations"],
+        }
+
+    stats["resolved_core_records"] = len(resolved)
+    return resolved, stats
 
 
 def load_reference_crosswalk() -> tuple[dict[str, list[tuple[str, str]]], dict]:
@@ -238,44 +397,4 @@ def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
         "reference_crosswalk_rows": referenced_rows,
         "versions": versions,
         **crosswalk_stats,
-    }
-
-
-def link_for_core_record(
-    candidates: list[dict],
-    core_hadith_id: str,
-    collection_id: str,
-    record_number: str,
-    core_arabic: str,
-) -> dict:
-    matches = [item for item in candidates if exact_word_span(item["arabic"], core_arabic)]
-    if len(matches) != 1:
-        return {
-            "status": "ambiguous" if len(matches) > 1 else "unmatched",
-            "editorial_translations": [],
-            "references": [],
-        }
-
-    match = matches[0]
-    hid = match["hadeethenc_id"]
-    editorial = []
-    for item in match["translations"]:
-        language = item["language"]
-        editorial.append({
-            "id": f"{core_hadith_id}:T:{language}:hadeethenc:{hid}:{item['revision']}",
-            "language": language,
-            "text": item["text"],
-            "revision": item["revision"],
-            "status": item["status"],
-            "source_ref": (
-                item["source_ref"]
-                + f" · linked to {collection_id}:{record_number} by pinned HadeethEnc "
-                  "reference metadata + strict Arabic word-sequence identity"
-            ),
-        })
-    return {
-        "status": "linked",
-        "hadeethenc_id": hid,
-        "editorial_translations": editorial,
-        "references": [{"scheme": "hadeethenc-linked", "value": hid}],
     }
