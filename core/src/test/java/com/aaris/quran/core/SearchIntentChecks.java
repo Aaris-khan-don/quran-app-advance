@@ -127,6 +127,33 @@ public final class SearchIntentChecks {
         check(TextMatch.normalize("ﻻ\u200f تَقْبَلُ").equals("لا تقبل"),"Copied shaping and bidi controls");
         check(TextMatch.normalize("٥۵५").equals("555"),"Unicode digits");
         check(!TextMatch.normalize("की").equals(TextMatch.normalize("क")),"Preserve Hindi vowel signs");
+        check(Arabic.lightFormRelated("النيات","وبالنيات"),"Arabic attached clitic should match its simple form");
+        check(Arabic.lightFormRelated("الاعمال","فالاعمال"),"Arabic conjunction/article shadow missing");
+        check(!Arabic.lightFormRelated("النيات","الصلاة"),"Arabic light stemming became over-aggressive");
+        check(!Arabic.lightFormRelated("سعيد","عيد"),"Single-letter clitic stripping damaged a short lexical word");
+        check(!Arabic.lightFormRelated("كتاب","تاب"),"Short lexical kaf was mistaken for an attached clitic");
+
+        TextMatch reordered=TextMatch.compare(
+            TextMatch.tokens("بالنيات انما الاعمال"),
+            TextMatch.tokens("انما الاعمال بالنيات وانما لكل امرئ ما نوى"),
+            Collections.emptyMap(),Collections.emptyMap());
+        check(reordered.accepted&&reordered.band==TextMatch.Band.HIGH&&!reordered.phrase,
+            "Out-of-order remembered Arabic should remain a strong non-phrase match");
+
+        TextMatch sparse=TextMatch.compare(
+            TextMatch.tokens("سماء طريق كتاب ماء رجل بيت سوق ليل انما صباح الاعمال بحر شجر باب بالنيات قلم جبل نور صوت"),
+            TextMatch.tokens("انما الاعمال بالنيات وانما لكل امرئ ما نوى"),
+            Collections.emptyMap(),Collections.emptyMap());
+        check(sparse.accepted&&sparse.coverage<.18,
+            "A close cluster of remembered Arabic terms should survive unrelated memory noise");
+
+        StringBuilder remembered=new StringBuilder();
+        for(int i=0;i<31;i++)remembered.append(" كلمة").append(i);
+        HadithRecallQuery.Plan recall=HadithRecallQuery.plan(remembered.toString());
+        check(recall.segmented&&recall.probes.size()>=3&&recall.probes.size()<=8,
+            "Medium remembered Hadith passage must use bounded overlapping probes");
+        for(String probe:recall.probes)check(TextMatch.tokens(probe).size()<=10,
+            "Hadith recall probe exceeded bounded token window");
         check(RecitationAddress.globalNumber(new Ayah(1,1,"","",0))==1,"First ayah audio");
         check(RecitationAddress.globalNumber(new Ayah(1,3,"","",2))==3,"Third ayah audio");
         check(RecitationAddress.globalNumber(new Ayah(2,1,"","",7))==8,"Surah boundary audio");
