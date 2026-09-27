@@ -243,6 +243,11 @@ def main():
         accepted_counts[cid]=len(rows)
         accepted.extend(rows)
 
+    diagnostic = {
+        "accepted_counts": accepted_counts,
+        "stats": {cid: dict(sorted(stats[cid].items())) for cid in TARGETS},
+    }
+    print("BRIGHT_PEARLS_DIAGNOSTIC=" + json.dumps(diagnostic, ensure_ascii=False))
     if sum(accepted_counts.values())<40:
         raise ValueError(f"suspiciously low Bright Pearls acquisition: {accepted_counts}")
 
