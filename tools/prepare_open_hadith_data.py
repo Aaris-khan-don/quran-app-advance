@@ -29,6 +29,7 @@ DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
 DEFAULT_OUTPUT = ROOT / "build" / "generated" / "hadith-source"
 CATALOG = ROOT / "tools" / "hadith-catalog.json"
 SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
+ISLAMHOUSE_MUSLIM = ROOT / "source-vault" / "hadith" / "islamhouse" / "muslim-en"
 VOWEL_MARKS = re.compile(r"[\u064b-\u0652\u0670]")
 
 
@@ -216,6 +217,71 @@ def load_sunnah_official_sample():
     return manifest, records
 
 
+def load_islamhouse_muslim():
+    """Load the checked-in IslamHouse Sahih Muslim English snapshot; never use the network."""
+    manifest_path = ISLAMHOUSE_MUSLIM / "manifest.json"
+    records_path = ISLAMHOUSE_MUSLIM / "translations.jsonl"
+    readme_path = ISLAMHOUSE_MUSLIM / "README.md"
+    policy_path = ISLAMHOUSE_MUSLIM / "POLICY.md"
+    if not all(path.is_file() for path in (manifest_path, records_path, readme_path, policy_path)):
+        raise ValueError("Checked-in IslamHouse Muslim snapshot is incomplete")
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if (
+        manifest.get("schema") != 1
+        or manifest.get("provider") != "IslamHouse.com"
+        or manifest.get("collection") != "muslim"
+        or manifest.get("language") != "en"
+        or manifest.get("translator") != "AbdulHamid Siddiqui"
+        or manifest.get("runtime_network_required") is not False
+        or manifest.get("normal_build_network_required") is not False
+    ):
+        raise ValueError("Unsupported IslamHouse Muslim manifest")
+
+    expected_hash = str(manifest.get("translations_sha256") or "")
+    if not re.fullmatch(r"[0-9a-f]{64}", expected_hash) or sha256(records_path) != expected_hash:
+        raise ValueError("IslamHouse Muslim translations checksum mismatch")
+    for key in ("source_download_sha256", "bridge_english_sha256", "bridge_arabic_sha256"):
+        if not re.fullmatch(r"[0-9a-f]{64}", str(manifest.get(key) or "")):
+            raise ValueError(f"IslamHouse Muslim manifest missing valid {key}")
+    for key in ("source_policy_commit", "bridge_commit"):
+        if not re.fullmatch(r"[0-9a-f]{40}", str(manifest.get(key) or "")):
+            raise ValueError(f"IslamHouse Muslim manifest missing valid {key}")
+
+    records = {}
+    for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        if (
+            row.get("collection") != "muslim"
+            or row.get("language") != "en"
+            or row.get("translator") != "AbdulHamid Siddiqui"
+        ):
+            raise ValueError(f"IslamHouse Muslim row {line_no} has unexpected scope")
+        number = str(row.get("core_record_number") or "").strip()
+        text = str(row.get("text") or "").strip()
+        verification = row.get("verification") or {}
+        source_record = row.get("source_record") or {}
+        if (
+            not re.fullmatch(r"\d+", number)
+            or int(number) < 1
+            or number in records
+            or not text
+            or not isinstance(source_record.get("book"), int)
+            or not isinstance(source_record.get("number"), int)
+            or hashlib.sha256(text.encode("utf-8")).hexdigest()
+                != verification.get("translation_sha256")
+            or not re.fullmatch(r"[0-9a-f]{64}", str(verification.get("core_arabic_sha256") or ""))
+        ):
+            raise ValueError(f"Invalid/duplicate IslamHouse Muslim row {line_no}")
+        records[number] = row
+
+    if len(records) != int(manifest.get("translation_record_count") or 0):
+        raise ValueError("IslamHouse Muslim row count mismatch")
+    return manifest, records
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
@@ -326,6 +392,10 @@ def main():
     sunnah_sample_installed = 0
     sunnah_sample_overlap_with_hadeethenc = 0
 
+    islamhouse_muslim_manifest, islamhouse_muslim_records = load_islamhouse_muslim()
+    islamhouse_muslim_installed = 0
+    islamhouse_muslim_overlap_with_hadeethenc = 0
+
     if output.exists():
         shutil.rmtree(output)
     records_dir = output / "records"
@@ -340,6 +410,9 @@ def main():
     shutil.copyfile(source / "UPSTREAM_README.md", meta_dir / "UPSTREAM_README.md")
     shutil.copyfile(SUNNAH_SAMPLE / "manifest.json", meta_dir / "SUNNAH_OFFICIAL_SAMPLE.json")
     shutil.copyfile(SUNNAH_SAMPLE / "README.md", meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md")
+    shutil.copyfile(ISLAMHOUSE_MUSLIM / "manifest.json", meta_dir / "ISLAMHOUSE_MUSLIM.json")
+    shutil.copyfile(ISLAMHOUSE_MUSLIM / "README.md", meta_dir / "ISLAMHOUSE_MUSLIM_README.md")
+    shutil.copyfile(ISLAMHOUSE_MUSLIM / "POLICY.md", licenses_dir / "ISLAMHOUSE_POLICY.md")
 
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
@@ -485,6 +558,50 @@ def main():
                             "value": english_urn,
                         })
                         sunnah_sample_installed += 1
+
+                # IslamHouse Sahih Muslim English is another fallback-only layer. Preserve
+                # HadeethEnc English whenever it already exists for this core record.
+                muslim_sample = (
+                    islamhouse_muslim_records.get(number) if collection_id == "muslim" else None
+                )
+                if muslim_sample is not None:
+                    editorial = row.setdefault("editorial_translations", [])
+                    if any(item.get("language") == "en" for item in editorial):
+                        islamhouse_muslim_overlap_with_hadeethenc += 1
+                    else:
+                        verification = muslim_sample["verification"]
+                        core_hash = hashlib.sha256(
+                            match_identity(arabic).encode("utf-8")
+                        ).hexdigest()
+                        if verification.get("core_arabic_sha256") != core_hash:
+                            raise ValueError(
+                                f"IslamHouse Muslim core identity drift at Muslim {number}"
+                            )
+                        source_record = muslim_sample["source_record"]
+                        source_tag = islamhouse_muslim_manifest["translations_sha256"][:12]
+                        editorial.append({
+                            "id": (
+                                f"{hid}:T:en:islamhouse-muslim:"
+                                f"{source_record['book']}:{source_record['number']}:{source_tag}"
+                            ),
+                            "language": "en",
+                            "text": muslim_sample["text"],
+                            "revision": "islamhouse-muslim-" + source_tag,
+                            "status": "reviewed",
+                            "source_ref": (
+                                "IslamHouse.com · Sahih Muslim English"
+                                " · translator AbdulHamid Siddiqui"
+                                f" · source book {source_record['book']}"
+                                f" · source number {source_record['number']}"
+                                f" · verified local Muslim Arabic identity {number}"
+                                f" · source {islamhouse_muslim_manifest['source_page']}"
+                            ),
+                        })
+                        references.append({
+                            "scheme": "islamhouse-muslim-en",
+                            "value": f"{source_record['book']}:{source_record['number']}",
+                        })
+                        islamhouse_muslim_installed += 1
                 out.write(compact(row) + "\n")
                 count += 1
 
@@ -524,6 +641,9 @@ def main():
         "META/SUNNAH_OFFICIAL_SAMPLE_README.md": sha256(
             meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md"
         ),
+        "META/ISLAMHOUSE_MUSLIM.json": sha256(meta_dir / "ISLAMHOUSE_MUSLIM.json"),
+        "META/ISLAMHOUSE_MUSLIM_README.md": sha256(meta_dir / "ISLAMHOUSE_MUSLIM_README.md"),
+        "LICENSES/ISLAMHOUSE_POLICY.md": sha256(licenses_dir / "ISLAMHOUSE_POLICY.md"),
     }
 
     # HadeethEnc stays a distinct source collection. Its official ids align its language
@@ -541,6 +661,7 @@ def main():
         upstream_commit[:12] + "-he-" +
         "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
         + "-so" + sunnah_sample_manifest["source_commit"][:12]
+        + "-ihm" + islamhouse_muslim_manifest["translations_sha256"][:12]
     )
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
@@ -561,23 +682,43 @@ def main():
         "installed_fallback_rows": sunnah_sample_installed,
         "overlap_with_hadeethenc_english": sunnah_sample_overlap_with_hadeethenc,
     }
+    source_inventory["islamhouse_muslim"] = {
+        "provider": islamhouse_muslim_manifest["provider"],
+        "collection": "muslim",
+        "language": "en",
+        "translator": islamhouse_muslim_manifest["translator"],
+        "source_download_sha256": islamhouse_muslim_manifest["source_download_sha256"],
+        "translations_sha256": islamhouse_muslim_manifest["translations_sha256"],
+        "available_verified_rows": len(islamhouse_muslim_records),
+        "installed_fallback_rows": islamhouse_muslim_installed,
+        "overlap_with_hadeethenc_english": islamhouse_muslim_overlap_with_hadeethenc,
+    }
 
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample",
+        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample + IslamHouse Sahih Muslim English",
         "source_version": (
             source_versions + "; Sunnah official sample="
             + sunnah_sample_manifest["source_commit"]
+            + "; IslamHouse Muslim="
+            + islamhouse_muslim_manifest["translations_sha256"][:16]
         ),
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
             "HadeethEnc: official download/republication policy with unchanged source text, "
             "source/version attribution and current-version maintenance. "
             "Sunnah.com sample: pinned official public API repository sample database, used as "
-            "a Bukhari English fallback only after paired-URN and local Arabic identity checks."
+            "a Bukhari English fallback only after paired-URN and local Arabic identity checks. "
+            "IslamHouse Sahih Muslim English: official IslamHouse republication/offline-app policy; "
+            "unchanged AbdulHamid Siddiqui text, pinned source/policy hashes, and deterministic "
+            "cross-edition Arabic identity verification."
         ),
-        "license_files": ["LICENSES/ODBL.txt", hadeethenc["license_file"]],
+        "license_files": [
+            "LICENSES/ODBL.txt",
+            hadeethenc["license_file"],
+            "LICENSES/ISLAMHOUSE_POLICY.md",
+        ],
         "files": files,
         "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
         "exact_collection_set": True,
@@ -608,6 +749,21 @@ def main():
             "source_sha256": sunnah_sample_manifest["source_sha256"],
             "translations_sha256": sunnah_sample_manifest["translations_sha256"],
             "verification_policy": sunnah_sample_manifest["verification_policy"],
+        },
+        "islamhouse_muslim_translation_record_count": len(islamhouse_muslim_records),
+        "islamhouse_muslim_fallback_installed": islamhouse_muslim_installed,
+        "islamhouse_muslim_overlap_with_hadeethenc": islamhouse_muslim_overlap_with_hadeethenc,
+        "islamhouse_muslim_source": {
+            "provider": islamhouse_muslim_manifest["provider"],
+            "translator": islamhouse_muslim_manifest["translator"],
+            "source_page": islamhouse_muslim_manifest["source_page"],
+            "source_download_sha256": islamhouse_muslim_manifest["source_download_sha256"],
+            "source_policy_commit": islamhouse_muslim_manifest["source_policy_commit"],
+            "bridge_commit": islamhouse_muslim_manifest["bridge_commit"],
+            "bridge_english_sha256": islamhouse_muslim_manifest["bridge_english_sha256"],
+            "bridge_arabic_sha256": islamhouse_muslim_manifest["bridge_arabic_sha256"],
+            "translations_sha256": islamhouse_muslim_manifest["translations_sha256"],
+            "verification_policy": islamhouse_muslim_manifest["verification_policy"],
         },
         "hadeethenc_core_link_stats": {
             **core_translation_source_stats,
@@ -645,6 +801,8 @@ def main():
         "core_linked_translations": core_translation_counts,
         "sunnah_official_sample_fallback_installed": sunnah_sample_installed,
         "sunnah_official_sample_overlap_with_hadeethenc": sunnah_sample_overlap_with_hadeethenc,
+        "islamhouse_muslim_fallback_installed": islamhouse_muslim_installed,
+        "islamhouse_muslim_overlap_with_hadeethenc": islamhouse_muslim_overlap_with_hadeethenc,
         "hadeethenc_core_link_stats": manifest["hadeethenc_core_link_stats"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))

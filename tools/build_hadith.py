@@ -672,6 +672,16 @@ def build(source_dir: Path, output: Path):
                 "sunnah_official_sample_overlap_with_hadeethenc", 0
             ),
             "sunnah_official_sample_source": manifest.get("sunnah_official_sample_source", {}),
+            "islamhouse_muslim_translation_record_count": manifest.get(
+                "islamhouse_muslim_translation_record_count", 0
+            ),
+            "islamhouse_muslim_fallback_installed": manifest.get(
+                "islamhouse_muslim_fallback_installed", 0
+            ),
+            "islamhouse_muslim_overlap_with_hadeethenc": manifest.get(
+                "islamhouse_muslim_overlap_with_hadeethenc", 0
+            ),
+            "islamhouse_muslim_source": manifest.get("islamhouse_muslim_source", {}),
             "hadeethenc_core_link_stats": manifest.get("hadeethenc_core_link_stats", {}),
             "source_files": {rel: digest(safe_source_path(source_dir, rel)) for rel in manifest["files"]},
             "license_files": list(manifest["license_files"]),
