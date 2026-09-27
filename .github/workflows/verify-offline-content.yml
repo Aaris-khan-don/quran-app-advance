@@ -8,8 +8,9 @@ on:
       - 'audit/**'
       - 'fix/**'
       - 'change/**'
+      - 'cleanup/**'
     paths:
-      - '.github/workflows/verify-offline-translations.yml'
+      - '.github/workflows/verify-offline-content.yml'
       - '.github/workflows/release-build.yml'
       - 'tools/**'
       - 'source-vault/translations/**'
@@ -30,7 +31,7 @@ on:
     branches:
       - main
     paths:
-      - '.github/workflows/verify-offline-translations.yml'
+      - '.github/workflows/verify-offline-content.yml'
       - '.github/workflows/release-build.yml'
       - 'tools/**'
       - 'source-vault/translations/**'

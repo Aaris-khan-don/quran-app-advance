@@ -1,24 +1,18 @@
-# HadeethEnc Arabic Hadith source
+# HadeethEnc Arabic source
 
-This lane keeps the official **Arabic** HadeethEnc source as a separate evidence collection.
-English, Urdu, Hindi, and other Hadith translations are intentionally not stored in the app.
+This directory keeps a **frozen Arabic-only** HadeethEnc snapshot as a separate offline evidence
+collection.
 
-## Source and use policy
+Kept locally:
+- `current/ar.xlsx` — checksum-locked Arabic source workbook.
+- `current/manifest.json` — version, hashes, record count, and provenance metadata.
+- `TERMS.md` — retained source/terms evidence.
 
-- Provider: https://hadeethenc.com
-- Official developer/content policy:
-  https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub
-- Source wording and provenance remain unchanged.
-- The active Arabic workbook is checksum-locked and builds are network-free.
+Not kept:
+- English, Urdu, Hindi, or other translated HadeethEnc workbooks.
+- Translated explanations or translation search context.
+- Network acquisition scripts, CDN/download connectors, or automatic capture workflows.
 
-## Acquisition boundary
-
-`tools/acquire_hadeethenc.py` is maintainer-only. It downloads only the Arabic XLSX from the
-official HTTPS host, validates the source/version/container, and updates the pinned manifest.
-Normal Android builds never download Hadith content.
-
-## Arabic-only invariant
-
-The generated Hadith SQLite contains the original Arabic narration, references, and attributed
-grade assertions where supplied. It contains no HadeethEnc translation rows, translated
-explanations, or translated search context.
+The build reads only the checked-in snapshot. Source URLs in the manifest are provenance metadata;
+they are not runtime or build dependencies. `tools/hadeethenc_source.py` converts the local Arabic
+workbook into immutable Hadith records and keeps attributed grade assertions where supplied.
