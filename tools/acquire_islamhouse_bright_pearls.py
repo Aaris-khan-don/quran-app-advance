@@ -110,13 +110,13 @@ def extract_reference(text,collection):
 def bright_records(data):
     ps=docx_paragraphs(data)
     out=[]
-    required_phrases=(
-        "sahih al bukhari",
-        "sahih muslim",
-        "sunan abu dawud",
-        "jami at tirmidhi",
-        "sunan an nasai",
-        "sunan ibn majah",
+    required_patterns=(
+        r"sahih\s+al\s+bukhari",
+        r"sahih\s+muslim",
+        r"sunan\s+abu\s+dawud",
+        r"jami\s+at\s+tirmidhi",
+        r"sunan\s+an\s+nasa\s*i",
+        r"sunan\s+ibn\s+majah",
     )
     for i,p in enumerate(ps):
         folded=re.sub(r"[^a-z]+"," ",ascii_fold(p).lower()).strip()
@@ -125,7 +125,7 @@ def bright_records(data):
         if ad is None and ti is None: continue
         # The book's core claim is agreement of all Six Books. Require the actual reference
         # paragraph to name all six before using its English rendering as parallel evidence.
-        if not all(phrase in folded for phrase in required_phrases):
+        if not all(re.search(pattern, folded) for pattern in required_patterns):
             continue
         if i==0: continue
         text=ps[i-1].strip()
