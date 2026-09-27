@@ -377,10 +377,11 @@ final class HadithStore implements AutoCloseable {
         List<Hit> merged=new ArrayList<>(best.values());
         merged.sort((a,b)->{
             int c=Boolean.compare(b.reference,a.reference);if(c!=0)return c;
-            c=Integer.compare(a.match.band.ordinal(),b.match.band.ordinal());if(c!=0)return c;
+            // Text evidence quality is primary. Fusion/support may break close ties, but repeated
+            // weak windows must never outrank a much stronger rare-anchor match.
+            c=TextMatch.compareHadith(a.match,a.record.collectionId,b.match,b.record.collectionId);if(c!=0)return c;
             c=Double.compare(fusion.getOrDefault(b.record.id,0.),fusion.getOrDefault(a.record.id,0.));if(c!=0)return c;
             c=Integer.compare(support.getOrDefault(b.record.id,0),support.getOrDefault(a.record.id,0));if(c!=0)return c;
-            c=TextMatch.compareHadith(a.match,a.record.collectionId,b.match,b.record.collectionId);if(c!=0)return c;
             return a.record.id.compareTo(b.record.id);
         });
         SearchPage complete=new SearchPage(raw,Collections.unmodifiableList(merged),merged.size(),0,limited);
