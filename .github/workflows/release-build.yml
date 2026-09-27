@@ -2,6 +2,8 @@ name: Build signed release APK and AAB
 
 on:
   workflow_dispatch:
+  push:
+    branches: [release-apk-build-20260927]
 
 concurrency:
   group: signed-release-${{ github.ref_name }}
