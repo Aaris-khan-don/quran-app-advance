@@ -5,15 +5,15 @@ import android.graphics.Typeface;
 import com.aaris.quran.core.*;
 import java.util.*;
 
-/** Complete source records with attributed translations; no generated religious interpretation. */
+/** Complete source records; Hadith evidence is exported as Arabic source text only. */
 final class ResearchExport {
     static final int MAX_RECORDS=50;
-    static final String PROMPT="Analyze only the attached evidence. Cite the collection and record or ayah number for every conclusion. Keep each narration and its grading separate. Do not combine excerpts into a new quotation. Distinguish text-match levels from authenticity. State uncertainty and differences; do not invent missing translations or references.";
-    static final String[] TEMPLATES={"Explain evidence","Compare narrations","Compare translations","Practice described","Agreements & differences","Custom question"};
+    static final String PROMPT="Analyze only the attached evidence. Cite the collection and record or ayah number for every conclusion. Keep each narration and its grading separate. Do not combine excerpts into a new quotation. Distinguish text-match levels from authenticity. State uncertainty and differences. Hadith source text is Arabic-only; if you translate it, clearly label that wording as an AI rendering rather than source text.";
+    static final String[] TEMPLATES={"Explain evidence","Compare narrations","Translate & explain Arabic","Practice described","Agreements & differences","Custom question"};
     private static final String[] TASKS={
         "Explain the selected evidence in plain language.",
         "Compare the narrations, preserving each record's wording, citation and attributed grading.",
-        "Compare the supplied translation editions. Separate translation choices from original source wording.",
+        "Translate the supplied Arabic where needed, clearly labelling the translation as an AI rendering and keeping the Arabic source distinct.",
         "Describe only the practices explicitly reported by the supplied evidence; distinguish description from a legal ruling.",
         "Identify agreements, differences and details not established by these records."
     };
@@ -43,7 +43,7 @@ final class ResearchExport {
             return pages.bytes();
         }
     }
-    static byte[] hadith(Context c,HadithStore store,List<HadithStore.Hit> hits,String language,String query,String prompt)throws Exception{
+    static byte[] hadith(Context c,HadithStore store,List<HadithStore.Hit> hits,String query,String prompt)throws Exception{
         requireRecordCount(hits.size());
         Typeface arabic=Typeface.createFromAsset(c.getAssets(),"fonts/Amiri-Regular.ttf");
         try(EvidenceExporter.Pages pages=new EvidenceExporter.Pages("Aaris · Hadith research")){
@@ -54,9 +54,6 @@ final class ResearchExport {
                 pages.block((collection==null?record.collectionId:collection.nameEn)+" · Hadith "+record.number+"\n["+record.id+"]",Typeface.DEFAULT_BOLD,13,false);
                 pages.block(hadithRetrievalLabel(hit),Typeface.DEFAULT,10,false);
                 pages.block(record.arabic,arabic,22,true);
-                HadithStore.DisplayTranslation translated=store.translation(record,language);
-                if(translated!=null){pages.block(translated.text,"ur".equals(translated.language)?arabic:Typeface.DEFAULT,14,"ur".equals(translated.language));pages.block("Translation language: "+translated.language+"\n"+translated.provenance,Typeface.DEFAULT,10,false);}
-                else pages.block("No translation is installed for this record.",Typeface.DEFAULT,10,false);
                 List<String> grades=store.grades(record.id);pages.block(grades.isEmpty()?"No individual grading is recorded in this pack.":String.join("\n",grades),Typeface.DEFAULT,10,false);
                 pages.block("Book: "+String.valueOf(record.bookId)+" · Chapter: "+String.valueOf(record.chapterId)+"\n"+String.join("\n",store.references(record.id))+"\nSource: "+record.sourceRef+"\nArabic SHA-256: "+References.sha256(record.arabic),Typeface.DEFAULT,9,false);
             }
@@ -68,7 +65,7 @@ final class ResearchExport {
         if(hit.selectionOnly)return "SELECTED SOURCE · restored selection; search-match details are unavailable after screen recreation.";
         if(hit.reference)return "REFERENCE MATCH";
         if(hit.match==null)return "SELECTED SOURCE · retrieval details unavailable.";
-        return hit.match.band+(hit.meaning?" MEANING MATCH · ":" TEXT MATCH · ")+hit.match.explanation();
+        return hit.match.band+" TEXT MATCH · "+hit.match.explanation();
     }
     private static void requireRecordCount(int count){
         if(count<1||count>MAX_RECORDS)throw new IllegalArgumentException("Research PDF supports 1–"+MAX_RECORDS+" records");
