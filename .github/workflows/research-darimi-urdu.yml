@@ -1,0 +1,39 @@
+name: Research IslamHouse Darimi Urdu
+
+on:
+  push:
+    branches: [research/islamhouse-darimi-urdu-20260927]
+    paths:
+      - 'tools/research_islamhouse_darimi_urdu.py'
+      - '.github/workflows/research-darimi-urdu.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inspect:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - name: Ensure PDF text tools
+        run: |
+          set -euo pipefail
+          command -v pdftotext >/dev/null || { sudo apt-get update; sudo apt-get install -y poppler-utils; }
+      - name: Inspect official Darimi Urdu PDFs
+        run: |
+          set -euo pipefail
+          python3 tools/research_islamhouse_darimi_urdu.py
+          cat research/darimi-urdu/report.json
+      - name: Freeze research report
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/darimi-urdu/report.json research/darimi-urdu/samples.txt
+          git commit -m "Record Darimi Urdu extraction feasibility [skip ci]" || exit 0
+          git push origin HEAD:${{ github.head_ref || github.ref_name }}
