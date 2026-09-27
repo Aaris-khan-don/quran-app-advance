@@ -80,9 +80,15 @@ def parse_lines(data):
     out={}
     for no,raw in enumerate(data.decode("utf-8-sig").splitlines(),1):
         raw=raw.strip()
-        if not raw: continue
+        if not raw:
+            continue
+        # fawaz line-by-line editions append one JSON metadata object after all numbered rows.
+        # It is not Hadith content and must never enter the identity bridge.
+        if raw.startswith("{"):
+            break
         m=re.match(r"^(\d+)\s*\|\s*(.*)$",raw,re.S)
-        if not m: raise ValueError(f"bad bridge line {no}")
+        if not m:
+            raise ValueError(f"bad bridge line {no}")
         key=int(m.group(1)); val=m.group(2).strip()
         if not val or key in out: raise ValueError(f"empty/duplicate bridge line {no}")
         out[key]=val
