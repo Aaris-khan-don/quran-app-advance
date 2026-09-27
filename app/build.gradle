@@ -54,6 +54,10 @@ android {
         }
     }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    androidResources {
+        // Interrupted source generation must never package a partial duplicate SQLite database.
+        ignoreAssetsPatterns.addAll(['*.tmp', '*.tmp.*'])
+    }
     buildTypes {
         release {
             minifyEnabled false
@@ -177,6 +181,9 @@ def prepareVendoredHadithSource = tasks.register('prepareVendoredHadithSource') 
         rootProject.file('tools/hadeethenc_source.py'),
         rootProject.file('tools/hadeethenc_xlsx.py'),
         rootProject.file('tools/hadeethenc_core_links.py'),
+        rootProject.file('tools/hadith_english_supplements.py'),
+        rootProject.file('tools/hadith_translation_identity.py'),
+        rootProject.file('tools/ctan_parallel_identity.py'),
         rootProject.file('tools/hadith-catalog.json')
     inputs.files rootProject.fileTree(activeHadithSource)
     inputs.dir vendoredHadithSource
@@ -184,6 +191,7 @@ def prepareVendoredHadithSource = tasks.register('prepareVendoredHadithSource') 
     inputs.dir rootProject.file('source-vault/hadith/sunnah-official-sample')
     inputs.dir rootProject.file('source-vault/hadith/islamhouse')
     inputs.dir rootProject.file('source-vault/hadith/ctan-hadith')
+    inputs.dir rootProject.file('source-vault/hadith/gurgutan-sunnah-ar-en')
     outputs.dir generatedHadithSource
     doLast {
         if (new File(activeHadithSource, 'manifest.json').exists()) {
