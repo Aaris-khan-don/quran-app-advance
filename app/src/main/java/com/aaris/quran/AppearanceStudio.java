@@ -78,7 +78,7 @@ final class AppearanceStudio {
             FrameLayout chip=previewActionChips.get(i);Glass.Icon glyph=previewActionIcons.get(i);
             chip.setBackground(Glass.touch(activity,Glass.Surface.Kind.BUTTON,false));glyph.color=style.buttonInk();glyph.invalidate();
         }
-        previewHint.setText(style.readabilitySummary()+(style.autoBalance?" · Smart balance ON":""));
+        previewHint.setText(style.readabilitySummary()+(style.autoBalance?" · Smart balance ON":" · Manual colors ON"));
         previewHint.setTextColor(MUTED);
         applyPreviewBackground();updateEditingSwatch();
         if(recolorChrome){recolor(controls);recolor(toolbar);}
@@ -139,6 +139,8 @@ final class AppearanceStudio {
         editHsvLayer=layer;editHsvValid=true;
     }
     private void applyEditorColor(){
+        style.autoBalance=false;
+        if(layer==0)style.scene=0;
         float sat=Math.max(0f,Math.min(1f,editSat)),val=Math.max(0f,Math.min(1f,editVal));
         color(Color.HSVToColor(new float[]{editHue,sat,val}));
         if(layer==0&&style.gradient){
@@ -322,10 +324,16 @@ final class AppearanceStudio {
         return card;
     }
     private void compactSlider(String label,int min,int max,int initial,Change change){
+        compactSlider(label,min,max,initial,false,change);
+    }
+    private void compactVisualSlider(String label,int min,int max,int initial,Change change){
+        compactSlider(label,min,max,initial,true,change);
+    }
+    private void compactSlider(String label,int min,int max,int initial,boolean exactVisual,Change change){
         LinearLayout line=row(activity);TextView caption=text(activity,label,12,style.ink());caption.setTag("keepColor");line.addView(caption,new LinearLayout.LayoutParams(dp(activity,105),-2));
         SeekBar seek=new SeekBar(activity);seek.setMax(max-min);seek.setProgress(initial-min);seek.setContentDescription(label);line.addView(seek,new LinearLayout.LayoutParams(0,dp(activity,48),1));
         TextView value=text(activity,String.valueOf(initial),12,style.ink());value.setTag("keepColor");value.setGravity(Gravity.CENTER);line.addView(value,new LinearLayout.LayoutParams(dp(activity,36),-2));
-        seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){public void onStartTrackingTouch(SeekBar s){}public void onProgressChanged(SeekBar s,int v,boolean user){if(!user||binding)return;int actual=min+v;change.set(actual);style.name="My style";value.setText(String.valueOf(actual));scheduleRefresh();}public void onStopTrackingTouch(SeekBar s){commit();}});
+        seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){public void onStartTrackingTouch(SeekBar s){}public void onProgressChanged(SeekBar s,int v,boolean user){if(!user||binding)return;int actual=min+v;if(exactVisual)style.autoBalance=false;change.set(actual);style.name="My style";value.setText(String.valueOf(actual));scheduleRefresh();}public void onStopTrackingTouch(SeekBar s){commit();}});
         controls.addView(line);
     }
     private boolean isColorDotSelected(int dotColor,boolean neutral){
@@ -392,7 +400,7 @@ final class AppearanceStudio {
             int strength=(int)Math.round(Math.max(0,Math.min(1,(editSat-.05f)/.95f))*100);
             compactSlider("Color strength",0,100,strength,v->{editSat=.05f+.95f*(v/100f);applyEditorColor();});
         }
-        if(layer==1)compactSlider("Card opacity",25,100,style.opacity,v->style.opacity=v);
+        if(layer==1)compactVisualSlider("Card opacity",25,100,style.opacity,v->style.opacity=v);
 
         title("Arabic writing · Quran + Hadith");
         HorizontalScrollView writingScroll=new HorizontalScrollView(activity);writingScroll.setHorizontalScrollBarEnabled(false);writingScroll.setClipToPadding(false);
@@ -440,19 +448,19 @@ final class AppearanceStudio {
             LinearLayout.LayoutParams sp=new LinearLayout.LayoutParams(0,dp(activity,48),1);sp.leftMargin=dp(activity,6);
             detailLayers.addView(compactChoice(style.autoShadowColor?"Shadow · Auto":"Shadow color",layer==8,()->{layer=8;invalidateEditorColor();renderControls();}),sp);controls.addView(detailLayers);
             controls.addView(compactChoice("Auto shadow color",style.autoShadowColor,()->{style.autoShadowColor=!style.autoShadowColor;style.name="My style";invalidateEditorColor();commit();renderControls();}));
-            compactSlider("Text depth",0,12,style.textDepth,v->style.textDepth=v);
-            compactSlider("Shadow strength",0,70,style.shadowStrength,v->style.shadowStrength=v);
-            compactSlider("Shadow softness",0,16,style.shadowSoftness,v->style.shadowSoftness=v);
-            compactSlider("Shadow angle",0,359,style.shadowAngle,v->style.shadowAngle=v);
-            compactSlider("Shadow distance",0,20,style.shadowDistance,v->style.shadowDistance=v);
-            compactSlider("Text sheen",0,100,style.textSheen,v->style.textSheen=v);
-            compactSlider("Text glow",0,30,style.glow,v->style.glow=v);
-            compactSlider("Arabic opacity",20,100,style.arabicOpacity,v->style.arabicOpacity=v);
-            compactSlider("Translation opacity",20,100,style.translationOpacity,v->style.translationOpacity=v);
-            compactSlider("Glass strength",0,100,style.glassStrength,v->style.glassStrength=v);
-            compactSlider("Border strength",0,100,style.borderStrength,v->style.borderStrength=v);
-            compactSlider("Corners",0,36,style.corners,v->style.corners=v);
-            if(style.gradient)compactSlider("Gradient angle",0,359,style.gradientAngle,v->style.gradientAngle=v);
+            compactVisualSlider("Text depth",0,12,style.textDepth,v->style.textDepth=v);
+            compactVisualSlider("Shadow strength",0,70,style.shadowStrength,v->style.shadowStrength=v);
+            compactVisualSlider("Shadow softness",0,16,style.shadowSoftness,v->style.shadowSoftness=v);
+            compactVisualSlider("Shadow angle",0,359,style.shadowAngle,v->style.shadowAngle=v);
+            compactVisualSlider("Shadow distance",0,20,style.shadowDistance,v->style.shadowDistance=v);
+            compactVisualSlider("Text sheen",0,100,style.textSheen,v->style.textSheen=v);
+            compactVisualSlider("Text glow",0,30,style.glow,v->style.glow=v);
+            compactVisualSlider("Arabic opacity",20,100,style.arabicOpacity,v->style.arabicOpacity=v);
+            compactVisualSlider("Translation opacity",20,100,style.translationOpacity,v->style.translationOpacity=v);
+            compactVisualSlider("Glass strength",0,100,style.glassStrength,v->style.glassStrength=v);
+            compactVisualSlider("Border strength",0,100,style.borderStrength,v->style.borderStrength=v);
+            compactVisualSlider("Corners",0,36,style.corners,v->style.corners=v);
+            if(style.gradient)compactVisualSlider("Gradient angle",0,359,style.gradientAngle,v->style.gradientAngle=v);
             controls.addView(compactChoice("Auto balance now",false,()->{style.autoBalance=true;style.autoBalanceEffects();style.name="My style";commit();renderControls();}));
             if(style.gradient)controls.addView(compactChoice("Two-color background",true,()->{style.gradient=false;style.name="My style";if(layer==5)layer=0;invalidateEditorColor();commit();renderControls();}));
         }
