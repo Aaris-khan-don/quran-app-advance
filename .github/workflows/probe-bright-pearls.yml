@@ -1,0 +1,19 @@
+name: Probe Bright Pearls source
+on:
+  push:
+    branches: [acquire/islamhouse-bright-pearls-20260927]
+    paths:
+      - 'tools/probe_bright_pearls.py'
+      - '.github/workflows/probe-bright-pearls.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: '3.12'
+      - run: python3 tools/probe_bright_pearls.py
