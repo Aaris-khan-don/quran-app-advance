@@ -108,6 +108,9 @@ def parse_macro_arg(body: str, macro: str) -> str:
 
 
 def clean_translation(value: str) -> str:
+    # CTAN escapes a literal tilde with this standard TeX command in a few English rows.
+    # Normalize only this known display escape; unknown control sequences still fail closed.
+    value=value.replace("\\textasciitilde{}","~").replace("\\textasciitilde","~")
     value=value.replace("\\%","%").replace("\\&","&").replace("\\#","#")
     value=value.replace("\\_","_").replace("\\{","{").replace("\\}","}")
     value=re.sub(r"[ \t\r\f\v]+"," ",value)
