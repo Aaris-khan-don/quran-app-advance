@@ -300,6 +300,8 @@ final class HadithStore implements AutoCloseable {
             return referencePage(intent,cap,start,signal);
         List<String> terms=TextMatch.tokens(intent.text);
         if(terms.isEmpty())return new SearchPage(raw,Collections.emptyList(),0,start);
+        HadithRecallQuery.Plan recallPlan=HadithRecallQuery.plan(intent.text);
+        if(recallPlan.segmented)return recallSearchPage(raw,intent,recallPlan,cap,start,signal);
         // A phrase lookup can return the first page immediately, even for very common words.
         // Count and pagination remain in SQLite; Java never materializes the entire match set.
         HadithSearchPlan phrase=HadithSearchPlan.phrase(intent);int exact;
@@ -347,6 +349,39 @@ final class HadithStore implements AutoCloseable {
         int from=Math.min(offset,page.hits.size()),to=Math.min(from+cap,page.hits.size());
         return new SearchPage(page.query,new ArrayList<>(page.hits.subList(from,to)),page.total,offset,page.limited,to);
     }
+    private SearchPage recallSearchPage(String raw,HadithQuery intent,HadithRecallQuery.Plan plan,int cap,int offset,CancellationSignal signal){
+        LinkedHashMap<String,Hit> best=new LinkedHashMap<>();
+        Map<String,Integer> support=new HashMap<>();Map<String,Double> fusion=new HashMap<>();
+        boolean limited=plan.sourceWindows>plan.probes.size();
+        for(String probe:plan.probes){
+            cancelSearch(signal);
+            String scoped=intent.collectionId!=null?intent.collectionId+" "+probe:
+                intent.sahihCollections?"sahih "+probe:probe;
+            SearchPage page=searchPage(scoped,120,0,signal);
+            limited|=page.limited||page.total>page.hits.size();
+            HashSet<String> counted=new HashSet<>();int rank=0;
+            for(Hit hit:page.hits){
+                cancelSearch(signal);rank++;
+                String id=hit.record.id;
+                fusion.merge(id,1.0/(60.0+rank),Double::sum);
+                if(counted.add(id))support.merge(id,1,Integer::sum);
+                Hit previous=best.get(id);
+                if(previous==null||ORDER.compare(hit,previous)<0)best.put(id,hit);
+            }
+        }
+        List<Hit> merged=new ArrayList<>(best.values());
+        merged.sort((a,b)->{
+            int c=Boolean.compare(b.reference,a.reference);if(c!=0)return c;
+            c=Integer.compare(a.match.band.ordinal(),b.match.band.ordinal());if(c!=0)return c;
+            c=Double.compare(fusion.getOrDefault(b.record.id,0.),fusion.getOrDefault(a.record.id,0.));if(c!=0)return c;
+            c=Integer.compare(support.getOrDefault(b.record.id,0),support.getOrDefault(a.record.id,0));if(c!=0)return c;
+            c=TextMatch.compareHadith(a.match,a.record.collectionId,b.match,b.record.collectionId);if(c!=0)return c;
+            return a.record.id.compareTo(b.record.id);
+        });
+        SearchPage complete=new SearchPage(raw,Collections.unmodifiableList(merged),merged.size(),0,limited);
+        cachedText=complete;return slice(complete,cap,offset);
+    }
+
     private SearchPage longSearchPage(String raw,LongQuery.Plan plan,int cap,int offset,CancellationSignal signal){
         LinkedHashMap<String,Hit> best=new LinkedHashMap<>();Map<String,Integer> support=new HashMap<>();
         boolean limited=plan.sourceWindows>plan.windows.size();
@@ -392,9 +427,10 @@ final class HadithStore implements AutoCloseable {
     private List<String> spellingCandidates(String term,boolean hasContext,CancellationSignal signal){
         cancelSearch(signal);
         boolean arabicTerm=Arabic.hasArabic(term);
-        if(term.length()<(arabicTerm&&hasContext?3:4)||term.length()>128||TextMatch.negative(term))return Collections.emptyList();
+        int termLength=term.codePointCount(0,term.length());
+        if(termLength<(arabicTerm?3:4)||termLength>128||TextMatch.negative(term))return Collections.emptyList();
         List<String> cached=spellingCache.get(term);if(cached!=null)return cached;
-        int max=term.length()>=8?2:1,maxFormExtra=arabicTerm?3:4;
+        int max=termLength>=8?2:1,maxFormExtra=4;
         Map<String,Integer> distances=new HashMap<>(),overlap=new HashMap<>();Set<String> forms=new HashSet<>();
         List<String> grams=new ArrayList<>(Arabic.trigrams(term));
         if(!grams.isEmpty()){
@@ -402,7 +438,8 @@ final class HadithStore implements AutoCloseable {
             try(Cursor c=db.rawQuery("SELECT token,count(*) AS hits FROM search_gram WHERE gram IN ("+marks+") GROUP BY token ORDER BY hits DESC,token LIMIT 120",grams.toArray(new String[0]),signal)){
                 while(c.moveToNext()){
                     cancelSearch(signal);String word=c.getString(0);if(word.equals(term))continue;
-                    boolean form=word.length()>=term.length()&&word.length()-term.length()<=maxFormExtra&&word.contains(term);
+                    boolean form=arabicTerm?Arabic.lightFormRelated(term,word):
+                        word.length()>=term.length()&&word.length()-term.length()<=maxFormExtra&&word.contains(term);
                     int distance=form?1:TextMatch.distance(term,word,max);
                     if(form||distance<=max){
                         distances.put(word,distance);overlap.put(word,c.getInt(1));if(form)forms.add(word);
