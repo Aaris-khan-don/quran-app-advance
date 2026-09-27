@@ -42,6 +42,18 @@ for i,url in enumerate(URLS,1):
         or re.search(r"[٠-٩۰-۹]{1,5}",line)
     ]
     mixed=[line for line in repaired if sum("\u0600"<=c<="\u06ff" for c in line)>=8]
+    # Remove the repeated IslamHouse/online-library watermark and rank unique content lines.
+    watermark="محکم دلائل و براہین سے مزین متنوع و منفرد موضوعات پر مشتمل مفت آن لائن مکتبہ"
+    content_lines=[
+        re.sub(r"[\u202a-\u202e\u2066-\u2069]", "", line).strip()
+        for line in repaired
+        if watermark not in line
+    ]
+    freq={}
+    for line in content_lines:
+        if len(line)>=4:
+            freq[line]=freq.get(line,0)+1
+    unique_ranked=sorted(freq, key=lambda line:(freq[line],-len(line),line))
     report["volumes"].append({
         "url":url,
         "bytes":pdf.stat().st_size,
@@ -53,14 +65,18 @@ for i,url in enumerate(URLS,1):
         "urdu_specific_chars":urdu,
         "numberish_line_count":len(numberish),
         "arabic_script_line_count":len(mixed),
+        "content_line_count_without_watermark":len(content_lines),
+        "unique_content_lines_without_watermark":len(freq),
     })
+    sample_lines.append(f"=== VOLUME {i}: UNIQUE CONTENT LINES (watermark removed) ===")
+    sample_lines.extend(unique_ranked[:220])
     sample_lines.append(f"=== VOLUME {i}: FIRST SCRIPT-RICH LINES ===")
-    sample_lines.extend(mixed[:120])
+    sample_lines.extend(mixed[:80])
     sample_lines.append(f"=== VOLUME {i}: FIRST NUMBERISH LINES ===")
     sample_lines.extend(numberish[:120])
     pdf.unlink()
     txt.unlink()
 
 (OUT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-(OUT/"samples.txt").write_text("\n".join(sample_lines[:500])+"\n",encoding="utf-8")
+(OUT/"samples.txt").write_text("\n".join(sample_lines[:900])+"\n",encoding="utf-8")
 print(json.dumps(report,ensure_ascii=False,indent=2))
