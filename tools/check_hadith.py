@@ -171,7 +171,9 @@ def checked_ctan_hadith():
         "Hadith text data (.def files): Public domain (source: The Unlicense)"
     )
     assert hashlib.sha256(records_path.read_bytes()).hexdigest() == manifest["translations_sha256"]
-    records = {"abudawud": {}, "tirmidhi": {}}
+    allowed = {"bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik"}
+    assert manifest["collections"] and set(manifest["collections"]) <= allowed
+    records = {collection: {} for collection in manifest["collections"]}
     for raw in records_path.read_text(encoding="utf-8").splitlines():
         if not raw.strip():
             continue
@@ -187,7 +189,7 @@ def checked_ctan_hadith():
         records[collection][number] = row
     for collection, expected in manifest["collections"].items():
         assert len(records[collection]) == int(expected)
-    assert sum(map(len, records.values())) == int(manifest["translation_record_count"]) == 7795
+    assert sum(map(len, records.values())) == int(manifest["translation_record_count"])
     return manifest, records
 
 
@@ -304,10 +306,10 @@ def main():
         ctan_fallback = prepared_manifest["ctan_hadith_fallback_installed"]
         ctan_overlap = prepared_manifest["ctan_hadith_overlap_with_higher_priority"]
         ctan_source = prepared_manifest["ctan_hadith_source"]
-        assert ctan_source_count == 7795
+        assert ctan_source_count == sum(int(v) for v in ctan_manifest["collections"].values())
         assert ctan_available == ctan_manifest["collections"]
-        assert set(ctan_fallback) == {"abudawud", "tirmidhi"}
-        assert set(ctan_overlap) == {"abudawud", "tirmidhi"}
+        assert set(ctan_fallback) == set(ctan_manifest["collections"])
+        assert set(ctan_overlap) == set(ctan_manifest["collections"])
         assert sum(int(v) for v in ctan_fallback.values()) > 6000
         assert all(
             int(ctan_fallback[k]) + int(ctan_overlap[k]) <= int(ctan_available[k])
@@ -430,7 +432,7 @@ def main():
             }
             sample_installed_seen = 0
             muslim_installed_seen = 0
-            ctan_installed_seen = {"abudawud": 0, "tirmidhi": 0}
+            ctan_installed_seen = {collection: 0 for collection in ctan_manifest["collections"]}
             for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
                 assert language in {"en", "ur", "hi"}
 
@@ -487,7 +489,7 @@ def main():
 
                 ctan_match = re.search(r":ctan-hadith:([^:]+):([0-9a-f]{12})$", translation_id)
                 if ctan_match:
-                    assert collection_id in {"abudawud", "tirmidhi"} and language == "en"
+                    assert collection_id in ctan_records and language == "en"
                     assert number in ctan_records[collection_id]
                     sample = ctan_records[collection_id][number]
                     assert ctan_match.group(1) == str(sample["source_record_number"])
