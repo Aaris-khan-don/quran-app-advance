@@ -310,7 +310,11 @@ def load_ctan_hadith():
     if not re.fullmatch(r"[0-9a-f]{64}", str(manifest.get("source_archive_sha256") or "")):
         raise ValueError("CTAN Hadith source archive hash missing")
 
-    records = {"abudawud": {}, "tirmidhi": {}}
+    allowed = {"bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik"}
+    declared = manifest.get("collections") or {}
+    if not declared or not set(declared) <= allowed:
+        raise ValueError("CTAN Hadith manifest declares unsupported collections")
+    records = {collection: {} for collection in declared}
     for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
         if not raw.strip():
             continue
@@ -457,8 +461,8 @@ def main():
     islamhouse_muslim_overlap_with_hadeethenc = 0
 
     ctan_manifest, ctan_records = load_ctan_hadith()
-    ctan_installed = {"abudawud": 0, "tirmidhi": 0}
-    ctan_overlap_with_higher_priority = {"abudawud": 0, "tirmidhi": 0}
+    ctan_installed = {collection: 0 for collection in ctan_records}
+    ctan_overlap_with_higher_priority = {collection: 0 for collection in ctan_records}
 
     if output.exists():
         shutil.rmtree(output)
