@@ -111,6 +111,32 @@ public final class HadithRuntimeChecks {
                 "Arabic typo: %d matches, %d full records read, %.3fs host%n",
                 fuzzy.total,scanned,(System.nanoTime()-start)/1e9);
 
+            HadithStore.SearchPage reordered=store.searchPage("Bukhari بالنيات انما الاعمال",50,0);
+            check(reordered.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Out-of-order Arabic memory failed to recover Bukhari 1");
+
+            HadithStore.SearchPage clitic=store.searchPage("Bukhari والاعمال بالنيات",50,0);
+            check(clitic.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Arabic clitic shadow failed to recover Bukhari 1");
+
+            HadithStore.SearchPage partial=store.searchPage("Bukhari الاعمال بالنيت",50,0);
+            check(partial.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Partial/typo Arabic token failed to recover Bukhari 1");
+
+            SQLiteDatabase.fullRecordsRead.set(0);
+            String noisyMemory="Bukhari سماء طريق كتاب ماء رجل انما الاعمال بالنيات بحر شجر باب قلم جبل نور صوت بيت";
+            HadithRecallQuery.Plan recallPlan=HadithRecallQuery.plan(
+                HadithQuery.parse(noisyMemory).text);
+            HadithStore.SearchPage recalled=store.searchPage(noisyMemory,50,0);
+            int recallReads=SQLiteDatabase.fullRecordsRead.get();
+            check(recallPlan.segmented&&recalled.hits.stream().anyMatch(h->h.record.number.equals("1")),
+                "Noisy medium-length memory failed to recover Bukhari 1");
+            check(recallReads<=recallPlan.probes.size()*121,
+                "Memory fusion exceeded bounded full-record budget: "+recallReads);
+            System.out.printf(Locale.ROOT,
+                "Arabic memory fusion: %d probes, %d matches, %d full records read%n",
+                recallPlan.probes.size(),recalled.total,recallReads);
+
             SQLiteDatabase.fullRecordsRead.set(0);
             store.searchPage("Tirmidhi حدثنا قتيبه بن سعيد حدثنا",50,50);
             check(SQLiteDatabase.fullRecordsRead.get()==0,"Paging reran fuzzy scoring");
