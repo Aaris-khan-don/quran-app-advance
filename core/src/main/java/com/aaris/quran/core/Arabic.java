@@ -87,6 +87,19 @@ public final class Arabic {
         return false;
     }
 
+    /**
+     * Bounded partial-token retrieval for remembered fragments. Only long Arabic fragments qualify,
+     * and the length gap is capped so common short substrings cannot explode the candidate set.
+     */
+    public static boolean partialTokenRelated(String a,String b) {
+        String left=tolerant(a==null?"":a).replace(" ","");
+        String right=tolerant(b==null?"":b).replace(" ","");
+        if(!hasArabic(left)||!hasArabic(right))return false;
+        int l=left.codePointCount(0,left.length()),r=right.codePointCount(0,right.length());
+        if(Math.min(l,r)<5||Math.abs(l-r)>4)return false;
+        return left.contains(right)||right.contains(left);
+    }
+
     public static String asciiDigits(String input) {
         StringBuilder b = new StringBuilder();
         input.codePoints().forEach(c -> { int d = Character.digit(c, 10); if (d >= 0) b.append(d); else b.appendCodePoint(c); });
