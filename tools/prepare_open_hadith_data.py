@@ -324,6 +324,11 @@ def main():
                         "scheme": "hadeethenc-source-reference",
                         "value": f"{collection_id}:{reference_number}",
                     } for reference_number in linked["reference_numbers"])
+                    if "official-takhrij" in linked.get("collection_evidence", []):
+                        references.append({
+                            "scheme": "hadeethenc-takhrij-collection",
+                            "value": collection_id,
+                        })
                     editorial = []
                     for translation in linked["translations"]:
                         language = translation["language"]
@@ -345,8 +350,16 @@ def main():
                                     )
                                     if linked["match_method"].startswith("global_")
                                     else (
-                                        f" · linked to {collection_id}:{number} by cited-collection "
-                                        f"cross-edition Arabic {linked['match_method']} match"
+                                        f" · linked to {collection_id}:{number} by "
+                                        + (
+                                            "official-takhrij cited-collection "
+                                            if (
+                                                "official-takhrij" in linked.get("collection_evidence", [])
+                                                and "reference-crosswalk" not in linked.get("collection_evidence", [])
+                                            )
+                                            else "reference-crosswalk cited-collection "
+                                        )
+                                        + f"cross-edition Arabic {linked['match_method']} match"
                                     )
                                 )
                             ),
@@ -452,9 +465,10 @@ def main():
             **core_translation_match_stats,
             "linked_core_records": core_translation_linked_records,
             "match_policy": (
-                "First lane: HadeethEnc reference metadata restricts the collection and local "
-                "record numbers are resolved by deterministic Arabic lexical identity with a "
-                "unique-match margin; foreign-edition reference numbers are provenance only. "
+                "First lane: official HadeethEnc source provenance (machine crosswalk and/or "
+                "the Arabic workbook takhrij field) restricts the collection, and local record "
+                "numbers are resolved by deterministic Arabic lexical identity with a unique-match "
+                "margin; foreign-edition reference numbers are provenance only. "
                 "Second lane: every remaining official translated HadeethEnc row may link across "
                 "the core corpus only by complete normalized Arabic identity or a near-full exact "
                 "contiguous span covering at least 92% of the longer narration. No fuzzy or "
