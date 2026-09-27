@@ -46,7 +46,7 @@
     "4227",
     "4303"
   ],
-  "translations_git_blob_sha1": "39c299709c262844c50a5acde0078e1317962486",
+  "translations_git_blob_sha1": "ff1067691d073b887f73687ffe538eb7c4d69f6e",
   "primary_source": {
     "provider": "CTAN hadith package",
     "package_version": "1.1.0",
@@ -65,10 +65,10 @@
     "4303": "https://sunnah.com/ibnmajah:4312"
   },
   "origin_counts": {
-    "ctan-public-domain": 29,
-    "mixed-public-domain-and-ai-literal": 3,
+    "ctan-public-domain": 28,
+    "mixed-public-domain-and-ai-literal": 4,
     "ai-literal-crosschecked": 4
   },
-  "policy": "Fallback-only. Every row is tied to one exact pinned local Ibn Majah record and the build rechecks the stored local Arabic against that record. Public-domain CTAN/Fawaz wording is preserved for direct, merged, or clean sentence-boundary split mappings. Where a published English row omits an edition-only continuation or no complete published English is available, an explicitly labelled AI-assisted literal editorial rendering is derived from the pinned local Arabic and cross-checked against the listed Sunnah.com record page. It is never attributed to a named translator. Existing higher-priority English is never overwritten.",
-  "translations_sha256": "98dc18564b0c90baf1a4a619dd0bc39070a588107e38e571c5cebabf8fe0a4fa"
+  "policy": "Fallback-only. Every row is tied to one exact pinned local Ibn Majah record and the build rechecks the stored local Arabic against that record. Public-domain CTAN/Fawaz wording is preserved for direct and split mappings. Merged source rows may receive punctuation/paragraph normalization for readability without changing substantive meaning. Where published English is truncated or omits an edition-only continuation, an explicitly labelled AI-assisted literal editorial rendering is derived from the pinned local Arabic and cross-checked against the listed Sunnah.com record page. It is never attributed to a named translator. Existing higher-priority English is never overwritten.",
+  "translations_sha256": "30d27ccc549d0bb7de532a90f97fcdb546cf1bf4018397e095eddd50a2037824"
 }
