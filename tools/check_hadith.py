@@ -32,6 +32,7 @@ DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
 HADEETHENC = ROOT / "source-vault" / "hadith" / "hadeethenc" / "current"
 SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
 ISLAMHOUSE_MUSLIM = ROOT / "source-vault" / "hadith" / "islamhouse" / "muslim-en"
+CTAN_HADITH = ROOT / "source-vault" / "hadith" / "ctan-hadith" / "en-core"
 CORE_IDS = [
     "bukhari", "muslim", "nasai", "abudawud", "tirmidhi",
     "ibnmajah", "malik", "ahmad", "darimi",
@@ -158,6 +159,38 @@ def checked_islamhouse_muslim():
     return manifest, records
 
 
+def checked_ctan_hadith():
+    manifest = json.loads((CTAN_HADITH / "manifest.json").read_text(encoding="utf-8"))
+    records_path = CTAN_HADITH / "translations.jsonl"
+    assert manifest["schema"] == 1
+    assert manifest["provider"] == "CTAN hadith package"
+    assert manifest["package_version"] == "1.1.0"
+    assert manifest["runtime_network_required"] is False
+    assert manifest["normal_build_network_required"] is False
+    assert manifest["license_declaration"] == (
+        "Hadith text data (.def files): Public domain (source: The Unlicense)"
+    )
+    assert hashlib.sha256(records_path.read_bytes()).hexdigest() == manifest["translations_sha256"]
+    records = {"abudawud": {}, "tirmidhi": {}}
+    for raw in records_path.read_text(encoding="utf-8").splitlines():
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        collection = row["collection"]
+        number = str(row["core_record_number"])
+        assert collection in records and row["language"] == "en"
+        assert number not in records[collection]
+        assert hashlib.sha256(row["text"].encode("utf-8")).hexdigest() == (
+            row["verification"]["translation_sha256"]
+        )
+        assert re.fullmatch(r"[0-9a-f]{64}", row["verification"]["core_arabic_sha256"])
+        records[collection][number] = row
+    for collection, expected in manifest["collections"].items():
+        assert len(records[collection]) == int(expected)
+    assert sum(map(len, records.values())) == int(manifest["translation_record_count"]) == 7795
+    return manifest, records
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
@@ -198,6 +231,7 @@ def main():
     hadeethenc_manifest, hadeethenc, he_withheld = checked_hadeethenc()
     sunnah_sample_manifest, sunnah_sample_records = checked_sunnah_sample()
     islamhouse_muslim_manifest, islamhouse_muslim_records = checked_islamhouse_muslim()
+    ctan_manifest, ctan_records = checked_ctan_hadith()
     reference_crosswalk, reference_crosswalk_stats = load_reference_crosswalk()
     assert set(reference_crosswalk) <= set(hadeethenc["ar"]["records"])
     assert reference_crosswalk_stats["crosswalk_rows"] > 0
@@ -265,6 +299,26 @@ def main():
         assert muslim_source["bridge_arabic_sha256"] == islamhouse_muslim_manifest["bridge_arabic_sha256"]
         assert muslim_source["translations_sha256"] == islamhouse_muslim_manifest["translations_sha256"]
 
+        ctan_source_count = int(prepared_manifest["ctan_hadith_translation_record_count"])
+        ctan_available = prepared_manifest["ctan_hadith_available_by_collection"]
+        ctan_fallback = prepared_manifest["ctan_hadith_fallback_installed"]
+        ctan_overlap = prepared_manifest["ctan_hadith_overlap_with_higher_priority"]
+        ctan_source = prepared_manifest["ctan_hadith_source"]
+        assert ctan_source_count == 7795
+        assert ctan_available == ctan_manifest["collections"]
+        assert set(ctan_fallback) == {"abudawud", "tirmidhi"}
+        assert set(ctan_overlap) == {"abudawud", "tirmidhi"}
+        assert sum(int(v) for v in ctan_fallback.values()) > 6000
+        assert all(
+            int(ctan_fallback[k]) + int(ctan_overlap[k]) <= int(ctan_available[k])
+            for k in ctan_available
+        )
+        assert ctan_source["provider"] == ctan_manifest["provider"]
+        assert ctan_source["package_version"] == ctan_manifest["package_version"]
+        assert ctan_source["source_archive_sha256"] == ctan_manifest["source_archive_sha256"]
+        assert ctan_source["translations_sha256"] == ctan_manifest["translations_sha256"]
+        ctan_fallback_total = sum(int(v) for v in ctan_fallback.values())
+
         link_stats = prepared_manifest["hadeethenc_core_link_stats"]
         assert int(link_stats["candidate_hadeethenc_rows"]) > 0
         assert int(link_stats["linked_core_records"]) > 0
@@ -307,7 +361,7 @@ def main():
         assert generated["vocalization"]["origin"] == "published-upstream"
         assert generated["editorial_translations"] == (
             sum(he_translation_counts.values()) + core_link_total
-            + sample_fallback_count + muslim_fallback_count
+            + sample_fallback_count + muslim_fallback_count + ctan_fallback_total
         )
         assert generated["search_contexts"] == sum(int(v) for v in context_counts.values())
         assert generated["hadeethenc_translation_record_counts"] == he_translation_counts
@@ -321,6 +375,11 @@ def main():
         assert generated["islamhouse_muslim_fallback_installed"] == muslim_fallback_count
         assert generated["islamhouse_muslim_overlap_with_hadeethenc"] == muslim_overlap_count
         assert generated["islamhouse_muslim_source"] == muslim_source
+        assert generated["ctan_hadith_translation_record_count"] == ctan_source_count
+        assert generated["ctan_hadith_available_by_collection"] == ctan_available
+        assert generated["ctan_hadith_fallback_installed"] == ctan_fallback
+        assert generated["ctan_hadith_overlap_with_higher_priority"] == ctan_overlap
+        assert generated["ctan_hadith_source"] == ctan_source
         assert generated["hadeethenc_core_link_stats"] == link_stats
         assert hashlib.sha256(sqlite_path.read_bytes()).hexdigest() == generated["sqlite_sha256"]
         assert sqlite_path.stat().st_size == int(generated["sqlite_bytes"]) and int(generated["sqlite_bytes"]) > 0
@@ -364,12 +423,14 @@ def main():
             ).fetchall()
             assert len(installed_core_links) == (
                 core_link_total + sample_fallback_count + muslim_fallback_count
+                + ctan_fallback_total
             )
             actual_core_counts = {
                 collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in CORE_IDS
             }
             sample_installed_seen = 0
             muslim_installed_seen = 0
+            ctan_installed_seen = {"abudawud": 0, "tirmidhi": 0}
             for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
                 assert language in {"en", "ur", "hi"}
 
@@ -422,6 +483,27 @@ def main():
                     ).fetchone()[0]
                     assert english_rows == 1, ("IslamHouse Muslim was not fallback-only", core_id)
                     muslim_installed_seen += 1
+                    continue
+
+                ctan_match = re.search(r":ctan-hadith:([^:]+):([0-9a-f]{12})$", translation_id)
+                if ctan_match:
+                    assert collection_id in {"abudawud", "tirmidhi"} and language == "en"
+                    assert number in ctan_records[collection_id]
+                    sample = ctan_records[collection_id][number]
+                    assert ctan_match.group(1) == str(sample["source_record_number"])
+                    assert ctan_match.group(2) == ctan_manifest["translations_sha256"][:12]
+                    assert text == sample["text"]
+                    assert sample["verification"]["core_arabic_sha256"] == hashlib.sha256(
+                        match_identity(core_arabic).encode("utf-8")
+                    ).hexdigest()
+                    assert "CTAN hadith package · Public Domain" in source_ref
+                    english_rows = db.execute(
+                        "SELECT count(*) FROM editorial_translation "
+                        "WHERE hadith_id=? AND language='en' AND status IN ('reviewed','released')",
+                        (core_id,),
+                    ).fetchone()[0]
+                    assert english_rows == 1, ("CTAN fallback was not fallback-only", core_id)
+                    ctan_installed_seen[collection_id] += 1
                     continue
 
                 match = re.search(r":hadeethenc:(\d+):v", translation_id)
@@ -507,6 +589,7 @@ def main():
             assert actual_core_counts == core_link_counts
             assert sample_installed_seen == sample_fallback_count
             assert muslim_installed_seen == muslim_fallback_count
+            assert ctan_installed_seen == {k: int(v) for k, v in ctan_fallback.items()}
 
             for collection_id, count in expected_core.items():
                 first = db.execute(
