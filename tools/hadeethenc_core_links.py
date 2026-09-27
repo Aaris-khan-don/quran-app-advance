@@ -276,7 +276,9 @@ def resolve_global_identity_links(
     - global_near_exact: one complete normalized text is a contiguous span of the other and covers
       at least 92% of the longer record, with at least 12 Arabic tokens.
 
-    If more than one HadeethEnc row proposes the same core record, the record is quarantined.
+    A rare-token inverted index only generates candidates; it can never make a match pass. The
+    final acceptance checks remain exact whole-text/span identity. If more than one HadeethEnc row
+    proposes the same core record, the record is quarantined.
     """
     existing_links = existing_links or {}
     proposals: dict[tuple[str, str], list[dict]] = {}
@@ -288,8 +290,6 @@ def resolve_global_identity_links(
         "global_source_rows": len(rows),
     }
 
-    # Whole-text identity is cheap and strongest. Multiple HadeethEnc rows with the same Arabic
-    # are left as multiple proposals so the collision gate, rather than arbitrary ordering, wins.
     source_identity_index: dict[str, list[dict]] = {}
     for item in rows.values():
         identity = match_identity(item["arabic"])
@@ -297,17 +297,18 @@ def resolve_global_identity_links(
             continue
         source_identity_index.setdefault(identity, []).append(item)
 
-    # A seven-word anchor keeps the near-full lane linear-ish without relaxing acceptance.
-    core_anchor_index: dict[tuple[str, ...], list[tuple[str, str]]] = {}
+    # Index single normalized tokens, not every multi-word n-gram. A source row chooses its rarest
+    # usable token as a candidate generator, then exact_word_span performs the real acceptance.
     core_tokens: dict[tuple[str, str], list[str]] = {}
+    token_index: dict[str, list[tuple[str, str]]] = {}
     for collection_id in CORE_IDS:
         for number, arabic in (core_records.get(collection_id) or {}).items():
             key = (collection_id, number)
             tokens = match_tokens(arabic)
             core_tokens[key] = tokens
-            if len(tokens) >= 7:
-                for gram in _ngrams(tokens, 7):
-                    core_anchor_index.setdefault(gram, []).append(key)
+            for token in set(tokens):
+                if len(token) >= 3:
+                    token_index.setdefault(token, []).append(key)
 
             identity = " ".join(tokens)
             for item in source_identity_index.get(identity, ()):
@@ -326,31 +327,29 @@ def resolve_global_identity_links(
                     "translations": item["translations"],
                 })
 
-    # Near-full exact span recovers tiny edition differences (for example a narrator prefix) but
-    # never accepts a merely similar narration. Exact matches above are not proposed again.
+    # Near-full exact span recovers tiny edition differences (for example a narrator prefix).
+    # Choosing the rarest source token keeps candidate sets small while never weakening the gate.
     for item in rows.values():
         source_tokens = match_tokens(item["arabic"])
         if len(source_tokens) < 12:
             continue
-        anchors = list(_ngrams(source_tokens, 7))
-        if not anchors:
+        usable = {token for token in source_tokens if len(token) >= 3 and token in token_index}
+        if not usable:
             continue
-        candidate_votes = Counter()
-        for gram in anchors:
-            for key in core_anchor_index.get(gram, ()):
-                candidate_votes[key] += 1
-        for key, hits in candidate_votes.items():
+        anchor = min(usable, key=lambda token: (len(token_index[token]), token))
+        for key in token_index[anchor]:
             if key in existing_links:
                 continue
-            # If this core key already has an exact proposal, the stricter lane owns it.
             if any(p["match_method"] == "global_exact" for p in proposals.get(key, ())):
                 continue
             collection_id, number = key
             target_tokens = core_tokens[key]
+            if len(target_tokens) < 12:
+                continue
             shorter = min(len(source_tokens), len(target_tokens))
             longer = max(len(source_tokens), len(target_tokens))
             ratio = shorter / max(1, longer)
-            if ratio < 0.92 or hits < 2:
+            if ratio < 0.92:
                 continue
             target_arabic = core_records[collection_id][number]
             if not exact_word_span(item["arabic"], target_arabic):
@@ -363,7 +362,8 @@ def resolve_global_identity_links(
                     "source_tokens": len(source_tokens),
                     "core_tokens": len(target_tokens),
                     "coverage": ratio,
-                    "anchor_hits": hits,
+                    "anchor_token": anchor,
+                    "anchor_candidate_count": len(token_index[anchor]),
                 },
                 "translations": item["translations"],
             })
@@ -371,7 +371,6 @@ def resolve_global_identity_links(
     resolved = {}
     for key, items in proposals.items():
         collection_id, _ = key
-        # Deduplicate the same HadeethEnc id if two anchors happened to reach the same proposal.
         unique = {item["hadeethenc_id"]: item for item in items}
         if len(unique) != 1:
             stats["global_collisions"][collection_id] += 1
