@@ -429,6 +429,7 @@ public final class MainActivity extends Activity {
         Runnable collections=()->{
             list.removeAllViews();int index=0;
             for(HadithStore.CollectionInfo info:store.collections()){
+                if("HadeethEnc — Arabic Hadiths".equals(info.nameEn))continue;
                 LinearLayout c=card(list,Surface.Kind.PANEL);LinearLayout line=row(this);
                 TextView number=text(this,String.format(Locale.ROOT,"%02d",++index),12,GOLD);
                 line.addView(number,new LinearLayout.LayoutParams(dp(this,38),-2));
