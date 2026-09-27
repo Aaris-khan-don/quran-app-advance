@@ -115,8 +115,8 @@ def parse_def(text: str, expected_collection: str, source_file: str) -> list[dic
         number=number.strip()
         if collection != expected_collection:
             raise ValueError(f"{source_file}: unexpected collection {collection}")
-        if not re.fullmatch(r"\d+(?:\.\d+)?",number):
-            raise ValueError(f"{source_file}: invalid number {number!r}")
+        if not re.fullmatch(r"\d+(?:(?:[A-Za-z]\d*)|(?:\.\d+))?",number):
+            raise ValueError(f"{source_file}: invalid source provenance id {number!r}")
         no_marker=body.find("\\hadithno")
         if no_marker < 0:
             raise ValueError(f"{source_file}: row {number} has no hadithno")
