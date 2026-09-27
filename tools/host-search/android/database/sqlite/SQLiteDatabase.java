@@ -23,7 +23,7 @@ public final class SQLiteDatabase implements AutoCloseable {
             if(signal!=null)signal.setOnCancelListener(()->{try{statement.cancel();}catch(SQLException ignored){}});
             try{
                 if(signal!=null)signal.throwIfCanceled();
-                return new Cursor(statement,statement.executeQuery(),signal,sql.contains("h.arabic,h.english"));
+                return new Cursor(statement,statement.executeQuery(),signal,sql.contains("h.arabic,h.source_ref"));
             }catch(Exception e){statement.close();if(signal!=null)signal.setOnCancelListener(null);throw e;}
         }catch(SQLException e){if(signal!=null)signal.throwIfCanceled();throw new IllegalStateException(e);}
     }
