@@ -1,0 +1,61 @@
+name: Build Arabic-only release APK
+
+on:
+  push:
+    branches:
+      - 'build/arabic-only-release-apk-20260927'
+
+permissions:
+  contents: read
+
+jobs:
+  release-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+
+      - name: Pin exact verified main source
+        run: |
+          set -euo pipefail
+          git checkout fd63da8a2ccfa06c1800afafcb52bfb5e2198cda
+          test "$(git rev-parse HEAD)" = "fd63da8a2ccfa06c1800afafcb52bfb5e2198cda"
+
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Build unsigned release variant
+        run: |
+          set -euo pipefail
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace :app:assembleRelease
+
+      - name: Sign installable release APK with temporary key
+        run: |
+          set -euo pipefail
+          UNSIGNED="$(find app/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' | head -n 1)"
+          test -n "$UNSIGNED"
+          PASS="$(openssl rand -hex 24)"
+          KS="$RUNNER_TEMP/temporary-release.jks"
+          keytool -genkeypair -noprompt             -keystore "$KS" -storepass "$PASS" -keypass "$PASS"             -alias temp-release -keyalg RSA -keysize 2048 -validity 3650             -dname "CN=Aaris Temporary Release,O=Aaris,C=IN"
+          ZIPALIGNED="$RUNNER_TEMP/app-release-aligned.apk"
+          FINAL="app/build/outputs/apk/release/Aaris-Quran-ArabicOnly-release.apk"
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -f -p 4 "$UNSIGNED" "$ZIPALIGNED"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" sign             --ks "$KS" --ks-key-alias temp-release             --ks-pass "pass:$PASS" --key-pass "pass:$PASS"             --out "$FINAL" "$ZIPALIGNED"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$FINAL" | tee release-signature.txt
+          sha256sum "$FINAL" | tee release-apk-sha256.txt
+
+      - name: Upload release APK
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: aaris-quran-arabic-only-release-apk
+          path: |
+            app/build/outputs/apk/release/Aaris-Quran-ArabicOnly-release.apk
+            release-apk-sha256.txt
+            release-signature.txt
+          if-no-files-found: error
+          retention-days: 30
