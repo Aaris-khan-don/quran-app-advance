@@ -1,0 +1,44 @@
+name: Audit Ibn Majah English quality
+
+on:
+  push:
+    branches:
+      - 'audit/ibnmajah-quality-*'
+    paths:
+      - 'tools/audit_ibnmajah_quality.py'
+      - '.github/workflows/audit-ibnmajah-quality.yml'
+      - 'source-vault/hadith/**'
+      - 'tools/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+      - name: Build final offline Hadith pack
+        run: |
+          set -euo pipefail
+          python3 tools/build_content.py
+          python3 tools/prepare_open_hadith_data.py
+          python3 tools/build_hadith.py --source build/generated/hadith-source
+      - name: Compare final Ibn Majah English with pinned Sunnah.com-derived benchmark
+        run: |
+          set -euo pipefail
+          python3 tools/audit_ibnmajah_quality.py
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ibnmajah-quality-audit
+          path: build/reports/ibnmajah-quality-audit.json
+          if-no-files-found: error
