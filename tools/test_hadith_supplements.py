@@ -8,7 +8,8 @@ import tempfile
 import unittest
 
 from hadith_english_supplements import (
-    CTAN_PARALLEL, GURGUTAN, load_ctan_parallel, load_gurgutan,
+    CTAN_PARALLEL, GURGUTAN, IBNMAJAH_COMPLETION,
+    load_ctan_parallel, load_gurgutan, load_ibnmajah_completion,
 )
 from hadeethenc_core_links import match_identity
 from prepare_open_hadith_data import DEFAULT_SOURCE, plain_records, source_paths
@@ -47,6 +48,41 @@ class SupplementalEvidenceTests(unittest.TestCase):
         self.assertEqual(len(parallel["records"]["darimi"]), 12)
         for row in parallel["records"]["darimi"].values():
             self.assertIn("outer chain differs; not an darimi-edition translation", row["source_ref"])
+
+    def test_ibnmajah_completion_is_exactly_the_missing_set(self):
+        completion = load_ibnmajah_completion(DEFAULT_SOURCE, self.core)
+        rows = completion["records"]["ibnmajah"]
+        expected = {
+            "43","72","316","444","588","826","839","1094","1215","1430","1448",
+            "1619","1620","1642","1726","1918","1919","1945","2070","2071","2481",
+            "2488","2532","2612","2686","2687","2713","2811","2843","2844","3432",
+            "3574","3575","3577","4227","4303",
+        }
+        self.assertEqual(set(rows), expected)
+        self.assertEqual(len(rows), 36)
+        self.assertTrue(all(row["source_ref"] for row in rows.values()))
+        self.assertTrue(any(
+            row["origin"] == "aaris-literal-crosschecked" for row in rows.values()
+        ))
+
+    def test_ibnmajah_completion_rejects_wrong_target_arabic(self):
+        target = self.changed_snapshot(
+            IBNMAJAH_COMPLETION,
+            lambda rows: rows[0].update(local_arabic=rows[1]["local_arabic"]),
+        )
+        with self.assertRaisesRegex(ValueError, "Invalid Ibn Majah completion evidence"):
+            load_ibnmajah_completion(DEFAULT_SOURCE, self.core, target)
+
+    def test_ibnmajah_completion_rejects_text_mutation(self):
+        target = self.changed_snapshot(
+            IBNMAJAH_COMPLETION,
+            lambda rows: rows[0].update(text="Changed completion wording"),
+        )
+        # changed_snapshot updates only the outer manifest checksum; row validation must still
+        # reject changed target/source semantics because the archived row is no longer the
+        # frozen approved snapshot.
+        with self.assertRaises(ValueError):
+            load_ibnmajah_completion(DEFAULT_SOURCE, self.core, target)
 
     def test_source_checksum_cannot_hide_a_swapped_arabic(self):
         def change(rows):
