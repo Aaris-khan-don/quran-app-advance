@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GURGUTAN = ROOT / "source-vault/hadith/gurgutan-sunnah-ar-en/ahmad-darimi-en"
 CTAN_PARALLEL = ROOT / "source-vault/hadith/ctan-hadith/en-parallel-exact"
 IBNMAJAH_COMPLETION = ROOT / "source-vault/hadith/ibnmajah-completion/en"
+IBNMAJAH_COMPLETION_SHA256 = "5a83c64b7bf0bda41b4d0d2f19e50b56e4c9667536358dac180ff9e1d4da8401"
 DATASET = "gurgutan/sunnah_ar_en_dataset"
 REVISION = "a498ab95ef469a0573b7c8255882cfc90aeb5c3d"
 DATA_SHA = "0f0fe24dde26c0f531cae220f5160865022cfd0d63acaf9a4166c6b55ef50a61"
@@ -278,9 +279,10 @@ def load_ibnmajah_completion(
         or int(manifest.get("record_count") or 0) != 36
         or int(manifest.get("expected_core_record_count") or 0) != 4332
         or set(map(str, manifest.get("completion_record_numbers") or [])) != expected_numbers
+        or manifest.get("translations_sha256") != IBNMAJAH_COMPLETION_SHA256
         or not readme_path.is_file()
         or not rows_path.is_file()
-        or digest_bytes(rows_path.read_bytes()) != manifest.get("translations_sha256")
+        or digest_bytes(rows_path.read_bytes()) != IBNMAJAH_COMPLETION_SHA256
     ):
         raise ValueError("Unsupported or corrupted Ibn Majah completion snapshot")
 
