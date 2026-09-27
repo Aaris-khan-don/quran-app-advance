@@ -14,19 +14,19 @@
     "darimi": 0
   },
   "translation_record_count": 14,
-  "translations_sha256": "088beb5dd5e40f80732f11640435a2bcf2988dc0bc5d8969adb24f4f0b2fc0a6",
+  "translations_sha256": "11e8b97c233b5c9ddbe3603a9a08449348a58b6d59c535170aaee7a60c0ed98d",
   "verification_policy": "CTAN Arabic+English rows from seven published collections are reused for Ahmad/Darimi only as explicitly labelled parallel-narration wording. The entire normalized source or target Arabic must be one exact contiguous span of the other, both must have at least 12 tokens, and shorter/longer token ratio must be >= 0.88. Distinct English collisions on one target record are quarantined. No number-only, semantic, AI or ordinary fuzzy mapping is accepted.",
   "stats": {
     "ahmad": {
       "accepted_rows": 14,
-      "no_strong_candidate": 23782,
-      "not_near_full_exact_span": 12150,
+      "candidate_failed_final_exact_gate": 33051,
+      "no_exact_span_candidate": 2881,
       "parallel_near_full_exact_span": 14,
       "source_rows_considered": 35946
     },
     "darimi": {
-      "no_strong_candidate": 33142,
-      "not_near_full_exact_span": 2804,
+      "candidate_failed_final_exact_gate": 28053,
+      "no_exact_span_candidate": 7893,
       "source_rows_considered": 35946
     }
   }
