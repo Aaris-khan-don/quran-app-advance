@@ -172,7 +172,7 @@ def checked_ctan_hadith():
     )
     assert hashlib.sha256(records_path.read_bytes()).hexdigest() == manifest["translations_sha256"]
     allowed = {"bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik"}
-    assert manifest["collections"] and set(manifest["collections"]) <= allowed
+    assert set(manifest["collections"]) == allowed
     records = {collection: {} for collection in manifest["collections"]}
     for raw in records_path.read_text(encoding="utf-8").splitlines():
         if not raw.strip():
@@ -312,7 +312,7 @@ def main():
         assert set(ctan_overlap) == set(ctan_manifest["collections"])
         assert sum(int(v) for v in ctan_fallback.values()) > 6000
         assert all(
-            int(ctan_fallback[k]) + int(ctan_overlap[k]) <= int(ctan_available[k])
+            int(ctan_fallback[k]) + int(ctan_overlap[k]) == int(ctan_available[k])
             for k in ctan_available
         )
         assert ctan_source["provider"] == ctan_manifest["provider"]
