@@ -885,13 +885,18 @@ public final class MainActivity extends Activity {
             focusBar.addView(iconButton("settings","Show reader controls",()->{quietReader=false;show();}),new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
             page.addView(focusBar);gap(page,10);
         }else{
-            LinearLayout tools=row(this);TextView surahs=button("Surahs  ↓",()->{reading=false;show();});tools.addView(surahs,new LinearLayout.LayoutParams(0,-2,1));TextView readingStyle=button("Aa · Reading",this::settings);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(0,-2,1);styleSize.leftMargin=dp(this,8);tools.addView(readingStyle,styleSize);wordAudioReaderButton=button(wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));LinearLayout.LayoutParams audioSize=new LinearLayout.LayoutParams(0,-2,1);audioSize.leftMargin=dp(this,8);tools.addView(wordAudioReaderButton,audioSize);page.addView(tools);verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
-            page.addView(button("Translation · "+(app.translations==null||app.translations.edition(translationId)==null?"Unavailable":app.translations.edition(translationId).language.toUpperCase(Locale.ROOT))+" ↓",this::translationSettings));gap(page,14);
+            HorizontalScrollView quickActions=new HorizontalScrollView(this);quickActions.setHorizontalScrollBarEnabled(false);quickActions.setClipToPadding(false);quickActions.setOverScrollMode(View.OVER_SCROLL_NEVER);
+            LinearLayout tools=row(this);
+            View surahs=actionChip("book","Surahs",()->{reading=false;show();});LinearLayout.LayoutParams surahSize=new LinearLayout.LayoutParams(-2,-2);surahSize.rightMargin=dp(this,8);tools.addView(surahs,surahSize);
+            View readingStyle=actionChip("text","Reading",this::settings);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.rightMargin=dp(this,8);tools.addView(readingStyle,styleSize);
+            LinearLayout audioChip=(LinearLayout)actionChip("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));wordAudioReaderButton=(TextView)audioChip.getChildAt(1);tools.addView(audioChip,new LinearLayout.LayoutParams(-2,-2));
+            quickActions.addView(tools,new FrameLayout.LayoutParams(-2,-2));page.addView(quickActions);updateWordAudioReaderChip(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
+            page.addView(button("Translation · "+(app.translations==null||app.translations.edition(translationId)==null?"Unavailable":languageName(app.translations.edition(translationId).language)),this::translationSettings));gap(page,14);
         }
         TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
         TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
         TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        TextView interaction=text(this,"Tap a word for meaning · Use ⋯ for ayah actions",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
+        TextView interaction=text(this,"Tap a word for meaning · Hold an ayah card for more",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
@@ -1020,6 +1025,18 @@ public final class MainActivity extends Activity {
         int state=store.installedState(surah);
         return state>0?"Word audio ✓":state==0?"Word audio ↓":"Word audio · Checking";
     }
+    private void updateWordAudioReaderChip(TextView target,String label){
+        if(target==null)return;
+        target.setText(label);
+        ViewParent parent=target.getParent();
+        if(parent instanceof LinearLayout){
+            LinearLayout chip=(LinearLayout)parent;
+            chip.setContentDescription(label);chip.setTooltipText(label);
+            if(chip.getChildCount()>0&&chip.getChildAt(0) instanceof Glass.Icon){
+                ((Glass.Icon)chip.getChildAt(0)).setType(label.contains("✓")?"check":"download");
+            }
+        }
+    }
     private void verifyWordAudioReaderState(int surah,TextView target){
         QuranAudioStore store=app==null?null:app.wordAudio;
         if(store==null||target==null||store.installedState(surah)>=0)return;
@@ -1028,11 +1045,11 @@ public final class MainActivity extends Activity {
                 store.installedSurah(surah);
                 ui.post(()->{
                     if(isDestroyed()||isFinishing()||readerSurah!=surah||wordAudioReaderButton!=target||!target.isAttachedToWindow())return;
-                    target.setText(wordAudioReaderLabel(surah));
+                    updateWordAudioReaderChip(target,wordAudioReaderLabel(surah));
                 });
             });
         }catch(RejectedExecutionException rejected){
-            if(wordAudioReaderButton==target)target.setText("Word audio");
+            if(wordAudioReaderButton==target)updateWordAudioReaderChip(target,"Word audio");
         }
     }
     private void pauseRecitationDownload(){
@@ -1083,8 +1100,8 @@ public final class MainActivity extends Activity {
         if(wordAudioPauseButton!=null&&wordAudioPauseButton.isAttachedToWindow())wordAudioPauseButton.setVisibility(wordBusy?View.VISIBLE:View.GONE);
         if(wordAudioReaderButton!=null&&wordAudioReaderButton.isAttachedToWindow()){
             if(wordBusy&&words.activeSurah()==readerSurah){
-                int value=words.percent();wordAudioReaderButton.setText(value>=0?"Word audio · "+value+"%":"Word audio · Downloading");
-            }else if(!wordBusy)wordAudioReaderButton.setText(wordAudioReaderLabel(readerSurah));
+                int value=words.percent();updateWordAudioReaderChip(wordAudioReaderButton,value>=0?"Word audio · "+value+"%":"Word audio · Downloading");
+            }else if(!wordBusy)updateWordAudioReaderChip(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));
         }
     }
     private void playAyah(Ayah a){
