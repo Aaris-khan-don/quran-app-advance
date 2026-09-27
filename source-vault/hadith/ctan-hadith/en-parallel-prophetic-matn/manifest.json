@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "provider": "CTAN hadith package",
+  "package_version": "1.1.0",
+  "captured_on": "2026-09-27",
+  "runtime_network_required": false,
+  "normal_build_network_required": false,
+  "source_snapshot_translations_sha256": "b679a51ad6aba72fc75cae419d504dcabb3ea882a86e22da9c6d6963049cfe88",
+  "source_archive_sha256": "3e8588b67dcf1766b6648042e2625df83807ef4ac8f418e06bbdf050f065cd1d",
+  "source_page": "https://ctan.org/pkg/hadith",
+  "license_declaration": "Hadith text data (.def files): Public domain (source: The Unlicense)",
+  "target_collections": {
+    "ahmad": 479,
+    "darimi": 44
+  },
+  "translation_record_count": 523,
+  "translations_sha256": "79e6158c5f90327f0d38800382cfea619a33ea8e4bdba7db336d45a515c076d6",
+  "verification_policy": "Source and target must both expose a recognized Prophetic-speech marker. The normalized tail from the last marker must have >=12 tokens on both sides, one entire tail must be an exact contiguous word span of the other, and shorter/longer tail ratio must be >=0.75. Distinct English collisions on one target are quarantined. Output is labelled parallel-narration wording, not target-edition exact translation. No number-only, semantic, AI or fuzzy mapping.",
+  "stats": {
+    "ahmad": {
+      "accepted_rows": 479,
+      "candidate_failed_exact_tail_gate": 12127,
+      "no_tail_candidate": 343,
+      "prophetic_tail_exact_identity": 842,
+      "prophetic_tail_exact_span": 141,
+      "source_rows_considered": 13138,
+      "source_without_long_prophetic_tail": 16619,
+      "translation_collision_quarantined": 179
+    },
+    "darimi": {
+      "accepted_rows": 44,
+      "candidate_failed_exact_tail_gate": 12136,
+      "no_tail_candidate": 911,
+      "prophetic_tail_exact_identity": 86,
+      "prophetic_tail_exact_span": 14,
+      "source_rows_considered": 13138,
+      "source_without_long_prophetic_tail": 16619,
+      "translation_collision_quarantined": 18
+    }
+  }
+}
