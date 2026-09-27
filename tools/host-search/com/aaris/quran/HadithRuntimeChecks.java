@@ -111,6 +111,10 @@ public final class HadithRuntimeChecks {
                 "Arabic typo: %d matches, %d full records read, %.3fs host%n",
                 fuzzy.total,scanned,(System.nanoTime()-start)/1e9);
 
+            SQLiteDatabase.fullRecordsRead.set(0);
+            store.searchPage("Tirmidhi حدثنا قتيبه بن سعيد حدثنا",50,50);
+            check(SQLiteDatabase.fullRecordsRead.get()==0,"Paging reran fuzzy scoring");
+
             HadithStore.SearchPage reordered=store.searchPage("Bukhari بالنيات انما الاعمال",50,0);
             check(reordered.hits.stream().anyMatch(h->h.record.number.equals("1")),
                 "Out-of-order Arabic memory failed to recover Bukhari 1");
@@ -138,8 +142,8 @@ public final class HadithRuntimeChecks {
                 recallPlan.probes.size(),recalled.total,recallReads);
 
             SQLiteDatabase.fullRecordsRead.set(0);
-            store.searchPage("Tirmidhi حدثنا قتيبه بن سعيد حدثنا",50,50);
-            check(SQLiteDatabase.fullRecordsRead.get()==0,"Paging reran fuzzy scoring");
+            store.searchPage(noisyMemory,50,50);
+            check(SQLiteDatabase.fullRecordsRead.get()==0,"Paging reran memory-fusion scoring");
             check(store.searchPage("prophet ablution ritual",50,0).total==0,
                 "English prose unexpectedly matched Arabic-only Hadith text");
             check(store.searchPage("zzzzunfindable999xyz",50,0).total==0,
