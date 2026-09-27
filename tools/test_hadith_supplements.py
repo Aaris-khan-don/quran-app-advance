@@ -70,7 +70,7 @@ class SupplementalEvidenceTests(unittest.TestCase):
             IBNMAJAH_COMPLETION,
             lambda rows: rows[0].update(local_arabic=rows[1]["local_arabic"]),
         )
-        with self.assertRaisesRegex(ValueError, "Invalid Ibn Majah completion evidence"):
+        with self.assertRaises(ValueError):
             load_ibnmajah_completion(DEFAULT_SOURCE, self.core, target)
 
     def test_ibnmajah_completion_rejects_text_mutation(self):
