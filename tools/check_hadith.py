@@ -32,6 +32,9 @@ DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
 HADEETHENC = ROOT / "source-vault" / "hadith" / "hadeethenc" / "current"
 SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
 ISLAMHOUSE_MUSLIM = ROOT / "source-vault" / "hadith" / "islamhouse" / "muslim-en"
+ISLAMHOUSE_BRIGHT_PEARLS = (
+    ROOT / "source-vault" / "hadith" / "islamhouse" / "bright-pearls-en"
+)
 CORE_IDS = [
     "bukhari", "muslim", "nasai", "abudawud", "tirmidhi",
     "ibnmajah", "malik", "ahmad", "darimi",
@@ -158,6 +161,49 @@ def checked_islamhouse_muslim():
     return manifest, records
 
 
+def checked_islamhouse_bright_pearls():
+    manifest_path = ISLAMHOUSE_BRIGHT_PEARLS / "manifest.json"
+    records_path = ISLAMHOUSE_BRIGHT_PEARLS / "translations.jsonl"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    expected_counts = {"abudawud": 209, "tirmidhi": 245}
+    assert manifest["schema"] == 1
+    assert manifest["provider"] == "IslamHouse.com"
+    assert manifest["title"] == "The Bright Pearls that the Compilers of the Six Books Agreed Upon"
+    assert manifest["runtime_network_required"] is False
+    assert manifest["normal_build_network_required"] is False
+    assert manifest["collection_record_counts"] == expected_counts
+    assert int(manifest["translation_record_count"]) == 454
+    assert re.fullmatch(r"[0-9a-f]{40}", manifest["source_policy_commit"])
+    assert re.fullmatch(r"[0-9a-f]{40}", manifest["bridge_commit"])
+    assert hashlib.sha256(records_path.read_bytes()).hexdigest() == manifest["translations_sha256"]
+
+    records = {}
+    counts = {collection_id: 0 for collection_id in expected_counts}
+    for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        collection_id = row["collection"]
+        number = str(row["core_record_number"])
+        key = (collection_id, number)
+        assert collection_id in expected_counts
+        assert row["language"] == "en"
+        assert row["rendering_scope"] == "six-books-parallel-bukhari-wording"
+        assert re.fullmatch(r"\d+", number) and key not in records
+        assert isinstance(row["source_reference_number"], int)
+        assert hashlib.sha256(row["text"].encode("utf-8")).hexdigest() == (
+            row["verification"]["translation_sha256"]
+        )
+        assert re.fullmatch(r"[0-9a-f]{64}", row["verification"]["core_arabic_sha256"])
+        assert re.fullmatch(r"[0-9a-f]{64}", row["verification"]["reference_block_sha256"])
+        records[key] = row
+        counts[collection_id] += 1
+
+    assert counts == expected_counts
+    assert len(records) == int(manifest["translation_record_count"]) == 454
+    return manifest, records
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
@@ -198,6 +244,7 @@ def main():
     hadeethenc_manifest, hadeethenc, he_withheld = checked_hadeethenc()
     sunnah_sample_manifest, sunnah_sample_records = checked_sunnah_sample()
     islamhouse_muslim_manifest, islamhouse_muslim_records = checked_islamhouse_muslim()
+    bright_pearls_manifest, bright_pearls_records = checked_islamhouse_bright_pearls()
     reference_crosswalk, reference_crosswalk_stats = load_reference_crosswalk()
     assert set(reference_crosswalk) <= set(hadeethenc["ar"]["records"])
     assert reference_crosswalk_stats["crosswalk_rows"] > 0
@@ -265,6 +312,35 @@ def main():
         assert muslim_source["bridge_arabic_sha256"] == islamhouse_muslim_manifest["bridge_arabic_sha256"]
         assert muslim_source["translations_sha256"] == islamhouse_muslim_manifest["translations_sha256"]
 
+        bright_source_counts = prepared_manifest["islamhouse_bright_pearls_translation_record_counts"]
+        bright_fallback_counts = prepared_manifest["islamhouse_bright_pearls_fallback_installed_counts"]
+        bright_overlap_counts = prepared_manifest[
+            "islamhouse_bright_pearls_overlap_with_existing_english_counts"
+        ]
+        bright_source = prepared_manifest["islamhouse_bright_pearls_source"]
+        assert bright_source_counts == {"abudawud": 209, "tirmidhi": 245}
+        assert bright_source_counts == bright_pearls_manifest["collection_record_counts"]
+        assert set(bright_fallback_counts) == {"abudawud", "tirmidhi"}
+        assert set(bright_overlap_counts) == {"abudawud", "tirmidhi"}
+        assert sum(int(v) for v in bright_fallback_counts.values()) > 0
+        for collection_id in bright_source_counts:
+            assert (
+                int(bright_fallback_counts[collection_id])
+                + int(bright_overlap_counts[collection_id])
+                <= int(bright_source_counts[collection_id])
+            )
+        assert bright_source["provider"] == bright_pearls_manifest["provider"]
+        assert bright_source["title"] == bright_pearls_manifest["title"]
+        assert bright_source["source_page"] == bright_pearls_manifest["source_page"]
+        assert bright_source["source_download_sha256"] == bright_pearls_manifest["source_download_sha256"]
+        assert bright_source["source_policy_commit"] == bright_pearls_manifest["source_policy_commit"]
+        assert bright_source["bridge_commit"] == bright_pearls_manifest["bridge_commit"]
+        assert bright_source["bridge"] == bright_pearls_manifest["bridge"]
+        assert bright_source["translations_sha256"] == bright_pearls_manifest["translations_sha256"]
+        assert bright_source["verification_policy"] == bright_pearls_manifest["verification_policy"]
+        assert bright_source["rendering_scope"] == "six-books-parallel-bukhari-wording"
+        bright_fallback_total = sum(int(v) for v in bright_fallback_counts.values())
+
         link_stats = prepared_manifest["hadeethenc_core_link_stats"]
         assert int(link_stats["candidate_hadeethenc_rows"]) > 0
         assert int(link_stats["linked_core_records"]) > 0
@@ -307,7 +383,7 @@ def main():
         assert generated["vocalization"]["origin"] == "published-upstream"
         assert generated["editorial_translations"] == (
             sum(he_translation_counts.values()) + core_link_total
-            + sample_fallback_count + muslim_fallback_count
+            + sample_fallback_count + muslim_fallback_count + bright_fallback_total
         )
         assert generated["search_contexts"] == sum(int(v) for v in context_counts.values())
         assert generated["hadeethenc_translation_record_counts"] == he_translation_counts
@@ -321,6 +397,12 @@ def main():
         assert generated["islamhouse_muslim_fallback_installed"] == muslim_fallback_count
         assert generated["islamhouse_muslim_overlap_with_hadeethenc"] == muslim_overlap_count
         assert generated["islamhouse_muslim_source"] == muslim_source
+        assert generated["islamhouse_bright_pearls_translation_record_counts"] == bright_source_counts
+        assert generated["islamhouse_bright_pearls_fallback_installed_counts"] == bright_fallback_counts
+        assert generated[
+            "islamhouse_bright_pearls_overlap_with_existing_english_counts"
+        ] == bright_overlap_counts
+        assert generated["islamhouse_bright_pearls_source"] == bright_source
         assert generated["hadeethenc_core_link_stats"] == link_stats
         assert hashlib.sha256(sqlite_path.read_bytes()).hexdigest() == generated["sqlite_sha256"]
         assert sqlite_path.stat().st_size == int(generated["sqlite_bytes"]) and int(generated["sqlite_bytes"]) > 0
@@ -335,7 +417,7 @@ def main():
             assert db.execute("SELECT count(*) FROM hadith_fts").fetchone()[0] == final_total
             assert db.execute("SELECT count(*) FROM editorial_translation").fetchone()[0] == (
                 sum(he_translation_counts.values()) + core_link_total
-                + sample_fallback_count + muslim_fallback_count
+                + sample_fallback_count + muslim_fallback_count + bright_fallback_total
             )
             assert db.execute("SELECT count(*) FROM search_context").fetchone()[0] == sum(int(v) for v in context_counts.values())
             assert db.execute("SELECT count(*) FROM search_token WHERE token='aarisfieldboundaryx'").fetchone()[0] == 0
@@ -356,7 +438,8 @@ def main():
                 ).fetchone()[0]
                 assert installed == count, (language, installed, count)
 
-            # Core-nine translations are allowed only through the strict HadeethEnc link gate.
+            # Core-nine translations are allowed only through independently verified local
+            # evidence gates (HadeethEnc, official Sunnah sample, IslamHouse Muslim/Bright Pearls).
             installed_core_links = db.execute(
                 "SELECT h.id,h.collection_id,h.record_number,h.arabic,t.id,t.language,t.text,t.source_ref "
                 "FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
@@ -364,12 +447,14 @@ def main():
             ).fetchall()
             assert len(installed_core_links) == (
                 core_link_total + sample_fallback_count + muslim_fallback_count
+                + bright_fallback_total
             )
             actual_core_counts = {
                 collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in CORE_IDS
             }
             sample_installed_seen = 0
             muslim_installed_seen = 0
+            bright_installed_seen = {"abudawud": 0, "tirmidhi": 0}
             for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
                 assert language in {"en", "ur", "hi"}
 
@@ -422,6 +507,36 @@ def main():
                     ).fetchone()[0]
                     assert english_rows == 1, ("IslamHouse Muslim was not fallback-only", core_id)
                     muslim_installed_seen += 1
+                    continue
+
+                bright_match = re.search(
+                    r":islamhouse-bright-pearls:(\d+):([0-9a-f]{12})$", translation_id
+                )
+                if bright_match:
+                    assert collection_id in {"abudawud", "tirmidhi"} and language == "en"
+                    key = (collection_id, number)
+                    assert key in bright_pearls_records
+                    sample = bright_pearls_records[key]
+                    assert bright_match.group(1) == str(sample["source_reference_number"])
+                    assert bright_match.group(2) == bright_pearls_manifest["translations_sha256"][:12]
+                    assert sample["rendering_scope"] == "six-books-parallel-bukhari-wording"
+                    assert text == sample["text"]
+                    assert sample["verification"]["core_arabic_sha256"] == hashlib.sha256(
+                        match_identity(core_arabic).encode("utf-8")
+                    ).hexdigest()
+                    assert "Six-Books parallel English rendering (al-Bukhari wording)" in source_ref
+                    assert (
+                        f"explicit {collection_id} source reference "
+                        f"{sample['source_reference_number']}"
+                    ) in source_ref
+                    assert bright_pearls_manifest["source_page"] in source_ref
+                    english_rows = db.execute(
+                        "SELECT count(*) FROM editorial_translation "
+                        "WHERE hadith_id=? AND language='en' AND status IN ('reviewed','released')",
+                        (core_id,),
+                    ).fetchone()[0]
+                    assert english_rows == 1, ("Bright Pearls was not fallback-only", core_id)
+                    bright_installed_seen[collection_id] += 1
                     continue
 
                 match = re.search(r":hadeethenc:(\d+):v", translation_id)
@@ -507,6 +622,10 @@ def main():
             assert actual_core_counts == core_link_counts
             assert sample_installed_seen == sample_fallback_count
             assert muslim_installed_seen == muslim_fallback_count
+            assert bright_installed_seen == {
+                collection_id: int(bright_fallback_counts[collection_id])
+                for collection_id in ("abudawud", "tirmidhi")
+            }
 
             for collection_id, count in expected_core.items():
                 first = db.execute(
