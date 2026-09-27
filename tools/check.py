@@ -17,7 +17,6 @@ import subprocess
 import tempfile
 import sys
 import xml.etree.ElementTree as ET
-from acquire_sunnah_api import body_text
 from build_hadith import search_text as hadith_search_text
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,8 +25,6 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     if not __debug__:
         raise SystemExit('Run checks without -O; integrity assertions must be enabled.')
-    assert body_text('<p>نَصٌّ <b>تَجْرِيبِيٌّ</b></p><p>أَخْبَارٌ &amp; آثار</p>') == 'نَصٌّ تَجْرِيبِيٌّ\nأَخْبَارٌ & آثار'
-    assert body_text('نَصٌّ تَجْرِيبِيٌّ') == 'نَصٌّ تَجْرِيبِيٌّ'
     parser = argparse.ArgumentParser()
     parser.add_argument('--android-jar', type=Path)
     parser.add_argument('--aapt2', type=Path, help='Optional Android resource compiler (requires --android-jar)')
@@ -49,7 +46,7 @@ def main():
     assert 'distributionSha256Sum=f397b287023acdba1e9f6fc5ea72d22dd63669d59ed4a289a29b1a76eee151c6' in wrapper_properties, 'Gradle distribution must remain pinned to the reviewed official SHA-256'
     wrapper_jar = ROOT / 'gradle/wrapper/gradle-wrapper.jar'
     assert hashlib.sha256(wrapper_jar.read_bytes()).hexdigest() == '2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046', 'Checked-in Gradle wrapper JAR must match the official Gradle 8.11.1 checksum'
-    workflow_text = (ROOT / '.github/workflows/verify-offline-translations.yml').read_text(encoding='utf-8')
+    workflow_text = (ROOT / '.github/workflows/verify-offline-content.yml').read_text(encoding='utf-8')
     assert 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' in workflow_text, 'Checkout action must stay pinned to the reviewed immutable v4 revision'
     assert 'actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961' in workflow_text, 'Java setup action must stay pinned to the reviewed immutable v5 revision'
     for android_task in (':core:lint', ':app:assembleDebug', ':app:lintDebug', ':app:assembleRelease', ':app:lintRelease', ':app:bundleRelease'):
@@ -75,8 +72,15 @@ def main():
     assert release_workflow_text.count('./gradlew --no-daemon --no-parallel') >= 2 and '--max-workers=1' in release_workflow_text, 'Signed APK/AAB packaging must stay in isolated bounded-memory Gradle phases'
     assert 'secrets.AARIS_KEYSTORE_BASE64' in release_workflow_text and 'secrets.AARIS_KEYSTORE_PASSWORD' in release_workflow_text, 'Signed release workflow must source private signing material only from repository secrets'
     assert 'apksigner" verify --verbose --print-certs' in release_workflow_text and 'jarsigner -verify' in release_workflow_text, 'Signed release workflow must verify both APK and AAB signatures'
-    capture_workflow_text = (ROOT / '.github/workflows/capture-hadeethenc.yml').read_text(encoding='utf-8')
-    assert 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' in capture_workflow_text, 'HadeethEnc capture workflow checkout must stay pinned to the reviewed immutable v4 revision'
+    # Hadith source acquisition is frozen/local-only. Provenance URLs may remain as metadata,
+    # but no repository workflow or tool may fetch Hadith content from the network.
+    for retired in (
+        '.github/workflows/capture-hadeethenc.yml',
+        'tools/acquire_hadeethenc.py',
+        'tools/acquire_sunnah_api.py',
+        'tools/check_sunnah_importer.py',
+    ):
+        assert not (ROOT / retired).exists(), f'Retired Hadith network acquisition wiring returned: {retired}'
     release_builder_text = (ROOT / 'tools/build_release.py').read_text(encoding='utf-8')
     assert "expanded = value.replace('${applicationId}', app_id)" in release_builder_text, 'Non-Gradle release builder must expand applicationId manifest placeholders'
     assert "if '${' in expanded:" in release_builder_text, 'Non-Gradle release builder must reject unknown manifest placeholders instead of packaging them literally'
@@ -112,10 +116,6 @@ def main():
     assert manifest.get('backup_quran_word_text_sha256') == manifest['sources']['data-quran/word-text/uthmani-qurancom.json'], 'Quran backup source hash drift'
     assert manifest.get('backup_quran_verified_ayahs', -1) + manifest.get('backup_quran_unverified_ayahs', -1) == 6236, 'Quran second-source coverage accounting must span all ayahs'
     assert manifest.get('backup_quran_unverified_ayahs') == manifest.get('unmapped_ayah_count'), 'Second-source mismatches must stay fail-closed with word alignment'
-    subprocess.run(
-        [sys.executable, str(ROOT / 'tools/check_sunnah_importer.py')],
-        check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
-
     translation_manifest = json.loads((assets / 'translations-manifest.json').read_text())
     translation_pack = assets / 'translations.sqlite'
     assert hashlib.sha256(translation_pack.read_bytes()).hexdigest() == translation_manifest['sqlite_sha256']
