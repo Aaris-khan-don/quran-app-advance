@@ -28,9 +28,7 @@ edition are present in the verified pack.
 
 ## Editing policy
 
-Never overwrite imported Arabic/source text to make a correction. Add a new source edition/version,
-or put Aaris-authored translation/explanation in a separate editable layer. Grades remain attributed
-assertions with grader and source version.
+Never overwrite imported Arabic/source text to make a correction. Add a new source edition/version. Hadith translations are intentionally excluded from the bundled Hadith pack. Grades remain attributed assertions with grader and source version.
 
 ## JSONL record types
 
@@ -89,23 +87,15 @@ This fallback intentionally imports **Arabic source text only**. It does not inf
 boundaries, translations, grades or commentary that the pinned source does not contain. A future
 full-catalog active pack can replace this fallback without changing the Android runtime reader.
 
-## Offline English supplements
+## Arabic-only Hadith policy
 
-The Arabic core is immutable; separately verified translation layers are attached below its
-records. The fallback order is HadeethEnc, the official Sunnah sample, IslamHouse Muslim, CTAN
-English, the pinned gurgutan bilingual snapshot, then explicitly attributed CTAN parallel
-narrations. A lower-priority source never replaces an existing English translation.
+The bundled Hadith evidence pack is Arabic-only. It keeps source Arabic, collection/record identity,
+references, vocalization provenance, and attributed grades. It deliberately excludes English,
+Urdu, Hindi, Bangla, and other Hadith translations, translated explanations, and translation
+search indexes.
 
-- `gurgutan-sunnah-ar-en/ahmad-darimi-en/` freezes 1,337 Ahmad Arabic/English pairs with unique
-  complete normalized Arabic identity. The source's 3,406 Darimi rows all have empty English;
-  `source-diagnostics.json` records that limitation rather than treating Arabic rows as bilingual.
-- `ctan-hadith/en-parallel-exact/` contains 169 Ahmad and 12 Darimi candidates with the same final
-  narrator and complete narration wording in another named source collection. The original
-  collection/record and differing outer chain remain visible, and source grades are not copied.
-  These are labelled parallel-narration English, not direct translations of the target edition.
+Quran translation packs under `source-vault/translations/` are separate and are not affected by
+this Hadith policy.
 
-Both snapshots include original Arabic evidence, unchanged published English, pinned upstream
-hashes, core hashes and license evidence. Acquisition scripts are maintainer-only; normal
-`prepare_open_hadith_data.py`, `build_hadith.py`, Android builds and app reading/search consume
-checked-in files without downloading Hadith data. See `docs/hadith-translation-audit-20260927.md`
-for actual installed counts after overlap removal and the remaining translation gaps.
+HadeethEnc remains as an Arabic-only evidence collection; only its pinned Arabic workbook is kept.
+Normal Hadith builds are fully offline and never download translation data.

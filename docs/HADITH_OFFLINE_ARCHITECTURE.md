@@ -17,8 +17,7 @@ The preparer uses the plain files only to verify record numbers and exact wordin
 missing marks or mismatches and never falls back to showing plain Arabic. Only U+200F and
 redundant whitespace are removed for layout; letters and vowel marks are retained. Commentary
 columns are preserved in the original archive but are not imported as translations or narrations.
-See [vocalization details](HADITH_VOCALIZATION_2026_09.md). The official Sunnah acquisition stages
-below remain applicable to the wider catalog/translation project, not this completed Arabic pack.
+See [vocalization details](HADITH_VOCALIZATION_2026_09.md). The bundled Hadith evidence layer is now intentionally Arabic-only; translation is not canonical stored Hadith data.
 
 ## Source acquisition rule
 
@@ -27,8 +26,7 @@ scraping or mass reproduction of entire books/collections. Their developer page 
 to the API and mentions an offline dump, but currently says that dump is not available yet.
 
 A local Aaris pack therefore accepts only a source with explicit redistribution permission for the
-specific text being imported. Arabic text, translations, grades and commentary each keep separate
-provenance because permission for one layer does not automatically cover the others.
+specific text being imported. Arabic text, grades and commentary each keep separate provenance. Non-Arabic Hadith translations are not bundled.
 
 Third-party repositories that themselves scraped Sunnah.com are not treated as a rights clearance
 merely because their code repository has an open-source license.
@@ -78,7 +76,7 @@ The generated pack uses separate tables for:
 
 - `collection`: catalog and edition metadata.
 - `book` and `chapter`: hierarchical navigation.
-- `hadith`: immutable Arabic/source text plus optional licensed translations.
+- `hadith`: immutable Arabic/source text only.
 - `hadith_reference`: alternate numbering/reference schemes.
 - `grade_assertion`: grade, grader and source/version; grades are attributed, never invented.
 - `provenance`: source hashes, licenses, pack id and builder version.
@@ -86,20 +84,14 @@ The generated pack uses separate tables for:
 Search-normalized shadows may be generated for retrieval, but display text is never silently
 rewritten.
 
-## Editorial / translation control
+## Arabic-only evidence contract
 
-Aaris may have its own editable translation or explanation layer, but it must be stored separately
-from imported source text:
+Hadith source records remain immutable Arabic evidence. The generated SQLite contains no English,
+Urdu, Hindi, Bangla, or other Hadith translation columns/tables, and no translated search context.
+If an AI translates or explains a Hadith at interaction time, that output is a generated rendering,
+not canonical source evidence and must never overwrite or masquerade as the Arabic record.
 
-```
-canonical source text      -> immutable
-licensed source translation -> immutable
-Aaris-authored translation  -> independently versioned/editable
-Aaris notes/explanation     -> independently versioned/editable
-```
-
-This allows corrections and editorial work without altering the underlying Arabic record or
-misrepresenting an upstream translation.
+Quran translations remain a separate subsystem and are unaffected by this Hadith policy.
 
 ## Packaging
 
@@ -115,7 +107,7 @@ pack format can support a one-time in-app import/download later without changing
 3. **Official acquisition path (done in code):** resumable Sunnah API client that writes a self-contained source vault; it requires an operator-supplied API key and redistribution/offline permission evidence.
 4. **Source acquisition (external prerequisite):** obtain the permission/API access and run the importer. No corpus is claimed before this succeeds.
 5. **Validation (done in code):** source hashes, Arabic text hashes, duplicate IDs, foreign keys, record/collection counts, full-catalog gate and a synthetic builder regression.
-6. **Android store/UI (done in code):** read-only checksum-verified `HadithStore`, Collection -> Book -> Chapter -> Hadith navigation, pagination and local Arabic/English/reference search; no web fallback.
+6. **Android store/UI (done in code):** read-only checksum-verified `HadithStore`, Collection -> Book -> Chapter -> Hadith navigation, pagination and local Arabic/reference search; no web fallback.
 7. **Evidence/recall (later):** integrate only after the real record identities and source versions are frozen.
 
 Until stage 3 has valid source files, Aaris must not claim that a Hadith collection is installed.

@@ -171,7 +171,7 @@ tasks.named('preBuild').configure { dependsOn rejectBundledQuranAudio }
 
 
 // Hadith is a separate immutable pack. Prefer an explicitly prepared active pack; otherwise
-// deterministically derive the bundled Arabic nine-book pack from the vendored ODbL source.
+// deterministically derive the bundled Arabic-only Hadith pack from vendored Arabic sources.
 def activeHadithSource = rootProject.file('source-vault/hadith/active')
 def vendoredHadithSource = rootProject.file('source-vault/hadith/open-hadith-data')
 def generatedHadithSource = file("$buildDir/generated/hadith-source")
@@ -180,19 +180,10 @@ def prepareVendoredHadithSource = tasks.register('prepareVendoredHadithSource') 
     inputs.files rootProject.file('tools/prepare_open_hadith_data.py'),
         rootProject.file('tools/hadeethenc_source.py'),
         rootProject.file('tools/hadeethenc_xlsx.py'),
-        rootProject.file('tools/hadeethenc_core_links.py'),
-        rootProject.file('tools/hadith_english_supplements.py'),
-        rootProject.file('tools/hadith_translation_identity.py'),
-        rootProject.file('tools/ctan_parallel_identity.py'),
         rootProject.file('tools/hadith-catalog.json')
     inputs.files rootProject.fileTree(activeHadithSource)
     inputs.dir vendoredHadithSource
     inputs.dir rootProject.file('source-vault/hadith/hadeethenc')
-    inputs.dir rootProject.file('source-vault/hadith/sunnah-official-sample')
-    inputs.dir rootProject.file('source-vault/hadith/islamhouse')
-    inputs.dir rootProject.file('source-vault/hadith/ctan-hadith')
-    inputs.dir rootProject.file('source-vault/hadith/gurgutan-sunnah-ar-en')
-    inputs.dir rootProject.file('source-vault/hadith/ibnmajah-completion')
     outputs.dir generatedHadithSource
     doLast {
         if (new File(activeHadithSource, 'manifest.json').exists()) {

@@ -1,9 +1,9 @@
-name: Capture HadeethEnc source snapshots
+name: Capture HadeethEnc Arabic source
 
 on:
   push:
     branches:
-      - upgrade/offline-trusted-translations-20260925
+      - 'change/**'
     paths:
       - .github/workflows/capture-hadeethenc.yml
   workflow_dispatch:
@@ -20,7 +20,7 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 1
-      - name: Capture official current HadeethEnc workbooks
+      - name: Capture official current HadeethEnc Arabic workbook
         run: python3 tools/acquire_hadeethenc.py
       - name: Commit immutable source snapshot
         shell: bash
@@ -33,5 +33,5 @@ jobs:
             echo "No HadeethEnc source changes."
             exit 0
           fi
-          git commit -m "Archive current official HadeethEnc translations"
+          git commit -m "Archive current official HadeethEnc Arabic source"
           git push origin "HEAD:${{ github.ref_name }}"

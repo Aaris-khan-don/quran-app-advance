@@ -77,16 +77,13 @@ public final class MainActivity extends Activity {
     private static final int EXPORT=700,IMPORT=701,OVERLAY_PERMISSION=702,NOTIFICATIONS=703,VOICE_SEARCH=704;
     private static final int SEARCH_RENDER_BATCH=8;
     private static final class HadithCardMeta {
-        final HadithStore.DisplayTranslation translation;final List<String> grades;
-        HadithCardMeta(HadithStore.DisplayTranslation translation,List<String> grades){
-            this.translation=translation;this.grades=grades==null?Collections.emptyList():grades;
-        }
+        final List<String> grades;
+        HadithCardMeta(List<String> grades){this.grades=grades==null?Collections.emptyList():grades;}
     }
     private static final class HadithDetailMeta {
-        final HadithStore.Record record;final HadithStore.DisplayTranslation translation;
-        final List<String> grades,references;
-        HadithDetailMeta(HadithStore.Record record,HadithStore.DisplayTranslation translation,List<String> grades,List<String> references){
-            this.record=record;this.translation=translation;
+        final HadithStore.Record record;final List<String> grades,references;
+        HadithDetailMeta(HadithStore.Record record,List<String> grades,List<String> references){
+            this.record=record;
             this.grades=grades==null?Collections.emptyList():grades;
             this.references=references==null?Collections.emptyList():references;
         }
@@ -467,13 +464,13 @@ public final class MainActivity extends Activity {
         if(searchCancellation!=signal)return;
         if(searchTimeout!=null)ui.removeCallbacks(searchTimeout);searchTimeout=null;searchCancellation=null;setSearchBusy(false);
     }
-    private Map<String,HadithCardMeta> prepareHadithCards(HadithStore.SearchPage response,String preferredLanguage,CancellationSignal signal){
+    private Map<String,HadithCardMeta> prepareHadithCards(HadithStore.SearchPage response,CancellationSignal signal){
         LinkedHashMap<String,HadithCardMeta> out=new LinkedHashMap<>();HadithStore store=app.hadith;
         if(store==null||response==null)return out;
         for(HadithStore.Hit hit:response.hits){
             if(Thread.currentThread().isInterrupted())throw new CancellationException();
             signal.throwIfCanceled();
-            out.put(hit.record.id,new HadithCardMeta(store.translation(hit.record,preferredLanguage),store.grades(hit.record.id)));
+            out.put(hit.record.id,new HadithCardMeta(store.grades(hit.record.id)));
         }
         return out;
     }
@@ -482,10 +479,10 @@ public final class MainActivity extends Activity {
         setSearchBusy(true);status.setText("Loading next Hadith matches…");
         if(more!=null&&more.isAttachedToWindow()){more.setEnabled(false);more.setText("Loading next 50 Hadith matches…");}
         final CancellationSignal signal=searchCancellation!=null?searchCancellation:beginSearch(generation,status);
-        final String preferredLanguage=readingLanguage();pendingSearchJobs++;
+        pendingSearchJobs++;
         searchTask=app.searchWorker.submit(()->{try{
             HadithStore.SearchPage response=app.hadith.searchPage(q,50,offset,signal);
-            Map<String,HadithCardMeta> metadata=prepareHadithCards(response,preferredLanguage,signal);
+            Map<String,HadithCardMeta> metadata=prepareHadithCards(response,signal);
             ui.post(()->{if(isDestroyed()||!searching||signal.isCanceled()||searchGeneration.get()!=generation)return;
                 if(more!=null&&more.getParent() instanceof ViewGroup)((ViewGroup)more.getParent()).removeView(more);
                 appendHadithResults(q,response,metadata,generation,list,status);if(--pendingSearchJobs==0)finishSearch(signal);
@@ -513,11 +510,8 @@ public final class MainActivity extends Activity {
         int end=Math.min(cursor+SEARCH_RENDER_BATCH,response.hits.size());
         for(HadithStore.Hit hit:response.hits.subList(cursor,end)){
             LinearLayout wrapper=column(this);list.addView(wrapper);
-            wrapper.addView(label(browse?"COLLECTION RECORD":hit.reference?"REFERENCE MATCH":hit.match.band+(hit.meaning?" MEANING MATCH":" TEXT MATCH")));
-            if(!hit.reference&&!browse){
-                if(hit.meaning)caption(wrapper,"Matched trusted translation/meaning evidence; the source Hadith is shown below.");
-                caption(wrapper,hit.match.explanation());
-            }
+            wrapper.addView(label(browse?"COLLECTION RECORD":hit.reference?"REFERENCE MATCH":hit.match.band+" TEXT MATCH"));
+            if(!hit.reference&&!browse)caption(wrapper,hit.match.explanation());
             hadithResultCard(wrapper,hit.record,metadata.get(hit.record.id));
             wrapper.addView(button("Remember this match",()->rememberSearch(true,q,hit.record.id)));
             CheckBox select=new CheckBox(this);select.setText("Select for PDF");select.setTextColor(INK);select.setMinHeight(dp(this,48));select.setChecked(selectedHadith.contains(hit.record.id));wrapper.addView(select);
@@ -541,18 +535,7 @@ public final class MainActivity extends Activity {
         HadithStore.CollectionInfo info=store.collection(record.collectionId);
         LinearLayout c=card(parent,Surface.Kind.PANEL);
         c.addView(label((info==null?record.collectionId:info.nameEn)+" · "+record.number));gap(c,10);
-        TextView ar=hadithArabic(record.matnAr==null?record.arabic:record.matnAr,Math.min(appearance.arabicSize,28));ar.setMaxLines(5);ar.setEllipsize(TextUtils.TruncateAt.END);c.addView(ar);gap(c,8);
-        HadithStore.DisplayTranslation translation=metadata==null?null:metadata.translation;
-        if(translation!=null){
-            TextView translated=text(this,translation.text,appearance.translationSize,appearance.translationInk());
-            translated.setMaxLines(4);translated.setEllipsize(TextUtils.TruncateAt.END);
-            if("ur".equals(translation.language)||"ar".equals(translation.language)){
-                translated.setTextDirection(View.TEXT_DIRECTION_RTL);translated.setGravity(Gravity.RIGHT);
-            }
-            c.addView(translated);gap(c,6);caption(c,languageName(translation.language)+" translation · "+translation.provenance);
-            if(!readingLanguage().equals(translation.language))caption(c,"Showing "+languageName(translation.language)+"; "+languageName(readingLanguage())+" is not installed for this record.");
-        }
-        else caption(c,languageName(readingLanguage())+" translation is not installed for this record.");
+        TextView ar=hadithArabic(record.arabic,Math.min(appearance.arabicSize,28));ar.setMaxLines(5);ar.setEllipsize(TextUtils.TruncateAt.END);c.addView(ar);gap(c,8);
         List<String> grades=metadata==null?Collections.emptyList():metadata.grades;if(!grades.isEmpty())caption(c,String.join(" · ",grades));
         c.setFocusable(true);c.setContentDescription((info==null?"Hadith":info.nameEn)+" "+record.number);
         c.setOnClickListener(v->hadithRecord(record.id));Glass.motion(c);
@@ -669,7 +652,6 @@ public final class MainActivity extends Activity {
 
     private void hadithRecord(String id){
         HadithStore store=app.hadith;if(store==null)return;
-        final String preferredLanguage=readingLanguage();
         int generation=beginHadithBrowse();LinearLayout page=sheet("Hadith details");
         page.addView(premiumLoading("Opening Hadith","Loading source text and local evidence…"));
         try{
@@ -677,7 +659,7 @@ public final class MainActivity extends Activity {
                 try{
                     HadithStore.Record record=store.record(id);
                     final HadithDetailMeta detail=record==null?null:new HadithDetailMeta(
-                        record,store.translation(record,preferredLanguage),store.grades(id),store.references(id));
+                        record,store.grades(id),store.references(id));
                     ui.post(()->{
                         if(!liveHadithBrowse(generation,page))return;
                         page.removeAllViews();
@@ -685,18 +667,6 @@ public final class MainActivity extends Activity {
                         HadithStore.Record recordUi=detail.record;HadithStore.CollectionInfo info=store.collection(recordUi.collectionId);
                         page.addView(label((info==null?"Hadith":info.nameEn)+" · "+recordUi.number));gap(page,10);
                         ArabicText source=hadithArabic(recordUi.arabic,appearance.arabicSize);source.setTextIsSelectable(true);page.addView(source);gap(page,14);
-                        HadithStore.DisplayTranslation translation=detail.translation;
-                        if(translation!=null){
-                            TextView translated=text(this,translation.text,appearance.translationSize,appearance.translationInk());translated.setTextIsSelectable(true);
-                            if("ur".equals(translation.language)||"ar".equals(translation.language)){
-                                translated.setTextDirection(View.TEXT_DIRECTION_RTL);translated.setGravity(Gravity.RIGHT);
-                            }
-                            page.addView(translated);gap(page,8);caption(page,languageName(translation.language)+" translation · "+translation.provenance);gap(page,10);
-                            if(!preferredLanguage.equals(translation.language))caption(page,"Showing "+languageName(translation.language)+"; "+languageName(preferredLanguage)+" is not installed for this record.");
-                        }else{
-                            caption(page,languageName(preferredLanguage)+" translation is not installed for this record · Arabic source text only.");gap(page,10);
-                        }
-                        if(recordUi.narrator!=null&&!recordUi.narrator.trim().isEmpty())caption(page,"Narrator: "+recordUi.narrator);
                         if(!detail.grades.isEmpty()){gap(page,12);page.addView(label("GRADING"));for(String grade:detail.grades)caption(page,grade);}
                         if(!detail.references.isEmpty()){gap(page,12);page.addView(label("REFERENCES"));for(String ref:detail.references)caption(page,ref);}
                         gap(page,12);caption(page,"Source record: "+recordUi.sourceRef+"\nPack: "+store.packId+" · "+store.contentVersion);
@@ -1851,7 +1821,7 @@ public final class MainActivity extends Activity {
                 status.setText("Searching offline"+scope+"…");
                 LinearLayout quranList=column(this),hadithList=column(this);list.addView(quranList);list.addView(hadithList);
                 final CancellationSignal signal=beginSearch(generation,status);
-                final String preferredHadithLanguage=readingLanguage(),resultTranslationId=translationId;
+                final String resultTranslationId=translationId;
                 pendingCorpora=(intent.quran?1:0)+(intent.hadith?1:0);pendingSearchJobs=pendingCorpora;
                 Runnable finished=()->{
                     if(searchGeneration.get()!=generation||signal.isCanceled())return;
@@ -1862,7 +1832,7 @@ public final class MainActivity extends Activity {
                 if(intent.hadith)searchTask=app.searchWorker.submit(()->{
                     try {
                         HadithStore.SearchPage result=app.hadith==null?null:app.hadith.searchPage(q,50,0,signal);
-                        Map<String,HadithCardMeta> metadata=result==null?Collections.emptyMap():prepareHadithCards(result,preferredHadithLanguage,signal);
+                        Map<String,HadithCardMeta> metadata=result==null?Collections.emptyMap():prepareHadithCards(result,signal);
                         ui.post(()->{if(isDestroyed()||!searching||signal.isCanceled()||searchGeneration.get()!=generation)return;
                             hadithList.addView(label("HADITH"));
                             if(result==null){
@@ -2261,15 +2231,14 @@ public final class MainActivity extends Activity {
         page.addView(button("Preview & compare selected records",()->{
             if(count<2||count>10){toast("Select 2–10 search results to compare here. PDF export can include more.");return;}
             if(comparison.getChildCount()==0&&hadith){
-                int generation=beginHadithBrowse();comparison.addView(premiumLoading("Preparing comparison","Loading local translations and grades…"));comparison.setVisibility(View.VISIBLE);
-                final String preferredLanguage=readingLanguage();
+                int generation=beginHadithBrowse();comparison.addView(premiumLoading("Preparing comparison","Loading Arabic source evidence and grades…"));comparison.setVisibility(View.VISIBLE);
                 try{
                     hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
                         try{
                             LinkedHashMap<String,HadithCardMeta> metadata=new LinkedHashMap<>();
                             for(HadithStore.Hit hit:hits){
                                 if(Thread.currentThread().isInterrupted())throw new CancellationException();
-                                metadata.put(hit.record.id,new HadithCardMeta(app.hadith.translation(hit.record,preferredLanguage),app.hadith.grades(hit.record.id)));
+                                metadata.put(hit.record.id,new HadithCardMeta(app.hadith.grades(hit.record.id)));
                             }
                             ui.post(()->{
                                 if(!liveHadithBrowse(generation,comparison)||dialog==null||!dialog.isShowing())return;
@@ -2279,9 +2248,6 @@ public final class MainActivity extends Activity {
                                     HadithStore.Record r=hit.record;HadithStore.CollectionInfo info=app.hadith.collection(r.collectionId);HadithCardMeta meta=metadata.get(r.id);
                                     LinearLayout card=card(comparison,Surface.Kind.PANEL);card.addView(label((info==null?r.collectionId:info.nameEn)+" · "+r.number+" ["+r.id+"]"));
                                     caption(card,ResearchExport.hadithRetrievalLabel(hit));card.addView(hadithArabic(r.arabic,25));
-                                    HadithStore.DisplayTranslation t=meta==null?null:meta.translation;
-                                    if(t!=null){TextView translated=text(this,t.text,appearance.translationSize,appearance.translationInk());translated.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);card.addView(translated);caption(card,languageName(t.language)+" translation · "+t.provenance);}
-                                    else caption(card,languageName(preferredLanguage)+" translation is not installed for this record · Arabic source text only.");
                                     List<String> grades=meta==null?Collections.emptyList():meta.grades;caption(card,grades.isEmpty()?"No individual grading is recorded in this pack.":String.join("\n",grades));
                                 }
                             });
@@ -2304,13 +2270,13 @@ public final class MainActivity extends Activity {
             if(!app.researchPdfBusy.compareAndSet(false,true)){toast("PDF is being prepared…");return;}
             app.notifyOperationChanged();
             final String researchPrompt=ResearchExport.prompt(template.getSelectedItemPosition(),custom.getText().toString());
-            final String query=hadith?hadithQuery:searchQuery,edition=translationId,lang=readingLanguage();
+            final String query=hadith?hadithQuery:searchQuery,edition=translationId;
             final Context appContext=getApplicationContext();final QuranApp application=app;final ContentStore source=content;
             final TranslationStore translationStore=app.translations;final HadithStore hadithStore=app.hadith;
             dialog.dismiss();toast("Preparing PDF on your phone…");
             try{application.io.execute(()->{
                 try{
-                    byte[] bytes=hadith?ResearchExport.hadith(appContext,hadithStore,hits,lang,query,researchPrompt):ResearchExport.quran(appContext,source,translationStore,edition,ayahs,matches,query,researchPrompt);
+                    byte[] bytes=hadith?ResearchExport.hadith(appContext,hadithStore,hits,query,researchPrompt):ResearchExport.quran(appContext,source,translationStore,edition,ayahs,matches,query,researchPrompt);
                     Uri uri=ResearchFiles.write(appContext,bytes);application.publishResearchPdf(uri,researchPrompt);
                 }catch(Exception e){application.publishResearchPdfFailure("PDF could not be created. Try fewer records.");}
                 finally{application.researchPdfBusy.set(false);application.notifyOperationChanged();}

@@ -2,8 +2,7 @@
 """One-time maintainer capture of official HadeethEnc XLSX snapshots.
 
 This tool is intentionally NOT part of the Android/Gradle build. It downloads source bytes only
-for maintainers, validates the official host/version/XLSX container, writes all languages
-transactionally, and records SHA-256 provenance. Runtime builds consume only checked-in snapshots.
+for maintainers, validates the official Arabic host/version/XLSX container, and records SHA-256 provenance. Runtime builds consume only the checked-in Arabic snapshot.
 """
 from __future__ import annotations
 
@@ -28,9 +27,6 @@ DEST = ROOT / "source-vault" / "hadith" / "hadeethenc" / "current"
 OFFICIAL_HOST = "hadeethenc.com"
 LANGUAGES = {
     "ar": {"name": "Arabic", "minimum_version": "1.7.0"},
-    "en": {"name": "English", "minimum_version": "1.25.0"},
-    "ur": {"name": "Urdu", "minimum_version": "1.36.0"},
-    "hi": {"name": "Hindi", "minimum_version": "1.59.0"},
 }
 VERSION_RE = re.compile(r"HadeethEnc\.com_([a-z]+)-v([0-9]+(?:\.[0-9]+)*)\.xlsx$", re.I)
 
@@ -123,11 +119,8 @@ def main() -> None:
     languages = [value.lower() for value in args.languages]
     if len(languages) != len(set(languages)) or any(code not in LANGUAGES for code in languages):
         raise SystemExit("Languages must be unique members of: " + ", ".join(LANGUAGES))
-    if set(languages) != set(LANGUAGES) or len(languages) != len(LANGUAGES):
-        raise SystemExit(
-            "A published HadeethEnc snapshot must capture ar, en, ur and hi together; "
-            "partial source manifests are refused."
-        )
+    if languages != ["ar"]:
+        raise SystemExit("A published HadeethEnc snapshot must be Arabic-only.")
 
     DEST.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="hadeethenc-", dir=DEST.parent) as scratch:
@@ -137,7 +130,7 @@ def main() -> None:
             temp = scratch / f"{language}.xlsx"
             records.append(fetch(language, temp))
 
-        # Only publish after every requested language succeeds and validates.
+        # Publish only after the Arabic workbook succeeds and validates.
         for record in records:
             shutil.move(str(scratch / f"{record['language']}.xlsx"), DEST / f"{record['language']}.xlsx")
         manifest = {
@@ -147,7 +140,7 @@ def main() -> None:
             "terms_url": "https://hadeethenc.com/en",
             "policy_url": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
             "runtime_network_required": False,
-            "content_policy": "Original source text is stored unchanged; source/version must stay visible and newer official versions must replace the active snapshot.",
+            "content_policy": "Arabic source text only; no translated HadeethEnc payload is stored in the Hadith pack.",
             "languages": records,
         }
         (DEST / "manifest.json").write_text(

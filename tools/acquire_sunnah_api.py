@@ -9,6 +9,7 @@ The script intentionally defaults to fail-closed behavior:
 - no API key on disk;
 - no source pack without a permission file;
 - no silent missing Arabic;
+- Hadith text output is Arabic-only; non-Arabic API bodies are never written to the normalized pack;
 - no duplicate canonical IDs;
 - no final manifest until every discovered collection finishes.
 """
@@ -328,75 +329,49 @@ def normalize_collection(folder: Path, group_by_title, edition, source_version, 
             arabic = text_for(languages, "ar", "ara", "arabic")
             if not arabic:
                 raise ValueError(f"{slug}:{number}: official API response has no Arabic body")
-            english = text_for(languages, "en")
-            urdu = text_for(languages, "ur")
-            bangla = text_for(languages, "bn")
-            if english:
-                language_coverage.add("en")
-            if urdu:
-                language_coverage.add("ur")
-            if bangla:
-                language_coverage.add("bn")
-
-            # Preserve every additional official API language (including Hindi if exposed)
-            # in the generic translation layer rather than changing the stable Hadith table.
-            supplemental = {}
-            for language, variant in sorted(languages.items()):
-                if language in {"ar", "en", "ur", "bn"}:
-                    continue
-                body = variant.get("body")
-                if not isinstance(body, str) or not body.strip():
-                    continue
-                rendered = body_text(body)
-                if not rendered:
-                    continue
-                supplemental[language] = rendered
-                language_coverage.add(language)
-
+            arabic_variant = (
+                languages.get("ar") or languages.get("ara") or languages.get("arabic") or {}
+            )
             references = [{"scheme": "sunnah-api-ref", "value": f"{slug}:{number}"}]
+            urn = arabic_variant.get("urn")
+            if urn is not None:
+                references.append({"scheme": "sunnah-api-urn-ar", "value": str(urn)})
+
             grades = []
             grade_seen = set()
-            for lang, variant in languages.items():
-                urn = variant.get("urn")
-                if urn is not None:
-                    references.append({"scheme": f"sunnah-api-urn-{lang}", "value": str(urn)})
-                for grade in variant.get("grades") or []:
-                    grader = str(grade.get("graded_by") or "").strip()
-                    value = str(grade.get("grade") or "").strip()
-                    if not grader or not value or (grader, value) in grade_seen:
-                        continue
-                    grade_seen.add((grader, value))
-                    gid = hashlib.sha256(f"{slug}|{number}|{grader}|{value}|{source_version}".encode()).hexdigest()[:24]
-                    grades.append({
-                        "id": f"G:{gid}", "grade": value, "grader": grader, "source_version": source_version
-                    })
+            for grade in arabic_variant.get("grades") or []:
+                grader = str(grade.get("graded_by") or "").strip()
+                value = str(grade.get("grade") or "").strip()
+                if not grader or not value or (grader, value) in grade_seen:
+                    continue
+                grade_seen.add((grader, value))
+                gid = hashlib.sha256(
+                    f"{slug}|{number}|{grader}|{value}|{source_version}".encode()
+                ).hexdigest()[:24]
+                grades.append({
+                    "id": f"G:{gid}",
+                    "grade": value,
+                    "grader": grader,
+                    "source_version": source_version,
+                })
 
             chapter_fk = None
             if book_number and chapter_id and (book_number, chapter_id) in chapter_ids:
                 chapter_fk = f"{slug}:book:{book_number}:chapter:{chapter_id}"
             book_fk = f"{slug}:book:{book_number}" if book_number else None
             hid = f"H:{slug}:{edition}:{book_number or '0'}:{number}"
-            editorial = [
-                {
-                    "id": f"{hid}:T:{language}:{source_version}",
-                    "language": language,
-                    "text": text,
-                    "revision": source_version,
-                    "status": "released",
-                    "source_ref": f"sunnah-api:{slug}:{number}:{language}",
-                }
-                for language, text in supplemental.items()
-            ]
             out.write(compact({
-                "type": "hadith", "id": hid, "collection_id": slug,
-                "book_id": book_fk, "chapter_id": chapter_fk, "record_number": number,
-                "record_kind": "hadith", "arabic": arabic,
-                "english": english,
-                "urdu": urdu,
-                "bangla": bangla,
+                "type": "hadith",
+                "id": hid,
+                "collection_id": slug,
+                "book_id": book_fk,
+                "chapter_id": chapter_fk,
+                "record_number": number,
+                "record_kind": "hadith",
+                "arabic": arabic,
                 "source_ref": f"sunnah-api:{slug}:{number}",
-                "references": references, "grades": grades,
-                "editorial_translations": editorial,
+                "references": references,
+                "grades": grades,
             }) + "\n")
             count += 1
     return slug, title_en, count, sorted(language_coverage)
