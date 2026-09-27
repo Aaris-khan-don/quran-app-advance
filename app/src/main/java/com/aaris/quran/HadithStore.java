@@ -287,7 +287,7 @@ final class HadithStore implements AutoCloseable {
     };
     List<Record> search(String query,int limit){List<Record> out=new ArrayList<>();for(Hit hit:searchPage(query,limit,0).hits)out.add(hit.record);return out;}
     private volatile SearchPage cachedText;
-    private static final int RECALL_CANDIDATE_LIMIT=400;
+    static final int RECALL_CANDIDATE_LIMIT=400;
     SearchPage searchPage(String query,int limit,int offset){return searchPage(query,limit,offset,new CancellationSignal());}
     SearchPage searchPage(String query,int limit,int offset,CancellationSignal signal){
         return searchPage(query,limit,offset,signal,HadithSearchPlan.CANDIDATE_LIMIT);
