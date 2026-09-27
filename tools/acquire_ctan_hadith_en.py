@@ -144,10 +144,15 @@ def parse_def(text: str, expected_collection: str, source_file: str) -> list[dic
         try:
             trans=clean_translation(raw_trans)
         except ValueError as exc:
-            controls=sorted(set(re.findall(r"\\\\[A-Za-z@]+",raw_trans)))
+            controls=sorted(set(re.findall(r"\\[A-Za-z@]+",raw_trans)))
+            first=re.search(r"\\[A-Za-z@]+",raw_trans)
+            around=(
+                raw_trans[max(0,first.start()-120):min(len(raw_trans),first.end()+180)]
+                if first else raw_trans[:360]
+            )
             raise ValueError(
                 f"{source_file}: row {number}: {exc}; controls={controls}; "
-                f"snippet={raw_trans[:240]!r}"
+                f"context={around!r}"
             ) from exc
         grade=(
             parse_macro_arg(body,"hadithgrade").strip()
