@@ -6,7 +6,6 @@ import com.aaris.quran.core.TextMatch;
 import com.aaris.quran.core.HadithQuery;
 import com.aaris.quran.core.HadithSearchPlan;
 import com.aaris.quran.core.HadithRecallQuery;
-import com.aaris.quran.core.LongQuery;
 import android.os.CancellationSignal;
 import java.util.concurrent.CancellationException;
 import android.database.Cursor;
@@ -298,8 +297,6 @@ final class HadithStore implements AutoCloseable {
         if(raw.isEmpty()||db==null)return new SearchPage(raw,Collections.emptyList(),0,start);
         SearchPage cached=cachedText;
         if(cached!=null&&cached.query.equals(raw))return slice(cached,cap,start);
-        LongQuery.Plan longPlan=LongQuery.plan(raw);
-        if(longPlan.segmented)return longSearchPage(raw,longPlan,cap,start,signal);
         HadithQuery intent=HadithQuery.parse(raw,collectionAliases);
         if(intent.isReference()||raw.startsWith("H:")||intent.isCollectionBrowse())
             return referencePage(intent,cap,start,signal);
@@ -358,7 +355,10 @@ final class HadithStore implements AutoCloseable {
         LinkedHashMap<String,Hit> best=new LinkedHashMap<>();
         Map<String,Integer> support=new HashMap<>();Map<String,Double> fusion=new HashMap<>();
         boolean limited=plan.sourceWindows>plan.probes.size();
-        for(String probe:plan.probes){
+        List<String> probes=new ArrayList<>(plan.probes);
+        String globalProbe=globalRecallProbe(intent,signal);
+        if(!globalProbe.isEmpty()&&!probes.contains(globalProbe))probes.add(globalProbe);
+        for(String probe:probes){
             cancelSearch(signal);
             String scoped=intent.collectionId!=null?intent.collectionId+" "+probe:
                 intent.sahihCollections?"sahih "+probe:probe;
@@ -387,32 +387,34 @@ final class HadithStore implements AutoCloseable {
         cachedText=complete;return slice(complete,cap,offset);
     }
 
-    private SearchPage longSearchPage(String raw,LongQuery.Plan plan,int cap,int offset,CancellationSignal signal){
-        LinkedHashMap<String,Hit> best=new LinkedHashMap<>();Map<String,Integer> support=new HashMap<>();
-        boolean limited=plan.sourceWindows>plan.windows.size();
-        for(String window:plan.windows){
-            cancelSearch(signal);
-            SearchPage page=searchPage(window,200,0,signal);
-            limited|=page.limited||page.total>page.hits.size();
-            HashSet<String> counted=new HashSet<>();
-            for(Hit hit:page.hits){
-                cancelSearch(signal);
-                if(counted.add(hit.record.id))support.merge(hit.record.id,1,Integer::sum);
-                Hit previous=best.get(hit.record.id);
-                if(previous==null||ORDER.compare(hit,previous)<0)best.put(hit.record.id,hit);
+    /**
+     * One bounded corpus-aware probe rescues memories whose correct words are far apart or badly
+     * reordered. Only tokens that actually occur in the Arabic Hadith vocabulary are eligible, so
+     * invented/noisy words cannot crowd out useful anchors. This never consults translation data.
+     */
+    private String globalRecallProbe(HadithQuery intent,CancellationSignal signal){
+        List<String> terms=TextMatch.tokens(intent.text);
+        if(terms.size()<=HadithRecallQuery.DIRECT_TOKENS)return "";
+        LinkedHashMap<String,Integer> first=new LinkedHashMap<>();
+        for(int i=0;i<terms.size();i++)first.putIfAbsent(terms.get(i),i);
+        Map<String,Double> rarity=new HashMap<>();List<String> known=new ArrayList<>();
+        for(String term:first.keySet()){
+            cancelSearch(signal);int df=0;
+            try(Cursor c=db.rawQuery("SELECT df FROM search_vocabulary WHERE token=?",new String[]{term},signal)){
+                if(c.moveToFirst())df=c.getInt(0);
+            }
+            if(df>0){
+                known.add(term);
+                rarity.put(term,Math.log(1.+recordCount/(double)df));
             }
         }
-        List<Hit> merged=new ArrayList<>(best.values());
-        merged.sort((a,b)->{
-            int c=Boolean.compare(b.reference,a.reference);if(c!=0)return c;
-            c=TextMatch.compareHadith(a.match,a.record.collectionId,b.match,b.record.collectionId);if(c!=0)return c;
-            c=Integer.compare(support.getOrDefault(b.record.id,0),support.getOrDefault(a.record.id,0));if(c!=0)return c;
-            c=Boolean.compare(a.meaning,b.meaning);if(c!=0)return c;
-            c=a.record.collectionId.compareTo(b.record.collectionId);if(c!=0)return c;
-            return a.record.id.compareTo(b.record.id);
-        });
-        SearchPage complete=new SearchPage(raw,Collections.unmodifiableList(merged),merged.size(),0,limited);
-        cachedText=complete;return slice(complete,cap,offset);
+        if(known.size()<3)return "";
+        known.sort(Comparator.comparingDouble((String t)->rarity.getOrDefault(t,0.)).reversed()
+            .thenComparingInt(first::get));
+        Set<String> selected=new HashSet<>(known.subList(0,Math.min(HadithRecallQuery.DIRECT_TOKENS,known.size())));
+        List<String> ordered=new ArrayList<>();
+        for(String term:first.keySet())if(selected.contains(term))ordered.add(term);
+        return ordered.size()<3?"":String.join(" ",ordered);
     }
     private MatchChoice bestMatch(Record record,List<String> terms,Map<String,List<String>> repairs,Map<String,Double> weights,CancellationSignal signal){
         cancelSearch(signal);
