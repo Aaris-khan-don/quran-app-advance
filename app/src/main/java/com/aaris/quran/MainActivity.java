@@ -88,7 +88,6 @@ public final class MainActivity extends Activity {
             this.references=references==null?Collections.emptyList():references;
         }
     }
-    }
     private static final class WordAudioDownloadUi implements QuranAudioDownloadManager.Listener {
         private final WeakReference<MainActivity> owner;
         private final int requestedSurah;
