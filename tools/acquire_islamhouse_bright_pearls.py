@@ -148,9 +148,9 @@ def parse_bridge(data,expected_name):
         if not s: continue
         if s.startswith("{"):
             meta_start=no-1; break
-        m=re.match(r"^(\d+)\s*\|\s*(.*)$",s,re.S)
+        m=re.match(r"^(\d+(?:\.\d+)?)\s*\|\s*(.*)$",s,re.S)
         if not m: raise ValueError(f"bad bridge line {no} in {expected_name}")
-        key=int(m.group(1)); val=m.group(2).strip()
+        key=m.group(1); val=m.group(2).strip()
         if not val or key in out: raise ValueError(f"empty/duplicate bridge row {no}")
         out[key]=val
     if meta_start is None: raise ValueError(f"metadata trailer missing: {expected_name}")
