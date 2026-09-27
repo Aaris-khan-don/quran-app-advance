@@ -362,8 +362,13 @@ final class AppearanceStudio {
         controls.addView(layerCard(7),new LinearLayout.LayoutParams(-1,dp(activity,54)));
 
         title("Color theme");
-        int[] spectrum={0xffd64b5c,0xffe9853f,0xffe3bd38,0xff35a66f,0xff3f7ce8,0xff4d55b9,0xff9b63d7};
-        String[] spectrumNames={"Red","Orange","Yellow","Green","Blue","Indigo","Violet"};
+        int[] spectrum={
+            0xffd64b5c,0xffe9853f,0xffd99a32,0xffe3bd38,0xff35a66f,0xff2ca58d,
+            0xff2aa9c7,0xff3f7ce8,0xff4d55b9,0xff9b63d7,0xffd45f93
+        };
+        String[] spectrumNames={
+            "Red","Orange","Amber","Yellow","Green","Teal","Cyan","Blue","Indigo","Violet","Rose"
+        };
         int[] neutrals={0xff050505,0xff7d858c,0xfff7f8fa};String[] neutralNames={"Black","Gray","White"};
         HorizontalScrollView palette=new HorizontalScrollView(activity);palette.setHorizontalScrollBarEnabled(false);palette.setFillViewport(true);
         LinearLayout dots=row(activity);dots.setGravity(Gravity.CENTER_VERTICAL);dots.setClipToPadding(false);
