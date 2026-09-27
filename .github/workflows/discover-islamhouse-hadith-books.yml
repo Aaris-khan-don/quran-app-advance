@@ -1,0 +1,56 @@
+name: Discover IslamHouse Hadith books
+
+on:
+  push:
+    branches: [research/islamhouse-hadith-books-20260927]
+    paths:
+      - '.github/workflows/discover-islamhouse-hadith-books.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: '3.12'
+      - name: Scan official IslamHouse English book catalog
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          base="https://api3.islamhouse.com/v3/paV29H2gm56kvLPy"
+          needles=("abu dawud","abu dawood","abi dawud","tirmidhi","termidhi","sunan","hadith","hadeeth","bukhari","muslim")
+          hits=[]
+          for page in range(1, 12):
+              url=f"{base}/main/books/en/en/{page}/100/json"
+              req=urllib.request.Request(url,headers={"User-Agent":"Aaris-Quran-SourceVault/1.0"})
+              with urllib.request.urlopen(req,timeout=60) as r:
+                  payload=json.load(r)
+              rows=payload.get("data",payload if isinstance(payload,list) else [])
+              if not rows:
+                  break
+              for row in rows:
+                  title=str(row.get("title") or "")
+                  desc=str(row.get("description") or "")
+                  full=str(row.get("full_description") or "")
+                  hay=(title+" "+desc+" "+full).lower()
+                  if any(n in hay for n in needles):
+                      hits.append({
+                          "id":row.get("id"),
+                          "source_id":row.get("source_id"),
+                          "title":title,
+                          "description":desc[:500],
+                          "api_url":row.get("api_url"),
+                          "attachments":row.get("attachments") or [],
+                          "authors":row.get("prepared_by") or row.get("authors") or [],
+                      })
+          print("ISLAMHOUSE_HADITH_DISCOVERY_BEGIN")
+          print(json.dumps(hits,ensure_ascii=False,indent=2))
+          print("ISLAMHOUSE_HADITH_DISCOVERY_END")
+          print("MATCH_COUNT",len(hits))
+          PY
