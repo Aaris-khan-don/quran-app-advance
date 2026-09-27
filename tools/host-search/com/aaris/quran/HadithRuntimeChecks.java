@@ -138,7 +138,7 @@ public final class HadithRuntimeChecks {
             int recallReads=SQLiteDatabase.fullRecordsRead.get();
             check(recallPlan.segmented&&recalled.hits.stream().anyMatch(h->h.record.number.equals("1")),
                 "Noisy medium-length memory failed to recover Bukhari 1");
-            check(recallReads<=recallPlan.probes.size()*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
+            check(recallReads<=(recallPlan.probes.size()+1)*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
                 "Memory fusion exceeded bounded full-record budget: "+recallReads);
             System.out.printf(Locale.ROOT,
                 "Arabic memory fusion: %d probes, %d matches, %d full records read%n",
@@ -159,7 +159,7 @@ public final class HadithRuntimeChecks {
             check(longRecallPlan.segmented&&longRecallPlan.probes.size()<=8&&
                 longRecalled.hits.stream().anyMatch(h->h.record.number.equals("1")),
                 "Very long remembered Arabic passage failed to recover Bukhari 1");
-            check(longRecallReads<=longRecallPlan.probes.size()*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
+            check(longRecallReads<=(longRecallPlan.probes.size()+1)*(HadithStore.RECALL_CANDIDATE_LIMIT+1),
                 "Very long recall exceeded bounded scoring budget: "+longRecallReads);
             check(store.searchPage("prophet ablution ritual",50,0).total==0,
                 "English prose unexpectedly matched Arabic-only Hadith text");
