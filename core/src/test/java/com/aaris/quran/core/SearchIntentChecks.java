@@ -130,6 +130,8 @@ public final class SearchIntentChecks {
         check(Arabic.lightFormRelated("النيات","وبالنيات"),"Arabic attached clitic should match its simple form");
         check(Arabic.lightFormRelated("الاعمال","فالاعمال"),"Arabic conjunction/article shadow missing");
         check(!Arabic.lightFormRelated("النيات","الصلاة"),"Arabic light stemming became over-aggressive");
+        check(!Arabic.lightFormRelated("سعيد","عيد"),"Single-letter clitic stripping damaged a short lexical word");
+        check(!Arabic.lightFormRelated("كتاب","تاب"),"Short lexical kaf was mistaken for an attached clitic");
 
         TextMatch reordered=TextMatch.compare(
             TextMatch.tokens("بالنيات انما الاعمال"),
