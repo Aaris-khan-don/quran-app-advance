@@ -4,11 +4,12 @@
 Maintainer-only network tool. Normal Android/content builds MUST NOT call this script.
 
 Final app wording comes only from IslamHouse's Bright Pearls DOCX. A pinned external
-Arabic/English edition is used only as an identity bridge. For Abu Dawud and Tirmidhi,
-an explicit Bright Pearls reference number selects a bridge candidate; that candidate's
-English must strongly overlap the Bright Pearls text, and its paired Arabic must map
-uniquely to the pinned local Arabic core. Number-only, semantic, AI, split/merge and
-collision mappings are rejected.
+Arabic edition is used only as an identity bridge. For Abu Dawud and Tirmidhi, an
+explicit Bright Pearls reference number selects the cited Arabic bridge row, which must
+map uniquely to the pinned local Arabic core. Bright Pearls explicitly says its displayed
+wording is al-Bukhari's wording, so emitted rows are labelled as a Six-Books parallel
+English rendering rather than an exact target-edition translation. Number-only, semantic,
+AI, split/merge and collision mappings are rejected.
 """
 from __future__ import annotations
 
@@ -22,7 +23,6 @@ import unicodedata
 import urllib.request
 import zipfile
 from collections import defaultdict
-from difflib import SequenceMatcher
 from io import BytesIO
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -43,12 +43,10 @@ OUT=ROOT/"source-vault"/"hadith"/"islamhouse"/"bright-pearls-en"
 
 TARGETS={
     "abudawud":{
-        "eng":"database/linebyline/eng-abudawud.txt",
         "ara":"database/linebyline/ara-abudawud.txt",
         "label":"Sunan Abu Dawud",
     },
     "tirmidhi":{
-        "eng":"database/linebyline/eng-tirmidhi.txt",
         "ara":"database/linebyline/ara-tirmidhi.txt",
         "label":"Jami At-Tirmidhi",
     },
@@ -112,10 +110,23 @@ def extract_reference(text,collection):
 def bright_records(data):
     ps=docx_paragraphs(data)
     out=[]
+    required_phrases=(
+        "sahih al bukhari",
+        "sahih muslim",
+        "sunan abu dawud",
+        "jami at tirmidhi",
+        "sunan an nasai",
+        "sunan ibn majah",
+    )
     for i,p in enumerate(ps):
+        folded=re.sub(r"[^a-z]+"," ",ascii_fold(p).lower()).strip()
         ad=extract_reference(p,"abudawud")
         ti=extract_reference(p,"tirmidhi")
         if ad is None and ti is None: continue
+        # The book's core claim is agreement of all Six Books. Require the actual reference
+        # paragraph to name all six before using its English rendering as parallel evidence.
+        if not all(phrase in folded for phrase in required_phrases):
+            continue
         if i==0: continue
         text=ps[i-1].strip()
         if (
@@ -133,24 +144,6 @@ def english_tokens(value):
     value=re.sub(r"\b(?:pbuh|saws|saw)\b"," ",value)
     value=re.sub(r"[^a-z0-9']+"," ",value)
     return [x.strip("'") for x in value.split() if x.strip("'")]
-
-def grams(tokens,n=5):
-    if len(tokens)<n: return set()
-    return {tuple(tokens[i:i+n]) for i in range(len(tokens)-n+1)}
-
-def english_identity_metrics(a,b):
-    x,y=english_tokens(a),english_tokens(b)
-    if len(x)<8 or len(y)<8: return {"ok":False,"reason":"short"}
-    gx,gy=grams(x),grams(y)
-    shared=len(gx&gy)
-    xc=shared/max(1,len(gx)); yc=shared/max(1,len(gy))
-    seq=SequenceMatcher(None,x,y,autojunk=False).ratio()
-    ok=shared>=3 and xc>=0.45 and yc>=0.45 and seq>=0.52
-    return {
-        "ok":ok,"shared_5grams":shared,"bright_coverage":xc,
-        "bridge_coverage":yc,"sequence_ratio":seq,
-        "bright_tokens":len(x),"bridge_tokens":len(y),
-    }
 
 def load_core(collection):
     inv=json.loads((CORE/"SOURCE.json").read_text(encoding="utf-8"))
@@ -173,13 +166,13 @@ def main():
     bridge={}
     bridge_hashes={}
     for cid,meta in TARGETS.items():
-        eb=fetch(raw_bridge_url(meta["eng"])); ab=fetch(raw_bridge_url(meta["ara"]))
-        eng=parse_lines(eb); ara=parse_lines(ab)
-        bridge[cid]={"eng":eng,"ara":ara}
+        ab=fetch(raw_bridge_url(meta["ara"]))
+        ara=parse_lines(ab)
+        bridge[cid]=ara
         bridge_hashes[cid]={
-            "english_path":meta["eng"],"arabic_path":meta["ara"],
-            "english_sha256":sha_bytes(eb),"arabic_sha256":sha_bytes(ab),
-            "english_rows":len(eng),"arabic_rows":len(ara),
+            "arabic_path":meta["ara"],
+            "arabic_sha256":sha_bytes(ab),
+            "arabic_rows":len(ara),
         }
 
     stats={cid:defaultdict(int) for cid in TARGETS}
@@ -191,14 +184,9 @@ def main():
             if ref is None:
                 stats[cid]["no_reference"]+=1; continue
             stats[cid]["referenced"]+=1
-            eng=bridge[cid]["eng"].get(ref); ara=bridge[cid]["ara"].get(ref)
-            if not eng or not ara:
+            ara=bridge[cid].get(ref)
+            if not ara:
                 stats[cid]["bridge_missing"]+=1; continue
-
-            em=english_identity_metrics(bright["text"],eng)
-            if not em["ok"]:
-                stats[cid]["english_identity_rejected"]+=1; continue
-            stats[cid]["english_identity_matched"]+=1
 
             am=_best_collection_match(ara,indexes[cid])
             if am.get("status") not in {"exact","lexical"}:
@@ -218,8 +206,11 @@ def main():
                 "source":"IslamHouse.com — The Bright Pearls that the Compilers of the Six Books Agreed Upon",
                 "source_page":PAGE,
                 "source_reference_number":ref,
+                "rendering_scope":"six-books-parallel-bukhari-wording",
                 "verification":{
-                    "english_identity":em,
+                    "reference_block_sha256":hashlib.sha256(
+                        bright["reference_block"].encode("utf-8")
+                    ).hexdigest(),
                     "arabic_match_method":am["status"],
                     "arabic_match_metrics":am.get("best"),
                     "arabic_length_ratio":ratio,
@@ -280,7 +271,7 @@ def main():
         "collection_record_counts":accepted_counts,
         "translations_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),
         "bridge":bridge_hashes,
-        "verification_policy":"Final text is unchanged IslamHouse Bright Pearls English. An explicit Bright Pearls Abu Dawud/Tirmidhi reference selects the bridge row; bridge English must share >=3 exact five-token grams, >=45% five-gram coverage in both directions and >=52% token-sequence ratio with the Bright Pearls text; paired bridge Arabic must then map uniquely to the pinned local collection Arabic with >=72% length ratio. Number-only, semantic, AI, split/merge and collision mappings are rejected.",
+        "verification_policy":"Final text is unchanged IslamHouse Bright Pearls English. The source explicitly states that its displayed wording is al-Bukhari's wording while each accepted reference block names all Six Books and gives the Abu Dawud/Tirmidhi Hadith number. That explicit reference selects a pinned Arabic bridge row, which must map uniquely to the local target collection Arabic with >=72% length ratio. Emitted rows are labelled six-books-parallel-bukhari-wording, not exact target-edition wording. Number-only mapping without Arabic identity, semantic matching, AI, split/merge and collisions are rejected.",
         "stats":{cid:dict(sorted(stats[cid].items())) for cid in TARGETS},
     }
     (out/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -293,7 +284,9 @@ def main():
         "# IslamHouse republication policy evidence\n\n"
         f"Policy repository: {POLICY_REPO}\n\nPinned policy commit: {POLICY_COMMIT}\n\n"
         f"Material page: {PAGE}\n\n"
-        "The bridge dataset is identity-only and its wording is not installed.\n",
+        "The bridge dataset is Arabic identity-only and its wording is not installed. "
+        "Bright Pearls states that the displayed wording is al-Bukhari's wording; rows are "
+        "therefore retained as Six-Books parallel English renderings with explicit provenance.\n",
         encoding="utf-8")
     print(json.dumps(manifest,ensure_ascii=False,indent=2))
 
