@@ -72,8 +72,13 @@ def parse_lines(data):
         raw=raw.strip()
         if not raw: continue
         if raw.startswith("{"): break
+        # Some editions append supplemental variants with ids such as 815.2 or 1433.3.
+        # Bright Pearls cites integer Hadith numbers only, so these variants cannot be selected
+        # by the source reference and are deliberately excluded from this bridge.
+        if re.match(r"^\d+\.\d+\s*\|", raw):
+            continue
         m=re.match(r"^(\d+)\s*\|\s*(.*)$",raw,re.S)
-        if not m: raise ValueError(f"bad bridge line {no}")
+        if not m: raise ValueError(f"bad bridge line {no}: {raw[:80]!r}")
         key=int(m.group(1)); text=m.group(2).strip()
         if key in out or not text: raise ValueError(f"duplicate/empty bridge row {key}")
         out[key]=text
