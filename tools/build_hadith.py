@@ -682,6 +682,19 @@ def build(source_dir: Path, output: Path):
                 "islamhouse_muslim_overlap_with_hadeethenc", 0
             ),
             "islamhouse_muslim_source": manifest.get("islamhouse_muslim_source", {}),
+            "ctan_hadith_translation_record_count": manifest.get(
+                "ctan_hadith_translation_record_count", 0
+            ),
+            "ctan_hadith_collection_record_counts": manifest.get(
+                "ctan_hadith_collection_record_counts", {}
+            ),
+            "ctan_hadith_fallback_installed": manifest.get(
+                "ctan_hadith_fallback_installed", {}
+            ),
+            "ctan_hadith_overlap_with_existing_english": manifest.get(
+                "ctan_hadith_overlap_with_existing_english", {}
+            ),
+            "ctan_hadith_source": manifest.get("ctan_hadith_source", {}),
             "islamhouse_bright_pearls_translation_record_count": manifest.get(
                 "islamhouse_bright_pearls_translation_record_count", 0
             ),
