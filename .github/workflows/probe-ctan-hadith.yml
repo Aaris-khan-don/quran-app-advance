@@ -1,0 +1,63 @@
+name: Probe CTAN Hadith package
+
+on:
+  push:
+    branches: [research/ctan-hadith-20260927]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: '3.12'
+      - name: Inspect CTAN source package
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import io, re, urllib.request, zipfile, hashlib
+          urls=[
+            "https://mirrors.ctan.org/macros/unicodetex/latex/hadith.zip",
+            "https://mirrors.ctan.org/macros/unicodetex/latex/hadith/hadith.zip",
+          ]
+          data=None; used=None
+          for url in urls:
+              try:
+                  req=urllib.request.Request(url,headers={"User-Agent":"Aaris-Quran-SourceVault/1.0"})
+                  with urllib.request.urlopen(req,timeout=90) as r:
+                      candidate=r.read()
+                  if candidate[:2]==b"PK":
+                      data=candidate; used=url; break
+              except Exception as e:
+                  print("URL_ERROR",url,type(e).__name__,str(e))
+          if data is None: raise SystemExit("No CTAN zip resolved")
+          print("CTAN_URL",used)
+          print("ZIP_BYTES",len(data))
+          print("ZIP_SHA256",hashlib.sha256(data).hexdigest())
+          z=zipfile.ZipFile(io.BytesIO(data))
+          names=z.namelist()
+          print("FILES",len(names))
+          for n in names:
+              low=n.lower()
+              if any(k in low for k in ("readme","license","copying","abudawud","abu-dawud","tirmidhi")):
+                  print("PATH",n,z.getinfo(n).file_size)
+          for n in names:
+              low=n.lower()
+              if ("readme" in low or "license" in low or "copying" in low) and z.getinfo(n).file_size<100000:
+                  print("\n===== FILE",n,"=====")
+                  print(z.read(n).decode("utf-8",errors="replace")[:30000])
+          candidates=[
+              n for n in names
+              if ("abudawud" in n.lower() or "abu-dawud" in n.lower() or "tirmidhi" in n.lower())
+              and n.lower().endswith((".def",".tex",".json",".txt"))
+          ]
+          for n in candidates[:12]:
+              print("\n===== SAMPLE",n,"=====")
+              print(z.read(n).decode("utf-8",errors="replace")[:12000])
+          PY
