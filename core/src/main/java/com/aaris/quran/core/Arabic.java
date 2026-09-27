@@ -69,11 +69,19 @@ public final class Arabic {
         out.add(value);
         if(!hasArabic(value))return out;
         List<String> first=new ArrayList<>();first.add(value);
+        int valueLength=value.codePointCount(0,value.length());
         for(String prefix:LIGHT_PREFIXES)if(value.startsWith(prefix)){
+            int prefixLength=prefix.codePointCount(0,prefix.length());
+            // Single-letter clitics are productive, but stripping them from short lexical words
+            // (for example سعيد -> عيد) creates avoidable false positives.
+            if(prefixLength==1&&valueLength<5)continue;
             String stem=value.substring(prefix.length());
             if(stem.codePointCount(0,stem.length())>=3){out.add(stem);first.add(stem);}
         }
         for(String form:first)for(String suffix:LIGHT_SUFFIXES)if(form.endsWith(suffix)&&form.length()>suffix.length()){
+            int formLength=form.codePointCount(0,form.length());
+            int suffixLength=suffix.codePointCount(0,suffix.length());
+            if(suffixLength==1&&formLength<5)continue;
             String stem=form.substring(0,form.length()-suffix.length());
             if(stem.codePointCount(0,stem.length())>=3)out.add(stem);
         }
