@@ -31,10 +31,21 @@ jobs:
           mkdir -p build/release-artifact
           cp "$APK" build/release-artifact/app-release-unsigned.apk
           sha256sum build/release-artifact/app-release-unsigned.apk > build/release-artifact/unsigned-sha256.txt
-      - name: Upload unsigned release APK
+      - name: Stage Android signing tools
+        run: |
+          set -euo pipefail
+          mkdir -p build/signing-tools/lib
+          cp "${ANDROID_HOME}/build-tools/35.0.0/apksigner" build/signing-tools/apksigner
+          cp "${ANDROID_HOME}/build-tools/35.0.0/lib/apksigner.jar" build/signing-tools/lib/apksigner.jar
+          cp "${ANDROID_HOME}/build-tools/35.0.0/zipalign" build/signing-tools/zipalign
+          chmod +x build/signing-tools/apksigner build/signing-tools/zipalign
+
+      - name: Upload unsigned release APK and signing tools
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: aaris-quran-unsigned-release-${{ github.sha }}
-          path: build/release-artifact/*
+          path: |
+            build/release-artifact/*
+            build/signing-tools/**
           if-no-files-found: error
           retention-days: 7
