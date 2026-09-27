@@ -511,7 +511,7 @@ def main():
     )
     shutil.copyfile(
         ISLAMHOUSE_BRIGHT_PEARLS / "POLICY.md",
-        meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md",
+        licenses_dir / "ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md",
     )
 
     catalog = load_catalog()
@@ -793,8 +793,8 @@ def main():
         "META/ISLAMHOUSE_BRIGHT_PEARLS_README.md": sha256(
             meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_README.md"
         ),
-        "META/ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md": sha256(
-            meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md"
+        "LICENSES/ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md": sha256(
+            licenses_dir / "ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md"
         ),
     }
 
@@ -887,6 +887,7 @@ def main():
             "LICENSES/ODBL.txt",
             hadeethenc["license_file"],
             "LICENSES/ISLAMHOUSE_POLICY.md",
+            "LICENSES/ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md",
         ],
         "files": files,
         "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
