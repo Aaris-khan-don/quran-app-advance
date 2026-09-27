@@ -20,8 +20,8 @@ import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
 from hadeethenc_core_links import (
-    resolve_core_links, resolve_global_identity_links, verified_candidates,
-    verified_translation_rows,
+    resolve_core_links, resolve_global_identity_links, resolve_repeated_exact_links,
+    verified_candidates, verified_translation_rows,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -232,13 +232,26 @@ def main():
     core_translation_links, core_translation_match_stats = resolve_core_links(
         core_translation_candidates, core_records
     )
+
+    repeat_translation_links, repeat_translation_match_stats = resolve_repeated_exact_links(
+        core_translation_candidates, core_records, core_translation_links
+    )
+    overlap = set(core_translation_links) & set(repeat_translation_links)
+    if overlap:
+        raise SystemExit(
+            f"Repeated HadeethEnc linker attempted to overwrite cited links: {sorted(overlap)[:5]}"
+        )
+    core_translation_links = {**core_translation_links, **repeat_translation_links}
+
     all_translation_rows, all_translation_source_stats = verified_translation_rows()
     global_translation_links, global_translation_match_stats = resolve_global_identity_links(
         all_translation_rows, core_records, core_translation_links
     )
     overlap = set(core_translation_links) & set(global_translation_links)
     if overlap:
-        raise SystemExit(f"Global HadeethEnc linker attempted to overwrite cited links: {sorted(overlap)[:5]}")
+        raise SystemExit(
+            f"Global HadeethEnc linker attempted to overwrite stronger links: {sorted(overlap)[:5]}"
+        )
     core_translation_links = {**core_translation_links, **global_translation_links}
     core_translation_source_stats = {
         **core_translation_source_stats,
@@ -246,6 +259,7 @@ def main():
     }
     core_translation_match_stats = {
         **core_translation_match_stats,
+        **repeat_translation_match_stats,
         **global_translation_match_stats,
     }
     core_translation_counts = {
@@ -342,24 +356,29 @@ def main():
                             "source_ref": (
                                 translation["source_ref"]
                                 + (
-                                    f" · linked to {collection_id}:{number} by global Arabic "
-                                    + (
-                                        "exact identity match"
-                                        if linked["match_method"] == "global_exact"
-                                        else "near-full exact span match"
-                                    )
-                                    if linked["match_method"].startswith("global_")
+                                    f" · linked to {collection_id}:{number} by officially-cited "
+                                    "collection repeated exact Arabic matn identity"
+                                    if linked["match_method"] == "collection_repeat_exact"
                                     else (
-                                        f" · linked to {collection_id}:{number} by "
+                                        f" · linked to {collection_id}:{number} by global Arabic "
                                         + (
-                                            "official-takhrij cited-collection "
-                                            if (
-                                                "official-takhrij" in linked.get("collection_evidence", [])
-                                                and "reference-crosswalk" not in linked.get("collection_evidence", [])
-                                            )
-                                            else "reference-crosswalk cited-collection "
+                                            "exact identity match"
+                                            if linked["match_method"] == "global_exact"
+                                            else "near-full exact span match"
                                         )
-                                        + f"cross-edition Arabic {linked['match_method']} match"
+                                        if linked["match_method"].startswith("global_")
+                                        else (
+                                            f" · linked to {collection_id}:{number} by "
+                                            + (
+                                                "official-takhrij cited-collection "
+                                                if (
+                                                    "official-takhrij" in linked.get("collection_evidence", [])
+                                                    and "reference-crosswalk" not in linked.get("collection_evidence", [])
+                                                )
+                                                else "reference-crosswalk cited-collection "
+                                            )
+                                            + f"cross-edition Arabic {linked['match_method']} match"
+                                        )
                                     )
                                 )
                             ),
@@ -469,10 +488,14 @@ def main():
                 "the Arabic workbook takhrij field) restricts the collection, and local record "
                 "numbers are resolved by deterministic Arabic lexical identity with a unique-match "
                 "margin; foreign-edition reference numbers are provenance only. "
-                "Second lane: every remaining official translated HadeethEnc row may link across "
+                "Second lane: within those same officially-cited collections, translations may "
+                "propagate to repeated narrations only when the complete normalized HadeethEnc "
+                "Arabic source (minimum 12 words) appears as one exact contiguous word sequence; "
+                "collisions are quarantined and stronger links are never overwritten. "
+                "Third lane: every remaining official translated HadeethEnc row may link across "
                 "the core corpus only by complete normalized Arabic identity or a near-full exact "
                 "contiguous span covering at least 92% of the longer narration. No fuzzy or "
-                "semantic global mapping is permitted; collisions are quarantined."
+                "semantic global mapping is permitted."
             ),
         },
         "source_inventory": source_inventory,

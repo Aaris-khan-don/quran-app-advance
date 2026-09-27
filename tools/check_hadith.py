@@ -181,6 +181,12 @@ def main():
         assert set(link_stats["global_exact"]) == set(CORE_IDS)
         assert set(link_stats["global_near_exact"]) == set(CORE_IDS)
         assert set(link_stats["global_collisions"]) == set(CORE_IDS)
+        assert int(link_stats["repeat_resolved_core_records"]) >= 0
+        assert set(link_stats["repeat_exact"]) == set(CORE_IDS)
+        assert set(link_stats["repeat_collisions"]) == set(CORE_IDS)
+        assert set(link_stats["repeat_existing_skipped"]) == set(CORE_IDS)
+        assert set(link_stats["repeat_short_source_rejected"]) == set(CORE_IDS)
+        assert set(link_stats["repeat_source_rows"]) == set(CORE_IDS)
         context_counts = prepared_manifest["hadeethenc_search_context_counts"]
         assert set(context_counts) == {"ar","en","ur","hi"} and all(int(v)>0 for v in context_counts.values())
         assert prepared_manifest["hadeethenc_withheld_translation_ids"] == he_withheld
@@ -260,7 +266,25 @@ def main():
                 source_tokens = match_tokens(source_row["arabic"])
                 core_tokens = match_tokens(core_arabic)
 
-                if "cited-collection cross-edition Arabic" in source_ref:
+                if "by officially-cited collection repeated exact Arabic matn identity" in source_ref:
+                    proven_collections = {
+                        cid for cid, _ in reference_crosswalk.get(he_id, [])
+                    } | official_collection_hints(source_row.get("takhrij") or "")
+                    assert collection_id in proven_collections, (
+                        "Repeated translation is outside official HadeethEnc collection provenance",
+                        collection_id, number, he_id,
+                    )
+                    assert len(source_tokens) >= 12, (
+                        "Repeated translation source is too short for safe propagation",
+                        collection_id, number, he_id, len(source_tokens),
+                    )
+                    source_norm = match_identity(source_row["arabic"])
+                    core_norm = match_identity(core_arabic)
+                    assert f" {source_norm} " in f" {core_norm} ", (
+                        "Repeated translation lost complete contiguous Arabic matn identity",
+                        collection_id, number, he_id,
+                    )
+                elif "cited-collection cross-edition Arabic" in source_ref:
                     if "official-takhrij cited-collection" in source_ref:
                         assert collection_id in official_collection_hints(
                             source_row.get("takhrij") or ""
