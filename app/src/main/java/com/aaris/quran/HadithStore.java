@@ -5,14 +5,12 @@ import com.aaris.quran.core.Arabic;
 import com.aaris.quran.core.TextMatch;
 import com.aaris.quran.core.HadithQuery;
 import com.aaris.quran.core.HadithSearchPlan;
-import com.aaris.quran.core.MeaningSearch;
 import com.aaris.quran.core.LongQuery;
 import android.os.CancellationSignal;
 import java.util.concurrent.CancellationException;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import org.json.JSONObject;
-import org.json.JSONArray;
 import java.io.*;
 import java.util.*;
 
@@ -34,33 +32,20 @@ final class HadithStore implements AutoCloseable {
             number=c.getString(3);nameEn=c.getString(4);nameAr=c.getString(5);count=c.getInt(6);}
     }
     static final class Record {
-        final String id,collectionId,bookId,chapterId,number,arabic,english,urdu,bangla,
-            narrator,isnadAr,isnadEn,matnAr,matnEn,sourceRef;
+        final String id,collectionId,bookId,chapterId,number,arabic,sourceRef;
         Record(Cursor c){id=c.getString(0);collectionId=c.getString(1);bookId=c.getString(2);
-            chapterId=c.getString(3);number=c.getString(4);arabic=c.getString(5);
-            english=c.getString(6);urdu=c.getString(7);bangla=c.getString(8);
-            narrator=c.getString(9);isnadAr=c.getString(10);isnadEn=c.getString(11);
-            matnAr=c.getString(12);matnEn=c.getString(13);sourceRef=c.getString(14);}
-    }
-    static final class DisplayTranslation {
-        final String language,text,provenance;
-        DisplayTranslation(String language,String text,String provenance){
-            this.language=language;this.text=text;this.provenance=provenance;
-        }
+            chapterId=c.getString(3);number=c.getString(4);arabic=c.getString(5);sourceRef=c.getString(6);}
     }
 
     private static final String RECORD_COLUMNS =
-        "h.id,h.collection_id,h.book_id,h.chapter_id,h.record_number,h.arabic,h.english,"+
-        "h.urdu,h.bangla,h.narrator_en,h.isnad_ar,h.isnad_en,h.matn_ar,h.matn_en,h.source_ref";
+        "h.id,h.collection_id,h.book_id,h.chapter_id,h.record_number,h.arabic,h.source_ref";
     private SQLiteDatabase db;
-    private boolean hasEditorialTranslations;
     private final Map<String,String> collectionAliases=new LinkedHashMap<>();
     private static final int SPELLING_CACHE_LIMIT=256;
     private final Map<String,List<String>> spellingCache=Collections.synchronizedMap(new LinkedHashMap<String,List<String>>(64,.75f,true){
         @Override protected boolean removeEldestEntry(Map.Entry<String,List<String>> eldest){return size()>SPELLING_CACHE_LIMIT;}
     });
     private final List<CollectionInfo> collectionCache;
-    private final Set<String> layeredHadithIds;
     final String packHash,packId,contentVersion,sourceName,sourceVersion,redistributionBasis;
     final long packBytes;
     final int recordCount,collectionCount;
@@ -111,7 +96,8 @@ final class HadithStore implements AutoCloseable {
 
     private HadithStore(Context context) throws Exception {
         JSONObject manifest=new JSONObject(ContentStore.asset(context,"hadith-manifest.json"));
-        if(manifest.getInt("schema_version")!=2)throw new IOException("Unsupported Hadith pack schema");
+        if(manifest.getInt("schema_version")!=3||!manifest.optBoolean("arabic_only",false))
+            throw new IOException("Unsupported/non-Arabic-only Hadith pack schema");
         packHash=manifest.getString("sqlite_sha256");
         packBytes=manifest.getLong("sqlite_bytes");
         packId=manifest.getString("pack_id");
@@ -119,14 +105,11 @@ final class HadithStore implements AutoCloseable {
         sourceName=manifest.getString("source_name");
         sourceVersion=manifest.getString("source_version");
         redistributionBasis=manifest.optString("redistribution_basis","Source license recorded in pack manifest");
-        LinkedHashSet<String> languages=new LinkedHashSet<>();
-        JSONArray languageArray=manifest.optJSONArray("language_coverage");
-        if(languageArray!=null)for(int i=0;i<languageArray.length();i++){
-            String code=languageArray.optString(i,"").trim().toLowerCase(Locale.ROOT);
-            if(!code.isEmpty())languages.add(code);
-        }
-        if(languages.isEmpty())languages.add("ar");
-        languageCoverage=Collections.unmodifiableSet(languages);
+        languageCoverage=Collections.singleton("ar");
+        if(manifest.optJSONArray("language_coverage")==null
+            ||manifest.optJSONArray("language_coverage").length()!=1
+            ||!"ar".equals(manifest.optJSONArray("language_coverage").optString(0)))
+            throw new IOException("Hadith pack contains non-Arabic language coverage");
         recordCount=manifest.getInt("records");
         collectionCount=manifest.getInt("collections");
         if(!packHash.matches("[a-f0-9]{64}")||packId.trim().isEmpty()||contentVersion.trim().isEmpty()||
@@ -165,7 +148,7 @@ final class HadithStore implements AutoCloseable {
                 if(!c.moveToFirst()||!"ok".equals(c.getString(0)))throw new IOException("Hadith integrity check failed");
             }
             try(Cursor c=opened.rawQuery("PRAGMA user_version",null)){
-                if(!c.moveToFirst()||c.getInt(0)!=2)throw new IOException("Hadith schema mismatch");
+                if(!c.moveToFirst()||c.getInt(0)!=3)throw new IOException("Hadith schema mismatch");
             }
             try(Cursor c=opened.rawQuery("SELECT count(*) FROM hadith",null)){
                 if(!c.moveToFirst()||c.getInt(0)!=recordCount)throw new IOException("Hadith record count mismatch");
@@ -184,14 +167,6 @@ final class HadithStore implements AutoCloseable {
             db=opened;
             collectionCache=Collections.unmodifiableList(loadCollections());
             for(CollectionInfo info:collectionCache){collectionAliases.put(info.id,info.id);collectionAliases.put(info.nameEn,info.id);collectionAliases.put(info.nameAr,info.id);}
-            LinkedHashSet<String> layered=new LinkedHashSet<>();
-            try(Cursor c=opened.rawQuery(
-                "SELECT hadith_id FROM editorial_translation WHERE status IN ('released','reviewed') "+
-                "UNION SELECT hadith_id FROM search_context",null)){
-                while(c.moveToNext())layered.add(c.getString(0));
-            }
-            layeredHadithIds=Collections.unmodifiableSet(layered);
-            try(Cursor c=opened.rawQuery("SELECT 1 FROM editorial_translation WHERE status IN ('released','reviewed') LIMIT 1",null)){hasEditorialTranslations=c.moveToFirst();}
             cleanupOldPacks(folder,target,marker);
         }catch(Exception invalid){
             db=null;opened.close();throw invalid;
@@ -344,7 +319,7 @@ final class HadithStore implements AutoCloseable {
             int consumed=Math.min(cap,Math.max(0,exact-start));
             return new SearchPage(raw,hits,exact,start,false,start+consumed);
         }
-        List<String> anchorTerms=MeaningSearch.focusTokens(terms);
+        List<String> anchorTerms=new ArrayList<>(terms);
         Map<String,List<String>> repairs=new HashMap<>();Map<String,Double> weights=new HashMap<>();
         for(String term:new LinkedHashSet<>(terms)){
             cancelSearch(signal);int df=0;
@@ -354,7 +329,7 @@ final class HadithStore implements AutoCloseable {
         List<String> ranked=new ArrayList<>(new LinkedHashSet<>(anchorTerms));
         ranked.sort(Comparator.comparingDouble((String t)->weights.getOrDefault(t,1.)).reversed().thenComparing(t->t));
         for(String term:ranked.subList(0,Math.min(HadithSearchPlan.MAX_ANCHORS,ranked.size())))
-            repairs.put(term,mergeAlternatives(MeaningSearch.alternatives(term),spellingCandidates(term,anchorTerms.size()>1,signal)));
+            repairs.put(term,spellingCandidates(term,anchorTerms.size()>1,signal));
         HadithSearchPlan plan=HadithSearchPlan.candidates(intent,anchorTerms,repairs,weights);
         List<Hit> matches=new ArrayList<>();int scanned=0;
         try(Cursor c=db.rawQuery("SELECT "+RECORD_COLUMNS+" FROM hadith h WHERE "+plan.where,plan.args.toArray(new String[0]),signal)){
@@ -400,64 +375,9 @@ final class HadithStore implements AutoCloseable {
         cachedText=complete;return slice(complete,cap,offset);
     }
     private MatchChoice bestMatch(Record record,List<String> terms,Map<String,List<String>> repairs,Map<String,Double> weights,CancellationSignal signal){
-        List<String> focusedTerms=MeaningSearch.focusTokens(terms);
+        cancelSearch(signal);
         TextMatch direct=TextMatch.compare(terms,TextMatch.tokens(record.arabic),repairs,weights);
-        boolean directMeaning=false;
-        for(String text:new String[]{record.english,record.urdu,record.bangla})if(text!=null){
-            cancelSearch(signal);List<String> tokens=TextMatch.tokens(text);
-            TextMatch m=TextMatch.compare(terms,tokens,repairs,weights);
-            if(m.accepted&&(!direct.accepted||TextMatch.compareRank(m,direct)<0)){
-                direct=m;directMeaning=MeaningSearch.usesConceptBridge(terms,tokens);
-            }
-        }
-
-        TextMatch context=null;
-        if(layeredHadithIds.contains(record.id))try(Cursor docs=db.rawQuery(
-            "SELECT 0,text,'',language FROM editorial_translation WHERE hadith_id=? AND status IN ('released','reviewed') "+
-            "UNION ALL SELECT 1,text,roman,language FROM search_context WHERE hadith_id=?",
-            new String[]{record.id,record.id},signal)){
-            while(docs.moveToNext()){
-                cancelSearch(signal);boolean meaning=docs.getInt(0)==1;
-                List<String> docTokens=TextMatch.tokens(docs.getString(1));
-                TextMatch m=TextMatch.compare(terms,docTokens,repairs,weights);
-                if(!meaning){
-                    if("hi".equals(docs.getString(3))){
-                        String translationRoman=MeaningSearch.romanizeHindi(docs.getString(1));
-                        if(!translationRoman.isEmpty()){
-                            TextMatch romanTranslation=TextMatch.compare(terms,TextMatch.tokens(translationRoman),repairs,weights);
-                            if(romanTranslation.accepted&&(!m.accepted||TextMatch.compareRank(romanTranslation,m)<0))m=romanTranslation;
-                        }
-                    }
-                    if(m.accepted&&(!direct.accepted||TextMatch.compareRank(m,direct)<0)){
-                        direct=m;
-                        directMeaning=MeaningSearch.usesConceptBridge(terms,docTokens)||
-                            (!"hi".equals(docs.getString(3))?false:
-                                MeaningSearch.usesConceptBridge(terms,TextMatch.tokens(MeaningSearch.romanizeHindi(docs.getString(1)))));
-                    }
-                    continue;
-                }
-                if(!focusedTerms.equals(terms)){
-                    TextMatch f=TextMatch.compare(focusedTerms,docTokens,repairs,weights);
-                    if(f.accepted&&(!m.accepted||f.band.ordinal()<m.band.ordinal()))m=f;
-                }
-                String roman=docs.getString(2);
-                if(roman!=null&&!roman.isEmpty()){
-                    List<String> romanTokens=TextMatch.tokens(roman);
-                    TextMatch r=TextMatch.compare(terms,romanTokens,repairs,weights);
-                    if(!focusedTerms.equals(terms)){
-                        TextMatch rf=TextMatch.compare(focusedTerms,romanTokens,repairs,weights);
-                        if(rf.accepted&&(!r.accepted||rf.band.ordinal()<r.band.ordinal()))r=rf;
-                    }
-                    if(r.accepted&&(!m.accepted||TextMatch.compareRank(r,m)<0))m=r;
-                }
-                if(m.accepted&&(context==null||TextMatch.compareRank(m,context)<0))context=m;
-            }
-        }
-        // Search context is supporting evidence, not a quote. It may replace a direct result only
-        // when it reaches a strictly stronger confidence band.
-        if(context!=null&&(!direct.accepted||context.band.ordinal()<direct.band.ordinal()))
-            return new MatchChoice(context,true);
-        return new MatchChoice(direct,directMeaning);
+        return new MatchChoice(direct,false);
     }
     private SearchPage referencePage(HadithQuery query,int cap,int offset,CancellationSignal signal){
         cancelSearch(signal);HadithQuery.Lookup lookup=query.lookup();
@@ -505,13 +425,6 @@ final class HadithStore implements AutoCloseable {
             .thenComparing(Comparator.comparingInt((String w)->overlap.getOrDefault(w,0)).reversed()).thenComparing(w->w));
         List<String> result=Collections.unmodifiableList(new ArrayList<>(out.subList(0,Math.min(8,out.size()))));spellingCache.put(term,result);return result;
     }
-    private static List<String> mergeAlternatives(List<String> first,List<String> second){
-        LinkedHashSet<String> merged=new LinkedHashSet<>();
-        if(first!=null)merged.addAll(first);if(second!=null)merged.addAll(second);
-        List<String> out=new ArrayList<>(merged);
-        return out.size()<=12?out:new ArrayList<>(out.subList(0,12));
-    }
-
     static List<String> spellingSeeds(String term){
         int[] codePoints=term.codePoints().toArray();
         if(codePoints.length<2||codePoints.length>12)return Collections.emptyList();
@@ -551,40 +464,7 @@ final class HadithStore implements AutoCloseable {
     }
 
     String searchHint(){
-        return "Arabic, Hindi, Hinglish, Urdu or English · remembered meaning also works";
-    }
-
-    DisplayTranslation translation(Record record,String preferredLanguage){
-        if(record==null||db==null)return null;
-        String preferred=preferredLanguage==null?"en":preferredLanguage.toLowerCase(Locale.ROOT);
-        LinkedHashSet<String> candidates=new LinkedHashSet<>();
-        if("hi".equals(preferred)){candidates.add("hi");candidates.add("en");}
-        else if("ur".equals(preferred)){candidates.add("ur");candidates.add("en");}
-        else if("bn".equals(preferred)){candidates.add("bn");candidates.add("en");}
-        else{candidates.add(preferred);candidates.add("en");}
-
-        for(String language:candidates){
-            if(hasEditorialTranslations&&layeredHadithIds.contains(record.id))try(Cursor cursor=db.rawQuery(
-                "SELECT text,revision,status,source_ref FROM editorial_translation "+
-                "WHERE hadith_id=? AND language=? AND status IN ('released','reviewed') "+
-                "ORDER BY CASE status WHEN 'released' THEN 0 ELSE 1 END,rowid DESC LIMIT 1",
-                new String[]{record.id,language})){
-                if(cursor.moveToFirst()){
-                    String revision=cursor.getString(1),status=cursor.getString(2),source=cursor.getString(3);
-                    String provenance=(source==null||source.trim().isEmpty())
-                        ?"Reviewed source translation · "+revision+" · "+status
-                        :source+" · "+status;
-                    return new DisplayTranslation(language,cursor.getString(0),provenance);
-                }
-            }
-            String sourceText=null;
-            if("en".equals(language))sourceText=record.english;
-            else if("ur".equals(language))sourceText=record.urdu;
-            else if("bn".equals(language))sourceText=record.bangla;
-            if(sourceText!=null&&!sourceText.trim().isEmpty())
-                return new DisplayTranslation(language,sourceText,"Imported source translation · "+sourceName);
-        }
-        return null;
+        return "Arabic Hadith text or collection/reference";
     }
 
     @Override public void close(){cachedText=null;if(db!=null){db.close();db=null;}}
