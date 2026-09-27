@@ -30,7 +30,7 @@ DEFAULT_OUTPUT = ROOT / "build" / "generated" / "hadith-source"
 CATALOG = ROOT / "tools" / "hadith-catalog.json"
 SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
 ISLAMHOUSE_MUSLIM = ROOT / "source-vault" / "hadith" / "islamhouse" / "muslim-en"
-ISLAMHOUSE_BRIGHT_PEARLS = ROOT / "source-vault" / "hadith" / "islamhouse" / "bright-pearls-en"
+CTAN_HADITH = ROOT / "source-vault" / "hadith" / "ctan-hadith" / "en-core"
 VOWEL_MARKS = re.compile(r"[\u064b-\u0652\u0670]")
 
 
@@ -283,66 +283,66 @@ def load_islamhouse_muslim():
     return manifest, records
 
 
-def load_islamhouse_bright_pearls():
-    """Load verified Six-Books parallel English renderings; never use the network."""
-    manifest_path = ISLAMHOUSE_BRIGHT_PEARLS / "manifest.json"
-    records_path = ISLAMHOUSE_BRIGHT_PEARLS / "translations.jsonl"
-    readme_path = ISLAMHOUSE_BRIGHT_PEARLS / "README.md"
-    policy_path = ISLAMHOUSE_BRIGHT_PEARLS / "POLICY.md"
-    if not all(path.is_file() for path in (manifest_path, records_path, readme_path, policy_path)):
-        raise ValueError("Checked-in IslamHouse Bright Pearls snapshot is incomplete")
+def load_ctan_hadith():
+    """Load the checked-in CTAN Public-Domain English snapshot; never use the network."""
+    manifest_path = CTAN_HADITH / "manifest.json"
+    records_path = CTAN_HADITH / "translations.jsonl"
+    readme_path = CTAN_HADITH / "README.md"
+    license_path = CTAN_HADITH / "LICENSE-EVIDENCE.md"
+    if not all(path.is_file() for path in (manifest_path, records_path, readme_path, license_path)):
+        raise ValueError("Checked-in CTAN Hadith snapshot is incomplete")
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     if (
         manifest.get("schema") != 1
-        or manifest.get("provider") != "IslamHouse.com"
-        or manifest.get("title") != "The Bright Pearls that the Compilers of the Six Books Agreed Upon"
+        or manifest.get("provider") != "CTAN hadith package"
+        or manifest.get("package") != "hadith"
+        or manifest.get("package_version") != "1.1.0"
         or manifest.get("runtime_network_required") is not False
         or manifest.get("normal_build_network_required") is not False
+        or manifest.get("license_declaration")
+            != "Hadith text data (.def files): Public domain (source: The Unlicense)"
     ):
-        raise ValueError("Unsupported IslamHouse Bright Pearls manifest")
+        raise ValueError("Unsupported CTAN Hadith manifest")
     expected_hash = str(manifest.get("translations_sha256") or "")
     if not re.fullmatch(r"[0-9a-f]{64}", expected_hash) or sha256(records_path) != expected_hash:
-        raise ValueError("IslamHouse Bright Pearls translations checksum mismatch")
-    if not re.fullmatch(r"[0-9a-f]{64}", str(manifest.get("source_download_sha256") or "")):
-        raise ValueError("IslamHouse Bright Pearls source hash is missing")
-    for key in ("source_policy_commit", "bridge_commit"):
-        if not re.fullmatch(r"[0-9a-f]{40}", str(manifest.get(key) or "")):
-            raise ValueError(f"IslamHouse Bright Pearls manifest missing valid {key}")
+        raise ValueError("CTAN Hadith translations checksum mismatch")
+    if not re.fullmatch(r"[0-9a-f]{64}", str(manifest.get("source_archive_sha256") or "")):
+        raise ValueError("CTAN Hadith source archive hash missing")
 
-    expected_counts = {"abudawud": 209, "tirmidhi": 245}
-    if manifest.get("collection_record_counts") != expected_counts:
-        raise ValueError("IslamHouse Bright Pearls collection coverage changed unexpectedly")
-
-    records = {}
-    actual_counts = {key: 0 for key in expected_counts}
+    allowed = {"bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik"}
+    declared = manifest.get("collections") or {}
+    if set(declared) != allowed:
+        raise ValueError("CTAN Hadith manifest must declare exactly the seven pinned collections")
+    records = {collection: {} for collection in declared}
     for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
         if not raw.strip():
             continue
         row = json.loads(raw)
-        collection_id = str(row.get("collection") or "")
-        number = str(row.get("core_record_number") or "").strip()
-        text = str(row.get("text") or "").strip()
+        collection = str(row.get("collection") or "")
+        number = str(row.get("core_record_number") or "")
+        text = str(row.get("text") or "")
         verification = row.get("verification") or {}
         if (
-            collection_id not in expected_counts
+            collection not in records
             or row.get("language") != "en"
-            or row.get("rendering_scope") != "six-books-parallel-bukhari-wording"
             or not re.fullmatch(r"\d+", number)
-            or int(number) < 1
-            or (collection_id, number) in records
+            or number in records[collection]
             or not text
-            or not isinstance(row.get("source_reference_number"), int)
             or hashlib.sha256(text.encode("utf-8")).hexdigest()
                 != verification.get("translation_sha256")
             or not re.fullmatch(r"[0-9a-f]{64}", str(verification.get("core_arabic_sha256") or ""))
+            or not str(row.get("source_record_number") or "").strip()
         ):
-            raise ValueError(f"Invalid/duplicate IslamHouse Bright Pearls row {line_no}")
-        records[(collection_id, number)] = row
-        actual_counts[collection_id] += 1
+            raise ValueError(f"Invalid/duplicate CTAN Hadith row {line_no}")
+        records[collection][number] = row
 
-    if len(records) != int(manifest.get("translation_record_count") or 0) or actual_counts != expected_counts:
-        raise ValueError("IslamHouse Bright Pearls row count mismatch")
+    expected = manifest.get("collections") or {}
+    for collection in records:
+        if len(records[collection]) != int(expected.get(collection) or 0):
+            raise ValueError(f"CTAN Hadith {collection} row count mismatch")
+    if sum(len(rows) for rows in records.values()) != int(manifest.get("translation_record_count") or 0):
+        raise ValueError("CTAN Hadith total row count mismatch")
     return manifest, records
 
 
@@ -460,9 +460,9 @@ def main():
     islamhouse_muslim_installed = 0
     islamhouse_muslim_overlap_with_hadeethenc = 0
 
-    bright_manifest, bright_records = load_islamhouse_bright_pearls()
-    bright_installed = {"abudawud": 0, "tirmidhi": 0}
-    bright_overlap_with_existing_english = {"abudawud": 0, "tirmidhi": 0}
+    ctan_manifest, ctan_records = load_ctan_hadith()
+    ctan_installed = {collection: 0 for collection in ctan_records}
+    ctan_overlap_with_higher_priority = {collection: 0 for collection in ctan_records}
 
     if output.exists():
         shutil.rmtree(output)
@@ -481,18 +481,9 @@ def main():
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "manifest.json", meta_dir / "ISLAMHOUSE_MUSLIM.json")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "README.md", meta_dir / "ISLAMHOUSE_MUSLIM_README.md")
     shutil.copyfile(ISLAMHOUSE_MUSLIM / "POLICY.md", licenses_dir / "ISLAMHOUSE_POLICY.md")
-    shutil.copyfile(
-        ISLAMHOUSE_BRIGHT_PEARLS / "manifest.json",
-        meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS.json",
-    )
-    shutil.copyfile(
-        ISLAMHOUSE_BRIGHT_PEARLS / "README.md",
-        meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_README.md",
-    )
-    shutil.copyfile(
-        ISLAMHOUSE_BRIGHT_PEARLS / "POLICY.md",
-        meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md",
-    )
+    shutil.copyfile(CTAN_HADITH / "manifest.json", meta_dir / "CTAN_HADITH.json")
+    shutil.copyfile(CTAN_HADITH / "README.md", meta_dir / "CTAN_HADITH_README.md")
+    shutil.copyfile(CTAN_HADITH / "LICENSE-EVIDENCE.md", licenses_dir / "CTAN_HADITH_LICENSE.md")
 
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
@@ -683,46 +674,50 @@ def main():
                         })
                         islamhouse_muslim_installed += 1
 
-                bright_sample = bright_records.get((collection_id, number))
-                if bright_sample is not None:
+                # CTAN Public-Domain English is a lower-priority fallback across all seven
+                # collections in the pinned CTAN package. Never duplicate or override an
+                # already installed higher-priority English translation.
+                ctan_sample = (
+                    ctan_records.get(collection_id, {}).get(number)
+                    if collection_id in ctan_records else None
+                )
+                if ctan_sample is not None:
                     editorial = row.setdefault("editorial_translations", [])
                     if any(item.get("language") == "en" for item in editorial):
-                        bright_overlap_with_existing_english[collection_id] += 1
+                        ctan_overlap_with_higher_priority[collection_id] += 1
                     else:
-                        verification = bright_sample["verification"]
+                        verification = ctan_sample["verification"]
                         core_hash = hashlib.sha256(
                             match_identity(arabic).encode("utf-8")
                         ).hexdigest()
                         if verification.get("core_arabic_sha256") != core_hash:
                             raise ValueError(
-                                f"IslamHouse Bright Pearls core identity drift at "
-                                f"{collection_id}:{number}"
+                                f"CTAN Hadith core identity drift at {collection_id}:{number}"
                             )
-                        reference_number = bright_sample["source_reference_number"]
-                        source_tag = bright_manifest["translations_sha256"][:12]
+                        source_number = str(ctan_sample["source_record_number"])
+                        source_tag = ctan_manifest["translations_sha256"][:12]
                         editorial.append({
                             "id": (
-                                f"{hid}:T:en:islamhouse-bright-pearls:"
-                                f"{reference_number}:{source_tag}"
+                                f"{hid}:T:en:ctan-hadith:"
+                                f"{source_number}:{source_tag}"
                             ),
                             "language": "en",
-                            "text": bright_sample["text"],
-                            "revision": "islamhouse-bright-pearls-" + source_tag,
+                            "text": ctan_sample["text"],
+                            "revision": "ctan-hadith-" + source_tag,
                             "status": "reviewed",
                             "source_ref": (
-                                "IslamHouse.com · The Bright Pearls that the Compilers of the "
-                                "Six Books Agreed Upon · parallel English rendering using "
-                                "al-Bukhari wording"
-                                f" · explicitly cites {collection_id}:{reference_number}"
-                                f" · verified local Arabic identity {collection_id}:{number}"
-                                f" · source {bright_manifest['source_page']}"
+                                "CTAN hadith package · Public Domain Hadith text data"
+                                f" · package v{ctan_manifest['package_version']}"
+                                f" · source record {source_number}"
+                                f" · verified local {collection_id} Arabic identity {number}"
+                                f" · source {ctan_manifest['source_page']}"
                             ),
                         })
                         references.append({
-                            "scheme": "islamhouse-bright-pearls-reference",
-                            "value": f"{collection_id}:{reference_number}",
+                            "scheme": "ctan-hadith-en",
+                            "value": f"{collection_id}:{source_number}",
                         })
-                        bright_installed[collection_id] += 1
+                        ctan_installed[collection_id] += 1
                 out.write(compact(row) + "\n")
                 count += 1
 
@@ -765,15 +760,9 @@ def main():
         "META/ISLAMHOUSE_MUSLIM.json": sha256(meta_dir / "ISLAMHOUSE_MUSLIM.json"),
         "META/ISLAMHOUSE_MUSLIM_README.md": sha256(meta_dir / "ISLAMHOUSE_MUSLIM_README.md"),
         "LICENSES/ISLAMHOUSE_POLICY.md": sha256(licenses_dir / "ISLAMHOUSE_POLICY.md"),
-        "META/ISLAMHOUSE_BRIGHT_PEARLS.json": sha256(
-            meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS.json"
-        ),
-        "META/ISLAMHOUSE_BRIGHT_PEARLS_README.md": sha256(
-            meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_README.md"
-        ),
-        "META/ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md": sha256(
-            meta_dir / "ISLAMHOUSE_BRIGHT_PEARLS_POLICY.md"
-        ),
+        "META/CTAN_HADITH.json": sha256(meta_dir / "CTAN_HADITH.json"),
+        "META/CTAN_HADITH_README.md": sha256(meta_dir / "CTAN_HADITH_README.md"),
+        "LICENSES/CTAN_HADITH_LICENSE.md": sha256(licenses_dir / "CTAN_HADITH_LICENSE.md"),
     }
 
     # HadeethEnc stays a distinct source collection. Its official ids align its language
@@ -792,7 +781,7 @@ def main():
         "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
         + "-so" + sunnah_sample_manifest["source_commit"][:12]
         + "-ihm" + islamhouse_muslim_manifest["translations_sha256"][:12]
-        + "-ihbp" + bright_manifest["translations_sha256"][:12]
+        + "-ctan" + ctan_manifest["translations_sha256"][:12]
     )
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
@@ -824,30 +813,27 @@ def main():
         "installed_fallback_rows": islamhouse_muslim_installed,
         "overlap_with_hadeethenc_english": islamhouse_muslim_overlap_with_hadeethenc,
     }
-    source_inventory["islamhouse_bright_pearls"] = {
-        "provider": bright_manifest["provider"],
-        "title": bright_manifest["title"],
-        "language": "en",
-        "rendering_scope": "six-books-parallel-bukhari-wording",
-        "source_download_sha256": bright_manifest["source_download_sha256"],
-        "translations_sha256": bright_manifest["translations_sha256"],
-        "available_verified_rows": len(bright_records),
-        "collection_record_counts": bright_manifest["collection_record_counts"],
-        "installed_fallback_rows": bright_installed,
-        "overlap_with_existing_english": bright_overlap_with_existing_english,
+    source_inventory["ctan_hadith"] = {
+        "provider": ctan_manifest["provider"],
+        "package_version": ctan_manifest["package_version"],
+        "license_declaration": ctan_manifest["license_declaration"],
+        "source_archive_sha256": ctan_manifest["source_archive_sha256"],
+        "translations_sha256": ctan_manifest["translations_sha256"],
+        "available_verified_rows": ctan_manifest["collections"],
+        "installed_fallback_rows": ctan_installed,
+        "overlap_with_higher_priority_english": ctan_overlap_with_higher_priority,
     }
 
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample + IslamHouse Sahih Muslim English + IslamHouse Bright Pearls",
+        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample + IslamHouse Sahih Muslim English + CTAN hadith English",
         "source_version": (
             source_versions + "; Sunnah official sample="
             + sunnah_sample_manifest["source_commit"]
             + "; IslamHouse Muslim="
             + islamhouse_muslim_manifest["translations_sha256"][:16]
-            + "; IslamHouse Bright Pearls="
-            + bright_manifest["translations_sha256"][:16]
+            + "; CTAN hadith=" + ctan_manifest["translations_sha256"][:16]
         ),
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
@@ -858,14 +844,15 @@ def main():
             "IslamHouse Sahih Muslim English: official IslamHouse republication/offline-app policy; "
             "unchanged AbdulHamid Siddiqui text, pinned source/policy hashes, and deterministic "
             "cross-edition Arabic identity verification. "
-            "IslamHouse Bright Pearls: unchanged source English retained as an explicitly labelled "
-            "Six-Books parallel rendering using al-Bukhari wording; target collection reference "
-            "and pinned local Arabic identity are both required before fallback installation."
+            "CTAN hadith package: generated Hadith text data declared Public Domain (The Unlicense); "
+            "English is installed only after same-row Arabic maps uniquely to the pinned local "
+            "core across all seven CTAN-supported collections, with higher-priority English preserved."
         ),
         "license_files": [
             "LICENSES/ODBL.txt",
             hadeethenc["license_file"],
             "LICENSES/ISLAMHOUSE_POLICY.md",
+            "LICENSES/CTAN_HADITH_LICENSE.md",
         ],
         "files": files,
         "required_collection_ids": expected_ids + [hadeethenc["collection_id"]],
@@ -913,22 +900,18 @@ def main():
             "translations_sha256": islamhouse_muslim_manifest["translations_sha256"],
             "verification_policy": islamhouse_muslim_manifest["verification_policy"],
         },
-        "islamhouse_bright_pearls_translation_record_count": len(bright_records),
-        "islamhouse_bright_pearls_collection_record_counts": bright_manifest["collection_record_counts"],
-        "islamhouse_bright_pearls_fallback_installed": bright_installed,
-        "islamhouse_bright_pearls_overlap_with_existing_english": (
-            bright_overlap_with_existing_english
-        ),
-        "islamhouse_bright_pearls_source": {
-            "provider": bright_manifest["provider"],
-            "title": bright_manifest["title"],
-            "source_page": bright_manifest["source_page"],
-            "source_download_sha256": bright_manifest["source_download_sha256"],
-            "source_policy_commit": bright_manifest["source_policy_commit"],
-            "bridge_commit": bright_manifest["bridge_commit"],
-            "translations_sha256": bright_manifest["translations_sha256"],
-            "verification_policy": bright_manifest["verification_policy"],
-            "rendering_scope": "six-books-parallel-bukhari-wording",
+        "ctan_hadith_translation_record_count": ctan_manifest["translation_record_count"],
+        "ctan_hadith_available_by_collection": ctan_manifest["collections"],
+        "ctan_hadith_fallback_installed": ctan_installed,
+        "ctan_hadith_overlap_with_higher_priority": ctan_overlap_with_higher_priority,
+        "ctan_hadith_source": {
+            "provider": ctan_manifest["provider"],
+            "package_version": ctan_manifest["package_version"],
+            "source_page": ctan_manifest["source_page"],
+            "source_archive_sha256": ctan_manifest["source_archive_sha256"],
+            "translations_sha256": ctan_manifest["translations_sha256"],
+            "license_declaration": ctan_manifest["license_declaration"],
+            "verification_policy": ctan_manifest["verification_policy"],
         },
         "hadeethenc_core_link_stats": {
             **core_translation_source_stats,
@@ -968,10 +951,8 @@ def main():
         "sunnah_official_sample_overlap_with_hadeethenc": sunnah_sample_overlap_with_hadeethenc,
         "islamhouse_muslim_fallback_installed": islamhouse_muslim_installed,
         "islamhouse_muslim_overlap_with_hadeethenc": islamhouse_muslim_overlap_with_hadeethenc,
-        "islamhouse_bright_pearls_fallback_installed": bright_installed,
-        "islamhouse_bright_pearls_overlap_with_existing_english": (
-            bright_overlap_with_existing_english
-        ),
+        "ctan_hadith_fallback_installed": ctan_installed,
+        "ctan_hadith_overlap_with_higher_priority": ctan_overlap_with_higher_priority,
         "hadeethenc_core_link_stats": manifest["hadeethenc_core_link_stats"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))
