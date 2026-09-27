@@ -41,7 +41,8 @@ CTAN_PACKAGE_VERSION="1.1.0"
 CTAN_PACKAGE_PAGE="https://ctan.org/pkg/hadith"
 CORE=ROOT/"source-vault"/"hadith"/"open-hadith-data"
 OUT=ROOT/"source-vault"/"hadith"/"ctan-hadith"/"en-core"
-# Acquisition scope: all seven CTAN collections.\nTARGETS=("bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik")
+# Acquisition scope: all seven CTAN collections.
+TARGETS=("bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik")
 
 
 def sha(data: bytes) -> str:
