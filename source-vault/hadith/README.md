@@ -1,101 +1,37 @@
 # Hadith source vault
 
-This directory is the only accepted input location for Aaris offline Hadith source packs.
+This directory contains the immutable, offline Hadith evidence bundled by Aaris.
 
-## Active pack
+## Arabic-only policy
 
-A build becomes Hadith-enabled only when this file exists:
+The Hadith pack contains **Arabic source text only**. It preserves collection/record identity,
+references, vocalization provenance, and attributed grades where the pinned source provides them.
+It does **not** bundle English, Urdu, Hindi, Bangla, or other Hadith translations; translated
+explanations; translation search indexes; or translation fallback overlays.
 
-`source-vault/hadith/active/manifest.json`
+Quran translations under `source-vault/translations/` are a separate Quran feature and are not
+affected by this Hadith policy.
 
-The active pack must contain local source files, permission/license evidence and exact SHA-256
-hashes. `tools/build_hadith.py` performs no network access and refuses an empty pack, missing
-license evidence, changed source bytes, duplicate IDs or broken references.
+## Frozen local sources
 
-The Android build then creates two generated assets:
+Normal builds and runtime are network-free. Hadith content is built only from checked-in,
+checksum-locked source snapshots:
 
-- `app/src/main/assets/hadith.sqlite`
-- `app/src/main/assets/hadith-manifest.json`
+- `source-vault/hadith/open-hadith-data/` — pinned vocalized Arabic for Bukhari, Muslim, Nasa'i,
+  Abu Dawud, Tirmidhi, Ibn Majah, Muwatta Malik, Musnad Ahmad, and Darimi.
+- `source-vault/hadith/hadeethenc/current/ar.xlsx` — pinned Arabic-only HadeethEnc evidence.
 
-Those generated assets are checksum-verified again on the phone before the database is opened
-read-only.
+Network acquisition/import scripts and GitHub capture workflows are intentionally absent. URLs in
+source manifests are provenance metadata only; they are never contacted by the app or build.
 
-## Content target
+## Build contract
 
-`tools/hadith-catalog.json` records the current full top-level Sunnah.com collection catalog as a
-coverage target. A catalog entry is not considered installed until actual source records for that
-edition are present in the verified pack.
+`tools/prepare_open_hadith_data.py` verifies the pinned local bytes and creates a generated
+Arabic-only source pack. `tools/build_hadith.py` then builds the immutable SQLite evidence asset.
+The Android app opens that asset read-only after checksum and SQLite integrity verification.
 
-## Editing policy
+The verifier rejects translation-era tables/columns, translated payload files, non-Arabic language
+coverage, runtime network dependencies, or reintroduced Hadith acquisition wiring.
 
-Never overwrite imported Arabic/source text to make a correction. Add a new source edition/version. Hadith translations are intentionally excluded from the bundled Hadith pack. Grades remain attributed assertions with grader and source version.
-
-## JSONL record types
-
-A source pack may split records across many `.jsonl` files. Supported records are
-`collection`, `book`, `chapter` and `hadith`. See `manifest.example.json` and
-`records.example.jsonl` for the minimum shape.
-
-Large licensed source archives should be kept with a pinned checksum using Git LFS or an immutable
-release asset rather than silently downloaded during the app build.
-
-
-## Official Sunnah.com API acquisition
-
-Aaris includes `tools/acquire_sunnah_api.py` for a **one-time source-vault import** through
-Sunnah.com's documented API. It is deliberately not a website scraper.
-
-The importer requires:
-
-1. an API key in the `SUNNAH_API_KEY` environment variable;
-2. a local file containing the applicable redistribution/offline permission or license evidence;
-3. a factual `--redistribution-basis` description.
-
-Example:
-
-```sh
-export SUNNAH_API_KEY='...'
-python3 tools/acquire_sunnah_api.py \
-  --permission-file /private/path/SUNNAH_PERMISSION.txt \
-  --redistribution-basis 'Written permission for an offline Aaris snapshot'
-```
-
-The key is never written to the repository. Raw API responses are retained under
-`active/raw/`, normalized source records are split by collection under `active/records/`,
-all bytes are SHA-256 locked, and only then is `active/manifest.json` finalized.
-
-By default the acquisition refuses to finalize unless the API exposes every title in
-`tools/hadith-catalog.json`. `--allow-partial-catalog` exists only for development and a partial
-pack must never be described as the full Aaris Hadith library.
-
-The next Android build deterministically generates `hadith.sqlite` from the source vault. Runtime
-reading/search remains completely offline.
-
-
-## Vendored Arabic core-nine fallback
-
-Aaris now also carries a pinned Arabic-only fallback source under
-`source-vault/hadith/open-hadith-data/`, based on Open-Hadith-Data at upstream commit
-`1515f6cba21efed20d8916bf55acef1dffa0d2d5`.
-
-The nine collections are Bukhari, Muslim, Nasa'i, Abu Dawud, Tirmidhi, Ibn Majah, Muwatta Malik,
-Musnad Ahmad and Darimi. Large upstream CSVs may be stored as byte-preserving `.parts/` chunks.
-`tools/prepare_open_hadith_data.py` reconstructs the original byte stream and verifies the
-upstream Git blob SHA-1 before parsing it.
-
-This fallback intentionally imports **Arabic source text only**. It does not infer book/chapter
-boundaries, translations, grades or commentary that the pinned source does not contain. A future
-full-catalog active pack can replace this fallback without changing the Android runtime reader.
-
-## Arabic-only Hadith policy
-
-The bundled Hadith evidence pack is Arabic-only. It keeps source Arabic, collection/record identity,
-references, vocalization provenance, and attributed grades. It deliberately excludes English,
-Urdu, Hindi, Bangla, and other Hadith translations, translated explanations, and translation
-search indexes.
-
-Quran translation packs under `source-vault/translations/` are separate and are not affected by
-this Hadith policy.
-
-HadeethEnc remains as an Arabic-only evidence collection; only its pinned Arabic workbook is kept.
-Normal Hadith builds are fully offline and never download translation data.
+Never overwrite imported Arabic to make a correction. Add a new reviewed source edition/version
+with explicit provenance instead.
