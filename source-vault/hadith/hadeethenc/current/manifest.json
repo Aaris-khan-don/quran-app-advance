@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "provider": "HadeethEnc.com",
-  "captured_on": "2026-09-25",
+  "captured_on": "2026-09-27",
   "terms_url": "https://hadeethenc.com/en",
   "policy_url": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
   "runtime_network_required": false,
-  "content_policy": "Arabic source text only. Non-Arabic translations are intentionally excluded from the app and repository.",
+  "content_policy": "Arabic source text only; no translated HadeethEnc payload is stored in the Hadith pack.",
   "languages": [
     {
       "language": "ar",
@@ -14,7 +14,8 @@
       "source_url": "https://hadeethenc.com/browse/download/ar",
       "download_url": "https://hadeethenc.com//downloads/excel/HadeethEnc.com_ar-v1.7.0.xlsx",
       "sha256": "d5d397cb9fc8ddd54c4c6ee88357c2217721db0bd0759c6ec26d8b3fc36f1ec1",
-      "bytes": 2767594
+      "bytes": 2767594,
+      "records": 3582
     }
   ]
 }
