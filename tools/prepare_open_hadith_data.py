@@ -20,14 +20,15 @@ import shutil
 from pathlib import Path
 from hadeethenc_source import prepare as prepare_hadeethenc
 from hadeethenc_core_links import (
-    resolve_core_links, resolve_global_identity_links, resolve_repeated_exact_links,
-    verified_candidates, verified_translation_rows,
+    match_identity, resolve_core_links, resolve_global_identity_links,
+    resolve_repeated_exact_links, verified_candidates, verified_translation_rows,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
 DEFAULT_OUTPUT = ROOT / "build" / "generated" / "hadith-source"
 CATALOG = ROOT / "tools" / "hadith-catalog.json"
+SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
 VOWEL_MARKS = re.compile(r"[\u064b-\u0652\u0670]")
 
 
@@ -161,6 +162,60 @@ def load_catalog():
     return {item["id"]: item for item in data["collections"]}
 
 
+def load_sunnah_official_sample():
+    """Load the already-acquired source-vault snapshot; never contact the network."""
+    manifest_path = SUNNAH_SAMPLE / "manifest.json"
+    records_path = SUNNAH_SAMPLE / "translations.jsonl"
+    readme_path = SUNNAH_SAMPLE / "README.md"
+    if not manifest_path.is_file() or not records_path.is_file() or not readme_path.is_file():
+        raise ValueError("Checked-in Sunnah official sample snapshot is incomplete")
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if (
+        manifest.get("schema") != 1
+        or manifest.get("provider") != "Sunnah.com official API repository sample database"
+        or manifest.get("collection") != "bukhari"
+        or manifest.get("language") != "en"
+        or manifest.get("runtime_network_required") is not False
+        or manifest.get("normal_build_network_required") is not False
+    ):
+        raise ValueError("Unsupported Sunnah official sample manifest")
+    expected_hash = str(manifest.get("translations_sha256") or "")
+    if not re.fullmatch(r"[0-9a-f]{64}", expected_hash) or sha256(records_path) != expected_hash:
+        raise ValueError("Sunnah official sample translations checksum mismatch")
+    commit = str(manifest.get("source_commit") or "")
+    if not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise ValueError("Sunnah official sample has no pinned upstream commit")
+
+    records = {}
+    for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        if row.get("collection") != "bukhari" or row.get("language") != "en":
+            raise ValueError(f"Sunnah official sample row {line_no} has unexpected scope")
+        number = str(row.get("core_record_number") or "").strip()
+        text = str(row.get("text") or "").strip()
+        evidence = row.get("verification") or {}
+        if (
+            not re.fullmatch(r"\d+", number)
+            or int(number) < 1
+            or number in records
+            or not text
+            or hashlib.sha256(text.encode("utf-8")).hexdigest() != evidence.get("translation_sha256")
+        ):
+            raise ValueError(f"Invalid/duplicate Sunnah official sample row {line_no}")
+        arabic_urn = row.get("arabic_urn")
+        english_urn = row.get("english_urn")
+        if not isinstance(arabic_urn, int) or not isinstance(english_urn, int):
+            raise ValueError(f"Sunnah official sample row {line_no} has invalid URN evidence")
+        records[number] = row
+
+    if len(records) != int(manifest.get("translation_record_count") or 0):
+        raise ValueError("Sunnah official sample row count mismatch")
+    return manifest, records
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
@@ -267,6 +322,10 @@ def main():
     }
     core_translation_linked_records = len(core_translation_links)
 
+    sunnah_sample_manifest, sunnah_sample_records = load_sunnah_official_sample()
+    sunnah_sample_installed = 0
+    sunnah_sample_overlap_with_hadeethenc = 0
+
     if output.exists():
         shutil.rmtree(output)
     records_dir = output / "records"
@@ -279,6 +338,8 @@ def main():
     shutil.copyfile(license_path, licenses_dir / "ODBL.txt")
     shutil.copyfile(inventory_path, meta_dir / "SOURCE.json")
     shutil.copyfile(source / "UPSTREAM_README.md", meta_dir / "UPSTREAM_README.md")
+    shutil.copyfile(SUNNAH_SAMPLE / "manifest.json", meta_dir / "SUNNAH_OFFICIAL_SAMPLE.json")
+    shutil.copyfile(SUNNAH_SAMPLE / "README.md", meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md")
 
     catalog = load_catalog()
     edition = "open-hadith-data-" + upstream_commit[:12]
@@ -385,6 +446,45 @@ def main():
                         })
                         core_translation_counts[collection_id][language] += 1
                     row["editorial_translations"] = editorial
+
+                # Official Sunnah.com API sample English is a fallback only. Never duplicate or
+                # override a HadeethEnc English translation already proven for this core record.
+                sample = sunnah_sample_records.get(number) if collection_id == "bukhari" else None
+                if sample is not None:
+                    editorial = row.setdefault("editorial_translations", [])
+                    if any(item.get("language") == "en" for item in editorial):
+                        sunnah_sample_overlap_with_hadeethenc += 1
+                    else:
+                        evidence = sample["verification"]
+                        # Re-verify that the acquired row was tied to this exact pinned core Arabic
+                        # identity before it is allowed into the deterministic build.
+                        core_hash = hashlib.sha256(
+                            match_identity(arabic).encode("utf-8")
+                        ).hexdigest()
+                        if evidence.get("core_arabic_sha256") != core_hash:
+                            raise ValueError(
+                                f"Sunnah official sample core identity drift at Bukhari {number}"
+                            )
+                        commit = sunnah_sample_manifest["source_commit"]
+                        english_urn = str(sample["english_urn"])
+                        editorial.append({
+                            "id": f"{hid}:T:en:sunnahsample:{english_urn}:{commit[:12]}",
+                            "language": "en",
+                            "text": sample["text"],
+                            "revision": "sunnah-sample-" + commit[:12],
+                            "status": "reviewed",
+                            "source_ref": (
+                                "Sunnah.com official API repository sample database"
+                                f" · commit {commit} · English URN {english_urn}"
+                                f" · paired Arabic URN {sample['arabic_urn']}"
+                                f" · verified local Bukhari Arabic identity {number}"
+                            ),
+                        })
+                        references.append({
+                            "scheme": "sunnah-official-english-urn",
+                            "value": english_urn,
+                        })
+                        sunnah_sample_installed += 1
                 out.write(compact(row) + "\n")
                 count += 1
 
@@ -420,6 +520,10 @@ def main():
         "LICENSES/ODBL.txt": sha256(licenses_dir / "ODBL.txt"),
         "META/SOURCE.json": sha256(meta_dir / "SOURCE.json"),
         "META/UPSTREAM_README.md": sha256(meta_dir / "UPSTREAM_README.md"),
+        "META/SUNNAH_OFFICIAL_SAMPLE.json": sha256(meta_dir / "SUNNAH_OFFICIAL_SAMPLE.json"),
+        "META/SUNNAH_OFFICIAL_SAMPLE_README.md": sha256(
+            meta_dir / "SUNNAH_OFFICIAL_SAMPLE_README.md"
+        ),
     }
 
     # HadeethEnc stays a distinct source collection. Its official ids align its language
@@ -436,6 +540,7 @@ def main():
     content_version = (
         upstream_commit[:12] + "-he-" +
         "-".join(f"{code}{versions[code]}" for code in ("ar", "en", "ur", "hi"))
+        + "-so" + sunnah_sample_manifest["source_commit"][:12]
     )
     source_inventory = dict(verified)
     source_inventory["hadeethenc"] = {
@@ -446,16 +551,31 @@ def main():
         "withheld_translation_ids": hadeethenc["withheld_translation_ids"],
         "snapshot": hadeethenc["source_manifest"],
     }
+    source_inventory["sunnah_official_sample"] = {
+        "provider": sunnah_sample_manifest["provider"],
+        "collection": "bukhari",
+        "language": "en",
+        "source_commit": sunnah_sample_manifest["source_commit"],
+        "source_sha256": sunnah_sample_manifest["source_sha256"],
+        "available_verified_rows": len(sunnah_sample_records),
+        "installed_fallback_rows": sunnah_sample_installed,
+        "overlap_with_hadeethenc_english": sunnah_sample_overlap_with_hadeethenc,
+    }
 
     manifest = {
         "pack_id": "aaris-offline-hadith-evidence",
         "content_version": content_version,
-        "source_name": "Open-Hadith-Data + HadeethEnc.com",
-        "source_version": source_versions,
+        "source_name": "Open-Hadith-Data + HadeethEnc.com + Sunnah.com official API sample",
+        "source_version": (
+            source_versions + "; Sunnah official sample="
+            + sunnah_sample_manifest["source_commit"]
+        ),
         "redistribution_basis": (
             "Open-Hadith-Data: ODbL 1.0 / Database Contents License. "
             "HadeethEnc: official download/republication policy with unchanged source text, "
-            "source/version attribution and current-version maintenance."
+            "source/version attribution and current-version maintenance. "
+            "Sunnah.com sample: pinned official public API repository sample database, used as "
+            "a Bukhari English fallback only after paired-URN and local Arabic identity checks."
         ),
         "license_files": ["LICENSES/ODBL.txt", hadeethenc["license_file"]],
         "files": files,
@@ -479,6 +599,16 @@ def main():
         "hadeethenc_search_context_counts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld_translation_ids": hadeethenc["withheld_translation_ids"],
         "core_linked_translation_record_counts": core_translation_counts,
+        "sunnah_official_sample_translation_record_count": len(sunnah_sample_records),
+        "sunnah_official_sample_fallback_installed": sunnah_sample_installed,
+        "sunnah_official_sample_overlap_with_hadeethenc": sunnah_sample_overlap_with_hadeethenc,
+        "sunnah_official_sample_source": {
+            "provider": sunnah_sample_manifest["provider"],
+            "source_commit": sunnah_sample_manifest["source_commit"],
+            "source_sha256": sunnah_sample_manifest["source_sha256"],
+            "translations_sha256": sunnah_sample_manifest["translations_sha256"],
+            "verification_policy": sunnah_sample_manifest["verification_policy"],
+        },
         "hadeethenc_core_link_stats": {
             **core_translation_source_stats,
             **core_translation_match_stats,
@@ -513,6 +643,8 @@ def main():
         "hadeethenc_search_contexts": hadeethenc["search_context_counts"],
         "hadeethenc_withheld": hadeethenc["withheld_translation_ids"],
         "core_linked_translations": core_translation_counts,
+        "sunnah_official_sample_fallback_installed": sunnah_sample_installed,
+        "sunnah_official_sample_overlap_with_hadeethenc": sunnah_sample_overlap_with_hadeethenc,
         "hadeethenc_core_link_stats": manifest["hadeethenc_core_link_stats"],
         "output": str(output),
     }, ensure_ascii=False, indent=2))
