@@ -24,6 +24,7 @@ from build_hadith import normalize_arabic, search_text
 from hadeethenc_xlsx import parse_workbook, source_identity
 from hadeethenc_core_links import (
     exact_word_span, load_reference_crosswalk, match_identity, match_tokens,
+    official_collection_hints,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -174,6 +175,9 @@ def main():
         assert int(link_stats["all_translated_hadeethenc_rows"]) >= int(link_stats["candidate_hadeethenc_rows"])
         assert int(link_stats["translated_rows_without_reference_crosswalk"]) >= 0
         assert int(link_stats["global_resolved_core_records"]) >= 0
+        assert int(link_stats["official_takhrij_hint_rows"]) > 0
+        assert int(link_stats["official_takhrij_hint_only_rows"]) > 0
+        assert set(link_stats["official_takhrij_collection_candidate_counts"]) == set(CORE_IDS)
         assert set(link_stats["global_exact"]) == set(CORE_IDS)
         assert set(link_stats["global_near_exact"]) == set(CORE_IDS)
         assert set(link_stats["global_collisions"]) == set(CORE_IDS)
@@ -256,12 +260,23 @@ def main():
                 source_tokens = match_tokens(source_row["arabic"])
                 core_tokens = match_tokens(core_arabic)
 
-                if "by cited-collection cross-edition Arabic" in source_ref:
-                    assert he_id in reference_crosswalk
-                    assert any(cid == collection_id for cid, _ in reference_crosswalk[he_id]), (
-                        "Core translation is outside the HadeethEnc-cited collection",
-                        collection_id, number, he_id,
-                    )
+                if "cited-collection cross-edition Arabic" in source_ref:
+                    if "official-takhrij cited-collection" in source_ref:
+                        assert collection_id in official_collection_hints(
+                            source_row.get("takhrij") or ""
+                        ), (
+                            "Core translation is outside the official HadeethEnc takhrij collection",
+                            collection_id, number, he_id,
+                        )
+                    elif "reference-crosswalk cited-collection" in source_ref:
+                        assert he_id in reference_crosswalk
+                        assert any(cid == collection_id for cid, _ in reference_crosswalk[he_id]), (
+                            "Core translation is outside the HadeethEnc crosswalk collection",
+                            collection_id, number, he_id,
+                        )
+                    else:
+                        raise AssertionError(("Unknown cited-collection provenance", source_ref))
+
                     source_grams = {
                         tuple(source_tokens[i:i + 5])
                         for i in range(max(0, len(source_tokens) - 4))
