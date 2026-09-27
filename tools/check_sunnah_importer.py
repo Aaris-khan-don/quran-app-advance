@@ -77,29 +77,22 @@ def main():
         row = hadith_rows[0]
 
         assert row["arabic"] == "نص عربي تجريبي"
-        assert row["english"] == "Verified English translation"
-        assert row["urdu"] == "مصدقہ اردو ترجمہ"
-        assert row["bangla"] is None
-
-        editorial = {item["language"]: item for item in row["editorial_translations"]}
-        assert set(editorial) == {"hi", "fr"}
-        assert editorial["hi"]["text"] == "सत्यापित हिंदी अनुवाद"
-        assert editorial["fr"]["text"] == "Traduction française vérifiée"
-        assert all(item["status"] == "released" for item in editorial.values())
-        assert all(item["source_ref"].startswith("sunnah-api:test:1:") for item in editorial.values())
+        for forbidden in ("english","urdu","bangla","editorial_translations","search_contexts"):
+            assert forbidden not in row, ("Non-Arabic Hadith payload survived", forbidden)
 
         refs = {(item["scheme"], item["value"]) for item in row["references"]}
         assert ("sunnah-api-ref", "test:1") in refs
-        assert ("sunnah-api-urn-hi", "104") in refs
-        assert ("sunnah-api-urn-fr", "105") in refs
+        assert ("sunnah-api-urn-ar", "101") in refs
+        assert not any("urn-en" in scheme or "urn-hi" in scheme or "urn-ur" in scheme or "urn-fr" in scheme
+                       for scheme, _ in refs)
         assert row["grades"][0]["grader"] == "Test Grader"
         assert row["grades"][0]["grade"] == "Sahih"
 
         assert result[0] == "test"
         assert result[2] == 1
-        assert result[3] == ["ar", "en", "fr", "hi", "ur"]
+        assert result[3] == ["ar"]
 
-    print("Sunnah importer multilingual normalization: PASS")
+    print("Sunnah importer Arabic-only normalization: PASS")
 
 
 if __name__ == "__main__":
