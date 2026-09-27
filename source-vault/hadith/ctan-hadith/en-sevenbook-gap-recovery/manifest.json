@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "provider": "CTAN hadith package",
+  "package_version": "1.1.0",
+  "captured_on": "2026-09-27",
+  "runtime_network_required": false,
+  "normal_build_network_required": false,
+  "source_page": "https://ctan.org/pkg/hadith",
+  "source_archive_sha256": "3e8588b67dcf1766b6648042e2625df83807ef4ac8f418e06bbdf050f065cd1d",
+  "direct_snapshot_translations_sha256": "b679a51ad6aba72fc75cae419d504dcabb3ea882a86e22da9c6d6963049cfe88",
+  "license_declaration": "Hadith text data (.def files): Public domain (source: The Unlicense)",
+  "target_collections": {
+    "bukhari": 44,
+    "muslim": 219,
+    "abudawud": 109,
+    "tirmidhi": 41,
+    "nasai": 13,
+    "ibnmajah": 6,
+    "malik": 0
+  },
+  "translation_record_count": 432,
+  "translations_sha256": "129c27fea5e654b37144929dbf6ff0df1be16926bee0a3c161a4d949aceb1f74",
+  "verification_policy": "Only local records absent from the direct CTAN snapshot are eligible. Source and target must both expose a recognized Prophetic marker; tails have >=12 tokens; one whole normalized tail is an exact contiguous span of the other; tail length ratio >=0.75. Distinct English collisions are quarantined. Output is parallel-narration wording, not target-edition exact translation. No number-only, semantic, AI or fuzzy mapping.",
+  "stats": {
+    "bukhari": {
+      "accepted_rows": 44,
+      "direct_ctan_missing_records": 237,
+      "direct_ctan_records": 6771,
+      "local_records": 7008,
+      "missing_records_with_long_prophetic_tail": 96,
+      "prophetic_tail_exact_identity": 73,
+      "prophetic_tail_exact_span": 4,
+      "source_rows_considered": 15010,
+      "translation_collision_quarantined": 13
+    },
+    "muslim": {
+      "accepted_rows": 219,
+      "direct_ctan_missing_records": 1319,
+      "direct_ctan_records": 4043,
+      "local_records": 5362,
+      "missing_records_with_long_prophetic_tail": 629,
+      "prophetic_tail_exact_identity": 243,
+      "prophetic_tail_exact_span": 2,
+      "source_rows_considered": 15010,
+      "translation_collision_quarantined": 10
+    },
+    "abudawud": {
+      "accepted_rows": 109,
+      "direct_ctan_missing_records": 438,
+      "direct_ctan_records": 4152,
+      "local_records": 4590,
+      "missing_records_with_long_prophetic_tail": 233,
+      "prophetic_tail_exact_identity": 123,
+      "prophetic_tail_exact_span": 1,
+      "source_rows_considered": 15010,
+      "translation_collision_quarantined": 6
+    },
+    "tirmidhi": {
+      "accepted_rows": 41,
+      "direct_ctan_missing_records": 248,
+      "direct_ctan_records": 3643,
+      "local_records": 3891,
+      "missing_records_with_long_prophetic_tail": 161,
+      "prophetic_tail_exact_identity": 38,
+      "prophetic_tail_exact_span": 3,
+      "source_rows_considered": 15010
+    },
+    "nasai": {
+      "accepted_rows": 13,
+      "direct_ctan_missing_records": 189,
+      "direct_ctan_records": 5473,
+      "local_records": 5662,
+      "missing_records_with_long_prophetic_tail": 70,
+      "prophetic_tail_exact_identity": 38,
+      "source_rows_considered": 15010,
+      "translation_collision_quarantined": 7
+    },
+    "ibnmajah": {
+      "accepted_rows": 6,
+      "direct_ctan_missing_records": 36,
+      "direct_ctan_records": 4296,
+      "local_records": 4332,
+      "missing_records_with_long_prophetic_tail": 12,
+      "prophetic_tail_exact_identity": 7,
+      "prophetic_tail_exact_span": 1,
+      "source_rows_considered": 15010,
+      "translation_collision_quarantined": 1
+    },
+    "malik": {
+      "direct_ctan_missing_records": 215,
+      "direct_ctan_records": 1379,
+      "local_records": 1594,
+      "missing_records_with_long_prophetic_tail": 26,
+      "prophetic_tail_exact_identity": 8,
+      "source_rows_considered": 15010,
+      "translation_collision_quarantined": 4
+    }
+  }
+}
