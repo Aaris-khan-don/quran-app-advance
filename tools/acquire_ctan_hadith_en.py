@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Acquire CTAN Hadith package English for Abu Dawud and Tirmidhi.
+"""Acquire CTAN Hadith package English for all seven available canonical collections.
 
 Maintainer-only network acquisition. Normal Android/content builds never call this tool.
 
@@ -41,7 +41,7 @@ CTAN_PACKAGE_VERSION="1.1.0"
 CTAN_PACKAGE_PAGE="https://ctan.org/pkg/hadith"
 CORE=ROOT/"source-vault"/"hadith"/"open-hadith-data"
 OUT=ROOT/"source-vault"/"hadith"/"ctan-hadith"/"en-core"
-TARGETS=("abudawud","tirmidhi")
+TARGETS=("bukhari","muslim","abudawud","tirmidhi","nasai","ibnmajah","malik")
 
 
 def sha(data: bytes) -> str:
@@ -221,7 +221,15 @@ def main():
             "ctan_rows":len(rows),
         })
 
-    expected_min={"abudawud":5200,"tirmidhi":3900}
+    expected_min={
+        "bukhari":7500,
+        "muslim":7300,
+        "abudawud":5200,
+        "tirmidhi":3900,
+        "nasai":5600,
+        "ibnmajah":4300,
+        "malik":1800,
+    }
     for collection,minimum in expected_min.items():
         if len(source_rows[collection]) < minimum:
             raise ValueError(
@@ -282,9 +290,12 @@ def main():
         stats[collection]["accepted_rows"]=len(rows)
         collection_counts[collection]=len(rows)
         accepted.extend(rows)
-
-    if collection_counts["abudawud"]<2500 or collection_counts["tirmidhi"]<2500:
-        raise ValueError(f"suspiciously low verified CTAN coverage: {collection_counts}")
+        minimum_verified=max(1,int(len(core)*0.65))
+        if len(rows)<minimum_verified:
+            raise ValueError(
+                f"{collection}: suspiciously low verified CTAN coverage "
+                f"{len(rows)} < {minimum_verified} of local core {len(core)}"
+            )
 
     out=args.output.resolve()
     if out.exists():
@@ -331,8 +342,8 @@ def main():
         f"Version: {CTAN_PACKAGE_VERSION}\n\n"
         f"Archive SHA-256: {actual_sha}\n\n"
         "The CTAN package README declares the generated Hadith text data (.def files) Public "
-        "Domain (source: The Unlicense). This normalized snapshot contains only Abu Dawud and "
-        "Tirmidhi rows that independently map to the pinned local Arabic core. Normal builds "
+        "Domain (source: The Unlicense). This normalized snapshot contains only rows from the "
+        "seven CTAN collections that independently map to the pinned local Arabic core. Normal builds "
         "never contact CTAN.\n",
         encoding="utf-8"
     )
