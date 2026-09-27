@@ -407,7 +407,7 @@ final class HadithStore implements AutoCloseable {
             try(Cursor c=db.rawQuery("SELECT token,count(*) AS hits FROM search_gram WHERE gram IN ("+marks+") GROUP BY token ORDER BY hits DESC,token LIMIT 120",grams.toArray(new String[0]),signal)){
                 while(c.moveToNext()){
                     cancelSearch(signal);String word=c.getString(0);if(word.equals(term))continue;
-                    boolean form=arabicTerm?Arabic.lightFormRelated(term,word):
+                    boolean form=arabicTerm?(Arabic.lightFormRelated(term,word)||Arabic.partialTokenRelated(term,word)):
                         word.length()>=term.length()&&word.length()-term.length()<=maxFormExtra&&word.contains(term);
                     int distance=form?1:TextMatch.distance(term,word,max);
                     if(form||distance<=max){
