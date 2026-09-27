@@ -62,7 +62,7 @@ class SupplementalEvidenceTests(unittest.TestCase):
         self.assertEqual(len(rows), 36)
         self.assertTrue(all(row["source_ref"] for row in rows.values()))
         self.assertTrue(any(
-            row["origin"] == "aaris-literal-crosschecked" for row in rows.values()
+            row["origin"] == "ai-literal-crosschecked" for row in rows.values()
         ))
 
     def test_ibnmajah_completion_rejects_wrong_target_arabic(self):
