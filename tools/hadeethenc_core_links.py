@@ -79,6 +79,37 @@ def match_tokens(value: str) -> list[str]:
     return match_identity(value).split()
 
 
+def official_collection_hints(takhrij: str) -> set[str]:
+    """Extract collection-level provenance from the official Arabic takhrij field.
+
+    HadeethEnc's Arabic workbook often names the source collection without a machine-readable
+    hadith number (for example: "متفق عليه" or "رواه أبو داود والترمذي وأحمد"). Because this is a
+    bibliography/takhrij field rather than narration text, these names are safe as collection
+    restrictions only. They never become local record numbers.
+    """
+    value = str(takhrij or "")
+    hints: set[str] = set()
+    if any(term in value for term in ("متفق عليه", "متفق عليها", "متفق عليهما")):
+        hints.update(("bukhari", "muslim"))
+    patterns = {
+        "bukhari": ("البخاري",),
+        "muslim": ("مسلم",),
+        "abudawud": ("أبو داود", "أبي داود", "ابي داود"),
+        "tirmidhi": ("الترمذي", "التُرمذي", "التَرمذي"),
+        "nasai": ("النسائي", "النسائى"),
+        "ibnmajah": ("ابن ماجه", "ابن ماجة"),
+        # These names can occur as ordinary names elsewhere, so require source-shaped wording
+        # for the less distinctive collection names.
+        "malik": ("رواه مالك", "موطأ مالك", "الموطأ"),
+        "ahmad": ("رواه أحمد", "وأحمد", "مسند أحمد", "أحمد:"),
+        "darimi": ("الدارمي",),
+    }
+    for collection_id, terms in patterns.items():
+        if any(term in value for term in terms):
+            hints.add(collection_id)
+    return hints
+
+
 def exact_word_span(source_arabic: str, core_arabic: str) -> bool:
     left = match_identity(source_arabic)
     right = match_identity(core_arabic)
@@ -209,9 +240,12 @@ def resolve_core_links(
                     "arabic": item["arabic"],
                     "translations": item["translations"],
                     "reference_numbers": set(),
+                    "collection_evidence": set(),
                 }
                 by_collection[collection_id][hid] = existing
-            existing["reference_numbers"].add(reference_number)
+            if reference_number != "0":
+                existing["reference_numbers"].add(reference_number)
+            existing["collection_evidence"].update(item.get("collection_evidence") or ())
 
     proposed: dict[tuple[str, str], list[dict]] = {}
     stats = {
@@ -250,6 +284,7 @@ def resolve_core_links(
         resolved[key] = {
             "hadeethenc_id": hid,
             "reference_numbers": sorted(item["reference_numbers"], key=int),
+            "collection_evidence": sorted(item["collection_evidence"]),
             "match_method": match["status"],
             "match_metrics": match["best"],
             "translations": item["translations"],
@@ -555,22 +590,57 @@ def verified_candidates() -> tuple[dict[tuple[str, str], list[dict]], dict]:
     canonical, parsed, versions, withheld, crosswalk, crosswalk_stats = _verified_source_bundle()
 
     candidates: dict[tuple[str, str], list[dict]] = {}
-    referenced_rows = 0
     translated_rows = 0
-    for hid in sorted(crosswalk, key=int):
-        refs = crosswalk[hid]
-        referenced_rows += 1
+    hint_rows = 0
+    hint_only_rows = 0
+    hint_candidate_counts = {collection_id: 0 for collection_id in CORE_IDS}
+
+    for hid in sorted(canonical, key=int):
         item = _translation_item(hid, canonical, parsed, versions, withheld)
         if item is None:
             continue
         translated_rows += 1
-        for key in refs:
-            candidates.setdefault(key, []).append(item)
+
+        refs = crosswalk.get(hid, [])
+        refs_by_collection: dict[str, list[str]] = {}
+        for collection_id, number in refs:
+            refs_by_collection.setdefault(collection_id, []).append(number)
+
+        hints = official_collection_hints(canonical[hid].get("takhrij") or "")
+        if hints:
+            hint_rows += 1
+        collections = set(refs_by_collection) | hints
+        if hints and not refs:
+            hint_only_rows += 1
+
+        for collection_id in sorted(collections):
+            evidence = []
+            numbers = refs_by_collection.get(collection_id, [])
+            if numbers:
+                evidence.append("reference-crosswalk")
+            if collection_id in hints:
+                evidence.append("official-takhrij")
+                hint_candidate_counts[collection_id] += 1
+
+            candidate = {
+                **item,
+                "collection_evidence": evidence,
+            }
+            if numbers:
+                for number in numbers:
+                    candidates.setdefault((collection_id, number), []).append(candidate)
+            else:
+                # Zero is a private sentinel meaning "collection provenance only". The resolver
+                # never treats it as a record number or emits it as a source reference.
+                candidates.setdefault((collection_id, "0"), []).append(candidate)
 
     return candidates, {
         "candidate_reference_keys": len(candidates),
         "candidate_hadeethenc_rows": translated_rows,
-        "reference_crosswalk_rows": referenced_rows,
+        "reference_crosswalk_rows": len(crosswalk),
+        "official_takhrij_hint_rows": hint_rows,
+        "official_takhrij_hint_only_rows": hint_only_rows,
+        "official_takhrij_collection_candidate_counts": hint_candidate_counts,
         "versions": versions,
         **crosswalk_stats,
     }
