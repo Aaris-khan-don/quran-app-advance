@@ -21,7 +21,14 @@ public final class TextMatch {
         weightedCoverage=weighted;this.continuity=continuity;this.proximity=proximity;this.phrase=phrase;
         score=coverage*.65+weighted*.25+continuity*.06+(phrase?.04:0);
         band=coverage>=.85&&weighted>=.78?Band.HIGH:coverage>=.5&&weighted>=.4?Band.MEDIUM:Band.LOW;
-        accepted=allowed&&matched>0&&(total==1||matched>=2&&coverage>=.18);
+        // A remembered narration often contains extra/wrong words. Keep the normal coverage gate,
+        // but allow a sparse LOW-confidence result when multiple meaningful, rarity-weighted terms
+        // land close together in the source. Negation and repeated-token safeguards still apply.
+        boolean sparseRecall=total>=6&&(
+            meaningfulMatched>=3&&weighted>=.14&&proximity>=.35 ||
+            meaningfulMatched>=2&&weighted>=.20&&proximity>=.60
+        );
+        accepted=allowed&&matched>0&&(total==1||matched>=2&&coverage>=.18||sparseRecall);
     }
     public static TextMatch exactReference(){return new TextMatch(1,1,1,1,1,1,1,1,true,true);}
     public static boolean negative(String term){return NEGATION.contains(term);}
@@ -55,7 +62,7 @@ public final class TextMatch {
     public String explanation(){
         int useful=meaningfulTotal==0?total:meaningfulTotal,found=meaningfulTotal==0?matched:meaningfulMatched;
         return found+" / "+useful+" meaningful words · "+exact+" exact · "+(matched-exact)+" spelling repairs"+
-            (phrase?" · Exact phrase":continuity>=.99?" · Query order preserved":" · Partial/reordered phrase");
+            (phrase?" · Exact phrase":coverage<.18?" · Sparse memory match":continuity>=.99?" · Query order preserved":" · Partial/reordered phrase");
     }
     public static TextMatch compare(List<String> query,List<String> words,Map<String,List<String>> alternatives,Map<String,Double> weights){
         Map<String,ArrayDeque<Integer>> positions=new HashMap<>();for(int i=0;i<words.size();i++)positions.computeIfAbsent(words.get(i),k->new ArrayDeque<>()).add(i);
