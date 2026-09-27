@@ -6,7 +6,6 @@ import com.aaris.quran.core.TextMatch;
 import com.aaris.quran.core.HadithQuery;
 import com.aaris.quran.core.HadithSearchPlan;
 import com.aaris.quran.core.HadithRecallQuery;
-import com.aaris.quran.core.LongQuery;
 import android.os.CancellationSignal;
 import java.util.concurrent.CancellationException;
 import android.database.Cursor;
@@ -293,8 +292,6 @@ final class HadithStore implements AutoCloseable {
         if(raw.isEmpty()||db==null)return new SearchPage(raw,Collections.emptyList(),0,start);
         SearchPage cached=cachedText;
         if(cached!=null&&cached.query.equals(raw))return slice(cached,cap,start);
-        LongQuery.Plan longPlan=LongQuery.plan(raw);
-        if(longPlan.segmented)return longSearchPage(raw,longPlan,cap,start,signal);
         HadithQuery intent=HadithQuery.parse(raw,collectionAliases);
         if(intent.isReference()||raw.startsWith("H:")||intent.isCollectionBrowse())
             return referencePage(intent,cap,start,signal);
@@ -382,32 +379,6 @@ final class HadithStore implements AutoCloseable {
         cachedText=complete;return slice(complete,cap,offset);
     }
 
-    private SearchPage longSearchPage(String raw,LongQuery.Plan plan,int cap,int offset,CancellationSignal signal){
-        LinkedHashMap<String,Hit> best=new LinkedHashMap<>();Map<String,Integer> support=new HashMap<>();
-        boolean limited=plan.sourceWindows>plan.windows.size();
-        for(String window:plan.windows){
-            cancelSearch(signal);
-            SearchPage page=searchPage(window,200,0,signal);
-            limited|=page.limited||page.total>page.hits.size();
-            HashSet<String> counted=new HashSet<>();
-            for(Hit hit:page.hits){
-                cancelSearch(signal);
-                if(counted.add(hit.record.id))support.merge(hit.record.id,1,Integer::sum);
-                Hit previous=best.get(hit.record.id);
-                if(previous==null||ORDER.compare(hit,previous)<0)best.put(hit.record.id,hit);
-            }
-        }
-        List<Hit> merged=new ArrayList<>(best.values());
-        merged.sort((a,b)->{
-            int c=Boolean.compare(b.reference,a.reference);if(c!=0)return c;
-            c=TextMatch.compareHadith(a.match,a.record.collectionId,b.match,b.record.collectionId);if(c!=0)return c;
-            c=Integer.compare(support.getOrDefault(b.record.id,0),support.getOrDefault(a.record.id,0));if(c!=0)return c;
-             c=a.record.collectionId.compareTo(b.record.collectionId);if(c!=0)return c;
-            return a.record.id.compareTo(b.record.id);
-        });
-        SearchPage complete=new SearchPage(raw,Collections.unmodifiableList(merged),merged.size(),0,limited);
-        cachedText=complete;return slice(complete,cap,offset);
-    }
     private TextMatch bestMatch(Record record,List<String> terms,Map<String,List<String>> repairs,Map<String,Double> weights,CancellationSignal signal){
         cancelSearch(signal);
         return TextMatch.compare(terms,TextMatch.tokens(record.arabic),repairs,weights);
