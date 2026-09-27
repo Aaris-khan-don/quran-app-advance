@@ -30,6 +30,7 @@ from hadeethenc_core_links import (
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "source-vault" / "hadith" / "open-hadith-data"
 HADEETHENC = ROOT / "source-vault" / "hadith" / "hadeethenc" / "current"
+SUNNAH_SAMPLE = ROOT / "source-vault" / "hadith" / "sunnah-official-sample" / "bukhari-en"
 CORE_IDS = [
     "bukhari", "muslim", "nasai", "abudawud", "tirmidhi",
     "ibnmajah", "malik", "ahmad", "darimi",
@@ -90,6 +91,36 @@ def checked_hadeethenc():
     return manifest, parsed, withheld
 
 
+def checked_sunnah_sample():
+    manifest_path = SUNNAH_SAMPLE / "manifest.json"
+    records_path = SUNNAH_SAMPLE / "translations.jsonl"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert manifest["schema"] == 1
+    assert manifest["provider"] == "Sunnah.com official API repository sample database"
+    assert manifest["collection"] == "bukhari"
+    assert manifest["language"] == "en"
+    assert manifest["runtime_network_required"] is False
+    assert manifest["normal_build_network_required"] is False
+    assert re.fullmatch(r"[0-9a-f]{40}", manifest["source_commit"])
+    assert hashlib.sha256(records_path.read_bytes()).hexdigest() == manifest["translations_sha256"]
+
+    records = {}
+    for line_no, raw in enumerate(records_path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip():
+            continue
+        row = json.loads(raw)
+        number = str(row["core_record_number"])
+        assert row["collection"] == "bukhari" and row["language"] == "en"
+        assert re.fullmatch(r"\d+", number) and number not in records
+        assert hashlib.sha256(row["text"].encode("utf-8")).hexdigest() == (
+            row["verification"]["translation_sha256"]
+        )
+        assert isinstance(row["arabic_urn"], int) and isinstance(row["english_urn"], int)
+        records[number] = row
+    assert len(records) == int(manifest["translation_record_count"]) == 552
+    return manifest, records
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
@@ -128,6 +159,7 @@ def main():
         raise SystemExit(f"Unexpected pinned record total: {core_total}")
 
     hadeethenc_manifest, hadeethenc, he_withheld = checked_hadeethenc()
+    sunnah_sample_manifest, sunnah_sample_records = checked_sunnah_sample()
     reference_crosswalk, reference_crosswalk_stats = load_reference_crosswalk()
     assert set(reference_crosswalk) <= set(hadeethenc["ar"]["records"])
     assert reference_crosswalk_stats["crosswalk_rows"] > 0
@@ -167,6 +199,17 @@ def main():
         assert set(core_link_counts) == set(CORE_IDS)
         assert all(set(values) == {"en", "ur", "hi"} for values in core_link_counts.values())
         core_link_total = sum(sum(int(v) for v in values.values()) for values in core_link_counts.values())
+        sample_source_count = int(prepared_manifest["sunnah_official_sample_translation_record_count"])
+        sample_fallback_count = int(prepared_manifest["sunnah_official_sample_fallback_installed"])
+        sample_overlap_count = int(prepared_manifest["sunnah_official_sample_overlap_with_hadeethenc"])
+        sample_source = prepared_manifest["sunnah_official_sample_source"]
+        assert sample_source_count == len(sunnah_sample_records) == 552
+        assert sample_fallback_count > 0
+        assert sample_fallback_count + sample_overlap_count <= sample_source_count
+        assert sample_source["provider"] == sunnah_sample_manifest["provider"]
+        assert sample_source["source_commit"] == sunnah_sample_manifest["source_commit"]
+        assert sample_source["source_sha256"] == sunnah_sample_manifest["source_sha256"]
+        assert sample_source["translations_sha256"] == sunnah_sample_manifest["translations_sha256"]
         link_stats = prepared_manifest["hadeethenc_core_link_stats"]
         assert int(link_stats["candidate_hadeethenc_rows"]) > 0
         assert int(link_stats["linked_core_records"]) > 0
@@ -207,11 +250,17 @@ def main():
         assert generated["vocalized_required_collection_ids"] == CORE_IDS
         assert generated["arabic_records_with_vowel_marks"] >= core_total
         assert generated["vocalization"]["origin"] == "published-upstream"
-        assert generated["editorial_translations"] == sum(he_translation_counts.values()) + core_link_total
+        assert generated["editorial_translations"] == (
+            sum(he_translation_counts.values()) + core_link_total + sample_fallback_count
+        )
         assert generated["search_contexts"] == sum(int(v) for v in context_counts.values())
         assert generated["hadeethenc_translation_record_counts"] == he_translation_counts
         assert generated["hadeethenc_withheld_translation_ids"] == he_withheld
         assert generated["core_linked_translation_record_counts"] == core_link_counts
+        assert generated["sunnah_official_sample_translation_record_count"] == sample_source_count
+        assert generated["sunnah_official_sample_fallback_installed"] == sample_fallback_count
+        assert generated["sunnah_official_sample_overlap_with_hadeethenc"] == sample_overlap_count
+        assert generated["sunnah_official_sample_source"] == sample_source
         assert generated["hadeethenc_core_link_stats"] == link_stats
         assert hashlib.sha256(sqlite_path.read_bytes()).hexdigest() == generated["sqlite_sha256"]
         assert sqlite_path.stat().st_size == int(generated["sqlite_bytes"]) and int(generated["sqlite_bytes"]) > 0
@@ -225,7 +274,7 @@ def main():
             assert db.execute("SELECT count(*) FROM hadith").fetchone()[0] == final_total
             assert db.execute("SELECT count(*) FROM hadith_fts").fetchone()[0] == final_total
             assert db.execute("SELECT count(*) FROM editorial_translation").fetchone()[0] == (
-                sum(he_translation_counts.values()) + core_link_total
+                sum(he_translation_counts.values()) + core_link_total + sample_fallback_count
             )
             assert db.execute("SELECT count(*) FROM search_context").fetchone()[0] == sum(int(v) for v in context_counts.values())
             assert db.execute("SELECT count(*) FROM search_token WHERE token='aarisfieldboundaryx'").fetchone()[0] == 0
@@ -252,14 +301,41 @@ def main():
                 "FROM editorial_translation t JOIN hadith h ON h.id=t.hadith_id "
                 "WHERE h.collection_id<>'hadeethenc' ORDER BY h.collection_id,h.record_number,t.language"
             ).fetchall()
-            assert len(installed_core_links) == core_link_total
+            assert len(installed_core_links) == core_link_total + sample_fallback_count
             actual_core_counts = {
                 collection_id: {"en": 0, "ur": 0, "hi": 0} for collection_id in CORE_IDS
             }
+            sample_installed_seen = 0
             for core_id, collection_id, number, core_arabic, translation_id, language, text, source_ref in installed_core_links:
                 assert language in {"en", "ur", "hi"}
+
+                sample_match = re.search(r":sunnahsample:(\d+):([0-9a-f]{12})$", translation_id)
+                if sample_match:
+                    assert collection_id == "bukhari" and language == "en"
+                    assert number in sunnah_sample_records
+                    sample = sunnah_sample_records[number]
+                    assert sample_match.group(1) == str(sample["english_urn"])
+                    assert sample_match.group(2) == sunnah_sample_manifest["source_commit"][:12]
+                    assert text == sample["text"]
+                    assert sample["verification"]["core_arabic_sha256"] == hashlib.sha256(
+                        match_identity(core_arabic).encode("utf-8")
+                    ).hexdigest()
+                    assert sunnah_sample_manifest["source_commit"] in source_ref
+                    assert f"English URN {sample['english_urn']}" in source_ref
+                    assert f"paired Arabic URN {sample['arabic_urn']}" in source_ref
+                    # Fallback means there must not be a second installed English translation
+                    # (for example HadeethEnc) for the same local Hadith.
+                    english_rows = db.execute(
+                        "SELECT count(*) FROM editorial_translation "
+                        "WHERE hadith_id=? AND language='en' AND status IN ('reviewed','released')",
+                        (core_id,),
+                    ).fetchone()[0]
+                    assert english_rows == 1, ("Sunnah sample was not fallback-only", core_id)
+                    sample_installed_seen += 1
+                    continue
+
                 match = re.search(r":hadeethenc:(\d+):v", translation_id)
-                assert match, ("Core translation has no HadeethEnc identity", translation_id)
+                assert match, ("Core translation has no recognized source identity", translation_id)
                 he_id = match.group(1)
                 assert he_id in hadeethenc["ar"]["records"]
                 source_row = hadeethenc["ar"]["records"][he_id]
@@ -339,6 +415,7 @@ def main():
                 assert text == upstream["translation"]
                 actual_core_counts[collection_id][language] += 1
             assert actual_core_counts == core_link_counts
+            assert sample_installed_seen == sample_fallback_count
 
             for collection_id, count in expected_core.items():
                 first = db.execute(
