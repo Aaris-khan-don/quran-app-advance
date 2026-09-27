@@ -21,6 +21,7 @@ import hashlib
 import json
 import re
 import unicodedata
+from collections import Counter
 from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import urlparse
@@ -114,7 +115,22 @@ def _lexical_score(source_tokens: list[str], core_tokens: list[str], gram_hits: 
     }
 
 
-def _best_collection_match(source_arabic: str, core_records: dict[str, str]) -> dict:
+def _build_core_index(core_records: dict[str, str]) -> dict:
+    tokens_by_number = {}
+    gram_index: dict[tuple[str, ...], list[str]] = {}
+    for number, arabic in core_records.items():
+        tokens = match_tokens(arabic)
+        tokens_by_number[number] = tokens
+        for gram in _ngrams(tokens, 5):
+            gram_index.setdefault(gram, []).append(number)
+    return {
+        "records": core_records,
+        "tokens": tokens_by_number,
+        "grams": gram_index,
+    }
+
+
+def _best_collection_match(source_arabic: str, core_index: dict) -> dict:
     source_tokens = match_tokens(source_arabic)
     if len(source_tokens) < 5:
         return {"status": "too_short"}
@@ -123,27 +139,29 @@ def _best_collection_match(source_arabic: str, core_records: dict[str, str]) -> 
     if not source_grams:
         return {"status": "too_short"}
 
-    ranked = []
-    for number, arabic in core_records.items():
-        core_tokens = match_tokens(arabic)
-        core_grams = _ngrams(core_tokens, 5)
-        gram_hits = len(source_grams & core_grams)
-        if gram_hits < 2:
-            continue
-        metrics = _lexical_score(source_tokens, core_tokens, gram_hits)
-        ranked.append((metrics["score"], int(number), number, metrics))
-
-    if not ranked:
+    votes = Counter()
+    for gram in source_grams:
+        for number in core_index["grams"].get(gram, ()):
+            votes[number] += 1
+    # Ignore accidental single phrase hits. Compare detailed token alignment only on the
+    # strongest lexical shortlist, so the full corpus is indexed once rather than rescanned.
+    shortlist = [(hits, number) for number, hits in votes.items() if hits >= 2]
+    if not shortlist:
         return {"status": "no_candidate"}
+    shortlist.sort(key=lambda item: (-item[0], int(item[1])))
+    shortlist = shortlist[:24]
+
+    ranked = []
+    for gram_hits, number in shortlist:
+        metrics = _lexical_score(source_tokens, core_index["tokens"][number], gram_hits)
+        ranked.append((metrics["score"], int(number), number, metrics))
 
     ranked.sort(key=lambda item: (-item[0], item[1]))
     best_score, _, best_number, best = ranked[0]
     second = ranked[1][3] if len(ranked) > 1 else None
     margin = best_score - (ranked[1][0] if len(ranked) > 1 else 0.0)
 
-    # Exact containment is strongest. Otherwise require both broad source coverage and a
-    # meaningful contiguous run, plus a separation from the next variant.
-    exact = exact_word_span(source_arabic, core_records[best_number])
+    exact = exact_word_span(source_arabic, core_index["records"][best_number])
     strong = (
         best["longest"] >= 8
         and best["gram_hits"] >= 3
@@ -205,8 +223,9 @@ def resolve_core_links(
 
     for collection_id in CORE_IDS:
         corpus = core_records.get(collection_id) or {}
+        core_index = _build_core_index(corpus)
         for hid, item in by_collection[collection_id].items():
-            match = _best_collection_match(item["arabic"], corpus)
+            match = _best_collection_match(item["arabic"], core_index)
             status = match["status"]
             if status not in {"exact", "lexical"}:
                 stats["ambiguous" if status == "ambiguous" else "weak_or_missing"][collection_id] += 1
