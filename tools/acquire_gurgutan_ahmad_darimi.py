@@ -74,6 +74,8 @@ def main():
         raise ValueError("Pinned dataset card no longer carries expected MIT/book evidence")
 
     source_rows={cid:[] for cid in TARGETS.values()}
+    title_counts=Counter()
+    id_title_counts=Counter()
     with gzip.GzipFile(fileobj=io.BytesIO(raw),mode="rb") as gz:
         for line_no,bline in enumerate(gz,1):
             if not bline.strip():
@@ -82,6 +84,8 @@ def main():
             title=clean(row.get("book_title_en"))
             title_lower=title.lower()
             book_id=row.get("book_id")
+            title_counts[title]+=1
+            id_title_counts[(str(book_id),title)]+=1
             collection=None
             if book_id == 8 and "ahmad" in title_lower:
                 collection="ahmad"
@@ -105,8 +109,13 @@ def main():
 
     if len(source_rows["ahmad"])<100 or len(source_rows["darimi"])<1000:
         raise ValueError(
-            "Suspiciously low target rows: "+
-            json.dumps({k:len(v) for k,v in source_rows.items()})
+            "Suspiciously low target rows: "
+            +json.dumps({k:len(v) for k,v in source_rows.items()})
+            +" actual_titles="+json.dumps(dict(title_counts),ensure_ascii=False)
+            +" id_titles="+json.dumps(
+                {f"{k[0]}|{k[1]}":v for k,v in id_title_counts.items()},
+                ensure_ascii=False
+            )
         )
 
     accepted=[]
