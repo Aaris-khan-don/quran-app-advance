@@ -17,6 +17,10 @@ public final class HadithSearchPlan {
         intent.addScopeArgs(args);return new HadithSearchPlan(where,args);
     }
     public static HadithSearchPlan candidates(HadithQuery intent,List<String> anchorTerms,Map<String,List<String>> repairs,Map<String,Double> weights){
+        return candidates(intent,anchorTerms,repairs,weights,CANDIDATE_LIMIT);
+    }
+    public static HadithSearchPlan candidates(HadithQuery intent,List<String> anchorTerms,Map<String,List<String>> repairs,Map<String,Double> weights,int candidateLimit){
+        int boundedLimit=Math.max(50,Math.min(CANDIDATE_LIMIT,candidateLimit));
         List<String> ranked=new ArrayList<>(new LinkedHashSet<>(anchorTerms));
         ranked.sort(Comparator.comparingDouble((String t)->weights.getOrDefault(t,1.)).reversed().thenComparing(t->t));
         ranked=ranked.subList(0,Math.min(MAX_ANCHORS,ranked.size()));
@@ -34,7 +38,7 @@ public final class HadithSearchPlan {
         String scope=intent.scopeSql();intent.addScopeArgs(args);
         // Rank the compact inverted index first. Never read all 62k full narrations to rank them.
         String ids="SELECT st.hadith_rowid FROM search_token st JOIN hadith h ON h.rowid=st.hadith_rowid WHERE st.token IN ("+marks+")"+scope+
-            " GROUP BY st.hadith_rowid ORDER BY sum("+score+") DESC,count(*) DESC,st.hadith_rowid LIMIT "+(CANDIDATE_LIMIT+1);
+            " GROUP BY st.hadith_rowid ORDER BY sum("+score+") DESC,count(*) DESC,st.hadith_rowid LIMIT "+(boundedLimit+1);
         // Placeholders occur in WHERE before ORDER BY.
         int scoreArgs=anchors.size()*2;
         List<String> ordered=new ArrayList<>(args.subList(scoreArgs,args.size()));ordered.addAll(args.subList(0,scoreArgs));
