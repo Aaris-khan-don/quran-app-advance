@@ -29,7 +29,9 @@ final class QuranText extends ArabicText {
         super(c);source=ayah.arabic;touchSlop=ViewConfiguration.get(c).getScaledTouchSlop();setTypeface(font);setTextSize(size);
         setTextDirection(View.TEXT_DIRECTION_RTL);setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         setGravity(Gravity.RIGHT);setIncludeFontPadding(true);setLineSpacing(Glass.dp(c,10),1.08f);
-        setBreakStrategy(android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE);setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
+        // TextView accepts the SIMPLE value on API 23+, while LineBreaker itself is API 29.
+        // Keep the value literal so minSdk 26 devices never link the newer framework class.
+        setBreakStrategy(0);setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
         setPadding(Glass.dp(c,3),Glass.dp(c,6),Glass.dp(c,3),Glass.dp(c,8));
         String rendered=source;
         // Tanzil keeps the unnumbered opening Bismillah on the first ayah's source line.

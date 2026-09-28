@@ -56,7 +56,8 @@ def main():
     quran_text_source = (ROOT / 'app/src/main/java/com/aaris/quran/QuranText.java').read_text(encoding='utf-8')
     assert "id 'com.android.lint' version '8.9.2' apply false" in root_build_text, 'Core lint must stay pinned to the reviewed Android plugin version'
     assert "id 'com.android.lint'" in core_build_text, 'Core search/evidence sources must not be excluded from lint'
-    assert 'android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE' in quran_text_source, 'Quran text wrapping must use the constant accepted by the Android SDK lint contract'
+    assert 'setBreakStrategy(0)' in quran_text_source, 'Quran text wrapping must use the minSdk-safe SIMPLE break strategy value'
+    assert 'android.graphics.text.LineBreaker' not in quran_text_source, 'Quran text wrapping must not link the API-29 LineBreaker class on minSdk 26'
     glass_source = (ROOT / 'app/src/main/java/com/aaris/quran/Glass.java').read_text(encoding='utf-8')
     assert 'final Path path=new Path()' in glass_source and 'Path a=path;a.reset();' in glass_source, 'Frequently redrawn icons must reuse their Path instead of allocating one per frame'
     assert workflow_text.count('./gradlew --no-daemon --no-parallel') >= 3 and '--max-workers=1' in workflow_text, 'Large offline assets must package in isolated bounded-memory Gradle phases'
@@ -281,7 +282,7 @@ def main():
     assert 'cachedGradientSurface!=style.effectiveSurfaceAtGradientEnd()' in arabic_text
     assert 'shadowDistance=0' in appearance_text, 'Legacy saved themes must keep the previous zero-distance shadow default'
     assert 'wordHighlighted||getSelectionStart()!=getSelectionEnd()' in arabic_text, 'Selected Quran text must bypass decorative shaders'
-    assert 'android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE' in quran_text, 'Quran TextView break strategy must remain accepted by Android lint'
+    assert 'setBreakStrategy(0)' in quran_text and 'android.graphics.text.LineBreaker' not in quran_text, 'Quran TextView break strategy must stay minSdk-safe without linking API-29 LineBreaker'
     assert 'appearance.effectiveCardOpacity()' in glass_text and 'appearance.effectiveBorderStrength()' in glass_text
     assert 'cachedGradientAngle!=appearance.gradientAngle' in glass_text
     assert 'setLetterSpacing(' not in quran_text and 'setLetterSpacing(' not in arabic_text, 'Do not alter Quran Arabic tracking/shaping'
@@ -326,6 +327,10 @@ def main():
     assert 'private boolean ensureWindowEnvironment()' in ambient_service_text and 'if(display==null)return false;' in ambient_service_text and 'createDisplayContext(display).createWindowContext(WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,null)' in ambient_service_text, 'Ambient recall must wait for a display-associated window context instead of using a non-visual Service context on API 30+'
     assert 'if(!ensureWindowEnvironment()){handler.removeCallbacks(tick);handler.postDelayed(this::prepareCard,1000L);return;}' in ambient_service_text, 'A transiently unavailable display must retry the pending recall card without crashing or consuming the recall interval'
     assert 'layout.setPadding(left,top,right,bottom);overlay.setPadding(left,top,right,bottom);' in main_activity_text, 'Interactive UI must consume system/IME insets without insetting the full-screen themed backdrop'
+    assert 'void excludeHorizontalGestureRegion(View view){horizontalGestureExclusion=view;}' in main_activity_text and 'if(action==MotionEvent.ACTION_DOWN)suppressObserverGesture=insideHorizontalGestureRegion(event);' in main_activity_text, 'Reader page swipes must not steal gestures that begin inside horizontal quick actions'
+    assert '((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(quickActions);' in main_activity_text, 'Reader quick actions must opt out of page-swipe observation'
+    assert '"Tap a word for meaning · ▶ recite · ⋯ more"' in main_activity_text, 'Reader affordance hint must expose recitation and overflow actions compactly'
+    assert 'primaryActionChip("book","Continue reading"' in main_activity_text, 'Today resume CTA must describe continuation instead of sounding like a fresh open'
     assert 'view.setPadding(edges.left,edges.top,edges.right,edges.bottom)' not in main_activity_text, 'Do not regress Android 15 edge-to-edge by padding the root/backdrop away from system bars'
     activity_result_start = main_activity_text.index('    @Override protected void onActivityResult')
     activity_result_end = main_activity_text.index('\n    @Override public void onBackPressed', activity_result_start)

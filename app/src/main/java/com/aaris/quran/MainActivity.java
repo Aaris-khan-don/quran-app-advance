@@ -116,11 +116,24 @@ public final class MainActivity extends Activity {
     /** Observes gestures before child dispatch without stealing taps or vertical scrolling. */
     private static final class GestureScrollView extends ScrollView {
         private GestureDetector observer;
+        private View horizontalGestureExclusion;
+        private boolean suppressObserverGesture;
         GestureScrollView(Context context){super(context);}
         void observe(GestureDetector detector){observer=detector;}
+        void excludeHorizontalGestureRegion(View view){horizontalGestureExclusion=view;}
+        private boolean insideHorizontalGestureRegion(MotionEvent event){
+            View target=horizontalGestureExclusion;
+            if(target==null||!target.isShown())return false;
+            Rect bounds=new Rect();
+            return target.getGlobalVisibleRect(bounds)&&bounds.contains(Math.round(event.getRawX()),Math.round(event.getRawY()));
+        }
         @Override public boolean dispatchTouchEvent(MotionEvent event){
-            GestureDetector detector=observer;if(detector!=null)detector.onTouchEvent(event);
-            return super.dispatchTouchEvent(event);
+            int action=event.getActionMasked();
+            if(action==MotionEvent.ACTION_DOWN)suppressObserverGesture=insideHorizontalGestureRegion(event);
+            GestureDetector detector=observer;if(detector!=null&&!suppressObserverGesture)detector.onTouchEvent(event);
+            boolean handled=super.dispatchTouchEvent(event);
+            if(action==MotionEvent.ACTION_UP||action==MotionEvent.ACTION_CANCEL)suppressObserverGesture=false;
+            return handled;
         }
     }
 
@@ -388,7 +401,7 @@ public final class MainActivity extends Activity {
         caption(hero,"Ayah "+resumeAyah+" · Your last place");gap(hero,18);
 
         LinearLayout actions=row(this);
-        View openQuran=primaryActionChip("book","Open Quran",()->{tab=1;reading=true;show();});
+        View openQuran=primaryActionChip("book","Continue reading",()->{tab=1;reading=true;show();});
         View openBookmarks=actionChip("bookmark","Bookmarks",this::bookmarks);
         LinearLayout.LayoutParams left=new LinearLayout.LayoutParams(0,-2,1);
         left.rightMargin=dp(this,6);
@@ -902,13 +915,13 @@ public final class MainActivity extends Activity {
             LinearLayout tools=row(this);
             View readingStyle=actionChip("text","Reading",this::settings);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.rightMargin=dp(this,8);tools.addView(readingStyle,styleSize);
             LinearLayout audioChip=(LinearLayout)actionChip("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));wordAudioReaderButton=(TextView)audioChip.getChildAt(1);tools.addView(audioChip,new LinearLayout.LayoutParams(-2,-2));
-            quickActions.addView(tools,new FrameLayout.LayoutParams(-2,-2));page.addView(quickActions);updateWordAudioReaderChip(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
+            quickActions.addView(tools,new FrameLayout.LayoutParams(-2,-2));page.addView(quickActions);((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(quickActions);updateWordAudioReaderChip(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
             page.addView(settingsRow("text","Translation · "+(app.translations==null||app.translations.edition(translationId)==null?"Unavailable":languageName(app.translations.edition(translationId).language)),this::translationSettings));gap(page,14);
         }
         TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
         TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
         TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        TextView interaction=text(this,"Tap a word for meaning · Tap ⋯ for ayah actions",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
+        TextView interaction=text(this,"Tap a word for meaning · ▶ recite · ⋯ more",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
