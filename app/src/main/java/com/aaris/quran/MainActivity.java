@@ -304,7 +304,7 @@ public final class MainActivity extends Activity {
     }
     private void nav(String icon,String title,int index){
         LinearLayout v=column(this);v.setGravity(Gravity.CENTER);pad(v,4,7);
-        if(tab==index)v.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));
+        v.setBackground(Glass.touch(this,tab==index?Surface.Kind.BUTTON:Surface.Kind.NAV,highContrast));
         Glass.Icon i=new Glass.Icon(this,icon);i.color=tab==index?appearance.buttonInk():MUTED;v.addView(i,new LinearLayout.LayoutParams(dp(this,22),dp(this,22)));
         TextView t=text(this,title,11,tab==index?appearance.buttonInk():MUTED);t.setGravity(Gravity.CENTER);v.addView(t);
         v.setContentDescription(title);v.setTooltipText(title);v.setSelected(tab==index);v.setFocusable(true);v.setMinimumHeight(dp(this,56));v.setOnClickListener(x->{
@@ -865,7 +865,7 @@ public final class MainActivity extends Activity {
             LinearLayout row=Glass.row(this);pad(row,16,14);row.setBackground(Glass.touch(this,Surface.Kind.PANEL,highContrast));
             TextView number=text(this,String.format(Locale.ROOT,"%02d",s.id),13,GOLD);row.addView(number,new LinearLayout.LayoutParams(dp(this,38),-2));
             LinearLayout names=column(this);names.addView(text(this,s.name,17,INK));names.addView(text(this,s.count+" ayahs · "+s.meaning,11,MUTED));row.addView(names,new LinearLayout.LayoutParams(0,-2,1));
-            TextView ar=arabic(s.arabic,24);row.addView(ar,new LinearLayout.LayoutParams(-2,-2));row.setContentDescription(s.name+", "+s.count+" ayahs");row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);open(s.id,1);});Glass.motion(row);
+            TextView ar=arabic(s.arabic,24);LinearLayout.LayoutParams arSize=new LinearLayout.LayoutParams(-2,-2);arSize.setMarginEnd(dp(this,8));row.addView(ar,arSize);Glass.Icon next=new Glass.Icon(this,"next");next.color=MUTED;row.addView(next,new LinearLayout.LayoutParams(dp(this,20),dp(this,20)));row.setContentDescription(s.name+", "+s.count+" ayahs");row.setTooltipText("Open "+s.name);row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);open(s.id,1);});Glass.motion(row);
             LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-1,-2);lp.bottomMargin=dp(this,10);list.addView(row,lp);
         }
         if(end<114)list.postOnAnimation(()->appendLibrarySurahs(list,query,end+1,generation));
@@ -948,7 +948,8 @@ public final class MainActivity extends Activity {
         enableReaderSwipe();
         if(!quietReader){
             HorizontalScrollView quickActions=new HorizontalScrollView(this);quickActions.setHorizontalScrollBarEnabled(false);quickActions.setClipToPadding(false);quickActions.setOverScrollMode(View.OVER_SCROLL_NEVER);quickActions.setHorizontalFadingEdgeEnabled(true);quickActions.setFadingEdgeLength(dp(this,22));
-            LinearLayout tools=row(this);tools.setPadding(0,0,dp(this,8),0);
+            LinearLayout tools=row(this);tools.setPaddingRelative(0,0,dp(this,8),0);
+            View listen=primaryActionChip("speaker","Listen",()->{Ayah start=content.ayah("Q:"+readerSurah+":"+readerStart);if(start!=null)toggleReaderPlayback(start);});LinearLayout.LayoutParams listenSize=new LinearLayout.LayoutParams(-2,-2);listenSize.setMarginEnd(dp(this,8));tools.addView(listen,listenSize);
             View readingStyle=actionChip("text","Style",this::appearanceStudio);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.setMarginEnd(dp(this,8));tools.addView(readingStyle,styleSize);
             View focus=actionChip("moon","Focus",()->{quietReader=true;show();});LinearLayout.LayoutParams focusSize=new LinearLayout.LayoutParams(-2,-2);focusSize.setMarginEnd(dp(this,8));tools.addView(focus,focusSize);
             LinearLayout audioChip=(LinearLayout)actionChip("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));wordAudioReaderButton=(TextView)audioChip.getChildAt(1);tools.addView(audioChip,new LinearLayout.LayoutParams(-2,-2));
@@ -958,7 +959,7 @@ public final class MainActivity extends Activity {
         TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
         TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
         TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        if(!quietReader){TextView interaction=text(this,"Tap words for meaning · Swipe to change pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);}else gap(page,14);
+        if(!quietReader){TextView interaction=text(this,"Tap words for meaning · Tap card for actions · Swipe pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);}else gap(page,14);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
@@ -972,9 +973,9 @@ public final class MainActivity extends Activity {
         for(List<ContentStore.Word> words:pageWords.values())for(ContentStore.Word word:words)pageWordIds.add(word.id);
         Map<String,Recall.State> learningStates=learning.states(pageWordIds);long recallNow=System.currentTimeMillis();
         for(Ayah a:ayahs){
-            LinearLayout panel=card(page,Surface.Kind.MUSHAF);Glass.cardMotion(panel);
+            LinearLayout panel=card(page,Surface.Kind.MUSHAF);panel.setBackground(Glass.touch(this,Surface.Kind.MUSHAF,highContrast));Glass.cardMotion(panel);
             View.OnLongClickListener ayahLongPress=v->{v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);ayahActions(a);return true;};
-            panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);
+            panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);panel.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);ayahActions(a);});panel.setTooltipText("Ayah actions");
             LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
             FrameLayout play=(FrameLayout)primaryIconButton("play","Play ayah "+a.number+(recitationOffline?" · Surah downloaded":""),()->toggleReaderPlayback(a));
             setReaderOfflineBadge(play,recitationOffline);readerPlayButtons.put(a.id,play);recitationPlayButtons.add(play);
