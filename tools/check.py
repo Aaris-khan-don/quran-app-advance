@@ -486,7 +486,7 @@ def main():
     assert 'records.size()==size' not in hadith_records_render, 'A full final Hadith page must not expose a false Next action'
     hadith_search_page = java_method('loadHadithSearch')
     hadith_search_batch = java_method('appendHadithBatch')
-    assert 'setSearchBusy(true);status.setText("Loading next Hadith matches…");' in hadith_search_page, 'Hadith search pagination must show immediate progress instead of silently removing the load-more control'
+    assert 'setSearchBusy(true);status.setText("Loading more Hadith matches…");' in hadith_search_page, 'Hadith search pagination must show immediate progress instead of silently removing the load-more control'
     assert 'pendingSearchJobs++;' in hadith_search_page and 'finishSearch(signal)' in hadith_search_page, 'Hadith search pagination progress must remain tied to the real background search lifecycle'
     assert 'more.setEnabled(false);more.setText("Loading 50 more Hadith matches…");' in hadith_search_page, 'Hadith pagination must keep the existing load-more control visible while loading'
     assert 'more.getParent() instanceof ViewGroup' in hadith_search_page and 'removeView(more)' in hadith_search_page, 'Hadith pagination should remove the old load-more control only after the next page succeeds'
