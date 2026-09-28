@@ -317,7 +317,8 @@ final class Glass {
                 case "plus":c.drawLine(12,4,12,20,p);c.drawLine(4,12,20,12,p);break;
                 case "repeat":c.drawArc(4,5,20,17,205,245,false,p);c.drawLine(5,7,5,3,p);c.drawLine(5,3,9,3,p);c.drawArc(4,7,20,19,25,245,false,p);c.drawLine(19,17,19,21,p);c.drawLine(19,21,15,21,p);break;
                 case "text":c.drawLine(4,6,14,6,p);c.drawLine(9,6,9,19,p);c.drawLine(17,10,21,10,p);c.drawLine(19,10,19,19,p);break;
-                default:for(int i=0;i<3;i++)c.drawCircle(5+i*7,12,0.7f,p);
+                case "more":p.setStyle(Paint.Style.FILL);for(int i=0;i<3;i++)c.drawCircle(5+i*7,12,1.25f,p);break;
+                default:p.setStyle(Paint.Style.FILL);for(int i=0;i<3;i++)c.drawCircle(5+i*7,12,1f,p);
             }c.restore();
         }
     }
@@ -328,16 +329,24 @@ final class Glass {
     private static boolean motionEnabled(){return !appearance.reducedEffects&&ValueAnimator.areAnimatorsEnabled();}
     static <T extends View> T motion(T view){
         if(!motionEnabled()){
-            view.animate().cancel();view.setStateListAnimator(null);view.setScaleX(1f);view.setScaleY(1f);return view;
+            view.animate().cancel();view.setStateListAnimator(null);view.setScaleX(1f);view.setScaleY(1f);view.setTranslationZ(0f);return view;
         }
         StateListAnimator states=new StateListAnimator();
         AnimatorSet pressed=new AnimatorSet();
-        pressed.playTogether(ObjectAnimator.ofFloat(view,View.SCALE_X,.985f),ObjectAnimator.ofFloat(view,View.SCALE_Y,.985f));
-        pressed.setDuration(70L);
+        pressed.playTogether(
+            ObjectAnimator.ofFloat(view,View.SCALE_X,.978f),
+            ObjectAnimator.ofFloat(view,View.SCALE_Y,.978f),
+            ObjectAnimator.ofFloat(view,View.TRANSLATION_Z,dp(view.getContext(),1.5f))
+        );
+        pressed.setDuration(72L);
         AnimatorSet released=new AnimatorSet();
-        released.playTogether(ObjectAnimator.ofFloat(view,View.SCALE_X,1f),ObjectAnimator.ofFloat(view,View.SCALE_Y,1f));
-        released.setDuration(135L);released.setInterpolator(new DecelerateInterpolator());
-        states.addState(new int[]{android.R.attr.state_pressed},pressed);
+        released.playTogether(
+            ObjectAnimator.ofFloat(view,View.SCALE_X,1f),
+            ObjectAnimator.ofFloat(view,View.SCALE_Y,1f),
+            ObjectAnimator.ofFloat(view,View.TRANSLATION_Z,0f)
+        );
+        released.setDuration(145L);released.setInterpolator(new DecelerateInterpolator());
+        states.addState(new int[]{android.R.attr.state_enabled,android.R.attr.state_pressed},pressed);
         states.addState(new int[]{},released);
         view.setStateListAnimator(states);return view;
     }
