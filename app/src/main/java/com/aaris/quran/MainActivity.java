@@ -39,7 +39,7 @@ public final class MainActivity extends Activity {
     private boolean reading=true,searching=false,highContrast=false,quietReader=false;
     private float arabicSize=32;
     private String language="hi",selectedWordId="";
-    private ScrollView readerScroll,restoringReader;
+    private ScrollView activeScroll,readerScroll,restoringReader;
     private String renderedPage="";
     private ReadingPosition readingPosition;
     private final Map<String,QuranText> readerVerses=new LinkedHashMap<>();
@@ -291,7 +291,7 @@ public final class MainActivity extends Activity {
         if(content==null||isDestroyed()||isFinishing())return;
         wordAudioPromptGeneration++;
         applyWindowAppearance();
-        captureReaderPosition();hideKeyboard();readerScroll=null;restoringReader=null;readerVerses.clear();readerPlayButtons.clear();readerBookmarkButtons.clear();evidenceControls.clear();searchGeneration.incrementAndGet();cancelSearchWork();cancelReaderPrefetch();if(debounce!=null)ui.removeCallbacks(debounce);hidePeek();layout.removeAllViews();searching=false;activeSearchRefresh=null;searchProgress=null;
+        captureReaderPosition();hideKeyboard();activeScroll=null;readerScroll=null;restoringReader=null;readerVerses.clear();readerPlayButtons.clear();readerBookmarkButtons.clear();evidenceControls.clear();searchGeneration.incrementAndGet();cancelSearchWork();cancelReaderPrefetch();if(debounce!=null)ui.removeCallbacks(debounce);hidePeek();layout.removeAllViews();searching=false;activeSearchRefresh=null;searchProgress=null;
         header=row(this);pad(header,20,10);layout.addView(header,new LinearLayout.LayoutParams(-1,-2));
         body=column(this);layout.addView(body,new LinearLayout.LayoutParams(-1,0,1));
         recitationBanner=recitationMiniPlayer();LinearLayout.LayoutParams playerSize=new LinearLayout.LayoutParams(-1,-2);playerSize.setMargins(dp(this,16),dp(this,4),dp(this,16),dp(this,5));layout.addView(recitationBanner,playerSize);refreshRecitation();
@@ -305,14 +305,16 @@ public final class MainActivity extends Activity {
     }
     private void nav(String icon,String title,int index){
         LinearLayout v=column(this);v.setGravity(Gravity.CENTER);pad(v,4,7);
-        v.setBackground(Glass.touch(this,tab==index?Surface.Kind.BUTTON:Surface.Kind.NAV,highContrast));
+        v.setBackground(Glass.touch(this,tab==index?Surface.Kind.PRIMARY:Surface.Kind.NAV,highContrast));
         Glass.Icon i=new Glass.Icon(this,icon);i.color=tab==index?appearance.buttonInk():MUTED;v.addView(i,new LinearLayout.LayoutParams(dp(this,22),dp(this,22)));
         TextView t=text(this,title,11,tab==index?appearance.buttonInk():MUTED);t.setGravity(Gravity.CENTER);v.addView(t);
         v.setContentDescription(title);v.setTooltipText(title);v.setSelected(tab==index);v.setFocusable(true);v.setMinimumHeight(dp(this,56));v.setOnClickListener(x->{
             if(tab==index&&(index!=1||reading)){
-                if(index==1&&reading&&readerScroll!=null){
-                    x.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hidePeek();
-                    if(appearance.reducedEffects||!android.animation.ValueAnimator.areAnimatorsEnabled())readerScroll.scrollTo(0,0);else readerScroll.smoothScrollTo(0,0);
+                ScrollView target=activeScroll;
+                if(target!=null){
+                    x.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);
+                    if(index==1&&reading)hidePeek();
+                    if(appearance.reducedEffects||!android.animation.ValueAnimator.areAnimatorsEnabled())target.scrollTo(0,0);else target.smoothScrollTo(0,0);
                 }
                 return;
             }
@@ -361,7 +363,7 @@ public final class MainActivity extends Activity {
         TextView h=text(this,title,23,INK);h.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));label.addView(h);
         header.addView(label,new LinearLayout.LayoutParams(0,-2,1));header.addView(iconButton("settings","Settings",this::settings));
     }
-    private LinearLayout scrollBody(){GestureScrollView sc=new GestureScrollView(this);sc.setFillViewport(false);sc.setClipToPadding(false);sc.setOverScrollMode(View.OVER_SCROLL_NEVER);body.addView(sc,new LinearLayout.LayoutParams(-1,-1));LinearLayout page=column(this);pad(page,20,12);sc.addView(page);return page;}
+    private LinearLayout scrollBody(){GestureScrollView sc=new GestureScrollView(this);sc.setFillViewport(false);sc.setClipToPadding(false);sc.setOverScrollMode(View.OVER_SCROLL_NEVER);activeScroll=sc;body.addView(sc,new LinearLayout.LayoutParams(-1,-1));LinearLayout page=column(this);pad(page,20,12);sc.addView(page);return page;}
     private LinearLayout card(LinearLayout parent,Surface.Kind kind){LinearLayout v=column(this);pad(v,22,20);v.setBackground(new Surface(this,kind,highContrast));LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-1,-2);lp.bottomMargin=dp(this,16);parent.addView(v,lp);return v;}
     private TextView button(String title,Runnable click){return action(title,click,false);}
     private TextView primary(String title,Runnable click){return action(title,click,true);}
@@ -960,7 +962,7 @@ public final class MainActivity extends Activity {
         TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
         TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
         TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        if(!quietReader){TextView interaction=text(this,"Tap words for meaning · Tap card for actions · Swipe pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);}else gap(page,14);
+        if(!quietReader){TextView interaction=text(this,"Tap words for meaning · Tap an ayah card for actions · Swipe sideways to turn pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);}else gap(page,14);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
