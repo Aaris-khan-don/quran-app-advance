@@ -311,7 +311,7 @@ public final class MainActivity extends Activity {
             if(tab==index&&(index!=1||reading)){
                 if(index==1&&reading&&readerScroll!=null){
                     x.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hidePeek();
-                    if(appearance.reducedEffects||!ValueAnimator.areAnimatorsEnabled())readerScroll.scrollTo(0,0);else readerScroll.smoothScrollTo(0,0);
+                    if(appearance.reducedEffects||!android.animation.ValueAnimator.areAnimatorsEnabled())readerScroll.scrollTo(0,0);else readerScroll.smoothScrollTo(0,0);
                 }
                 return;
             }
