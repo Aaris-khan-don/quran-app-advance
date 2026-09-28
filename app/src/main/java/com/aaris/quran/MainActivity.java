@@ -902,17 +902,22 @@ public final class MainActivity extends Activity {
     }
     private void reader(){
         ContentStore.Surah s=content.surah(readerSurah);
-        header.addView(iconButton("back","Surah list",()->{reading=false;show();}));
-        LinearLayout titles=column(this);pad(titles,12,0);titles.addView(label("AARIS · OFFLINE"));titles.addView(text(this,"Quran",23,INK));header.addView(titles,new LinearLayout.LayoutParams(0,-2,1));
-        header.addView(iconButton("search","Search Quran",this::searchScreen));
+        if(quietReader){
+            LinearLayout focusHeader=column(this);pad(focusHeader,4,0);
+            focusHeader.addView(label("FOCUS READING"));
+            TextView focusLocation=text(this,s.name+" · "+readerSurah+":"+readerStart+"–"+Math.min(s.count,readerStart+7),13,MUTED);
+            focusLocation.setSingleLine(true);focusLocation.setEllipsize(TextUtils.TruncateAt.END);focusHeader.addView(focusLocation);
+            header.addView(focusHeader,new LinearLayout.LayoutParams(0,-2,1));
+            header.addView(iconButton("close","Exit focus reading",()->{quietReader=false;show();}));
+        }else{
+            header.addView(iconButton("back","Surah list",()->{reading=false;show();}));
+            LinearLayout titles=column(this);pad(titles,12,0);titles.addView(label("AARIS · OFFLINE"));titles.addView(text(this,"Quran",23,INK));header.addView(titles,new LinearLayout.LayoutParams(0,-2,1));
+            header.addView(iconButton("search","Search Quran",this::searchScreen));
+        }
         LinearLayout page=scrollBody();pad(page,16,8);readerScroll=(ScrollView)page.getParent();renderedPage="Q:"+readerSurah+":"+readerStart;
         readerScroll.setOnScrollChangeListener((View v,int x,int y,int oldX,int oldY)->{if(y!=oldY)hidePeek();});
         enableReaderSwipe();
-        if(quietReader){
-            LinearLayout focusBar=row(this);TextView focus=label("FOCUS READING");focusBar.addView(focus,new LinearLayout.LayoutParams(0,-2,1));
-            focusBar.addView(iconButton("more","Show reader controls",()->{quietReader=false;show();}),new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
-            page.addView(focusBar);gap(page,10);
-        }else{
+        if(!quietReader){
             HorizontalScrollView quickActions=new HorizontalScrollView(this);quickActions.setHorizontalScrollBarEnabled(false);quickActions.setClipToPadding(false);quickActions.setOverScrollMode(View.OVER_SCROLL_NEVER);
             LinearLayout tools=row(this);
             View readingStyle=actionChip("text","Reading",this::settings);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.rightMargin=dp(this,8);tools.addView(readingStyle,styleSize);
@@ -972,7 +977,7 @@ public final class MainActivity extends Activity {
         pager.addView(next,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));page.addView(pager);gap(page,12);
         page.addView(settingsRow("clock","Recall companion · Timer",this::ambientSettings));gap(page,12);
         TextView source=text(this,"Tanzil Project · Uthmani 1.1",11,MUTED);source.setGravity(Gravity.CENTER);source.setMinimumHeight(dp(this,48));source.setFocusable(true);source.setContentDescription("Quran source · Tanzil Project · Uthmani 1.1 · Open source details");source.setTooltipText("Open source details");source.setOnClickListener(v->sources());Glass.motion(source);page.addView(source);gap(page,12);
-        if(quietReader){header.setVisibility(View.GONE);bottom.setVisibility(View.GONE);}
+        if(quietReader)bottom.setVisibility(View.GONE);
         restoreReaderPosition();prefetchReaderNeighbors();
     }
 
@@ -1010,8 +1015,9 @@ public final class MainActivity extends Activity {
         if(isDestroyed()||app==null)return;
         if(recitationBanner!=null){
             boolean active=app.recitationActive;
-            recitationBanner.setVisibility(active?View.VISIBLE:View.GONE);
+            boolean wasVisible=recitationBanner.getVisibility()==View.VISIBLE;
             if(active){
+                if(!wasVisible){recitationBanner.setVisibility(View.VISIBLE);Glass.reveal(recitationBanner);}
                 if(recitationBannerLabel!=null)recitationBannerLabel.setText(app.recitationLabel);
                 if(recitationBannerInfo!=null)recitationBannerInfo.setContentDescription("Open recitation controls. "+app.recitationLabel);
                 if(recitationBannerToggle!=null&&recitationBannerToggle.getChildCount()>0&&recitationBannerToggle.getChildAt(0) instanceof Glass.Icon){
@@ -1033,6 +1039,8 @@ public final class MainActivity extends Activity {
                     recitationBannerNext.setEnabled(canNext);recitationBannerNext.setAlpha(canNext?1f:.42f);
                     recitationBannerNext.setContentDescription(canNext?"Next ayah":"End of Quran");
                 }
+            }else if(wasVisible){
+                recitationBanner.animate().cancel();recitationBanner.setVisibility(View.GONE);
             }
         }
         refreshReaderPlaybackUi();

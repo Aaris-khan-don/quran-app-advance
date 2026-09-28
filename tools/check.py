@@ -274,6 +274,7 @@ def main():
     assert 'boolean canUndo=historyIndex>0,canRedo=historyIndex+1<history.size();' in appearance_studio_text, 'Appearance history controls must derive enabled state from the real history cursor'
     assert 'undo.setEnabled(canUndo);undo.setFocusable(canUndo);undo.setAlpha(canUndo?1f:.45f);' in appearance_studio_text and 'redo.setEnabled(canRedo);redo.setFocusable(canRedo);redo.setAlpha(canRedo?1f:.45f);' in appearance_studio_text, 'Unavailable Undo/Redo controls must be visibly and semantically disabled instead of silently no-oping'
     assert 'private void renderControls(){\n        normalizeEditingLayer();' in appearance_studio_text, 'Appearance editor must normalize its editing target before rebuilding controls'
+    assert appearance_studio_text.count('public void onStopTrackingTouch(SeekBar s){commit();renderControls();}') >= 2, 'Appearance sliders must rebuild editor controls after commit so swatches and selected states never remain stale'
     assert '!highContrast&&appearance.rendersGradient()&&backgroundGradient!=null' in glass_text, 'Runtime backdrop must share the appearance gradient visibility rule'
     assert 'TEXT_PLAIN=0,TEXT_SOFT=1,TEXT_GLASS=2,TEXT_FOIL=3' in appearance_text
     assert 'shadowAngle' in appearance_text and 'shadowDistance' in appearance_text and 'gradientAngle' in appearance_text
@@ -332,7 +333,8 @@ def main():
     assert '((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(quickActions);' in main_activity_text, 'Reader quick actions must opt out of page-swipe observation'
     assert '"Tap a word for meaning · ▶ recite · ⋯ more"' in main_activity_text, 'Reader affordance hint must expose recitation and overflow actions compactly'
     assert 'recitationBanner=recitationMiniPlayer()' in main_activity_text and 'recitationBanner=button("",()->audioControls' not in main_activity_text, 'Active recitation must use one compact transport surface instead of the legacy text-only banner'
-    assert 'primaryIconButton("pause","Pause recitation"' in main_activity_text and 'iconButton("more","Show reader controls"' in main_activity_text, 'Playback and focus-reading controls must remain visually discoverable with icon-first affordances'
+    assert 'primaryIconButton("pause","Pause recitation"' in main_activity_text and 'iconButton("close","Exit focus reading"' in main_activity_text, 'Playback and focus-reading controls must remain visually discoverable with icon-first affordances'
+    assert 'if(!wasVisible){recitationBanner.setVisibility(View.VISIBLE);Glass.reveal(recitationBanner);}' in main_activity_text, 'The recitation mini-player should reveal smoothly when playback becomes active'
     assert 'private boolean step(int delta)' in recitation_service_text and 'if(surah<114){surah++;ayah=1;return true;}' in recitation_service_text and 'if(surah>1){surah--;ayah=app.content.surah(surah).count;return true;}' in recitation_service_text, 'Manual recitation transport must cross Surah boundaries in both directions'
     assert 'continuousPreference()&&ayah<app.content.surah(surah).count' in recitation_service_text, 'Continuous recitation must keep the existing end-of-this-Surah contract'
     assert 'primaryActionChip("book","Continue reading"' in main_activity_text, 'Today resume CTA must describe continuation instead of sounding like a fresh open'
@@ -517,6 +519,8 @@ def main():
     assert 'bar.addView(iconButton("bookmark",pageBookmarks.contains(a.id)?' not in reader_method, 'Do not regress to a stale one-shot bookmark control'
     assert 'boolean hasPrevious=readerStart>1||readerSurah>1,hasNext=readerStart+8<=s.count||readerSurah<114;' in reader_method, 'Reader pager must model Quran boundaries explicitly'
     assert 'previous.setEnabled(hasPrevious)' in reader_method and 'next.setEnabled(hasNext)' in reader_method, 'Reader boundary controls must not remain tappable no-ops'
+    assert 'iconButton("close","Exit focus reading"' in reader_method, 'Focus reading needs an always-visible explicit exit control in the fixed header'
+    assert 'if(quietReader)bottom.setVisibility(View.GONE);' in reader_method and 'header.setVisibility(View.GONE)' not in reader_method, 'Focus reading must hide navigation without trapping the user away from its exit control'
     assert '"Start of Quran"' in reader_method and '"End of Quran"' in reader_method, 'Reader boundary controls need explicit user feedback'
     move_start = main_activity_text.index('    private boolean moveReaderPage(')
     move_end = main_activity_text.find('\n    private ', move_start + 1)
