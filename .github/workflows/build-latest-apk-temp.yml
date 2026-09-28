@@ -1,0 +1,58 @@
+name: Build latest installable APK
+
+on:
+  push:
+    branches:
+      - build/latest-apk-20260928-2
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Build APKs
+        shell: bash
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          ./gradlew --no-daemon :app:assembleRelease :app:assembleDebug
+
+      - name: Verify and prepare APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          DEBUG_APK="app/build/outputs/apk/debug/app-debug.apk"
+          RELEASE_APK="$(find app/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' | head -n 1)"
+          test -s "$DEBUG_APK"
+          test -s "$RELEASE_APK"
+          BUILD_TOOLS_DIR="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n 1)"
+          "$BUILD_TOOLS_DIR/apksigner" verify --verbose --print-certs "$DEBUG_APK"
+          cp "$DEBUG_APK" dist/Aaris-Quran-latest-installable.apk
+          cp "$RELEASE_APK" dist/Aaris-Quran-latest-release-unsigned.apk
+          sha256sum dist/*.apk | tee dist/SHA256SUMS.txt
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Aaris-Quran-latest-APK-${{ github.sha }}
+          path: |
+            dist/Aaris-Quran-latest-installable.apk
+            dist/Aaris-Quran-latest-release-unsigned.apk
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
