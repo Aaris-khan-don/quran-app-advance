@@ -1146,7 +1146,7 @@ public final class MainActivity extends Activity {
     private String wordAudioReaderLabel(int surah){
         QuranAudioDownloadManager downloads=app==null?null:app.audioDownloads;
         if(downloads!=null&&downloads.busy()&&downloads.activeSurah()==surah){
-            int value=downloads.percent();return value>=0?"Word audio · "+value+"%":"Word audio · Downloading";
+            int value=downloads.percent();return value>=0?"Word audio download · "+value+"%":"Downloading word audio";
         }
         QuranAudioStore store=app==null?null:app.wordAudio;
         if(store==null)return "Word audio";
