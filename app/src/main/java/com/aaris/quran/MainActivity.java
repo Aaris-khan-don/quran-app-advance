@@ -334,11 +334,17 @@ public final class MainActivity extends Activity {
         box.setContentDescription(title+(meta==null||meta.isEmpty()?"":", "+meta));box.setOnClickListener(v->click.run());Glass.motion(box);return box;
     }
     private View actionChip(String icon,String title,Runnable click){
+        return actionChip(icon,title,click,false);
+    }
+    private View primaryActionChip(String icon,String title,Runnable click){
+        return actionChip(icon,title,click,true);
+    }
+    private View actionChip(String icon,String title,Runnable click,boolean primary){
         LinearLayout chip=row(this);pad(chip,12,9);chip.setGravity(Gravity.CENTER);chip.setMinimumHeight(dp(this,48));
-        chip.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));chip.setFocusable(true);chip.setClickable(true);
+        chip.setBackground(Glass.touch(this,primary?Surface.Kind.PRIMARY:Surface.Kind.BUTTON,highContrast));chip.setFocusable(true);chip.setClickable(true);
         Glass.Icon glyph=new Glass.Icon(this,icon);glyph.color=appearance.buttonInk();chip.addView(glyph,new LinearLayout.LayoutParams(dp(this,20),dp(this,20)));
         TextView name=text(this,title,13,appearance.buttonInk());name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));pad(name,8,0);chip.addView(name);
-        chip.setContentDescription(title);chip.setOnClickListener(v->click.run());Glass.motion(chip);return chip;
+        chip.setContentDescription(title);chip.setTooltipText(title);chip.setOnClickListener(v->click.run());Glass.motion(chip);return chip;
     }
     private TextView action(String title,Runnable click,boolean primary){TextView b=text(this,title,14,appearance.buttonInk());b.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));b.setGravity(Gravity.CENTER);pad(b,16,13);b.setMinimumHeight(dp(this,48));b.setBackground(Glass.touch(this,primary?Surface.Kind.PRIMARY:Surface.Kind.BUTTON,highContrast));b.setFocusable(true);b.setOnClickListener(v->click.run());Glass.motion(b);return b;}
     private TextView label(String text){TextView v=Glass.text(this,text,11,INK);v.setLetterSpacing(.12f);return v;}
@@ -375,10 +381,8 @@ public final class MainActivity extends Activity {
         caption(hero,"Ayah "+resumeAyah+" · Your last place");gap(hero,18);
 
         LinearLayout actions=row(this);
-        TextView openQuran=primary("Open Quran  →",()->{tab=1;reading=true;show();});
-        TextView openBookmarks=button("Open Bookmarks  →",this::bookmarks);
-        openQuran.setSingleLine(true);openBookmarks.setSingleLine(true);
-        openQuran.setTextSize(13);openBookmarks.setTextSize(13);
+        View openQuran=primaryActionChip("book","Open Quran",()->{tab=1;reading=true;show();});
+        View openBookmarks=actionChip("bookmark","Bookmarks",this::bookmarks);
         LinearLayout.LayoutParams left=new LinearLayout.LayoutParams(0,-2,1);
         left.rightMargin=dp(this,6);
         LinearLayout.LayoutParams right=new LinearLayout.LayoutParams(0,-2,1);
@@ -390,10 +394,10 @@ public final class MainActivity extends Activity {
         bookmarkCount.setGravity(Gravity.CENTER);hero.addView(bookmarkCount);
         gap(page,18);
         LinearLayout personal=card(page,Surface.Kind.PANEL);personal.addView(label("PERSONALIZE AARIS"));gap(personal,10);
-        personal.addView(button("Appearance · Colors & fonts",this::appearanceStudio));gap(personal,8);
-        personal.addView(button("Translation & reading",this::settings));gap(personal,8);
-        personal.addView(button("Reciter & downloads",()->audioControls(resumeTarget)));gap(personal,8);
-        personal.addView(button("Study · Pins & collections",this::studyLibrary));
+        personal.addView(settingsRow("settings","Appearance · Colors & fonts",this::appearanceStudio));gap(personal,8);
+        personal.addView(settingsRow("text","Translation & reading",this::settings));gap(personal,8);
+        personal.addView(settingsRow("speaker","Reciter & downloads",()->audioControls(resumeTarget)));gap(personal,8);
+        personal.addView(settingsRow("bookmark","Study · Pins & collections",this::studyLibrary));
     }
     private void appearanceStudio(){
         Dialog previous=activeDialog;activeDialog=null;if(previous!=null)previous.dismiss();
@@ -444,7 +448,7 @@ public final class MainActivity extends Activity {
                 LinearLayout names=column(this);names.addView(text(this,info.nameEn,18,INK));
                 TextView ar=hadithArabic(info.nameAr,24);names.addView(ar);
                 line.addView(names,new LinearLayout.LayoutParams(0,-2,1));
-                TextView arrow=text(this,"›",28,MINT);line.addView(arrow);c.addView(line);gap(c,8);
+                Glass.Icon arrow=new Glass.Icon(this,"next");arrow.color=MUTED;line.addView(arrow,new LinearLayout.LayoutParams(dp(this,20),dp(this,20)));c.addView(line);gap(c,8);
                 caption(c,info.count+" Hadith records · Offline");
                 c.setFocusable(true);c.setContentDescription(info.nameEn+", "+info.count+" records, offline");
                 c.setOnClickListener(v->hadithCollection(info.id));Glass.motion(c);
@@ -630,8 +634,7 @@ public final class MainActivity extends Activity {
         final int size=50,visibleCount=Math.min(size,records.size());boolean hasNext=records.size()>size;
         caption(page,"Records "+(visibleCount==0?0:offset+1)+"–"+(offset+visibleCount)+" · Offline");gap(page,12);
         for(HadithStore.Record record:records.subList(0,visibleCount)){
-            TextView b=button("Hadith "+record.number,()->hadithRecord(record.id));
-            b.setGravity(Gravity.LEFT|Gravity.CENTER_VERTICAL);page.addView(b);gap(page,8);
+            page.addView(settingsRow("hadith","Hadith "+record.number,()->hadithRecord(record.id)));gap(page,8);
         }
         if(visibleCount==0)caption(page,"No records in this section.");
         if(offset>0||hasNext){
@@ -894,12 +897,12 @@ public final class MainActivity extends Activity {
             View readingStyle=actionChip("text","Reading",this::settings);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.rightMargin=dp(this,8);tools.addView(readingStyle,styleSize);
             LinearLayout audioChip=(LinearLayout)actionChip("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));wordAudioReaderButton=(TextView)audioChip.getChildAt(1);tools.addView(audioChip,new LinearLayout.LayoutParams(-2,-2));
             quickActions.addView(tools,new FrameLayout.LayoutParams(-2,-2));page.addView(quickActions);updateWordAudioReaderChip(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
-            page.addView(button("Translation · "+(app.translations==null||app.translations.edition(translationId)==null?"Unavailable":languageName(app.translations.edition(translationId).language)),this::translationSettings));gap(page,14);
+            page.addView(settingsRow("text","Translation · "+(app.translations==null||app.translations.edition(translationId)==null?"Unavailable":languageName(app.translations.edition(translationId).language)),this::translationSettings));gap(page,14);
         }
         TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
         TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
         TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        TextView interaction=text(this,"Tap a word for meaning · Hold an ayah card for more",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
+        TextView interaction=text(this,"Tap a word for meaning · Tap ⋯ for ayah actions",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
