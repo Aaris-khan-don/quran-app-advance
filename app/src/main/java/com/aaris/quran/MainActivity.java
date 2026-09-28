@@ -905,13 +905,16 @@ public final class MainActivity extends Activity {
         if(quietReader){
             LinearLayout focusHeader=column(this);pad(focusHeader,4,0);
             focusHeader.addView(label("FOCUS READING"));
-            TextView focusLocation=text(this,s.name+" · "+readerSurah+":"+readerStart+"–"+Math.min(s.count,readerStart+7),13,MUTED);
+            TextView focusLocation=text(this,s.name+" · Ayahs "+readerStart+"–"+Math.min(s.count,readerStart+7),13,MUTED);
             focusLocation.setSingleLine(true);focusLocation.setEllipsize(TextUtils.TruncateAt.END);focusHeader.addView(focusLocation);
             header.addView(focusHeader,new LinearLayout.LayoutParams(0,-2,1));
             header.addView(iconButton("close","Exit focus reading",()->{quietReader=false;show();}));
         }else{
             header.addView(iconButton("back","Surah list",()->{reading=false;show();}));
-            LinearLayout titles=column(this);pad(titles,12,0);titles.addView(label("AARIS · OFFLINE"));titles.addView(text(this,"Quran",23,INK));header.addView(titles,new LinearLayout.LayoutParams(0,-2,1));
+            LinearLayout titles=column(this);pad(titles,12,0);titles.addView(label("QURAN · OFFLINE"));
+            TextView location=text(this,s.name+" · Ayahs "+readerStart+"–"+Math.min(s.count,readerStart+7),20,INK);
+            location.setSingleLine(true);location.setEllipsize(TextUtils.TruncateAt.END);location.setContentDescription(s.name+", ayahs "+readerStart+" to "+Math.min(s.count,readerStart+7));
+            titles.addView(location);header.addView(titles,new LinearLayout.LayoutParams(0,-2,1));
             header.addView(iconButton("search","Search Quran",this::searchScreen));
         }
         LinearLayout page=scrollBody();pad(page,16,8);readerScroll=(ScrollView)page.getParent();renderedPage="Q:"+readerSurah+":"+readerStart;
@@ -921,6 +924,7 @@ public final class MainActivity extends Activity {
             HorizontalScrollView quickActions=new HorizontalScrollView(this);quickActions.setHorizontalScrollBarEnabled(false);quickActions.setClipToPadding(false);quickActions.setOverScrollMode(View.OVER_SCROLL_NEVER);
             LinearLayout tools=row(this);
             View readingStyle=actionChip("text","Reading",this::settings);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.rightMargin=dp(this,8);tools.addView(readingStyle,styleSize);
+            View focus=actionChip("moon","Focus",()->{quietReader=true;show();});LinearLayout.LayoutParams focusSize=new LinearLayout.LayoutParams(-2,-2);focusSize.rightMargin=dp(this,8);tools.addView(focus,focusSize);
             LinearLayout audioChip=(LinearLayout)actionChip("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));wordAudioReaderButton=(TextView)audioChip.getChildAt(1);tools.addView(audioChip,new LinearLayout.LayoutParams(-2,-2));
             quickActions.addView(tools,new FrameLayout.LayoutParams(-2,-2));page.addView(quickActions);((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(quickActions);updateWordAudioReaderChip(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
             page.addView(settingsRow("text","Translation · "+(app.translations==null||app.translations.edition(translationId)==null?"Unavailable":languageName(app.translations.edition(translationId).language)),this::translationSettings));gap(page,14);
@@ -942,7 +946,7 @@ public final class MainActivity extends Activity {
         for(List<ContentStore.Word> words:pageWords.values())for(ContentStore.Word word:words)pageWordIds.add(word.id);
         Map<String,Recall.State> learningStates=learning.states(pageWordIds);long recallNow=System.currentTimeMillis();
         for(Ayah a:ayahs){
-            LinearLayout panel=card(page,Surface.Kind.MUSHAF);
+            LinearLayout panel=card(page,Surface.Kind.MUSHAF);Glass.motion(panel);
             View.OnLongClickListener ayahLongPress=v->{v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);ayahActions(a);return true;};
             panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);
             LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
@@ -971,7 +975,7 @@ public final class MainActivity extends Activity {
         View previous=iconButton("back",hasPrevious?"Previous Quran page":"Start of Quran",()->moveReaderPage(-1));
         previous.setEnabled(hasPrevious);previous.setAlpha(hasPrevious?1f:.42f);
         pager.addView(previous,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));
-        TextView counter=text(this,readerStart+"–"+Math.min(s.count,readerStart+7)+"  ·  "+s.count,12,MUTED);counter.setGravity(Gravity.CENTER);counter.setContentDescription("Ayahs "+readerStart+" to "+Math.min(s.count,readerStart+7)+" of "+s.count+" · Swipe horizontally to change page");counter.setTooltipText("Swipe left or right to change page");pager.addView(counter,new LinearLayout.LayoutParams(0,-2,1));
+        TextView counter=text(this,"Ayahs "+readerStart+"–"+Math.min(s.count,readerStart+7)+" of "+s.count,12,MUTED);counter.setGravity(Gravity.CENTER);counter.setContentDescription("Ayahs "+readerStart+" to "+Math.min(s.count,readerStart+7)+" of "+s.count+" · Swipe horizontally to change page");counter.setTooltipText("Swipe left or right to change page");pager.addView(counter,new LinearLayout.LayoutParams(0,-2,1));
         View next=iconButton("next",hasNext?"Next Quran page":"End of Quran",()->moveReaderPage(1));
         next.setEnabled(hasNext);next.setAlpha(hasNext?1f:.42f);
         pager.addView(next,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));page.addView(pager);gap(page,12);
@@ -1040,7 +1044,9 @@ public final class MainActivity extends Activity {
                     recitationBannerNext.setContentDescription(canNext?"Next ayah":"End of Quran");
                 }
             }else if(wasVisible){
-                recitationBanner.animate().cancel();recitationBanner.setVisibility(View.GONE);
+                Glass.dismiss(recitationBanner,()->{
+                    if(app==null||!app.recitationActive)recitationBanner.setVisibility(View.GONE);
+                });
             }
         }
         refreshReaderPlaybackUi();
