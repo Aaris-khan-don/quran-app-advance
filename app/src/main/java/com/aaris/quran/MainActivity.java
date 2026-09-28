@@ -307,7 +307,16 @@ public final class MainActivity extends Activity {
         if(tab==index)v.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));
         Glass.Icon i=new Glass.Icon(this,icon);i.color=tab==index?appearance.buttonInk():MUTED;v.addView(i,new LinearLayout.LayoutParams(dp(this,22),dp(this,22)));
         TextView t=text(this,title,11,tab==index?appearance.buttonInk():MUTED);t.setGravity(Gravity.CENTER);v.addView(t);
-        v.setContentDescription(title);v.setTooltipText(title);v.setSelected(tab==index);v.setFocusable(true);v.setMinimumHeight(dp(this,56));v.setOnClickListener(x->{if(tab==index&&(index!=1||reading))return;x.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);tab=index;quietReader=false;if(index==1)reading=true;show();});Glass.motion(v);
+        v.setContentDescription(title);v.setTooltipText(title);v.setSelected(tab==index);v.setFocusable(true);v.setMinimumHeight(dp(this,56));v.setOnClickListener(x->{
+            if(tab==index&&(index!=1||reading)){
+                if(index==1&&reading&&readerScroll!=null){
+                    x.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hidePeek();
+                    if(appearance.reducedEffects||!ValueAnimator.areAnimatorsEnabled())readerScroll.scrollTo(0,0);else readerScroll.smoothScrollTo(0,0);
+                }
+                return;
+            }
+            x.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);tab=index;quietReader=false;if(index==1)reading=true;show();
+        });Glass.motion(v);
         LinearLayout.LayoutParams item=new LinearLayout.LayoutParams(0,-2,1);item.setMargins(dp(this,3),0,dp(this,3),0);bottom.addView(v,item);
     }
     private View iconButton(String icon,String description,Runnable action){
@@ -853,7 +862,7 @@ public final class MainActivity extends Activity {
             LinearLayout row=Glass.row(this);pad(row,16,14);row.setBackground(Glass.touch(this,Surface.Kind.PANEL,highContrast));
             TextView number=text(this,String.format(Locale.ROOT,"%02d",s.id),13,GOLD);row.addView(number,new LinearLayout.LayoutParams(dp(this,38),-2));
             LinearLayout names=column(this);names.addView(text(this,s.name,17,INK));names.addView(text(this,s.count+" ayahs · "+s.meaning,11,MUTED));row.addView(names,new LinearLayout.LayoutParams(0,-2,1));
-            TextView ar=arabic(s.arabic,24);row.addView(ar,new LinearLayout.LayoutParams(-2,-2));row.setContentDescription(s.name+", "+s.count+" ayahs");row.setFocusable(true);row.setOnClickListener(v->open(s.id,1));Glass.motion(row);
+            TextView ar=arabic(s.arabic,24);row.addView(ar,new LinearLayout.LayoutParams(-2,-2));row.setContentDescription(s.name+", "+s.count+" ayahs");row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);open(s.id,1);});Glass.motion(row);
             LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-1,-2);lp.bottomMargin=dp(this,10);list.addView(row,lp);
         }
         if(end<114)list.postOnAnimation(()->appendLibrarySurahs(list,query,end+1,generation));
@@ -951,7 +960,7 @@ public final class MainActivity extends Activity {
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
         List<Ayah> ayahs=content.page(readerSurah,readerStart,8);
-        List<View> recitationPlayButtons=new ArrayList<>();
+        List<FrameLayout> recitationPlayButtons=new ArrayList<>();
         Map<String,List<ContentStore.Word>> pageWords=content.words(ayahs);
         List<String> pageIds=new ArrayList<>();for(Ayah a:ayahs)pageIds.add(a.id);
         Map<String,TranslationStore.Entry> pageTranslations=app.translations==null?Collections.emptyMap():app.translations.get(translationId,pageIds);
@@ -1108,7 +1117,7 @@ public final class MainActivity extends Activity {
         }
     }
 
-    private void verifyReaderRecitationState(String reciter,int surah,int ayahCount,String pageId,List<Ayah> ayahs,List<View> playButtons){
+    private void verifyReaderRecitationState(String reciter,int surah,int ayahCount,String pageId,List<Ayah> ayahs,List<FrameLayout> playButtons){
         final RecitationDownloads downloads=app==null?null:app.recitationDownloads;
         if(downloads==null||ayahs==null||playButtons==null||ayahs.size()!=playButtons.size())return;
         try{
@@ -1119,9 +1128,9 @@ public final class MainActivity extends Activity {
                     String current=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
                     if(!reciter.equals(current))return;
                     for(int i=0;i<playButtons.size();i++){
-                        View play=playButtons.get(i);
-                        if(play==null||!play.isAttachedToWindow()||!(play instanceof LinearLayout))continue;
-                        setReaderOfflineBadge((FrameLayout)play,true);
+                        FrameLayout play=playButtons.get(i);
+                        if(play==null||!play.isAttachedToWindow())continue;
+                        setReaderOfflineBadge(play,true);
                     }
                     refreshReaderPlaybackUi();
                 });
