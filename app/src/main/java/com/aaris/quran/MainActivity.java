@@ -1029,7 +1029,7 @@ public final class MainActivity extends Activity {
         QuranAudioStore store=app==null?null:app.wordAudio;
         if(store==null)return "Word audio";
         int state=store.installedState(surah);
-        return state>0?"Word audio ✓":state==0?"Word audio ↓":"Word audio · Checking";
+        return state>0?"Word audio ✓":state==0?"Word audio":"Word audio · Checking";
     }
     private void updateWordAudioReaderChip(TextView target,String label){
         if(target==null)return;
@@ -1417,7 +1417,7 @@ public final class MainActivity extends Activity {
         LinearLayout peek=column(this);pad(peek,20,16);peek.setBackground(new Surface(this,Surface.Kind.SHEET,true));
         LinearLayout top=row(this);TextView ar=arabic(word.arabic,30);ar.setGravity(Gravity.RIGHT);top.addView(ar,new LinearLayout.LayoutParams(0,-2,1));
         if(app.audio!=null&&app.audio.canPlay(word))top.addView(iconButton("speaker","Replay pronunciation",()->playWordAudio(word,true)));
-        else if(app.audioDownloads!=null){TextView getAudio=button("Audio ↓",()->{int[] q=wordCoordinate(word);if(q!=null)audioSurahPrompt(q[0]);});top.addView(getAudio,new LinearLayout.LayoutParams(-2,-2));}
+        else if(app.audioDownloads!=null){top.addView(iconButton("download","Download word audio for this Surah",()->{int[] q=wordCoordinate(word);if(q!=null)audioSurahPrompt(q[0]);}),new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));}
         top.addView(iconButton("close","Close meaning",this::hidePeek));peek.addView(top);
         TextView meaning=text(this,word.gloss(language),18,INK);if(language.equals("ur"))meaning.setTextDirection(View.TEXT_DIRECTION_RTL);peek.addView(meaning);
         if(word.transliteration!=null){gap(peek,4);caption(peek,word.transliteration);}
