@@ -1,0 +1,84 @@
+name: Build signed release APK
+
+on:
+  push:
+    branches:
+      - build/release-apk-20260928
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      AARIS_KEYSTORE_BASE64: ${{ secrets.AARIS_KEYSTORE_BASE64 }}
+      AARIS_KEYSTORE_PASSWORD: ${{ secrets.AARIS_KEYSTORE_PASSWORD }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Build release APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          ./gradlew --no-daemon :app:assembleRelease
+
+      - name: Sign and verify release APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "${AARIS_KEYSTORE_BASE64:-}" || { echo 'Signing keystore secret is missing'; exit 2; }
+          test -n "${AARIS_KEYSTORE_PASSWORD:-}" || { echo 'Signing password secret is missing'; exit 2; }
+
+          KEYSTORE="$RUNNER_TEMP/aaris-release.jks"
+          printf '%s' "$AARIS_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE"
+          chmod 600 "$KEYSTORE"
+
+          ALIAS="$(LC_ALL=C keytool -list -v -keystore "$KEYSTORE" -storepass "$AARIS_KEYSTORE_PASSWORD" 2>/dev/null | awk -F': ' '/Alias name:/{print $2; exit}')"
+          test -n "$ALIAS" || { echo 'Could not resolve signing alias'; exit 3; }
+
+          INPUT_APK="$(find app/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' | head -n 1)"
+          test -f "$INPUT_APK" || { echo 'Release APK not found'; exit 4; }
+
+          BUILD_TOOLS_DIR="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n 1)"
+          ZIPALIGN="$BUILD_TOOLS_DIR/zipalign"
+          APKSIGNER="$BUILD_TOOLS_DIR/apksigner"
+          test -x "$ZIPALIGN" && test -x "$APKSIGNER"
+
+          mkdir -p dist
+          ALIGNED_APK="dist/Aaris-Quran-release-aligned.apk"
+          SIGNED_APK="dist/Aaris-Quran-release.apk"
+
+          "$ZIPALIGN" -f -p 4 "$INPUT_APK" "$ALIGNED_APK"
+          "$APKSIGNER" sign \
+            --ks "$KEYSTORE" \
+            --ks-key-alias "$ALIAS" \
+            --ks-pass env:AARIS_KEYSTORE_PASSWORD \
+            --key-pass env:AARIS_KEYSTORE_PASSWORD \
+            --out "$SIGNED_APK" \
+            "$ALIGNED_APK"
+
+          "$APKSIGNER" verify --verbose --print-certs "$SIGNED_APK"
+          sha256sum "$SIGNED_APK" | tee dist/SHA256SUMS.txt
+          rm -f "$ALIGNED_APK" "$KEYSTORE"
+
+      - name: Upload signed APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Aaris-Quran-release-apk
+          path: |
+            dist/Aaris-Quran-release.apk
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
