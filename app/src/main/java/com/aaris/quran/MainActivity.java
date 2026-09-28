@@ -308,7 +308,7 @@ public final class MainActivity extends Activity {
         v.setBackground(Glass.touch(this,tab==index?Surface.Kind.PRIMARY:Surface.Kind.NAV,highContrast));
         Glass.Icon i=new Glass.Icon(this,icon);i.color=tab==index?appearance.buttonInk():MUTED;v.addView(i,new LinearLayout.LayoutParams(dp(this,22),dp(this,22)));
         TextView t=text(this,title,11,tab==index?appearance.buttonInk():MUTED);t.setGravity(Gravity.CENTER);v.addView(t);
-        v.setContentDescription(title);v.setTooltipText(title);v.setSelected(tab==index);v.setFocusable(true);v.setMinimumHeight(dp(this,56));v.setOnClickListener(x->{
+        v.setContentDescription(title+(tab==index?", selected":""));v.setTooltipText(title);v.setSelected(tab==index);v.setFocusable(true);v.setMinimumHeight(dp(this,56));v.setOnClickListener(x->{
             if(tab==index&&(index!=1||reading)){
                 ScrollView target=activeScroll;
                 if(target!=null){
@@ -372,6 +372,12 @@ public final class MainActivity extends Activity {
         Glass.Icon glyph=new Glass.Icon(this,icon);glyph.color=MINT;row.addView(glyph,new LinearLayout.LayoutParams(dp(this,24),dp(this,24)));
         TextView label=text(this,title,15,INK);label.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));pad(label,12,0);row.addView(label,new LinearLayout.LayoutParams(0,-2,1));
         Glass.Icon next=new Glass.Icon(this,"next");next.color=MUTED;row.addView(next,new LinearLayout.LayoutParams(dp(this,20),dp(this,20)));
+        row.setContentDescription(title);row.setTooltipText(title);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(row);return row;
+    }
+    private View actionRow(String icon,String title,Runnable click){
+        LinearLayout row=row(this);pad(row,14,9);row.setMinimumHeight(dp(this,52));row.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));row.setFocusable(true);row.setClickable(true);
+        Glass.Icon glyph=new Glass.Icon(this,icon);glyph.color=MINT;row.addView(glyph,new LinearLayout.LayoutParams(dp(this,24),dp(this,24)));
+        TextView label=text(this,title,15,INK);label.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));pad(label,12,0);row.addView(label,new LinearLayout.LayoutParams(0,-2,1));
         row.setContentDescription(title);row.setTooltipText(title);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(row);return row;
     }
     private View quickAction(String icon,String title,String meta,Runnable click){
@@ -786,10 +792,10 @@ public final class MainActivity extends Activity {
             if(app.ambientRunning){dialog.dismiss();openOtherApps();}
             else{openOtherAppsAfterAmbientStart=true;start.accept(false);}
         }));gap(page,9);
-        page.addView(settingsRow("clock","Test (10 seconds)",()->{openOtherAppsAfterAmbientStart=true;start.accept(true);}));gap(page,9);
+        page.addView(actionRow("clock","Test (10 seconds)",()->{openOtherAppsAfterAmbientStart=true;start.accept(true);}));gap(page,9);
 
         if(app.ambientRunning){
-            page.addView(settingsRow("close","Stop timer",()->{openOtherAppsAfterAmbientStart=false;AmbientSettings.status(this,false,"Stopped");stopService(new Intent(this,AmbientRecallService.class));dialog.dismiss();ui.postDelayed(this::show,250);}));
+            page.addView(actionRow("close","Stop timer",()->{openOtherAppsAfterAmbientStart=false;AmbientSettings.status(this,false,"Stopped");stopService(new Intent(this,AmbientRecallService.class));dialog.dismiss();ui.postDelayed(this::show,250);}));
         }
     }
     private void chooseAmbientItems(){
@@ -842,7 +848,7 @@ public final class MainActivity extends Activity {
         heading("114 SURAHS · OFFLINE", "Quran al-Kareem");LinearLayout page=scrollBody();
         LinearLayout filterBox=row(this);pad(filterBox,12,0);filterBox.setBackground(new Surface(this,Surface.Kind.PANEL,highContrast));
         Glass.Icon filterIcon=new Glass.Icon(this,"search");filterIcon.color=MUTED;filterIcon.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);filterBox.addView(filterIcon,new LinearLayout.LayoutParams(dp(this,22),dp(this,22)));
-        EditText filter=new EditText(this);filter.setSingleLine(true);filter.setTextColor(INK);filter.setHintTextColor(MUTED);filter.setHint("Surah name or number");filter.setTextSize(15);filter.setContentDescription("Find a Surah by name or number");pad(filter,10,0);filter.setBackgroundColor(Color.TRANSPARENT);filterBox.addView(filter,new LinearLayout.LayoutParams(0,dp(this,52),1));
+        EditText filter=new EditText(this);filter.setSingleLine(true);filter.setTextColor(INK);filter.setHintTextColor(MUTED);filter.setHint("Surah name or exact number");filter.setTextSize(15);filter.setContentDescription("Find a Surah by name or exact number");pad(filter,10,0);filter.setBackgroundColor(Color.TRANSPARENT);filterBox.addView(filter,new LinearLayout.LayoutParams(0,dp(this,52),1));
         View clearFilter=iconButton("close","Clear Surah search",()->filter.setText(""));clearFilter.setBackground(Glass.touch(this,Surface.Kind.PANEL,highContrast));clearFilter.setVisibility(View.GONE);filterBox.addView(clearFilter,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
         page.addView(filterBox,new LinearLayout.LayoutParams(-1,dp(this,52)));gap(page,16);
         LinearLayout list=column(this);page.addView(list);
@@ -860,13 +866,17 @@ public final class MainActivity extends Activity {
         }));
         fill.run();
     }
+    private boolean surahMatchesQuery(ContentStore.Surah surah,String query){
+        if(query==null||query.isEmpty())return true;
+        if(query.matches("\\d{1,3}"))return surah.id==Integer.parseInt(query);
+        return Arabic.tolerant(surah.name+" "+surah.arabic+" "+surah.meaning+" "+surah.id).contains(query);
+    }
     private void fillLibrarySurahs(LinearLayout list,String query){
         int generation=++libraryListGeneration;list.removeAllViews();
         if(!query.isEmpty()){
             boolean any=false;
             for(int id=1;id<=114;id++){
-                ContentStore.Surah s=content.surah(id);
-                if(Arabic.tolerant(s.name+" "+s.arabic+" "+s.meaning+" "+s.id).contains(query)){any=true;break;}
+                if(surahMatchesQuery(content.surah(id),query)){any=true;break;}
             }
             if(!any){caption(list,"No Surah matches this name or number.");return;}
         }
@@ -877,8 +887,7 @@ public final class MainActivity extends Activity {
         int end=Math.min(114,start+17);
         for(int id=start;id<=end;id++){
             ContentStore.Surah s=content.surah(id);
-            String searchable=Arabic.tolerant(s.name+" "+s.arabic+" "+s.meaning+" "+s.id);
-            if(!query.isEmpty()&&!searchable.contains(query))continue;
+            if(!surahMatchesQuery(s,query))continue;
             LinearLayout row=Glass.row(this);pad(row,16,14);row.setBackground(Glass.touch(this,Surface.Kind.PANEL,highContrast));
             TextView number=text(this,String.format(Locale.ROOT,"%02d",s.id),13,GOLD);row.addView(number,new LinearLayout.LayoutParams(dp(this,38),-2));
             LinearLayout names=column(this);names.addView(text(this,s.name,17,INK));names.addView(text(this,s.count+" ayahs · "+s.meaning,11,MUTED));row.addView(names,new LinearLayout.LayoutParams(0,-2,1));
@@ -1781,14 +1790,14 @@ public final class MainActivity extends Activity {
 
         page.addView(settingsRow("book","Study · Translations & compare",()->studyAyah(a)));gap(page,9);
         page.addView(settingsRow("speaker","Reciter & audio",()->audioControls(a)));gap(page,9);
-        if(app.translations!=null){page.addView(settingsRow("speaker","Listen to translation · Device voice",()->{stopService(new Intent(this,RecitationService.class));if(app.audio!=null)app.audio.stop();translationSpeech.speak(app.translations.get(translationId,a.id));}));gap(page,9);}
-        page.addView(settingsRow("copy","Copy ayah",()->{((android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(a.id,a.arabic+"\n["+a.id+"]"));toast("Ayah copied");}));gap(page,9);
-        page.addView(settingsRow("cards","Recall · Full ayah",()->{enroll(a.id,a.id);if(dialog!=null)dialog.dismiss();}));gap(page,9);
+        if(app.translations!=null){page.addView(actionRow("speaker","Listen to translation · Device voice",()->{stopService(new Intent(this,RecitationService.class));if(app.audio!=null)app.audio.stop();translationSpeech.speak(app.translations.get(translationId,a.id));}));gap(page,9);}
+        page.addView(actionRow("copy","Copy ayah",()->{((android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(a.id,a.arabic+"\n["+a.id+"]"));toast("Ayah copied");}));gap(page,9);
+        page.addView(actionRow("cards","Recall · Full ayah",()->{enroll(a.id,a.id);if(dialog!=null)dialog.dismiss();}));gap(page,9);
         page.addView(settingsRow("plus","Recall · Passage",()->choosePhrase(a)));gap(page,9);
         if(a.number<content.surah(a.surah).count){page.addView(settingsRow("repeat","Practice next-ayah transition",()->review(RecallTarget.transition(a.id,a.number+1))));gap(page,9);}
         page.addView(settingsRow("text","Word meanings",()->wordList(a)));gap(page,9);
         page.addView(settingsRow("text","My note",()->editNote(a.id)));gap(page,9);
-        page.addView(settingsRow(evidenceSelected?"check":"plus",evidenceSelected?"Evidence · Selected":"Add to evidence",()->{
+        page.addView(actionRow(evidenceSelected?"check":"plus",evidenceSelected?"Evidence · Selected":"Add to evidence",()->{
             if(selectedEvidence.contains(a.id)){selectedEvidence.remove(a.id);selectionTrace.remove(a.id);toast("Removed from evidence");}
             else{if(selectedEvidence.size()>=50){toast("Select up to 50 ayahs per bundle");return;}selectedEvidence.add(a.id);selectionTrace.put(a.id,selectionOrigin("READER_SELECTION"));toast("Evidence selection: "+selectedEvidence.size());}
             if(dialog!=null)dialog.dismiss();
@@ -2301,7 +2310,7 @@ public final class MainActivity extends Activity {
         page.addView(settingsRow("cards","Restore backup",this::restorePicker));gap(page,9);
         page.addView(settingsRow("bookmark","Study & collections",this::studyLibrary));gap(page,9);
         page.addView(settingsRow("copy","Translation drafts",this::translationDrafts));gap(page,9);
-        page.addView(settingsRow("close","Clear search history",()->new AlertDialog.Builder(this).setTitle("Clear search history?")
+        page.addView(actionRow("close","Clear search history",()->new AlertDialog.Builder(this).setTitle("Clear search history?")
             .setMessage("Only your confirmed search shortcuts will be removed.").setNegativeButton("Cancel",null)
             .setPositiveButton("Clear",(d,w)->{learning.clearSearchShortcuts();toast("Search history cleared");}).show()));gap(page,12);
 
