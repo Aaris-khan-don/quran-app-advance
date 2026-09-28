@@ -840,11 +840,17 @@ public final class MainActivity extends Activity {
     @Override public void onRequestPermissionsResult(int request,String[] permissions,int[] results){super.onRequestPermissionsResult(request,permissions,results);if(request==NOTIFICATIONS)beginAmbient();}
     private void library(){
         heading("114 SURAHS · OFFLINE", "Quran al-Kareem");LinearLayout page=scrollBody();
-        EditText filter=new EditText(this);filter.setSingleLine(true);filter.setTextColor(INK);filter.setHintTextColor(MUTED);filter.setHint("Surah name or number");filter.setTextSize(15);pad(filter,14,8);filter.setBackground(new Surface(this,Surface.Kind.PANEL,highContrast));page.addView(filter,new LinearLayout.LayoutParams(-1,dp(this,52)));gap(page,16);
+        LinearLayout filterBox=row(this);pad(filterBox,12,0);filterBox.setBackground(new Surface(this,Surface.Kind.PANEL,highContrast));
+        Glass.Icon filterIcon=new Glass.Icon(this,"search");filterIcon.color=MUTED;filterIcon.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);filterBox.addView(filterIcon,new LinearLayout.LayoutParams(dp(this,22),dp(this,22)));
+        EditText filter=new EditText(this);filter.setSingleLine(true);filter.setTextColor(INK);filter.setHintTextColor(MUTED);filter.setHint("Surah name or number");filter.setTextSize(15);filter.setContentDescription("Find a Surah by name or number");pad(filter,10,0);filter.setBackgroundColor(Color.TRANSPARENT);filterBox.addView(filter,new LinearLayout.LayoutParams(0,dp(this,52),1));
+        View clearFilter=iconButton("close","Clear Surah search",()->filter.setText(""));clearFilter.setBackground(Glass.touch(this,Surface.Kind.PANEL,highContrast));clearFilter.setVisibility(View.GONE);filterBox.addView(clearFilter,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
+        page.addView(filterBox,new LinearLayout.LayoutParams(-1,dp(this,52)));gap(page,16);
         LinearLayout list=column(this);page.addView(list);
         Runnable fill=()->fillLibrarySurahs(list,Arabic.tolerant(filter.getText().toString()));
         final Runnable[] pendingFilter={null};
         filter.addTextChangedListener(watcher(()->{
+            boolean hasQuery=filter.length()>0;
+            if(clearFilter.getVisibility()!=(hasQuery?View.VISIBLE:View.GONE)){clearFilter.setVisibility(hasQuery?View.VISIBLE:View.GONE);if(hasQuery)Glass.reveal(clearFilter);}
             if(pendingFilter[0]!=null)ui.removeCallbacks(pendingFilter[0]);
             pendingFilter[0]=()->{
                 pendingFilter[0]=null;
@@ -856,6 +862,14 @@ public final class MainActivity extends Activity {
     }
     private void fillLibrarySurahs(LinearLayout list,String query){
         int generation=++libraryListGeneration;list.removeAllViews();
+        if(!query.isEmpty()){
+            boolean any=false;
+            for(int id=1;id<=114;id++){
+                ContentStore.Surah s=content.surah(id);
+                if(Arabic.tolerant(s.name+" "+s.arabic+" "+s.meaning+" "+s.id).contains(query)){any=true;break;}
+            }
+            if(!any){caption(list,"No Surah matches this name or number.");return;}
+        }
         appendLibrarySurahs(list,query,1,generation);
     }
     private void appendLibrarySurahs(LinearLayout list,String query,int start,int generation){
@@ -980,7 +994,7 @@ public final class MainActivity extends Activity {
             View.OnLongClickListener ayahLongPress=v->{v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);ayahActions(a);return true;};
             panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);panel.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);ayahActions(a);});panel.setTooltipText("Ayah actions");
             LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
-            FrameLayout play=(FrameLayout)primaryIconButton("play","Play ayah "+a.number+(recitationOffline?" · Surah downloaded":""),()->toggleReaderPlayback(a));
+            FrameLayout play=(FrameLayout)primaryIconButton("play","Listen to ayah "+a.number+(recitationOffline?" · Surah downloaded":""),()->toggleReaderPlayback(a));
             setReaderOfflineBadge(play,recitationOffline);readerPlayButtons.put(a.id,play);recitationPlayButtons.add(play);
             LinearLayout.LayoutParams playSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));playSize.setMarginEnd(dp(this,6));bar.addView(play,playSize);
             FrameLayout bookmark=(FrameLayout)iconButton("bookmark","Save ayah",()->{});
@@ -1141,7 +1155,7 @@ public final class MainActivity extends Activity {
             }
             int split=id.lastIndexOf(':');
             String number=split>=0?id.substring(split+1):id;
-            String action=current?(paused?"Resume":"Pause"):"Play";
+            String action=current?(paused?"Resume":"Pause"):"Listen to";
             String description=action+" ayah "+number+(offline?" · Surah downloaded":"");
             button.setContentDescription(description);
             button.setTooltipText(description);
@@ -1707,7 +1721,7 @@ public final class MainActivity extends Activity {
         wordAudioPromptGeneration++;
         hidePeek();
         Dialog previous=activeDialog;activeDialog=null;if(previous!=null)previous.dismiss();
-        Dialog dialog=new Dialog(this);activeDialog=dialog;dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
+        Dialog dialog=new Dialog(this);activeDialog=dialog;dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);dialog.setOnDismissListener(d->{if(activeDialog==dialog)activeDialog=null;});
         LinearLayout outer=column(this);pad(outer,22,18);outer.setBackground(new Surface(this,Surface.Kind.SHEET,true));
         outer.setOnApplyWindowInsetsListener((view,insets)->{
             int left=0,right=0,bottom=0;
@@ -1748,9 +1762,13 @@ public final class MainActivity extends Activity {
     private void ayahActions(Ayah a){
         LinearLayout page=sheet(content.surah(a.surah).name+" · "+a.number);Dialog dialog=activeDialog;
         boolean saved=learning.bookmarked(a.id),evidenceSelected=selectedEvidence.contains(a.id);
+        boolean activeAyah=app!=null&&app.recitationActive&&app.recitationSurah==a.surah&&app.recitationAyah==a.number;
+        boolean pausedAyah=activeAyah&&app.recitationPaused;
+        String listenTitle=activeAyah?(pausedAyah?"Resume":"Pause"):"Listen";
+        String listenIcon=activeAyah&&!pausedAyah?"pause":"play";
 
         LinearLayout quick=row(this);quick.setGravity(Gravity.CENTER);
-        View listen=quickAction("play","Listen","Ayah",()->{if(dialog!=null)dialog.dismiss();toggleReaderPlayback(a);});
+        View listen=quickAction(listenIcon,listenTitle,"Ayah",()->{if(dialog!=null)dialog.dismiss();toggleReaderPlayback(a);});
         View bookmark=quickAction(saved?"bookmark-filled":"bookmark",saved?"Saved":"Save","Bookmark",()->{
             boolean nowSaved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,nowSaved);toast(nowSaved?"Bookmark saved":"Bookmark removed");if(dialog!=null)dialog.dismiss();
         });
