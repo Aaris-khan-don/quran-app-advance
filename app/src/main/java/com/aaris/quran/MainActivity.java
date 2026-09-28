@@ -70,7 +70,10 @@ public final class MainActivity extends Activity {
     private final List<SearchEngine.Result> quranHits=new ArrayList<>();
     private int hadithTotal;
     private int searchScope=UnifiedQuery.ALL;
-    private TextView recitationBanner,operationBanner,recitationDownloadStatus,recitationPauseButton,wordAudioDownloadStatus,wordAudioPauseButton,wordAudioReaderButton;
+    private LinearLayout recitationBanner;
+    private TextView recitationBannerLabel,operationBanner,recitationDownloadStatus,recitationPauseButton,wordAudioDownloadStatus,wordAudioPauseButton,wordAudioReaderButton;
+    private FrameLayout recitationBannerToggle;
+    private View recitationBannerPrevious,recitationBannerNext;
     private ProgressBar searchProgress;
     private Runnable recitationListener,hadithListener,operationListener,researchPdfListener,preparedExportListener,restoreImportListener,activeSearchRefresh;
     private final LinkedHashSet<String> selectedEvidence=new LinkedHashSet<>();
@@ -290,7 +293,7 @@ public final class MainActivity extends Activity {
         captureReaderPosition();hideKeyboard();readerScroll=null;restoringReader=null;readerVerses.clear();readerPlayButtons.clear();readerBookmarkButtons.clear();evidenceControls.clear();searchGeneration.incrementAndGet();cancelSearchWork();cancelReaderPrefetch();if(debounce!=null)ui.removeCallbacks(debounce);hidePeek();layout.removeAllViews();searching=false;activeSearchRefresh=null;searchProgress=null;
         header=row(this);pad(header,20,10);layout.addView(header,new LinearLayout.LayoutParams(-1,-2));
         body=column(this);layout.addView(body,new LinearLayout.LayoutParams(-1,0,1));
-        recitationBanner=button("",()->audioControls(content.ayah("Q:"+app.recitationSurah+":"+app.recitationAyah)));layout.addView(recitationBanner);refreshRecitation();
+        recitationBanner=recitationMiniPlayer();LinearLayout.LayoutParams playerSize=new LinearLayout.LayoutParams(-1,-2);playerSize.setMargins(dp(this,16),dp(this,4),dp(this,16),dp(this,5));layout.addView(recitationBanner,playerSize);refreshRecitation();
         operationBanner=button("",this::openOperationStatus);layout.addView(operationBanner);refreshOperationUi();
         bottom=row(this);pad(bottom,6,5);bottom.setBackground(new Surface(this,Surface.Kind.NAV,highContrast));LinearLayout.LayoutParams navSize=new LinearLayout.LayoutParams(-1,-2);navSize.setMargins(dp(this,16),dp(this,6),dp(this,16),dp(this,10));layout.addView(bottom,navSize);
         if(tab==0)today();else if(tab==1){if(reading)reader();else library();}else if(tab==2)hadithLibrary();else map();
@@ -907,7 +910,7 @@ public final class MainActivity extends Activity {
         enableReaderSwipe();
         if(quietReader){
             LinearLayout focusBar=row(this);TextView focus=label("FOCUS READING");focusBar.addView(focus,new LinearLayout.LayoutParams(0,-2,1));
-            focusBar.addView(iconButton("settings","Show reader controls",()->{quietReader=false;show();}),new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
+            focusBar.addView(iconButton("more","Show reader controls",()->{quietReader=false;show();}),new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
             page.addView(focusBar);gap(page,10);
         }else{
             HorizontalScrollView quickActions=new HorizontalScrollView(this);quickActions.setHorizontalScrollBarEnabled(false);quickActions.setClipToPadding(false);quickActions.setOverScrollMode(View.OVER_SCROLL_NEVER);
@@ -973,11 +976,64 @@ public final class MainActivity extends Activity {
         restoreReaderPosition();prefetchReaderNeighbors();
     }
 
+    private LinearLayout recitationMiniPlayer(){
+        LinearLayout bar=row(this);pad(bar,8,6);bar.setBackground(new Surface(this,Surface.Kind.PANEL,highContrast));
+        recitationBannerPrevious=iconButton("back","Previous ayah",()->{
+            if(app!=null&&app.recitationActive)RecitationService.command(this,RecitationService.PREVIOUS,app.recitationSurah,app.recitationAyah);
+        });
+        bar.addView(recitationBannerPrevious,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
+
+        LinearLayout info=column(this);pad(info,8,0);info.setFocusable(true);info.setClickable(true);
+        TextView eyebrow=text(this,"NOW PLAYING",9,MUTED);eyebrow.setLetterSpacing(.14f);info.addView(eyebrow);
+        recitationBannerLabel=text(this,"",13,INK);recitationBannerLabel.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+        recitationBannerLabel.setSingleLine(true);recitationBannerLabel.setEllipsize(TextUtils.TruncateAt.END);info.addView(recitationBannerLabel);
+        info.setContentDescription("Open recitation controls");info.setTooltipText("Open recitation controls");
+        info.setOnClickListener(v->{
+            if(app==null||content==null)return;
+            Ayah current=content.ayah("Q:"+app.recitationSurah+":"+app.recitationAyah);
+            if(current!=null)audioControls(current);
+        });
+        Glass.motion(info);bar.addView(info,new LinearLayout.LayoutParams(0,-2,1));
+
+        recitationBannerToggle=(FrameLayout)primaryIconButton("pause","Pause recitation",()->{
+            if(app!=null&&app.recitationActive)RecitationService.command(this,RecitationService.PAUSE,app.recitationSurah,app.recitationAyah);
+        });
+        LinearLayout.LayoutParams toggleSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));toggleSize.leftMargin=dp(this,4);toggleSize.rightMargin=dp(this,4);bar.addView(recitationBannerToggle,toggleSize);
+
+        recitationBannerNext=iconButton("next","Next ayah",()->{
+            if(app!=null&&app.recitationActive)RecitationService.command(this,RecitationService.NEXT,app.recitationSurah,app.recitationAyah);
+        });
+        bar.addView(recitationBannerNext,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
+        bar.setVisibility(View.GONE);return bar;
+    }
     private void refreshRecitation(){
-        if(isDestroyed())return;
-        if(recitationBanner!=null){
-            recitationBanner.setText(app.recitationLabel+" · Controls");
-            recitationBanner.setVisibility(app.recitationActive?View.VISIBLE:View.GONE);
+        if(isDestroyed()||app==null)return;
+        if(recitationBanner!=null&&recitationBanner.isAttachedToWindow()){
+            boolean active=app.recitationActive;
+            recitationBanner.setVisibility(active?View.VISIBLE:View.GONE);
+            if(active){
+                if(recitationBannerLabel!=null)recitationBannerLabel.setText(app.recitationLabel);
+                recitationBanner.setContentDescription("Recitation controls. "+app.recitationLabel);
+                if(recitationBannerToggle!=null&&recitationBannerToggle.getChildCount()>0&&recitationBannerToggle.getChildAt(0) instanceof Glass.Icon){
+                    boolean paused=app.recitationPaused;
+                    ((Glass.Icon)recitationBannerToggle.getChildAt(0)).setType(paused?"play":"pause");
+                    String toggleDescription=paused?"Resume recitation":"Pause recitation";
+                    recitationBannerToggle.setContentDescription(toggleDescription);recitationBannerToggle.setTooltipText(toggleDescription);
+                    recitationBannerToggle.setSelected(!paused);
+                }
+                int surah=Math.max(1,Math.min(114,app.recitationSurah));
+                int ayahCount=content==null?1:content.surah(surah).count;
+                boolean canPrevious=surah>1||app.recitationAyah>1;
+                boolean canNext=surah<114||app.recitationAyah<ayahCount;
+                if(recitationBannerPrevious!=null){
+                    recitationBannerPrevious.setEnabled(canPrevious);recitationBannerPrevious.setAlpha(canPrevious?1f:.42f);
+                    recitationBannerPrevious.setContentDescription(canPrevious?"Previous ayah":"Start of Quran");
+                }
+                if(recitationBannerNext!=null){
+                    recitationBannerNext.setEnabled(canNext);recitationBannerNext.setAlpha(canNext?1f:.42f);
+                    recitationBannerNext.setContentDescription(canNext?"Next ayah":"End of Quran");
+                }
+            }
         }
         refreshReaderPlaybackUi();
     }
