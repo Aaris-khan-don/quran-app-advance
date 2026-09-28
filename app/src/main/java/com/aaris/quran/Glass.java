@@ -387,6 +387,12 @@ final class Glass {
         view.animate().alpha(1f).translationY(0f).setDuration(145L).setInterpolator(new DecelerateInterpolator()).start();
         return view;
     }
+    static <T extends View> T revealSheet(T view){
+        if(!motionEnabled()){view.animate().cancel();view.setAlpha(1f);view.setTranslationX(0f);view.setTranslationY(0f);return view;}
+        view.animate().cancel();view.setTranslationX(0f);view.setAlpha(.97f);view.setTranslationY(dp(view.getContext(),14));
+        view.animate().alpha(1f).translationY(0f).setDuration(180L).setInterpolator(new DecelerateInterpolator()).start();
+        return view;
+    }
     static <T extends View> T revealHorizontal(T view,int direction){
         if(!motionEnabled()){view.animate().cancel();view.setAlpha(1f);view.setTranslationX(0f);view.setTranslationY(0f);return view;}
         view.animate().cancel();view.setTranslationY(0f);view.setAlpha(.96f);
