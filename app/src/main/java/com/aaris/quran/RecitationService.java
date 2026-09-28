@@ -64,7 +64,7 @@ public final class RecitationService extends Service {
                 MediaPlayer next=new MediaPlayer();player=next;next.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build());next.setDataSource(local.getAbsolutePath());
                 next.setOnPreparedListener(p->{if(token!=generation||player!=p)return;buffering=false;p.start();paused=false;update(label());});
                 next.setOnErrorListener((p,what,extra)->{if(token==generation)fail("Audio could not play");return true;});
-                next.setOnCompletionListener(p->{if(token!=generation)return;if(++repeatCompleted<repeatPreference())play();else if(continuousPreference()&&step(1)){resetRepeat();play();}else stopSelf();});next.prepareAsync();
+                next.setOnCompletionListener(p->{if(token!=generation)return;if(++repeatCompleted<repeatPreference())play();else if(continuousPreference()&&ayah<app.content.surah(surah).count){ayah++;resetRepeat();play();}else stopSelf();});next.prepareAsync();
             }catch(Exception e){fail("Audio could not play");}});}catch(Exception e){main.post(()->{if(token==generation)fail("Audio unavailable · downloaded reading remains available");});}});
         }catch(RejectedExecutionException rejected){
             buffering=false;
