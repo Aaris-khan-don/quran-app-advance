@@ -70,7 +70,7 @@ public final class MainActivity extends Activity {
     private final List<SearchEngine.Result> quranHits=new ArrayList<>();
     private int hadithTotal;
     private int searchScope=UnifiedQuery.ALL;
-    private LinearLayout recitationBanner;
+    private LinearLayout recitationBanner,recitationBannerInfo;
     private TextView recitationBannerLabel,operationBanner,recitationDownloadStatus,recitationPauseButton,wordAudioDownloadStatus,wordAudioPauseButton,wordAudioReaderButton;
     private FrameLayout recitationBannerToggle;
     private View recitationBannerPrevious,recitationBannerNext;
@@ -987,7 +987,7 @@ public final class MainActivity extends Activity {
         TextView eyebrow=text(this,"NOW PLAYING",9,MUTED);eyebrow.setLetterSpacing(.14f);info.addView(eyebrow);
         recitationBannerLabel=text(this,"",13,INK);recitationBannerLabel.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
         recitationBannerLabel.setSingleLine(true);recitationBannerLabel.setEllipsize(TextUtils.TruncateAt.END);info.addView(recitationBannerLabel);
-        info.setContentDescription("Open recitation controls");info.setTooltipText("Open recitation controls");
+        recitationBannerInfo=info;info.setContentDescription("Open recitation controls");info.setTooltipText("Open recitation controls");
         info.setOnClickListener(v->{
             if(app==null||content==null)return;
             Ayah current=content.ayah("Q:"+app.recitationSurah+":"+app.recitationAyah);
@@ -1008,12 +1008,12 @@ public final class MainActivity extends Activity {
     }
     private void refreshRecitation(){
         if(isDestroyed()||app==null)return;
-        if(recitationBanner!=null&&recitationBanner.isAttachedToWindow()){
+        if(recitationBanner!=null){
             boolean active=app.recitationActive;
             recitationBanner.setVisibility(active?View.VISIBLE:View.GONE);
             if(active){
                 if(recitationBannerLabel!=null)recitationBannerLabel.setText(app.recitationLabel);
-                recitationBanner.setContentDescription("Recitation controls. "+app.recitationLabel);
+                if(recitationBannerInfo!=null)recitationBannerInfo.setContentDescription("Open recitation controls. "+app.recitationLabel);
                 if(recitationBannerToggle!=null&&recitationBannerToggle.getChildCount()>0&&recitationBannerToggle.getChildAt(0) instanceof Glass.Icon){
                     boolean paused=app.recitationPaused;
                     ((Glass.Icon)recitationBannerToggle.getChildAt(0)).setType(paused?"play":"pause");
