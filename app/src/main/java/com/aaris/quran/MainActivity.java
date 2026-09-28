@@ -962,7 +962,7 @@ public final class MainActivity extends Activity {
         TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
         TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
         TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        if(!quietReader){TextView interaction=text(this,"Tap words for meaning · Tap an ayah card for actions · Swipe sideways to turn pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);}else gap(page,14);
+        if(!quietReader){TextView interaction=text(this,"Tap a word for meaning · Tap a card or ⋯ for ayah tools · Swipe sideways to turn pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);}else gap(page,14);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
@@ -1746,20 +1746,36 @@ public final class MainActivity extends Activity {
         toast("Saved to Recall");
     }
     private void ayahActions(Ayah a){
-        LinearLayout page=sheet(content.surah(a.surah).name+" · "+a.number);
-        page.addView(primary("Study ayah · Translations & compare",()->studyAyah(a)));gap(page,10);
-        page.addView(button("Play · Reciter & audio",()->audioControls(a)));gap(page,10);
-        page.addView(button("Copy ayah",()->{((android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(a.id,a.arabic+"\n["+a.id+"]"));toast("Ayah copied");}));gap(page,10);
-        if(app.translations!=null)page.addView(button("Listen to translation · Device voice",()->{stopService(new Intent(this,RecitationService.class));if(app.audio!=null)app.audio.stop();translationSpeech.speak(app.translations.get(translationId,a.id));}));gap(page,10);
-        page.addView(button(learning.bookmarked(a.id)?"Remove bookmark":"Bookmark",()->{boolean saved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,saved);toast(saved?"Bookmark saved":"Bookmark removed");activeDialog.dismiss();}));gap(page,10);
-        page.addView(button("Add ayah to Recall",()->{enroll(a.id,a.id);activeDialog.dismiss();}));gap(page,10);
-        page.addView(button("Add passage to Recall",()->choosePhrase(a)));gap(page,10);
-        if(a.number<content.surah(a.surah).count){page.addView(button("Practice next-ayah transition",()->review(RecallTarget.transition(a.id,a.number+1))));gap(page,10);}
-        page.addView(button("Word meanings",()->wordList(a)));gap(page,10);
-        page.addView(button("My note",()->editNote(a.id)));gap(page,10);
-        page.addView(button("Add to evidence",()->{if(selectedEvidence.size()>=50&&!selectedEvidence.contains(a.id)){toast("Select up to 50 ayahs per bundle");return;}selectedEvidence.add(a.id);selectionTrace.put(a.id,selectionOrigin("READER_SELECTION"));toast("Evidence selection: "+selectedEvidence.size());activeDialog.dismiss();}));gap(page,10);
-        page.addView(button("Share ayah",()->shareText(a.arabic+"\n["+a.id+"]\nTanzil Project · https://tanzil.net/")));gap(page,10);
-        page.addView(button("Continue from this ayah",()->{activeDialog.dismiss();open(a.surah,a.number);}));
+        LinearLayout page=sheet(content.surah(a.surah).name+" · "+a.number);Dialog dialog=activeDialog;
+        boolean saved=learning.bookmarked(a.id),evidenceSelected=selectedEvidence.contains(a.id);
+
+        LinearLayout quick=row(this);quick.setGravity(Gravity.CENTER);
+        View listen=quickAction("play","Listen","Ayah",()->{if(dialog!=null)dialog.dismiss();toggleReaderPlayback(a);});
+        View bookmark=quickAction(saved?"bookmark-filled":"bookmark",saved?"Saved":"Save","Bookmark",()->{
+            boolean nowSaved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,nowSaved);toast(nowSaved?"Bookmark saved":"Bookmark removed");if(dialog!=null)dialog.dismiss();
+        });
+        View share=quickAction("share","Share","Ayah",()->{if(dialog!=null)dialog.dismiss();shareText(a.arabic+"\n["+a.id+"]\nTanzil Project · https://tanzil.net/");});
+        LinearLayout.LayoutParams quickSize=new LinearLayout.LayoutParams(0,-2,1);
+        quick.addView(listen,quickSize);
+        LinearLayout.LayoutParams bookmarkSize=new LinearLayout.LayoutParams(0,-2,1);bookmarkSize.setMarginStart(dp(this,8));quick.addView(bookmark,bookmarkSize);
+        LinearLayout.LayoutParams shareSize=new LinearLayout.LayoutParams(0,-2,1);shareSize.setMarginStart(dp(this,8));quick.addView(share,shareSize);
+        page.addView(quick);gap(page,14);
+
+        page.addView(settingsRow("book","Study · Translations & compare",()->studyAyah(a)));gap(page,9);
+        page.addView(settingsRow("speaker","Reciter & audio",()->audioControls(a)));gap(page,9);
+        if(app.translations!=null){page.addView(settingsRow("speaker","Listen to translation · Device voice",()->{stopService(new Intent(this,RecitationService.class));if(app.audio!=null)app.audio.stop();translationSpeech.speak(app.translations.get(translationId,a.id));}));gap(page,9);}
+        page.addView(settingsRow("copy","Copy ayah",()->{((android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(a.id,a.arabic+"\n["+a.id+"]"));toast("Ayah copied");}));gap(page,9);
+        page.addView(settingsRow("cards","Recall · Full ayah",()->{enroll(a.id,a.id);if(dialog!=null)dialog.dismiss();}));gap(page,9);
+        page.addView(settingsRow("plus","Recall · Passage",()->choosePhrase(a)));gap(page,9);
+        if(a.number<content.surah(a.surah).count){page.addView(settingsRow("next","Practice next-ayah transition",()->review(RecallTarget.transition(a.id,a.number+1))));gap(page,9);}
+        page.addView(settingsRow("text","Word meanings",()->wordList(a)));gap(page,9);
+        page.addView(settingsRow("text","My note",()->editNote(a.id)));gap(page,9);
+        page.addView(settingsRow(evidenceSelected?"check":"plus",evidenceSelected?"Evidence · Selected":"Add to evidence",()->{
+            if(selectedEvidence.contains(a.id)){selectedEvidence.remove(a.id);selectionTrace.remove(a.id);toast("Removed from evidence");}
+            else{if(selectedEvidence.size()>=50){toast("Select up to 50 ayahs per bundle");return;}selectedEvidence.add(a.id);selectionTrace.put(a.id,selectionOrigin("READER_SELECTION"));toast("Evidence selection: "+selectedEvidence.size());}
+            if(dialog!=null)dialog.dismiss();
+        }));gap(page,9);
+        page.addView(settingsRow("next","Continue from this ayah",()->{if(dialog!=null)dialog.dismiss();open(a.surah,a.number);}));
     }
     private void voiceSearch(){
         if(pendingVoiceScope>=0){toast("Voice search is already open");return;}
