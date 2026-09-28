@@ -300,6 +300,7 @@ final class Glass {
             switch(type){
                 case "play":a.moveTo(8,4);a.lineTo(20,12);a.lineTo(8,20);a.close();c.drawPath(a,p);break;
                 case "pause":c.drawLine(8,5,8,19,p);c.drawLine(16,5,16,19,p);break;
+                case "stop":c.drawRoundRect(6,6,18,18,1.5f,1.5f,p);break;
                 case "mic":c.drawRoundRect(9,3,15,14,3,3,p);c.drawArc(5,6,19,18,0,180,false,p);c.drawLine(12,18,12,22,p);c.drawLine(8,22,16,22,p);break;
                 case "copy":c.drawRoundRect(8,7,21,21,2,2,p);a.moveTo(16,3);a.lineTo(3,3);a.lineTo(3,16);c.drawPath(a,p);break;
                 case "download":c.drawLine(12,3,12,16,p);c.drawLine(7,11,12,16,p);c.drawLine(12,16,17,11,p);a.moveTo(3,17);a.lineTo(3,21);a.lineTo(21,21);a.lineTo(21,17);c.drawPath(a,p);break;
