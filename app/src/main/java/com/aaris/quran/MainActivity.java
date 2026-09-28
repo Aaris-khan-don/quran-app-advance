@@ -71,7 +71,7 @@ public final class MainActivity extends Activity {
     private int hadithTotal;
     private int searchScope=UnifiedQuery.ALL;
     private LinearLayout recitationBanner,recitationBannerInfo;
-    private TextView recitationBannerLabel,operationBanner,recitationDownloadStatus,recitationPauseButton,wordAudioDownloadStatus,wordAudioPauseButton,wordAudioReaderButton;
+    private TextView recitationBannerEyebrow,recitationBannerLabel,operationBanner,recitationDownloadStatus,recitationPauseButton,wordAudioDownloadStatus,wordAudioPauseButton,wordAudioReaderButton;
     private FrameLayout recitationBannerToggle;
     private View recitationBannerPrevious,recitationBannerNext;
     private ProgressBar searchProgress;
@@ -324,7 +324,7 @@ public final class MainActivity extends Activity {
     private void updateBookmarkButton(FrameLayout button,Glass.Icon icon,boolean saved){
         String action=saved?"Remove bookmark":"Save ayah";
         button.setContentDescription(action);button.setTooltipText(action);button.setSelected(saved);
-        icon.color=saved?Appearance.readable(appearance.accent,appearance.buttonSurface()):appearance.buttonInk();icon.invalidate();
+        icon.setType(saved?"bookmark-filled":"bookmark");icon.color=saved?Appearance.readable(appearance.accent,appearance.buttonSurface()):appearance.buttonInk();icon.invalidate();
     }
     private void updateReaderBookmarkUi(String ayahId,boolean saved){
         FrameLayout button=readerBookmarkButtons.get(ayahId);
@@ -932,7 +932,7 @@ public final class MainActivity extends Activity {
         TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
         TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
         TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        TextView interaction=text(this,"Tap a word for meaning · ▶ recite · ⋯ more",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
+        TextView interaction=text(this,"Tap word · ▶ Play · ⋯ More · Swipe pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
@@ -993,7 +993,7 @@ public final class MainActivity extends Activity {
         bar.addView(recitationBannerPrevious,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
 
         LinearLayout info=column(this);pad(info,8,0);info.setFocusable(true);info.setClickable(true);
-        TextView eyebrow=text(this,"NOW PLAYING",9,MUTED);eyebrow.setLetterSpacing(.14f);info.addView(eyebrow);
+        recitationBannerEyebrow=text(this,"NOW PLAYING",9,MUTED);recitationBannerEyebrow.setLetterSpacing(.14f);info.addView(recitationBannerEyebrow);
         recitationBannerLabel=text(this,"",13,INK);recitationBannerLabel.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
         recitationBannerLabel.setSingleLine(true);recitationBannerLabel.setEllipsize(TextUtils.TruncateAt.END);info.addView(recitationBannerLabel);
         recitationBannerInfo=info;info.setContentDescription("Open recitation controls");info.setTooltipText("Open recitation controls");
@@ -1022,10 +1022,11 @@ public final class MainActivity extends Activity {
             boolean wasVisible=recitationBanner.getVisibility()==View.VISIBLE;
             if(active){
                 if(!wasVisible){recitationBanner.setVisibility(View.VISIBLE);Glass.reveal(recitationBanner);}
+                boolean paused=app.recitationPaused;
+                if(recitationBannerEyebrow!=null)recitationBannerEyebrow.setText(paused?"PAUSED":"NOW PLAYING");
                 if(recitationBannerLabel!=null)recitationBannerLabel.setText(app.recitationLabel);
-                if(recitationBannerInfo!=null)recitationBannerInfo.setContentDescription("Open recitation controls. "+app.recitationLabel);
+                if(recitationBannerInfo!=null)recitationBannerInfo.setContentDescription((paused?"Paused. ":"Playing. ")+"Open recitation controls. "+app.recitationLabel);
                 if(recitationBannerToggle!=null&&recitationBannerToggle.getChildCount()>0&&recitationBannerToggle.getChildAt(0) instanceof Glass.Icon){
-                    boolean paused=app.recitationPaused;
                     ((Glass.Icon)recitationBannerToggle.getChildAt(0)).setType(paused?"play":"pause");
                     String toggleDescription=paused?"Resume recitation":"Pause recitation";
                     recitationBannerToggle.setContentDescription(toggleDescription);recitationBannerToggle.setTooltipText(toggleDescription);
