@@ -105,7 +105,7 @@ final class QuranText extends ArabicText {
                 boolean within=tapped!=null&&Math.abs(event.getX()-downX)<=touchSlop&&Math.abs(event.getY()-downY)<=touchSlop;
                 ClickableSpan released=within?spanAt(event):null;clearPress();longPressTriggered=false;
                 if(held)return true;
-                if(tapped!=null&&tapped==released){tapped.onClick(this);performClick();}
+                if(tapped!=null&&tapped==released){performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);tapped.onClick(this);performClick();}
                 return tapped!=null;
             case MotionEvent.ACTION_CANCEL:
                 boolean hadPress=pressedSpan!=null||longPressTriggered;clearPress();longPressTriggered=false;return hadPress;
