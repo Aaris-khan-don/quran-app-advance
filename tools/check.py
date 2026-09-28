@@ -56,7 +56,8 @@ def main():
     quran_text_source = (ROOT / 'app/src/main/java/com/aaris/quran/QuranText.java').read_text(encoding='utf-8')
     assert "id 'com.android.lint' version '8.9.2' apply false" in root_build_text, 'Core lint must stay pinned to the reviewed Android plugin version'
     assert "id 'com.android.lint'" in core_build_text, 'Core search/evidence sources must not be excluded from lint'
-    assert 'android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE' in quran_text_source, 'Quran text wrapping must use the constant accepted by the Android SDK lint contract'
+    assert 'setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE)' in quran_text_source, 'Quran text wrapping must use the minSdk-safe TextView break strategy constant'
+    assert 'android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE' not in quran_text_source, 'Quran text wrapping must not reference the API-29-only LineBreaker constant on minSdk 26'
     glass_source = (ROOT / 'app/src/main/java/com/aaris/quran/Glass.java').read_text(encoding='utf-8')
     assert 'final Path path=new Path()' in glass_source and 'Path a=path;a.reset();' in glass_source, 'Frequently redrawn icons must reuse their Path instead of allocating one per frame'
     assert workflow_text.count('./gradlew --no-daemon --no-parallel') >= 3 and '--max-workers=1' in workflow_text, 'Large offline assets must package in isolated bounded-memory Gradle phases'
@@ -281,7 +282,8 @@ def main():
     assert 'cachedGradientSurface!=style.effectiveSurfaceAtGradientEnd()' in arabic_text
     assert 'shadowDistance=0' in appearance_text, 'Legacy saved themes must keep the previous zero-distance shadow default'
     assert 'wordHighlighted||getSelectionStart()!=getSelectionEnd()' in arabic_text, 'Selected Quran text must bypass decorative shaders'
-    assert 'android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE' in quran_text, 'Quran TextView break strategy must remain accepted by Android lint'
+    assert 'setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE)' in quran_text, 'Quran TextView break strategy must remain minSdk-safe and Android-lint compatible'
+    assert 'android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE' not in quran_text, 'Do not regress Quran text wrapping to the API-29-only LineBreaker constant'
     assert 'appearance.effectiveCardOpacity()' in glass_text and 'appearance.effectiveBorderStrength()' in glass_text
     assert 'cachedGradientAngle!=appearance.gradientAngle' in glass_text
     assert 'setLetterSpacing(' not in quran_text and 'setLetterSpacing(' not in arabic_text, 'Do not alter Quran Arabic tracking/shaping'
@@ -499,7 +501,8 @@ def main():
     assert 'item.setMinimumHeight(dp(this,48));' in main_activity_text and 'item.setFocusable(true);item.setClickable(true);' in main_activity_text, 'Recitation download rows must keep the Android 48dp minimum touch target and keyboard/TalkBack focusability'
     assert 'icon.color=saved?Appearance.readable(appearance.accent,appearance.buttonSurface()):appearance.buttonInk();icon.invalidate();' in main_activity_text, 'Saved bookmark feedback must remain readable in the active appearance'
     assert 'FrameLayout bookmark=(FrameLayout)iconButton("bookmark","Save ayah",()->{});' in reader_method and 'updateBookmarkButton(bookmark,bookmarkIcon,pageBookmarks.contains(a.id));' in reader_method, 'Reader bookmark controls must bind their initial saved state'
-    assert 'bookmark.setOnClickListener(v->{boolean saved=learning.toggleBookmark(a.id);updateBookmarkButton(bookmark,bookmarkIcon,saved);toast(saved?"Ayah saved":"Bookmark removed");});' in reader_method, 'Reader bookmark toggles must repaint the same control without a full reader rebuild'
+    assert 'readerBookmarkButtons.put(a.id,bookmark);' in reader_method and 'bookmark.setOnClickListener(v->{boolean saved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,saved);toast(saved?"Ayah saved":"Bookmark removed");});' in reader_method, 'Reader bookmark toggles must repaint the live control without a full reader rebuild'
+    assert 'updateReaderBookmarkUi(a.id,saved);toast(saved?"Bookmark saved":"Bookmark removed");activeDialog.dismiss();' in main_activity_text, 'Bookmark changes from the ayah action sheet must stay synchronized with the visible reader control'
     assert 'bar.addView(iconButton("bookmark",pageBookmarks.contains(a.id)?' not in reader_method, 'Do not regress to a stale one-shot bookmark control'
     assert 'boolean hasPrevious=readerStart>1||readerSurah>1,hasNext=readerStart+8<=s.count||readerSurah<114;' in reader_method, 'Reader pager must model Quran boundaries explicitly'
     assert 'previous.setEnabled(hasPrevious)' in reader_method and 'next.setEnabled(hasNext)' in reader_method, 'Reader boundary controls must not remain tappable no-ops'
