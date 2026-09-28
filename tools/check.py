@@ -56,8 +56,9 @@ def main():
     quran_text_source = (ROOT / 'app/src/main/java/com/aaris/quran/QuranText.java').read_text(encoding='utf-8')
     assert "id 'com.android.lint' version '8.9.2' apply false" in root_build_text, 'Core lint must stay pinned to the reviewed Android plugin version'
     assert "id 'com.android.lint'" in core_build_text, 'Core search/evidence sources must not be excluded from lint'
-    assert 'setBreakStrategy(0)' in quran_text_source, 'Quran text wrapping must use the minSdk-safe SIMPLE break strategy value'
-    assert 'android.graphics.text.LineBreaker' not in quran_text_source, 'Quran text wrapping must not link the API-29 LineBreaker class on minSdk 26'
+    assert 'setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE)' in quran_text_source, 'Quran text wrapping must use the API-23 Layout SIMPLE constant on minSdk 26'
+    assert '@SuppressLint("WrongConstant")' in quran_text_source, 'The SDK-35 break-strategy annotation mismatch must be suppressed locally on the QuranText constructor'
+    assert 'android.graphics.text.LineBreaker' not in quran_text_source, 'Quran text wrapping must not reference the API-29 LineBreaker class on minSdk 26'
     glass_source = (ROOT / 'app/src/main/java/com/aaris/quran/Glass.java').read_text(encoding='utf-8')
     assert 'final Path path=new Path()' in glass_source and 'Path a=path;a.reset();' in glass_source, 'Frequently redrawn icons must reuse their Path instead of allocating one per frame'
     assert workflow_text.count('./gradlew --no-daemon --no-parallel') >= 3 and '--max-workers=1' in workflow_text, 'Large offline assets must package in isolated bounded-memory Gradle phases'
@@ -282,7 +283,7 @@ def main():
     assert 'cachedGradientSurface!=style.effectiveSurfaceAtGradientEnd()' in arabic_text
     assert 'shadowDistance=0' in appearance_text, 'Legacy saved themes must keep the previous zero-distance shadow default'
     assert 'wordHighlighted||getSelectionStart()!=getSelectionEnd()' in arabic_text, 'Selected Quran text must bypass decorative shaders'
-    assert 'setBreakStrategy(0)' in quran_text and 'android.graphics.text.LineBreaker' not in quran_text, 'Quran TextView break strategy must stay minSdk-safe without linking API-29 LineBreaker'
+    assert 'setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE)' in quran_text and '@SuppressLint("WrongConstant")' in quran_text and 'android.graphics.text.LineBreaker' not in quran_text, 'Quran TextView break strategy must stay minSdk-safe while locally suppressing the SDK-35 WrongConstant mismatch'
     assert 'appearance.effectiveCardOpacity()' in glass_text and 'appearance.effectiveBorderStrength()' in glass_text
     assert 'cachedGradientAngle!=appearance.gradientAngle' in glass_text
     assert 'setLetterSpacing(' not in quran_text and 'setLetterSpacing(' not in arabic_text, 'Do not alter Quran Arabic tracking/shaping'

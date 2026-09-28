@@ -1,5 +1,6 @@
 package com.aaris.quran;
 
+import android.annotation.SuppressLint;
 import android.content.Context;
 import android.graphics.Typeface;
 import android.graphics.Rect;
@@ -25,13 +26,12 @@ final class QuranText extends ArabicText {
         longPressTriggered=performLongClick();
         if(longPressTriggered)clearPress();
     };
+    @SuppressLint("WrongConstant") // SDK 35 annotates this API with LineBreaker constants that are unavailable below API 29.
     QuranText(Context c,Typeface font,Ayah ayah,List<ContentStore.Word> words,float size,Listener listener) {
         super(c);source=ayah.arabic;touchSlop=ViewConfiguration.get(c).getScaledTouchSlop();setTypeface(font);setTextSize(size);
         setTextDirection(View.TEXT_DIRECTION_RTL);setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         setGravity(Gravity.RIGHT);setIncludeFontPadding(true);setLineSpacing(Glass.dp(c,10),1.08f);
-        // TextView accepts the SIMPLE value on API 23+, while LineBreaker itself is API 29.
-        // Keep the value literal so minSdk 26 devices never link the newer framework class.
-        setBreakStrategy(0);setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
+        setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE);setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
         setPadding(Glass.dp(c,3),Glass.dp(c,6),Glass.dp(c,3),Glass.dp(c,8));
         String rendered=source;
         // Tanzil keeps the unnumbered opening Bismillah on the first ayah's source line.
