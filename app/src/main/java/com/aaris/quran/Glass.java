@@ -286,7 +286,13 @@ final class Glass {
     static final class Icon extends View {
         final Paint p=new Paint(Paint.ANTI_ALIAS_FLAG);final Path path=new Path();String type;int color=INK;
         Icon(Context c,String type){super(c);this.type=type;setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);}
-        void setType(String value){String next=value==null?"":value;if(next.equals(type))return;type=next;invalidate();}
+        void setType(String value){
+            String next=value==null?"":value;if(next.equals(type))return;type=next;invalidate();
+            animate().cancel();
+            if(!motionEnabled()||!isAttachedToWindow()){setAlpha(1f);setScaleX(1f);setScaleY(1f);return;}
+            setAlpha(.72f);setScaleX(.86f);setScaleY(.86f);
+            animate().alpha(1f).scaleX(1f).scaleY(1f).setDuration(120L).setInterpolator(new DecelerateInterpolator()).start();
+        }
         @Override protected void onDraw(Canvas canvas){
             Canvas c=canvas;c.save();float scale=Math.min(getWidth(),getHeight())/24f;c.translate((getWidth()-24*scale)/2,(getHeight()-24*scale)/2);c.scale(scale,scale);
             p.setColor(color);p.setStyle(Paint.Style.STROKE);p.setStrokeWidth(1.55f);p.setStrokeCap(Paint.Cap.ROUND);p.setStrokeJoin(Paint.Join.ROUND);
@@ -362,6 +368,16 @@ final class Glass {
         view.setTranslationX((direction<0?-1:1)*dp(view.getContext(),12));
         view.animate().alpha(1f).translationX(0f).setDuration(165L).setInterpolator(new DecelerateInterpolator()).start();
         return view;
+    }
+    static void dismiss(View view,Runnable finished){
+        if(view==null){if(finished!=null)finished.run();return;}
+        view.animate().cancel();
+        if(!motionEnabled()){
+            view.setAlpha(1f);view.setTranslationY(0f);if(finished!=null)finished.run();return;
+        }
+        view.animate().alpha(0f).translationY(dp(view.getContext(),6)).setDuration(110L).setInterpolator(new DecelerateInterpolator()).withEndAction(()->{
+            view.setAlpha(1f);view.setTranslationY(0f);if(finished!=null)finished.run();
+        }).start();
     }
     static LinearLayout column(Context c){LinearLayout l=new LinearLayout(c);l.setOrientation(LinearLayout.VERTICAL);return l;}
     static LinearLayout row(Context c){LinearLayout l=new LinearLayout(c);l.setOrientation(LinearLayout.HORIZONTAL);l.setGravity(Gravity.CENTER_VERTICAL);return l;}
