@@ -331,6 +331,9 @@ def main():
     assert '((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(quickActions);' in main_activity_text, 'Reader quick actions must opt out of page-swipe observation'
     assert '"Tap a word for meaning · ▶ recite · ⋯ more"' in main_activity_text, 'Reader affordance hint must expose recitation and overflow actions compactly'
     assert 'primaryActionChip("book","Continue reading"' in main_activity_text, 'Today resume CTA must describe continuation instead of sounding like a fresh open'
+    assert 'settingsRow("search","Search Quran & Hadith"' in main_activity_text and 'android.R.drawable.ic_menu_search' not in main_activity_text, 'Hadith search must use the same custom icon grammar as the rest of Aaris'
+    assert 'settingsRow("text","Translation",this::translationSettings)' in main_activity_text, 'Translation settings must use the text/reading icon instead of the copy glyph'
+    assert 'iconButton("settings","Settings",this::settings)' in main_activity_text, 'Top-level settings accessibility text must describe the destination generically'
     assert 'view.setPadding(edges.left,edges.top,edges.right,edges.bottom)' not in main_activity_text, 'Do not regress Android 15 edge-to-edge by padding the root/backdrop away from system bars'
     activity_result_start = main_activity_text.index('    @Override protected void onActivityResult')
     activity_result_end = main_activity_text.index('\n    @Override public void onBackPressed', activity_result_start)

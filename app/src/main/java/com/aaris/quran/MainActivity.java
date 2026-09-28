@@ -332,7 +332,7 @@ public final class MainActivity extends Activity {
     private void heading(String eyebrow,String title){
         LinearLayout label=column(this);TextView e=text(this,eyebrow,10,INK);e.setLetterSpacing(.18f);label.addView(e);
         TextView h=text(this,title,23,INK);h.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));label.addView(h);
-        header.addView(label,new LinearLayout.LayoutParams(0,-2,1));header.addView(iconButton("settings","Reading settings",this::settings));
+        header.addView(label,new LinearLayout.LayoutParams(0,-2,1));header.addView(iconButton("settings","Settings",this::settings));
     }
     private LinearLayout scrollBody(){GestureScrollView sc=new GestureScrollView(this);sc.setFillViewport(false);sc.setClipToPadding(false);sc.setOverScrollMode(View.OVER_SCROLL_NEVER);body.addView(sc,new LinearLayout.LayoutParams(-1,-1));LinearLayout page=column(this);pad(page,20,12);sc.addView(page);return page;}
     private LinearLayout card(LinearLayout parent,Surface.Kind kind){LinearLayout v=column(this);pad(v,22,20);v.setBackground(new Surface(this,kind,highContrast));LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-1,-2);lp.bottomMargin=dp(this,16);parent.addView(v,lp);return v;}
@@ -453,8 +453,7 @@ public final class MainActivity extends Activity {
             LinearLayout details=sheet("Hadith edition");caption(details,store.sourceName+" · "+store.sourceVersion);
             caption(details,store.redistributionBasis);caption(details,"Reference numbering follows this edition. Other editions can use different numbers.");
         }));
-        TextView searchEntry=button("Search Quran & Hadith",()->{searchScope=UnifiedQuery.ALL;searchScreen();});
-        searchEntry.setCompoundDrawablesWithIntrinsicBounds(android.R.drawable.ic_menu_search,0,0,0);
+        View searchEntry=settingsRow("search","Search Quran & Hadith",()->{searchScope=UnifiedQuery.ALL;searchScreen();});
         page.addView(searchEntry,new LinearLayout.LayoutParams(-1,-2));gap(page,14);
         LinearLayout list=column(this);page.addView(list);
 
@@ -2077,7 +2076,7 @@ public final class MainActivity extends Activity {
         settingsDialog.setOnDismissListener(d->{if(activeDialog==settingsDialog){activeDialog=null;show();}});
 
         page.addView(settingsRow("settings","Appearance",this::appearanceStudio));gap(page,9);
-        page.addView(settingsRow("copy","Translation",this::translationSettings));gap(page,12);
+        page.addView(settingsRow("text","Translation",this::translationSettings));gap(page,12);
 
         page.addView(label("ARABIC SIZE"));gap(page,6);
         ArabicText sample=arabic(content.ayah("Q:1:1").arabic,arabicSize);page.addView(sample);
