@@ -312,6 +312,7 @@ final class Glass {
                 case "cards":c.drawRoundRect(3,7,18,21,3,3,p);a.moveTo(8,3);a.lineTo(18,3);a.quadTo(22,3,22,7);a.lineTo(22,15);c.drawPath(a,p);c.drawLine(7,12,14,12,p);c.drawLine(7,16,12,16,p);break;
                 case "clock":c.drawCircle(12,12,9,p);c.drawLine(12,6,12,12,p);c.drawLine(12,12,16,14,p);break;
                 case "bookmark":a.moveTo(6,3);a.lineTo(18,3);a.lineTo(18,21);a.lineTo(12,17);a.lineTo(6,21);a.close();c.drawPath(a,p);break;
+                case "bookmark-filled":p.setStyle(Paint.Style.FILL);a.moveTo(6,3);a.lineTo(18,3);a.lineTo(18,21);a.lineTo(12,17);a.lineTo(6,21);a.close();c.drawPath(a,p);break;
                 case "sun":c.drawCircle(12,12,4,p);for(int i=0;i<8;i++){c.save();c.rotate(i*45,12,12);c.drawLine(12,2,12,4,p);c.restore();}break;
                 case "map":c.drawCircle(6,7,2.5f,p);c.drawCircle(18,6,2.5f,p);c.drawCircle(14,19,2.5f,p);c.drawLine(8.5f,7,15.5f,6,p);c.drawLine(7.5f,9,12.5f,17,p);c.drawLine(18,8.5f,15,16.5f,p);break;
                 case "settings":for(int i=0;i<3;i++){float y=5+i*7;c.drawLine(3,y,21,y,p);c.drawCircle(i==1?9:16,y,2,p);}break;
