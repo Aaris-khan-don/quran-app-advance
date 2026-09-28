@@ -712,7 +712,6 @@ public final class MainActivity extends Activity {
         }catch(RejectedExecutionException rejected){page.removeAllViews();caption(page,"Hadith browsing could not start. Please try again.");}
     }
 
-    private void hadithRecord(String id){hadithRecord(id,null);}
     private void hadithRecord(String id,Runnable back){
         HadithStore store=app.hadith;if(store==null)return;
         int generation=beginHadithBrowse();LinearLayout page=sheet("Hadith details",back);
@@ -741,6 +740,7 @@ public final class MainActivity extends Activity {
             });
         }catch(RejectedExecutionException rejected){page.removeAllViews();caption(page,"Hadith browsing could not start. Please try again.");}
     }
+    private void hadithRecord(String id){hadithRecord(id,null);}
 
     private void openWebsite(Uri uri){hideKeyboard();try{startActivity(new Intent(Intent.ACTION_VIEW,uri));}catch(ActivityNotFoundException e){toast("Install a browser to open this link");}}
     private int ambientItems(){int count=0;for(Recall.State state:learning.states().values())if(state.active&&content.hasRecallTarget(state.target)){ContentStore.Word w=content.word(state.target);if(w==null||w.hasGloss(language))count++;}return count;}
