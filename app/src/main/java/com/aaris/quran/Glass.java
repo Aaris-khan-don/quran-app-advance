@@ -357,6 +357,29 @@ final class Glass {
         states.addState(new int[]{},released);
         view.setStateListAnimator(states);return view;
     }
+    static <T extends View> T cardMotion(T view){
+        if(!motionEnabled()){
+            view.animate().cancel();view.setStateListAnimator(null);view.setScaleX(1f);view.setScaleY(1f);view.setTranslationZ(0f);return view;
+        }
+        StateListAnimator states=new StateListAnimator();
+        AnimatorSet pressed=new AnimatorSet();
+        pressed.playTogether(
+            ObjectAnimator.ofFloat(view,View.SCALE_X,.993f),
+            ObjectAnimator.ofFloat(view,View.SCALE_Y,.993f),
+            ObjectAnimator.ofFloat(view,View.TRANSLATION_Z,dp(view.getContext(),.75f))
+        );
+        pressed.setDuration(84L);
+        AnimatorSet released=new AnimatorSet();
+        released.playTogether(
+            ObjectAnimator.ofFloat(view,View.SCALE_X,1f),
+            ObjectAnimator.ofFloat(view,View.SCALE_Y,1f),
+            ObjectAnimator.ofFloat(view,View.TRANSLATION_Z,0f)
+        );
+        released.setDuration(165L);released.setInterpolator(new DecelerateInterpolator());
+        states.addState(new int[]{android.R.attr.state_enabled,android.R.attr.state_pressed},pressed);
+        states.addState(new int[]{},released);
+        view.setStateListAnimator(states);return view;
+    }
     static <T extends View> T reveal(T view){
         if(!motionEnabled()){view.animate().cancel();view.setAlpha(1f);view.setTranslationX(0f);view.setTranslationY(0f);return view;}
         view.animate().cancel();view.setTranslationX(0f);view.setAlpha(.94f);view.setTranslationY(dp(view.getContext(),4));
