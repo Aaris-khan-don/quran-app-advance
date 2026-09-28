@@ -55,12 +55,12 @@ final class AppearanceStudio {
         previewArabic=new ArabicText(activity);previewArabic.setText(sample);previewArabic.setTextDirection(View.TEXT_DIRECTION_RTL);previewArabic.setGravity(Gravity.CENTER);preview.addView(previewArabic);
         previewTranslation=text(activity,translationSample,style.translationSize,style.translationInk());
         previewTranslation.setTextDirection(translationRtl?View.TEXT_DIRECTION_RTL:View.TEXT_DIRECTION_FIRST_STRONG);
-        previewTranslation.setGravity(translationRtl?Gravity.RIGHT:Gravity.LEFT);preview.addView(previewTranslation);
-        previewActions=row(activity);previewActions.setGravity(Gravity.LEFT);
+        previewTranslation.setLayoutDirection(translationRtl?View.LAYOUT_DIRECTION_RTL:View.LAYOUT_DIRECTION_LTR);previewTranslation.setGravity(Gravity.START);preview.addView(previewTranslation);
+        previewActions=row(activity);previewActions.setGravity(Gravity.START);
         for(String icon:new String[]{"play","bookmark","share"}){
             FrameLayout chip=new FrameLayout(activity);Glass.Icon glyph=new Glass.Icon(activity,icon);
             chip.addView(glyph,new FrameLayout.LayoutParams(dp(activity,18),dp(activity,18),Gravity.CENTER));
-            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,36),dp(activity,32));p.rightMargin=dp(activity,6);previewActions.addView(chip,p);
+            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,36),dp(activity,32));p.setMarginEnd(dp(activity,6));previewActions.addView(chip,p);
             previewActionChips.add(chip);previewActionIcons.add(glyph);
         }
         preview.addView(previewActions);
@@ -174,8 +174,8 @@ final class AppearanceStudio {
             TextView check=text(activity,"✓",10,Appearance.readable(swatch.accent,cardTone));check.setTag("keepColor");check.setGravity(Gravity.CENTER);
             android.graphics.drawable.GradientDrawable badge=new android.graphics.drawable.GradientDrawable();badge.setShape(android.graphics.drawable.GradientDrawable.OVAL);
             badge.setColor(Appearance.mix(swatch.accent,cardTone,.16f));check.setBackground(badge);
-            FrameLayout.LayoutParams cp=new FrameLayout.LayoutParams(dp(activity,20),dp(activity,20),Gravity.TOP|Gravity.RIGHT);
-            cp.setMargins(0,dp(activity,4),dp(activity,4),0);card.addView(check,cp);
+            FrameLayout.LayoutParams cp=new FrameLayout.LayoutParams(dp(activity,20),dp(activity,20),Gravity.TOP|Gravity.END);
+            cp.topMargin=dp(activity,4);cp.setMarginEnd(dp(activity,4));card.addView(check,cp);
         }
 
         card.setContentDescription(label+" appearance preset"+(selected?", selected":""));card.setTooltipText(label);
@@ -315,7 +315,7 @@ final class AppearanceStudio {
             TextView check=text(activity,"✓",10,Appearance.readable(style.accent,base));check.setTag("keepColor");check.setGravity(Gravity.CENTER);
             android.graphics.drawable.GradientDrawable badge=new android.graphics.drawable.GradientDrawable();badge.setShape(android.graphics.drawable.GradientDrawable.OVAL);
             badge.setColor(Appearance.mix(style.accent,base,.18f));check.setBackground(badge);
-            FrameLayout.LayoutParams cp=new FrameLayout.LayoutParams(dp(activity,20),dp(activity,20),Gravity.TOP|Gravity.RIGHT);cp.setMargins(0,dp(activity,4),dp(activity,4),0);card.addView(check,cp);
+            FrameLayout.LayoutParams cp=new FrameLayout.LayoutParams(dp(activity,20),dp(activity,20),Gravity.TOP|Gravity.END);cp.topMargin=dp(activity,4);cp.setMarginEnd(dp(activity,4));card.addView(check,cp);
         }
 
         card.setContentDescription(label+" Arabic writing style"+(selected?", selected":""));card.setTooltipText(label);
@@ -355,7 +355,7 @@ final class AppearanceStudio {
         for(int i=0;i<Appearance.PRESETS.length;i++){
             final int index=i;Appearance swatch=style.copy();swatch.preset(i);
             View b=presetCard(swatch,style.name.equals(Appearance.PRESETS[i]),Appearance.PRESETS[i],()->{style.preset(index);invalidateEditorColor();commit();renderControls();});
-            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,88),dp(activity,62));p.rightMargin=dp(activity,6);strip.addView(b,p);
+            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,88),dp(activity,62));p.setMarginEnd(dp(activity,6));strip.addView(b,p);
         }
         presets.addView(strip);controls.addView(presets);
 
@@ -363,7 +363,7 @@ final class AppearanceStudio {
         for(int first=0;first<4;first+=2){
             LinearLayout pair=row(activity);
             for(int j=0;j<2;j++){
-                View card=layerCard(first+j);LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(activity,54),1);if(j==0)p.rightMargin=dp(activity,7);pair.addView(card,p);
+                View card=layerCard(first+j);LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(activity,54),1);if(j==0)p.setMarginEnd(dp(activity,7));pair.addView(card,p);
             }
             controls.addView(pair);View gap=new View(activity);controls.addView(gap,new LinearLayout.LayoutParams(1,dp(activity,7)));
         }
@@ -382,13 +382,13 @@ final class AppearanceStudio {
         LinearLayout dots=row(activity);dots.setGravity(Gravity.CENTER_VERTICAL);dots.setClipToPadding(false);
         for(int i=0;i<spectrum.length;i++){
             View dot=colorDot(spectrumNames[i],spectrum[i],false);
-            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,48),dp(activity,48));if(i<spectrum.length-1)p.rightMargin=dp(activity,1);dots.addView(dot,p);
+            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,48),dp(activity,48));if(i<spectrum.length-1)p.setMarginEnd(dp(activity,1));dots.addView(dot,p);
         }
         View divider=new View(activity);divider.setBackgroundColor(Appearance.mix(style.ink(),style.background,.72f));
-        LinearLayout.LayoutParams dpv=new LinearLayout.LayoutParams(dp(activity,1),dp(activity,28));dpv.leftMargin=dp(activity,3);dpv.rightMargin=dp(activity,3);dots.addView(divider,dpv);
+        LinearLayout.LayoutParams dpv=new LinearLayout.LayoutParams(dp(activity,1),dp(activity,28));dpv.setMarginStart(dp(activity,3));dpv.setMarginEnd(dp(activity,3));dots.addView(divider,dpv);
         for(int i=0;i<neutrals.length;i++){
             View dot=colorDot(neutralNames[i],neutrals[i],true);
-            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,48),dp(activity,48));if(i<neutrals.length-1)p.rightMargin=dp(activity,1);dots.addView(dot,p);
+            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,48),dp(activity,48));if(i<neutrals.length-1)p.setMarginEnd(dp(activity,1));dots.addView(dot,p);
         }
         palette.addView(dots,new HorizontalScrollView.LayoutParams(-2,-2));controls.addView(palette);
 
@@ -408,7 +408,7 @@ final class AppearanceStudio {
         String[] writingNames={"Mushaf","Amiri","Bold","Scheherazade","Lateef","Harmattan","Noto Naskh","Noto Kufi"};
         for(int i=0;i<Appearance.FONTS.length;i++){
             View b=quranWritingCard(i,writingNames[i]);
-            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,82),dp(activity,60));if(i<Appearance.FONTS.length-1)p.rightMargin=dp(activity,6);writing.addView(b,p);
+            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,82),dp(activity,60));if(i<Appearance.FONTS.length-1)p.setMarginEnd(dp(activity,6));writing.addView(b,p);
         }
         writingScroll.addView(writing);controls.addView(writingScroll);
 
@@ -421,7 +421,7 @@ final class AppearanceStudio {
         LinearLayout textFinishes=row(activity);
         for(int i=0;i<Appearance.TEXT_FINISHES.length;i++){
             final int finishIndex=i;View option=compactChoice(Appearance.TEXT_FINISHES[i],style.textFinish==i,()->{style.textFinish=finishIndex;style.textGlass=finishIndex==Appearance.TEXT_GLASS;style.name="My style";commit();renderControls();});
-            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(activity,48),1);if(i<Appearance.TEXT_FINISHES.length-1)p.rightMargin=dp(activity,5);textFinishes.addView(option,p);
+            LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(activity,48),1);if(i<Appearance.TEXT_FINISHES.length-1)p.setMarginEnd(dp(activity,5));textFinishes.addView(option,p);
         }
         controls.addView(textFinishes);
 
@@ -429,10 +429,10 @@ final class AppearanceStudio {
         LinearLayout finish=row(activity);
         View glass=compactChoice("Glass cards",style.glass,()->{style.glass=true;style.name="My style";commit();renderControls();});
         View plain=compactChoice("Plain cards",!style.glass,()->{style.glass=false;style.name="My style";commit();renderControls();});
-        LinearLayout.LayoutParams fp=new LinearLayout.LayoutParams(0,dp(activity,48),1);fp.rightMargin=dp(activity,6);finish.addView(glass,fp);finish.addView(plain,new LinearLayout.LayoutParams(0,dp(activity,48),1));controls.addView(finish);
+        LinearLayout.LayoutParams fp=new LinearLayout.LayoutParams(0,dp(activity,48),1);fp.setMarginEnd(dp(activity,6));finish.addView(glass,fp);finish.addView(plain,new LinearLayout.LayoutParams(0,dp(activity,48),1));controls.addView(finish);
         LinearLayout effects=row(activity);
         effects.addView(compactChoice("Smart balance",style.autoBalance,()->{style.autoBalance=!style.autoBalance;style.name="My style";commit();renderControls();}),new LinearLayout.LayoutParams(0,dp(activity,48),1));
-        LinearLayout.LayoutParams ep=new LinearLayout.LayoutParams(0,dp(activity,48),1);ep.leftMargin=dp(activity,6);
+        LinearLayout.LayoutParams ep=new LinearLayout.LayoutParams(0,dp(activity,48),1);ep.setMarginStart(dp(activity,6));
         effects.addView(compactChoice("Reduced effects",style.reducedEffects,()->{style.reducedEffects=!style.reducedEffects;style.name="My style";commit();renderControls();}),ep);controls.addView(effects);
 
         TextView advancedButton=action((advanced?"Hide":"Advanced"),()->{advanced=!advanced;if(!advanced&&(layer==4||layer==5||layer==6||layer==8)){layer=0;invalidateEditorColor();}renderControls();});
@@ -441,11 +441,11 @@ final class AppearanceStudio {
             title("Advanced");
             LinearLayout advLayers=row(activity);
             advLayers.addView(compactChoice("Buttons",layer==4,()->{layer=4;invalidateEditorColor();renderControls();}),new LinearLayout.LayoutParams(0,dp(activity,48),1));
-            LinearLayout.LayoutParams ap=new LinearLayout.LayoutParams(0,dp(activity,48),1);ap.leftMargin=dp(activity,6);
+            LinearLayout.LayoutParams ap=new LinearLayout.LayoutParams(0,dp(activity,48),1);ap.setMarginStart(dp(activity,6));
             advLayers.addView(compactChoice("Gradient",layer==5,()->{style.gradient=true;style.name="My style";layer=5;invalidateEditorColor();commit();renderControls();}),ap);controls.addView(advLayers);
             LinearLayout detailLayers=row(activity);
             detailLayers.addView(compactChoice("Highlight",layer==6,()->{layer=6;invalidateEditorColor();renderControls();}),new LinearLayout.LayoutParams(0,dp(activity,48),1));
-            LinearLayout.LayoutParams sp=new LinearLayout.LayoutParams(0,dp(activity,48),1);sp.leftMargin=dp(activity,6);
+            LinearLayout.LayoutParams sp=new LinearLayout.LayoutParams(0,dp(activity,48),1);sp.setMarginStart(dp(activity,6));
             detailLayers.addView(compactChoice(style.autoShadowColor?"Shadow · Auto":"Shadow color",layer==8,()->{layer=8;invalidateEditorColor();renderControls();}),sp);controls.addView(detailLayers);
             controls.addView(compactChoice("Auto shadow color",style.autoShadowColor,()->{style.autoShadowColor=!style.autoShadowColor;style.name="My style";invalidateEditorColor();commit();renderControls();}));
             compactVisualSlider("Text depth",0,12,style.textDepth,v->style.textDepth=v);
@@ -475,14 +475,14 @@ final class AppearanceStudio {
         View reset=compactChoice("Reset",false,()->{style=new Appearance();invalidateEditorColor();commit();renderControls();});
         Runnable saveRun=()->{EditText name=new EditText(activity);name.setHint("My style");new AlertDialog.Builder(activity).setTitle("Save style").setView(name).setNegativeButton("Cancel",null).setPositiveButton("Save",(d,w)->{String n=name.getText().toString().trim();if(n.isEmpty())n="My style";style.name=n;activity.getSharedPreferences("saved_styles",0).edit().putString(n,style.encode()).apply();commit();renderControls();}).show();};
         View save=compactChoice("Save",true,saveRun);
-        for(View v:new View[]{undo,redo,reset,save}){LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(activity,48),1);p.rightMargin=dp(activity,5);edits.addView(v,p);}controls.addView(edits);
+        for(View v:new View[]{undo,redo,reset,save}){LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,dp(activity,48),1);p.setMarginEnd(dp(activity,5));edits.addView(v,p);}controls.addView(edits);
 
         Map<String,?> saved=activity.getSharedPreferences("saved_styles",0).getAll();
         if(!saved.isEmpty()){
             HorizontalScrollView savedScroll=new HorizontalScrollView(activity);savedScroll.setHorizontalScrollBarEnabled(false);LinearLayout savedRow=row(activity);
             for(Map.Entry<String,?> entry:saved.entrySet())if(entry.getValue() instanceof String){
                 String name=entry.getKey();String encoded=(String)entry.getValue();View b=compactChoice(name,false,()->{style=Appearance.decode(encoded);invalidateEditorColor();commit();renderControls();});
-                LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,118),dp(activity,48));p.rightMargin=dp(activity,6);savedRow.addView(b,p);
+                LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(activity,118),dp(activity,48));p.setMarginEnd(dp(activity,6));savedRow.addView(b,p);
             }
             savedScroll.addView(savedRow);controls.addView(savedScroll);
         }
