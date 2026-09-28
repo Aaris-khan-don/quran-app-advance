@@ -1,0 +1,53 @@
+name: Publish correct Quran APK
+
+on:
+  push:
+    branches:
+      - release/publish-correct-quran-apk-20260928
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Build installable Quran APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          ./gradlew --no-daemon :app:assembleDebug
+          APK='app/build/outputs/apk/debug/app-debug.apk'
+          test -s "$APK"
+          unzip -p "$APK" AndroidManifest.xml | strings -el | grep -F 'com.aaris.quran'
+          unzip -p "$APK" AndroidManifest.xml | strings -el | grep -F 'Aaris Quran'
+          BUILD_TOOLS_DIR="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n 1)"
+          "$BUILD_TOOLS_DIR/apksigner" verify --verbose --print-certs "$APK"
+          cp "$APK" Aaris-Quran.apk
+          sha256sum Aaris-Quran.apk | tee Aaris-Quran.sha256
+
+      - name: Replace stable Quran release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release delete aaris-quran-latest --cleanup-tag -y || true
+          gh release create aaris-quran-latest Aaris-Quran.apk Aaris-Quran.sha256 \
+            --target main \
+            --title 'Aaris Quran — Latest APK' \
+            --notes 'Installable Aaris Quran APK built from the current main branch. Package: com.aaris.quran.'
