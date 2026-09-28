@@ -1,0 +1,20 @@
+name: Remove wrong Quran APK release
+
+on:
+  push:
+    branches:
+      - cleanup/remove-wrong-quran-release-20260928
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remove incorrect temporary Quran release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release delete aaris-quran-latest --repo Aaris-khan/quran-app-advance --cleanup-tag -y || true
