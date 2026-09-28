@@ -537,8 +537,8 @@ public final class MainActivity extends Activity {
     }
     private void loadHadithSearch(String q,int offset,int generation,LinearLayout list,TextView status,TextView more){
         if(searchGeneration.get()!=generation||isDestroyed()||!searching)return;
-        setSearchBusy(true);status.setText("Loading next Hadith matches…");
-        if(more!=null&&more.isAttachedToWindow()){more.setEnabled(false);more.setText("Loading next 50 Hadith matches…");}
+        setSearchBusy(true);status.setText("Loading more Hadith matches…");
+        if(more!=null&&more.isAttachedToWindow()){more.setEnabled(false);more.setText("Loading 50 more Hadith matches…");}
         final CancellationSignal signal=searchCancellation!=null?searchCancellation:beginSearch(generation,status);
         pendingSearchJobs++;
         searchTask=app.searchWorker.submit(()->{try{
@@ -550,12 +550,12 @@ public final class MainActivity extends Activity {
             });
         }catch(CancellationException|OperationCanceledException ignored){ui.post(()->{
             if(!isDestroyed()&&searching&&searchGeneration.get()==generation&&more!=null&&more.isAttachedToWindow()){
-                more.setEnabled(true);more.setText("Load next 50 Hadith matches");
+                more.setEnabled(true);more.setText("Show 50 more Hadith matches");
             }
         });}catch(Exception error){ui.post(()->{
             if(!isDestroyed()&&searching&&!signal.isCanceled()&&searchGeneration.get()==generation){
                 if(--pendingSearchJobs==0)finishSearch(signal);
-                if(more!=null&&more.isAttachedToWindow()){more.setEnabled(true);more.setText("Load next 50 Hadith matches");}
+                if(more!=null&&more.isAttachedToWindow()){more.setEnabled(true);more.setText("Show 50 more Hadith matches");}
                 status.setText("Hadith search could not finish. Retry below.");
             }
         });}});
@@ -588,7 +588,7 @@ public final class MainActivity extends Activity {
             list.postOnAnimation(()->appendHadithBatch(q,response,metadata,generation,list,status,end));return;
         }
         status.setText(response.total==0?(HadithQuery.parse(q).isReference()?"This reference is not in the installed edition. Check its numbering or search an Arabic phrase.":"No Hadith text match in the installed edition."):hadithHits.size()+" of "+response.total+(response.limited?" closest Hadith matches · Narrow the phrase for more precision":" Hadith matches"));
-        if(response.nextOffset<response.total){TextView more=button("Load next 50 Hadith matches",()->{});list.addView(more);more.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);loadHadithSearch(q,response.nextOffset,generation,list,status,more);});}
+        if(response.nextOffset<response.total){TextView more=button("Show 50 more Hadith matches",()->{});list.addView(more);more.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);loadHadithSearch(q,response.nextOffset,generation,list,status,more);});}
     }
 
     private void hadithResultCard(LinearLayout parent,HadithStore.Record record,HadithCardMeta metadata){
@@ -954,7 +954,7 @@ public final class MainActivity extends Activity {
             readerListenChip=(LinearLayout)primaryActionChip("play","Listen",()->{Ayah target=readerListenTarget();if(target!=null)toggleReaderPlayback(target);});tools.addView(readerListenChip,new LinearLayout.LayoutParams(-2,-2));
             View toolsSpacer=new View(this);tools.addView(toolsSpacer,new LinearLayout.LayoutParams(0,1,1));
             View readingStyle=iconButton("text","Reading style",this::appearanceStudio);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));styleSize.setMarginStart(dp(this,6));tools.addView(readingStyle,styleSize);
-            View focus=iconButton("moon","Focus reading",()->{quietReader=true;show();});LinearLayout.LayoutParams focusSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));focusSize.setMarginStart(dp(this,6));tools.addView(focus,focusSize);
+            View focus=iconButton("focus","Focus reading",()->{quietReader=true;show();});LinearLayout.LayoutParams focusSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));focusSize.setMarginStart(dp(this,6));tools.addView(focus,focusSize);
             wordAudioReaderButton=(FrameLayout)iconButton("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));LinearLayout.LayoutParams audioSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));audioSize.setMarginStart(dp(this,6));tools.addView(wordAudioReaderButton,audioSize);
             page.addView(tools,new LinearLayout.LayoutParams(-1,-2));((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(tools);updateWordAudioReaderButton(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
             page.addView(settingsRow("text","Translation · "+(app.translations==null||app.translations.edition(translationId)==null?"Unavailable":languageName(app.translations.edition(translationId).language)),this::translationSettings));gap(page,14);
@@ -1017,7 +1017,7 @@ public final class MainActivity extends Activity {
 
     private LinearLayout recitationMiniPlayer(){
         LinearLayout bar=row(this);pad(bar,8,6);bar.setBackground(new Surface(this,Surface.Kind.PANEL,highContrast));
-        recitationBannerPrevious=iconButton("back","Previous ayah",()->{
+        recitationBannerPrevious=iconButton("skip-previous","Previous ayah",()->{
             if(app!=null&&app.recitationActive)RecitationService.command(this,RecitationService.PREVIOUS,app.recitationSurah,app.recitationAyah);
         });
         bar.addView(recitationBannerPrevious,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
@@ -1039,7 +1039,7 @@ public final class MainActivity extends Activity {
         });
         LinearLayout.LayoutParams toggleSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));toggleSize.setMarginStart(dp(this,4));toggleSize.setMarginEnd(dp(this,4));bar.addView(recitationBannerToggle,toggleSize);
 
-        recitationBannerNext=iconButton("next","Next ayah",()->{
+        recitationBannerNext=iconButton("skip-next","Next ayah",()->{
             if(app!=null&&app.recitationActive)RecitationService.command(this,RecitationService.NEXT,app.recitationSurah,app.recitationAyah);
         });
         bar.addView(recitationBannerNext,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
@@ -1333,16 +1333,16 @@ public final class MainActivity extends Activity {
         Switch mode=new Switch(this);mode.setText("Continue to the end of this Surah");mode.setTextColor(INK);mode.setMinHeight(dp(this,48));mode.setChecked(preferences.getBoolean("continuous",true));mode.setOnCheckedChangeListener((b,v)->preferences.edit().putBoolean("continuous",v).apply());page.addView(mode);
         LinearLayout repeats=row(this);int[] repeatOptions={1,3,5};int selectedRepeat=preferences.getInt("repeat",1);
         for(int i=0;i<repeatOptions.length;i++){int n=repeatOptions[i];boolean current=selectedRepeat==n;TextView repeat=button("Repeat "+n+(current?" ✓":""),()->{preferences.edit().putInt("repeat",n).apply();audioControls(a);});repeat.setSelected(current);repeat.setContentDescription("Repeat "+n+(current?", selected":""));LinearLayout.LayoutParams repeatSize=new LinearLayout.LayoutParams(0,-2,1);if(i>0)repeatSize.setMarginStart(dp(this,6));repeats.addView(repeat,repeatSize);}page.addView(repeats);gap(page,12);
-        page.addView(primary("Play from "+a.surah+":"+a.number,()->{preferences.edit().putBoolean("chosen",true).apply();dialog.dismiss();playAyah(a);}));gap(page,8);
+        page.addView(primary("Listen from "+a.surah+":"+a.number,()->{preferences.edit().putBoolean("chosen",true).apply();dialog.dismiss();playAyah(a);}));gap(page,8);
         if(app.recitationActive){
             LinearLayout transport=row(this);transport.setGravity(Gravity.CENTER);
             int transportSurah=Math.max(1,Math.min(114,app.recitationSurah));
             int transportAyah=Math.max(1,Math.min(content.surah(transportSurah).count,app.recitationAyah));
             boolean canPrevious=transportSurah>1||transportAyah>1;
             boolean canNext=transportSurah<114||transportAyah<content.surah(transportSurah).count;
-            View previous=iconButton("back",canPrevious?"Previous ayah":"Start of Quran",()->RecitationService.command(this,RecitationService.PREVIOUS,app.recitationSurah,app.recitationAyah));
+            View previous=iconButton("skip-previous",canPrevious?"Previous ayah":"Start of Quran",()->RecitationService.command(this,RecitationService.PREVIOUS,app.recitationSurah,app.recitationAyah));
             View toggle=primaryIconButton(app.recitationPaused?"play":"pause",app.recitationPaused?"Resume recitation":"Pause recitation",()->RecitationService.command(this,RecitationService.PAUSE,app.recitationSurah,app.recitationAyah));
-            View next=iconButton("next",canNext?"Next ayah":"End of Quran",()->RecitationService.command(this,RecitationService.NEXT,app.recitationSurah,app.recitationAyah));
+            View next=iconButton("skip-next",canNext?"Next ayah":"End of Quran",()->RecitationService.command(this,RecitationService.NEXT,app.recitationSurah,app.recitationAyah));
             View stop=iconButton("stop","Stop recitation",()->stopService(new Intent(this,RecitationService.class)));
             previous.setEnabled(canPrevious);previous.setAlpha(canPrevious?1f:.42f);
             next.setEnabled(canNext);next.setAlpha(canNext?1f:.42f);
@@ -1767,7 +1767,7 @@ public final class MainActivity extends Activity {
         page.addView(settingsRow("copy","Copy ayah",()->{((android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(a.id,a.arabic+"\n["+a.id+"]"));toast("Ayah copied");}));gap(page,9);
         page.addView(settingsRow("cards","Recall · Full ayah",()->{enroll(a.id,a.id);if(dialog!=null)dialog.dismiss();}));gap(page,9);
         page.addView(settingsRow("plus","Recall · Passage",()->choosePhrase(a)));gap(page,9);
-        if(a.number<content.surah(a.surah).count){page.addView(settingsRow("next","Practice next-ayah transition",()->review(RecallTarget.transition(a.id,a.number+1))));gap(page,9);}
+        if(a.number<content.surah(a.surah).count){page.addView(settingsRow("repeat","Practice next-ayah transition",()->review(RecallTarget.transition(a.id,a.number+1))));gap(page,9);}
         page.addView(settingsRow("text","Word meanings",()->wordList(a)));gap(page,9);
         page.addView(settingsRow("text","My note",()->editNote(a.id)));gap(page,9);
         page.addView(settingsRow(evidenceSelected?"check":"plus",evidenceSelected?"Evidence · Selected":"Add to evidence",()->{
@@ -1775,7 +1775,7 @@ public final class MainActivity extends Activity {
             else{if(selectedEvidence.size()>=50){toast("Select up to 50 ayahs per bundle");return;}selectedEvidence.add(a.id);selectionTrace.put(a.id,selectionOrigin("READER_SELECTION"));toast("Evidence selection: "+selectedEvidence.size());}
             if(dialog!=null)dialog.dismiss();
         }));gap(page,9);
-        page.addView(settingsRow("next","Continue from this ayah",()->{if(dialog!=null)dialog.dismiss();open(a.surah,a.number);}));
+        page.addView(settingsRow("book","Continue from this ayah",()->{if(dialog!=null)dialog.dismiss();open(a.surah,a.number);}));
     }
     private void voiceSearch(){
         if(pendingVoiceScope>=0){toast("Voice search is already open");return;}
@@ -2162,8 +2162,8 @@ public final class MainActivity extends Activity {
     private void loadQuranResults(LinearLayout list,SearchEngine.Response response,int offset,TextView status,int generation,TextView more){
         if(searchGeneration.get()!=generation||offset>=response.results.size())return;
         final int end=Math.min(offset+50,response.results.size());final String edition=translationId;
-        setSearchBusy(true);status.setText("Loading next Quran matches…");
-        if(more!=null&&more.isAttachedToWindow()){more.setEnabled(false);more.setText("Loading next 50 Quran matches…");}
+        setSearchBusy(true);status.setText("Loading more Quran matches…");
+        if(more!=null&&more.isAttachedToWindow()){more.setEnabled(false);more.setText("Loading 50 more Quran matches…");}
         quranSearchTask=app.quranSearchWorker.submit(()->{
             try{
                 Map<String,TranslationStore.Entry> translations=prepareQuranTranslations(response,offset,end,edition);
@@ -2173,13 +2173,13 @@ public final class MainActivity extends Activity {
                 });
             }catch(CancellationException ignored){ui.post(()->{
                 if(!isDestroyed()&&searching&&searchGeneration.get()==generation&&more!=null&&more.isAttachedToWindow()){
-                    more.setEnabled(true);more.setText("Load next 50 matches");
+                    more.setEnabled(true);more.setText("Show 50 more matches");
                 }
             });}catch(Exception error){
                 android.util.Log.w("AarisSearch","Quran result page could not load",error);
                 ui.post(()->{if(!isDestroyed()&&searching&&searchGeneration.get()==generation){
                     setSearchBusy(false);
-                    if(more!=null&&more.isAttachedToWindow()){more.setEnabled(true);more.setText("Load next 50 matches");}
+                    if(more!=null&&more.isAttachedToWindow()){more.setEnabled(true);more.setText("Show 50 more matches");}
                     status.setText("Could not load more Quran matches. Retry below.");
                 }});
             }
@@ -2202,7 +2202,7 @@ public final class MainActivity extends Activity {
         if(batchEnd<end){status.setText("Showing "+batchEnd+" of "+response.results.size()+"…");list.postOnAnimation(()->appendQuranBatch(list,response,batchEnd,end,status,translations,generation));return;}
         if(pendingSearchJobs==0)setSearchBusy(false);
         if(!response.results.isEmpty())status.setText("COORDINATE".equals(response.intent)?end+" reference result":end+" of "+response.results.size()+" matches · High → Medium → Low");
-        if(end<response.results.size()){TextView more=button("Load next 50 matches",()->{});list.addView(more);more.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);loadQuranResults(list,response,end,status,generation,more);});}
+        if(end<response.results.size()){TextView more=button("Show 50 more matches",()->{});list.addView(more);more.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);loadQuranResults(list,response,end,status,generation,more);});}
     }
     private LinearLayout evidenceActions(Ayah ayah,JSONObject trace){
         LinearLayout actions=row(this);actions.addView(button("Open Ayah",()->open(ayah.surah,ayah.number)),new LinearLayout.LayoutParams(0,-2,1));
