@@ -308,6 +308,8 @@ final class Glass {
                 case "rosette":c.drawRect(5,5,19,19,p);c.rotate(45,12,12);c.drawRect(5,5,19,19,p);break;
                 case "back":c.drawLine(15,5,8,12,p);c.drawLine(8,12,15,19,p);break;
                 case "next":c.drawLine(9,5,16,12,p);c.drawLine(16,12,9,19,p);break;
+                case "skip-previous":c.drawLine(6,5,6,19,p);a.moveTo(18,5);a.lineTo(9,12);a.lineTo(18,19);a.close();c.drawPath(a,p);break;
+                case "skip-next":c.drawLine(18,5,18,19,p);a.moveTo(6,5);a.lineTo(15,12);a.lineTo(6,19);a.close();c.drawPath(a,p);break;
                 case "book":a.moveTo(3,5);a.quadTo(8,3,12,7);a.quadTo(16,3,21,5);a.lineTo(21,20);a.quadTo(16,18,12,21);a.quadTo(8,18,3,20);a.close();c.drawPath(a,p);c.drawLine(12,7,12,21,p);break;
                 case "hadith":c.drawRoundRect(5,3,19,21,2,2,p);c.drawLine(8,3,8,21,p);c.drawLine(11,8,16,8,p);c.drawLine(11,12,16,12,p);c.drawLine(11,16,14,16,p);break;
                 case "cards":c.drawRoundRect(3,7,18,21,3,3,p);a.moveTo(8,3);a.lineTo(18,3);a.quadTo(22,3,22,7);a.lineTo(22,15);c.drawPath(a,p);c.drawLine(7,12,14,12,p);c.drawLine(7,16,12,16,p);break;
@@ -322,6 +324,7 @@ final class Glass {
                 case "share":c.drawCircle(5,12,2,p);c.drawCircle(19,5,2,p);c.drawCircle(19,19,2,p);c.drawLine(7,11,17,6,p);c.drawLine(7,13,17,18,p);break;
                 case "speaker":a.moveTo(4,10);a.lineTo(8,10);a.lineTo(13,6);a.lineTo(13,18);a.lineTo(8,14);a.lineTo(4,14);a.close();c.drawPath(a,p);c.drawArc(14,8,20,16,-55,110,false,p);c.drawArc(14,5,23,19,-55,110,false,p);break;
                 case "moon":a.moveTo(17,3);a.cubicTo(5,1,1,17,12,21);a.cubicTo(18,23,22,18,22,14);a.cubicTo(13,18,9,8,17,3);c.drawPath(a,p);break;
+                case "focus":c.drawLine(4,9,4,4,p);c.drawLine(4,4,9,4,p);c.drawLine(15,4,20,4,p);c.drawLine(20,4,20,9,p);c.drawLine(20,15,20,20,p);c.drawLine(20,20,15,20,p);c.drawLine(9,20,4,20,p);c.drawLine(4,20,4,15,p);c.drawCircle(12,12,2.5f,p);break;
                 case "plus":c.drawLine(12,4,12,20,p);c.drawLine(4,12,20,12,p);break;
                 case "repeat":c.drawArc(4,5,20,17,205,245,false,p);c.drawLine(5,7,5,3,p);c.drawLine(5,3,9,3,p);c.drawArc(4,7,20,19,25,245,false,p);c.drawLine(19,17,19,21,p);c.drawLine(19,21,15,21,p);break;
                 case "text":c.drawLine(4,6,14,6,p);c.drawLine(9,6,9,19,p);c.drawLine(17,10,21,10,p);c.drawLine(19,10,19,19,p);break;
