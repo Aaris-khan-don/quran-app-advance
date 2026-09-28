@@ -372,10 +372,10 @@ public final class MainActivity extends Activity {
     private TextView action(String title,Runnable click,boolean primary){TextView b=text(this,title,14,appearance.buttonInk());b.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));b.setGravity(Gravity.CENTER);pad(b,16,13);b.setMinimumHeight(dp(this,48));b.setBackground(Glass.touch(this,primary?Surface.Kind.PRIMARY:Surface.Kind.BUTTON,highContrast));b.setFocusable(true);b.setOnClickListener(v->click.run());Glass.motion(b);return b;}
     private TextView label(String text){TextView v=Glass.text(this,text,11,INK);v.setLetterSpacing(.12f);return v;}
     private void gap(LinearLayout v,int dp){View gap=new View(this);v.addView(gap,new LinearLayout.LayoutParams(1,Glass.dp(this,dp)));}
-    private ArabicText arabic(String value,float size){ArabicText v=new ArabicText(this);v.setText(value);v.setTextSize(size);v.setReliefEnabled(!highContrast);v.setTypeface(arabicFont);v.setTextDirection(View.TEXT_DIRECTION_RTL);v.setGravity(Gravity.CENTER);v.setLineSpacing(dp(this,appearance.spacing),1.08f);return v;}
+    private ArabicText arabic(String value,float size){ArabicText v=new ArabicText(this);v.setText(value);v.setTextSize(size);v.setReliefEnabled(!highContrast);v.setTypeface(arabicFont);v.setTextDirection(View.TEXT_DIRECTION_RTL);v.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);v.setGravity(Gravity.CENTER);v.setLineSpacing(dp(this,appearance.spacing),1.08f);return v;}
     private ArabicText hadithArabic(String value,float size){
         ArabicText v=new ArabicText(this);v.setText(value);v.setTextSize(size);v.setTypeface(appearance.hadithTypeface(this));
-        v.setReliefEnabled(!highContrast);v.setTextDirection(View.TEXT_DIRECTION_RTL);v.setGravity(Gravity.RIGHT);
+        v.setReliefEnabled(!highContrast);v.setTextDirection(View.TEXT_DIRECTION_RTL);v.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);v.setGravity(Gravity.START);
         v.setIncludeFontPadding(true);v.setLineSpacing(dp(this,appearance.spacing*.4f),1f);
         if(Build.VERSION.SDK_INT>=28)v.setFallbackLineSpacing(false);
         return v;
@@ -641,7 +641,7 @@ public final class MainActivity extends Activity {
                             String name=chapter.nameEn==null?"Chapter "+chapter.number:chapter.nameEn;
                             TextView b=button(chapter.number+" · "+name+"  ("+chapter.count+")",
                                 ()->hadithRecordsPage(name,collectionId,book.id,chapter.id,0));
-                            b.setGravity(Gravity.LEFT|Gravity.CENTER_VERTICAL);page.addView(b);gap(page,8);
+                            b.setGravity(Gravity.START|Gravity.CENTER_VERTICAL);page.addView(b);gap(page,8);
                         }
                     });
                 }catch(Exception error){
@@ -952,7 +952,7 @@ public final class MainActivity extends Activity {
             LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
             FrameLayout play=(FrameLayout)primaryIconButton("play","Play ayah "+a.number+(recitationOffline?" · Surah downloaded":""),()->toggleReaderPlayback(a));
             readerPlayButtons.put(a.id,play);
-            if(recitationOffline){Glass.Icon tick=new Glass.Icon(this,"check");tick.color=MINT;FrameLayout.LayoutParams badge=new FrameLayout.LayoutParams(dp(this,14),dp(this,14),Gravity.BOTTOM|Gravity.RIGHT);((FrameLayout)play).addView(tick,badge);}
+            if(recitationOffline){Glass.Icon tick=new Glass.Icon(this,"check");tick.color=MINT;FrameLayout.LayoutParams badge=new FrameLayout.LayoutParams(dp(this,14),dp(this,14),Gravity.BOTTOM|Gravity.END);((FrameLayout)play).addView(tick,badge);}
             recitationPlayButtons.add(play);
             LinearLayout.LayoutParams playSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));playSize.rightMargin=dp(this,4);bar.addView(play,playSize);
             FrameLayout bookmark=(FrameLayout)iconButton("bookmark","Save ayah",()->{});
@@ -1042,12 +1042,14 @@ public final class MainActivity extends Activity {
                 boolean canPrevious=surah>1||app.recitationAyah>1;
                 boolean canNext=surah<114||app.recitationAyah<ayahCount;
                 if(recitationBannerPrevious!=null){
+                    String previousDescription=canPrevious?"Previous ayah":"Start of Quran";
                     recitationBannerPrevious.setEnabled(canPrevious);recitationBannerPrevious.setAlpha(canPrevious?1f:.42f);
-                    recitationBannerPrevious.setContentDescription(canPrevious?"Previous ayah":"Start of Quran");
+                    recitationBannerPrevious.setContentDescription(previousDescription);recitationBannerPrevious.setTooltipText(previousDescription);
                 }
                 if(recitationBannerNext!=null){
+                    String nextDescription=canNext?"Next ayah":"End of Quran";
                     recitationBannerNext.setEnabled(canNext);recitationBannerNext.setAlpha(canNext?1f:.42f);
-                    recitationBannerNext.setContentDescription(canNext?"Next ayah":"End of Quran");
+                    recitationBannerNext.setContentDescription(nextDescription);recitationBannerNext.setTooltipText(nextDescription);
                 }
             }else if(wasVisible){
                 Glass.dismiss(recitationBanner,()->{
@@ -1107,7 +1109,7 @@ public final class MainActivity extends Activity {
                         play.setContentDescription("Play ayah "+ayah.number+" · Surah downloaded");
                         if(((FrameLayout)play).getChildCount()<2){
                             Glass.Icon tick=new Glass.Icon(this,"check");tick.color=MINT;
-                            FrameLayout.LayoutParams badge=new FrameLayout.LayoutParams(dp(this,14),dp(this,14),Gravity.BOTTOM|Gravity.RIGHT);
+                            FrameLayout.LayoutParams badge=new FrameLayout.LayoutParams(dp(this,14),dp(this,14),Gravity.BOTTOM|Gravity.END);
                             ((FrameLayout)play).addView(tick,badge);
                         }
                     }
@@ -1449,8 +1451,9 @@ public final class MainActivity extends Activity {
         if(app.translations==null){gap(panel,10);caption(panel,"Translation pack unavailable on this installation.");return;}
         if(entry==null){caption(panel,"The selected translation is not installed. Choose another in Translation settings.");return;}
         gap(panel,14);TextView translated=text(this,entry.text,appearance.translationSize,appearance.translationInk());
-        translated.setTextDirection("ur".equals(entry.edition.language)?View.TEXT_DIRECTION_RTL:View.TEXT_DIRECTION_FIRST_STRONG);
-        translated.setGravity("ur".equals(entry.edition.language)?Gravity.RIGHT:Gravity.LEFT);translated.setTextIsSelectable(true);panel.addView(translated);gap(panel,8);
+        boolean translationRtl="ur".equals(entry.edition.language);
+        translated.setTextDirection(translationRtl?View.TEXT_DIRECTION_RTL:View.TEXT_DIRECTION_FIRST_STRONG);
+        translated.setLayoutDirection(translationRtl?View.LAYOUT_DIRECTION_RTL:View.LAYOUT_DIRECTION_LTR);translated.setGravity(Gravity.START);translated.setTextIsSelectable(true);panel.addView(translated);gap(panel,8);
         TextView attribution=text(this,entry.edition.attribution(),11,MUTED);panel.addView(attribution);
         if(!entry.footnotes.isEmpty())panel.addView(button("Translation notes",()->{LinearLayout p=sheet("Translation notes");caption(p,entry.edition.attribution());TextView notes=text(this,entry.footnotes,17,INK);notes.setTextIsSelectable(true);notes.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);p.addView(notes);}));
     }
@@ -1514,14 +1517,14 @@ public final class MainActivity extends Activity {
         }
         hidePeek();playWordAudio(word,false);selectedWordId=word.id;selectedVerse=owner;owner.select(word);learning.event(word.id,Recall.Kind.PEEK,word.ayahId);
         LinearLayout peek=column(this);pad(peek,20,16);peek.setBackground(new Surface(this,Surface.Kind.SHEET,true));
-        LinearLayout top=row(this);TextView ar=arabic(word.arabic,30);ar.setGravity(Gravity.RIGHT);top.addView(ar,new LinearLayout.LayoutParams(0,-2,1));
+        LinearLayout top=row(this);TextView ar=arabic(word.arabic,30);ar.setGravity(Gravity.START);top.addView(ar,new LinearLayout.LayoutParams(0,-2,1));
         if(app.audio!=null&&app.audio.canPlay(word))top.addView(iconButton("speaker","Replay pronunciation",()->playWordAudio(word,true)));
         else if(app.audioDownloads!=null){top.addView(iconButton("download","Download word audio for this Surah",()->{int[] q=wordCoordinate(word);if(q!=null)audioSurahPrompt(q[0]);}),new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));}
         top.addView(iconButton("close","Close meaning",this::hidePeek));peek.addView(top);
-        TextView meaning=text(this,word.gloss(language),18,INK);if(language.equals("ur"))meaning.setTextDirection(View.TEXT_DIRECTION_RTL);peek.addView(meaning);
+        TextView meaning=text(this,word.gloss(language),18,INK);boolean meaningRtl=language.equals("ur");meaning.setTextDirection(meaningRtl?View.TEXT_DIRECTION_RTL:View.TEXT_DIRECTION_FIRST_STRONG);meaning.setLayoutDirection(meaningRtl?View.LAYOUT_DIRECTION_RTL:View.LAYOUT_DIRECTION_LTR);meaning.setGravity(Gravity.START);peek.addView(meaning);
         if(word.transliteration!=null){gap(peek,4);caption(peek,word.transliteration);}
         gap(peek,10);LinearLayout actions=row(this);actions.addView(button("Understand More",()->wordDetails(word)),new LinearLayout.LayoutParams(0,-2,1));
-        if(word.hasGloss(language)){TextView remember=button("Remember This",()->enroll(word.id,word.ayahId));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,-2,1);p.leftMargin=dp(this,8);actions.addView(remember,p);}peek.addView(actions);
+        if(word.hasGloss(language)){TextView remember=button("Remember This",()->enroll(word.id,word.ayahId));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,-2,1);p.setMarginStart(dp(this,8));actions.addView(remember,p);}peek.addView(actions);
         TextView source=text(this,"Source word meaning · "+word.ayahId.replace("Q:",""),10,MUTED);peek.addView(source);
         Rect line=owner.wordLines(word);int[] viewport=new int[2],surface=new int[2];
         if(line==null||readerScroll==null){wordDetails(word);return;}
@@ -1533,7 +1536,7 @@ public final class MainActivity extends Activity {
         ScrollView ribbon=new ScrollView(this);ribbon.setFillViewport(false);ribbon.addView(peek);
         int width=Math.max(1,overlay.getWidth()-dp(this,28));ribbon.measure(View.MeasureSpec.makeMeasureSpec(width,View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(available,View.MeasureSpec.AT_MOST));
         int height=Math.min(available,ribbon.getMeasuredHeight());
-        FrameLayout.LayoutParams params=new FrameLayout.LayoutParams(width,height,Gravity.TOP|Gravity.LEFT);
+        FrameLayout.LayoutParams params=new FrameLayout.LayoutParams(width,height,Gravity.TOP|Gravity.START);
         params.leftMargin=dp(this,14);params.topMargin=useBottom?viewportBottom-height:viewportTop;overlay.addView(ribbon,params);
         peek.announceForAccessibility(word.gloss(language));
     }
