@@ -43,7 +43,7 @@ public final class MainActivity extends Activity {
     private String renderedPage="";
     private ReadingPosition readingPosition;
     private final Map<String,QuranText> readerVerses=new LinkedHashMap<>();
-    private final Map<String,LinearLayout> readerPlayButtons=new LinkedHashMap<>();
+    private final Map<String,FrameLayout> readerPlayButtons=new LinkedHashMap<>();
     private final Map<String,FrameLayout> readerBookmarkButtons=new LinkedHashMap<>();
     private QuranText selectedVerse;
     private Dialog activeDialog;
@@ -332,6 +332,20 @@ public final class MainActivity extends Activity {
         View first=button.getChildAt(0);
         if(first instanceof Glass.Icon)updateBookmarkButton(button,(Glass.Icon)first,saved);
     }
+    private void setReaderOfflineBadge(FrameLayout button,boolean offline){
+        if(button==null)return;
+        button.setTag(offline?Boolean.TRUE:Boolean.FALSE);
+        View badge=null;
+        for(int i=1;i<button.getChildCount();i++){
+            View child=button.getChildAt(i);
+            if("reader-offline-badge".equals(child.getTag())){badge=child;break;}
+        }
+        if(offline&&badge==null){
+            Glass.Icon tick=new Glass.Icon(this,"check");tick.color=MINT;tick.setTag("reader-offline-badge");
+            FrameLayout.LayoutParams badgeSize=new FrameLayout.LayoutParams(dp(this,13),dp(this,13),Gravity.BOTTOM|Gravity.END);
+            badgeSize.setMarginEnd(dp(this,4));badgeSize.bottomMargin=dp(this,4);button.addView(tick,badgeSize);
+        }else if(!offline&&badge!=null)button.removeView(badge);
+    }
     private void heading(String eyebrow,String title){
         LinearLayout label=column(this);TextView e=text(this,eyebrow,10,INK);e.setLetterSpacing(.18f);label.addView(e);
         TextView h=text(this,title,23,INK);h.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));label.addView(h);
@@ -369,7 +383,7 @@ public final class MainActivity extends Activity {
         TextView name=text(this,title,13,appearance.buttonInk());name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));pad(name,8,0);chip.addView(name);
         chip.setContentDescription(title);chip.setTooltipText(title);chip.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(chip);return chip;
     }
-    private TextView action(String title,Runnable click,boolean primary){TextView b=text(this,title,14,appearance.buttonInk());b.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));b.setGravity(Gravity.CENTER);pad(b,16,13);b.setMinimumHeight(dp(this,48));b.setBackground(Glass.touch(this,primary?Surface.Kind.PRIMARY:Surface.Kind.BUTTON,highContrast));b.setFocusable(true);b.setOnClickListener(v->{if(primary)v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(b);return b;}
+    private TextView action(String title,Runnable click,boolean primary){TextView b=text(this,title,14,appearance.buttonInk());b.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));b.setGravity(Gravity.CENTER);pad(b,16,13);b.setMinimumHeight(dp(this,48));b.setBackground(Glass.touch(this,primary?Surface.Kind.PRIMARY:Surface.Kind.BUTTON,highContrast));b.setFocusable(true);b.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(b);return b;}
     private TextView label(String text){TextView v=Glass.text(this,text,11,INK);v.setLetterSpacing(.12f);return v;}
     private void gap(LinearLayout v,int dp){View gap=new View(this);v.addView(gap,new LinearLayout.LayoutParams(1,Glass.dp(this,dp)));}
     private ArabicText arabic(String value,float size){ArabicText v=new ArabicText(this);v.setText(value);v.setTextSize(size);v.setReliefEnabled(!highContrast);v.setTypeface(arabicFont);v.setTextDirection(View.TEXT_DIRECTION_RTL);v.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);v.setGravity(Gravity.CENTER);v.setLineSpacing(dp(this,appearance.spacing),1.08f);return v;}
@@ -473,7 +487,7 @@ public final class MainActivity extends Activity {
                 Glass.Icon arrow=new Glass.Icon(this,"next");arrow.color=MUTED;line.addView(arrow,new LinearLayout.LayoutParams(dp(this,20),dp(this,20)));c.addView(line);gap(c,8);
                 caption(c,info.count+" Hadith records · Offline");
                 c.setFocusable(true);c.setContentDescription(info.nameEn+", "+info.count+" records, offline");
-                c.setOnClickListener(v->hadithCollection(info.id));Glass.motion(c);
+                c.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hadithCollection(info.id);});Glass.motion(c);
             }
         };
         collections.run();
@@ -950,9 +964,9 @@ public final class MainActivity extends Activity {
             View.OnLongClickListener ayahLongPress=v->{v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);ayahActions(a);return true;};
             panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);
             LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
-            LinearLayout play=(LinearLayout)primaryActionChip("play","Play",()->toggleReaderPlayback(a));
-            play.setTag(recitationOffline?Boolean.TRUE:Boolean.FALSE);readerPlayButtons.put(a.id,play);recitationPlayButtons.add(play);
-            LinearLayout.LayoutParams playSize=new LinearLayout.LayoutParams(-2,dp(this,48));playSize.setMarginEnd(dp(this,6));bar.addView(play,playSize);
+            FrameLayout play=(FrameLayout)primaryIconButton("play","Play ayah "+a.number+(recitationOffline?" · Surah downloaded":""),()->toggleReaderPlayback(a));
+            setReaderOfflineBadge(play,recitationOffline);readerPlayButtons.put(a.id,play);recitationPlayButtons.add(play);
+            LinearLayout.LayoutParams playSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));playSize.setMarginEnd(dp(this,6));bar.addView(play,playSize);
             FrameLayout bookmark=(FrameLayout)iconButton("bookmark","Save ayah",()->{});
             Glass.Icon bookmarkIcon=(Glass.Icon)bookmark.getChildAt(0);updateBookmarkButton(bookmark,bookmarkIcon,pageBookmarks.contains(a.id));readerBookmarkButtons.put(a.id,bookmark);
             bookmark.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);boolean saved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,saved);toast(saved?"Ayah saved":"Bookmark removed");});
@@ -1070,8 +1084,8 @@ public final class MainActivity extends Activity {
     private void refreshReaderPlaybackUi(){
         if(app==null||readerPlayButtons.isEmpty())return;
         String currentId=app.recitationActive?"Q:"+app.recitationSurah+":"+app.recitationAyah:"";
-        for(Map.Entry<String,LinearLayout> entry:readerPlayButtons.entrySet()){
-            LinearLayout button=entry.getValue();
+        for(Map.Entry<String,FrameLayout> entry:readerPlayButtons.entrySet()){
+            FrameLayout button=entry.getValue();
             if(button==null||!button.isAttachedToWindow())continue;
             String id=entry.getKey();
             boolean current=id.equals(currentId);
@@ -1084,9 +1098,6 @@ public final class MainActivity extends Activity {
                 icon.color=current?Appearance.readable(appearance.accent,appearance.buttonSurface()):appearance.buttonInk();
                 icon.invalidate();
             }
-            String visible=current?(paused?"Resume":"Pause"):"Play";
-            if(offline&&!current)visible+=" ✓";
-            if(button.getChildCount()>1&&button.getChildAt(1) instanceof TextView)((TextView)button.getChildAt(1)).setText(visible);
             int split=id.lastIndexOf(':');
             String number=split>=0?id.substring(split+1):id;
             String action=current?(paused?"Resume":"Pause"):"Play";
@@ -1110,7 +1121,7 @@ public final class MainActivity extends Activity {
                     for(int i=0;i<playButtons.size();i++){
                         View play=playButtons.get(i);
                         if(play==null||!play.isAttachedToWindow()||!(play instanceof LinearLayout))continue;
-                        play.setTag(Boolean.TRUE);
+                        setReaderOfflineBadge((FrameLayout)play,true);
                     }
                     refreshReaderPlaybackUi();
                 });
