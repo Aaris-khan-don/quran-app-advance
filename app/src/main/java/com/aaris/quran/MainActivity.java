@@ -319,7 +319,7 @@ public final class MainActivity extends Activity {
     private View iconButton(String icon,String description,Runnable action,boolean primary){
         FrameLayout f=new FrameLayout(this);f.setMinimumHeight(dp(this,48));f.setMinimumWidth(dp(this,48));f.setContentDescription(description);f.setTooltipText(description);f.setFocusable(true);
         f.setBackground(Glass.touch(this,primary?Surface.Kind.PRIMARY:Surface.Kind.BUTTON,highContrast));
-        Glass.Icon view=new Glass.Icon(this,icon);view.color=appearance.buttonInk();FrameLayout.LayoutParams p=new FrameLayout.LayoutParams(dp(this,23),dp(this,23),Gravity.CENTER);f.addView(view,p);f.setOnClickListener(v->action.run());Glass.motion(f);return f;
+        Glass.Icon view=new Glass.Icon(this,icon);view.color=appearance.buttonInk();FrameLayout.LayoutParams p=new FrameLayout.LayoutParams(dp(this,23),dp(this,23),Gravity.CENTER);f.addView(view,p);f.setOnClickListener(v->{if(primary)v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);action.run();});Glass.motion(f);return f;
     }
     private void updateBookmarkButton(FrameLayout button,Glass.Icon icon,boolean saved){
         String action=saved?"Remove bookmark":"Save ayah";
@@ -923,7 +923,7 @@ public final class MainActivity extends Activity {
         if(!quietReader){
             HorizontalScrollView quickActions=new HorizontalScrollView(this);quickActions.setHorizontalScrollBarEnabled(false);quickActions.setClipToPadding(false);quickActions.setOverScrollMode(View.OVER_SCROLL_NEVER);
             LinearLayout tools=row(this);
-            View readingStyle=actionChip("text","Reading",this::settings);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.rightMargin=dp(this,8);tools.addView(readingStyle,styleSize);
+            View readingStyle=actionChip("text","Style",this::appearanceStudio);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.rightMargin=dp(this,8);tools.addView(readingStyle,styleSize);
             View focus=actionChip("moon","Focus",()->{quietReader=true;show();});LinearLayout.LayoutParams focusSize=new LinearLayout.LayoutParams(-2,-2);focusSize.rightMargin=dp(this,8);tools.addView(focus,focusSize);
             LinearLayout audioChip=(LinearLayout)actionChip("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));wordAudioReaderButton=(TextView)audioChip.getChildAt(1);tools.addView(audioChip,new LinearLayout.LayoutParams(-2,-2));
             quickActions.addView(tools,new FrameLayout.LayoutParams(-2,-2));page.addView(quickActions);((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(quickActions);updateWordAudioReaderChip(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
@@ -946,7 +946,7 @@ public final class MainActivity extends Activity {
         for(List<ContentStore.Word> words:pageWords.values())for(ContentStore.Word word:words)pageWordIds.add(word.id);
         Map<String,Recall.State> learningStates=learning.states(pageWordIds);long recallNow=System.currentTimeMillis();
         for(Ayah a:ayahs){
-            LinearLayout panel=card(page,Surface.Kind.MUSHAF);Glass.motion(panel);
+            LinearLayout panel=card(page,Surface.Kind.MUSHAF);Glass.cardMotion(panel);
             View.OnLongClickListener ayahLongPress=v->{v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);ayahActions(a);return true;};
             panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);
             LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
@@ -957,7 +957,7 @@ public final class MainActivity extends Activity {
             LinearLayout.LayoutParams playSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));playSize.rightMargin=dp(this,4);bar.addView(play,playSize);
             FrameLayout bookmark=(FrameLayout)iconButton("bookmark","Save ayah",()->{});
             Glass.Icon bookmarkIcon=(Glass.Icon)bookmark.getChildAt(0);updateBookmarkButton(bookmark,bookmarkIcon,pageBookmarks.contains(a.id));readerBookmarkButtons.put(a.id,bookmark);
-            bookmark.setOnClickListener(v->{boolean saved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,saved);toast(saved?"Ayah saved":"Bookmark removed");});
+            bookmark.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);boolean saved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,saved);toast(saved?"Ayah saved":"Bookmark removed");});
             bar.addView(bookmark);
             View menu=iconButton("more","Ayah "+a.number+": study, bookmark, meaning, recall and share",()->ayahActions(a));bar.addView(menu,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));panel.addView(bar);gap(panel,8);
             List<ContentStore.Word> words=pageWords.getOrDefault(a.id,Collections.emptyList());
@@ -1023,9 +1023,14 @@ public final class MainActivity extends Activity {
             if(active){
                 if(!wasVisible){recitationBanner.setVisibility(View.VISIBLE);Glass.reveal(recitationBanner);}
                 boolean paused=app.recitationPaused;
-                if(recitationBannerEyebrow!=null)recitationBannerEyebrow.setText(paused?"PAUSED":"NOW PLAYING");
-                if(recitationBannerLabel!=null)recitationBannerLabel.setText(app.recitationLabel);
-                if(recitationBannerInfo!=null)recitationBannerInfo.setContentDescription((paused?"Paused. ":"Playing. ")+"Open recitation controls. "+app.recitationLabel);
+                String rawLabel=app.recitationLabel==null?"":app.recitationLabel;
+                boolean loading=!paused&&rawLabel.startsWith("Loading · ");
+                String bannerLabel=rawLabel;
+                if(paused&&bannerLabel.startsWith("Paused · "))bannerLabel=bannerLabel.substring("Paused · ".length());
+                else if(loading)bannerLabel=bannerLabel.substring("Loading · ".length());
+                if(recitationBannerEyebrow!=null)recitationBannerEyebrow.setText(paused?"PAUSED":loading?"LOADING":"NOW PLAYING");
+                if(recitationBannerLabel!=null)recitationBannerLabel.setText(bannerLabel);
+                if(recitationBannerInfo!=null)recitationBannerInfo.setContentDescription((paused?"Paused. ":loading?"Loading. ":"Playing. ")+"Open recitation controls. "+bannerLabel);
                 if(recitationBannerToggle!=null&&recitationBannerToggle.getChildCount()>0&&recitationBannerToggle.getChildAt(0) instanceof Glass.Icon){
                     ((Glass.Icon)recitationBannerToggle.getChildAt(0)).setType(paused?"play":"pause");
                     String toggleDescription=paused?"Resume recitation":"Pause recitation";
