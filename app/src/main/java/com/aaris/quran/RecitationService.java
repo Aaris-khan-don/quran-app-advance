@@ -64,7 +64,7 @@ public final class RecitationService extends Service {
                 MediaPlayer next=new MediaPlayer();player=next;next.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build());next.setDataSource(local.getAbsolutePath());
                 next.setOnPreparedListener(p->{if(token!=generation||player!=p)return;buffering=false;p.start();paused=false;update(label());});
                 next.setOnErrorListener((p,what,extra)->{if(token==generation)fail("Audio could not play");return true;});
-                next.setOnCompletionListener(p->{if(token!=generation)return;if(++repeatCompleted<repeatPreference())play();else if(continuousPreference()&&ayah<app.content.surah(surah).count){ayah++;resetRepeat();play();}else stopSelf();});next.prepareAsync();
+                next.setOnCompletionListener(p->{if(token!=generation)return;if(++repeatCompleted<repeatPreference())play();else if(continuousPreference()&&step(1)){resetRepeat();play();}else stopSelf();});next.prepareAsync();
             }catch(Exception e){fail("Audio could not play");}});}catch(Exception e){main.post(()->{if(token==generation)fail("Audio unavailable · downloaded reading remains available");});}});
         }catch(RejectedExecutionException rejected){
             buffering=false;
@@ -74,8 +74,20 @@ public final class RecitationService extends Service {
     private int repeatPreference(){return Math.max(1,Math.min(5,getSharedPreferences("recitation",0).getInt("repeat",1)));}
     private boolean continuousPreference(){return getSharedPreferences("recitation",0).getBoolean("continuous",true);}
     private void resetRepeat(){repeatCompleted=0;}
-    private String label(){return RecitationDownloads.NAMES[RecitationDownloads.index(reciter)]+" · "+surah+":"+ayah;}
-    private void move(int delta){if(app.content==null)return;int next=ayah+delta;if(next<1||next>app.content.surah(surah).count)return;ayah=next;resetRepeat();play();}
+    private String label(){String name=app!=null&&app.content!=null?app.content.surah(surah).name:"Surah "+surah;return RecitationDownloads.NAMES[RecitationDownloads.index(reciter)]+" · "+name+" · "+surah+":"+ayah;}
+    private boolean step(int delta){
+        if(app.content==null||delta==0)return false;
+        if(delta>0){
+            int count=app.content.surah(surah).count;
+            if(ayah<count){ayah++;return true;}
+            if(surah<114){surah++;ayah=1;return true;}
+            return false;
+        }
+        if(ayah>1){ayah--;return true;}
+        if(surah>1){surah--;ayah=app.content.surah(surah).count;return true;}
+        return false;
+    }
+    private void move(int delta){if(step(delta)){resetRepeat();play();}}
     private void pause(){resumeAfterTransientFocusLoss=false;pausePlayback(true);}
     private void pausePlayback(boolean releaseFocus){
         if(player!=null)try{if(player.isPlaying()){player.pause();buffering=false;paused=true;update("Paused · "+label());if(releaseFocus)abandonFocus();return;}}catch(IllegalStateException ignored){}
