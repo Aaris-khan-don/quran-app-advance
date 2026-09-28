@@ -496,7 +496,7 @@ public final class MainActivity extends Activity {
                 Glass.Icon arrow=new Glass.Icon(this,"next");arrow.color=MUTED;line.addView(arrow,new LinearLayout.LayoutParams(dp(this,20),dp(this,20)));c.addView(line);gap(c,8);
                 caption(c,info.count+" Hadith records · Offline");
                 c.setFocusable(true);c.setContentDescription(info.nameEn+", "+info.count+" records, offline");
-                c.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hadithCollection(info.id);});Glass.motion(c);
+                c.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hadithCollection(info.id);});Glass.cardMotion(c);
             }
         };
         collections.run();
@@ -585,7 +585,7 @@ public final class MainActivity extends Activity {
             list.postOnAnimation(()->appendHadithBatch(q,response,metadata,generation,list,status,end));return;
         }
         status.setText(response.total==0?(HadithQuery.parse(q).isReference()?"This reference is not in the installed edition. Check its numbering or search an Arabic phrase.":"No Hadith text match in the installed edition."):hadithHits.size()+" of "+response.total+(response.limited?" closest Hadith matches · Narrow the phrase for more precision":" Hadith matches"));
-        if(response.nextOffset<response.total){TextView more=button("Load next 50 Hadith matches",()->{});list.addView(more);more.setOnClickListener(v->loadHadithSearch(q,response.nextOffset,generation,list,status,more));}
+        if(response.nextOffset<response.total){TextView more=button("Load next 50 Hadith matches",()->{});list.addView(more);more.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);loadHadithSearch(q,response.nextOffset,generation,list,status,more);});}
     }
 
     private void hadithResultCard(LinearLayout parent,HadithStore.Record record,HadithCardMeta metadata){
@@ -596,7 +596,7 @@ public final class MainActivity extends Activity {
         TextView ar=hadithArabic(record.arabic,Math.min(appearance.arabicSize,28));ar.setMaxLines(5);ar.setEllipsize(TextUtils.TruncateAt.END);c.addView(ar);gap(c,8);
         List<String> grades=metadata==null?Collections.emptyList():metadata.grades;if(!grades.isEmpty())caption(c,String.join(" · ",grades));
         c.setFocusable(true);c.setContentDescription((info==null?"Hadith":info.nameEn)+" "+record.number);
-        c.setOnClickListener(v->hadithRecord(record.id));Glass.motion(c);
+        c.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hadithRecord(record.id);});Glass.cardMotion(c);
     }
 
     private int beginHadithBrowse(){
@@ -625,13 +625,13 @@ public final class MainActivity extends Activity {
                         TextView ar=arabic(info.nameAr,28);page.addView(ar);gap(page,8);
                         caption(page,info.count+" records · "+info.edition+" · Offline");gap(page,14);
                         for(HadithStore.BookInfo book:books){
-                            LinearLayout row=Glass.row(this);pad(row,14,12);row.setBackground(new Surface(this,Surface.Kind.PANEL,highContrast));
+                            LinearLayout row=Glass.row(this);pad(row,14,12);row.setBackground(Glass.touch(this,Surface.Kind.PANEL,highContrast));
                             String bookLabel=book.nameEn==null?"Book "+book.number:book.nameEn;
                             TextView n=text(this,book.number,12,GOLD);row.addView(n,new LinearLayout.LayoutParams(dp(this,42),-2));
                             LinearLayout names=column(this);names.addView(text(this,bookLabel,16,INK));
                             if(book.nameAr!=null){TextView nameAr=hadithArabic(book.nameAr,22);names.addView(nameAr);}
                             names.addView(text(this,book.count+" records",11,MUTED));row.addView(names,new LinearLayout.LayoutParams(0,-2,1));
-                            row.setContentDescription(bookLabel+". "+book.count+" records");row.setFocusable(true);row.setOnClickListener(v->hadithBook(collectionId,book));Glass.motion(row);
+                            row.setContentDescription(bookLabel+". "+book.count+" records");row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hadithBook(collectionId,book);});Glass.motion(row);
                             LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-1,-2);lp.bottomMargin=dp(this,8);page.addView(row,lp);
                         }
                     });
@@ -797,7 +797,7 @@ public final class MainActivity extends Activity {
             Recall.State memory=savedStates.get(word.id);String gloss=word.gloss(language);boolean remembered=memory!=null&&memory.active;
             TextView meaning=text(this,gloss+(remembered?" ✓":"  +"),15,INK);row.addView(meaning,new LinearLayout.LayoutParams(0,-2,1));
             row.setContentDescription(word.arabic+". "+gloss+(remembered?". Remembered":". Add to memory"));
-            row.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));row.setFocusable(true);row.setOnClickListener(v->{enroll(word.id,word.ayahId);meaning.setText(gloss+" ✓");row.setContentDescription(word.arabic+". "+gloss+". Remembered");});Glass.motion(row);
+            row.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);enroll(word.id,word.ayahId);meaning.setText(gloss+" ✓");row.setContentDescription(word.arabic+". "+gloss+". Remembered");});Glass.motion(row);
             page.addView(row);gap(page,8);
         }
         gap(page,10);page.addView(primary("Back to timer",this::ambientSettings));gap(page,8);
@@ -1430,6 +1430,7 @@ public final class MainActivity extends Activity {
             item.setFocusable(true);item.setClickable(true);
             item.setContentDescription(info.name+(downloaded?", downloaded":", download"));
             item.setOnClickListener(v->{
+                v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);
                 if(downloadedStatus[surah]){toast(info.name+" is already downloaded");return;}
                 downloadRecitation(reciter,surah,surah,()->{
                     if(list.isAttachedToWindow())fillRecitationSurahDownloads(list,reciter);
@@ -1849,7 +1850,7 @@ public final class MainActivity extends Activity {
         LinearLayout page=sheet("Word by word · "+a.surah+":"+a.number);
         caption(page,"Source word meanings only; this is not a full translation or tafsir.");gap(page,12);
         for(ContentStore.Word word:content.words(a.id)) {
-            LinearLayout row=Glass.row(this);pad(row,4,10);TextView ar=arabic(word.arabic,28);row.addView(ar,new LinearLayout.LayoutParams(0,-2,1));String meaning=word.gloss(language);TextView gloss=text(this,meaning,16,INK);row.addView(gloss,new LinearLayout.LayoutParams(0,-2,1));row.setContentDescription(word.arabic+". "+meaning+". Open word details");row.setFocusable(true);row.setOnClickListener(v->wordDetails(word));Glass.motion(row);page.addView(row);
+            LinearLayout row=Glass.row(this);pad(row,8,10);row.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));TextView ar=arabic(word.arabic,28);row.addView(ar,new LinearLayout.LayoutParams(0,-2,1));String meaning=word.gloss(language);TextView gloss=text(this,meaning,16,INK);row.addView(gloss,new LinearLayout.LayoutParams(0,-2,1));row.setContentDescription(word.arabic+". "+meaning+". Open word details");row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);wordDetails(word);});Glass.motion(row);page.addView(row);
         }
     }
     private void editNote(String target){
@@ -1943,9 +1944,10 @@ public final class MainActivity extends Activity {
         caption(page,word!=null?"Recall this word meaning in the ayah context.":encoding?"Read once, then hide the text and recall it.":"Use the cue, then reveal the source text.");
         LinearLayout answer=column(this);answer.setVisibility(View.GONE);page.addView(answer);gap(page,14);
         TextView reveal=button(word==null?"Reveal text":"Reveal meaning",()->{});page.addView(reveal);
-        if(encoding){reveal.setVisibility(View.GONE);TextView hide=button("Hide & recall",()->{});page.addView(hide);hide.setOnClickListener(v->{prompt.setText(cue);hide.setVisibility(View.GONE);reveal.setVisibility(View.VISIBLE);});}
+        if(encoding){reveal.setVisibility(View.GONE);TextView hide=button("Hide & recall",()->{});page.addView(hide);hide.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);prompt.setText(cue);hide.setVisibility(View.GONE);reveal.setVisibility(View.VISIBLE);});}
         reveal.setOnClickListener(v->{
             if(answer.getVisibility()==View.VISIBLE)return;
+            v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);
             learning.event(target,Recall.Kind.REVEAL,a.id);answer.setVisibility(View.VISIBLE);reveal.setVisibility(View.GONE);
             if(word==null)answer.addView(arabic(source,arabicSize));else{answer.addView(text(this,word.gloss(language),24,INK));gap(answer,12);answer.addView(arabic(a.arabic,23));}
             recallRatings(answer,target,a.id);
@@ -1967,9 +1969,10 @@ public final class MainActivity extends Activity {
         LinearLayout answer=column(this);page.addView(answer);
         TextView reveal=button("Reveal next ayah",()->{});page.addView(reveal);
         if(first){reveal.setVisibility(View.GONE);TextView hide=button("Hide & recall",()->{});page.addView(hide);
-            hide.setOnClickListener(v->{opening.setVisibility(View.GONE);hide.setVisibility(View.GONE);reveal.setVisibility(View.VISIBLE);instruction.setText("How does the next ayah begin?");});}
+            hide.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);opening.setVisibility(View.GONE);hide.setVisibility(View.GONE);reveal.setVisibility(View.VISIBLE);instruction.setText("How does the next ayah begin?");});}
         reveal.setOnClickListener(v->{
             if(reveal.getVisibility()!=View.VISIBLE)return;
+            v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);
             learning.event(edge.id,Recall.Kind.REVEAL,edge.from.id);opening.setVisibility(View.VISIBLE);reveal.setVisibility(View.GONE);instruction.setVisibility(View.GONE);
             recallRatings(answer,edge.id,edge.from.id);gap(answer,12);
             answer.addView(button("Show both ayahs",()->{
@@ -2139,13 +2142,14 @@ public final class MainActivity extends Activity {
         if(batchEnd<end){status.setText("Showing "+batchEnd+" of "+response.results.size()+"…");list.postOnAnimation(()->appendQuranBatch(list,response,batchEnd,end,status,translations,generation));return;}
         if(pendingSearchJobs==0)setSearchBusy(false);
         if(!response.results.isEmpty())status.setText("COORDINATE".equals(response.intent)?end+" reference result":end+" of "+response.results.size()+" matches · High → Medium → Low");
-        if(end<response.results.size()){TextView more=button("Load next 50 matches",()->{});list.addView(more);more.setOnClickListener(v->loadQuranResults(list,response,end,status,generation,more));}
+        if(end<response.results.size()){TextView more=button("Load next 50 matches",()->{});list.addView(more);more.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);loadQuranResults(list,response,end,status,generation,more);});}
     }
     private LinearLayout evidenceActions(Ayah ayah,JSONObject trace){
         LinearLayout actions=row(this);actions.addView(button("Open Ayah",()->open(ayah.surah,ayah.number)),new LinearLayout.LayoutParams(0,-2,1));
         TextView select=button(selectedEvidence.contains(ayah.id)?"Selected ✓":"Evidence +",()->{});
         evidenceControls.computeIfAbsent(ayah.id,k->new ArrayList<>()).add(select);
         select.setOnClickListener(v->{
+            v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);
             if(selectedEvidence.contains(ayah.id)){selectedEvidence.remove(ayah.id);selectionTrace.remove(ayah.id);select.setText("Evidence +");}
             else if(selectedEvidence.size()<50){selectedEvidence.add(ayah.id);selectionTrace.put(ayah.id,trace);select.setText("Selected ✓");}
             else toast("Select up to 50 ayahs per bundle");
