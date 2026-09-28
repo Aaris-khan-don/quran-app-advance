@@ -1106,7 +1106,7 @@ public final class MainActivity extends Activity {
                     String current=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
                     if(!reciter.equals(current))return;
                     for(int i=0;i<playButtons.size();i++){
-                        View play=playButtons.get(i);Ayah ayah=ayahs.get(i);
+                        View play=playButtons.get(i);
                         if(play==null||!play.isAttachedToWindow()||!(play instanceof LinearLayout))continue;
                         play.setTag(Boolean.TRUE);
                     }
