@@ -621,7 +621,7 @@ public final class MainActivity extends Activity {
                     ui.post(()->{
                         if(!liveHadithBrowse(generation,page))return;
                         page.removeAllViews();
-                        if(books.isEmpty()){renderHadithRecordsPage(page,info.nameEn,collectionId,null,null,0,direct);return;}
+                        if(books.isEmpty()){renderHadithRecordsPage(page,info.nameEn,collectionId,null,null,0,direct,()->hadithCollection(collectionId));return;}
                         TextView ar=arabic(info.nameAr,28);page.addView(ar);gap(page,8);
                         caption(page,info.count+" records · "+info.edition+" · Offline");gap(page,14);
                         for(HadithStore.BookInfo book:books){
@@ -646,7 +646,7 @@ public final class MainActivity extends Activity {
     private void hadithBook(String collectionId,HadithStore.BookInfo book){
         HadithStore store=app.hadith;if(store==null)return;
         String title=book.nameEn==null?"Book "+book.number:book.nameEn;
-        int generation=beginHadithBrowse();LinearLayout page=sheet(title);
+        int generation=beginHadithBrowse();LinearLayout page=sheet(title,()->hadithCollection(collectionId));
         page.addView(premiumLoading("Opening "+title,"Loading chapters from the verified local Hadith pack…"));
         try{
             hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
@@ -656,14 +656,15 @@ public final class MainActivity extends Activity {
                     ui.post(()->{
                         if(!liveHadithBrowse(generation,page))return;
                         page.removeAllViews();
-                        if(chapters.isEmpty()){renderHadithRecordsPage(page,title,collectionId,book.id,null,0,direct);return;}
+                        if(chapters.isEmpty()){renderHadithRecordsPage(page,title,collectionId,book.id,null,0,direct,()->hadithCollection(collectionId));return;}
                         if(book.nameAr!=null)page.addView(arabic(book.nameAr,26));gap(page,10);
-                        page.addView(button("Browse all "+book.count+" records",()->hadithRecordsPage(title,collectionId,book.id,null,0)));gap(page,14);
+                        Runnable backToBook=()->hadithBook(collectionId,book);
+                        page.addView(button("Browse all "+book.count+" records",()->hadithRecordsPage(title,collectionId,book.id,null,0,backToBook)));gap(page,14);
                         page.addView(label("CHAPTERS"));gap(page,8);
                         for(HadithStore.ChapterInfo chapter:chapters){
                             String name=chapter.nameEn==null?"Chapter "+chapter.number:chapter.nameEn;
                             TextView b=button(chapter.number+" · "+name+"  ("+chapter.count+")",
-                                ()->hadithRecordsPage(name,collectionId,book.id,chapter.id,0));
+                                ()->hadithRecordsPage(name,collectionId,book.id,chapter.id,0,backToBook));
                             b.setGravity(Gravity.START|Gravity.CENTER_VERTICAL);page.addView(b);gap(page,8);
                         }
                     });
@@ -675,33 +676,34 @@ public final class MainActivity extends Activity {
         }catch(RejectedExecutionException rejected){page.removeAllViews();caption(page,"Hadith browsing could not start. Please try again.");}
     }
 
-    private void renderHadithRecordsPage(LinearLayout page,String title,String collectionId,String bookId,String chapterId,int offset,List<HadithStore.Record> records){
+    private void renderHadithRecordsPage(LinearLayout page,String title,String collectionId,String bookId,String chapterId,int offset,List<HadithStore.Record> records,Runnable back){
         final int size=50,visibleCount=Math.min(size,records.size());boolean hasNext=records.size()>size;
         caption(page,"Records "+(visibleCount==0?0:offset+1)+"–"+(offset+visibleCount)+" · Offline");gap(page,12);
         for(HadithStore.Record record:records.subList(0,visibleCount)){
-            page.addView(settingsRow("hadith","Hadith "+record.number,()->hadithRecord(record.id)));gap(page,8);
+            Runnable returnToPage=()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset,back);
+            page.addView(settingsRow("hadith","Hadith "+record.number,()->hadithRecord(record.id,returnToPage)));gap(page,8);
         }
         if(visibleCount==0)caption(page,"No records in this section.");
         if(offset>0||hasNext){
             gap(page,10);LinearLayout nav=row(this);nav.setGravity(Gravity.CENTER_VERTICAL);
-            View previous=iconButton("back",offset>0?"Previous Hadith page":"First Hadith page",()->hadithRecordsPage(title,collectionId,bookId,chapterId,Math.max(0,offset-size)));
+            View previous=iconButton("back",offset>0?"Previous Hadith page":"First Hadith page",()->hadithRecordsPage(title,collectionId,bookId,chapterId,Math.max(0,offset-size),back));
             previous.setEnabled(offset>0);previous.setAlpha(offset>0?1f:.42f);nav.addView(previous,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));
             TextView pageNumber=text(this,"Page "+(offset/size+1),12,MUTED);pageNumber.setGravity(Gravity.CENTER);nav.addView(pageNumber,new LinearLayout.LayoutParams(0,-2,1));
-            View next=iconButton("next",hasNext?"Next Hadith page":"Last Hadith page",()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset+size));
+            View next=iconButton("next",hasNext?"Next Hadith page":"Last Hadith page",()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset+size,back));
             next.setEnabled(hasNext);next.setAlpha(hasNext?1f:.42f);nav.addView(next,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));
             page.addView(nav);
         }
     }
 
-    private void hadithRecordsPage(String title,String collectionId,String bookId,String chapterId,int offset){
+    private void hadithRecordsPage(String title,String collectionId,String bookId,String chapterId,int offset,Runnable back){
         HadithStore store=app.hadith;if(store==null)return;
-        int generation=beginHadithBrowse();LinearLayout page=sheet(title);
+        int generation=beginHadithBrowse();LinearLayout page=sheet(title,back);
         page.addView(premiumLoading("Loading Hadith","Opening saved records from this section…"));
         try{
             hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
                 try{
                     final List<HadithStore.Record> records=store.records(collectionId,bookId,chapterId,51,offset);
-                    ui.post(()->{if(liveHadithBrowse(generation,page)){page.removeAllViews();renderHadithRecordsPage(page,title,collectionId,bookId,chapterId,offset,records);}});
+                    ui.post(()->{if(liveHadithBrowse(generation,page)){page.removeAllViews();renderHadithRecordsPage(page,title,collectionId,bookId,chapterId,offset,records,back);}});
                 }catch(Exception error){
                     android.util.Log.w("AarisHadith","Hadith records could not load",error);
                     ui.post(()->{if(liveHadithBrowse(generation,page)){page.removeAllViews();caption(page,"These Hadith records could not be loaded. Please try again.");}});
@@ -710,9 +712,9 @@ public final class MainActivity extends Activity {
         }catch(RejectedExecutionException rejected){page.removeAllViews();caption(page,"Hadith browsing could not start. Please try again.");}
     }
 
-    private void hadithRecord(String id){
+    private void hadithRecord(String id,Runnable back){
         HadithStore store=app.hadith;if(store==null)return;
-        int generation=beginHadithBrowse();LinearLayout page=sheet("Hadith details");
+        int generation=beginHadithBrowse();LinearLayout page=sheet("Hadith details",back);
         page.addView(premiumLoading("Opening Hadith","Loading source text and local evidence…"));
         try{
             hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
@@ -738,6 +740,7 @@ public final class MainActivity extends Activity {
             });
         }catch(RejectedExecutionException rejected){page.removeAllViews();caption(page,"Hadith browsing could not start. Please try again.");}
     }
+    private void hadithRecord(String id){hadithRecord(id,null);}
 
     private void openWebsite(Uri uri){hideKeyboard();try{startActivity(new Intent(Intent.ACTION_VIEW,uri));}catch(ActivityNotFoundException e){toast("Install a browser to open this link");}}
     private int ambientItems(){int count=0;for(Recall.State state:learning.states().values())if(state.active&&content.hasRecallTarget(state.target)){ContentStore.Word w=content.word(state.target);if(w==null||w.hasGloss(language))count++;}return count;}
@@ -1294,9 +1297,14 @@ public final class MainActivity extends Activity {
         String selected=RecitationDownloads.valid(savedReciter);
         if(!selected.equals(savedReciter))preferences.edit().putString("reciter",selected).apply();
         caption(page,"Choose a reciter. During playback, changing it restarts the current ayah; your choice is remembered.");gap(page,12);
-        for(int i=0;i<RecitationDownloads.IDS.length;i++){String id=RecitationDownloads.IDS[i];page.addView(button((id.equals(selected)?"✓ ":"")+RecitationDownloads.NAMES[i],()->{if(id.equals(selected))return;preferences.edit().putString("reciter",id).putBoolean("chosen",true).apply();if(app.recitationActive)RecitationService.command(this,RecitationService.PLAY,app.recitationSurah,app.recitationAyah);audioControls(a);}));gap(page,8);}
+        for(int i=0;i<RecitationDownloads.IDS.length;i++){
+            String id=RecitationDownloads.IDS[i],name=RecitationDownloads.NAMES[i];boolean current=id.equals(selected);
+            TextView choice=button((current?"✓ ":"")+name,()->{if(id.equals(selected))return;preferences.edit().putString("reciter",id).putBoolean("chosen",true).apply();if(app.recitationActive)RecitationService.command(this,RecitationService.PLAY,app.recitationSurah,app.recitationAyah);audioControls(a);});
+            choice.setSelected(current);choice.setContentDescription(name+(current?", selected":""));page.addView(choice);gap(page,8);
+        }
         Switch mode=new Switch(this);mode.setText("Continue to the end of this Surah");mode.setTextColor(INK);mode.setMinHeight(dp(this,48));mode.setChecked(preferences.getBoolean("continuous",true));mode.setOnCheckedChangeListener((b,v)->preferences.edit().putBoolean("continuous",v).apply());page.addView(mode);
-        LinearLayout repeats=row(this);int[] repeatOptions={1,3,5};for(int i=0;i<repeatOptions.length;i++){int n=repeatOptions[i];TextView repeat=button("Repeat "+n+(preferences.getInt("repeat",1)==n?" ✓":""),()->{preferences.edit().putInt("repeat",n).apply();audioControls(a);});LinearLayout.LayoutParams repeatSize=new LinearLayout.LayoutParams(0,-2,1);if(i>0)repeatSize.setMarginStart(dp(this,6));repeats.addView(repeat,repeatSize);}page.addView(repeats);gap(page,12);
+        LinearLayout repeats=row(this);int[] repeatOptions={1,3,5};int selectedRepeat=preferences.getInt("repeat",1);
+        for(int i=0;i<repeatOptions.length;i++){int n=repeatOptions[i];boolean current=selectedRepeat==n;TextView repeat=button("Repeat "+n+(current?" ✓":""),()->{preferences.edit().putInt("repeat",n).apply();audioControls(a);});repeat.setSelected(current);repeat.setContentDescription("Repeat "+n+(current?", selected":""));LinearLayout.LayoutParams repeatSize=new LinearLayout.LayoutParams(0,-2,1);if(i>0)repeatSize.setMarginStart(dp(this,6));repeats.addView(repeat,repeatSize);}page.addView(repeats);gap(page,12);
         page.addView(primary("Play from "+a.surah+":"+a.number,()->{preferences.edit().putBoolean("chosen",true).apply();dialog.dismiss();playAyah(a);}));gap(page,8);
         if(app.recitationActive){
             LinearLayout transport=row(this);transport.setGravity(Gravity.CENTER);
@@ -1666,7 +1674,8 @@ public final class MainActivity extends Activity {
         }
     }
 
-    private LinearLayout sheet(String title){
+    private LinearLayout sheet(String title){return sheet(title,null);}
+    private LinearLayout sheet(String title,Runnable back){
         wordAudioPromptGeneration++;
         hidePeek();
         Dialog previous=activeDialog;activeDialog=null;if(previous!=null)previous.dismiss();
@@ -1678,7 +1687,11 @@ public final class MainActivity extends Activity {
             else{left=insets.getSystemWindowInsetLeft();right=insets.getSystemWindowInsetRight();bottom=insets.getSystemWindowInsetBottom();}
             view.setPadding(dp(this,22)+left,dp(this,18),dp(this,22)+right,dp(this,18)+bottom);return insets;
         });
-        LinearLayout bar=row(this);TextView heading=text(this,title,22,INK);bar.addView(heading,new LinearLayout.LayoutParams(0,-2,1));bar.addView(iconButton("close","Close",dialog::dismiss));outer.addView(bar);gap(outer,12);
+        LinearLayout bar=row(this);
+        if(back!=null){
+            View up=iconButton("back","Back",back);LinearLayout.LayoutParams upSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));upSize.setMarginEnd(dp(this,8));bar.addView(up,upSize);
+        }
+        TextView heading=text(this,title,22,INK);heading.setSingleLine(true);heading.setEllipsize(TextUtils.TruncateAt.END);bar.addView(heading,new LinearLayout.LayoutParams(0,-2,1));bar.addView(iconButton("close","Close",dialog::dismiss));outer.addView(bar);gap(outer,12);
         ScrollView scroll=new ScrollView(this);scroll.setFillViewport(false);LinearLayout inside=column(this);scroll.addView(inside);outer.addView(scroll,new LinearLayout.LayoutParams(-1,-2));
         dialog.setContentView(outer);Window w=dialog.getWindow();if(w!=null){w.setBackgroundDrawableResource(android.R.color.transparent);w.setDimAmount(.4f);w.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);w.setGravity(Gravity.BOTTOM);w.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);}
         dialog.show();Glass.reveal(outer);if(w!=null){w.setLayout(-1,-2);int max=(int)(getResources().getDisplayMetrics().heightPixels*.82);outer.post(()->{if(outer.getHeight()>max)w.setLayout(-1,max);});}
@@ -1996,7 +2009,7 @@ public final class MainActivity extends Activity {
     private TextWatcher watcher(Runnable action){return new TextWatcher(){public void beforeTextChanged(CharSequence s,int start,int count,int after){}public void onTextChanged(CharSequence s,int start,int before,int count){action.run();}public void afterTextChanged(Editable e){}};}
     private void searchScreen(){
         captureReaderPosition();readerScroll=null;restoringReader=null;readerVerses.clear();readerPlayButtons.clear();readerBookmarkButtons.clear();evidenceControls.clear();hidePeek();searching=true;layout.removeAllViews();operationBanner=null;wordAudioReaderButton=null;
-        header=row(this);pad(header,16,10);layout.addView(header);header.addView(iconButton("back","Back to reading",this::show));
+        header=row(this);pad(header,16,10);layout.addView(header);header.addView(iconButton("back","Back",this::show));
         TextView title=text(this,"Search Quran & Hadith",20,INK);header.addView(title,new LinearLayout.LayoutParams(0,-2,1));
         header.addView(iconButton("share","Share search results as PDF",()->{
             if(quranHits.isEmpty()&&hadithHits.isEmpty()){toast("Search first, then share results");return;}
@@ -2017,10 +2030,13 @@ public final class MainActivity extends Activity {
                 if(searchScope==scope)return;
                 searchScope=scope;
                 query.setHint(searchScope==UnifiedQuery.HADITH?(app.hadith==null?"Arabic Hadith text or collection/reference":app.hadith.searchHint()):"Paste any remembered text · Arabic, Hindi, Hinglish, English or reference");
-                for(int j=0;j<scopeChips.length;j++)if(scopeChips[j]!=null)
-                    scopeChips[j].setText((searchScope==j?"✓ ":"")+scopes[j]);
+                for(int j=0;j<scopeChips.length;j++)if(scopeChips[j]!=null){
+                    boolean selected=searchScope==j;scopeChips[j].setText((selected?"✓ ":"")+scopes[j]);
+                    scopeChips[j].setSelected(selected);scopeChips[j].setContentDescription(scopes[j]+(selected?", selected":""));
+                }
                 Runnable rerun=rerunSearch[0];if(rerun!=null)rerun.run();
             });
+            boolean selected=searchScope==i;chip.setSelected(selected);chip.setContentDescription(scopes[i]+(selected?", selected":""));
             scopeChips[i]=chip;chips.addView(chip,new LinearLayout.LayoutParams(0,-2,1));
         }
         fieldContainer.addView(chips);gap(fieldContainer,8);fieldContainer.addView(button("Voice search",this::voiceSearch));
@@ -2199,9 +2215,9 @@ public final class MainActivity extends Activity {
         gap(page,12);page.addView(label("WORD MEANING LANGUAGE"));gap(page,8);
         LinearLayout langs=row(this);
         for(String lang:new String[]{"hi","ur","en"}){
-            String name=lang.equals("hi")?"हिन्दी":lang.equals("ur")?"اردو":"English";
-            TextView b=button(name+(language.equals(lang)?" ✓":""),()->{language=lang;learning.set("language",lang);settings();});
-            langs.addView(b,new LinearLayout.LayoutParams(0,-2,1));
+            String name=lang.equals("hi")?"हिन्दी":lang.equals("ur")?"اردو":"English";boolean current=language.equals(lang);
+            TextView b=button(name+(current?" ✓":""),()->{language=lang;learning.set("language",lang);settings();});
+            b.setSelected(current);b.setContentDescription(name+(current?", selected":""));langs.addView(b,new LinearLayout.LayoutParams(0,-2,1));
         }
         page.addView(langs);gap(page,14);
 
@@ -2219,8 +2235,8 @@ public final class MainActivity extends Activity {
         page.addView(settingsRow("share","Open in other apps",()->{if(app.ambientRunning){settingsDialog.dismiss();openOtherApps();}else ambientSettings();}));gap(page,12);
 
         page.addView(settingsRow("book","Sources & licenses",this::sources));gap(page,9);
-        page.addView(settingsRow("download","Export learning",this::backup));gap(page,9);
-        page.addView(settingsRow("cards","Backup & restore",this::restorePicker));gap(page,9);
+        page.addView(settingsRow("download","Export backup",this::backup));gap(page,9);
+        page.addView(settingsRow("cards","Restore backup",this::restorePicker));gap(page,9);
         page.addView(settingsRow("bookmark","Study & collections",this::studyLibrary));gap(page,9);
         page.addView(settingsRow("copy","Translation drafts",this::translationDrafts));gap(page,9);
         page.addView(settingsRow("close","Clear search history",()->new AlertDialog.Builder(this).setTitle("Clear search history?")
