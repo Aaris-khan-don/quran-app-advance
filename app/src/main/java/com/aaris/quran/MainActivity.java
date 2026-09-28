@@ -354,7 +354,7 @@ public final class MainActivity extends Activity {
         Glass.Icon glyph=new Glass.Icon(this,icon);glyph.color=MINT;LinearLayout.LayoutParams gp=new LinearLayout.LayoutParams(dp(this,28),dp(this,28));gp.gravity=Gravity.CENTER;box.addView(glyph,gp);
         TextView name=text(this,title,13,INK);name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));name.setGravity(Gravity.CENTER);box.addView(name);
         if(meta!=null&&!meta.isEmpty()){TextView small=text(this,meta,10,MUTED);small.setGravity(Gravity.CENTER);box.addView(small);}
-        box.setContentDescription(title+(meta==null||meta.isEmpty()?"":", "+meta));box.setOnClickListener(v->click.run());Glass.motion(box);return box;
+        box.setContentDescription(title+(meta==null||meta.isEmpty()?"":", "+meta));box.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(box);return box;
     }
     private View actionChip(String icon,String title,Runnable click){
         return actionChip(icon,title,click,false);
@@ -921,8 +921,8 @@ public final class MainActivity extends Activity {
         readerScroll.setOnScrollChangeListener((View v,int x,int y,int oldX,int oldY)->{if(y!=oldY)hidePeek();});
         enableReaderSwipe();
         if(!quietReader){
-            HorizontalScrollView quickActions=new HorizontalScrollView(this);quickActions.setHorizontalScrollBarEnabled(false);quickActions.setClipToPadding(false);quickActions.setOverScrollMode(View.OVER_SCROLL_NEVER);
-            LinearLayout tools=row(this);
+            HorizontalScrollView quickActions=new HorizontalScrollView(this);quickActions.setHorizontalScrollBarEnabled(false);quickActions.setClipToPadding(false);quickActions.setOverScrollMode(View.OVER_SCROLL_NEVER);quickActions.setHorizontalFadingEdgeEnabled(true);quickActions.setFadingEdgeLength(dp(this,22));
+            LinearLayout tools=row(this);tools.setPadding(0,0,dp(this,8),0);
             View readingStyle=actionChip("text","Style",this::appearanceStudio);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(-2,-2);styleSize.setMarginEnd(dp(this,8));tools.addView(readingStyle,styleSize);
             View focus=actionChip("moon","Focus",()->{quietReader=true;show();});LinearLayout.LayoutParams focusSize=new LinearLayout.LayoutParams(-2,-2);focusSize.setMarginEnd(dp(this,8));tools.addView(focus,focusSize);
             LinearLayout audioChip=(LinearLayout)actionChip("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));wordAudioReaderButton=(TextView)audioChip.getChildAt(1);tools.addView(audioChip,new LinearLayout.LayoutParams(-2,-2));
@@ -932,7 +932,7 @@ public final class MainActivity extends Activity {
         TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
         TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
         TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        TextView interaction=text(this,"Tap a word for meaning · Listen plays the ayah · ⋯ More actions · Swipe ↔ pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);
+        if(!quietReader){TextView interaction=text(this,"Tap words for meaning · Swipe to change pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);}else gap(page,14);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
@@ -950,7 +950,7 @@ public final class MainActivity extends Activity {
             View.OnLongClickListener ayahLongPress=v->{v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);ayahActions(a);return true;};
             panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);
             LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
-            LinearLayout play=(LinearLayout)primaryActionChip("play","Listen",()->toggleReaderPlayback(a));
+            LinearLayout play=(LinearLayout)primaryActionChip("play","Play",()->toggleReaderPlayback(a));
             play.setTag(recitationOffline?Boolean.TRUE:Boolean.FALSE);readerPlayButtons.put(a.id,play);recitationPlayButtons.add(play);
             LinearLayout.LayoutParams playSize=new LinearLayout.LayoutParams(-2,dp(this,48));playSize.setMarginEnd(dp(this,6));bar.addView(play,playSize);
             FrameLayout bookmark=(FrameLayout)iconButton("bookmark","Save ayah",()->{});
@@ -977,8 +977,10 @@ public final class MainActivity extends Activity {
         View next=iconButton("next",hasNext?"Next Quran page":"End of Quran",()->moveReaderPage(1));
         next.setEnabled(hasNext);next.setAlpha(hasNext?1f:.42f);
         pager.addView(next,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));page.addView(pager);gap(page,12);
-        page.addView(settingsRow("clock","Recall companion · Timer",this::ambientSettings));gap(page,12);
-        TextView source=text(this,"Tanzil Project · Uthmani 1.1",11,MUTED);source.setGravity(Gravity.CENTER);source.setMinimumHeight(dp(this,48));source.setFocusable(true);source.setContentDescription("Quran source · Tanzil Project · Uthmani 1.1 · Open source details");source.setTooltipText("Open source details");source.setOnClickListener(v->sources());Glass.motion(source);page.addView(source);gap(page,12);
+        if(!quietReader){
+            page.addView(settingsRow("clock","Recall companion · Timer",this::ambientSettings));gap(page,12);
+            TextView source=text(this,"Tanzil Project · Uthmani 1.1",11,MUTED);source.setGravity(Gravity.CENTER);source.setMinimumHeight(dp(this,48));source.setFocusable(true);source.setContentDescription("Quran source · Tanzil Project · Uthmani 1.1 · Open source details");source.setTooltipText("Open source details");source.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);sources();});Glass.motion(source);page.addView(source);gap(page,12);
+        }
         if(quietReader)bottom.setVisibility(View.GONE);
         restoreReaderPosition();prefetchReaderNeighbors();
     }
@@ -1082,12 +1084,12 @@ public final class MainActivity extends Activity {
                 icon.color=current?Appearance.readable(appearance.accent,appearance.buttonSurface()):appearance.buttonInk();
                 icon.invalidate();
             }
-            String visible=current?(paused?"Resume":"Pause"):"Listen";
+            String visible=current?(paused?"Resume":"Pause"):"Play";
             if(offline&&!current)visible+=" ✓";
             if(button.getChildCount()>1&&button.getChildAt(1) instanceof TextView)((TextView)button.getChildAt(1)).setText(visible);
             int split=id.lastIndexOf(':');
             String number=split>=0?id.substring(split+1):id;
-            String action=current?(paused?"Resume":"Pause"):"Listen to";
+            String action=current?(paused?"Resume":"Pause"):"Play";
             String description=action+" ayah "+number+(offline?" · Surah downloaded":"");
             button.setContentDescription(description);
             button.setTooltipText(description);
