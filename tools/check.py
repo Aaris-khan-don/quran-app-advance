@@ -56,7 +56,8 @@ def main():
     quran_text_source = (ROOT / 'app/src/main/java/com/aaris/quran/QuranText.java').read_text(encoding='utf-8')
     assert "id 'com.android.lint' version '8.9.2' apply false" in root_build_text, 'Core lint must stay pinned to the reviewed Android plugin version'
     assert "id 'com.android.lint'" in core_build_text, 'Core search/evidence sources must not be excluded from lint'
-    assert 'android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE' in quran_text_source, 'Quran text wrapping must use the constant accepted by the Android SDK lint contract'
+    assert 'setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE)' in quran_text_source, 'Quran text wrapping must use the minSdk-safe TextView break strategy constant'
+    assert 'android.graphics.text.LineBreaker.BREAK_STRATEGY_SIMPLE' not in quran_text_source, 'Quran text wrapping must not reference the API-29-only LineBreaker constant on minSdk 26'
     glass_source = (ROOT / 'app/src/main/java/com/aaris/quran/Glass.java').read_text(encoding='utf-8')
     assert 'final Path path=new Path()' in glass_source and 'Path a=path;a.reset();' in glass_source, 'Frequently redrawn icons must reuse their Path instead of allocating one per frame'
     assert workflow_text.count('./gradlew --no-daemon --no-parallel') >= 3 and '--max-workers=1' in workflow_text, 'Large offline assets must package in isolated bounded-memory Gradle phases'
