@@ -1000,7 +1000,7 @@ public final class MainActivity extends Activity {
         info.setOnClickListener(v->{
             if(app==null||content==null)return;
             Ayah current=content.ayah("Q:"+app.recitationSurah+":"+app.recitationAyah);
-            if(current!=null)audioControls(current);
+            if(current!=null){v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);audioControls(current);}
         });
         Glass.motion(info);bar.addView(info,new LinearLayout.LayoutParams(0,-2,1));
 
@@ -1281,13 +1281,21 @@ public final class MainActivity extends Activity {
         page.addView(primary("Play from "+a.surah+":"+a.number,()->{preferences.edit().putBoolean("chosen",true).apply();dialog.dismiss();playAyah(a);}));gap(page,8);
         if(app.recitationActive){
             LinearLayout transport=row(this);transport.setGravity(Gravity.CENTER);
-            View previous=iconButton("back","Previous ayah",()->RecitationService.command(this,RecitationService.PREVIOUS,a.surah,a.number));
-            View toggle=primaryIconButton(app.recitationPaused?"play":"pause",app.recitationPaused?"Resume recitation":"Pause recitation",()->RecitationService.command(this,RecitationService.PAUSE,a.surah,a.number));
-            View next=iconButton("next","Next ayah",()->RecitationService.command(this,RecitationService.NEXT,a.surah,a.number));
+            int transportSurah=Math.max(1,Math.min(114,app.recitationSurah));
+            int transportAyah=Math.max(1,Math.min(content.surah(transportSurah).count,app.recitationAyah));
+            boolean canPrevious=transportSurah>1||transportAyah>1;
+            boolean canNext=transportSurah<114||transportAyah<content.surah(transportSurah).count;
+            View previous=iconButton("back",canPrevious?"Previous ayah":"Start of Quran",()->RecitationService.command(this,RecitationService.PREVIOUS,app.recitationSurah,app.recitationAyah));
+            View toggle=primaryIconButton(app.recitationPaused?"play":"pause",app.recitationPaused?"Resume recitation":"Pause recitation",()->RecitationService.command(this,RecitationService.PAUSE,app.recitationSurah,app.recitationAyah));
+            View next=iconButton("next",canNext?"Next ayah":"End of Quran",()->RecitationService.command(this,RecitationService.NEXT,app.recitationSurah,app.recitationAyah));
+            View stop=iconButton("stop","Stop recitation",()->stopService(new Intent(this,RecitationService.class)));
+            previous.setEnabled(canPrevious);previous.setAlpha(canPrevious?1f:.42f);
+            next.setEnabled(canNext);next.setAlpha(canNext?1f:.42f);
             LinearLayout.LayoutParams previousSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));previousSize.setMarginEnd(dp(this,10));transport.addView(previous,previousSize);
             transport.addView(toggle,new LinearLayout.LayoutParams(dp(this,56),dp(this,56)));
             LinearLayout.LayoutParams nextSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));nextSize.setMarginStart(dp(this,10));transport.addView(next,nextSize);
-            page.addView(transport);gap(page,8);page.addView(button("Stop playback",()->stopService(new Intent(this,RecitationService.class))));
+            LinearLayout.LayoutParams stopSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));stopSize.setMarginStart(dp(this,8));transport.addView(stop,stopSize);
+            page.addView(transport);
         }
         gap(page,12);recitationDownloadStatus=text(this,app.recitationDownloads.progress,13,MUTED);page.addView(recitationDownloadStatus);
         recitationPauseButton=button("Pause reciter download",this::pauseRecitationDownload);page.addView(recitationPauseButton);
