@@ -986,7 +986,7 @@ public final class MainActivity extends Activity {
             verse.setLongClickable(true);verse.setOnLongClickListener(ayahLongPress);readerVerses.put(a.id,verse);panel.addView(verse,new LinearLayout.LayoutParams(-1,-2));
             renderTranslation(panel,pageTranslations.get(a.id));
             for(ContentStore.Word w:words){Recall.State memory=learningStates.get(w.id);if(memory!=null&&memory.active&&memory.reviews>0&&memory.due<=recallNow){
-                gap(panel,12);TextView recall=button("Selected word · Review meaning",()->review(w.id));panel.addView(recall);break;
+                gap(panel,12);TextView recall=button("Review due word",()->review(w.id));panel.addView(recall);break;
             }}
         }
         refreshReaderPlaybackUi();
@@ -1015,7 +1015,7 @@ public final class MainActivity extends Activity {
         });
         bar.addView(recitationBannerPrevious,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
 
-        LinearLayout info=column(this);pad(info,8,0);info.setFocusable(true);info.setClickable(true);
+        LinearLayout info=column(this);pad(info,10,4);info.setMinimumHeight(dp(this,48));info.setGravity(Gravity.CENTER_VERTICAL);info.setFocusable(true);info.setClickable(true);info.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));
         recitationBannerEyebrow=text(this,"NOW PLAYING",9,MUTED);recitationBannerEyebrow.setLetterSpacing(.14f);info.addView(recitationBannerEyebrow);
         recitationBannerLabel=text(this,"",13,INK);recitationBannerLabel.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
         recitationBannerLabel.setSingleLine(true);recitationBannerLabel.setEllipsize(TextUtils.TruncateAt.END);info.addView(recitationBannerLabel);
@@ -1025,7 +1025,7 @@ public final class MainActivity extends Activity {
             Ayah current=content.ayah("Q:"+app.recitationSurah+":"+app.recitationAyah);
             if(current!=null){v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);audioControls(current);}
         });
-        Glass.motion(info);bar.addView(info,new LinearLayout.LayoutParams(0,-2,1));
+        Glass.motion(info);LinearLayout.LayoutParams infoSize=new LinearLayout.LayoutParams(0,-2,1);infoSize.setMarginStart(dp(this,4));infoSize.setMarginEnd(dp(this,4));bar.addView(info,infoSize);
 
         recitationBannerToggle=(FrameLayout)primaryIconButton("pause","Pause recitation",()->{
             if(app!=null&&app.recitationActive)RecitationService.command(this,RecitationService.PAUSE,app.recitationSurah,app.recitationAyah);
@@ -1053,7 +1053,7 @@ public final class MainActivity extends Activity {
                 else if(loading)bannerLabel=bannerLabel.substring("Loading · ".length());
                 if(recitationBannerEyebrow!=null)recitationBannerEyebrow.setText(paused?"PAUSED":loading?"LOADING":"NOW PLAYING");
                 if(recitationBannerLabel!=null)recitationBannerLabel.setText(bannerLabel);
-                if(recitationBannerInfo!=null)recitationBannerInfo.setContentDescription((paused?"Paused. ":loading?"Loading. ":"Playing. ")+"Open recitation controls. "+bannerLabel);
+                if(recitationBannerInfo!=null){String infoDescription=(paused?"Paused. ":loading?"Loading. ":"Playing. ")+"Open recitation controls. "+bannerLabel;recitationBannerInfo.setContentDescription(infoDescription);recitationBannerInfo.setTooltipText(infoDescription);}
                 if(recitationBannerToggle!=null&&recitationBannerToggle.getChildCount()>0&&recitationBannerToggle.getChildAt(0) instanceof Glass.Icon){
                     ((Glass.Icon)recitationBannerToggle.getChildAt(0)).setType(paused?"play":"pause");
                     String toggleDescription=paused?"Resume recitation":"Pause recitation";
@@ -1860,8 +1860,8 @@ public final class MainActivity extends Activity {
     }
     private void bookmarks(){
         LinearLayout page=sheet("Bookmarks");List<String> ids=learning.bookmarks();
-        if(ids.isEmpty())caption(page,"Use an ayah menu to add bookmarks.");
-        for(String id:ids){Ayah a=content.ayah(id);if(a==null)continue;page.addView(button(content.surah(a.surah).name+" · "+a.number,()->{activeDialog.dismiss();open(a.surah,a.number);}));gap(page,10);}
+        if(ids.isEmpty())caption(page,"Tap the bookmark icon on any ayah to save it here.");
+        for(String id:ids){Ayah a=content.ayah(id);if(a==null)continue;page.addView(settingsRow("bookmark",content.surah(a.surah).name+" · Ayah "+a.number,()->{activeDialog.dismiss();open(a.surah,a.number);}));gap(page,10);}
     }
     private void map(){
         heading("LEARN · REVIEW · REMEMBER","Recall");LinearLayout page=scrollBody();Map<String,Recall.State> states=learning.states();
