@@ -1368,12 +1368,15 @@ public final class MainActivity extends Activity {
     }
     private void translationSettings(){
         LinearLayout page=sheet("Translation");Dialog dialog=activeDialog;dialog.setOnDismissListener(d->{if(activeDialog==dialog){activeDialog=null;show();}});
-        caption(page,"A full translation below every ayah. Tap Arabic words for their separate word meanings.");gap(page,12);
+        caption(page,"Choose the translation shown below each ayah.");gap(page,12);
         if(app.translations==null){caption(page,"The translation pack could not be opened. Arabic reading is available.");return;}
-        for(TranslationStore.Edition e:app.translations.editions){page.addView(button((translationId.equals(e.id)?"✓ ":"")+e.title,()->{translationId=e.id;learning.set("translation_edition",e.id);dialog.dismiss();}));gap(page,8);caption(page,e.description+" · v"+e.version);}
-        gap(page,14);caption(page,"Translation speech uses installed device voices. It is not the translator's recorded voice.");
-        page.addView(button("Choose device voice · Hear sample",()->{stopService(new Intent(this,RecitationService.class));translationSpeech.chooseVoice(this,app.translations.get(translationId,"Q:1:1"));}));
-        gap(page,14);caption(page,"Reading script: original. Hindi uses देवनागरी, Urdu uses اردو, English uses Roman letters. A reviewed Urdu-to-Devanagari edition is not installed.");
+        for(TranslationStore.Edition e:app.translations.editions){
+            page.addView(button((translationId.equals(e.id)?"✓ ":"")+e.title,()->{translationId=e.id;learning.set("translation_edition",e.id);dialog.dismiss();}));
+            gap(page,8);
+        }
+        gap(page,8);
+        page.addView(button("Translation voice · Hear sample",()->{stopService(new Intent(this,RecitationService.class));translationSpeech.chooseVoice(this,app.translations.get(translationId,"Q:1:1"));}));
+        gap(page,12);caption(page,"Reading script · Hindi देवनागरी · Urdu اردو · English Roman");
     }
     private void captureReaderPosition(){
         if(readerScroll==null||readerScroll==restoringReader||!readerScroll.isAttachedToWindow()||readerVerses.isEmpty())return;
