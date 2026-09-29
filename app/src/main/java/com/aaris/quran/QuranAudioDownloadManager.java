@@ -15,8 +15,6 @@ final class QuranAudioDownloadManager {
         void onComplete();
         void onError(int surah,String message);
     }
-    private static final String REPO="warishakhan3548-hash/updating-repository";
-    private static final String REVISION=QuranAudioStore.SOURCE_REVISION;
     private static final int CONNECT_TIMEOUT_MS=20_000;
     private static final int READ_TIMEOUT_MS=60_000;
     private static final int MAX_ATTEMPTS=3;
