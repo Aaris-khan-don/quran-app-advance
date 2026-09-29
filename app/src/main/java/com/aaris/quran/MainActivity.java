@@ -144,7 +144,7 @@ public final class MainActivity extends Activity {
     private ProgressBar premiumSpinner(){
         ProgressBar spinner=new ProgressBar(this);
         spinner.setIndeterminate(true);
-        if(Build.VERSION.SDK_INT>=21)spinner.setIndeterminateTintList(android.content.res.ColorStateList.valueOf(MINT));
+        spinner.setIndeterminateTintList(android.content.res.ColorStateList.valueOf(MINT));
         spinner.setContentDescription("Loading");
         return spinner;
     }
