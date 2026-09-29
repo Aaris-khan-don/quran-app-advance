@@ -517,7 +517,7 @@ def main():
     current_recitation_verify = java_method('verifyCurrentRecitationState')
     reader_method = java_method('reader')
     assert 'int markedCompleteState(String reciter,int surah,int ayahs)' in recitation_downloads_text, 'Render hot paths need a non-blocking recitation completion tri-state'
-    assert 'completionCache.get(key)' in recitation_downloads_text and 'missingCompletions.contains(key)?0:-1' in recitation_downloads_text, 'Recitation tri-state must consult memory only and expose unknown without filesystem I/O'
+    assert 'verifiedCompletions.contains(key)' in recitation_downloads_text and 'missingCompletions.contains(key)||invalidCompletions.contains(key)?0:-1' in recitation_downloads_text, 'Recitation tri-state must expose complete only after strong whole-Surah verification and remain filesystem-free on render hot paths'
     assert 'markedComplete(' not in reader_method, 'Quran reader rendering must not parse recitation completion markers on the Android UI thread'
     assert 'markedCompleteState(' in reader_method and 'verifyReaderRecitationState(' in reader_method, 'Quran reader must render from cached recitation state and verify unknown state asynchronously'
     assert 'recitationStatusWorker.execute' in reader_recitation_verify and 'downloads.markedComplete(' in reader_recitation_verify, 'Reader recitation verification must use the dedicated background status worker'
@@ -531,7 +531,7 @@ def main():
     assert 'private volatile int recitationListGeneration;' in main_activity_text, 'Recitation status generation must be visible across UI and background threads'
     assert 'recitationListGeneration++' in recitation_controls and 'setOnDismissListener' in recitation_controls, 'Closing recitation controls must invalidate any stale background status scan'
     assert 'recitationStatusWorker.execute' in recitation_status, 'Recitation Surah status discovery must run off the Android UI thread'
-    assert 'markedComplete(' in recitation_status, 'Background recitation status discovery must use the existing verified completion marker'
+    assert 'markedComplete(' in recitation_status, 'Background recitation status discovery must perform strong whole-Surah verification'
     assert 'markedComplete(' not in recitation_rows, 'Rendering the 114-Surah download list must not perform filesystem status reads on the UI thread'
     assert '!list.isAttachedToWindow()' in recitation_rows, 'Detached recitation sheets must stop incremental row rendering'
     play_start = main_activity_text.index('    private void playAyah(Ayah a){')
@@ -550,6 +550,9 @@ def main():
     strong_ready_end = recitation_downloads_text.index('\n    private static final class ResumeState', strong_ready_start)
     strong_ready = recitation_downloads_text[strong_ready_start:strong_ready_end]
     assert 'verifiedAudioFile(audio,digest,lengths[i])' in strong_ready, 'Whole-Surah completion verification must bind every cached MP3 to its SHA-256 sidecar'
+    assert 'verifiedCompletions.add(key)' in strong_ready and 'invalidCompletions.add(key)' in strong_ready, 'Strong verification must be the only source of cached whole-Surah complete/invalid state'
+    assert 'boolean markedComplete(String reciter,int surah,int ayahs){return ready(reciter,surah,ayahs);}' in recitation_downloads_text, 'Background completion checks must never promote a bare complete.json marker into verified offline state'
+    assert 'verifiedCompletions.add(key)' not in ayah_ready, 'Verifying one ayah must never promote the entire Surah to downloaded'
     assert 'generation==wordAudioPlayGeneration' in play_flow and 'app.recitationDownloads==downloads' in play_flow, 'Async reciter verification must reject stale playback results'
     assert 'reciter.equals(verifiedReciter)' in play_flow, 'Changing reciter while verification is running must invalidate the old result'
     assert 'wordFallbackReady&&(verifiedReciter==null||!reciter.equals(verifiedReciter))' in play_flow, 'Reciter verification should run only when it can affect word-audio fallback selection'
