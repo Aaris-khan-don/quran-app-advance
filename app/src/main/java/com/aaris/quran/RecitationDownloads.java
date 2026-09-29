@@ -102,8 +102,11 @@ final class RecitationDownloads {
         if(verifiedCompletions.contains(key))return 1;
         return missingCompletions.contains(key)||invalidCompletions.contains(key)?0:-1;
     }
-    /** Worker-only whole-Surah check. A completion marker is metadata, never proof of MP3 integrity. */
-    boolean markedComplete(String reciter,int surah,int ayahs){return ready(reciter,surah,ayahs);}
+    /** Worker-only inventory check. Playback/active-Surah UI uses ready() for strong verification. */
+    boolean markedComplete(String reciter,int surah,int ayahs){
+        String key=completionKey(reciter,surah);
+        return !invalidCompletions.contains(key)&&completionLengths(reciter,surah,ayahs)!=null;
+    }
     private static boolean verifiedAudioFile(File audio,File digest,long expectedLength){
         if(!audio.isFile()||!digest.isFile()||(expectedLength>=0&&audio.length()!=expectedLength))return false;
         try{
@@ -118,10 +121,13 @@ final class RecitationDownloads {
      */
     boolean ayahReady(String reciter,Ayah ayah,int ayahs){
         if(ayah==null||ayah.number<1||ayah.number>ayahs)return false;
+        String key=completionKey(reciter,ayah.surah);
         File audio=file(reciter,ayah),digest=hashFile(reciter,ayah);
         long[] lengths=completionLengths(reciter,ayah.surah,ayahs);
         long expectedLength=lengths!=null&&ayah.number<lengths.length?lengths[ayah.number]:-1L;
-        return verifiedAudioFile(audio,digest,expectedLength);
+        boolean valid=verifiedAudioFile(audio,digest,expectedLength);
+        if(!valid){verifiedCompletions.remove(key);invalidCompletions.add(key);}
+        return valid;
     }
     /** Strong whole-Surah verification. Run on the download worker, never a render hot path. */
     boolean ready(String reciter,int surah,int ayahs){
