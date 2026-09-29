@@ -299,8 +299,10 @@ def main():
     hadith_store_text = (ROOT / 'app/src/main/java/com/aaris/quran/HadithStore.java').read_text(encoding='utf-8')
     quran_audio_store_text = (ROOT / 'app/src/main/java/com/aaris/quran/QuranAudioStore.java').read_text(encoding='utf-8')
     quran_audio_downloads_text = (ROOT / 'app/src/main/java/com/aaris/quran/QuranAudioDownloadManager.java').read_text(encoding='utf-8')
-    assert 'warishakhan3548-hash/updating-repository' not in quran_audio_downloads_text, 'Runtime audio downloader must not retain stale repository metadata from another account'
+    offline_contract_text = (ROOT / 'tools/check_offline_contract.py').read_text(encoding='utf-8')
     assert 'private static final String REPO=' not in quran_audio_downloads_text and 'private static final String REVISION=' not in quran_audio_downloads_text, 'Do not keep dead download-source constants outside the verified audio catalog'
+    assert 'runtime pack host repository changed' not in offline_contract_text, 'Offline contract must not bind runtime downloads to a dead Java constant'
+    assert 'release_base.startswith("https://github.com/Aaris-khan/quran-app-advance/releases/download/")' in offline_contract_text, 'Offline contract must bind runtime word-audio packs to this repository release host through the catalog'
     assert 'if(Build.VERSION.SDK_INT>=21)spinner.setIndeterminateTintList' not in main_activity_text, 'minSdk 26 must not retain obsolete API-21 spinner compatibility branches'
     word_audio_player_text = (ROOT / 'app/src/main/java/com/aaris/quran/WordAudioPlayer.java').read_text(encoding='utf-8')
     recitation_downloads_text = (ROOT / 'app/src/main/java/com/aaris/quran/RecitationDownloads.java').read_text(encoding='utf-8')
