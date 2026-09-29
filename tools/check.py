@@ -166,7 +166,7 @@ def main():
     for surah in range(1,115):
         key=f'{surah:03d}'; meta=audio_catalog['packs'][key]
         assert len(meta['sha256']) == 64 and int(meta['bytes']) > 64 and int(meta['words']) > 0
-        assert meta['url'].startswith('https://github.com/Aaris-khan/quran-app-advance/releases/download/')
+        assert meta['url'].startswith('https://github.com/Aaris-khan/financial-record-diarybook-last/releases/download/quran-word-audio-public-v1-9796e08/')
         assert meta['url'].endswith('/'+key+'.aqp')
 
     # Hadith is a separate optional immutable Arabic-only pack. A build must contain both files or neither.
@@ -302,7 +302,7 @@ def main():
     offline_contract_text = (ROOT / 'tools/check_offline_contract.py').read_text(encoding='utf-8')
     assert 'private static final String REPO=' not in quran_audio_downloads_text and 'private static final String REVISION=' not in quran_audio_downloads_text, 'Do not keep dead download-source constants outside the verified audio catalog'
     assert 'runtime pack host repository changed' not in offline_contract_text, 'Offline contract must not bind runtime downloads to a dead Java constant'
-    assert 'release_base.startswith("https://github.com/Aaris-khan/quran-app-advance/releases/download/")' in offline_contract_text, 'Offline contract must bind runtime word-audio packs to this repository release host through the catalog'
+    assert 'release_base.startswith("https://github.com/Aaris-khan/financial-record-diarybook-last/releases/download/quran-word-audio-public-v1-9796e08")' in offline_contract_text, 'Offline contract must bind runtime word-audio packs to the public distribution release through the catalog'
     assert 'if(Build.VERSION.SDK_INT>=21)spinner.setIndeterminateTintList' not in main_activity_text, 'minSdk 26 must not retain obsolete API-21 spinner compatibility branches'
     word_audio_player_text = (ROOT / 'app/src/main/java/com/aaris/quran/WordAudioPlayer.java').read_text(encoding='utf-8')
     recitation_downloads_text = (ROOT / 'app/src/main/java/com/aaris/quran/RecitationDownloads.java').read_text(encoding='utf-8')
