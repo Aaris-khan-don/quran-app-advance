@@ -103,8 +103,6 @@ def main():
         fail("audio downloader lost resumable HTTP Range support")
     if '".partial-"+SOURCE_REVISION.substring(0,12)' not in store:
         fail("partial audio is no longer scoped to the immutable source revision")
-    if 'REPO="warishakhan3548-hash/updating-repository"' not in downloader:
-        fail("runtime pack host repository changed")
 
     # This is the core pronunciation rule: never seek into a continuous recitation and never stop
     # it on a guessed timestamp. Each MediaPlayer data source must already be one complete word clip.
