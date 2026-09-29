@@ -1237,7 +1237,7 @@ public final class MainActivity extends Activity {
         if(downloads==null||ayahs==null||playButtons==null||ayahs.size()!=playButtons.size())return;
         try{
             app.recitationStatusWorker.execute(()->{
-                boolean offline=downloads.markedComplete(reciter,surah,ayahCount);
+                boolean offline=downloads.ready(reciter,surah,ayahCount);
                 ui.post(()->{
                     if(!offline||isDestroyed()||isFinishing()||app.recitationDownloads!=downloads||readerSurah!=surah||!pageId.equals(renderedPage))return;
                     String current=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
@@ -1479,7 +1479,7 @@ public final class MainActivity extends Activity {
         if(downloads==null)return;
         try{
             app.recitationStatusWorker.execute(()->{
-                boolean offline=downloads.markedComplete(reciter,surah,ayahCount);
+                boolean offline=downloads.ready(reciter,surah,ayahCount);
                 ui.post(()->{
                     if(isDestroyed()||isFinishing()||dialog==null||!dialog.isShowing()||app.recitationDownloads!=downloads)return;
                     String current=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
