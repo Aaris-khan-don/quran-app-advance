@@ -46,7 +46,7 @@ public final class MainActivity extends Activity {
     private final Map<String,FrameLayout> readerPlayButtons=new LinkedHashMap<>();
     private final Map<String,FrameLayout> readerBookmarkButtons=new LinkedHashMap<>();
     private QuranText selectedVerse;
-    private Dialog activeDialog;
+    private Dialog activeDialog,ayahActionDialog;
     private final Handler ui=new Handler(Looper.getMainLooper());
     private final AtomicInteger searchGeneration=new AtomicInteger();
     private final AtomicInteger readerPrefetchGeneration=new AtomicInteger();
@@ -64,13 +64,13 @@ public final class MainActivity extends Activity {
     private int libraryListGeneration;
     private boolean pendingAmbient,previewAmbient,ambientSheetRequested,resumed,ambientResumePending,openOtherAppsAfterAmbientStart;
     private Dialog restorePrompt;
-    private String searchQuery="",hadithQuery="";
+    private String searchQuery="",hadithQuery="",ayahActionListenId;
     private final List<HadithStore.Hit> hadithHits=new ArrayList<>();
     private final Set<String> selectedHadith=new LinkedHashSet<>();
     private final List<SearchEngine.Result> quranHits=new ArrayList<>();
     private int hadithTotal;
     private int searchScope=UnifiedQuery.ALL;
-    private LinearLayout recitationBanner,recitationBannerInfo,readerListenChip;
+    private LinearLayout recitationBanner,recitationBannerInfo,readerListenChip,ayahActionListen;
     private TextView recitationBannerEyebrow,recitationBannerLabel,operationBanner,recitationDownloadStatus,recitationPauseButton,wordAudioDownloadStatus,wordAudioPauseButton;
     private FrameLayout wordAudioReaderButton;
     private FrameLayout recitationBannerToggle;
@@ -381,12 +381,19 @@ public final class MainActivity extends Activity {
         row.setContentDescription(title);row.setTooltipText(title);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(row);return row;
     }
     private View quickAction(String icon,String title,String meta,Runnable click){
+        return quickAction(icon,title,meta,click,false);
+    }
+    private View primaryQuickAction(String icon,String title,String meta,Runnable click){
+        return quickAction(icon,title,meta,click,true);
+    }
+    private View quickAction(String icon,String title,String meta,Runnable click,boolean primary){
         LinearLayout box=column(this);box.setGravity(Gravity.CENTER);pad(box,8,10);box.setMinimumHeight(dp(this,82));
-        box.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));box.setFocusable(true);box.setClickable(true);
-        Glass.Icon glyph=new Glass.Icon(this,icon);glyph.color=MINT;LinearLayout.LayoutParams gp=new LinearLayout.LayoutParams(dp(this,28),dp(this,28));gp.gravity=Gravity.CENTER;box.addView(glyph,gp);
-        TextView name=text(this,title,13,INK);name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));name.setGravity(Gravity.CENTER);box.addView(name);
-        if(meta!=null&&!meta.isEmpty()){TextView small=text(this,meta,10,MUTED);small.setGravity(Gravity.CENTER);box.addView(small);}
-        box.setContentDescription(title+(meta==null||meta.isEmpty()?"":", "+meta));box.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(box);return box;
+        box.setBackground(Glass.touch(this,primary?Surface.Kind.PRIMARY:Surface.Kind.BUTTON,highContrast));box.setFocusable(true);box.setClickable(true);
+        int actionInk=primary?appearance.buttonInk():INK,glyphInk=primary?appearance.buttonInk():MINT,metaInk=primary?appearance.buttonInk():MUTED;
+        Glass.Icon glyph=new Glass.Icon(this,icon);glyph.color=glyphInk;LinearLayout.LayoutParams gp=new LinearLayout.LayoutParams(dp(this,28),dp(this,28));gp.gravity=Gravity.CENTER;box.addView(glyph,gp);
+        TextView name=text(this,title,13,actionInk);name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));name.setGravity(Gravity.CENTER);box.addView(name);
+        if(meta!=null&&!meta.isEmpty()){TextView small=text(this,meta,10,metaInk);small.setGravity(Gravity.CENTER);box.addView(small);}
+        box.setContentDescription(title+(meta==null||meta.isEmpty()?"":", "+meta));box.setTooltipText(title);box.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(box);return box;
     }
     private View actionChip(String icon,String title,Runnable click){
         return actionChip(icon,title,click,false);
@@ -1111,6 +1118,7 @@ public final class MainActivity extends Activity {
             }
         }
         refreshReaderPlaybackUi();
+        refreshAyahActionPlaybackUi();
     }
     private void toggleReaderPlayback(Ayah a){
         if(a==null||app==null)return;
@@ -1142,6 +1150,20 @@ public final class MainActivity extends Activity {
             Glass.Icon icon=(Glass.Icon)chip.getChildAt(0);icon.setType(currentPage&&!paused?"pause":"play");icon.color=appearance.buttonInk();icon.invalidate();
         }
         if(chip.getChildCount()>1&&chip.getChildAt(1) instanceof TextView)((TextView)chip.getChildAt(1)).setText(label);
+    }
+    private void refreshAyahActionPlaybackUi(){
+        LinearLayout action=ayahActionListen;String id=ayahActionListenId;Dialog dialog=ayahActionDialog;
+        if(action==null||id==null||dialog==null||!dialog.isShowing()||!action.isAttachedToWindow()||app==null||content==null)return;
+        Ayah a=content.ayah(id);if(a==null)return;
+        boolean active=app.recitationActive&&app.recitationSurah==a.surah&&app.recitationAyah==a.number;
+        boolean paused=active&&app.recitationPaused;
+        String title=active?(paused?"Resume":"Pause"):"Listen";
+        String description=(active?(paused?"Resume ayah ":"Pause ayah "):"Listen to ayah ")+a.number;
+        action.setSelected(active&&!paused);action.setContentDescription(description);action.setTooltipText(description);
+        if(action.getChildCount()>0&&action.getChildAt(0) instanceof Glass.Icon){
+            Glass.Icon icon=(Glass.Icon)action.getChildAt(0);icon.setType(active&&!paused?"pause":"play");icon.color=appearance.buttonInk();icon.invalidate();
+        }
+        if(action.getChildCount()>1&&action.getChildAt(1) instanceof TextView)((TextView)action.getChildAt(1)).setText(title);
     }
     private void refreshReaderPlaybackUi(){
         if(app==null)return;
@@ -1777,7 +1799,10 @@ public final class MainActivity extends Activity {
         String listenIcon=activeAyah&&!pausedAyah?"pause":"play";
 
         LinearLayout quick=row(this);quick.setGravity(Gravity.CENTER);
-        View listen=quickAction(listenIcon,listenTitle,"Ayah",()->{if(dialog!=null)dialog.dismiss();toggleReaderPlayback(a);});
+        View listen=primaryQuickAction(listenIcon,listenTitle,"Ayah",()->{if(dialog!=null)dialog.dismiss();toggleReaderPlayback(a);});
+        ayahActionDialog=dialog;ayahActionListen=(LinearLayout)listen;ayahActionListenId=a.id;
+        dialog.setOnDismissListener(d->{if(activeDialog==dialog)activeDialog=null;if(ayahActionDialog==dialog){ayahActionDialog=null;ayahActionListen=null;ayahActionListenId=null;}});
+        refreshAyahActionPlaybackUi();
         View bookmark=quickAction(saved?"bookmark-filled":"bookmark",saved?"Saved":"Save","Bookmark",()->{
             boolean nowSaved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,nowSaved);toast(nowSaved?"Bookmark saved":"Bookmark removed");if(dialog!=null)dialog.dismiss();
         });
