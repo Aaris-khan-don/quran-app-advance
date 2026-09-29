@@ -344,6 +344,11 @@ public final class MainActivity extends Activity {
         View first=button.getChildAt(0);
         if(first instanceof Glass.Icon)updateBookmarkButton(button,(Glass.Icon)first,saved);
     }
+    private void clearReaderRecitationOfflineState(int surah){
+        if(readerSurah!=surah)return;
+        for(FrameLayout play:readerPlayButtons.values())if(play!=null&&play.isAttachedToWindow())setReaderOfflineBadge(play,false);
+        refreshReaderPlaybackUi();
+    }
     private void setReaderOfflineBadge(FrameLayout button,boolean offline){
         if(button==null)return;
         button.setTag(offline?Boolean.TRUE:Boolean.FALSE);
@@ -1379,8 +1384,10 @@ public final class MainActivity extends Activity {
                 app.recitationStatusWorker.execute(()->{
                     boolean reciterOffline=downloads.ayahReady(reciter,a,ayahCount);
                     ui.post(()->{
-                        if(!isDestroyed()&&!isFinishing()&&generation==wordAudioPlayGeneration&&app.recitationDownloads==downloads)
-                            playAyah(a,generation,reciter,reciterOffline);
+                        if(isDestroyed()||isFinishing()||generation!=wordAudioPlayGeneration||app.recitationDownloads!=downloads)return;
+                        String currentReciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
+                        if(!reciterOffline&&reciter.equals(currentReciter))clearReaderRecitationOfflineState(a.surah);
+                        playAyah(a,generation,reciter,reciterOffline);
                     });
                 });
                 toast("Checking saved recitation…");
