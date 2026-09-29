@@ -1168,7 +1168,7 @@ public final class MainActivity extends Activity {
     }
     private void refreshRecitationControlsUi(){
         Dialog dialog=recitationControlsDialog;LinearLayout transport=recitationControlsTransport;TextView status=recitationControlsStatus;
-        if(dialog==null||transport==null||status==null||!dialog.isShowing()||!transport.isAttachedToWindow()||app==null||content==null)return;
+        if(dialog==null||transport==null||status==null||!dialog.isShowing()||app==null||content==null)return;
         boolean active=app.recitationActive;
         if(!active){
             status.setVisibility(View.GONE);transport.setVisibility(View.GONE);return;
@@ -1433,7 +1433,7 @@ public final class MainActivity extends Activity {
         int currentAyahCount=content.surah(a.surah).count;
         int offlineState=app.recitationDownloads.markedCompleteState(selected,a.surah,currentAyahCount);
         boolean offline=offlineState>0;
-        TextView currentRecitationStatus=text(this,offlineState<0?"Checking saved recitation…":offline?"✓ This Surah is downloaded for the selected reciter":"Play needs internet for ayahs not yet downloaded. Saved ayahs play offline.",12,MUTED);
+        TextView currentRecitationStatus=text(this,offlineState<0?"Checking saved recitation…":offline?"✓ This Surah is downloaded for the selected reciter":"Listening needs internet for ayahs not yet downloaded. Saved ayahs play offline.",12,MUTED);
         page.addView(currentRecitationStatus);
 
         LinearLayout surahDownloads=column(this);
