@@ -25,6 +25,8 @@ final class RecitationDownloads {
     private final Object playbackConnectionLock=new Object();
     private final Map<String,long[]> completionCache=new java.util.concurrent.ConcurrentHashMap<>();
     private final Set<String> missingCompletions=java.util.concurrent.ConcurrentHashMap.newKeySet();
+    private final Set<String> verifiedCompletions=java.util.concurrent.ConcurrentHashMap.newKeySet();
+    private final Set<String> invalidCompletions=java.util.concurrent.ConcurrentHashMap.newKeySet();
     private volatile boolean cancelled;
     private HttpURLConnection activeBatchConnection;
     private HttpURLConnection activePlaybackConnection;
@@ -74,7 +76,8 @@ final class RecitationDownloads {
     private File hashFile(String reciter,Ayah a){return new File(folder(reciter,a.surah),a.number+".sha256");}
     private String completionKey(String reciter,int surah){return valid(reciter)+":"+surah;}
     private void invalidateCompletion(String reciter,int surah){
-        String key=completionKey(reciter,surah);completionCache.remove(key);missingCompletions.remove(key);
+        String key=completionKey(reciter,surah);
+        completionCache.remove(key);missingCompletions.remove(key);verifiedCompletions.remove(key);invalidCompletions.remove(key);
     }
     private long[] completionLengths(String reciter,int surah,int ayahs){
         String key=completionKey(reciter,surah);long[] cached=completionCache.get(key);
@@ -96,12 +99,11 @@ final class RecitationDownloads {
      */
     int markedCompleteState(String reciter,int surah,int ayahs){
         String key=completionKey(reciter,surah);
-        long[] cached=completionCache.get(key);
-        if(cached!=null)return cached.length==ayahs+1?1:0;
-        return missingCompletions.contains(key)?0:-1;
+        if(verifiedCompletions.contains(key))return 1;
+        return missingCompletions.contains(key)||invalidCompletions.contains(key)?0:-1;
     }
-    /** Fast list-state check: parse a completion marker once per process, then use memory. */
-    boolean markedComplete(String reciter,int surah,int ayahs){return completionLengths(reciter,surah,ayahs)!=null;}
+    /** Worker-only whole-Surah check. A completion marker is metadata, never proof of MP3 integrity. */
+    boolean markedComplete(String reciter,int surah,int ayahs){return ready(reciter,surah,ayahs);}
     private static boolean verifiedAudioFile(File audio,File digest,long expectedLength){
         if(!audio.isFile()||!digest.isFile()||(expectedLength>=0&&audio.length()!=expectedLength))return false;
         try{
@@ -123,12 +125,17 @@ final class RecitationDownloads {
     }
     /** Strong whole-Surah verification. Run on the download worker, never a render hot path. */
     boolean ready(String reciter,int surah,int ayahs){
-        long[] lengths=completionLengths(reciter,surah,ayahs);if(lengths==null)return false;File directory=folder(reciter,surah);
+        String key=completionKey(reciter,surah);
+        long[] lengths=completionLengths(reciter,surah,ayahs);
+        if(lengths==null){verifiedCompletions.remove(key);return false;}
+        File directory=folder(reciter,surah);
         for(int i=1;i<=ayahs;i++){
             File audio=new File(directory,i+".mp3"),digest=new File(directory,i+".sha256");
-            if(!verifiedAudioFile(audio,digest,lengths[i]))return false;
+            if(!verifiedAudioFile(audio,digest,lengths[i])){
+                verifiedCompletions.remove(key);invalidCompletions.add(key);return false;
+            }
         }
-        return true;
+        invalidCompletions.remove(key);verifiedCompletions.add(key);return true;
     }
     private static final class ResumeState {
         final String validator;final long total;
