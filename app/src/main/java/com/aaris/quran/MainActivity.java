@@ -29,6 +29,9 @@ public final class MainActivity extends Activity {
     private Typeface arabicFont;
     private Appearance appearance;
     private String translationId="hindi_omari";
+    private boolean fatihaEasyHindi;
+    private ReadingAlignment fatihaAlignment;
+    private LinkedAyahTranslation activeLinkedTranslation;
     private int pendingVoiceScope=-1;
     private TranslationSpeech translationSpeech;
     private FrameLayout root,overlay;
@@ -214,6 +217,7 @@ public final class MainActivity extends Activity {
             content=app.content;learning=app.learning;recitationListener=this::refreshRecitation;app.recitationChanged=recitationListener;operationListener=this::refreshOperationUi;app.operationChanged=operationListener;researchPdfListener=this::deliverResearchPdfResult;app.researchPdfChanged=researchPdfListener;preparedExportListener=this::deliverPreparedExportResult;app.preparedExportChanged=preparedExportListener;restoreImportListener=this::deliverRestoreImportResult;app.restoreImportChanged=restoreImportListener;if(resumed){deliverResearchPdfResult();deliverPreparedExportResult();deliverRestoreImportResult();}
             hadithListener=()->{if(isDestroyed()||isFinishing())return;if(searching){String q=searchQuery.trim();if(!q.isEmpty()&&UnifiedQuery.parse(q,searchScope).hadith){Runnable refresh=activeSearchRefresh;if(refresh!=null)refresh.run();}}else if(tab==2)show();};app.hadithChanged=hadithListener;
             language=learning.get("language","hi");translationId=learning.get("translation_edition","hindi_omari");
+            fatihaEasyHindi=Boolean.parseBoolean(learning.get("fatiha_easy_hindi","true"));
             if(app.translations!=null){
                 TranslationStore.Edition preferred=app.translations.preferredEdition(translationId,language);
                 if(preferred!=null&&!preferred.id.equals(translationId)){
@@ -964,8 +968,18 @@ public final class MainActivity extends Activity {
             }
         });
     }
+    private boolean useFatihaHindi(){
+        return readerSurah==1&&fatihaEasyHindi&&"hindi_omari".equals(translationId);
+    }
+    private String readerTranslationLabel(){
+        if(useFatihaHindi())return "आसान हिंदी";
+        TranslationStore.Edition edition=app.translations==null?null:app.translations.edition(translationId);
+        return edition==null?"Translation":languageName(edition.language);
+    }
     private void reader(){
         ContentStore.Surah s=content.surah(readerSurah);
+        boolean linkedFatiha=useFatihaHindi();
+        if(linkedFatiha&&fatihaAlignment==null)fatihaAlignment=ReadingAlignment.loadFatiha(this);
         if(quietReader){
             LinearLayout focusHeader=column(this);pad(focusHeader,4,0);
             focusHeader.addView(label("FOCUS READING"));
@@ -975,10 +989,15 @@ public final class MainActivity extends Activity {
             header.addView(iconButton("close","Exit focus reading",()->{quietReader=false;show();}));
         }else{
             header.addView(iconButton("back","Surah list",()->{reading=false;show();}));
-            LinearLayout titles=column(this);pad(titles,12,0);titles.addView(label("QURAN · OFFLINE"));
-            TextView location=text(this,s.name+" · Ayahs "+readerStart+"–"+Math.min(s.count,readerStart+7),20,INK);
-            location.setSingleLine(true);location.setEllipsize(TextUtils.TruncateAt.END);location.setContentDescription(s.name+", ayahs "+readerStart+" to "+Math.min(s.count,readerStart+7));
-            titles.addView(location);header.addView(titles,new LinearLayout.LayoutParams(0,-2,1));
+            LinearLayout titles=column(this);pad(titles,12,0);
+            TextView location=text(this,s.name,23,INK);
+            location.setTypeface(Typeface.create("serif",Typeface.NORMAL));
+            location.setSingleLine(true);location.setEllipsize(TextUtils.TruncateAt.END);
+            titles.addView(location);
+            int last=Math.min(s.count,readerStart+7);
+            String range=readerStart==last?"Ayah "+readerStart:"Ayahs "+readerStart+"–"+last;
+            titles.addView(text(this,range+" of "+s.count,12,MUTED));
+            header.addView(titles,new LinearLayout.LayoutParams(0,-2,1));
             header.addView(iconButton("search","Search Quran",this::searchScreen));
         }
         LinearLayout page=scrollBody();pad(page,16,8);readerScroll=(ScrollView)page.getParent();renderedPage="Q:"+readerSurah+":"+readerStart;
@@ -991,13 +1010,28 @@ public final class MainActivity extends Activity {
             View readingStyle=iconButton("text","Reading style",this::appearanceStudio);LinearLayout.LayoutParams styleSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));styleSize.setMarginStart(dp(this,6));tools.addView(readingStyle,styleSize);
             View focus=iconButton("focus","Focus reading",()->{quietReader=true;show();});LinearLayout.LayoutParams focusSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));focusSize.setMarginStart(dp(this,6));tools.addView(focus,focusSize);
             wordAudioReaderButton=(FrameLayout)iconButton("download",wordAudioReaderLabel(readerSurah),()->audioSurahPrompt(readerSurah));LinearLayout.LayoutParams audioSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));audioSize.setMarginStart(dp(this,6));tools.addView(wordAudioReaderButton,audioSize);
-            page.addView(tools,new LinearLayout.LayoutParams(-1,-2));((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(tools);updateWordAudioReaderButton(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,8);
-            page.addView(settingsRow("text","Translation · "+(app.translations==null||app.translations.edition(translationId)==null?"Unavailable":languageName(app.translations.edition(translationId).language)),this::translationSettings));gap(page,14);
+            page.addView(tools,new LinearLayout.LayoutParams(-1,-2));((GestureScrollView)readerScroll).excludeHorizontalGestureRegion(tools);updateWordAudioReaderButton(wordAudioReaderButton,wordAudioReaderLabel(readerSurah));verifyWordAudioReaderState(readerSurah,wordAudioReaderButton);gap(page,5);
         }
-        TextView name=arabic(s.arabic,28);page.addView(name,new LinearLayout.LayoutParams(-1,-2));
-        TextView latin=text(this,s.name,24,INK);latin.setGravity(Gravity.CENTER);latin.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(latin);
-        TextView sub=text(this,s.meaning+"  ·  "+s.count+" ayahs",12,MUTED);sub.setGravity(Gravity.CENTER);page.addView(sub);gap(page,10);
-        if(!quietReader){TextView interaction=text(this,"Tap a word for meaning · Tap a card or ⋯ for ayah tools · Swipe sideways to turn pages",12,MUTED);interaction.setGravity(Gravity.CENTER);page.addView(interaction);gap(page,22);}else gap(page,14);
+        LinearLayout surahHeading=row(this);surahHeading.setGravity(Gravity.CENTER_VERTICAL);pad(surahHeading,3,0);
+        TextView name=arabic(s.arabic,31);
+        name.setIncludeFontPadding(false);
+        name.setLineSpacing(0,1f);
+        if(quietReader){
+            surahHeading.addView(name,new LinearLayout.LayoutParams(-1,-2));
+        }else{
+            String translationLabel=readerTranslationLabel();
+            TextView edition=button(translationLabel,this::translationSettings);
+            edition.setContentDescription("Translation · "+translationLabel);
+            surahHeading.addView(edition,new LinearLayout.LayoutParams(-2,-2));
+            name.setGravity(Gravity.START);
+            surahHeading.addView(name,new LinearLayout.LayoutParams(0,-2,1));
+        }
+        page.addView(surahHeading);
+        if(linkedFatiha&&!quietReader){
+            TextView interaction=text(this,"शब्द छुएँ · दबाकर उसका भाव पढ़ें",13,MUTED);
+            pad(interaction,3,2);page.addView(interaction);
+        }
+        gap(page,10);
         String reciter=RecitationDownloads.valid(getSharedPreferences("recitation",0).getString("reciter",RecitationDownloads.IDS[0]));
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
@@ -1011,22 +1045,43 @@ public final class MainActivity extends Activity {
         for(List<ContentStore.Word> words:pageWords.values())for(ContentStore.Word word:words)pageWordIds.add(word.id);
         Map<String,Recall.State> learningStates=learning.states(pageWordIds);long recallNow=System.currentTimeMillis();
         for(Ayah a:ayahs){
-            LinearLayout panel=card(page,Surface.Kind.MUSHAF);panel.setBackground(Glass.touch(this,Surface.Kind.MUSHAF,highContrast));Glass.cardMotion(panel);
+            LinearLayout panel=card(page,Surface.Kind.MUSHAF);pad(panel,16,12);
+            LinearLayout.LayoutParams cardSize=(LinearLayout.LayoutParams)panel.getLayoutParams();
+            cardSize.bottomMargin=dp(this,12);panel.setLayoutParams(cardSize);
+            panel.setBackground(Glass.touch(this,Surface.Kind.MUSHAF,highContrast));Glass.cardMotion(panel);
             View.OnLongClickListener ayahLongPress=v->{v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);ayahActions(a);return true;};
-            panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);panel.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);ayahActions(a);});panel.setTooltipText("Ayah actions");
-            LinearLayout bar=row(this);TextView reference=text(this,String.format(Locale.ROOT,"%d : %d",a.surah,a.number),12,MUTED);bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
+            panel.setLongClickable(true);panel.setOnLongClickListener(ayahLongPress);
+            panel.setOnClickListener(v->{
+                if(activeLinkedTranslation!=null&&activeLinkedTranslation.hasSelection()){hidePeek();return;}
+                v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);ayahActions(a);
+            });
+            panel.setTooltipText("Ayah actions");
+            LinearLayout bar=row(this);bar.setGravity(Gravity.CENTER_VERTICAL);
+            TextView reference=text(this,String.format(Locale.ROOT,"%d:%d",a.surah,a.number),13,GOLD);
+            reference.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+            reference.setContentDescription("Ayah "+a.surah+":"+a.number);
+            bar.addView(reference,new LinearLayout.LayoutParams(0,-2,1));
             FrameLayout play=(FrameLayout)primaryIconButton("play","Listen to ayah "+a.number+(recitationOffline?" · Surah downloaded":""),()->toggleReaderPlayback(a));
             setReaderOfflineBadge(play,recitationOffline);readerPlayButtons.put(a.id,play);recitationPlayButtons.add(play);
-            LinearLayout.LayoutParams playSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));playSize.setMarginEnd(dp(this,6));bar.addView(play,playSize);
+            LinearLayout.LayoutParams playSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));playSize.setMarginEnd(dp(this,5));bar.addView(play,playSize);
             FrameLayout bookmark=(FrameLayout)iconButton("bookmark","Save ayah",()->{});
             Glass.Icon bookmarkIcon=(Glass.Icon)bookmark.getChildAt(0);updateBookmarkButton(bookmark,bookmarkIcon,pageBookmarks.contains(a.id));readerBookmarkButtons.put(a.id,bookmark);
             bookmark.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);boolean saved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,saved);toast(saved?"Ayah saved":"Bookmark removed");});
             bar.addView(bookmark);
-            View menu=iconButton("more","Ayah "+a.number+": study, bookmark, meaning, recall and share",()->ayahActions(a));bar.addView(menu,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));panel.addView(bar);gap(panel,8);
+            View menu=iconButton("more","Ayah "+a.number+": study, bookmark, meaning, recall and share",()->ayahActions(a));bar.addView(menu,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));panel.addView(bar);gap(panel,5);
             List<ContentStore.Word> words=pageWords.getOrDefault(a.id,Collections.emptyList());
             QuranText verse=new QuranText(this,arabicFont,a,words,arabicSize,this::tapWord);verse.setReliefEnabled(!highContrast);verse.setLineSpacing(dp(this,appearance.spacing),1.08f);
             verse.setLongClickable(true);verse.setOnLongClickListener(ayahLongPress);readerVerses.put(a.id,verse);panel.addView(verse,new LinearLayout.LayoutParams(-1,-2));
-            renderTranslation(panel,pageTranslations.get(a.id));
+            LinkedAyahTranslation aligned=linkedFatiha?LinkedAyahTranslation.create(this,verse,words,
+                fatihaAlignment.verse(a.number),appearance,highContrast,this::selectLinkedWord,this::wordDetails):null;
+            if(aligned!=null){
+                View divider=new View(this);
+                divider.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+                divider.setBackgroundColor(Appearance.mix(appearance.effectiveSurface(),appearance.accent,.20f));
+                LinearLayout.LayoutParams rule=new LinearLayout.LayoutParams(-1,dp(this,1));
+                rule.topMargin=dp(this,3);rule.bottomMargin=dp(this,9);panel.addView(divider,rule);
+                panel.addView(aligned,new LinearLayout.LayoutParams(-1,-2));
+            }else renderTranslation(panel,pageTranslations.get(a.id));
             for(ContentStore.Word w:words){Recall.State memory=learningStates.get(w.id);if(memory!=null&&memory.active&&memory.reviews>0&&memory.due<=recallNow){
                 gap(panel,12);TextView recall=button("Review due word",()->review(w.id));panel.addView(recall);break;
             }}
@@ -1607,9 +1662,22 @@ public final class MainActivity extends Activity {
     private void translationSettings(){
         LinearLayout page=sheet("Translation");Dialog dialog=activeDialog;dialog.setOnDismissListener(d->{if(activeDialog==dialog){activeDialog=null;show();}});
         caption(page,"Choose the translation shown below each ayah.");gap(page,12);
-        if(app.translations==null){caption(page,"The translation pack could not be opened. Arabic reading is available.");return;}
+        if(readerSurah==1){
+            page.addView(button((useFatihaHindi()?"✓ ":"")+"आसान हिंदी · अल-फ़ातिहा",()->{
+                fatihaEasyHindi=true;translationId="hindi_omari";
+                learning.set("fatiha_easy_hindi","true");learning.set("translation_edition",translationId);dialog.dismiss();
+            }));
+            gap(page,8);
+        }
+        if(app.translations==null){caption(page,"The archived translations could not be opened.");return;}
         for(TranslationStore.Edition e:app.translations.editions){
-            page.addView(button((translationId.equals(e.id)?"✓ ":"")+e.title,()->{translationId=e.id;learning.set("translation_edition",e.id);dialog.dismiss();}));
+            boolean selected=translationId.equals(e.id)&&!useFatihaHindi();
+            page.addView(button((selected?"✓ ":"")+e.title,()->{
+                if(readerSurah==1&&"hindi_omari".equals(e.id)){
+                    fatihaEasyHindi=false;learning.set("fatiha_easy_hindi","false");
+                }
+                translationId=e.id;learning.set("translation_edition",e.id);dialog.dismiss();
+            }));
             gap(page,8);
         }
         gap(page,8);
@@ -1652,7 +1720,15 @@ public final class MainActivity extends Activity {
             }
         });
     }
+    private void selectLinkedWord(LinkedAyahTranslation owner,ContentStore.Word word,boolean fromArabic,boolean hold){
+        if(activeLinkedTranslation!=owner){hidePeek();activeLinkedTranslation=owner;}
+        if(owner.select(word,fromArabic,hold)){
+            if(fromArabic&&!hold)playWordAudio(word,false);
+            learning.event(word.id,hold?Recall.Kind.DEEP:Recall.Kind.PEEK,word.ayahId);
+        }
+    }
     private void hidePeek(){
+        if(activeLinkedTranslation!=null){activeLinkedTranslation.clearSelection();activeLinkedTranslation=null;}
         if(selectedWordId.isEmpty()&&selectedVerse==null&&(overlay==null||overlay.getChildCount()==0))return;
         selectedWordId="";
         if(selectedVerse!=null){selectedVerse.select(null);selectedVerse=null;}
@@ -2500,7 +2576,7 @@ public final class MainActivity extends Activity {
             catch(RejectedExecutionException rejected){app.publishRestoreImportFailure("Backup could not be read. Try again.");}
         }
     }
-    @Override public void onBackPressed(){if(overlay.getChildCount()>0){hidePeek();return;}if(searching){searchGeneration.incrementAndGet();cancelSearchWork();show();return;}if(quietReader){quietReader=false;show();return;}if(tab==1&&reading){reading=false;show();return;}if(tab!=1){tab=1;reading=true;show();return;}super.onBackPressed();}
+    @Override public void onBackPressed(){if((activeLinkedTranslation!=null&&activeLinkedTranslation.hasSelection())||overlay.getChildCount()>0){hidePeek();return;}if(searching){searchGeneration.incrementAndGet();cancelSearchWork();show();return;}if(quietReader){quietReader=false;show();return;}if(tab==1&&reading){reading=false;show();return;}if(tab!=1){tab=1;reading=true;show();return;}super.onBackPressed();}
 
     private JSONObject selectionOrigin(String origin){
         try{return new JSONObject().put("selection_origin",origin);}catch(JSONException e){throw new IllegalStateException(e);}
