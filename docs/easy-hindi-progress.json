@@ -1,15 +1,72 @@
 {
-  "phase": "AUTHORING_AND_ALIGNMENT_IN_PROGRESS",
-  "requestedAyahs": 1466,
-  "authoredAyahs": 868,
-  "surahCounts": {
-    "surah-002": 286,
-    "surah-003": 40,
-    "surah-004": 176,
-    "surah-005": 35,
-    "surah-007": 206,
-    "surah-008": 75,
-    "surah-009": 50
-  },
-  "defaultPackActivated": false
+  "phase": "COMPLETE_DEFAULT_PACK_ACTIVE",
+  "authoredAyahs": 1466,
+  "manuallyAlignedAyahs": 1466,
+  "defaultPackActivated": true,
+  "surahs": [
+    {
+      "surah": 2,
+      "authored": 286,
+      "manuallyAligned": 286,
+      "alignmentGroups": 5794
+    },
+    {
+      "surah": 3,
+      "authored": 200,
+      "manuallyAligned": 200,
+      "alignmentGroups": 3325
+    },
+    {
+      "surah": 4,
+      "authored": 176,
+      "manuallyAligned": 176,
+      "alignmentGroups": 3545
+    },
+    {
+      "surah": 5,
+      "authored": 120,
+      "manuallyAligned": 120,
+      "alignmentGroups": 2680
+    },
+    {
+      "surah": 6,
+      "authored": 165,
+      "manuallyAligned": 165,
+      "alignmentGroups": 2932
+    },
+    {
+      "surah": 7,
+      "authored": 206,
+      "manuallyAligned": 206,
+      "alignmentGroups": 3142
+    },
+    {
+      "surah": 8,
+      "authored": 75,
+      "manuallyAligned": 75,
+      "alignmentGroups": 1173
+    },
+    {
+      "surah": 9,
+      "authored": 129,
+      "manuallyAligned": 129,
+      "alignmentGroups": 2391
+    },
+    {
+      "surah": 10,
+      "authored": 109,
+      "manuallyAligned": 109,
+      "alignmentGroups": 1743
+    }
+  ],
+  "reviewStatus": "AI_AUTHORED_SOURCE_COMPARED; INDEPENDENT_AI_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED",
+  "totalAyahs": 1473,
+  "newAyahs": 1466,
+  "acceptedFatihaAyahs": 7,
+  "canonicalBodyWords": 28113,
+  "appVersion": "0.5.0",
+  "runtimeClauses": 4373,
+  "newAlignmentGroups": 26725,
+  "runtimeAlignmentGroups": 26754,
+  "reviewRecords": "docs/easy-hindi-reviews/"
 }
