@@ -398,7 +398,7 @@ def main():
     assert 'private LinearLayout sheet(String title){return sheet(title,null);}' in main_activity_text and 'private LinearLayout sheet(String title,Runnable back)' in main_activity_text and 'if(back!=null){' in main_activity_text and 'iconButton("back","Back",back)' in main_activity_text, 'Nested bottom sheets need one native icon-only back affordance while root sheets keep the existing close-only header'
     assert 'dialog.setOnDismissListener(d->{if(activeDialog==dialog)activeDialog=null;});' in main_activity_text, 'Generic bottom sheets must clear their active-dialog reference when dismissed so later actions never target stale UI state'
     assert 'LinearLayout page=sheet(title,()->hadithCollection(collectionId));' in main_activity_text and 'Runnable backToBook=()->hadithBook(collectionId,book);' in main_activity_text, 'Hadith collection and book hierarchy must remain navigable after opening deeper local evidence'
-    assert 'hadithRecordsPage(title,collectionId,bookId,chapterId,offset,back)' in main_activity_text and 'hadithRecord(record.id,returnToPage)' in main_activity_text and 'sheet("Hadith details",back)' in main_activity_text, 'Hadith pagination and record detail must preserve their parent navigation context'
+    assert 'hadithRecordsPage(title,collectionId,bookId,chapterId,offset,back)' in main_activity_text and 'hadithRecord(record.id,bookId,chapterId,returnToPage)' in main_activity_text and 'sheet("Hadith details",back,null,footer)' in main_activity_text, 'Hadith pagination and record detail must preserve their parent navigation context'
     assert 'Gravity.LEFT' not in main_activity_text and 'Gravity.RIGHT' not in main_activity_text, 'Main activity UI must use semantic START/END gravity so Arabic/Urdu and mirrored layouts stay coherent'
     assert '.leftMargin=' not in main_activity_text and '.rightMargin=' not in main_activity_text, 'Main activity spacing must use semantic start/end margins so mirrored layouts do not drift'
     assert 'Gravity.LEFT' not in appearance_studio_text and 'Gravity.RIGHT' not in appearance_studio_text, 'Appearance previews and selection badges must mirror through START/END rather than physical left/right'
@@ -468,7 +468,8 @@ def main():
     def java_method(name, return_type='void', marker=None):
         marker = marker or f'    private {return_type} {name}('
         start = main_activity_text.index(marker)
-        end = main_activity_text.find('\n    private ', start + len(marker))
+        indent = marker[:len(marker) - len(marker.lstrip())]
+        end = main_activity_text.find(f'\n{indent}private ', start + len(marker))
         return main_activity_text[start:] if end < 0 else main_activity_text[start:end]
     restore_import_delivery = java_method('deliverRestoreImportResult')
     assert 'QuranApp.RestoreImportResult result=app.peekRestoreImportResult();' in restore_import_delivery, 'Restore confirmation must read the retained validated backup instead of Activity-local state'
@@ -486,8 +487,12 @@ def main():
     today_method = java_method('today')
     assert 'final Ayah resumeTarget=resume;' in today_method and 'audioControls(resumeTarget)' in today_method, 'Today recitation controls must target the exact ayah shown in Where You Left Off'
     assert 'audioControls(content.ayah("Q:"+readerSurah+":"+readerStart))' not in today_method, 'Today recitation controls must not regress to the canonical 8-ayah page start'
-    for method in ('hadithCollection', 'hadithBook', 'hadithRecordsPage', 'hadithRecord'):
+    for method in ('hadithCollection', 'hadithBook', 'hadithRecordsPage'):
         assert 'hadithBrowseWorker.submit' in java_method(method), f'{method} must load Hadith data off the UI thread'
+    assert 'new HadithRecordReader(store,bookId,chapterId,back).load(id)' in java_method('hadithRecord'), 'Hadith details must open through the scoped reader'
+    hadith_reader_load = java_method('load', marker='        private void load(String id){')
+    assert 'hadithBrowseWorker.submit' in hadith_reader_load and 'store.neighbors(record,bookId,chapterId)' in hadith_reader_load, 'Hadith reader must load source data and neighbors off the UI thread'
+    assert 'liveHadithBrowse(generation,page)' in hadith_reader_load, 'Hadith reader must ignore stale loads'
     hadith_collection = java_method('hadithCollection')
     hadith_book = java_method('hadithBook')
     hadith_records_page = java_method('hadithRecordsPage')

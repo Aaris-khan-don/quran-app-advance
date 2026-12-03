@@ -22,6 +22,34 @@ public final class HadithRuntimeChecks {
         }
     }
 
+    private static void checkReaderNavigation(HadithStore store){
+        List<HadithStore.Record> first=store.records("bukhari",null,null,51,0);
+        check(first.size()==51,"The first reader page needs a following record");
+        HadithStore.Record firstRecord=first.get(0),secondRecord=first.get(1);
+        HadithStore.Record lastOnPage=first.get(49),firstOnNextPage=first.get(50);
+        int count=store.collection("bukhari").count;
+        List<HadithStore.Record> end=store.records("bukhari",null,null,2,count-2);
+        HadithStore.Record finalRecord=end.get(1);
+        SQLiteDatabase.fullRecordsRead.set(0);
+        HadithStore.Neighbors beginning=store.neighbors(firstRecord,null,null);
+        check(beginning.previousId==null&&secondRecord.id.equals(beginning.nextId),
+            "The first record must only advance within its collection");
+        HadithStore.Neighbors second=store.neighbors(secondRecord,null,null);
+        check(firstRecord.id.equals(second.previousId)&&first.get(2).id.equals(second.nextId),
+            "Previous and next must follow source order");
+        check(firstOnNextPage.id.equals(store.neighbors(lastOnPage,null,null).nextId)
+            &&lastOnPage.id.equals(store.neighbors(firstOnNextPage,null,null).previousId),
+            "Reader navigation stopped at a list page boundary");
+        HadithStore.Neighbors ending=store.neighbors(finalRecord,null,null);
+        check(end.get(0).id.equals(ending.previousId)&&ending.nextId==null,
+            "The final record must stop at the end of its collection");
+        HadithStore.Neighbors outsideBook=store.neighbors(firstRecord,"different-book",null);
+        HadithStore.Neighbors outsideChapter=store.neighbors(firstRecord,null,"different-chapter");
+        check(outsideBook.previousId==null&&outsideBook.nextId==null
+            &&outsideChapter.previousId==null&&outsideChapter.nextId==null,
+            "Reader navigation must respect its book and chapter scope");
+        check(SQLiteDatabase.fullRecordsRead.get()==0,"Neighbor lookup should only read record IDs");
+    }
     public static void main(String[] args)throws Exception{
         check(HadithStore.spellingSeeds("wrod").contains("word"),"Short transposition repair seed missing");
         Context context=new Context(new File(args[0]),new File(args[1]));
@@ -40,6 +68,7 @@ public final class HadithRuntimeChecks {
             }
             check(allRecords==store.recordCount&&coreRecords==62169,
                 "Collection totals must retain the full pinned Arabic core and Arabic evidence collection");
+            checkReaderNavigation(store);
 
             try(Cursor c=corpus.rawQuery(
                 "SELECT count(*) FROM sqlite_master WHERE type='table' AND name IN ('editorial_translation','search_context')",null)){
@@ -197,7 +226,7 @@ public final class HadithRuntimeChecks {
             check(SQLiteDatabase.cancellableQueries.get()>0,
                 "Runtime searches did not pass SQLite cancellation signals");
             System.out.println(
-                "Production HadithStore: Arabic-only content, references, Arabic search, pagination and cancellation: PASS");
+                "Production HadithStore: Arabic-only content, references, reader navigation, Arabic search, pagination and cancellation: PASS");
         }
     }
 }

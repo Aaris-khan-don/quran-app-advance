@@ -38,6 +38,13 @@ final class HadithStore implements AutoCloseable {
             chapterId=c.getString(3);number=c.getString(4);arabic=c.getString(5);sourceRef=c.getString(6);}
     }
 
+    static final class Neighbors {
+        final String previousId, nextId;
+        Neighbors(String previousId, String nextId) {
+            this.previousId=previousId;
+            this.nextId=nextId;
+        }
+    }
     private static final String RECORD_COLUMNS =
         "h.id,h.collection_id,h.book_id,h.chapter_id,h.record_number,h.arabic,h.source_ref";
     private SQLiteDatabase db;
@@ -223,11 +230,17 @@ final class HadithStore implements AutoCloseable {
         return out;
     }
 
-    List<Record> records(String collectionId,String bookId,String chapterId,int limit,int offset){
-        List<Record> out=new ArrayList<>();if(db==null)return out;
-        List<String> args=new ArrayList<>();StringBuilder where=new StringBuilder("h.collection_id=?");args.add(collectionId);
+    private static String recordScope(String collectionId,String bookId,String chapterId,List<String> args){
+        StringBuilder where=new StringBuilder("h.collection_id=?");
+        args.add(collectionId);
         if(bookId!=null){where.append(" AND h.book_id=?");args.add(bookId);}
         if(chapterId!=null){where.append(" AND h.chapter_id=?");args.add(chapterId);}
+        return where.toString();
+    }
+    List<Record> records(String collectionId,String bookId,String chapterId,int limit,int offset){
+        List<Record> out=new ArrayList<>();if(db==null)return out;
+        List<String> args=new ArrayList<>();
+        String where=recordScope(collectionId,bookId,chapterId,args);
         args.add(""+Math.max(1,Math.min(200,limit)));args.add(""+Math.max(0,offset));
         try(Cursor c=db.rawQuery("SELECT "+RECORD_COLUMNS+" FROM hadith h WHERE "+where+
             " ORDER BY h.rowid LIMIT ? OFFSET ?",args.toArray(new String[0]))){
@@ -236,6 +249,25 @@ final class HadithStore implements AutoCloseable {
         return out;
     }
 
+    /** Follow the same source order as the collection, book or chapter list. */
+    Neighbors neighbors(Record record,String bookId,String chapterId){
+        if(db==null||(bookId!=null&&!bookId.equals(record.bookId))
+            ||(chapterId!=null&&!chapterId.equals(record.chapterId)))return new Neighbors(null,null);
+        List<String> args=new ArrayList<>();
+        String where=recordScope(record.collectionId,bookId,chapterId,args);
+        args.add(record.id);
+        String[] bind=args.toArray(new String[0]);
+        return new Neighbors(neighborId(where,bind,false),neighborId(where,bind,true));
+    }
+    private String neighborId(String where,String[] args,boolean forward){
+        String comparison=forward?">":"<";
+        String order=forward?" ASC":" DESC";
+        try(Cursor c=db.rawQuery("SELECT h.id FROM hadith h WHERE "+where+
+            " AND h.rowid "+comparison+" (SELECT rowid FROM hadith WHERE id=?)"+
+            " ORDER BY h.rowid"+order+" LIMIT 1",args)){
+            return c.moveToFirst()?c.getString(0):null;
+        }
+    }
     Record record(String id){
         if(db==null)return null;
         try(Cursor c=db.rawQuery("SELECT "+RECORD_COLUMNS+" FROM hadith h WHERE h.id=?",
