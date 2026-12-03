@@ -11,7 +11,8 @@ import hashlib
 import json
 import copy
 from pathlib import Path
-from validate_easy_hindi import COUNTS, canonical_words, check_row, read_rows
+from validate_easy_hindi import (COUNTS, SURAHS, AUTHORED_SURAHS, AYAH_COUNT,
+                                 AUTHORED_AYAH_COUNT, canonical_words, check_row, read_rows)
 from easy_hindi_notes import enrich, lexical
 from easy_hindi_clauses import refine
 
@@ -117,9 +118,9 @@ def main():
     canonical = canonical_words(ROOT)
     staged = []
     manifest = {
-        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.0.0',
-        'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': 1473,
-        'newAyahCount': 1466, 'surahRange': [1, 10],
+        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.1.0',
+        'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': AYAH_COUNT,
+        'newAyahCount': AUTHORED_AYAH_COUNT, 'surahRange': [SURAHS[0], SURAHS[-1]],
         'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; INDEPENDENT_AI_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
         'arabicSource': 'https://tanzil.net/',
         'comparisonSources': ['Tanzil ur.jalandhry', 'QuranEnc hindi_omari', 'QuranEnc english_saheeh'],
@@ -129,7 +130,7 @@ def main():
     fatiha = fatiha_export(canonical)
     staged.append((EXPORT/'001.json', fatiha))
     manifest['fatihaExportSha256'] = hashlib.sha256(fatiha).hexdigest()
-    for surah in range(2, 11):
+    for surah in AUTHORED_SURAHS:
         path = SOURCE / f'surah-{surah:03d}.json'
         rows = read_rows(path)
         expected = [f'{surah}:{number}' for number in range(1, COUNTS[surah] + 1)]
@@ -171,7 +172,7 @@ def main():
         staged.append((EXPORT/f'{surah:03d}.json', encode(export)))
     manifest['newWordCount'] = sum(row['wordCount'] for row in manifest['surahs'])
     manifest['wordCount'] = manifest['newWordCount'] + sum(len(canonical[f'1:{a}']) for a in range(1,8))
-    # No output is promoted until all nine surahs pass, preventing a partial default pack.
+    # No output is promoted until all authored surahs pass, preventing a partial default pack.
     for path, data in staged:
         atomic_write(path, data)
     atomic_write(ASSETS/'manifest.json', encode(manifest))
@@ -184,7 +185,7 @@ def main():
     if attribution:
         notice += '\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK' + attribution[0]
     atomic_write(EXPORT/'ATTRIBUTION.txt', notice.encode('utf-8'))
-    print('PASS: 1,466 authored ayahs + 7 existing Fatiha ayahs; complete offline Hindi layer')
+    print(f'PASS: {AUTHORED_AYAH_COUNT:,} authored ayahs + {COUNTS[1]} existing Fatiha ayahs; complete offline Hindi layer')
 
 
 if __name__ == '__main__':

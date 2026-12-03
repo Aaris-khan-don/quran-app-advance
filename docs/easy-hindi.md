@@ -1,9 +1,10 @@
-# Easy Hindi for surahs 1–10
+# Easy Hindi for surahs 1–20
 
-The Aaris Hindi edition contains the accepted seven Al-Fatihah ayahs and 1,466
-newly authored ayahs from Al-Baqarah through Yunus. It is included in the APK and
+The Aaris Hindi edition contains the accepted seven Al-Fatihah ayahs and 2,476
+authored ayahs from Al-Baqarah through Ta-Ha. This includes the preserved first
+release through Yunus and 1,010 additional ayahs in surahs 11–20. It is included in the APK and
 is the initial translation choice on a fresh installation. A saved translation
-choice on an existing installation is respected. For surahs 11–114 the app uses
+choice on an existing installation is respected. For surahs 21–114 the app uses
 the installed Al-Omari edition and keeps its actual attribution.
 
 ## Reader behavior
@@ -16,8 +17,10 @@ note visible. A phrase is highlighted as a phrase when the two languages do not
 have an honest one-word correspondence.
 
 Hindi order is independent of Arabic order. Repeated Hindi spans can point to
-one Arabic source group. Supplied connective grammar and punctuation have no
-invented Arabic counterpart. These reading divisions are learning aids, not
+one Arabic source group. Supplied connective grammar, punctuation and explicitly
+documented contextual wording have no invented Arabic counterpart. Contextual
+wording can make a speaker or an implied clause completion clear; it is recorded
+as supplied context rather than a separate Arabic word. These reading divisions are learning aids, not
 recitation or tajwid rulings. The final clause pass only divides complete
 sentences where all source links remain contiguous and unambiguous.
 
@@ -31,10 +34,10 @@ behavior.
 
 | Location | Purpose |
 | --- | --- |
-| `source-vault/easy-hindi/surah-002.json` through `surah-010.json` | Editable original Hindi, source ranges, manually authored alignments, summaries, glossary notes, and documented interpretation choices. One ayah per line. |
-| `app/src/main/assets/easy-hindi/002.json` through `010.json` | Compact Android runtime files, generated from the editable data. |
+| `source-vault/easy-hindi/surah-002.json` through `surah-020.json` | Editable original Hindi, source ranges, manually authored alignments, summaries, glossary notes, and documented interpretation choices. One ayah per line. |
+| `app/src/main/assets/easy-hindi/002.json` through `020.json` | Compact Android runtime files, generated from the editable data. |
 | `app/src/main/assets/fatiha-hindi.json` | Existing accepted Al-Fatihah runtime asset, unchanged by this expansion. |
-| `data/easy-hindi/001.json` through `010.json` | Expanded JSON with canonical Arabic, Hindi tokens, link IDs, colors, base/context meanings, and teaching notes. |
+| `data/easy-hindi/001.json` through `020.json` | Expanded JSON with canonical Arabic, Hindi tokens, link IDs, colors, base/context meanings, and teaching notes. |
 | `data/easy-hindi/manifest.json` | Coverage, source/runtime SHA-256 values, edition identity, and review status. |
 | `docs/easy-hindi-reviews/` | Dated source, language, and integration review records. |
 
@@ -50,7 +53,7 @@ python3 tools/test_easy_hindi_validation.py
 `tools/check.py` additionally verifies the exact shipped runtime bytes, source
 hashes, all expanded exports, all canonical word ranges, and agreement between
 runtime and export paragraphs. The normal Android/CI path runs these gates.
-All nine new surahs must pass before the builder promotes any output file; the
+All nineteen editable surahs must pass before the builder promotes any output file; the
 runtime manifest is written last. Runtime surah loads check SHA-256 and complete
 coverage before use. An invalid surah falls back to the preserved source edition.
 
@@ -72,7 +75,7 @@ the phrase meaning. `meaningScope: aligned_phrase` states explicitly that the
 provided context meaning belongs to the group; it is not falsely presented as
 the individual meaning of every Arabic word. An independently supplied
 word-specific context meaning uses `meaningScope: word` instead. A null Hindi
-`linkId` denotes supplied grammar or punctuation.
+`linkId` denotes supplied grammar, punctuation or explicitly documented contextual wording.
 
 Base meanings come from a small contextual lexicon or an explicit editorial
 override; otherwise the selected local meaning is retained. `baseMeaningScope`
@@ -103,3 +106,12 @@ free of brackets and footnote numbers; necessary explanations belong in local
 notes. Mechanical validation establishes structural integrity, not infallible
 religious interpretation. The review records describe AI source comparison and
 independent AI review; no human scholarly certification is claimed.
+
+The 11–20 extension keeps the accepted 1–10 source, runtime, and expanded ayah
+files byte-for-byte unchanged. Its review records distinguish initial drafting,
+independent source comparison, Hindi language review, and the final review of
+every Hindi paragraph and summary with targeted source rereads. Source comparison
+also records a duplicated passage in the electronic Jalandhari text of 11:108;
+that reference file is preserved, while the original Hindi follows the canonical
+Arabic ayah. Contextual word-meaning overrides identify human masters in Yusuf
+where the Arabic word normally translated as “Rab” refers to a person.

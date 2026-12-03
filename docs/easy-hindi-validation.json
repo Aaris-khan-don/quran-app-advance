@@ -1,20 +1,27 @@
 {
   "status": "PASS",
   "shippedPack": {
-    "clauses": 4373,
-    "groups": 26754,
+    "clauses": 6601,
+    "groups": 38997,
     "pendingClauses": 0,
-    "ayahs": 1473
+    "ayahs": 2483
   },
-  "newAuthoredAyahs": 1466,
+  "newAuthoredAyahs": 2476,
   "acceptedFatihaAyahs": 7,
-  "canonicalBodyWords": 28113,
-  "alignmentRegressionTests": 18,
+  "canonicalBodyWords": 41421,
+  "alignmentRegressionTests": 19,
   "coreRegressionChecks": 163,
   "androidJavaCompile": "PASS_API_35_JAVA_17",
   "androidResourcesAndManifest": "PASS",
   "immutableSourceTranslationRowsVerified": 31180,
   "canonicalQuranAyahsVerified": 6236,
   "deviceOrEmulatorTestPerformed": false,
-  "humanScholarlyCertification": false
+  "humanScholarlyCertification": false,
+  "extensionAyahs": 1010,
+  "preservedFirstTenAyahs": 1473,
+  "preservedOriginalSourcesAndFirstTenBytesVerified": true,
+  "extensionSourceReviewedAyahs": 1010,
+  "extensionLanguageReviewedAyahs": 1010,
+  "extensionFinalRootReviewedAyahs": 1010,
+  "validationBaseCommit": "f42992eb47cb6700e907e0fdf040de4384aac461"
 }

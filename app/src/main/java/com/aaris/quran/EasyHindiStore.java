@@ -14,7 +14,9 @@ import java.nio.charset.StandardCharsets;
 /** Authored Hindi reading layer. Source translations and canonical Arabic stay independent. */
 final class EasyHindiStore {
     static final String ID = "aaris_easy_hindi";
-    private static final int[] COUNTS = {0, 7, 286, 200, 176, 120, 165, 206, 75, 129, 109};
+    private static final int[] COUNTS = {0, 7, 286, 200, 176, 120, 165, 206, 75, 129, 109,
+            123, 111, 43, 52, 99, 128, 111, 110, 98, 135};
+    static final int LAST_SURAH = COUNTS.length - 1;
     private final Context context;
     private final Map<Integer, String> hashes = new HashMap<>();
     private final LinkedHashMap<Integer, ReadingAlignment> cache =
@@ -30,8 +32,14 @@ final class EasyHindiStore {
         try {
             JSONObject manifest = new JSONObject(ContentStore.asset(context, "easy-hindi/manifest.json"));
             JSONArray surahs = manifest.getJSONArray("surahs");
+            JSONArray range = manifest.getJSONArray("surahRange");
+            int expectedAyahs = 0;
+            for (int count : COUNTS) expectedAyahs += count;
             if (manifest.getInt("schema") != 1 || !ID.equals(manifest.getString("editionId"))
-                    || manifest.getInt("ayahCount") != 1473 || surahs.length() != 9) {
+                    || manifest.getInt("ayahCount") != expectedAyahs
+                    || manifest.getInt("newAyahCount") != expectedAyahs - COUNTS[1]
+                    || surahs.length() != LAST_SURAH - 1
+                    || range.length() != 2 || range.getInt(0) != 1 || range.getInt(1) != LAST_SURAH) {
                 throw new IllegalArgumentException("Incomplete easy Hindi pack");
             }
             String fatiha = ContentStore.asset(context, "fatiha-hindi.json");
@@ -57,7 +65,7 @@ final class EasyHindiStore {
     }
 
     boolean available() { return available; }
-    boolean covers(int surah) { return available && surah >= 1 && surah <= 10; }
+    boolean covers(int surah) { return available && surah >= 1 && surah <= LAST_SURAH; }
 
     synchronized ReadingAlignment surah(int number) {
         if (!covers(number)) return null;
@@ -86,7 +94,7 @@ final class EasyHindiStore {
     Map<String, String> searchText() {
         Map<String, String> result = new HashMap<>();
         if (!available) return result;
-        for (int number = 1; number <= 10; number++) {
+        for (int number = 1; number <= LAST_SURAH; number++) {
             ReadingAlignment data = surah(number);
             for (Map.Entry<Integer, String> row : data.texts().entrySet()) {
                 result.put("Q:" + number + ":" + row.getKey(), row.getValue());

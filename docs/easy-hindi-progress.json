@@ -1,7 +1,7 @@
 {
   "phase": "COMPLETE_DEFAULT_PACK_ACTIVE",
-  "authoredAyahs": 1466,
-  "manuallyAlignedAyahs": 1466,
+  "authoredAyahs": 2476,
+  "manuallyAlignedAyahs": 2476,
   "defaultPackActivated": true,
   "surahs": [
     {
@@ -57,16 +57,79 @@
       "authored": 109,
       "manuallyAligned": 109,
       "alignmentGroups": 1743
+    },
+    {
+      "surah": 11,
+      "authored": 123,
+      "manuallyAligned": 123,
+      "alignmentGroups": 1732
+    },
+    {
+      "surah": 12,
+      "authored": 111,
+      "manuallyAligned": 111,
+      "alignmentGroups": 1652
+    },
+    {
+      "surah": 13,
+      "authored": 43,
+      "manuallyAligned": 43,
+      "alignmentGroups": 786
+    },
+    {
+      "surah": 14,
+      "authored": 52,
+      "manuallyAligned": 52,
+      "alignmentGroups": 764
+    },
+    {
+      "surah": 15,
+      "authored": 99,
+      "manuallyAligned": 99,
+      "alignmentGroups": 602
+    },
+    {
+      "surah": 16,
+      "authored": 128,
+      "manuallyAligned": 128,
+      "alignmentGroups": 1694
+    },
+    {
+      "surah": 17,
+      "authored": 111,
+      "manuallyAligned": 111,
+      "alignmentGroups": 1401
+    },
+    {
+      "surah": 18,
+      "authored": 110,
+      "manuallyAligned": 110,
+      "alignmentGroups": 1472
+    },
+    {
+      "surah": 19,
+      "authored": 98,
+      "manuallyAligned": 98,
+      "alignmentGroups": 900
+    },
+    {
+      "surah": 20,
+      "authored": 135,
+      "manuallyAligned": 135,
+      "alignmentGroups": 1240
     }
   ],
   "reviewStatus": "AI_AUTHORED_SOURCE_COMPARED; INDEPENDENT_AI_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED",
-  "totalAyahs": 1473,
-  "newAyahs": 1466,
+  "totalAyahs": 2483,
+  "newAyahs": 2476,
   "acceptedFatihaAyahs": 7,
-  "canonicalBodyWords": 28113,
+  "canonicalBodyWords": 41421,
   "appVersion": "0.5.0",
-  "runtimeClauses": 4373,
-  "newAlignmentGroups": 26725,
-  "runtimeAlignmentGroups": 26754,
-  "reviewRecords": "docs/easy-hindi-reviews/"
+  "runtimeClauses": 6601,
+  "newAlignmentGroups": 38968,
+  "runtimeAlignmentGroups": 38997,
+  "reviewRecords": "docs/easy-hindi-reviews/",
+  "extensionAyahs": 1010,
+  "preservedFirstTenAyahs": 1473,
+  "editionVersion": "1.1.0"
 }

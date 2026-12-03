@@ -1,6 +1,6 @@
 # Easy Hindi authoring: sources and fidelity rules
 
-## Scope
+## First release scope: surahs 1–10
 
 The requested expansion covers Al-Baqarah through Yunus, surahs 2–10: 1,466
 ayahs. Al-Fatihah is the existing seven-ayah pack. This document records source
@@ -137,3 +137,184 @@ schema validator.
 The Quran remains the translation source. These references inform explicitly
 separate context notes and recorded interpretation choices; they do not license
 adding an unsupported story to the verse paragraph.
+
+## Extension: Hud through Ta-Ha, surahs 11–20
+
+The continuation requested on 2026-12-04 adds 1,010 ayahs and 13,308 canonical
+Arabic body words. The accepted first ten surahs, the canonical Quran text and
+all archived translation editions remain unchanged. The resulting edition
+covers 2,483 ayahs through Ta-Ha 20:135, with 41,421 canonical body words.
+
+| Surah | Ayahs | Canonical body words |
+| --- | ---: | ---: |
+| 11 — Hud | 123 | 1,917 |
+| 12 — Yusuf | 111 | 1,777 |
+| 13 — Ar-Ra'd | 43 | 854 |
+| 14 — Ibrahim | 52 | 830 |
+| 15 — Al-Hijr | 99 | 655 |
+| 16 — An-Nahl | 128 | 1,844 |
+| 17 — Al-Isra | 111 | 1,556 |
+| 18 — Al-Kahf | 110 | 1,579 |
+| 19 — Maryam | 98 | 961 |
+| 20 — Ta-Ha | 135 | 1,335 |
+| **Extension total** | **1,010** | **13,308** |
+
+### Fresh Jalandhari source comparison
+
+The full Urdu source was fetched again from
+<https://tanzil.net/trans/ur.jalandhry> on 2026-12-04 in the user's time zone.
+The retrieved file SHA-256 is
+`c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a`.
+Every requested row from 11:1 through 20:135 matches the existing pinned
+Jalandhari archive exactly. The complete fresh corpus has 24 differences outside
+this requested range; those differences do not authorize changing the preserved
+editions or the completed first-ten-surah layer. The retrieval record retains
+the compared coordinates and both source identities.
+
+Identical copies can share a transcription problem. In the electronic
+Jalandhari row for 11:108, part of the sentence is repeated and the ending of
+11:107 is also included. Canonical Arabic 11:108 has neither that duplication
+nor the carried-over sentence. The new independent Hindi follows the canonical
+Arabic: the happy ones in Paradise, the stated duration and exception, and the
+unending gift. The original Urdu archive is preserved rather than silently
+edited. This source discrepancy is recorded in the ayah's editorial notes and
+the source review record.
+
+At 12:111 the supplied Jalandhari wording does not separately express canonical
+`وَتَفْصِيلَ كُلِّ شَىْءٍ`. The original Hindi retains that meaning as “हर बात का
+खुला बयान”. This is documented as a difference in reference coverage; it is not
+treated as proof that the archive was corrupted. Arabic remains the primary
+text for the independently authored Hindi.
+
+### Authorship and semantic review coverage
+
+Agent 1 (`source_reader`) read every canonical Arabic ayah and actual fetched
+Jalandhari reference in the extension, together with the full Hindi, manual
+word/phrase links, teacher summary and clause notes. For Hud and Yusuf this was
+the author's own source-based drafting pass. For surahs 13–20 it was an
+independent source comparison of the draft-support agent's work. These are
+different kinds of review and are identified separately in the source record.
+
+The language work was divided as follows:
+
+| Scope | Initial Hindi draft | Source stage | Language stage |
+| --- | --- | --- | --- |
+| 11–12: 234 ayahs | Agent 1 | Agent 1's Arabic-based authoring with Jalandhari comparison | Agent 2 (`language_editor`) independently reread sources and simplified the Hindi. |
+| 13–17: 433 ayahs | Draft-support agent | Independent Agent 1 source and link review | Agent 2 independently reread sources and simplified the Hindi. |
+| 18–20: 343 ayahs | Draft-support agent | Independent Agent 1 source and link review | The original draft-support agent reread the source-approved text and sources for a returned readability pass. This was not a second independent language author. |
+
+The root final-review pass reads every final Hindi paragraph and teaching
+summary, with source rereads and targeted checks of difficult interpretations,
+local notes and links. Its exact reviewed rows and hashes are recorded
+separately. This is not a claim that the root performed a new word-by-word
+scholarly source audit of all 1,010 verses. Language simplification preserves
+speaker, condition, quantity, imagery and negation; all stages remain AI
+editorial work, without human scholarly certification.
+
+The root also supplied optional readability proposals for parts of Al-Isra;
+the language editor independently checked those proposals against stage-one
+sources before accepting or revising them, and the root then reread the final
+output. These proposals are recorded as editorial assistance, not as a
+substitute for the independent second review.
+The source record `easy-hindi-reviews/surahs-11-20-source-review.json` records
+all 1,010 source-stage rows, per-batch input/output and source-subset hashes,
+and per-row hashes. The historical language record named
+`surahs-11-20-language-review.json` covers only Agent 2's actual 11–17 rows;
+`surahs-18-20-language-review.json` covers the draft author's returned pass.
+Their recorded coordinates, rather than their filenames, determine coverage.
+Historical input hashes identify the snapshots actually read. Later accepted
+summary corrections are supplemental review events, not grounds for rewriting
+an earlier input hash. The root acceptance record and generated manifest pin
+the final combined source and runtime bytes. Structural success alone never
+counts as semantic review.
+
+The first-ten-surah language rules above continue unchanged. The Hindi is an
+original Arabic-based Aaris layer, with Jalandhari as a named comparison
+reference. It is not relabeled as Jalandhari's own Hindi translation.
+
+### Additional interpretation references for this extension
+
+- Hud 11:109: the object of doubt concerns the false worship described in the
+  surrounding passage, not a command to affirm the worshipped objects. Ibn
+  Kathir makes the context of ancestral imitation explicit:
+  <https://quran.com/hud/109/tafsirs/en-tafisr-ibn-kathir>.
+- Yusuf 12:110: the different readings and pronoun interpretations are
+  discussed in Ibn Kathir's commentary, including the interpretation that the
+  people thought their messengers had not told the truth:
+  <https://quran.com/yusuf/110/tafsirs/en-tafisr-ibn-kathir>.
+  Aisha's explanation is recorded in Sahih al-Bukhari 3389 and 4695:
+  <https://sunnah.com/bukhari:3389> and <https://sunnah.com/bukhari:4695>.
+- Ar-Ra'd 13:3–4: Ibn Kathir's explanation supports night covering day,
+  two kinds of fruit, and palms sharing a stem/root versus growing separately.
+  These choices are recorded where the Jalandhari comparison uses different
+  wording; no botanical sex theory is added:
+  <https://quran.com/ar-rad/4/tafsirs/en-tafisr-ibn-kathir>.
+- Ar-Ra'd 13:31: the final language pass supplies the conditional conclusion
+  “तो वह यही क़ुरआन होता” as unlinked contextual wording. Jalandhari puts that
+  completion in parentheses and Ibn Kathir explains it explicitly. It is not
+  assigned invented Arabic word coordinates:
+  <https://quran.com/ar-rad/31/tafsirs/en-tafisr-ibn-kathir>.
+- Ibrahim 14:5: the separate note on Allah's days follows the commentary's
+  account of favors and deliverance; the verse keeps the days wording:
+  <https://quran.com/ibrahim/5/tafsirs/en-tafisr-ibn-kathir>.
+- Ibrahim 14:43: the fixed, unblinking gaze and empty hearts are explained as
+  the scene of terror, not a medical diagnosis:
+  <https://quran.com/ibrahim/43/tafsirs/en-tafisr-ibn-kathir>.
+- Ibrahim 14:50: `قطران` is rendered tar/pitch, “तारकोल”, with a local word
+  override. Ibn Kathir describes the coating substance and also reports a
+  different heated-metal reading. Jalandhari's “گندھک” means sulphur and is
+  explicitly recorded as a substantive comparison difference:
+  <https://quran.ksu.edu.sa/tafseer/katheer/sura14-aya50.html>.
+- Al-Hijr 15:12–13: the disbelief antecedent and the established dealing with
+  earlier peoples are supported by Ibn Kathir. The message referred to in
+  15:13 is made clear so that its pronoun is not read as belief in disbelief:
+  <https://quran.com/al-hijr/12/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Hijr 15:15 and 15:22: the commentary records impaired/dazed vision and
+  the rain-bearing or fertilizing senses of the winds. The selected rain
+  context follows Jalandhari; the water-reserve statement is not converted
+  into a claim that people cannot store water:
+  <https://quran.com/al-hijr/15/tafsirs/en-tafisr-ibn-kathir> and
+  <https://quran.com/al-hijr/22/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Hijr 15:27: As-Sa'di explains `السموم` as intensely hot fire, supporting
+  “झुलसाने वाली”. Jalandhari's smokeless-fire rendering also has exegetical
+  support and is not labelled an error:
+  <https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya27.html> and
+  <https://quran.com/al-hijr/27/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Hijr 15:29: Al-Qurtubi explains the spirit as a created thing attributed
+  to its Creator in honor. The separate runtime note on “अपनी रूह” prevents
+  reading it as a physical part of Allah:
+  <https://quran.ksu.edu.sa/tafseer/qortobi/sura15-aya29.html>.
+- Al-Hijr 15:41: At-Tabari records `علي` in the sense of `إلي`, supporting
+  the selected Jalandhari reading of the path to Allah. Other translated
+  readings are disclosed in editorial notes:
+  <https://quran.ksu.edu.sa/tafseer/tabary/sura15-aya41.html>.
+- Al-Hijr 15:76 and 15:90–91: the accessible route, punishment-warning
+  context, and partial acceptance of scripture are checked in Ibn Kathir.
+  The contextual “सज़ा” in 15:90 remains unlinked, following Jalandhari;
+  alternative readings are not silently combined:
+  <https://quran.com/al-hijr/76/tafsirs/en-tafisr-ibn-kathir> and
+  <https://quran.com/al-hijr/90/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Hijr 15:99: the commentary supports the contextual death reading of
+  `اليقين`. The base sense and local meaning are distinguished in a runtime
+  word note; no permission to end worship on reaching spiritual certainty
+  is implied:
+  <https://quran.com/al-hijr/99/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Isra 17:16: Ibn Kathir records the command-to-obey understanding alongside
+  other explanations of `أمرنا`. Explanatory words in a comparison translation
+  must not be silently made part of the Arabic verse:
+  <https://quran.com/al-isra/16/tafsirs/en-tafisr-ibn-kathir>.
+- Maryam 19:58: Ibn Kathir explains the later prophets as descendants of the
+  people carried with Noah. The Hindi repeats the implied descendant noun as
+  supplied context, keeping the carried ancestors distinct from their later
+  descendants. Root and Source 1 independently read the primary explanation;
+  the original shorter Jalandhari wording remains unchanged:
+  <https://quran.com/maryam/58/tafsirs/en-tafisr-ibn-kathir>.
+- Ta-Ha 20:130: Ibn Kathir discusses the times of praise and alternative
+  prayer explanations. The main Hindi keeps the verse's general ends-of-day
+  language; Jalandhari's parenthetical noon/Zuhr identification is not inserted
+  as an explicit word in the verse:
+  <https://quran.com/taha/130/tafsirs/en-tafisr-ibn-kathir>.
+
+Selected readings and differences from a comparison edition belong in each
+row's `editorialNotes` and separate teaching notes. They do not appear as
+brackets or footnote markers inside the reader's Hindi paragraph.

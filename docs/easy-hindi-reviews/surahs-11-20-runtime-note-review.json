@@ -1,0 +1,3287 @@
+{
+  "schema": 1,
+  "reviewer": "Agent 1 source_reader, independent downstream note audit",
+  "reviewDate": "2026-12-04",
+  "status": "PASS",
+  "method": "Read builder and note-enrichment precedence. Compare every existing source-stage wordMeanings override with final source metadata; read changed values for semantic preservation. Run the actual refine/enrich functions in memory, inspect all current glossary triggers, and read critical projected compact notes. No runtime asset build was performed by this reviewer.",
+  "contract": {
+    "compactNotePrecedence": "Explicit singleton wordMeanings.teacherNote, then existing fourth-field link note, then matching glossaryNotes keyword in link gloss, then lexical note, then local word/phrase fallback. For phrase groups, wordMeanings on individual member positions do not supply the compact group note.",
+    "expandedNotePrecedence": "A member wordMeanings.teacherNote overrides the enriched group note on that expanded Arabic token. Therefore preserving a word override in source does not by itself prove it reaches the Android phrase note.",
+    "compactBaseScope": "A genuine group uses its whole phrase as base/context meaning. Word-specific base/context overrides remain represented in the expanded export; a group must not pretend to be a dictionary definition of each member.",
+    "androidReaderContract": "ReadingAlignment.readClause consumes compact index3 as teacherNote and index4 as baseMeaning; EasyHindiStore loads these compact links. Expanded-export notes are not substituted into Android links.",
+    "sourceRepairPolicy": "Add a fourth-field note to the affected existing link or a justified singleton link. Preserve honest phrase grouping and accepted first-ten-surah behavior; no global builder modification."
+  },
+  "observedFinalSourceRows": 1010,
+  "sourceStageOverridePositions": 26,
+  "criticalChecks": [
+    {
+      "ref": "12:23",
+      "wordPosition": 17,
+      "arabic": "رَبِّىٓ",
+      "inputKind": "language_final_source",
+      "rowSha256": "57f45619aac94acf3bdcd30a7c8c3f7007b611b4ac4d793bc3871e951ef93650",
+      "groupRange": [
+        16,
+        17
+      ],
+      "projectedCompactContext": "बेशक मेरे मालिक ने",
+      "projectedCompactBase": "बेशक मेरे मालिक ने",
+      "projectedCompactNote": "यहाँ मालिक से मतलब उस व्यक्ति से है जिसके घर में यूसुफ़ रहते थे। इस चुने हुए अर्थ में यह अल्लाह के लिए रब शब्द नहीं है।",
+      "expectedContextNote": "यहाँ मालिक से मतलब उस व्यक्ति से है जिसके घर में यूसुफ़ रहते थे। इस चुने हुए अर्थ में यह अल्लाह के लिए रब शब्द नहीं है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "मेरा मालिक",
+        "contextMeaning": "मेरे मालिक ने",
+        "teacherNote": "यहाँ मालिक से मतलब उस व्यक्ति से है जिसके घर में यूसुफ़ रहते थे। इस चुने हुए अर्थ में यह अल्लाह के लिए रब शब्द नहीं है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          16,
+          17,
+          "बेशक मेरे मालिक ने",
+          "यहाँ मालिक से मतलब उस व्यक्ति से है जिसके घर में यूसुफ़ रहते थे। इस चुने हुए अर्थ में यह अल्लाह के लिए रब शब्द नहीं है।",
+          "बेशक मेरे मालिक ने"
+        ],
+        "expandedToken": {
+          "id": "w17",
+          "text": "رَبِّىٓ",
+          "baseMeaning": "मेरा मालिक",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "मेरे मालिक ने",
+          "teacherNote": "यहाँ मालिक से मतलब उस व्यक्ति से है जिसके घर में यूसुफ़ रहते थे। इस चुने हुए अर्थ में यह अल्लाह के लिए रब शब्द नहीं है।",
+          "color": "#865B83",
+          "groupId": "g16_17",
+          "meaningScope": "word",
+          "groupMeaning": "बेशक मेरे मालिक ने"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:41",
+      "wordPosition": 6,
+      "arabic": "رَبَّهُۥ",
+      "inputKind": "language_final_source",
+      "rowSha256": "f4b9f6048f29a4e9d23da582d5f80a1cfcf9a8b0cefb9216524721b3ef8b0094",
+      "groupRange": [
+        6,
+        6
+      ],
+      "projectedCompactContext": "अपने मालिक को",
+      "projectedCompactBase": "उसका मालिक",
+      "projectedCompactNote": "यहाँ मालिक उस इंसानी शासक को कहा गया है जिसे यह साथी शराब पिलाएगा।",
+      "expectedContextNote": "यहाँ मालिक उस इंसानी शासक को कहा गया है जिसे यह साथी शराब पिलाएगा।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "उसका मालिक",
+        "contextMeaning": "अपने मालिक को",
+        "teacherNote": "यहाँ मालिक उस इंसानी शासक को कहा गया है जिसे यह साथी शराब पिलाएगा।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          6,
+          6,
+          "अपने मालिक को",
+          "यहाँ मालिक उस इंसानी शासक को कहा गया है जिसे यह साथी शराब पिलाएगा।",
+          "उसका मालिक"
+        ],
+        "expandedToken": {
+          "id": "w6",
+          "text": "رَبَّهُۥ",
+          "baseMeaning": "उसका मालिक",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अपने मालिक को",
+          "teacherNote": "यहाँ मालिक उस इंसानी शासक को कहा गया है जिसे यह साथी शराब पिलाएगा।",
+          "color": "#597D3E"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:42",
+      "wordPosition": 9,
+      "arabic": "رَبِّكَ",
+      "inputKind": "language_final_source",
+      "rowSha256": "2b8002352b84b6b19572aaf3fd2305ea4ed7da6c3e04b8eaaf040e48f5263c05",
+      "groupRange": [
+        9,
+        9
+      ],
+      "projectedCompactContext": "अपने मालिक",
+      "projectedCompactBase": "तुम्हारा मालिक",
+      "projectedCompactNote": "यूसुफ़ रिहा होने वाले साथी से उसके इंसानी मालिक के सामने अपना ज़िक्र करने को कहते हैं।",
+      "expectedContextNote": "यूसुफ़ रिहा होने वाले साथी से उसके इंसानी मालिक के सामने अपना ज़िक्र करने को कहते हैं।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "तुम्हारा मालिक",
+        "contextMeaning": "अपने मालिक",
+        "teacherNote": "यूसुफ़ रिहा होने वाले साथी से उसके इंसानी मालिक के सामने अपना ज़िक्र करने को कहते हैं।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          9,
+          9,
+          "अपने मालिक",
+          "यूसुफ़ रिहा होने वाले साथी से उसके इंसानी मालिक के सामने अपना ज़िक्र करने को कहते हैं।",
+          "तुम्हारा मालिक"
+        ],
+        "expandedToken": {
+          "id": "w9",
+          "text": "رَبِّكَ",
+          "baseMeaning": "तुम्हारा मालिक",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अपने मालिक",
+          "teacherNote": "यूसुफ़ रिहा होने वाले साथी से उसके इंसानी मालिक के सामने अपना ज़िक्र करने को कहते हैं।",
+          "color": "#476B9F"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:42",
+      "wordPosition": 13,
+      "arabic": "رَبِّهِۦ",
+      "inputKind": "language_final_source",
+      "rowSha256": "2b8002352b84b6b19572aaf3fd2305ea4ed7da6c3e04b8eaaf040e48f5263c05",
+      "groupRange": [
+        13,
+        13
+      ],
+      "projectedCompactContext": "अपने मालिक से",
+      "projectedCompactBase": "उसका मालिक",
+      "projectedCompactNote": "यहाँ रिहा हुए साथी का इंसानी मालिक मुराद है। साथी यूसुफ़ का ज़िक्र करना भूल गया।",
+      "expectedContextNote": "यहाँ रिहा हुए साथी का इंसानी मालिक मुराद है। साथी यूसुफ़ का ज़िक्र करना भूल गया।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "उसका मालिक",
+        "contextMeaning": "अपने मालिक से",
+        "teacherNote": "यहाँ रिहा हुए साथी का इंसानी मालिक मुराद है। साथी यूसुफ़ का ज़िक्र करना भूल गया।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          13,
+          13,
+          "अपने मालिक से",
+          "यहाँ रिहा हुए साथी का इंसानी मालिक मुराद है। साथी यूसुफ़ का ज़िक्र करना भूल गया।",
+          "उसका मालिक"
+        ],
+        "expandedToken": {
+          "id": "w13",
+          "text": "رَبِّهِۦ",
+          "baseMeaning": "उसका मालिक",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अपने मालिक से",
+          "teacherNote": "यहाँ रिहा हुए साथी का इंसानी मालिक मुराद है। साथी यूसुफ़ का ज़िक्र करना भूल गया।",
+          "color": "#23785D"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:50",
+      "wordPosition": 7,
+      "arabic": "ٱلرَّسُولُ",
+      "inputKind": "language_final_source",
+      "rowSha256": "f9787045bc25c3836639bde1b64fb56f98627ad88635fc3fbd3571aca154053c",
+      "groupRange": [
+        7,
+        7
+      ],
+      "projectedCompactContext": "दूत",
+      "projectedCompactBase": "बादशाह का दूत",
+      "projectedCompactNote": "यहाँ रसूल से मतलब बादशाह के भेजे हुए दूत से है। वह यूसुफ़ को बादशाह के पास बुलाने आया था।",
+      "expectedContextNote": "यहाँ रसूल से मतलब बादशाह के भेजे हुए दूत से है। वह यूसुफ़ को बादशाह के पास बुलाने आया था।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "बादशाह का दूत",
+        "contextMeaning": "दूत",
+        "teacherNote": "यहाँ रसूल से मतलब बादशाह के भेजे हुए दूत से है। वह यूसुफ़ को बादशाह के पास बुलाने आया था।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          7,
+          7,
+          "दूत",
+          "यहाँ रसूल से मतलब बादशाह के भेजे हुए दूत से है। वह यूसुफ़ को बादशाह के पास बुलाने आया था।",
+          "बादशाह का दूत"
+        ],
+        "expandedToken": {
+          "id": "w7",
+          "text": "ٱلرَّسُولُ",
+          "baseMeaning": "बादशाह का दूत",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "दूत",
+          "teacherNote": "यहाँ रसूल से मतलब बादशाह के भेजे हुए दूत से है। वह यूसुफ़ को बादशाह के पास बुलाने आया था।",
+          "color": "#23785D"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:50",
+      "wordPosition": 11,
+      "arabic": "رَبِّكَ",
+      "inputKind": "language_final_source",
+      "rowSha256": "f9787045bc25c3836639bde1b64fb56f98627ad88635fc3fbd3571aca154053c",
+      "groupRange": [
+        11,
+        11
+      ],
+      "projectedCompactContext": "अपने मालिक",
+      "projectedCompactBase": "तुम्हारा मालिक",
+      "projectedCompactNote": "यूसुफ़ दूत से उस बादशाह के पास लौटने को कहते हैं जिसने उसे भेजा था। यहाँ रब शब्द इंसानी मालिक के लिए है।",
+      "expectedContextNote": "यूसुफ़ दूत से उस बादशाह के पास लौटने को कहते हैं जिसने उसे भेजा था। यहाँ रब शब्द इंसानी मालिक के लिए है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "तुम्हारा मालिक",
+        "contextMeaning": "अपने मालिक",
+        "teacherNote": "यूसुफ़ दूत से उस बादशाह के पास लौटने को कहते हैं जिसने उसे भेजा था। यहाँ रब शब्द इंसानी मालिक के लिए है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          11,
+          11,
+          "अपने मालिक",
+          "यूसुफ़ दूत से उस बादशाह के पास लौटने को कहते हैं जिसने उसे भेजा था। यहाँ रब शब्द इंसानी मालिक के लिए है।",
+          "तुम्हारा मालिक"
+        ],
+        "expandedToken": {
+          "id": "w11",
+          "text": "رَبِّكَ",
+          "baseMeaning": "तुम्हारा मालिक",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अपने मालिक",
+          "teacherNote": "यूसुफ़ दूत से उस बादशाह के पास लौटने को कहते हैं जिसने उसे भेजा था। यहाँ रब शब्द इंसानी मालिक के लिए है।",
+          "color": "#A25048"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:50",
+      "wordPosition": 20,
+      "arabic": "رَبِّى",
+      "inputKind": "language_final_source",
+      "rowSha256": "f9787045bc25c3836639bde1b64fb56f98627ad88635fc3fbd3571aca154053c",
+      "groupRange": [
+        20,
+        20
+      ],
+      "projectedCompactContext": "मेरा रब",
+      "projectedCompactBase": "मेरा रब",
+      "projectedCompactNote": "यहाँ यूसुफ़ अल्लाह को अपना रब कहते हैं, जो औरतों की चाल को जानता है। यह पहले आए इंसानी मालिक से अलग अर्थ है।",
+      "expectedContextNote": "यहाँ यूसुफ़ अल्लाह को अपना रब कहते हैं, जो औरतों की चाल को जानता है। यह पहले आए इंसानी मालिक से अलग अर्थ है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "मेरा रब",
+        "contextMeaning": "मेरा रब",
+        "teacherNote": "यहाँ यूसुफ़ अल्लाह को अपना रब कहते हैं, जो औरतों की चाल को जानता है। यह पहले आए इंसानी मालिक से अलग अर्थ है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          20,
+          20,
+          "मेरा रब",
+          "यहाँ यूसुफ़ अल्लाह को अपना रब कहते हैं, जो औरतों की चाल को जानता है। यह पहले आए इंसानी मालिक से अलग अर्थ है।",
+          "मेरा रब"
+        ],
+        "expandedToken": {
+          "id": "w20",
+          "text": "رَبِّى",
+          "baseMeaning": "मेरा रब",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "मेरा रब",
+          "teacherNote": "यहाँ यूसुफ़ अल्लाह को अपना रब कहते हैं, जो औरतों की चाल को जानता है। यह पहले आए इंसानी मालिक से अलग अर्थ है।",
+          "color": "#91661F"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:87",
+      "wordPosition": 10,
+      "arabic": "رَّوْحِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "0947be2bce983b1aff1f4fe25912a48b70d2013d201e4d98db11110ac01697b8",
+      "groupRange": [
+        10,
+        10
+      ],
+      "projectedCompactContext": "रहमत",
+      "projectedCompactBase": "राहत या रहमत",
+      "projectedCompactNote": "यहाँ रौह राहत और रहमत के अर्थ में है। यह आत्मा वाला रूह शब्द नहीं है।",
+      "expectedContextNote": "यहाँ रौह राहत और रहमत के अर्थ में है। यह आत्मा वाला रूह शब्द नहीं है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "राहत या रहमत",
+        "contextMeaning": "रहमत",
+        "teacherNote": "यहाँ रौह राहत और रहमत के अर्थ में है। यह आत्मा वाला रूह शब्द नहीं है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          10,
+          10,
+          "रहमत",
+          "यहाँ रौह राहत और रहमत के अर्थ में है। यह आत्मा वाला रूह शब्द नहीं है।",
+          "राहत या रहमत"
+        ],
+        "expandedToken": {
+          "id": "w10",
+          "text": "رَّوْحِ",
+          "baseMeaning": "राहत या रहमत",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "रहमत",
+          "teacherNote": "यहाँ रौह राहत और रहमत के अर्थ में है। यह आत्मा वाला रूह शब्द नहीं है।",
+          "color": "#865B83"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:87",
+      "wordPosition": 16,
+      "arabic": "رَّوْحِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "0947be2bce983b1aff1f4fe25912a48b70d2013d201e4d98db11110ac01697b8",
+      "groupRange": [
+        16,
+        16
+      ],
+      "projectedCompactContext": "रहमत",
+      "projectedCompactBase": "राहत या रहमत",
+      "projectedCompactNote": "रब की राहत और रहमत से उम्मीद बनाए रखने की बात है।",
+      "expectedContextNote": "रब की राहत और रहमत से उम्मीद बनाए रखने की बात है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "राहत या रहमत",
+        "contextMeaning": "रहमत",
+        "teacherNote": "रब की राहत और रहमत से उम्मीद बनाए रखने की बात है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          16,
+          16,
+          "रहमत",
+          "रब की राहत और रहमत से उम्मीद बनाए रखने की बात है।",
+          "राहत या रहमत"
+        ],
+        "expandedToken": {
+          "id": "w16",
+          "text": "رَّوْحِ",
+          "baseMeaning": "राहत या रहमत",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "रहमत",
+          "teacherNote": "रब की राहत और रहमत से उम्मीद बनाए रखने की बात है।",
+          "color": "#865B83"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:88",
+      "wordPosition": 6,
+      "arabic": "ٱلْعَزِيزُ",
+      "inputKind": "language_final_source",
+      "rowSha256": "04dc0c51b017e53a455705a9641bb30f3ec77fdd7f342f2ca22da46b71bee696",
+      "groupRange": [
+        6,
+        6
+      ],
+      "projectedCompactContext": "अज़ीज़",
+      "projectedCompactBase": "अज़ीज़, ऊँचे पद का अधिकारी",
+      "projectedCompactNote": "यहाँ अज़ीज़ ऊँचे पद वाले अधिकारी का संबोधन है। भाई यूसुफ़ को इस पद से पुकारते हैं।",
+      "expectedContextNote": "यहाँ अज़ीज़ ऊँचे पद वाले अधिकारी का संबोधन है। भाई यूसुफ़ को इस पद से पुकारते हैं।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "अज़ीज़, ऊँचे पद का अधिकारी",
+        "contextMeaning": "अज़ीज़",
+        "teacherNote": "यहाँ अज़ीज़ ऊँचे पद वाले अधिकारी का संबोधन है। भाई यूसुफ़ को इस पद से पुकारते हैं।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          6,
+          6,
+          "अज़ीज़",
+          "यहाँ अज़ीज़ ऊँचे पद वाले अधिकारी का संबोधन है। भाई यूसुफ़ को इस पद से पुकारते हैं।",
+          "अज़ीज़, ऊँचे पद का अधिकारी"
+        ],
+        "expandedToken": {
+          "id": "w6",
+          "text": "ٱلْعَزِيزُ",
+          "baseMeaning": "अज़ीज़, ऊँचे पद का अधिकारी",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अज़ीज़",
+          "teacherNote": "यहाँ अज़ीज़ ऊँचे पद वाले अधिकारी का संबोधन है। भाई यूसुफ़ को इस पद से पुकारते हैं।",
+          "color": "#597D3E"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:100",
+      "wordPosition": 4,
+      "arabic": "ٱلْعَرْشِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "5c11a26d48b995f0fc41db00dcec2034a6f0a019bba617ac90408ff9db128bbd",
+      "groupRange": [
+        4,
+        4
+      ],
+      "projectedCompactContext": "तख़्त",
+      "projectedCompactBase": "तख़्त",
+      "projectedCompactNote": "यहाँ यूसुफ़ के तख़्त पर माता-पिता को बिठाने की बात है। यह अल्लाह के अर्श का संदर्भ नहीं है।",
+      "expectedContextNote": "यहाँ यूसुफ़ के तख़्त पर माता-पिता को बिठाने की बात है। यह अल्लाह के अर्श का संदर्भ नहीं है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "तख़्त",
+        "contextMeaning": "तख़्त",
+        "teacherNote": "यहाँ यूसुफ़ के तख़्त पर माता-पिता को बिठाने की बात है। यह अल्लाह के अर्श का संदर्भ नहीं है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          4,
+          4,
+          "तख़्त",
+          "यहाँ यूसुफ़ के तख़्त पर माता-पिता को बिठाने की बात है। यह अल्लाह के अर्श का संदर्भ नहीं है।",
+          "तख़्त"
+        ],
+        "expandedToken": {
+          "id": "w4",
+          "text": "ٱلْعَرْشِ",
+          "baseMeaning": "तख़्त",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "तख़्त",
+          "teacherNote": "यहाँ यूसुफ़ के तख़्त पर माता-पिता को बिठाने की बात है। यह अल्लाह के अर्श का संदर्भ नहीं है।",
+          "color": "#865B83"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "12:110",
+      "wordPosition": 5,
+      "arabic": "وَظَنُّوٓا۟",
+      "inputKind": "language_final_source",
+      "rowSha256": "fc966c32405ceabd198c03bbe7a240dec4a591dc65bef5bb26f9095bbbb1e092",
+      "groupRange": [
+        5,
+        5
+      ],
+      "projectedCompactContext": "और उनकी क़ौम ने समझा",
+      "projectedCompactBase": "और उन्होंने समझा",
+      "projectedCompactNote": "इस चुने हुए अर्थ में उन्होंने से रसूलों की क़ौम मुराद है। क़ौम के गलत अनुमान और अल्लाह के सच्चे वादे को अलग समझो।",
+      "expectedContextNote": "इस चुने हुए अर्थ में उन्होंने से रसूलों की क़ौम मुराद है। क़ौम के गलत अनुमान और अल्लाह के सच्चे वादे को अलग समझो।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "और उन्होंने समझा",
+        "contextMeaning": "और उनकी क़ौम ने समझा",
+        "teacherNote": "इस चुने हुए अर्थ में उन्होंने से रसूलों की क़ौम मुराद है। क़ौम के गलत अनुमान और अल्लाह के सच्चे वादे को अलग समझो।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/012.json",
+        "compactSha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8",
+        "expandedPath": "data/easy-hindi/012.json",
+        "expandedSha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9",
+        "compactLink": [
+          5,
+          5,
+          "और उनकी क़ौम ने समझा",
+          "इस चुने हुए अर्थ में उन्होंने से रसूलों की क़ौम मुराद है। क़ौम के गलत अनुमान और अल्लाह के सच्चे वादे को अलग समझो।",
+          "और उन्होंने समझा"
+        ],
+        "expandedToken": {
+          "id": "w5",
+          "text": "وَظَنُّوٓا۟",
+          "baseMeaning": "और उन्होंने समझा",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "और उनकी क़ौम ने समझा",
+          "teacherNote": "इस चुने हुए अर्थ में उन्होंने से रसूलों की क़ौम मुराद है। क़ौम के गलत अनुमान और अल्लाह के सच्चे वादे को अलग समझो।",
+          "color": "#A25048"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "13:6",
+      "wordPosition": 2,
+      "arabic": "بِٱلسَّيِّئَةِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "4c4392c26a44e84b04562eafb9e7e01a8452b6aa10c749144bad85e2ef04eba3",
+      "groupRange": [
+        2,
+        2
+      ],
+      "projectedCompactContext": "सज़ा",
+      "projectedCompactBase": "बुराई",
+      "projectedCompactNote": "यहाँ वे सज़ा जल्दी आने की माँग करते हैं। यह बुरा काम करने की माँग नहीं है।",
+      "expectedContextNote": "यहाँ वे सज़ा जल्दी आने की माँग करते हैं। यह बुरा काम करने की माँग नहीं है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "बुराई",
+        "contextMeaning": "सज़ा",
+        "teacherNote": "यहाँ वे सज़ा जल्दी आने की माँग करते हैं। यह बुरा काम करने की माँग नहीं है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/013.json",
+        "compactSha256": "ef56d38debc31dad68b8021cbf21b5f98f8cc6acc031b63d6b001f9e3b3bc609",
+        "expandedPath": "data/easy-hindi/013.json",
+        "expandedSha256": "c0c5e39fca2b648cf1973235757617b6ebac5b1069d0b7615eebdf5d033d0148",
+        "compactLink": [
+          2,
+          2,
+          "सज़ा",
+          "यहाँ वे सज़ा जल्दी आने की माँग करते हैं। यह बुरा काम करने की माँग नहीं है।",
+          "बुराई"
+        ],
+        "expandedToken": {
+          "id": "w2",
+          "text": "بِٱلسَّيِّئَةِ",
+          "baseMeaning": "बुराई",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "सज़ा",
+          "teacherNote": "यहाँ वे सज़ा जल्दी आने की माँग करते हैं। यह बुरा काम करने की माँग नहीं है।",
+          "color": "#91661F"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "13:11",
+      "wordPosition": 26,
+      "arabic": "سُوٓءًا",
+      "inputKind": "language_final_source",
+      "rowSha256": "0533e78b6f50b849061983f1802c43fe680526ed32b602047e1a300ff9a2455b",
+      "groupRange": [
+        26,
+        26
+      ],
+      "projectedCompactContext": "कोई आफ़त",
+      "projectedCompactBase": "बुरा हाल",
+      "projectedCompactNote": "यहाँ क़ौम पर आफ़त या नुकसान आने की बात है।",
+      "expectedContextNote": "यहाँ क़ौम पर आफ़त या नुकसान आने की बात है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "बुरा हाल",
+        "contextMeaning": "आफ़त",
+        "teacherNote": "यहाँ क़ौम पर आफ़त या नुकसान आने की बात है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/013.json",
+        "compactSha256": "ef56d38debc31dad68b8021cbf21b5f98f8cc6acc031b63d6b001f9e3b3bc609",
+        "expandedPath": "data/easy-hindi/013.json",
+        "expandedSha256": "c0c5e39fca2b648cf1973235757617b6ebac5b1069d0b7615eebdf5d033d0148",
+        "compactLink": [
+          26,
+          26,
+          "कोई आफ़त",
+          "यहाँ क़ौम पर आफ़त या नुकसान आने की बात है।",
+          "बुरा हाल"
+        ],
+        "expandedToken": {
+          "id": "w26",
+          "text": "سُوٓءًا",
+          "baseMeaning": "बुरा हाल",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "आफ़त",
+          "teacherNote": "यहाँ क़ौम पर आफ़त या नुकसान आने की बात है।",
+          "color": "#91661F"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "13:14",
+      "wordPosition": 27,
+      "arabic": "ضَلَٰلٍ",
+      "inputKind": "language_final_source",
+      "rowSha256": "0fe522e0d226514979104212e2adbb87c0247dfcef41036d331dec75e109a86c",
+      "groupRange": [
+        22,
+        27
+      ],
+      "projectedCompactContext": "और इनकार करने वालों की पुकार बेकार ही जाती है",
+      "projectedCompactBase": "और इनकार करने वालों की पुकार बेकार ही जाती है",
+      "projectedCompactNote": "यहाँ अल्लाह के सिवा दूसरों को इबादत में पुकारने के बेअसर होने की बात है।",
+      "expectedContextNote": "यहाँ अल्लाह के सिवा दूसरों को इबादत में पुकारने के बेअसर होने की बात है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "भटकाव",
+        "contextMeaning": "बेकार जाना",
+        "teacherNote": "यहाँ अल्लाह के सिवा दूसरों को इबादत में पुकारने के बेअसर होने की बात है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/013.json",
+        "compactSha256": "ef56d38debc31dad68b8021cbf21b5f98f8cc6acc031b63d6b001f9e3b3bc609",
+        "expandedPath": "data/easy-hindi/013.json",
+        "expandedSha256": "c0c5e39fca2b648cf1973235757617b6ebac5b1069d0b7615eebdf5d033d0148",
+        "compactLink": [
+          22,
+          27,
+          "और इनकार करने वालों की पुकार बेकार ही जाती है",
+          "यहाँ अल्लाह के सिवा दूसरों को इबादत में पुकारने के बेअसर होने की बात है।",
+          "और इनकार करने वालों की पुकार बेकार ही जाती है"
+        ],
+        "expandedToken": {
+          "id": "w27",
+          "text": "ضَلَٰلٍ",
+          "baseMeaning": "भटकाव",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "बेकार जाना",
+          "teacherNote": "यहाँ अल्लाह के सिवा दूसरों को इबादत में पुकारने के बेअसर होने की बात है।",
+          "color": "#865B83",
+          "groupId": "g22_27",
+          "meaningScope": "word",
+          "groupMeaning": "और इनकार करने वालों की पुकार बेकार ही जाती है"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "13:22",
+      "wordPosition": 4,
+      "arabic": "وَجْهِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "7d1a9fb6d4fc5ce159e6b038d0ea2ca55f52ac60cef8fab0c79df2b6dc8d8d52",
+      "groupRange": [
+        4,
+        4
+      ],
+      "projectedCompactContext": "ख़ुशी",
+      "projectedCompactBase": "चेहरा",
+      "projectedCompactNote": "यहाँ अपने रब की रज़ा और खुशी चाहने की बात है।",
+      "expectedContextNote": "यहाँ अपने रब की रज़ा और खुशी चाहने की बात है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "चेहरा",
+        "contextMeaning": "ख़ुशी",
+        "teacherNote": "यहाँ अपने रब की रज़ा और खुशी चाहने की बात है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/013.json",
+        "compactSha256": "ef56d38debc31dad68b8021cbf21b5f98f8cc6acc031b63d6b001f9e3b3bc609",
+        "expandedPath": "data/easy-hindi/013.json",
+        "expandedSha256": "c0c5e39fca2b648cf1973235757617b6ebac5b1069d0b7615eebdf5d033d0148",
+        "compactLink": [
+          4,
+          4,
+          "ख़ुशी",
+          "यहाँ अपने रब की रज़ा और खुशी चाहने की बात है।",
+          "चेहरा"
+        ],
+        "expandedToken": {
+          "id": "w4",
+          "text": "وَجْهِ",
+          "baseMeaning": "चेहरा",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "ख़ुशी",
+          "teacherNote": "यहाँ अपने रब की रज़ा और खुशी चाहने की बात है।",
+          "color": "#865B83"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "13:31",
+      "wordPosition": 1,
+      "arabic": "وَلَوْ",
+      "inputKind": "language_final_source",
+      "rowSha256": "132ba1c848e68ca1847f9cb9f689ef4e976bf7e8b712e52c9a7f86a898e1b46d",
+      "groupRange": [
+        1,
+        2
+      ],
+      "projectedCompactContext": "और अगर",
+      "projectedCompactBase": "और अगर",
+      "projectedCompactNote": "अरबी में शर्त का जवाब समझा हुआ है। यह वाक्य जालंधरी और इब्न कसीर की व्याख्या के अनुसार उस जवाब को साफ़ करता है।",
+      "expectedContextNote": "अरबी में शर्त का जवाब समझा हुआ है। यह वाक्य जालंधरी और इब्न कसीर की व्याख्या के अनुसार उस जवाब को साफ़ करता है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {},
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/013.json",
+        "compactSha256": "ef56d38debc31dad68b8021cbf21b5f98f8cc6acc031b63d6b001f9e3b3bc609",
+        "expandedPath": "data/easy-hindi/013.json",
+        "expandedSha256": "c0c5e39fca2b648cf1973235757617b6ebac5b1069d0b7615eebdf5d033d0148",
+        "compactLink": [
+          1,
+          2,
+          "और अगर",
+          "अरबी में शर्त का जवाब समझा हुआ है। यह वाक्य जालंधरी और इब्न कसीर की व्याख्या के अनुसार उस जवाब को साफ़ करता है।",
+          "और अगर"
+        ],
+        "expandedToken": {
+          "id": "w1",
+          "text": "وَلَوْ",
+          "baseMeaning": "और अगर",
+          "baseMeaningScope": "aligned_phrase",
+          "baseMeaningSource": "aligned_phrase",
+          "contextMeaning": "और अगर",
+          "teacherNote": "अरबी में शर्त का जवाब समझा हुआ है। यह वाक्य जालंधरी और इब्न कसीर की व्याख्या के अनुसार उस जवाब को साफ़ करता है।",
+          "color": "#23785D",
+          "groupId": "g1_2",
+          "meaningScope": "aligned_phrase",
+          "groupMeaning": "और अगर"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "13:35",
+      "wordPosition": 5,
+      "arabic": "ٱلْمُتَّقُونَ",
+      "inputKind": "language_final_source",
+      "rowSha256": "3bdff75116edf1430a1fc67acbd87d9099e75d32f2488f7885ce9daeb8e0bd2f",
+      "groupRange": [
+        5,
+        5
+      ],
+      "projectedCompactContext": "अल्लाह से डरने वालों से",
+      "projectedCompactBase": "अल्लाह से डरने वालों से",
+      "projectedCompactNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+      "expectedContextNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {},
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/013.json",
+        "compactSha256": "ef56d38debc31dad68b8021cbf21b5f98f8cc6acc031b63d6b001f9e3b3bc609",
+        "expandedPath": "data/easy-hindi/013.json",
+        "expandedSha256": "c0c5e39fca2b648cf1973235757617b6ebac5b1069d0b7615eebdf5d033d0148",
+        "compactLink": [
+          5,
+          5,
+          "अल्लाह से डरने वालों से",
+          "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+          "अल्लाह से डरने वालों से"
+        ],
+        "expandedToken": {
+          "id": "w5",
+          "text": "ٱلْمُتَّقُونَ",
+          "baseMeaning": "अल्लाह से डरने वालों से",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "अल्लाह से डरने वालों से",
+          "teacherNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+          "color": "#A25048"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "13:35",
+      "wordPosition": 15,
+      "arabic": "ٱلَّذِينَ",
+      "inputKind": "language_final_source",
+      "rowSha256": "3bdff75116edf1430a1fc67acbd87d9099e75d32f2488f7885ce9daeb8e0bd2f",
+      "groupRange": [
+        15,
+        16
+      ],
+      "projectedCompactContext": "अल्लाह से डरने वालों का",
+      "projectedCompactBase": "अल्लाह से डरने वालों का",
+      "projectedCompactNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+      "expectedContextNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {},
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/013.json",
+        "compactSha256": "ef56d38debc31dad68b8021cbf21b5f98f8cc6acc031b63d6b001f9e3b3bc609",
+        "expandedPath": "data/easy-hindi/013.json",
+        "expandedSha256": "c0c5e39fca2b648cf1973235757617b6ebac5b1069d0b7615eebdf5d033d0148",
+        "compactLink": [
+          15,
+          16,
+          "अल्लाह से डरने वालों का",
+          "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+          "अल्लाह से डरने वालों का"
+        ],
+        "expandedToken": {
+          "id": "w15",
+          "text": "ٱلَّذِينَ",
+          "baseMeaning": "जो लोग",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "अल्लाह से डरने वालों का",
+          "teacherNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+          "color": "#476B9F",
+          "groupId": "g15_16",
+          "meaningScope": "aligned_phrase",
+          "groupMeaning": "अल्लाह से डरने वालों का"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "14:5",
+      "wordPosition": 13,
+      "arabic": "بِأَيَّىٰمِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "ac47d392424498c1032e025f0cab11db8d2fd7d63a1009d7c8d2654cbe04aab1",
+      "groupRange": [
+        13,
+        13
+      ],
+      "projectedCompactContext": "दिन",
+      "projectedCompactBase": "दिन",
+      "projectedCompactNote": "उन खास दिनों की याद है जब अल्लाह ने लोगों पर एहसान किया और उन्हें बचाया।",
+      "expectedContextNote": "उन खास दिनों की याद है जब अल्लाह ने लोगों पर एहसान किया और उन्हें बचाया।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {},
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/014.json",
+        "compactSha256": "fdcb00123b2f028f7b749b1bc6be6fc0ae98c21fd2507140e1e831d234349d09",
+        "expandedPath": "data/easy-hindi/014.json",
+        "expandedSha256": "9463eb7698800c83463429eb17fd919ba5906cd1e58b9fea65940e1f9c31e0f5",
+        "compactLink": [
+          13,
+          13,
+          "दिन",
+          "उन खास दिनों की याद है जब अल्लाह ने लोगों पर एहसान किया और उन्हें बचाया।",
+          "दिन"
+        ],
+        "expandedToken": {
+          "id": "w13",
+          "text": "بِأَيَّىٰمِ",
+          "baseMeaning": "दिन",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "दिन",
+          "teacherNote": "उन खास दिनों की याद है जब अल्लाह ने लोगों पर एहसान किया और उन्हें बचाया।",
+          "color": "#23785D"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "14:50",
+      "wordPosition": 3,
+      "arabic": "قَطِرَانٍ",
+      "inputKind": "language_final_source",
+      "rowSha256": "c8b7c743179fda55d9bd4ae0d9b974221f9d8426a1436b35662575da56811e7e",
+      "groupRange": [
+        3,
+        3
+      ],
+      "projectedCompactContext": "तारकोल",
+      "projectedCompactBase": "तारकोल",
+      "projectedCompactNote": "यहाँ काले चिपचिपे पदार्थ तारकोल का ज़िक्र है।",
+      "expectedContextNote": "यहाँ काले चिपचिपे पदार्थ तारकोल का ज़िक्र है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "तारकोल",
+        "contextMeaning": "तारकोल",
+        "teacherNote": "यहाँ काले चिपचिपे पदार्थ तारकोल का ज़िक्र है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/014.json",
+        "compactSha256": "fdcb00123b2f028f7b749b1bc6be6fc0ae98c21fd2507140e1e831d234349d09",
+        "expandedPath": "data/easy-hindi/014.json",
+        "expandedSha256": "9463eb7698800c83463429eb17fd919ba5906cd1e58b9fea65940e1f9c31e0f5",
+        "compactLink": [
+          3,
+          3,
+          "तारकोल",
+          "यहाँ काले चिपचिपे पदार्थ तारकोल का ज़िक्र है।",
+          "तारकोल"
+        ],
+        "expandedToken": {
+          "id": "w3",
+          "text": "قَطِرَانٍ",
+          "baseMeaning": "तारकोल",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "तारकोल",
+          "teacherNote": "यहाँ काले चिपचिपे पदार्थ तारकोल का ज़िक्र है।",
+          "color": "#476B9F"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "15:29",
+      "wordPosition": 6,
+      "arabic": "رُّوحِى",
+      "inputKind": "language_final_source",
+      "rowSha256": "a46885ee4a029aa5a63345167c59a08527adabfa320c26e0700d9a71064328d9",
+      "groupRange": [
+        5,
+        6
+      ],
+      "projectedCompactContext": "अपनी रूह",
+      "projectedCompactBase": "अपनी रूह",
+      "projectedCompactNote": "यह अल्लाह की बनाई हुई रूह है। उसे अपनी कहने से उसकी इज़्ज़त दिखाई गई है, अल्लाह का कोई हिस्सा नहीं।",
+      "expectedContextNote": "यह अल्लाह की बनाई हुई रूह है। उसे अपनी कहने से उसकी इज़्ज़त दिखाई गई है, अल्लाह का कोई हिस्सा नहीं।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "मेरी रूह",
+        "contextMeaning": "अपनी रूह",
+        "teacherNote": "यह अल्लाह की बनाई हुई रूह है। उसे अपनी कहने से उसकी इज़्ज़त दिखाई गई है, अल्लाह का कोई हिस्सा नहीं।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/015.json",
+        "compactSha256": "7d38b7d61656a7b57c1ff5965ffdeeb05fa0303b7ae8450b75471c426dda86e3",
+        "expandedPath": "data/easy-hindi/015.json",
+        "expandedSha256": "cb4d9ede042a24266340194217c7ca6f32f6b39c0a652eb86252cc3366ac5184",
+        "compactLink": [
+          5,
+          6,
+          "अपनी रूह",
+          "यह अल्लाह की बनाई हुई रूह है। उसे अपनी कहने से उसकी इज़्ज़त दिखाई गई है, अल्लाह का कोई हिस्सा नहीं।",
+          "अपनी रूह"
+        ],
+        "expandedToken": {
+          "id": "w6",
+          "text": "رُّوحِى",
+          "baseMeaning": "मेरी रूह",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अपनी रूह",
+          "teacherNote": "यह अल्लाह की बनाई हुई रूह है। उसे अपनी कहने से उसकी इज़्ज़त दिखाई गई है, अल्लाह का कोई हिस्सा नहीं।",
+          "color": "#A25048",
+          "groupId": "g5_6",
+          "meaningScope": "word",
+          "groupMeaning": "अपनी रूह"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "15:79",
+      "wordPosition": 4,
+      "arabic": "لَبِإِمَامٍ",
+      "inputKind": "language_final_source",
+      "rowSha256": "47b7a7e9a5f1bf3eafef46d97f5a5e3e074019177c8f08659f830a30ae3d8367",
+      "groupRange": [
+        4,
+        4
+      ],
+      "projectedCompactContext": "रास्ते पर हैं",
+      "projectedCompactBase": "रास्ता",
+      "projectedCompactNote": "इस आयत में इमाम से मुराद रास्ता है, नमाज़ पढ़ाने वाला व्यक्ति नहीं।",
+      "expectedContextNote": "इस आयत में इमाम से मुराद रास्ता है, नमाज़ पढ़ाने वाला व्यक्ति नहीं।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "रास्ता",
+        "contextMeaning": "रास्ते पर",
+        "teacherNote": "इस आयत में इमाम से मुराद रास्ता है, नमाज़ पढ़ाने वाला व्यक्ति नहीं।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/015.json",
+        "compactSha256": "7d38b7d61656a7b57c1ff5965ffdeeb05fa0303b7ae8450b75471c426dda86e3",
+        "expandedPath": "data/easy-hindi/015.json",
+        "expandedSha256": "cb4d9ede042a24266340194217c7ca6f32f6b39c0a652eb86252cc3366ac5184",
+        "compactLink": [
+          4,
+          4,
+          "रास्ते पर हैं",
+          "इस आयत में इमाम से मुराद रास्ता है, नमाज़ पढ़ाने वाला व्यक्ति नहीं।",
+          "रास्ता"
+        ],
+        "expandedToken": {
+          "id": "w4",
+          "text": "لَبِإِمَامٍ",
+          "baseMeaning": "रास्ता",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "रास्ते पर",
+          "teacherNote": "इस आयत में इमाम से मुराद रास्ता है, नमाज़ पढ़ाने वाला व्यक्ति नहीं।",
+          "color": "#865B83"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "15:99",
+      "wordPosition": 5,
+      "arabic": "ٱلْيَقِينُ",
+      "inputKind": "language_final_source",
+      "rowSha256": "44ef2a84ee5a283dc0c8bbb10d50dc8a080311e4435aa128a099df8de9662747",
+      "groupRange": [
+        5,
+        5
+      ],
+      "projectedCompactContext": "मौत",
+      "projectedCompactBase": "यक़ीन",
+      "projectedCompactNote": "यहाँ यक़ीन से मुराद मौत है, जिसका आना तय है। बात मौत तक इबादत करते रहने की है।",
+      "expectedContextNote": "यहाँ यक़ीन से मुराद मौत है, जिसका आना तय है। बात मौत तक इबादत करते रहने की है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "यक़ीन",
+        "contextMeaning": "मौत",
+        "teacherNote": "यहाँ यक़ीन से मुराद मौत है, जिसका आना तय है। बात मौत तक इबादत करते रहने की है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/015.json",
+        "compactSha256": "7d38b7d61656a7b57c1ff5965ffdeeb05fa0303b7ae8450b75471c426dda86e3",
+        "expandedPath": "data/easy-hindi/015.json",
+        "expandedSha256": "cb4d9ede042a24266340194217c7ca6f32f6b39c0a652eb86252cc3366ac5184",
+        "compactLink": [
+          5,
+          5,
+          "मौत",
+          "यहाँ यक़ीन से मुराद मौत है, जिसका आना तय है। बात मौत तक इबादत करते रहने की है।",
+          "यक़ीन"
+        ],
+        "expandedToken": {
+          "id": "w5",
+          "text": "ٱلْيَقِينُ",
+          "baseMeaning": "यक़ीन",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "मौत",
+          "teacherNote": "यहाँ यक़ीन से मुराद मौत है, जिसका आना तय है। बात मौत तक इबादत करते रहने की है।",
+          "color": "#A25048"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "16:102",
+      "wordPosition": 3,
+      "arabic": "رُوحُ",
+      "inputKind": "language_final_source",
+      "rowSha256": "fd4c0185c35305fec4d4a8980d09877d2c551484121e084b63201f84ef2208e8",
+      "groupRange": [
+        3,
+        4
+      ],
+      "projectedCompactContext": "रूहुल-क़ुदुस",
+      "projectedCompactBase": "रूहुल-क़ुदुस",
+      "projectedCompactNote": "रूहुल-क़ुदुस जिब्रील फ़रिश्ते का नाम है, जो अल्लाह का पैगाम रसूल तक लाते हैं।",
+      "expectedContextNote": "रूहुल-क़ुदुस जिब्रील फ़रिश्ते का नाम है, जो अल्लाह का पैगाम रसूल तक लाते हैं।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {},
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/016.json",
+        "compactSha256": "e21f77b37e79b4ac631949f5b5cbc5ef9f7c4c344c64a47c02afaac0f55e9961",
+        "expandedPath": "data/easy-hindi/016.json",
+        "expandedSha256": "213a069ad3f2af377f4e8276d4f6db4f45e9c837cff89cf86e84a78d5cf57e12",
+        "compactLink": [
+          3,
+          4,
+          "रूहुल-क़ुदुस",
+          "रूहुल-क़ुदुस जिब्रील फ़रिश्ते का नाम है, जो अल्लाह का पैगाम रसूल तक लाते हैं।",
+          "रूहुल-क़ुदुस"
+        ],
+        "expandedToken": {
+          "id": "w3",
+          "text": "رُوحُ",
+          "baseMeaning": "रूहुल-क़ुदुस",
+          "baseMeaningScope": "aligned_phrase",
+          "baseMeaningSource": "aligned_phrase",
+          "contextMeaning": "रूहुल-क़ुदुस",
+          "teacherNote": "रूहुल-क़ुदुस जिब्रील फ़रिश्ते का नाम है, जो अल्लाह का पैगाम रसूल तक लाते हैं।",
+          "color": "#476B9F",
+          "groupId": "g3_4",
+          "meaningScope": "aligned_phrase",
+          "groupMeaning": "रूहुल-क़ुदुस"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "16:120",
+      "wordPosition": 4,
+      "arabic": "أُمَّةً",
+      "inputKind": "language_final_source",
+      "rowSha256": "08d0f0392376b95830cade06c831101d6474799fa54bcd4c74087fb516de64cf",
+      "groupRange": [
+        4,
+        4
+      ],
+      "projectedCompactContext": "राह दिखाने वाले",
+      "projectedCompactBase": "आदर्श अगुवा",
+      "projectedCompactNote": "यहाँ उम्मत का भाव इब्राहीम के एक आदर्श अगुवा होने का है। जालंधरी इसे लोगों के इमाम के अर्थ में बताते हैं।",
+      "expectedContextNote": "यहाँ उम्मत का भाव इब्राहीम के एक आदर्श अगुवा होने का है। जालंधरी इसे लोगों के इमाम के अर्थ में बताते हैं।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "आदर्श अगुवा",
+        "contextMeaning": "राह दिखाने वाले",
+        "teacherNote": "यहाँ उम्मत का भाव इब्राहीम के एक आदर्श अगुवा होने का है। जालंधरी इसे लोगों के इमाम के अर्थ में बताते हैं।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/016.json",
+        "compactSha256": "e21f77b37e79b4ac631949f5b5cbc5ef9f7c4c344c64a47c02afaac0f55e9961",
+        "expandedPath": "data/easy-hindi/016.json",
+        "expandedSha256": "213a069ad3f2af377f4e8276d4f6db4f45e9c837cff89cf86e84a78d5cf57e12",
+        "compactLink": [
+          4,
+          4,
+          "राह दिखाने वाले",
+          "यहाँ उम्मत का भाव इब्राहीम के एक आदर्श अगुवा होने का है। जालंधरी इसे लोगों के इमाम के अर्थ में बताते हैं।",
+          "आदर्श अगुवा"
+        ],
+        "expandedToken": {
+          "id": "w4",
+          "text": "أُمَّةً",
+          "baseMeaning": "आदर्श अगुवा",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "राह दिखाने वाले",
+          "teacherNote": "यहाँ उम्मत का भाव इब्राहीम के एक आदर्श अगुवा होने का है। जालंधरी इसे लोगों के इमाम के अर्थ में बताते हैं।",
+          "color": "#865B83"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "17:16",
+      "wordPosition": 6,
+      "arabic": "أَمَرْنَا",
+      "inputKind": "language_final_source",
+      "rowSha256": "aff42800cdb6cc8218f4663fd6d84acba7db1a82a104ce58c155429f2ca51133",
+      "groupRange": [
+        6,
+        6
+      ],
+      "projectedCompactContext": "हुक्म देते हैं",
+      "projectedCompactBase": "हुक्म देते हैं",
+      "projectedCompactNote": "यहाँ अल्लाह का हुक्म मानने की बात है। उसके बाद नाफ़रमानी लोग ख़ुद करते हैं।",
+      "expectedContextNote": "यहाँ अल्लाह का हुक्म मानने की बात है। उसके बाद नाफ़रमानी लोग ख़ुद करते हैं।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {},
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/017.json",
+        "compactSha256": "dc1d9b5ca7c366b81defbbe879b6d181b67eaebb1d85807302f65c062e68756e",
+        "expandedPath": "data/easy-hindi/017.json",
+        "expandedSha256": "355dc89690a96b4cb3ac5805eb4504aaf3b1f4a56df67ef9e89bb722128eacfc",
+        "compactLink": [
+          6,
+          6,
+          "हुक्म देते हैं",
+          "यहाँ अल्लाह का हुक्म मानने की बात है। उसके बाद नाफ़रमानी लोग ख़ुद करते हैं।",
+          "हुक्म देते हैं"
+        ],
+        "expandedToken": {
+          "id": "w6",
+          "text": "أَمَرْنَا",
+          "baseMeaning": "हुक्म देते हैं",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "हुक्म देते हैं",
+          "teacherNote": "यहाँ अल्लाह का हुक्म मानने की बात है। उसके बाद नाफ़रमानी लोग ख़ुद करते हैं।",
+          "color": "#597D3E"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "17:24",
+      "wordPosition": 3,
+      "arabic": "جَنَاحَ",
+      "inputKind": "language_final_source",
+      "rowSha256": "f77cd47bba5756166cc6003eb58d49ba678c0d193132d63874a7485f0b1eb974",
+      "groupRange": [
+        3,
+        4
+      ],
+      "projectedCompactContext": "नरमी के पर",
+      "projectedCompactBase": "नरमी के पर",
+      "projectedCompactNote": "यह माँ-बाप के सामने घमंड छोड़कर नरमी और आदर से पेश आने का चित्र है। असली पंखों की बात नहीं है।",
+      "expectedContextNote": "यह माँ-बाप के सामने घमंड छोड़कर नरमी और आदर से पेश आने का चित्र है। असली पंखों की बात नहीं है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {},
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/017.json",
+        "compactSha256": "dc1d9b5ca7c366b81defbbe879b6d181b67eaebb1d85807302f65c062e68756e",
+        "expandedPath": "data/easy-hindi/017.json",
+        "expandedSha256": "355dc89690a96b4cb3ac5805eb4504aaf3b1f4a56df67ef9e89bb722128eacfc",
+        "compactLink": [
+          3,
+          4,
+          "नरमी के पर",
+          "यह माँ-बाप के सामने घमंड छोड़कर नरमी और आदर से पेश आने का चित्र है। असली पंखों की बात नहीं है।",
+          "नरमी के पर"
+        ],
+        "expandedToken": {
+          "id": "w3",
+          "text": "جَنَاحَ",
+          "baseMeaning": "नरमी के पर",
+          "baseMeaningScope": "aligned_phrase",
+          "baseMeaningSource": "aligned_phrase",
+          "contextMeaning": "नरमी के पर",
+          "teacherNote": "यह माँ-बाप के सामने घमंड छोड़कर नरमी और आदर से पेश आने का चित्र है। असली पंखों की बात नहीं है।",
+          "color": "#476B9F",
+          "groupId": "g3_4",
+          "meaningScope": "aligned_phrase",
+          "groupMeaning": "नरमी के पर"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "17:107",
+      "wordPosition": 17,
+      "arabic": "لِلْأَذْقَانِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "9a6ac09928f0cc425bcce0f806fc48640161402ccd1cd47e34917941d4b77b60",
+      "groupRange": [
+        17,
+        17
+      ],
+      "projectedCompactContext": "चेहरों के बल",
+      "projectedCompactBase": "ठोढ़ियों के बल",
+      "projectedCompactNote": "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।",
+      "expectedContextNote": "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "ठोढ़ियों के बल",
+        "contextMeaning": "चेहरों के बल",
+        "teacherNote": "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/017.json",
+        "compactSha256": "dc1d9b5ca7c366b81defbbe879b6d181b67eaebb1d85807302f65c062e68756e",
+        "expandedPath": "data/easy-hindi/017.json",
+        "expandedSha256": "355dc89690a96b4cb3ac5805eb4504aaf3b1f4a56df67ef9e89bb722128eacfc",
+        "compactLink": [
+          17,
+          17,
+          "चेहरों के बल",
+          "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।",
+          "ठोढ़ियों के बल"
+        ],
+        "expandedToken": {
+          "id": "w17",
+          "text": "لِلْأَذْقَانِ",
+          "baseMeaning": "ठोढ़ियों के बल",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "चेहरों के बल",
+          "teacherNote": "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।",
+          "color": "#A25048"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "17:109",
+      "wordPosition": 2,
+      "arabic": "لِلْأَذْقَانِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "ca5e2799c98a7105cbe132ab4406821b1273e516d0731352e3b975d0eaef6c33",
+      "groupRange": [
+        2,
+        2
+      ],
+      "projectedCompactContext": "चेहरों के बल",
+      "projectedCompactBase": "ठोढ़ियों के बल",
+      "projectedCompactNote": "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।",
+      "expectedContextNote": "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "ठोढ़ियों के बल",
+        "contextMeaning": "चेहरों के बल",
+        "teacherNote": "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/017.json",
+        "compactSha256": "dc1d9b5ca7c366b81defbbe879b6d181b67eaebb1d85807302f65c062e68756e",
+        "expandedPath": "data/easy-hindi/017.json",
+        "expandedSha256": "355dc89690a96b4cb3ac5805eb4504aaf3b1f4a56df67ef9e89bb722128eacfc",
+        "compactLink": [
+          2,
+          2,
+          "चेहरों के बल",
+          "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।",
+          "ठोढ़ियों के बल"
+        ],
+        "expandedToken": {
+          "id": "w2",
+          "text": "لِلْأَذْقَانِ",
+          "baseMeaning": "ठोढ़ियों के बल",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "चेहरों के बल",
+          "teacherNote": "अरबी में ठोढ़ियों का ज़िक्र है। यहाँ चेहरा झुकाकर सजदे में जाने का चित्र है।",
+          "color": "#91661F"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "18:28",
+      "wordPosition": 10,
+      "arabic": "وَجْهَهُۥ",
+      "inputKind": "language_final_source",
+      "rowSha256": "eba49699fb2c54af7fe320bb42f5cc7b9cb6c26acdc41c8cfd69f6781e0472fc",
+      "groupRange": [
+        10,
+        10
+      ],
+      "projectedCompactContext": "उसकी ख़ुशी",
+      "projectedCompactBase": "उसका चेहरा",
+      "projectedCompactNote": "चेहरा चाहने के इस प्रयोग में अल्लाह की रज़ा और स्वीकार करने की चाह का भाव लिया गया है।",
+      "expectedContextNote": "चेहरा चाहने के इस प्रयोग में अल्लाह की रज़ा और स्वीकार करने की चाह का भाव लिया गया है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "उसका चेहरा",
+        "contextMeaning": "उसकी ख़ुशी",
+        "teacherNote": "चेहरा चाहने के इस प्रयोग में अल्लाह की रज़ा और स्वीकार करने की चाह का भाव लिया गया है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/018.json",
+        "compactSha256": "9f9b1c5e63832906c72b826d540fe5c9427c72a4651f5614b5c385cf6eb6e47a",
+        "expandedPath": "data/easy-hindi/018.json",
+        "expandedSha256": "42dc862ca0815206849953a4131817eec855c1fed2aa1e2f2fdab45d327898ed",
+        "compactLink": [
+          10,
+          10,
+          "उसकी ख़ुशी",
+          "चेहरा चाहने के इस प्रयोग में अल्लाह की रज़ा और स्वीकार करने की चाह का भाव लिया गया है।",
+          "उसका चेहरा"
+        ],
+        "expandedToken": {
+          "id": "w10",
+          "text": "وَجْهَهُۥ",
+          "baseMeaning": "उसका चेहरा",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "उसकी ख़ुशी",
+          "teacherNote": "चेहरा चाहने के इस प्रयोग में अल्लाह की रज़ा और स्वीकार करने की चाह का भाव लिया गया है।",
+          "color": "#865B83"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "19:17",
+      "wordPosition": 7,
+      "arabic": "رُوحَنَا",
+      "inputKind": "language_final_source",
+      "rowSha256": "52a8219142dac4a8e13df2ced299ebc66a983c077d54467762e2ad6b5fcaccf9",
+      "groupRange": [
+        7,
+        7
+      ],
+      "projectedCompactContext": "अपना फ़रिश्ता",
+      "projectedCompactBase": "हमारी रूह",
+      "projectedCompactNote": "रूह का अर्थ यहाँ प्रसंग के अनुसार फ़रिश्ता लिया गया है, जो मरयम को इंसान की शक्ल में दिखाई दिया।",
+      "expectedContextNote": "रूह का अर्थ यहाँ प्रसंग के अनुसार फ़रिश्ता लिया गया है, जो मरयम को इंसान की शक्ल में दिखाई दिया।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "हमारी रूह",
+        "contextMeaning": "हमारा फ़रिश्ता",
+        "teacherNote": "रूह का अर्थ यहाँ प्रसंग के अनुसार फ़रिश्ता लिया गया है, जो मरयम को इंसान की शक्ल में दिखाई दिया।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/019.json",
+        "compactSha256": "ca651992f75f9151666aea38db6339542deb9e19f03b16fd87ea847982905d9e",
+        "expandedPath": "data/easy-hindi/019.json",
+        "expandedSha256": "632d02d3538882ee36f29299ccdb7b5e53bea69eab5bbcc13c56e1e37f689040",
+        "compactLink": [
+          7,
+          7,
+          "अपना फ़रिश्ता",
+          "रूह का अर्थ यहाँ प्रसंग के अनुसार फ़रिश्ता लिया गया है, जो मरयम को इंसान की शक्ल में दिखाई दिया।",
+          "हमारी रूह"
+        ],
+        "expandedToken": {
+          "id": "w7",
+          "text": "رُوحَنَا",
+          "baseMeaning": "हमारी रूह",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "हमारा फ़रिश्ता",
+          "teacherNote": "रूह का अर्थ यहाँ प्रसंग के अनुसार फ़रिश्ता लिया गया है, जो मरयम को इंसान की शक्ल में दिखाई दिया।",
+          "color": "#23785D"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "19:20",
+      "wordPosition": 7,
+      "arabic": "يَمْسَسْنِى",
+      "inputKind": "language_final_source",
+      "rowSha256": "10b01cd00581b4ebcc9d51d88e263c9fb3a8276be9c35be8f16d707ce541e3b5",
+      "groupRange": [
+        7,
+        7
+      ],
+      "projectedCompactContext": "मुझे छुआ",
+      "projectedCompactBase": "मुझे छूना",
+      "projectedCompactNote": "यहाँ छूने की बात बच्चे के पैदा होने के प्रसंग में शारीरिक संबंध के लिए है, आम इंसानी संपर्क के लिए नहीं।",
+      "expectedContextNote": "यहाँ छूने की बात बच्चे के पैदा होने के प्रसंग में शारीरिक संबंध के लिए है, आम इंसानी संपर्क के लिए नहीं।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "मुझे छूना",
+        "contextMeaning": "मुझे छुआ",
+        "teacherNote": "यहाँ छूने की बात बच्चे के पैदा होने के प्रसंग में शारीरिक संबंध के लिए है, आम इंसानी संपर्क के लिए नहीं।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/019.json",
+        "compactSha256": "ca651992f75f9151666aea38db6339542deb9e19f03b16fd87ea847982905d9e",
+        "expandedPath": "data/easy-hindi/019.json",
+        "expandedSha256": "632d02d3538882ee36f29299ccdb7b5e53bea69eab5bbcc13c56e1e37f689040",
+        "compactLink": [
+          7,
+          7,
+          "मुझे छुआ",
+          "यहाँ छूने की बात बच्चे के पैदा होने के प्रसंग में शारीरिक संबंध के लिए है, आम इंसानी संपर्क के लिए नहीं।",
+          "मुझे छूना"
+        ],
+        "expandedToken": {
+          "id": "w7",
+          "text": "يَمْسَسْنِى",
+          "baseMeaning": "मुझे छूना",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "मुझे छुआ",
+          "teacherNote": "यहाँ छूने की बात बच्चे के पैदा होने के प्रसंग में शारीरिक संबंध के लिए है, आम इंसानी संपर्क के लिए नहीं।",
+          "color": "#23785D"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "19:58",
+      "wordPosition": 18,
+      "arabic": "وَإِسْرَٰٓءِيلَ",
+      "inputKind": "language_final_source",
+      "rowSha256": "cd6b951bbe26944ef856fc384d9d3d599dcb0deeba933e6a7ac2771162e75ded",
+      "groupRange": [
+        18,
+        18
+      ],
+      "projectedCompactContext": "और इसराईल की",
+      "projectedCompactBase": "और इसराईल",
+      "projectedCompactNote": "इस आयत में इसराईल से याक़ूब नबी मुराद हैं। यहाँ उनके घराने की बात हो रही है।",
+      "expectedContextNote": "इस आयत में इसराईल से याक़ूब नबी मुराद हैं। यहाँ उनके घराने की बात हो रही है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "और इसराईल",
+        "contextMeaning": "और इसराईल की",
+        "teacherNote": "इस आयत में इसराईल से याक़ूब नबी मुराद हैं। यहाँ उनके घराने की बात हो रही है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/019.json",
+        "compactSha256": "ca651992f75f9151666aea38db6339542deb9e19f03b16fd87ea847982905d9e",
+        "expandedPath": "data/easy-hindi/019.json",
+        "expandedSha256": "632d02d3538882ee36f29299ccdb7b5e53bea69eab5bbcc13c56e1e37f689040",
+        "compactLink": [
+          18,
+          18,
+          "और इसराईल की",
+          "इस आयत में इसराईल से याक़ूब नबी मुराद हैं। यहाँ उनके घराने की बात हो रही है।",
+          "और इसराईल"
+        ],
+        "expandedToken": {
+          "id": "w18",
+          "text": "وَإِسْرَٰٓءِيلَ",
+          "baseMeaning": "और इसराईल",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "और इसराईल की",
+          "teacherNote": "इस आयत में इसराईल से याक़ूब नबी मुराद हैं। यहाँ उनके घराने की बात हो रही है।",
+          "color": "#597D3E"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "20:39",
+      "wordPosition": 22,
+      "arabic": "عَيْنِىٓ",
+      "inputKind": "language_final_source",
+      "rowSha256": "be8bb445cfedd8d917d03ca0659de0f03635d7b28cc1e3b88acb0a586f048cb2",
+      "groupRange": [
+        21,
+        22
+      ],
+      "projectedCompactContext": "मेरी निगरानी में",
+      "projectedCompactBase": "मेरी निगरानी में",
+      "projectedCompactNote": "यहाँ आँख के सामने की अभिव्यक्ति देखरेख और निगरानी के अर्थ में है।",
+      "expectedContextNote": "यहाँ आँख के सामने की अभिव्यक्ति देखरेख और निगरानी के अर्थ में है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "मेरी आँख",
+        "contextMeaning": "मेरी निगरानी",
+        "teacherNote": "यहाँ आँख के सामने की अभिव्यक्ति देखरेख और निगरानी के अर्थ में है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/020.json",
+        "compactSha256": "1c1a956600ea58290ad7bc9d2405461959c27077d1ed597b5ca43e73f2af0825",
+        "expandedPath": "data/easy-hindi/020.json",
+        "expandedSha256": "b8f25596c14ed229b1cc3e0eba66340f9ddc771aee27e1b4ff94c865f11a25f4",
+        "compactLink": [
+          21,
+          22,
+          "मेरी निगरानी में",
+          "यहाँ आँख के सामने की अभिव्यक्ति देखरेख और निगरानी के अर्थ में है।",
+          "मेरी निगरानी में"
+        ],
+        "expandedToken": {
+          "id": "w22",
+          "text": "عَيْنِىٓ",
+          "baseMeaning": "मेरी आँख",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "मेरी निगरानी",
+          "teacherNote": "यहाँ आँख के सामने की अभिव्यक्ति देखरेख और निगरानी के अर्थ में है।",
+          "color": "#476B9F",
+          "groupId": "g21_22",
+          "meaningScope": "word",
+          "groupMeaning": "मेरी निगरानी में"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "20:96",
+      "wordPosition": 11,
+      "arabic": "ٱلرَّسُولِ",
+      "inputKind": "language_final_source",
+      "rowSha256": "ac75cd02574450c9b19a52840a6ad126ef3ac9c47f758b024a0708bf28f34549",
+      "groupRange": [
+        11,
+        11
+      ],
+      "projectedCompactContext": "फ़रिश्ते के",
+      "projectedCompactBase": "भेजा हुआ",
+      "projectedCompactNote": "यहाँ भेजे हुए फ़रिश्ते की बात है। सामरी अपनी बात बता रहा है।",
+      "expectedContextNote": "यहाँ भेजे हुए फ़रिश्ते की बात है। सामरी अपनी बात बता रहा है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "भेजा हुआ",
+        "contextMeaning": "फ़रिश्ता",
+        "teacherNote": "यहाँ भेजे हुए फ़रिश्ते की बात है। सामरी अपनी बात बता रहा है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/020.json",
+        "compactSha256": "1c1a956600ea58290ad7bc9d2405461959c27077d1ed597b5ca43e73f2af0825",
+        "expandedPath": "data/easy-hindi/020.json",
+        "expandedSha256": "b8f25596c14ed229b1cc3e0eba66340f9ddc771aee27e1b4ff94c865f11a25f4",
+        "compactLink": [
+          11,
+          11,
+          "फ़रिश्ते के",
+          "यहाँ भेजे हुए फ़रिश्ते की बात है। सामरी अपनी बात बता रहा है।",
+          "भेजा हुआ"
+        ],
+        "expandedToken": {
+          "id": "w11",
+          "text": "ٱلرَّسُولِ",
+          "baseMeaning": "भेजा हुआ",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "फ़रिश्ता",
+          "teacherNote": "यहाँ भेजे हुए फ़रिश्ते की बात है। सामरी अपनी बात बता रहा है।",
+          "color": "#A25048"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "20:124",
+      "wordPosition": 4,
+      "arabic": "ذِكْرِى",
+      "inputKind": "language_final_source",
+      "rowSha256": "e9a1f11c00c3bbc16a299158fc2a715da1722379f29125b80c91e3c27273dcb6",
+      "groupRange": [
+        4,
+        4
+      ],
+      "projectedCompactContext": "मेरी नसीहत",
+      "projectedCompactBase": "मेरा ज़िक्र",
+      "projectedCompactNote": "यहाँ रब की ओर से मिली सीख और याद दिलाने वाली बात की ओर इशारा है।",
+      "expectedContextNote": "यहाँ रब की ओर से मिली सीख और याद दिलाने वाली बात की ओर इशारा है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "मेरा ज़िक्र",
+        "contextMeaning": "मेरी नसीहत",
+        "teacherNote": "यहाँ रब की ओर से मिली सीख और याद दिलाने वाली बात की ओर इशारा है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/020.json",
+        "compactSha256": "1c1a956600ea58290ad7bc9d2405461959c27077d1ed597b5ca43e73f2af0825",
+        "expandedPath": "data/easy-hindi/020.json",
+        "expandedSha256": "b8f25596c14ed229b1cc3e0eba66340f9ddc771aee27e1b4ff94c865f11a25f4",
+        "compactLink": [
+          4,
+          4,
+          "मेरी नसीहत",
+          "यहाँ रब की ओर से मिली सीख और याद दिलाने वाली बात की ओर इशारा है।",
+          "मेरा ज़िक्र"
+        ],
+        "expandedToken": {
+          "id": "w4",
+          "text": "ذِكْرِى",
+          "baseMeaning": "मेरा ज़िक्र",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "मेरी नसीहत",
+          "teacherNote": "यहाँ रब की ओर से मिली सीख और याद दिलाने वाली बात की ओर इशारा है।",
+          "color": "#865B83"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "ref": "20:126",
+      "wordPosition": 8,
+      "arabic": "تُنسَىٰ",
+      "inputKind": "language_final_source",
+      "rowSha256": "6cbb687e22cc35c94e05985699364c9f5c02df94ebe5d812a549e6cef503ca3f",
+      "groupRange": [
+        8,
+        8
+      ],
+      "projectedCompactContext": "तुम भुला दिए जाओगे",
+      "projectedCompactBase": "तुम भुला दिए जाओगे",
+      "projectedCompactNote": "यहाँ छोड़ दिए जाने की बात है। यह अल्लाह के ज्ञान खोने का अर्थ नहीं है।",
+      "expectedContextNote": "यहाँ छोड़ दिए जाने की बात है। यह अल्लाह के ज्ञान खोने का अर्थ नहीं है।",
+      "contextNoteReachesProjection": true,
+      "wordOverride": {
+        "baseMeaning": "तुम भुला दिए जाओगे",
+        "contextMeaning": "तुम्हें अनदेखा छोड़ दिया जाएगा",
+        "teacherNote": "यहाँ छोड़ दिए जाने की बात है। यह अल्लाह के ज्ञान खोने का अर्थ नहीं है।"
+      },
+      "actualGeneratedVerification": {
+        "compactPath": "app/src/main/assets/easy-hindi/020.json",
+        "compactSha256": "1c1a956600ea58290ad7bc9d2405461959c27077d1ed597b5ca43e73f2af0825",
+        "expandedPath": "data/easy-hindi/020.json",
+        "expandedSha256": "b8f25596c14ed229b1cc3e0eba66340f9ddc771aee27e1b4ff94c865f11a25f4",
+        "compactLink": [
+          8,
+          8,
+          "तुम भुला दिए जाओगे",
+          "यहाँ छोड़ दिए जाने की बात है। यह अल्लाह के ज्ञान खोने का अर्थ नहीं है।",
+          "तुम भुला दिए जाओगे"
+        ],
+        "expandedToken": {
+          "id": "w8",
+          "text": "تُنسَىٰ",
+          "baseMeaning": "तुम भुला दिए जाओगे",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "तुम्हें अनदेखा छोड़ दिया जाएगा",
+          "teacherNote": "यहाँ छोड़ दिए जाने की बात है। यह अल्लाह के ज्ञान खोने का अर्थ नहीं है।",
+          "color": "#91661F"
+        },
+        "checks": {
+          "sourceParagraphMatchesCompact": true,
+          "sourceParagraphMatchesExpanded": true,
+          "compactNoteMatchesExpected": true,
+          "compactBaseMatchesProjection": true,
+          "compactContextMatchesProjection": true,
+          "expandedNoteMatchesExpected": true,
+          "expandedCustomBaseMatches": true,
+          "expandedCustomContextMatches": true
+        },
+        "status": "PASS"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "ref": "12:23",
+      "wordPosition": 17,
+      "kind": "human master",
+      "finding": "The member word override was grouped16–17; compact note initially omitted the human-owner explanation.",
+      "sourceResolution": "verified_in_memory_projection",
+      "actualProjectedNote": "यहाँ मालिक से मतलब उस व्यक्ति से है जिसके घर में यूसुफ़ रहते थे। इस चुने हुए अर्थ में यह अल्लाह के लिए रब शब्द नहीं है।",
+      "expectedContextNote": "यहाँ मालिक से मतलब उस व्यक्ति से है जिसके घर में यूसुफ़ रहते थे। इस चुने हुए अर्थ में यह अल्लाह के लिए रब शब्द नहीं है।",
+      "generatedResolution": "PASS: corrected note present in actual compact and expanded output at the recorded position"
+    },
+    {
+      "ref": "13:14",
+      "wordPosition": 27,
+      "kind": "futile worship call",
+      "finding": "The member word override was grouped22–27; compact note initially omitted the contextual explanation.",
+      "sourceResolution": "verified_in_memory_projection",
+      "actualProjectedNote": "यहाँ अल्लाह के सिवा दूसरों को इबादत में पुकारने के बेअसर होने की बात है।",
+      "expectedContextNote": "यहाँ अल्लाह के सिवा दूसरों को इबादत में पुकारने के बेअसर होने की बात है।",
+      "generatedResolution": "PASS: corrected note present in actual compact and expanded output at the recorded position"
+    },
+    {
+      "ref": "13:31",
+      "wordPosition": 1,
+      "kind": "supplied conditional completion",
+      "finding": "The glossary key is supplied/unlinked Hindi, so no source link matched it.",
+      "sourceResolution": "verified_in_memory_projection",
+      "actualProjectedNote": "अरबी में शर्त का जवाब समझा हुआ है। यह वाक्य जालंधरी और इब्न कसीर की व्याख्या के अनुसार उस जवाब को साफ़ करता है।",
+      "expectedContextNote": "अरबी में शर्त का जवाब समझा हुआ है। यह वाक्य जालंधरी और इब्न कसीर की व्याख्या के अनुसार उस जवाब को साफ़ करता है।",
+      "generatedResolution": "PASS: corrected note present in actual compact and expanded output at the recorded position"
+    },
+    {
+      "ref": "13:35",
+      "wordPosition": 5,
+      "kind": "taqwa definition",
+      "finding": "Glossary key वाले did not match inflected वालों in the link gloss.",
+      "sourceResolution": "verified_in_memory_projection",
+      "actualProjectedNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+      "expectedContextNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+      "generatedResolution": "PASS: corrected note present in actual compact and expanded output at the recorded position"
+    },
+    {
+      "ref": "13:35",
+      "wordPosition": 15,
+      "kind": "taqwa repeated phrase",
+      "finding": "The same inflection mismatch affected the later phrase group.",
+      "sourceResolution": "verified_in_memory_projection",
+      "actualProjectedNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+      "expectedContextNote": "यहाँ अल्लाह से डरकर बुराई से बचने वालों की बात है।",
+      "generatedResolution": "PASS: corrected note present in actual compact and expanded output at the recorded position"
+    },
+    {
+      "ref": "14:5",
+      "wordPosition": 13,
+      "kind": "days of favors",
+      "finding": "The glossary key अल्लाह के दिन crosses two separate source links, so neither link matched it.",
+      "sourceResolution": "verified_in_memory_projection",
+      "actualProjectedNote": "उन खास दिनों की याद है जब अल्लाह ने लोगों पर एहसान किया और उन्हें बचाया।",
+      "expectedContextNote": "उन खास दिनों की याद है जब अल्लाह ने लोगों पर एहसान किया और उन्हें बचाया।",
+      "generatedResolution": "PASS: corrected note present in actual compact and expanded output at the recorded position"
+    },
+    {
+      "ref": "15:29",
+      "wordPosition": 6,
+      "kind": "created spirit attribution",
+      "finding": "The member word override is in phrase5–6; compact fallback initially read only इन शब्दों को साथ समझो: अपनी रूह।",
+      "sourceResolution": "verified_in_memory_projection",
+      "actualProjectedNote": "यह अल्लाह की बनाई हुई रूह है। उसे अपनी कहने से उसकी इज़्ज़त दिखाई गई है, अल्लाह का कोई हिस्सा नहीं।",
+      "expectedContextNote": "यह अल्लाह की बनाई हुई रूह है। उसे अपनी कहने से उसकी इज़्ज़त दिखाई गई है, अल्लाह का कोई हिस्सा नहीं।",
+      "generatedResolution": "PASS: corrected note present in actual compact and expanded output at the recorded position"
+    },
+    {
+      "ref": "20:39",
+      "wordPosition": 22,
+      "kind": "eye as oversight",
+      "finding": "The member word override is in phrase21–22; compact fallback initially read only इन शब्दों को साथ समझो: मेरी निगरानी में।",
+      "sourceResolution": "verified_in_memory_projection",
+      "actualProjectedNote": "यहाँ आँख के सामने की अभिव्यक्ति देखरेख और निगरानी के अर्थ में है।",
+      "expectedContextNote": "यहाँ आँख के सामने की अभिव्यक्ति देखरेख और निगरानी के अर्थ में है।",
+      "generatedResolution": "PASS: corrected note present in actual compact and expanded output at the recorded position"
+    }
+  ],
+  "glossaryAudit": {
+    "knownUnreachableCases": [
+      "13:31",
+      "13:35",
+      "14:5"
+    ],
+    "safeSupersedingWordNotes": [
+      "12:51",
+      "12:78"
+    ],
+    "directlyVerifiedMatches": [
+      "11:40",
+      "12:20",
+      "12:30",
+      "13:13",
+      "13:17",
+      "14:19",
+      "16:102",
+      "16:115",
+      "16:124",
+      "17:16",
+      "17:24",
+      "17:32",
+      "17:44",
+      "17:78",
+      "17:82",
+      "17:90"
+    ],
+    "limits": "The listed glossary findings came from the actual in-memory link notes; direct word overrides can legitimately supersede a different but equivalent glossary sentence."
+  },
+  "supplementalSourceReviews": [
+    {
+      "ref": "19:58",
+      "trigger": "Root found a missing inherited descendant relation in the Hindi and asked for independent source followup.",
+      "sourceStageRowSha256": "b452cc10638dccf68b091c9f4c96cd000670699a821de99319c1d872a97a2ef2",
+      "observedFinalRowSha256": "cd6b951bbe26944ef856fc384d9d3d599dcb0deeba933e6a7ac2771162e75ded",
+      "primaryUrl": "https://quran.com/maryam/58/tafsirs/en-tafisr-ibn-kathir",
+      "actuallyRead": "Canonical Arabic, fetched Jalandhari, source-stage Hindi, final corrected Hindi and linked/unlinked spans, and primary commentary lines99–103.",
+      "decision": "Support restoring औलाद as explicit unlinked contextual wording before the group descended from those carried with Nuh. The descendant noun is inherited from earlier ذريّة; the primary commentary explicitly explains descendants of those carried. The final Hindi puts जिन लोगों को हमने नूह के साथ सवार किया before उनकी औलाद में से, making the ancestors the carried people. The supplied noun is unlinked0 and the row was reread in this order.",
+      "referenceDifference": "Jalandhari and the earlier source-stage draft do not separately repeat the descendant noun here. This is recorded as an implicit syntactic/contextual relation, not archive corruption.",
+      "archivePolicy": "Original Jalandhari unchanged; original source-stage row and review hashes unchanged. This is a supplemental downstream correction receipt."
+    }
+  ],
+  "actualGeneratedBuildVerification": {
+    "status": "PASS",
+    "manifestPath": "app/src/main/assets/easy-hindi/manifest.json",
+    "manifestSha256": "4095045a3288d25815648e43b5d2c76b34cb9a19a02f0d12002694adede18772",
+    "ayahCount": 2483,
+    "criticalPositionsChecked": 38,
+    "artifactSurahs": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "failures": [],
+    "method": "Read actual compact Android and expanded JSON bytes. Confirm manifest binds source and compact hashes, then compare contextual notes, base/context values and paragraphs at each targeted word/phrase. No build performed by this reviewer.",
+    "readerConfirmation": "Agent1 read the actual returned compact notes and expanded base/context meanings for all38 targeted positions after byte/hash checks. Human-master versus Allah, phrase versus individual meaning, metaphor and selected-context distinctions remain correct. No final source or generated artifact was modified or rebuilt by this reviewer."
+  },
+  "limits": "AI source and semantic context audit, not human scholarly certification. This report concerns specified notes and overrides; it does not certify every generic lexicon fallback.",
+  "clauseNoteDivergenceAudit": {
+    "reviewer": "Agent 1 source_reader",
+    "reviewDate": "2026-12-04",
+    "status": "PASS",
+    "sourceRowCount": 1010,
+    "totalClauseNotes": 1506,
+    "initialUniqueDifferingPairCount": 37,
+    "reviewedUniquePairCount": 37,
+    "materialCases": [
+      "11:30",
+      "11:49",
+      "11:73",
+      "11:89"
+    ],
+    "minorRootRequestedCleanup": [
+      "11:42"
+    ],
+    "expectedRetainedDifferingPairCount": 32,
+    "currentUniqueDifferingPairCount": 32,
+    "unexpectedNewPairHashes": [],
+    "method": "Read all37 unique teacherSummary/clause.note differing pairs and complete Hindi ayah context from the immutable snapshot. Reread canonical Arabic and fetched Jalandhari for11:30/49/73/89. Report four material issues; root additionally requested one minor pose cleanup at11:42. Ordinary synonyms and deliberate18–20 contextual notes left intact. Exact-equal copies required no separate divergence reading. After repairs, verify the remaining32 pair hashes are the same previously read pairs.",
+    "inputSnapshotSha256": "d468f4814939831ece61951f41a2f9aa54159e821a832c352d7c752843560918",
+    "reviewedPairs": [
+      {
+        "ref": "11:6",
+        "clauseIndexes": [
+          0,
+          2
+        ],
+        "teacherSummary": "हर जीव की रोज़ी अल्लाह के ज़िम्मे है। वह उसके हर ठिकाने को जानता है।",
+        "clauseNote": "हर जीव का रोज़ी देने वाला अल्लाह है और उसके हर ठिकाने को जानता है।",
+        "rowSha256": "0d7c0ae6bae6075a2b80b3e07a9fc3a64cfae59386c2b023ae653a4b75fe5f03",
+        "pairSha256": "6a2a034611ed5de986918e1c73580210a95547e2a28f0cacf1eb41679f18ad3c",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "हर जीव का रोज़ी देने वाला अल्लाह है और उसके हर ठिकाने को जानता है।",
+          "हर जीव का रोज़ी देने वाला अल्लाह है और उसके हर ठिकाने को जानता है।"
+        ],
+        "currentRowSha256": "0d7c0ae6bae6075a2b80b3e07a9fc3a64cfae59386c2b023ae653a4b75fe5f03",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:6",
+        "clauseIndexes": [
+          1
+        ],
+        "teacherSummary": "हर जीव की रोज़ी अल्लाह के ज़िम्मे है। वह उसके हर ठिकाने को जानता है।",
+        "clauseNote": "यहाँ जीव के रहने और रखे जाने की जगह, दोनों का ज़िक्र है।",
+        "rowSha256": "0d7c0ae6bae6075a2b80b3e07a9fc3a64cfae59386c2b023ae653a4b75fe5f03",
+        "pairSha256": "49d6db9c8c24810ea023e3753e2d53cff1851a17b8c4b6654214d159e0b1b44a",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "यहाँ जीव के रहने और रखे जाने की जगह, दोनों का ज़िक्र है।"
+        ],
+        "currentRowSha256": "0d7c0ae6bae6075a2b80b3e07a9fc3a64cfae59386c2b023ae653a4b75fe5f03",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:7",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "अल्लाह ने आसमानों और ज़मीन को बनाया, ताकि वह तुम्हें परखे कि कौन बेहतर काम करता है।",
+        "clauseNote": "अल्लाह ने जीवन को अच्छे कर्मों की परीक्षा बनाया है।",
+        "rowSha256": "39ab1a29d9fd0263b9759d6592a14b28ef6ef438b19fd31708780f695fa9ed7a",
+        "pairSha256": "6dd9f6113160643b146684493e1a9eac8ef4f2eb97b75c689eead30ca68417c6",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "अल्लाह ने जीवन को अच्छे कर्मों की परीक्षा बनाया है।"
+        ],
+        "currentRowSha256": "39ab1a29d9fd0263b9759d6592a14b28ef6ef438b19fd31708780f695fa9ed7a",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:7",
+        "clauseIndexes": [
+          1
+        ],
+        "teacherSummary": "अल्लाह ने आसमानों और ज़मीन को बनाया, ताकि वह तुम्हें परखे कि कौन बेहतर काम करता है।",
+        "clauseNote": "मरने के बाद दोबारा उठाए जाने की बात पर इनकार करने वाले इसे जादू कहते हैं।",
+        "rowSha256": "39ab1a29d9fd0263b9759d6592a14b28ef6ef438b19fd31708780f695fa9ed7a",
+        "pairSha256": "f1842c860ce90b6fefe5b46da531682807d592b336d5df8c720081be888c8399",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "मरने के बाद दोबारा उठाए जाने की बात पर इनकार करने वाले इसे जादू कहते हैं।"
+        ],
+        "currentRowSha256": "39ab1a29d9fd0263b9759d6592a14b28ef6ef438b19fd31708780f695fa9ed7a",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:10",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "तकलीफ़ दूर होने पर इंसान खुशी में इतराने और घमंड करने लगता है।",
+        "clauseNote": "मुसीबत दूर हो जाए तो घमंड से इतराने के बजाय शुक्र करो।",
+        "rowSha256": "d7e7a614fa6feb36dc239189ff2e57d3b05d6cee8f486740bcf04651c14222b7",
+        "pairSha256": "2ba5854f0b81bf707f8b06d59fbb4ca0ba1a4577928a4f7acfcfcab06109c4d9",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "मुसीबत दूर हो जाए तो घमंड से इतराने के बजाय शुक्र करो।",
+          "मुसीबत दूर हो जाए तो घमंड से इतराने के बजाय शुक्र करो।"
+        ],
+        "currentRowSha256": "d7e7a614fa6feb36dc239189ff2e57d3b05d6cee8f486740bcf04651c14222b7",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:14",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "क़ुरआन अल्लाह के ज्ञान से उतरा है। इबादत के लायक वही है।",
+        "clauseNote": "क़ुरआन अल्लाह के ज्ञान के साथ उतरा है; इबादत के लायक वही है।",
+        "rowSha256": "c879e941c24ec5f8eeb32e42a40ed886edb8239f9862d2eeeea51b0bf67d37ca",
+        "pairSha256": "201fb92fd86ee4d35a06822acdf407df9b6999ac69f6e803ce44044358939231",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "क़ुरआन अल्लाह के ज्ञान के साथ उतरा है; इबादत के लायक वही है।",
+          "क़ुरआन अल्लाह के ज्ञान के साथ उतरा है; इबादत के लायक वही है।"
+        ],
+        "currentRowSha256": "c879e941c24ec5f8eeb32e42a40ed886edb8239f9862d2eeeea51b0bf67d37ca",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:23",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "ईमान लाने, नेक काम करने और अपने रब के आगे दिल से झुकने वालों के लिए जन्नत है।",
+        "clauseNote": "ईमान, नेक काम और अपने रब के आगे विनम्रता जन्नत का रास्ता हैं।",
+        "rowSha256": "57f870aad67054a1369bdcc8b1d4c1491ac23b2ef79b462f93b8f2b85d10a277",
+        "pairSha256": "5f96e8e650a46ffd8fc965681af62cf5181cbb4d5d46a6154521f4fa9a3dbafe",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "ईमान, नेक काम और अपने रब के आगे विनम्रता जन्नत का रास्ता हैं।"
+        ],
+        "currentRowSha256": "57f870aad67054a1369bdcc8b1d4c1491ac23b2ef79b462f93b8f2b85d10a277",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:27",
+        "clauseIndexes": [
+          0,
+          1,
+          2
+        ],
+        "teacherSummary": "सरदारों ने ईमान वालों को नीची हैसियत का कहा और नूह पर झूठ का इल्ज़ाम लगाया।",
+        "clauseNote": "घमंडी सरदार ईमान लाने वाले कमज़ोर लोगों को तुच्छ समझते थे।",
+        "rowSha256": "795d6b50fcaf00607bf8d4a2d333fa8e98bc74a9e0a388ee7da476be6600544d",
+        "pairSha256": "7c33cbe880f896f256f8e31fd2d8cc5a865f3d6598d1945b3ed85949e9661525",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "घमंडी सरदार ईमान लाने वाले कमज़ोर लोगों को तुच्छ समझते थे।",
+          "घमंडी सरदार ईमान लाने वाले कमज़ोर लोगों को तुच्छ समझते थे।",
+          "घमंडी सरदार ईमान लाने वाले कमज़ोर लोगों को तुच्छ समझते थे।"
+        ],
+        "currentRowSha256": "795d6b50fcaf00607bf8d4a2d333fa8e98bc74a9e0a388ee7da476be6600544d",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:30",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "नूह पूछते हैं कि ईमान वालों को निकाल देने पर उन्हें अल्लाह से कौन बचाएगा।",
+        "clauseNote": "अल्लाह पर ईमान लाने वालों को हटाकर उसकी मदद नहीं पाई जा सकती।",
+        "rowSha256": "c58c1538f7f5989a7cc0f8df8f0b8f4052ce0ea42ac0fb27c88dc1f14db7d181",
+        "pairSha256": "600d3ce0ede754301c1fd3874cb69ed6b09be7474bad1f13d8f5313435bb27df",
+        "decision": "material_scope_or_attribution_fix",
+        "reason": "Protection from Allah if believers were expelled had been replaced with a generalized statement about receiving Allah help.",
+        "currentClauseNotes": [
+          "नूह पूछते हैं कि ईमान वालों को निकाल देने पर उन्हें अल्लाह से कौन बचाएगा।"
+        ],
+        "currentRowSha256": "67f333806b72772cd9fa8051c30c04e439898e706c2eb132a3c9774d5f8e87f0",
+        "fixedToApprovedSummary": true
+      },
+      {
+        "ref": "11:31",
+        "clauseIndexes": [
+          0,
+          1,
+          2
+        ],
+        "teacherSummary": "नूह ने ग़ैब या ख़ज़ानों का दावा नहीं किया और ईमान वालों को नीचा नहीं समझा।",
+        "clauseNote": "नूह ने ग़ैब या ख़ज़ानों का दावा नहीं किया और ग़रीब ईमान वालों को तुच्छ नहीं समझा।",
+        "rowSha256": "3bf6e495c0f54814a7c26e94e7e04b22493ba6bcc67c737288cb37003216b49a",
+        "pairSha256": "ae7966b82b5ac7db1df0abefb71e3ced038a59fc701fdf9e9d74c0a48d11a144",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "नूह ने ग़ैब या ख़ज़ानों का दावा नहीं किया और ग़रीब ईमान वालों को तुच्छ नहीं समझा।",
+          "नूह ने ग़ैब या ख़ज़ानों का दावा नहीं किया और ग़रीब ईमान वालों को तुच्छ नहीं समझा।",
+          "नूह ने ग़ैब या ख़ज़ानों का दावा नहीं किया और ग़रीब ईमान वालों को तुच्छ नहीं समझा।"
+        ],
+        "currentRowSha256": "3bf6e495c0f54814a7c26e94e7e04b22493ba6bcc67c737288cb37003216b49a",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:34",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "नूह कहते हैं कि अगर अल्लाह उन्हें भटकाना चाहे, तो उनकी समझाई बात काम नहीं आएगी।",
+        "clauseNote": "अल्लाह की इच्छा के सामने कोई नसीहत अपने-आप लाभ नहीं पहुँचा सकती।",
+        "rowSha256": "98f6de735fa7f4ac71ef6d70f6abffe8f35570d93d5b78f0910888d35fab8a93",
+        "pairSha256": "924bc8d6dbc48c1f40810b8c8857eac24e3143795aab18b5602cc9f65b26aa3e",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "अल्लाह की इच्छा के सामने कोई नसीहत अपने-आप लाभ नहीं पहुँचा सकती।",
+          "अल्लाह की इच्छा के सामने कोई नसीहत अपने-आप लाभ नहीं पहुँचा सकती।"
+        ],
+        "currentRowSha256": "98f6de735fa7f4ac71ef6d70f6abffe8f35570d93d5b78f0910888d35fab8a93",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:39",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "जल्द पता चलेगा कि किस पर बेइज़्ज़त करने वाली और हमेशा रहने वाली सज़ा आती है।",
+        "clauseNote": "जल्द पता चलेगा किस पर रुसवा करने वाली और टिके रहने वाली सज़ा आती है।",
+        "rowSha256": "0405f19badb44db0e15133683b61e10babce41cf76e51df56e5803fdde08a7d5",
+        "pairSha256": "aa551504387688fccb79d9f21f6891da3666230e16630f93a038cd27b1863528",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "जल्द पता चलेगा किस पर रुसवा करने वाली और टिके रहने वाली सज़ा आती है।"
+        ],
+        "currentRowSha256": "0405f19badb44db0e15133683b61e10babce41cf76e51df56e5803fdde08a7d5",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:40",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "नूह को जीवों के जोड़े, घर वालों और ईमान वालों को नाव में चढ़ाने को कहा गया, लेकिन पहले तय किए गए लोग इससे बाहर थे।",
+        "clauseNote": "हुक्म आने पर नूह को जीवों के जोड़े, परिवार के तय लोगों और ईमान वालों को चढ़ाने को कहा गया।",
+        "rowSha256": "bb227459ed791dfa80a8ab78dd7558bae7e7aff1eb77fd2c8a67c9a76f42179a",
+        "pairSha256": "eae2858cf56d56a9b39521b1f3722c43ac0a3d185fed5c4b1417398d1f017341",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "हुक्म आने पर नूह को जीवों के जोड़े, परिवार के तय लोगों और ईमान वालों को चढ़ाने को कहा गया।",
+          "हुक्म आने पर नूह को जीवों के जोड़े, परिवार के तय लोगों और ईमान वालों को चढ़ाने को कहा गया।"
+        ],
+        "currentRowSha256": "bb227459ed791dfa80a8ab78dd7558bae7e7aff1eb77fd2c8a67c9a76f42179a",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:42",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "नूह ने अपने से अलग बेटे को प्यार से अपने साथ नाव में आने को पुकारा।",
+        "clauseNote": "नूह ने दूर खड़े बेटे को प्यार से अपने साथ नाव में आने को पुकारा।",
+        "rowSha256": "5e4e3e1bd8370049db183af678f432d8414c68403efad8aa7105c83bddb828f1",
+        "pairSha256": "9b9eb70ddcdd8d0959454e06c72d97d76bb16d513393006b417fb6d94b852e03",
+        "decision": "minor_fidelity_cleanup_at_root_request",
+        "reason": "Root requested removal of the unnecessary standing pose; not classified as a material contradiction.",
+        "currentClauseNotes": [
+          "नूह ने अपने से अलग बेटे को प्यार से अपने साथ नाव में आने को पुकारा।",
+          "नूह ने अपने से अलग बेटे को प्यार से अपने साथ नाव में आने को पुकारा।"
+        ],
+        "currentRowSha256": "536092bcd16b7286cd87a1cf9b35ee19359ef1cccd8bcd1da0676e66762a3584",
+        "fixedToApprovedSummary": true
+      },
+      {
+        "ref": "11:49",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "ग़ैब की यह ख़बर अल्लाह ने बताई। सब्र करो; अच्छा अंजाम अल्लाह से डरकर बुराई से बचने वालों का है।",
+        "clauseNote": "यह ख़बर वही से मिली; सब्र करो, अच्छा अंजाम अल्लाह से डरने वालों का है।",
+        "rowSha256": "df8280726ad0d0ef9392277ca284d802e768608a104ecea09a6b065b8d1d1d4b",
+        "pairSha256": "431e57687d2b60b3dc189f6a8ea399db43a89d80d5c42cce7369336ec70374f8",
+        "decision": "material_scope_or_attribution_fix",
+        "reason": "Ambiguous वही से मिली obscured the revelation/source attribution already stated clearly in the approved summary.",
+        "currentClauseNotes": [
+          "ग़ैब की यह ख़बर अल्लाह ने बताई। सब्र करो; अच्छा अंजाम अल्लाह से डरकर बुराई से बचने वालों का है।",
+          "ग़ैब की यह ख़बर अल्लाह ने बताई। सब्र करो; अच्छा अंजाम अल्लाह से डरकर बुराई से बचने वालों का है।"
+        ],
+        "currentRowSha256": "b37876f51da18f508634d397f0e82463cf6174c46844d824878bae331ba362fe",
+        "fixedToApprovedSummary": true
+      },
+      {
+        "ref": "11:59",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "आद ने रब की निशानियाँ ठुकराईं और ज़िद्दी ज़ालिमों की बात मानी।",
+        "clauseNote": "आद ने रब की निशानियाँ ठुकराईं और हठी ज़ालिमों की बात मानी।",
+        "rowSha256": "9a325f5a1c2ed7fba9f44baa8f5d2b4d5b6a830f762b5c386cd5629474ae495e",
+        "pairSha256": "c82e17d96e12b83ef920b40c89186d79578d448aec000b95411a51c900ba7d35",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "आद ने रब की निशानियाँ ठुकराईं और हठी ज़ालिमों की बात मानी।"
+        ],
+        "currentRowSha256": "9a325f5a1c2ed7fba9f44baa8f5d2b4d5b6a830f762b5c386cd5629474ae495e",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:62",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "उन्होंने बाप-दादा की पूजा छोड़ने से इनकार किया और सालेह के पैगाम पर शक जताया।",
+        "clauseNote": "सालेह की क़ौम ने पुरखों की पूजा के कारण सच्चाई पर शक किया।",
+        "rowSha256": "506bed46efa34200c26435a74730f96564a109a8ab444c09754f9547fc896b79",
+        "pairSha256": "5a59ea057e42411491c9eddd9130e84bc72bfbd2edc19c2b0f45796fd4262340",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "सालेह की क़ौम ने पुरखों की पूजा के कारण सच्चाई पर शक किया।",
+          "सालेह की क़ौम ने पुरखों की पूजा के कारण सच्चाई पर शक किया।"
+        ],
+        "currentRowSha256": "506bed46efa34200c26435a74730f96564a109a8ab444c09754f9547fc896b79",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:73",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "फ़रिश्तों ने घर वालों को अल्लाह की रहमत और बरकतों की ख़बर दी।",
+        "clauseNote": "अल्लाह की रहमत और बरकत उसके हुक्म को पूरा करती है।",
+        "rowSha256": "48b7111c91c736670f9770389deb6ff2b5ae088e4ae744acc4982b647ebde26b",
+        "pairSha256": "589a3391f08756dc8fce773644142188be017942ad3e38e2be1c0c2d14f28a79",
+        "decision": "material_scope_or_attribution_fix",
+        "reason": "Added unsupported causal claim that mercy and blessings fulfill His command, absent from the canonical verse and Jalandhari.",
+        "currentClauseNotes": [
+          "फ़रिश्तों ने घर वालों को अल्लाह की रहमत और बरकतों की ख़बर दी।",
+          "फ़रिश्तों ने घर वालों को अल्लाह की रहमत और बरकतों की ख़बर दी।"
+        ],
+        "currentRowSha256": "2f0763865cbbc351c80c5ef63b35ebc9500a23ae4aa5830bc0d0d9e1e5bc75d0",
+        "fixedToApprovedSummary": true
+      },
+      {
+        "ref": "11:74",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "डर दूर होने और खुशखबरी मिलने के बाद इब्राहीम लूत की क़ौम के बारे में बहस करने लगे।",
+        "clauseNote": "डर दूर होने और खुशखबरी मिलने के बाद इब्राहीम लूत की क़ौम के बारे में बात करने लगे।",
+        "rowSha256": "f4c0b0269ac3fc838ec8601174ffd8798f3a610f0444fc41b07f1c624267629b",
+        "pairSha256": "e581472514da1ab76a5dfdcfd95a16700ec51bbd19ce69de90d747d500fcf478",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "डर दूर होने और खुशखबरी मिलने के बाद इब्राहीम लूत की क़ौम के बारे में बात करने लगे।"
+        ],
+        "currentRowSha256": "f4c0b0269ac3fc838ec8601174ffd8798f3a610f0444fc41b07f1c624267629b",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:75",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "इब्राहीम बड़े सब्र वाले, नरम दिल और अपने रब की ओर लौटने वाले थे।",
+        "clauseNote": "इब्राहीम बहुत सहनशील, नरम दिल और अपने रब की ओर लौटने वाले थे।",
+        "rowSha256": "9157b8db9d3e248a7be739d4cbbc3294677eb5b200762ed0f1ae2394c9c73935",
+        "pairSha256": "e45fcd2eee16164fcbb99536aca15923e8b493fd374ebfc0f8850263b0b6b7ba",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "इब्राहीम बहुत सहनशील, नरम दिल और अपने रब की ओर लौटने वाले थे।"
+        ],
+        "currentRowSha256": "9157b8db9d3e248a7be739d4cbbc3294677eb5b200762ed0f1ae2394c9c73935",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:86",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "पूरा नाप-तौल देने के बाद अल्लाह का दिया हुआ जायज़ नफ़ा ही बेहतर है।",
+        "clauseNote": "अल्लाह का दिया हुआ जायज़ लाभ बेहतर है।",
+        "rowSha256": "0a377cc45abe902a294e7024b20c5a47550670ae751f0b52210ba377b3417806",
+        "pairSha256": "df29657521943773a729ed55c7ef15a168d40bbe41874677bbb76d1a6507c852",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "अल्लाह का दिया हुआ जायज़ लाभ बेहतर है।"
+        ],
+        "currentRowSha256": "0a377cc45abe902a294e7024b20c5a47550670ae751f0b52210ba377b3417806",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:89",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "शुऐब से दुश्मनी में पड़कर पुरानी क़ौमों जैसा अंजाम न बुलाओ।",
+        "clauseNote": "शुऐब की दुश्मनी में पड़कर पुरानी क़ौमों जैसा अंजाम न बुलाओ।",
+        "rowSha256": "22cadd36ff1cf056460ab267b13cd74d10e3f02a56a2612872653fd0e0b822f8",
+        "pairSha256": "ac90bd9808532e0616605b112895ce0342231bab5d0a0c9085b0ec03f6aebc71",
+        "decision": "material_scope_or_attribution_fix",
+        "reason": "की दुश्मनी could attribute the enmity to Shuayb; approved से दुश्मनी makes opposition toward him clear.",
+        "currentClauseNotes": [
+          "शुऐब से दुश्मनी में पड़कर पुरानी क़ौमों जैसा अंजाम न बुलाओ।",
+          "शुऐब से दुश्मनी में पड़कर पुरानी क़ौमों जैसा अंजाम न बुलाओ।"
+        ],
+        "currentRowSha256": "fc55cb73380bb0faa412ca23fe3c90c76fe755b878b8057c86005c5c0521bef7",
+        "fixedToApprovedSummary": true
+      },
+      {
+        "ref": "11:96",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "मूसा को अल्लाह की निशानियों और साफ़ दलील के साथ भेजा गया।",
+        "clauseNote": "मूसा को अल्लाह की निशानियों और साफ़ प्रमाण के साथ भेजा गया।",
+        "rowSha256": "71446619e10629fd14af9131e41d3a89061da13481919e9a7ac255cf36179667",
+        "pairSha256": "faad9e881aebe7770340529713cfb24d1a2f004b5982a6cf27b9567f77ad5b99",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "मूसा को अल्लाह की निशानियों और साफ़ प्रमाण के साथ भेजा गया।"
+        ],
+        "currentRowSha256": "71446619e10629fd14af9131e41d3a89061da13481919e9a7ac255cf36179667",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:101",
+        "clauseIndexes": [
+          0,
+          1,
+          2
+        ],
+        "teacherSummary": "अल्लाह ने उन पर ज़ुल्म नहीं किया। जिन देवताओं को वे पुकारते थे, वे उन्हें बचा न सके।",
+        "clauseNote": "अल्लाह ने उन पर ज़ुल्म नहीं किया; उनके झूठे माबूद उन्हें बचा न सके।",
+        "rowSha256": "6c6649b4ed2df0eab79d89d711c5cdf9305f7b61704201c3f9166b5fde1e4e2f",
+        "pairSha256": "9e6de2ee1b5f37b0f6a20574f08ae255981485a7579e3c9d94ce6150d4d10142",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "अल्लाह ने उन पर ज़ुल्म नहीं किया; उनके झूठे माबूद उन्हें बचा न सके।",
+          "अल्लाह ने उन पर ज़ुल्म नहीं किया; उनके झूठे माबूद उन्हें बचा न सके।",
+          "अल्लाह ने उन पर ज़ुल्म नहीं किया; उनके झूठे माबूद उन्हें बचा न सके।"
+        ],
+        "currentRowSha256": "6c6649b4ed2df0eab79d89d711c5cdf9305f7b61704201c3f9166b5fde1e4e2f",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:107",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "आयत में आसमान और ज़मीन रहने तक की बात के साथ रब की मर्ज़ी भी बताई गई है।",
+        "clauseNote": "जहन्नम की अवधि पर रब की इच्छा का अपवाद जस का तस है।",
+        "rowSha256": "ec406d7bcfceec890eef21d9bd4eb87075aac8c9328f8da23a24c959a9cea2e9",
+        "pairSha256": "04d6d951ae3ffd8f258984898fbb2796e672d31d9767b194a782f77c180a15a7",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "जहन्नम की अवधि पर रब की इच्छा का अपवाद जस का तस है।",
+          "जहन्नम की अवधि पर रब की इच्छा का अपवाद जस का तस है।"
+        ],
+        "currentRowSha256": "ec406d7bcfceec890eef21d9bd4eb87075aac8c9328f8da23a24c959a9cea2e9",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "11:119",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "जिन पर रब की रहमत है, उनकी बात अलग है। रब का फ़ैसला पूरा होगा।",
+        "clauseNote": "रब की रहमत पाने वालों का अपवाद है; उसका फ़ैसला पूरा होगा।",
+        "rowSha256": "6735673b0d335383eef5c2622e1f35cb11fb8c92fead0eae72657a96e925e05f",
+        "pairSha256": "798ed2abc2e712e903aa71248c9e0725d5965e2fcee342d39a2af8bb1a6700af",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "रब की रहमत पाने वालों का अपवाद है; उसका फ़ैसला पूरा होगा।",
+          "रब की रहमत पाने वालों का अपवाद है; उसका फ़ैसला पूरा होगा।"
+        ],
+        "currentRowSha256": "6735673b0d335383eef5c2622e1f35cb11fb8c92fead0eae72657a96e925e05f",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "16:27",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "क़यामत के दिन झूठे साझियों का दावा बेकार होगा और इनकार करने वाले बेइज़्ज़त होंगे।",
+        "clauseNote": "क़यामत के दिन झूठे साझियों का दावा बेकार होगा और इनकार करने वाले रुसवा होंगे।",
+        "rowSha256": "a7257d756d3e62ebb8959e10a1aec76427a7540d625959e5630af0f5364244ac",
+        "pairSha256": "bb1e73b3694e321acfbaa71650be85ceaa9d900d02d208aa04a2ecb77af8a053",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "क़यामत के दिन झूठे साझियों का दावा बेकार होगा और इनकार करने वाले रुसवा होंगे।",
+          "क़यामत के दिन झूठे साझियों का दावा बेकार होगा और इनकार करने वाले रुसवा होंगे।"
+        ],
+        "currentRowSha256": "a7257d756d3e62ebb8959e10a1aec76427a7540d625959e5630af0f5364244ac",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "16:36",
+        "clauseIndexes": [
+          0,
+          1,
+          2
+        ],
+        "teacherSummary": "हर समुदाय में रसूल ने अल्लाह की इबादत और उसके सिवा पूजे जाने वालों से दूर रहने की सीख दी।",
+        "clauseNote": "हर समुदाय में रसूल ने अल्लाह की इबादत और झूठे माबूदों से दूर रहने की सीख दी।",
+        "rowSha256": "2655210e34fab5a523c62e307672f7bfee007766813cfbe61b669a54e76d7466",
+        "pairSha256": "b9b113a1d734f3c7bf335351dd7684f176536250090e47e71d69fbe1be0a4574",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "हर समुदाय में रसूल ने अल्लाह की इबादत और झूठे माबूदों से दूर रहने की सीख दी।",
+          "हर समुदाय में रसूल ने अल्लाह की इबादत और झूठे माबूदों से दूर रहने की सीख दी।",
+          "हर समुदाय में रसूल ने अल्लाह की इबादत और झूठे माबूदों से दूर रहने की सीख दी।"
+        ],
+        "currentRowSha256": "2655210e34fab5a523c62e307672f7bfee007766813cfbe61b669a54e76d7466",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "16:39",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "दोबारा उठाए जाने पर मतभेद वाली बातें साफ़ होंगी और झूठ सामने आएगा।",
+        "clauseNote": "दोबारा उठाए जाने पर झगड़ी गई बातें साफ़ होंगी और झूठ सामने आएगा।",
+        "rowSha256": "4a9b6998cec41ed472514aba2d60511923730bf4037b732ff9df8499a2a5b0f7",
+        "pairSha256": "cf6efc6c5df50d99ac69213d5b76b03436cdb7aa3612bfb704531396f0a0a76d",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "दोबारा उठाए जाने पर झगड़ी गई बातें साफ़ होंगी और झूठ सामने आएगा।",
+          "दोबारा उठाए जाने पर झगड़ी गई बातें साफ़ होंगी और झूठ सामने आएगा।"
+        ],
+        "currentRowSha256": "4a9b6998cec41ed472514aba2d60511923730bf4037b732ff9df8499a2a5b0f7",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "16:52",
+        "clauseIndexes": [
+          0,
+          1
+        ],
+        "teacherSummary": "सब कुछ अल्लाह का है और हमेशा उसी का हुक्म मानना है।",
+        "clauseNote": "सब कुछ अल्लाह का है और हमेशा उसी की फ़रमाँबरदारी होनी चाहिए।",
+        "rowSha256": "d0435007aa862c16e22f90a3b45413ceb074a04a0c59883dbb0cd532696c91a3",
+        "pairSha256": "ce15074a4fd54ab8182ffcc3370ff9cfc84abcc5ebd02444da5a7f227cddc914",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "सब कुछ अल्लाह का है और हमेशा उसी की फ़रमाँबरदारी होनी चाहिए।",
+          "सब कुछ अल्लाह का है और हमेशा उसी की फ़रमाँबरदारी होनी चाहिए।"
+        ],
+        "currentRowSha256": "d0435007aa862c16e22f90a3b45413ceb074a04a0c59883dbb0cd532696c91a3",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "18:11",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "ग़ार में उन्हें कई सालों तक सुलाए रखा गया।",
+        "clauseNote": "कानों पर परदा डालने का मतलब यहाँ उन्हें गहरी नींद में सुलाए रखना है।",
+        "rowSha256": "f248e1b6fa271b4c6e06d62f25c34d03b25260cc3ad001540b76319384e83150",
+        "pairSha256": "529666e7aa8bd3cdd74d1c496da1687f2e22b86a58187617a135295494b16d3f",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "कानों पर परदा डालने का मतलब यहाँ उन्हें गहरी नींद में सुलाए रखना है।"
+        ],
+        "currentRowSha256": "f248e1b6fa271b4c6e06d62f25c34d03b25260cc3ad001540b76319384e83150",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "18:21",
+        "clauseIndexes": [
+          2
+        ],
+        "teacherSummary": "लोगों को उनका पता चला ताकि दोबारा उठने का वादा समझें; इमारत बनाने पर बहस हुई।",
+        "clauseNote": "मस्जिद बनाने की बात उस समय के लोगों का कथन है; आयत यहाँ उनका प्रस्ताव सुना रही है।",
+        "rowSha256": "78215b276035e216feaa407e79a026619c2cae413c2e8218069f131d4d0a1d69",
+        "pairSha256": "3a080a7cf6df08acab0ea68a0994f04214e96d79605b941bc0b1f4a4ca794237",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "मस्जिद बनाने की बात उस समय के लोगों का कथन है; आयत यहाँ उनका प्रस्ताव सुना रही है।"
+        ],
+        "currentRowSha256": "78215b276035e216feaa407e79a026619c2cae413c2e8218069f131d4d0a1d69",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "18:24",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "अल्लाह की चाहत कहो, भूलने पर रब को याद करो और बेहतर राह की उम्मीद रखो।",
+        "clauseNote": "यह पिछली आयत की बात से जुड़ा है: कल के काम का दावा करते समय अल्लाह की चाहत को याद रखो और उसके चाहने की शर्त कहो।",
+        "rowSha256": "05c02d092970d3e89db588f2822a31691e29fe13c95daa3e3892714b53a04e6f",
+        "pairSha256": "bb454be89cee1d8b95d7a96f2f72a411301efd195024fa069a62541c087aa094",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "यह पिछली आयत की बात से जुड़ा है: कल के काम का दावा करते समय अल्लाह की चाहत को याद रखो और उसके चाहने की शर्त कहो।"
+        ],
+        "currentRowSha256": "05c02d092970d3e89db588f2822a31691e29fe13c95daa3e3892714b53a04e6f",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "18:101",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "उनकी आँखें अल्लाह की याद से परदे में थीं और वे सुन नहीं पाते थे।",
+        "clauseNote": "आँखों पर परदे और न सुन पाने की बात यहाँ अल्लाह की याद और पैगाम को न अपनाने के प्रसंग में है।",
+        "rowSha256": "1cd67d23bf711e1ab1653c2643dbab8c47819fa1bae5e8e98714d0a0e70db10f",
+        "pairSha256": "baf0dee2063686b549d05e7bd0043028c0061c56f7f591fdb86ea18506845cb0",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "आँखों पर परदे और न सुन पाने की बात यहाँ अल्लाह की याद और पैगाम को न अपनाने के प्रसंग में है।"
+        ],
+        "currentRowSha256": "1cd67d23bf711e1ab1653c2643dbab8c47819fa1bae5e8e98714d0a0e70db10f",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "19:64",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "फ़रिश्ते रब के हुक्म से उतरते हैं; हर दिशा में उसी का अधिकार है और वह भूलता नहीं।",
+        "clauseNote": "यहाँ हम कहने वाले फ़रिश्ते हैं। वे बताते हैं कि वे रब के हुक्म से ही उतरते हैं।",
+        "rowSha256": "041855c1b96c443ab93fafde122f6ff458d162dc5be9154899f34ef6e3615e60",
+        "pairSha256": "408814ed94c0ce7bb4d06816f52577f1200fb4937d205926f51ba8e2c955fddd",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "यहाँ हम कहने वाले फ़रिश्ते हैं। वे बताते हैं कि वे रब के हुक्म से ही उतरते हैं।"
+        ],
+        "currentRowSha256": "041855c1b96c443ab93fafde122f6ff458d162dc5be9154899f34ef6e3615e60",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "20:25",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "मूसा ने रब से दिल को खुलापन और हिम्मत देने की दुआ की।",
+        "clauseNote": "सीना खोलने से यहाँ दिल को खुलापन, हिम्मत और सहन करने की ताक़त देने का भाव है।",
+        "rowSha256": "607ec8d175119966ecec62eda737cc57f1b88aa80f5c9aa7641296bfa736f7e8",
+        "pairSha256": "905c02fee1b4555406beaf6ac652c72e6809279d22656932c91a6c4a3fd2080a",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "सीना खोलने से यहाँ दिल को खुलापन, हिम्मत और सहन करने की ताक़त देने का भाव है।"
+        ],
+        "currentRowSha256": "607ec8d175119966ecec62eda737cc57f1b88aa80f5c9aa7641296bfa736f7e8",
+        "fixedToApprovedSummary": null
+      },
+      {
+        "ref": "20:27",
+        "clauseIndexes": [
+          0
+        ],
+        "teacherSummary": "उन्होंने अपनी ज़बान की रुकावट दूर करने की दुआ की।",
+        "clauseNote": "ज़बान की गाँठ खोलने की दुआ का भाव है: बात साफ़ कहने में आने वाली रुकावट दूर कर दे।",
+        "rowSha256": "d21de749a4d83bc0606c73ce92f474f421a538a292cbd8ecd89098d6cedab2e7",
+        "pairSha256": "7699f892121e6588ad34838038b75a1e7d9c4def6022544f7d3c8246df5651b7",
+        "decision": "retained_acceptable_synonym_or_deliberate_context_note",
+        "reason": "Read the differing pair and full verse context; no material contradiction or misleading scope found.",
+        "currentClauseNotes": [
+          "ज़बान की गाँठ खोलने की दुआ का भाव है: बात साफ़ कहने में आने वाली रुकावट दूर कर दे।"
+        ],
+        "currentRowSha256": "d21de749a4d83bc0606c73ce92f474f421a538a292cbd8ecd89098d6cedab2e7",
+        "fixedToApprovedSummary": null
+      }
+    ],
+    "currentSourceFileSha256": {
+      "surah-011.json": "811fd4d6dd102c3ba983f5600e3b9d0ba30fafef0d5b8604d4b2242d16e4cb87",
+      "surah-012.json": "76ac8546ba0266c2ccea98625de1d2e7513a804222ce2e434da1d63220e8b9ef",
+      "surah-013.json": "27d97d7e1d3cec95b70db609c401bb114caa956a0bfe0531bb122e918113c962",
+      "surah-014.json": "250e3d69598533925ebcf0566d3e650699f581a2ddb88627f88743545cdbaaf8",
+      "surah-015.json": "f8de7a9933d10cbcb36e3efa8d708620faa779d1b5ddd9855d12ded510b6e2a3",
+      "surah-016.json": "1dc10bd108c5c1d7a46177c62ec3dfeff623e47ebd9b065f128d45dd0f0c53d4",
+      "surah-017.json": "ea8cae521de250c2bee30b421074bbacd4f17869f36cc7e9d6169c854aa95087",
+      "surah-018.json": "a38bb89728279e48acf65272f5b4c6a2af06e7e72ab2cc272da0c891b6858114",
+      "surah-019.json": "f6d6dc79643f718f93af048a418e51b713b87c18ed1ccda6dff6b0f2c1c74c3f",
+      "surah-020.json": "a3ef4ba314e9a1bdc68b5cabe2d9fdcd18387a73c6177738222909ca9aa46878"
+    },
+    "limits": "This is a bounded divergence audit, not a new general stylistic pass or human scholarly certification.",
+    "postRepairReadback": "Read all five final changed clause-note sets after the writer applied them; each now equals the already approved teacherSummary. The remaining32 unique differing pairs retain exactly the hashes already read. No further general polish requested."
+  },
+  "legacyPackPreservation": {
+    "baselineCommit": "29271240f0fa111ba78778e55f9c8ba5b850af15",
+    "status": "PASS",
+    "filesChecked": 29,
+    "files": [
+      {
+        "path": "source-vault/easy-hindi/surah-002.json",
+        "baselineSha256": "9ce3088ff54bd4d5fe6716e82ed7d2efdb0a89186cdf6cc4cce787f6dd7f0498",
+        "currentSha256": "9ce3088ff54bd4d5fe6716e82ed7d2efdb0a89186cdf6cc4cce787f6dd7f0498",
+        "unchanged": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-003.json",
+        "baselineSha256": "5025c5c394ee3072719646e34e3ab4bb7ac2b49abc00128f8c84a6f35f0a3eab",
+        "currentSha256": "5025c5c394ee3072719646e34e3ab4bb7ac2b49abc00128f8c84a6f35f0a3eab",
+        "unchanged": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-004.json",
+        "baselineSha256": "2d35ce8587a285583784ae3bec45c1013e3511917fbb08c5512af59cbf262146",
+        "currentSha256": "2d35ce8587a285583784ae3bec45c1013e3511917fbb08c5512af59cbf262146",
+        "unchanged": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-005.json",
+        "baselineSha256": "c28f5e0ca71167f964902f024774afeac6b9ba66a44563cee077c243c18b7d0e",
+        "currentSha256": "c28f5e0ca71167f964902f024774afeac6b9ba66a44563cee077c243c18b7d0e",
+        "unchanged": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-006.json",
+        "baselineSha256": "43ca051fec84e97b7595ac66b63d2c45e994d319450dc34f5d780ef59649cccd",
+        "currentSha256": "43ca051fec84e97b7595ac66b63d2c45e994d319450dc34f5d780ef59649cccd",
+        "unchanged": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-007.json",
+        "baselineSha256": "bdadb240fee3c6b9555abf2f7b3aab33e1a52f107ed5a1699bb4227eb02b0312",
+        "currentSha256": "bdadb240fee3c6b9555abf2f7b3aab33e1a52f107ed5a1699bb4227eb02b0312",
+        "unchanged": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-008.json",
+        "baselineSha256": "c511ca1ff0c90a82164e15b5dddd6f19fb9c079d8e31dfde93934e01424b8635",
+        "currentSha256": "c511ca1ff0c90a82164e15b5dddd6f19fb9c079d8e31dfde93934e01424b8635",
+        "unchanged": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-009.json",
+        "baselineSha256": "a8f0b55c6c60e771c1c9f8534ffdc9e2657da84879df3cd7f97cbe6e644fa433",
+        "currentSha256": "a8f0b55c6c60e771c1c9f8534ffdc9e2657da84879df3cd7f97cbe6e644fa433",
+        "unchanged": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-010.json",
+        "baselineSha256": "f5427d45eff819aadbbe7be090c334fd36b20de9f9ad691da492ff6deb303cba",
+        "currentSha256": "f5427d45eff819aadbbe7be090c334fd36b20de9f9ad691da492ff6deb303cba",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/002.json",
+        "baselineSha256": "1ab1e8b85679c14dff63d6abf67adcdbd62d97f841b690e52e705d15db4616d5",
+        "currentSha256": "1ab1e8b85679c14dff63d6abf67adcdbd62d97f841b690e52e705d15db4616d5",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/003.json",
+        "baselineSha256": "45a54f2249c6afd0a5218f7d3e4636237e00f7fb918aabfa0c153449bca4ebb8",
+        "currentSha256": "45a54f2249c6afd0a5218f7d3e4636237e00f7fb918aabfa0c153449bca4ebb8",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/004.json",
+        "baselineSha256": "01b87df36a546cbc450fcc81db1ed22e09314f7d0d91d9b830626636ff3cec29",
+        "currentSha256": "01b87df36a546cbc450fcc81db1ed22e09314f7d0d91d9b830626636ff3cec29",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/005.json",
+        "baselineSha256": "c77e33e45484d5a51c643eaed3ac35351c9d444c4da891a02d366e8e58a657ec",
+        "currentSha256": "c77e33e45484d5a51c643eaed3ac35351c9d444c4da891a02d366e8e58a657ec",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/006.json",
+        "baselineSha256": "6946ef9680c96681bca4c728c4a0d1a30677033addbc0544814a51785839741d",
+        "currentSha256": "6946ef9680c96681bca4c728c4a0d1a30677033addbc0544814a51785839741d",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/007.json",
+        "baselineSha256": "90f20d4c55a2c77abf96ee193226122c579eaa28c1f482c4db012e09650f3cd8",
+        "currentSha256": "90f20d4c55a2c77abf96ee193226122c579eaa28c1f482c4db012e09650f3cd8",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/008.json",
+        "baselineSha256": "090ab46ed43f4f1fb40a153197fec39c48e34e7895379c696ae48cd29be0444f",
+        "currentSha256": "090ab46ed43f4f1fb40a153197fec39c48e34e7895379c696ae48cd29be0444f",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/009.json",
+        "baselineSha256": "787655137cbb9347690f5bd944ff22f682907ae56d5681a14e1ada06782a5164",
+        "currentSha256": "787655137cbb9347690f5bd944ff22f682907ae56d5681a14e1ada06782a5164",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/010.json",
+        "baselineSha256": "11cce3b99406b1b064d022617905eefa7f6a4894cccd5bba3886a6df59b2f021",
+        "currentSha256": "11cce3b99406b1b064d022617905eefa7f6a4894cccd5bba3886a6df59b2f021",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/001.json",
+        "baselineSha256": "02b77d6fb20b8b0f00c836556540352aafc45b1bbe77104ae765a7acbdf41b2a",
+        "currentSha256": "02b77d6fb20b8b0f00c836556540352aafc45b1bbe77104ae765a7acbdf41b2a",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/002.json",
+        "baselineSha256": "ef82f78c440902c4a0f7ec5e0361354d1382e0a115cf2c9ca49c1265cb3c1be9",
+        "currentSha256": "ef82f78c440902c4a0f7ec5e0361354d1382e0a115cf2c9ca49c1265cb3c1be9",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/003.json",
+        "baselineSha256": "80e12df8ab75e47aca5250b7b9a3a1d77e4e092fb236402fbf912d740a165b75",
+        "currentSha256": "80e12df8ab75e47aca5250b7b9a3a1d77e4e092fb236402fbf912d740a165b75",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/004.json",
+        "baselineSha256": "a2531849ec8e0776f7622aaadf1bdc6a13ad2ead84b3f80c0a80940120a4e6a5",
+        "currentSha256": "a2531849ec8e0776f7622aaadf1bdc6a13ad2ead84b3f80c0a80940120a4e6a5",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/005.json",
+        "baselineSha256": "3431a96a1038d8c8b5d0cce3a5a7ed5c257e93eb0e30c2b10651a9d974666b26",
+        "currentSha256": "3431a96a1038d8c8b5d0cce3a5a7ed5c257e93eb0e30c2b10651a9d974666b26",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/006.json",
+        "baselineSha256": "b2dc3f0c5deac410aee7a9253587f990244af05a1fac6e70ce124da1ab76877c",
+        "currentSha256": "b2dc3f0c5deac410aee7a9253587f990244af05a1fac6e70ce124da1ab76877c",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/007.json",
+        "baselineSha256": "037120eed297e4246dfdea529b743dbe808ef808fa460a290d396fbee6b59970",
+        "currentSha256": "037120eed297e4246dfdea529b743dbe808ef808fa460a290d396fbee6b59970",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/008.json",
+        "baselineSha256": "465e405c41e5d65b1cf3d71424ad2ced5ca7c3cbe341a7078957cf6d7a9cc404",
+        "currentSha256": "465e405c41e5d65b1cf3d71424ad2ced5ca7c3cbe341a7078957cf6d7a9cc404",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/009.json",
+        "baselineSha256": "f12a856ed8043fb6cf444ac73289df1d7e202a55f51b5a8deb9aed478c1da6ae",
+        "currentSha256": "f12a856ed8043fb6cf444ac73289df1d7e202a55f51b5a8deb9aed478c1da6ae",
+        "unchanged": true
+      },
+      {
+        "path": "data/easy-hindi/010.json",
+        "baselineSha256": "763f673bc76065e3499d4337072458c1d7c5c5a91426077026a8f44c49d352d2",
+        "currentSha256": "763f673bc76065e3499d4337072458c1d7c5c5a91426077026a8f44c49d352d2",
+        "unchanged": true
+      },
+      {
+        "path": "app/src/main/assets/fatiha-hindi.json",
+        "baselineSha256": "5c5f4ef0b4204dc40956a958b4cede65c4e3005dbb54bb79276d592294d9cde7",
+        "currentSha256": "5c5f4ef0b4204dc40956a958b4cede65c4e3005dbb54bb79276d592294d9cde7",
+        "unchanged": true
+      }
+    ],
+    "scope": "Exact original bytes for first-ten editable source rows, compact runtime packs, expanded exports and accepted Fatiha asset. Coverage manifests are deliberately outside this unchanged-content comparison."
+  },
+  "actualCorrectedClauseNoteReadback": {
+    "status": "PASS",
+    "checkedAyahs": 10,
+    "method": "Read actual generated compact clause.note fields and expanded teacherSummary for all ten repaired stale-copy ayahs; every clause note and both generated summaries match the approved source summary.",
+    "records": [
+      {
+        "ref": "11:30",
+        "approvedSummary": "नूह पूछते हैं कि ईमान वालों को निकाल देने पर उन्हें अल्लाह से कौन बचाएगा।",
+        "actualCompactClauseNotes": [
+          "नूह पूछते हैं कि ईमान वालों को निकाल देने पर उन्हें अल्लाह से कौन बचाएगा।",
+          "नूह पूछते हैं कि ईमान वालों को निकाल देने पर उन्हें अल्लाह से कौन बचाएगा।",
+          "नूह पूछते हैं कि ईमान वालों को निकाल देने पर उन्हें अल्लाह से कौन बचाएगा।"
+        ],
+        "compactSha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc",
+        "expandedSha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762",
+        "status": "PASS"
+      },
+      {
+        "ref": "11:33",
+        "approvedSummary": "सज़ा लाना अल्लाह के हाथ में है। कोई उसे बेबस नहीं कर सकता।",
+        "actualCompactClauseNotes": [
+          "सज़ा लाना अल्लाह के हाथ में है। कोई उसे बेबस नहीं कर सकता।",
+          "सज़ा लाना अल्लाह के हाथ में है। कोई उसे बेबस नहीं कर सकता।"
+        ],
+        "compactSha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc",
+        "expandedSha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762",
+        "status": "PASS"
+      },
+      {
+        "ref": "11:42",
+        "approvedSummary": "नूह ने अपने से अलग बेटे को प्यार से अपने साथ नाव में आने को पुकारा।",
+        "actualCompactClauseNotes": [
+          "नूह ने अपने से अलग बेटे को प्यार से अपने साथ नाव में आने को पुकारा।",
+          "नूह ने अपने से अलग बेटे को प्यार से अपने साथ नाव में आने को पुकारा।",
+          "नूह ने अपने से अलग बेटे को प्यार से अपने साथ नाव में आने को पुकारा।"
+        ],
+        "compactSha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc",
+        "expandedSha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762",
+        "status": "PASS"
+      },
+      {
+        "ref": "11:46",
+        "approvedSummary": "अल्लाह ने नूह से उस बात की माँग न करने को कहा जिसकी उन्हें जानकारी नहीं थी।",
+        "actualCompactClauseNotes": [
+          "अल्लाह ने नूह से उस बात की माँग न करने को कहा जिसकी उन्हें जानकारी नहीं थी।",
+          "अल्लाह ने नूह से उस बात की माँग न करने को कहा जिसकी उन्हें जानकारी नहीं थी।",
+          "अल्लाह ने नूह से उस बात की माँग न करने को कहा जिसकी उन्हें जानकारी नहीं थी।",
+          "अल्लाह ने नूह से उस बात की माँग न करने को कहा जिसकी उन्हें जानकारी नहीं थी।",
+          "अल्लाह ने नूह से उस बात की माँग न करने को कहा जिसकी उन्हें जानकारी नहीं थी।"
+        ],
+        "compactSha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc",
+        "expandedSha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762",
+        "status": "PASS"
+      },
+      {
+        "ref": "11:49",
+        "approvedSummary": "ग़ैब की यह ख़बर अल्लाह ने बताई। सब्र करो; अच्छा अंजाम अल्लाह से डरकर बुराई से बचने वालों का है।",
+        "actualCompactClauseNotes": [
+          "ग़ैब की यह ख़बर अल्लाह ने बताई। सब्र करो; अच्छा अंजाम अल्लाह से डरकर बुराई से बचने वालों का है।",
+          "ग़ैब की यह ख़बर अल्लाह ने बताई। सब्र करो; अच्छा अंजाम अल्लाह से डरकर बुराई से बचने वालों का है।",
+          "ग़ैब की यह ख़बर अल्लाह ने बताई। सब्र करो; अच्छा अंजाम अल्लाह से डरकर बुराई से बचने वालों का है।",
+          "ग़ैब की यह ख़बर अल्लाह ने बताई। सब्र करो; अच्छा अंजाम अल्लाह से डरकर बुराई से बचने वालों का है।"
+        ],
+        "compactSha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc",
+        "expandedSha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762",
+        "status": "PASS"
+      },
+      {
+        "ref": "11:63",
+        "approvedSummary": "रब की साफ़ दलील मिलने के बाद उसकी नाफ़रमानी करूँ तो उससे कौन बचाएगा?",
+        "actualCompactClauseNotes": [
+          "रब की साफ़ दलील मिलने के बाद उसकी नाफ़रमानी करूँ तो उससे कौन बचाएगा?",
+          "रब की साफ़ दलील मिलने के बाद उसकी नाफ़रमानी करूँ तो उससे कौन बचाएगा?",
+          "रब की साफ़ दलील मिलने के बाद उसकी नाफ़रमानी करूँ तो उससे कौन बचाएगा?"
+        ],
+        "compactSha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc",
+        "expandedSha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762",
+        "status": "PASS"
+      },
+      {
+        "ref": "11:73",
+        "approvedSummary": "फ़रिश्तों ने घर वालों को अल्लाह की रहमत और बरकतों की ख़बर दी।",
+        "actualCompactClauseNotes": [
+          "फ़रिश्तों ने घर वालों को अल्लाह की रहमत और बरकतों की ख़बर दी।",
+          "फ़रिश्तों ने घर वालों को अल्लाह की रहमत और बरकतों की ख़बर दी।",
+          "फ़रिश्तों ने घर वालों को अल्लाह की रहमत और बरकतों की ख़बर दी।"
+        ],
+        "compactSha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc",
+        "expandedSha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762",
+        "status": "PASS"
+      },
+      {
+        "ref": "11:89",
+        "approvedSummary": "शुऐब से दुश्मनी में पड़कर पुरानी क़ौमों जैसा अंजाम न बुलाओ।",
+        "actualCompactClauseNotes": [
+          "शुऐब से दुश्मनी में पड़कर पुरानी क़ौमों जैसा अंजाम न बुलाओ।",
+          "शुऐब से दुश्मनी में पड़कर पुरानी क़ौमों जैसा अंजाम न बुलाओ।",
+          "शुऐब से दुश्मनी में पड़कर पुरानी क़ौमों जैसा अंजाम न बुलाओ।"
+        ],
+        "compactSha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc",
+        "expandedSha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762",
+        "status": "PASS"
+      },
+      {
+        "ref": "16:32",
+        "approvedSummary": "पाक-साफ़ हालत में जिनकी मौत होती है, फ़रिश्ते उन्हें सलाम और जन्नत की ख़बर देते हैं।",
+        "actualCompactClauseNotes": [
+          "पाक-साफ़ हालत में जिनकी मौत होती है, फ़रिश्ते उन्हें सलाम और जन्नत की ख़बर देते हैं।",
+          "पाक-साफ़ हालत में जिनकी मौत होती है, फ़रिश्ते उन्हें सलाम और जन्नत की ख़बर देते हैं।"
+        ],
+        "compactSha256": "e21f77b37e79b4ac631949f5b5cbc5ef9f7c4c344c64a47c02afaac0f55e9961",
+        "expandedSha256": "213a069ad3f2af377f4e8276d4f6db4f45e9c837cff89cf86e84a78d5cf57e12",
+        "status": "PASS"
+      },
+      {
+        "ref": "16:43",
+        "approvedSummary": "पहले भी अल्लाह का पैगाम पाने वाले इंसान रसूल बनाए गए। न जानने वाले जानकारों से पूछें।",
+        "actualCompactClauseNotes": [
+          "पहले भी अल्लाह का पैगाम पाने वाले इंसान रसूल बनाए गए। न जानने वाले जानकारों से पूछें।",
+          "पहले भी अल्लाह का पैगाम पाने वाले इंसान रसूल बनाए गए। न जानने वाले जानकारों से पूछें।"
+        ],
+        "compactSha256": "e21f77b37e79b4ac631949f5b5cbc5ef9f7c4c344c64a47c02afaac0f55e9961",
+        "expandedSha256": "213a069ad3f2af377f4e8276d4f6db4f45e9c837cff89cf86e84a78d5cf57e12",
+        "status": "PASS"
+      }
+    ]
+  },
+  "summary": {
+    "sourceStageCoverage": 1010,
+    "frozenFinalSourceRows": 1010,
+    "criticalGeneratedPositions": 38,
+    "noteCasesRepaired": 8,
+    "uniqueDifferingClauseNotePairsRead": 37,
+    "materialClauseNoteRepairs": 4,
+    "separateMinorRootCleanup": 1,
+    "retainedDifferingPairs": 32,
+    "repairedClauseAyahsVerifiedInGeneratedOutput": 10,
+    "preservedFirstTenContentFiles": 29,
+    "outstandingFindings": []
+  }
+}

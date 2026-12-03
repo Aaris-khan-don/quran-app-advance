@@ -1,0 +1,69 @@
+{
+  "reviewer": "Root agent",
+  "reviewDate": "2026-12-04",
+  "scope": "Surahs 11–20 integration into the existing offline Aaris Hindi edition",
+  "integrationBaseCommit": "f42992eb47cb6700e907e0fdf040de4384aac461",
+  "preservedContentBaseCommit": "29271240f0fa111ba78778e55f9c8ba5b850af15",
+  "codeReview": {
+    "status": "READ_AND_REVIEWED",
+    "files": [
+      "app/src/main/java/com/aaris/quran/EasyHindiStore.java",
+      "app/src/main/java/com/aaris/quran/TranslationStore.java",
+      "tools/build_easy_hindi.py",
+      "tools/validate_easy_hindi.py",
+      "tools/test_easy_hindi_validation.py"
+    ],
+    "findings": [
+      "Scope includes exactly 2483 ayahs in surahs 1–20; extension includes exactly 1010 ayahs through 20:135.",
+      "Android manifest loading checks edition identity, exact coverage, ordered surah counts, source range and per-surah SHA-256 before accepting the pack.",
+      "Reader and local search use the same expanded scope; existing source-edition fallback and saved user translation selection remain in place.",
+      "Builder validates all nineteen editable surahs before promoting generated outputs and writes the runtime manifest last.",
+      "Extension boundary regression covers every first/last ayah in 11–20 and excludes 21:1.",
+      "No canonical Arabic, archived source-translation edition or accepted first-ten-surah source/runtime/export change is authorized by this extension. Byte comparison is a separate final gate.",
+      "Unrelated upstream UI/Hadith changes were fast-forwarded from main before integrated validation."
+    ]
+  },
+  "validation": {
+    "status": "PASS_LOCAL_COMPLETE_PACK",
+    "shippedPack": {
+      "clauses": 6601,
+      "groups": 38997,
+      "pendingClauses": 0,
+      "ayahs": 2483
+    },
+    "alignmentRegressionTests": 19,
+    "coreRegressionChecks": 163,
+    "androidJavaCompile": "PASS_API_35_JAVA_17",
+    "androidResourcesAndManifest": "PASS",
+    "preservedOriginalSourcesAndFirstTenBytes": "PASS",
+    "sourceLanguageAndCurrentRootReceipts": "PASS_1010_EACH",
+    "deviceOrEmulatorTestPerformed": false,
+    "humanScholarlyCertification": false,
+    "validationLogSha256": "6841239fc58aca385dc58662bee7c4145bcdf27763433936bdc1f4e5f02b8b3b",
+    "alignmentLogSha256": "fd2bd4a02541bb9d131c915512a15daeeb94520800a1334e2137964e5a2afc82",
+    "ciPackaging": "PENDING_AT_COMMIT_CREATION: Android debug/release packaging, lint and AAB run on the final pull-request commit. See the pull-request checks for the observed result.",
+    "generatedRuntimeNoteReview": {
+      "status": "PASS",
+      "criticalPositionsRead": 38,
+      "repairedNoteCasesVerified": 8,
+      "repairedAyahClauseNotesRead": 10,
+      "record": "docs/easy-hindi-reviews/surahs-11-20-runtime-note-review.json",
+      "sha256": "19a39aa05ba1a32d7a7838c9dee427e99345862ffb618ba7f014fccc053b46f4"
+    }
+  },
+  "limitations": [
+    "Software tests verify coverage, structure, integrity and application behavior; they do not establish infallible religious interpretation.",
+    "Full-source comparison, language revision and final root reading are documented separately with their actual ownership and content hashes."
+  ],
+  "priorLocalValidation": {
+    "baseCommit": "f360f73cafd0dbb4287e6f6de058d6525824e845",
+    "validationLogSha256": "8170560eb7ca6136c416e86b21e88154b73dfa1592031d691c09d303c8699d45",
+    "status": "PASS"
+  },
+  "upstreamReconciliation": {
+    "status": "FAST_FORWARD_NO_TRANSLATION_OVERLAP",
+    "commit": "f42992eb47cb6700e907e0fdf040de4384aac461",
+    "affectedLocalGate": "tools/check.py with Android API 35 and aapt2 rerun after fast-forward",
+    "result": "PASS_163_CORE_AND_ANDROID_COMPILE_RESOURCES"
+  }
+}

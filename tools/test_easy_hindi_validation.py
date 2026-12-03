@@ -31,6 +31,18 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertEqual(len(self.canonical['8:1']), 18)
         self.assertEqual(len(self.canonical['9:1']), 9)
         self.assertEqual(len(self.canonical['8:6']), 12)
+        self.assertEqual(len(self.canonical['20:1']), 1)
+
+    def test_extension_has_all_1010_ayahs_through_taha_and_no_next_surah(self):
+        # A stale ten-surah scope can otherwise pass every old alignment test.
+        extension = {ref for ref in self.canonical if 11 <= int(ref.split(':')[0]) <= 20}
+        self.assertEqual(len(extension), 1010)
+        for surah, last in ((11,123),(12,111),(13,43),(14,52),(15,99),
+                            (16,128),(17,111),(18,110),(19,98),(20,135)):
+            self.assertIn(f'{surah}:1', extension)
+            self.assertIn(f'{surah}:{last}', extension)
+            self.assertNotIn(f'{surah}:{last+1}', self.canonical)
+        self.assertNotIn('21:1', self.canonical)
 
     def test_split_hindi_realization_and_reordering_are_valid(self):
         row = self.fixture()

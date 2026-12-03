@@ -13,7 +13,12 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-COUNTS = {1:7, 2:286, 3:200, 4:176, 5:120, 6:165, 7:206, 8:75, 9:129, 10:109}
+COUNTS = {1:7, 2:286, 3:200, 4:176, 5:120, 6:165, 7:206, 8:75, 9:129, 10:109,
+          11:123, 12:111, 13:43, 14:52, 15:99, 16:128, 17:111, 18:110, 19:98, 20:135}
+SURAHS = tuple(COUNTS)
+AUTHORED_SURAHS = tuple(surah for surah in SURAHS if surah != 1)
+AYAH_COUNT = sum(COUNTS.values())
+AUTHORED_AYAH_COUNT = AYAH_COUNT - COUNTS[1]
 BANNED = ('तथा','यद्यपि','तनिक','किंतु','परंतु','कदापि','अत्यंत','सचेत','निश्चय ही',
           'पश्चात','क्षमा','दयालु','संदेह','परोक्ष निंदा','संबंधी','अग्नि','गगन','ग्रंथ')
 HEAVY = re.compile(r'(?<![\w\u0900-\u097f])(?:'+'|'.join(map(re.escape,BANNED))+r')(?![\w\u0900-\u097f])')
@@ -193,19 +198,19 @@ def check_runtime_pack(root=ROOT):
     require((export/'manifest.json').read_bytes()==manifest_bytes,'manifest','runtime/export manifests differ')
     require(manifest.get('editionId')=='aaris_easy_hindi' and manifest.get('schema')==1,
             'manifest','unexpected edition or schema')
-    require(manifest.get('ayahCount')==1473 and manifest.get('newAyahCount')==1466,
+    require(manifest.get('ayahCount')==AYAH_COUNT and manifest.get('newAyahCount')==AUTHORED_AYAH_COUNT,
             'manifest','incomplete ayah counts')
-    require(manifest.get('surahRange')==[1,10],'manifest','unexpected surah range')
+    require(manifest.get('surahRange')==[SURAHS[0],SURAHS[-1]],'manifest','unexpected surah range')
     require(hashlib.sha256((assets/'fatiha-hindi.json').read_bytes()).hexdigest()==manifest.get('fatihaSha256'),
             'Fatiha','accepted runtime asset hash differs')
     require(hashlib.sha256((export/'001.json').read_bytes()).hexdigest()==manifest.get('fatihaExportSha256'),
             'Fatiha','export hash differs')
     entries=manifest.get('surahs',[])
-    require([entry.get('surah') for entry in entries]==list(range(2,11)),
+    require([entry.get('surah') for entry in entries]==list(AUTHORED_SURAHS),
             'manifest','surah sequence is incomplete')
     totals=Counter()
     fatiha=json.loads((assets/'fatiha-hindi.json').read_text())['verses']
-    for surah in range(1,11):
+    for surah in SURAHS:
         expanded=read_rows(export/f'{surah:03d}.json')
         expected=[f'{surah}:{a}' for a in range(1,COUNTS[surah]+1)]
         require([r.get('ref') for r in expanded]==expected,str(surah),'export coordinates differ')
@@ -255,22 +260,24 @@ def check_runtime_pack(root=ROOT):
         if surah>1:
             require(groups==entry.get('alignmentGroups') and words==entry.get('wordCount'),
                     str(surah),'manifest word/group count differs')
-    require(manifest.get('wordCount')==28113 and manifest.get('newWordCount')==28084,
+    expected_words=sum(len(words) for words in canonical.values())
+    fatiha_words=sum(len(canonical[f'1:{ayah}']) for ayah in range(1,COUNTS[1]+1))
+    require(manifest.get('wordCount')==expected_words and manifest.get('newWordCount')==expected_words-fatiha_words,
             'manifest','canonical word totals differ')
-    require(totals['ayahs']==1473,'runtime','incomplete default edition')
+    require(totals['ayahs']==AYAH_COUNT,'runtime','incomplete default edition')
     return dict(totals)
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('paths',nargs='*',type=Path)
-    parser.add_argument('--surahs',default='2-10')
+    parser.add_argument('--surahs',default=f'{AUTHORED_SURAHS[0]}-{AUTHORED_SURAHS[-1]}')
     parser.add_argument('--allow-partial',action='store_true',help='development only: report incomplete coverage')
     parser.add_argument('--allow-pending-alignments',action='store_true',help='development only: report unauthored alignments')
     args=parser.parse_args()
     surahs=set()
     for part in args.surahs.split(','):
         ends=part.split('-');surahs.update(range(int(ends[0]),int(ends[-1])+1))
-    require(surahs<=set(COUNTS),'scope','supported scope is surahs 1–10')
+    require(surahs<=set(COUNTS),'scope',f'supported scope is surahs {SURAHS[0]}–{SURAHS[-1]}')
     paths=args.paths or [ROOT/'source-vault/easy-hindi']
     files=[]
     for path in paths:
