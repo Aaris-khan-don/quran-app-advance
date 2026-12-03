@@ -19,14 +19,14 @@ final class Appearance {
     };
     static final String[] FONTS={"Amiri Quran","Amiri Naskh","Amiri Naskh Bold","Scheherazade New","Lateef","Harmattan","Noto Naskh Arabic","Noto Kufi Arabic"};
     private static final String[] FONT_FILES={"AmiriQuran.ttf","Amiri-Regular.ttf","Amiri-Bold.ttf","ScheherazadeNew-Regular.ttf","Lateef-Regular.ttf","Harmattan-Regular.ttf","NotoNaskhArabic.ttf","NotoKufiArabic.ttf"};
-    int background=0xff021411,surface=0xff0b2a24,accent=0xffd8ba72,arabic=0xffffedcf,translation=0xffeee5d7,appText=0xfff5eddf;
-    int font=0,arabicSize=36,translationSize=18,spacing=11,opacity=86,corners=30;
-    int arabicOpacity=100,translationOpacity=100,glassStrength=90,borderStrength=68,glow=2,gradientEnd=0xff073c34;
-    int textDepth=1,shadowSoftness=6,shadowStrength=14,textSheen=34,buttonColor=0xff103a32;
-    int textFinish=TEXT_GLASS,shadowAngle=45,shadowDistance=0,shadowColor=0xff000000,gradientAngle=45;
-    int scene=2,sceneStrength=100;
+    int background=0xff101915,surface=0xff19261f,accent=0xffdac08a,arabic=0xfffff2dc,translation=0xffe9dfcd,appText=0xfff3eadb;
+    int font=0,arabicSize=38,translationSize=18,spacing=8,opacity=100,corners=22;
+    int arabicOpacity=100,translationOpacity=100,glassStrength=24,borderStrength=53,glow=0,gradientEnd=0xff1d2b22;
+    int textDepth=0,shadowSoftness=2,shadowStrength=0,textSheen=10,buttonColor=0xff25372d;
+    int textFinish=TEXT_PLAIN,shadowAngle=45,shadowDistance=0,shadowColor=0xff000000,gradientAngle=45;
+    int scene=0,sceneStrength=100;
     boolean customButtons=true,autoShadowColor=true,autoBalance=true;
-    boolean glass=true,textGlass=true,gradient=true,reducedEffects=false;
+    boolean glass=true,textGlass=false,gradient=true,reducedEffects=false;
     String name=PRESETS[0];
     private static final Map<Integer,Typeface> fonts=new HashMap<>();
     static Appearance load(Context context){return decode(context.getSharedPreferences("appearance",0).getString("current","{}"));}
@@ -69,12 +69,14 @@ final class Appearance {
         textFinish=TEXT_GLASS;shadowAngle=45;shadowDistance=0;shadowColor=0xff000000;autoShadowColor=true;gradientAngle=45;autoBalance=true;
         reducedEffects=false;sceneStrength=100;
         switch(i){
-            case 0: // Moonlit Emerald: deep green night, ivory Quran ink and warm lantern gold.
-                palette(0xff021411,0xff0b2a24,0xffd8ba72,0xffffedcf,0xffeee5d7,0xff073c34);
-                appText=0xfff5eddf;buttonColor=0xff103a32;
-                glass=true;textGlass=true;gradient=true;scene=2;opacity=86;
-                glassStrength=90;borderStrength=68;glow=2;textSheen=34;
-                shadowStrength=14;shadowSoftness=6;corners=30;
+            case 0: // Moonlit Emerald: warm paper-colored ink over a quiet forest green.
+                Appearance defaults=new Appearance();
+                palette(defaults.background,defaults.surface,defaults.accent,defaults.arabic,defaults.translation,defaults.gradientEnd);
+                appText=defaults.appText;buttonColor=defaults.buttonColor;
+                arabicSize=defaults.arabicSize;spacing=defaults.spacing;opacity=defaults.opacity;corners=defaults.corners;
+                glass=true;textGlass=false;gradient=true;scene=defaults.scene;
+                glassStrength=defaults.glassStrength;borderStrength=defaults.borderStrength;glow=0;textSheen=defaults.textSheen;
+                textFinish=TEXT_PLAIN;textDepth=0;shadowStrength=0;shadowSoftness=defaults.shadowSoftness;
                 break;
             case 1: // Light Parchment: warm paper with dark emerald Quran text.
                 palette(0xffe8c991,0xffffefd0,0xffb9852e,0xff123b2c,0xff39412d,0xfff6e3b5);
