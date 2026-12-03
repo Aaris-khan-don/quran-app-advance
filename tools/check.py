@@ -18,6 +18,7 @@ import tempfile
 import sys
 import xml.etree.ElementTree as ET
 from build_hadith import search_text as hadith_search_text
+from validate_easy_hindi import check_runtime_pack
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -89,6 +90,8 @@ def main():
     for build_control in ("- 'build.gradle'", "- 'settings.gradle'", "- 'gradle.properties'", "- 'gradlew'", "- 'gradlew.bat'", "- 'gradle/wrapper/**'"):
         assert workflow_text.count(build_control) == 2, f'CI path filters must cover {build_control} on push and pull_request'
     assets = ROOT / 'app/src/main/assets'
+    easy_hindi = check_runtime_pack(ROOT)
+    print(f"PASS: easy Hindi shipped hashes, canonical links and exports ({easy_hindi['ayahs']} ayahs)")
     manifest = json.loads((assets / 'content-manifest.json').read_text())
     pack = assets / 'quran.sqlite'
     assert hashlib.sha256(pack.read_bytes()).hexdigest() == manifest['sqlite_sha256']

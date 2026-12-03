@@ -15,13 +15,17 @@ import android.text.method.LinkMovementMethod;
 import android.text.style.ClickableSpan;
 import android.text.style.ForegroundColorSpan;
 import android.text.style.RelativeSizeSpan;
+import android.text.style.StyleSpan;
 import android.view.Gravity;
+import android.view.GestureDetector;
+import android.view.MotionEvent;
 import android.view.View;
 import android.view.accessibility.AccessibilityManager;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import java.util.HashMap;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -41,11 +45,14 @@ final class LinkedAyahTranslation extends LinearLayout {
     private final LinearLayout explanation;
     private final int clauseColor, wordColor, translationColor;
     private final Map<Integer, Target> targets = new HashMap<>();
+    private final List<Passage> passages = new ArrayList<>();
+    private final Selection selection;
     private final Runnable endSelection = this::clearSelection;
     private Target selected;
     private ContentStore.Word selectedWord;
     private final RoundedTextHighlight highlight;
     private boolean pinned;
+    private boolean hindiHeld;
 
     private static final class Passage {
         final ReadingAlignment.Clause clause;
@@ -72,6 +79,10 @@ final class LinkedAyahTranslation extends LinearLayout {
     static LinkedAyahTranslation create(Context context, QuranText arabic, List<ContentStore.Word> words,
                                        List<ReadingAlignment.Clause> clauses, Appearance appearance,
                                        boolean highContrast, Selection selection, Consumer<ContentStore.Word> openDetails) {
+        // Opening Bismillah words have separate :B: identities and are not part of the ayah body.
+        List<ContentStore.Word> body = new ArrayList<>();
+        for (ContentStore.Word word : words) if (word.id.contains(":W:") && word.position > 0) body.add(word);
+        words = body;
         if (clauses.isEmpty() || words.isEmpty()) return null;
         List<ReadingAlignment.Link> lastClause = clauses.get(clauses.size() - 1).links;
         if (lastClause.get(lastClause.size() - 1).lastWord != words.size()) return null;
@@ -86,6 +97,7 @@ final class LinkedAyahTranslation extends LinearLayout {
         this.arabic = arabic;
         this.words = words;
         this.appearance = appearance;
+        this.selection = selection;
         setOrientation(VERTICAL);
         setLayoutDirection(LAYOUT_DIRECTION_LTR);
         highlight = new RoundedTextHighlight(context);
@@ -106,35 +118,16 @@ final class LinkedAyahTranslation extends LinearLayout {
         translation.setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
         translation.setHighlightColor(0x00000000);
         translation.setMovementMethod(LinkMovementMethod.getInstance());
-        SpannableStringBuilder hindi = new SpannableStringBuilder();
         for (ReadingAlignment.Clause clause : clauses) {
-            if (hindi.length() > 0) hindi.append(' ');
             Passage passage = new Passage(clause);
-            passage.textStart = hindi.length();
+            passages.add(passage);
             for (ReadingAlignment.Link link : clause.links) {
                 Target target = new Target(passage, link);
                 for (int word = link.firstWord; word <= link.lastWord; word++) targets.put(word, target);
             }
-            for (ReadingAlignment.Segment segment : clause.hindi) {
-                int start = hindi.length();
-                hindi.append(segment.text);
-                if (segment.link == null) continue;
-                while (start < hindi.length() && Character.isWhitespace(hindi.charAt(start))) start++;
-                if (start == hindi.length()) continue;
-                Target target = targets.get(segment.link.firstWord);
-                hindi.setSpan(new ClickableSpan() {
-                    @Override public void onClick(View widget) {
-                        selection.choose(LinkedAyahTranslation.this, wordAt(target.link.firstWord), false, false);
-                    }
-                    @Override public void updateDrawState(TextPaint paint) {
-                        paint.setColor(selected == target ? wordColor : translationColor);
-                        paint.setUnderlineText(selected == target);
-                    }
-                }, start, hindi.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-            }
-            passage.textEnd = hindi.length();
         }
-        translation.setText(hindi, TextView.BufferType.SPANNABLE);
+        renderTranslation(false);
+        installHindiHold(context);
         addView(translation, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 
         explanation = new LinearLayout(context);
@@ -182,8 +175,13 @@ final class LinkedAyahTranslation extends LinearLayout {
         explanation.addView(details);
         explanation.setVisibility(GONE);
 
-        arabic.setWordListeners((word, view) -> selection.choose(this, word, true, false),
-                (word, view) -> selection.choose(this, word, true, true));
+        arabic.setWordListeners((word, view) -> {
+            if (word.position < 1 || word.id.contains(":B:")) { clearSelection(); openDetails.accept(word); }
+            else selection.choose(this, word, true, false);
+        }, (word, view) -> {
+            if (word.position < 1 || word.id.contains(":B:")) { clearSelection(); openDetails.accept(word); }
+            else selection.choose(this, word, true, true);
+        });
     }
 
     private TextView text(float size, int color) {
@@ -198,15 +196,81 @@ final class LinkedAyahTranslation extends LinearLayout {
         text.setTextDirection(TEXT_DIRECTION_LTR);
         text.setGravity(Gravity.START);
     }
-    private void showGloss(ContentStore.Word word, String meaning) {
-        SpannableStringBuilder text = new SpannableStringBuilder(BidiFormatter.getInstance(false).unicodeWrap(word.arabic));
+    private void showGloss(Target target) {
+        StringBuilder phrase = new StringBuilder();
+        for (int position = target.link.firstWord; position <= target.link.lastWord; position++) {
+            if (phrase.length() > 0) phrase.append(' ');
+            phrase.append(wordAt(position).arabic);
+        }
+        SpannableStringBuilder text = new SpannableStringBuilder(BidiFormatter.getInstance(false).unicodeWrap(phrase.toString()));
         int arabicEnd = text.length();
         text.setSpan(new ForegroundColorSpan(wordColor), 0, arabicEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         text.setSpan(new RelativeSizeSpan(1.22f), 0, arabicEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-        text.append("  ·  ").append(meaning);
+        text.append("  ·  ").append(target.link.gloss);
         gloss.setText(text);
     }
     private ContentStore.Word wordAt(int position) { return words.get(position - 1); }
+
+    private final class HindiSpan extends ClickableSpan {
+        final Target target;
+        HindiSpan(Target target) { this.target = target; }
+        @Override public void onClick(View widget) {
+            selection.choose(LinkedAyahTranslation.this, wordAt(target.link.firstWord), false, false);
+        }
+        @Override public void updateDrawState(TextPaint paint) {
+            paint.setColor(selected == target ? wordColor : translationColor);
+            paint.setUnderlineText(selected == target);
+        }
+    }
+
+    private void renderTranslation(boolean expanded) {
+        SpannableStringBuilder hindi = new SpannableStringBuilder();
+        for (Passage passage : passages) {
+            if (hindi.length() > 0) hindi.append(expanded ? "\n\n" : " ");
+            passage.textStart = hindi.length();
+            for (ReadingAlignment.Segment segment : passage.clause.hindi) {
+                int start = hindi.length();
+                hindi.append(segment.text);
+                if (segment.link == null) continue;
+                while (start < hindi.length() && Character.isWhitespace(hindi.charAt(start))) start++;
+                if (start < hindi.length()) hindi.setSpan(new HindiSpan(targets.get(segment.link.firstWord)),
+                        start, hindi.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+            }
+            passage.textEnd = hindi.length();
+            String connector = passage.clause.connector;
+            if (expanded && connector != null && !connector.isEmpty()
+                    && hindi.subSequence(passage.textStart, passage.textEnd).toString().startsWith(connector)) {
+                hindi.setSpan(new StyleSpan(Typeface.BOLD), passage.textStart,
+                        passage.textStart + connector.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+            }
+        }
+        translation.setText(hindi, TextView.BufferType.SPANNABLE);
+    }
+
+    @android.annotation.SuppressLint("ClickableViewAccessibility")
+    private void installHindiHold(Context context) {
+        GestureDetector gestures = new GestureDetector(context, new GestureDetector.SimpleOnGestureListener() {
+            @Override public boolean onDown(MotionEvent event) { return true; }
+            @Override public void onLongPress(MotionEvent event) {
+                int offset = translation.getOffsetForPosition(event.getX(), event.getY());
+                if (!(translation.getText() instanceof Spanned) || offset < 0) return;
+                HindiSpan[] spans = ((Spanned) translation.getText()).getSpans(offset, offset, HindiSpan.class);
+                if (spans.length == 0) return;
+                hindiHeld = true;
+                translation.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS);
+                selection.choose(LinkedAyahTranslation.this, wordAt(spans[0].target.link.firstWord), false, true);
+            }
+        });
+        translation.setOnTouchListener((view, event) -> {
+            if (event.getActionMasked() == MotionEvent.ACTION_DOWN) hindiHeld = false;
+            gestures.onTouchEvent(event);
+            if (hindiHeld) {
+                if (event.getActionMasked() == MotionEvent.ACTION_UP || event.getActionMasked() == MotionEvent.ACTION_CANCEL) hindiHeld = false;
+                return true;
+            }
+            return false;
+        });
+    }
 
     boolean select(ContentStore.Word word, boolean fromArabic, boolean hold) {
         Target next = targets.get(word.position);
@@ -218,7 +282,8 @@ final class LinkedAyahTranslation extends LinearLayout {
                 clearSelection();
                 return false;
             }
-            arabic.flipMeaning(word, next.link.gloss, clauseColor, wordColor);
+            arabic.flipAlignedMeaning(wordAt(next.link.firstWord).start, wordAt(next.link.lastWord).end,
+                    next.link.gloss, clauseColor, wordColor);
             if (!pinned) scheduleClear();
             return false;
         }
@@ -226,12 +291,17 @@ final class LinkedAyahTranslation extends LinearLayout {
         pinned = hold || pinned;
         selected = next;
         selectedWord = word;
+        if (firstSelection) renderTranslation(true);
         Passage passage = next.passage;
         translation.invalidate();
         arabic.selectAligned(wordAt(passage.first).start, wordAt(passage.last).end,
                 wordAt(next.link.firstWord).start, wordAt(next.link.lastWord).end, clauseColor, wordColor);
-        showGloss(word, next.link.gloss);
-        note.setText(passage.clause.note);
+        showGloss(next);
+        String learningNote = next.link.teacherNote.isEmpty() ? passage.clause.note : next.link.teacherNote;
+        if (next.link.firstWord == next.link.lastWord && !next.link.baseMeaning.equals(next.link.gloss)) {
+            learningNote = "आम अर्थ: " + next.link.baseMeaning + "\n" + learningNote;
+        }
+        note.setText(learningNote);
         note.setVisibility(pinned ? VISIBLE : GONE);
         details.setVisibility(pinned ? VISIBLE : GONE);
         explanation.setVisibility(VISIBLE);
@@ -261,6 +331,7 @@ final class LinkedAyahTranslation extends LinearLayout {
         selected = null;
         selectedWord = null;
         pinned = false;
+        renderTranslation(false);
         translation.invalidate();
         arabic.select(null);
         explanation.animate().cancel();

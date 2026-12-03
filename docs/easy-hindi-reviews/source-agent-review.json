@@ -1,0 +1,223 @@
+{
+  "reviewer": "quran_sources independent source review",
+  "updatedAt": "2026-12-03T18:07:04.529020+00:00",
+  "authored": {
+    "surahs": [
+      4,
+      5,
+      6
+    ],
+    "ayahs": 461
+  },
+  "manuallyMapped": {
+    "4": "1–176",
+    "5": "1–60",
+    "ayahs": 236
+  },
+  "independentReview": {
+    "ranges": {
+      "2": "31–286",
+      "3": "1–100"
+    },
+    "ayahs": 356,
+    "method": "Read every latest marked Hindi ayah against the complete bundled comparison verse. Consulted canonical Arabic words and Jalandhari Urdu for all flagged choices and actual edits. Inspected exceptions, negation, quantities, speakers, legal lists, exchange direction, and source-to-Hindi meaning. This is an independent AI review, not a human scholarly certification.",
+    "fullComparisonReference": "source-vault English Saheeh full verses via extracted private source cards",
+    "secondaryChecks": [
+      "canonical Arabic body words",
+      "Jalandhari Urdu lines",
+      "Omari Hindi and footnotes",
+      "Sahih al-Bukhari 4505 and 4507",
+      "Lane root برص"
+    ]
+  },
+  "patches": [
+    {
+      "ref": "2:48",
+      "issue": "Ransom wording could read as escaping from a person.",
+      "change": "Clarified something offered in exchange for release; kept exact tags13–16."
+    },
+    {
+      "ref": "2:85",
+      "issue": "قتل rendered by ambiguous Hindi मारते.",
+      "change": "मार डालते makes killing explicit."
+    },
+    {
+      "ref": "2:87",
+      "issue": "قتل rendered by ambiguous Hindi मारते.",
+      "change": "मार डालते makes killing explicit."
+    },
+    {
+      "ref": "2:91",
+      "issue": "قتل rendered by ambiguous Hindi मारते.",
+      "change": "मार डालते makes killing explicit."
+    },
+    {
+      "ref": "2:123",
+      "issue": "Unclear ransom wording.",
+      "change": "Clarified the offered item is for release, preserving accepting/refusing scope."
+    },
+    {
+      "ref": "2:165",
+      "issue": "Current wish about future realization was shifted to wishing they understood only then.",
+      "change": "Restored Jalandhari-supported present counterfactual about what they will understand when seeing punishment; language author independently agreed."
+    },
+    {
+      "ref": "2:175",
+      "issue": "Hindi exchange ordering was difficult to parse.",
+      "change": "Placed माफ़ी के बदले before सज़ा; kept purchase direction intact."
+    },
+    {
+      "ref": "2:178",
+      "issue": "Payment recipient pronoun could point back to the killer.",
+      "change": "إليه now explicitly माफ़ करने वाले को, identifying the pardoning recipient; source and language author agree."
+    },
+    {
+      "ref": "2:218",
+      "issue": "Generic effort wording omitted battle context selected by both Jalandhari and Saheeh.",
+      "change": "भरपूर कोशिश की changed to लड़े at exact word6."
+    },
+    {
+      "ref": "3:49",
+      "issue": "Same الأبرص rendered differently in3:49and5:110.",
+      "change": "Harmonized descriptive सफेद दाग की बीमारी वाले; avoids assigning a specific modern diagnosis; Lane source and note saved."
+    }
+  ],
+  "interpretiveChoices": [
+    {
+      "ref": "2:184",
+      "status": "Retained with contextual note",
+      "choice": "Literal ability wording follows Jalandhari. Bukhari4507 records initial fast-or-feed choice followed by2:185; Bukhari4505 discusses elderly unable to fast. These are not silently collapsed into a single literal meaning.",
+      "sources": [
+        "https://sunnah.com/bukhari:4507",
+        "https://sunnah.com/bukhari:4505"
+      ],
+      "savedAt": "authored/surah-002.json row2:184 note, glossaryNotes, editorialNotes"
+    },
+    {
+      "ref": "2:228",
+      "status": "Retained interpretation",
+      "choice": "तीन माहवारी follows Jalandhari. Saheeh footnote86 also acknowledges purity periods between menstruation. This is not a claim that the fiqh difference is settled."
+    },
+    {
+      "ref": "2:255",
+      "status": "Reviewed without correction",
+      "choice": "Retains Kursi rather than equating it with Arsh; permission and knowledge limitations preserved."
+    },
+    {
+      "ref": "2:260",
+      "status": "Retained with explanation requested",
+      "choice": "Arabic gather-near/portion sequence retained. Cutting/slaughter is explanatory bracketed material in the references, not an extra independent Arabic verb. Needs teaching note rather than unsupported silent insertion."
+    },
+    {
+      "ref": "2:265",
+      "status": "Retained after author discussion",
+      "choice": "Strengthening-self phrasing is supported by Omari; Jalandhari paraphrases sincerity and Saheeh mentions assurance of reward. Avoid declaring these identical lexical renderings."
+    },
+    {
+      "ref": "2:282",
+      "status": "Retained interpretation",
+      "choice": "Hindi takes يُضَارَّ as no harm to scribe/witness, following Saheeh. Jalandhari takes the active no-harm-by-scribe/witness reading. Loan amount, dates, debtor dictation, guardian, witness numbers, reminder condition, immediate-transaction exception remain intact."
+    },
+    {
+      "ref": "2:285",
+      "status": "Specific note assigned to language author",
+      "choice": "No distinction means accepting all messengers, not denying degrees mentioned in2:253."
+    },
+    {
+      "ref": "3:7",
+      "status": "Retained interpretation",
+      "choice": "Stop after Allah regarding ultimate interpretation; knowledge-firm believers then speak. Other grammatical readings are not claimed impossible."
+    },
+    {
+      "ref": "3:13",
+      "status": "Retained source pronoun scope",
+      "choice": "Armies and doubled-number wording preserved without inventing an unambiguous antecedent unsupported by all references."
+    },
+    {
+      "ref": "3:20",
+      "status": "Author harmonized contextual noun",
+      "choice": "Ummiyyin is explained as those not previously given scripture, consistent with3:75; not a claim that all named people cannot read."
+    },
+    {
+      "ref": "3:49",
+      "status": "Lexical description harmonized",
+      "choice": "White-patch skin condition description, no modern medical diagnostic equation.",
+      "sources": [
+        "https://www.arabic-english-dictionary.com/content/02_b/073_brs",
+        "https://www.laneslexicon.com/word/برص/n2287"
+      ],
+      "savedAt": "authored/surah-003.json row3:49 glossaryNotes, wordMeanings26, editorialNotes; marked3:49word26"
+    },
+    {
+      "ref": "3:55",
+      "status": "Retained interpretation",
+      "choice": "Take/raise wording avoids silently settling contested temporal details of متوفيك; language author adds note."
+    },
+    {
+      "ref": "3:73",
+      "status": "Retained speaker reading",
+      "choice": "Quoted instruction resumes after the divine interjection in the selected Jalandhari reading. Saheeh has different quoted-speech organization; editorial note assigned to language author."
+    },
+    {
+      "ref": "3:90",
+      "status": "Teaching note assigned to language author",
+      "choice": "Read alongside3:89 genuine repentance and correction; do not teach that every sincere repentance after disbelief is rejected."
+    },
+    {
+      "ref": "3:93",
+      "status": "Name note assigned to language author",
+      "choice": "Israel refers to the prophet Yaqub in this clause."
+    },
+    {
+      "ref": "4:43",
+      "status": "Earlier authored choice retained for parent review",
+      "choice": "Passing-through/mosque exception reading differs from the travel reading in reference translation."
+    },
+    {
+      "ref": "4:159",
+      "status": "Earlier authored choice retained for parent review",
+      "choice": "Death antecedent read as Jesus in chosen Jalandhari line; whole negative-exception construction simplified as every one of book-people, without changing scope."
+    }
+  ],
+  "sourceDiscrepancies": [
+    {
+      "ref": "6:105",
+      "issue": "Bundled Jalandhari line includes a negative نہ absent from canonical وليقولوا.",
+      "decision": "Authored Hindi follows Arabic positive clause and comparison references; parent and reviewer notified."
+    },
+    {
+      "ref": "3:73",
+      "issue": "Bundled Saheeh English ends Wise although canonical عليم means Knowing.",
+      "decision": "Hindi correctly keeps सब जानने वाला; no change made to Arabic or source archive."
+    },
+    {
+      "refs": [
+        "2:181",
+        "5:52",
+        "8:6"
+      ],
+      "issue": "Upstream WBW token indexing/text splits differ from canonical body tokenization.",
+      "decision": "Manual canonical positions preserved; never shift meanings by guessed offsets."
+    }
+  ],
+  "validation": "All authored4–6 source ranges and manual4/5 checkpoint groups validated against canonical body positions. Every mapped4/5 clause has complete disjoint source coverage and no empty tag spans or banned words. Patched2 spans and3:49 revalidated. Parent owns final aggregate/build gates.",
+  "remainingForParent": "Merge final row notes and audit record, run final aggregate/runtime/build gates, retain explicit AI-review and source-license status. No remote writes were performed by this agent.",
+  "snapshots": {
+    "marked-002.json": {
+      "sha256": "c9e8661271d29acf48537b614a874971e895a85b27cbc8ac9231f5fbf700ae1d",
+      "ayahs": 256
+    },
+    "marked-003.json": {
+      "sha256": "5149fd2cc824910e03ce22b5f650b51bafc9133fa4f0e7e146e1b87245f869b0",
+      "ayahs": 100
+    },
+    "marked-004.json": {
+      "sha256": "ee7cb5a0b87ded52788c7ae9356a951e4b26dbdbd638fe5acacfb0dd26aefd64",
+      "ayahs": 176
+    },
+    "marked-005.json": {
+      "sha256": "84a27db4768a440d26f874e9ff1f4a01a9625a91acd069c1af77523b27ef0b35",
+      "ayahs": 60
+    }
+  }
+}

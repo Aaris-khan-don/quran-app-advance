@@ -39,8 +39,8 @@ android {
         applicationId 'com.aaris.quran'
         minSdk 26
         targetSdk 35
-        versionCode 5
-        versionName '0.4.1'
+        versionCode 6
+        versionName '0.5.0'
         testInstrumentationRunner 'android.test.InstrumentationTestRunner'
     }
     signingConfigs {
@@ -144,10 +144,18 @@ def contentPack = tasks.register('prepareContentPack', Exec) {
     commandLine 'python3', 'tools/build_content.py'
     inputs.dir rootProject.file('source-vault/translations')
     inputs.file rootProject.file('tools/build_translations.py')
+    inputs.dir rootProject.file('source-vault/easy-hindi')
+    inputs.files rootProject.file('tools/build_easy_hindi.py'),
+        rootProject.file('tools/easy_hindi_notes.py'),
+        rootProject.file('tools/easy_hindi_clauses.py'),
+        rootProject.file('tools/validate_easy_hindi.py'),
+        rootProject.file('app/src/main/assets/fatiha-hindi.json')
     inputs.dir rootProject.file('source-vault/tanzil')
     inputs.dir rootProject.file('source-vault/data-quran')
     inputs.files rootProject.file('tools/build_content.py'), rootProject.file('tools/source-lock.json')
     outputs.files file('src/main/assets/quran.sqlite'), file('src/main/assets/content-manifest.json'), file('src/main/assets/translations.sqlite'), file('src/main/assets/translations-manifest.json')
+    outputs.dir file('src/main/assets/easy-hindi')
+    outputs.dir rootProject.file('data/easy-hindi')
 }
 tasks.named('preBuild').configure { dependsOn contentPack }
 

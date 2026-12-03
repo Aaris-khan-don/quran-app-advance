@@ -1,0 +1,327 @@
+{
+  "reviewer": "quran_language",
+  "completedAtUtc": "2026-12-03T18:19:12.183859+00:00",
+  "status": "complete",
+  "independentReviewCoverage": [
+    {
+      "surah": 2,
+      "fromAyah": 1,
+      "throughAyah": 30,
+      "ayahCount": 30,
+      "method": "Read the complete marked/structured Hindi against the complete supplied Arabic and English reference; checked Jalandhari on interpretive questions and inspected word links affected by corrections."
+    },
+    {
+      "surah": 3,
+      "fromAyah": 101,
+      "throughAyah": 200,
+      "ayahCount": 100,
+      "method": "Read the complete Hindi and Arabic/English reference passage; consulted Jalandhari on material wording choices including 3:125, 3:140 and 3:146, and inspected source ranges for each alignment change."
+    },
+    {
+      "surah": 10,
+      "fromAyah": 1,
+      "throughAyah": 109,
+      "ayahCount": 109,
+      "method": "Read the complete Hindi against the complete supplied Saheeh English reference. Examined the Arabic and Jalandhari on flagged passages, including 10:2,11,22,23,30,53,54,57,83,87,88,100,101,108. This is not a claim of a fresh word-by-word Arabic scholarly exegesis of every verse."
+    }
+  ],
+  "independentReviewedAyahs": 239,
+  "authoringWorkSeparatelyRecorded": {
+    "fullHindiAuthoring": [
+      "2:1–286",
+      "3:1–200"
+    ],
+    "fullHindiAuthoredAyahs": 486,
+    "manualWordAlignment": [
+      "2:31–286",
+      "3:1–100"
+    ],
+    "manualAlignedAyahs": 356,
+    "note": "This authoring is not counted as independent review. The separate source agent independently reviewed these 356 manually aligned verses."
+  },
+  "changes": {
+    "surah2": [
+      {
+        "ref": "2:8",
+        "change": "Restored the opening conjunction और in the structured clause and its matching Hindi spans/gloss.",
+        "reason": "Preserves the source connector without changing natural Hindi order."
+      },
+      {
+        "ref": "2:10",
+        "change": "Restored और at the start of the second clause; repeated the genuine word-7 link for the separated Hindi conjunction.",
+        "reason": "Preserves the Arabic fused conjunction and the matching Hindi span."
+      },
+      {
+        "ref": "2:19",
+        "change": "Removed an unmatched closing speech quote.",
+        "reason": "The sentence is not quoted dialogue."
+      },
+      {
+        "ref": "2:23",
+        "change": "Simplified उस कलाम पर जो to उस पर जो.",
+        "reason": "Removes an unnecessary difficult noun; the surrounding verse already identifies what has been sent down."
+      },
+      {
+        "ref": "2:24",
+        "change": "Restored फिर अगर and removed an unmatched closing quote.",
+        "reason": "Preserves the source conditional transition and correct punctuation."
+      },
+      {
+        "ref": "2:30",
+        "change": "Restored और and emphatic बेशक; used ज़मीन पर ज़िम्मेदारी सँभालने वाला बनाऊँगा with an explicit ख़लीफ़ा/succession teacher note.",
+        "reason": "Explains the functional sense to a young reader without asserting that the human is Allah’s deputy."
+      }
+    ],
+    "surah3": [
+      {
+        "ref": "3:103",
+        "change": "Added a concise note explaining अल्लाह की रस्सी as holding firmly together to His covenant/Quran.",
+        "reason": "Explains the metaphor, supported by the bundled Saheeh footnote 142."
+      },
+      {
+        "ref": "3:117",
+        "change": "Removed the unsupported दिखावा motive from teacherSummary.",
+        "reason": "The verse compares the spending to a cold wind destroying the field; the motive must not be invented."
+      },
+      {
+        "ref": "3:125",
+        "change": "Changed इसी जल्दी में to इसी जोश में.",
+        "reason": "Follows Jalandhari’s attack-in-fury reading of فورهم rather than treating it only as speed."
+      },
+      {
+        "ref": "3:127",
+        "change": "Changed काट दे to ख़त्म कर दे for a portion of the rejecters.",
+        "reason": "Clarifies the destruction of a group, avoiding an unintended physical limb-cutting image."
+      },
+      {
+        "ref": "3:142",
+        "change": "Added a note that the trial brings faith and patience into the open, not that Allah previously lacked knowledge.",
+        "reason": "Protects the sense of testing in the surrounding passage."
+      },
+      {
+        "ref": "3:146",
+        "change": "Expanded रब वाले लोग to रब पर ईमान रखने वाले लोग.",
+        "reason": "Makes the description intelligible in everyday Hindi while preserving the chosen reference reading."
+      },
+      {
+        "ref": "3:154",
+        "change": "Changed नींद to हल्की नींद.",
+        "reason": "Preserves the drowsiness nuance of نعاسا; all speakers, conditions and the final testing clause were read in the long verse."
+      },
+      {
+        "ref": "3:159",
+        "change": "Reordered कामों में उनसे सलाह करो while retaining repeated genuine source-word links.",
+        "reason": "Normal Hindi order makes the instruction easier to understand."
+      },
+      {
+        "ref": "3:164",
+        "change": "Reordered the final sentence to वे साफ़ तौर पर भटके हुए थे.",
+        "reason": "Removes an awkward adjective/predicate order without changing the source meaning."
+      },
+      {
+        "ref": "3:172",
+        "change": "Used चोट खाने and भलाई करने और अल्लाह से डरकर बुराई से बचने वालों के लिए, with a real contiguous Arabic phrase group.",
+        "reason": "Repairs dangling Hindi relative grammar and keeps the response, injury, good conduct and reward conditions intact."
+      }
+    ],
+    "surah10": [
+      {
+        "ref": "10:11",
+        "kind": "translation_or_alignment",
+        "before": "{17}अपनी बगावत",
+        "after": "{17}उनकी बगावत",
+        "reason": "Clarifies that rebellion belongs to the people, not the preceding subject We; Arabic طغيانهم."
+      },
+      {
+        "ref": "10:22",
+        "kind": "translation_or_alignment",
+        "before": "{12}और वे {15}",
+        "after": "{12}और वे नावें {15}",
+        "reason": "Makes the plural boats subject explicit at the Arabic shift from the second person to third person; follows canonical referents and Jalandhari."
+      },
+      {
+        "ref": "10:22",
+        "kind": "translation_or_alignment",
+        "before": "{13}उन्हें लेकर",
+        "after": "{13}सवारों को लेकर",
+        "reason": "Makes the passenger object of بهم explicit so that people and boats are not confused."
+      },
+      {
+        "ref": "10:22",
+        "kind": "translation_or_alignment",
+        "before": "{16}और वे {17}",
+        "after": "{16}और सवार {17}",
+        "reason": "Clarifies that the passengers rejoice in the favorable wind."
+      },
+      {
+        "ref": "10:53",
+        "kind": "translation_or_alignment",
+        "before": "{11}उसे बेबस",
+        "after": "{11}अल्लाह को बेबस",
+        "reason": "Resolves the implicit object of بمعجزين, consistently with Jalandhari and the supplied English/Hindi references."
+      },
+      {
+        "ref": "10:54",
+        "kind": "translation_or_alignment",
+        "before": "{9}तो वह बचने के बदले में",
+        "after": "{9}तो वह सज़ा से बचने के बदले में",
+        "reason": "Clarifies the ransom: escape from punishment, explicitly supported by the next clause and Jalandhari."
+      },
+      {
+        "ref": "10:57",
+        "kind": "translation_or_alignment",
+        "before": "{5}नसीहत",
+        "after": "{5}सीख",
+        "reason": "Uses a familiar Hindi word for موعظة without changing its admonitory meaning."
+      },
+      {
+        "ref": "10:57",
+        "kind": "translation_or_alignment",
+        "before": "{8}और इलाज {9}उस बीमारी का है जो {11}दिलों {10}में है, {12}और सही राह {13}और रहमत है {14}ईमान वालों के लिए।",
+        "after": "{8}और {11}दिलों {10}में {9}जो बीमारी है उसका {8}इलाज है, {12}और {14}ईमान वालों के लिए {12}सही राह {13}और रहमत है।",
+        "reason": "Reorders Hindi to normal object-before-predicate syntax; every existing Arabic token remains covered by genuine links."
+      },
+      {
+        "ref": "10:83",
+        "kind": "translation_or_alignment",
+        "before": "{12}और अपने सरदारों",
+        "after": "{12}और उसके सरदारों",
+        "reason": "Follows the chosen Jalandhari and Saheeh referent, Pharaoh and his establishment; removes ambiguity that the youths fear their own leaders. The plural Arabic pronoun is recorded in the word note."
+      },
+      {
+        "ref": "10:88",
+        "kind": "translation_or_alignment",
+        "before": "{24}तो वे {26}",
+        "after": "{24}ताकि वे {26}",
+        "reason": "Connects the prayer and its consequence naturally; the subjunctive prayer and until-punishment condition remain intact."
+      },
+      {
+        "ref": "10:97",
+        "kind": "translation_or_alignment",
+        "before": "{5}जब तक {8}दर्दनाक {7}सज़ा {6}वे न देख लें।",
+        "after": "{5}जब तक {6}वे {8}दर्दनाक {7}सज़ा {6}न देख लें।",
+        "reason": "Restores natural Hindi subject placement while preserving the same source words and conditional scope."
+      },
+      {
+        "ref": "10:103",
+        "kind": "translation_or_alignment",
+        "before": "{3}अपने रसूलों {4}और उन लोगों को {5}जो ईमान लाए, {2}बचा लेते हैं।",
+        "after": "{3}अपने रसूलों {4}और {5}ईमान लाने {4}वालों को {2}बचा लेते हैं।",
+        "reason": "Removes a dangling Hindi relative clause; the relative pronoun retains its own linked span."
+      }
+    ]
+  },
+  "retainedAndDocumentedReadings": [
+    {
+      "ref": "2:26",
+      "reading": "उससे बढ़कर",
+      "basis": "Retains the chosen reference breadth of فوقها without silently forcing a bigger-versus-smaller explanation."
+    },
+    {
+      "ref": "2:30",
+      "reading": "ज़िम्मेदारी सँभालने वाला",
+      "basis": "Functional simple wording; the teacher note explicitly preserves succession and the Arabic ख़लीफ़ा concept, without asserting Allah’s deputy."
+    },
+    {
+      "ref": "3:73",
+      "reading": "The earlier faction’s reported speech resumes after the intervening statement that guidance belongs to Allah.",
+      "basis": "Bundled Jalandhari, Omari and Junagarhi readings. Authored editorialNotes now explicitly acknowledge the alternative Saheeh rhetorical-question reading; supplied speaker introduction is tagged 0."
+    },
+    {
+      "ref": "3:140",
+      "reading": "गवाह",
+      "basis": "Parent-selected Jalandhari reading retained. The parent’s separate teacher override explicitly records the martyrs alternative in the battle context."
+    },
+    {
+      "ref": "10:2",
+      "reading": "सच्चा दर्जा",
+      "basis": "Jalandhari explicitly uses سچا درجہ; a teacher note explains firm honor/good standing."
+    },
+    {
+      "ref": "10:23",
+      "reading": "दुनिया की ज़िंदगी का मज़ा ले लो",
+      "basis": "The imperative is explicitly present in the Jalandhari reference. A teacher note states its warning context and return for judgment; it is not permission to oppress."
+    },
+    {
+      "ref": "10:30",
+      "reading": "अपने काम को परख लेगा",
+      "basis": "Supported by the active Jalandhari wording of تبلو; not changed merely to match the English grammatical form."
+    },
+    {
+      "ref": "10:83",
+      "reading": "फ़िरऔन और उसके सरदारों",
+      "basis": "Selected Jalandhari/Saheeh antecedent. The literal plural their is preserved in baseMeaning; the contextual singular reference is expressly documented in editorialNotes."
+    },
+    {
+      "ref": "10:87",
+      "reading": "नमाज़ की जगह",
+      "basis": "Jalandhari explicitly explains the houses as prayer places; the bundled English footnote explains praying unseen by the enemy."
+    },
+    {
+      "ref": "10:100",
+      "reading": "गंदगी",
+      "basis": "Retained the Arabic defilement image; the teacher note explains its moral/spiritual sense, in keeping with the range given by Saheeh footnote 541 and Jalandhari."
+    }
+  ],
+  "additionalAuthoredNotes": {
+    "surahs2And3": "A separate saved glossary pass added verse-specific notes to 31 rows, including manna, quru, divorce context, fasting 2:184, prophet distinctions, ummiyyin, awliya, 3:73 speaker boundary, and Israel/Yaqub. Source-agent notes and the descriptive 3:49 white-patch condition wording were preserved.",
+    "surah10GlossaryRefs": [
+      "10:2",
+      "10:23",
+      "10:42",
+      "10:43",
+      "10:57",
+      "10:62",
+      "10:87",
+      "10:94",
+      "10:100",
+      "10:108"
+    ]
+  },
+  "structuralValidation": {
+    "rootMarkupParsed": {
+      "2:11–30": 20,
+      "3:101–200": 100,
+      "10:1–109": 109
+    },
+    "structuredHindiReconstructionChecked": {
+      "2:1–10": 10
+    },
+    "checks": [
+      "Clause count equals authored clause count.",
+      "Every changed markup clause parses against its canonical Arabic start/end positions.",
+      "Every source position has one non-overlapping genuine group; repeated identical groups allow discontinuous Hindi spans.",
+      "Structured Hindi fragments concatenate exactly to clauseHindi.",
+      "All newly added surah-10 glossary keys occur in the actual marked full text.",
+      "3:73 editorialNotes exists and is nonempty."
+    ],
+    "result": "passed",
+    "limitation": "Structural success establishes coverage and reconstruction, not semantic correctness by itself; the reading review above is separately recorded."
+  },
+  "reviewLimits": [
+    "AI peer review is complete for the stated scope; no external qualified scholarly approval is claimed.",
+    "Interpretive choices are documented where relevant and are not represented as consensus.",
+    "Existing canonical Arabic text was not rewritten.",
+    "No GitHub remote write was performed by this child agent."
+  ],
+  "primaryReferenceLocations": [
+    "sources/surah-02.reference.json",
+    "sources/surah-03.reference.json",
+    "sources/surah-10.reference.json",
+    "https://tanzil.net/trans/ur.jalandhry",
+    "https://quran.com/2/translations/ur-fatah-muhammad-jalandhari",
+    "https://quran.com/3/translations/ur-fatah-muhammad-jalandhari",
+    "https://quran.com/10/translations/ur-fatah-muhammad-jalandhari"
+  ],
+  "stableFiles": [
+    "authored/surah-002.json",
+    "authored/surah-003.json",
+    "authored/surah-010.json",
+    "alignment-overrides/marked-002.json",
+    "alignment-overrides/marked-003.json",
+    "alignment-overrides/surah-002.json",
+    "alignment-overrides/marked-002-root.json",
+    "alignment-overrides/marked-003-root.json",
+    "alignment-overrides/marked-010-root.json"
+  ]
+}

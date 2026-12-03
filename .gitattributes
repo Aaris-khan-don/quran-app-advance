@@ -5,3 +5,7 @@ source-vault/hadith/**/*.sqlite filter=lfs diff=lfs merge=lfs -text
 source-vault/hadith/**/*.jsonl.raw filter=lfs diff=lfs merge=lfs -text
 
 # Quran pronunciation source packs are large immutable binary assets.
+
+# Review the editable easy-Hindi ayah rows; these JSON files are deterministic exports.
+app/src/main/assets/easy-hindi/*.json linguist-generated=true
+data/easy-hindi/*.json linguist-generated=true

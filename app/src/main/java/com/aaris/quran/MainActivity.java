@@ -28,7 +28,7 @@ public final class MainActivity extends Activity {
     private LearningStore learning;
     private Typeface arabicFont;
     private Appearance appearance;
-    private String translationId="hindi_omari";
+    private String translationId=EasyHindiStore.ID;
     private boolean fatihaEasyHindi;
     private ReadingAlignment fatihaAlignment;
     private LinkedAyahTranslation activeLinkedTranslation;
@@ -202,7 +202,7 @@ public final class MainActivity extends Activity {
             }
             content=app.content;learning=app.learning;recitationListener=this::refreshRecitation;app.recitationChanged=recitationListener;operationListener=this::refreshOperationUi;app.operationChanged=operationListener;researchPdfListener=this::deliverResearchPdfResult;app.researchPdfChanged=researchPdfListener;preparedExportListener=this::deliverPreparedExportResult;app.preparedExportChanged=preparedExportListener;restoreImportListener=this::deliverRestoreImportResult;app.restoreImportChanged=restoreImportListener;if(resumed){deliverResearchPdfResult();deliverPreparedExportResult();deliverRestoreImportResult();}
             hadithListener=()->{if(isDestroyed()||isFinishing())return;if(searching){String q=searchQuery.trim();if(!q.isEmpty()&&UnifiedQuery.parse(q,searchScope).hadith){Runnable refresh=activeSearchRefresh;if(refresh!=null)refresh.run();}}else if(tab==2)show();};app.hadithChanged=hadithListener;
-            language=learning.get("language","hi");translationId=learning.get("translation_edition","hindi_omari");
+            language=learning.get("language","hi");translationId=learning.get("translation_edition",EasyHindiStore.ID);
             fatihaEasyHindi=Boolean.parseBoolean(learning.get("fatiha_easy_hindi","true"));
             if(app.translations!=null){
                 TranslationStore.Edition preferred=app.translations.preferredEdition(translationId,language);
@@ -970,7 +970,9 @@ public final class MainActivity extends Activity {
         });
     }
     private boolean useFatihaHindi(){
-        return readerSurah==1&&fatihaEasyHindi&&"hindi_omari".equals(translationId);
+        return (EasyHindiStore.ID.equals(translationId)&&app.translations!=null&&app.translations.easyHindi.covers(readerSurah)
+                &&!app.translations.easyHindi.clauses(readerSurah,readerStart).isEmpty())
+            || (readerSurah==1&&fatihaEasyHindi&&"hindi_omari".equals(translationId));
     }
     private String readerTranslationLabel(){
         if(useFatihaHindi())return "आसान हिंदी";
@@ -1022,7 +1024,9 @@ public final class MainActivity extends Activity {
     private void reader(){
         ContentStore.Surah s=content.surah(readerSurah);
         boolean linkedFatiha=useFatihaHindi();
-        if(linkedFatiha&&fatihaAlignment==null)fatihaAlignment=ReadingAlignment.loadFatiha(this);
+        if(linkedFatiha){
+            fatihaAlignment=EasyHindiStore.ID.equals(translationId)?app.translations.easyHindi.surah(readerSurah):ReadingAlignment.loadFatiha(this);
+        }
         if(quietReader){
             LinearLayout focusHeader=column(this);pad(focusHeader,4,0);
             focusHeader.addView(label("FOCUS READING"));
@@ -1038,7 +1042,7 @@ public final class MainActivity extends Activity {
             header.addView(back);
             LinearLayout titles=column(this);pad(titles,8,0);
             if(linkedFatiha){
-                TextView location=text(this,"अल-फ़ातिहा",23,INK);
+                TextView location=text(this,readerSurah==1?"अल-फ़ातिहा":s.name,23,INK);
                 location.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
                 location.setSingleLine(true);location.setEllipsize(TextUtils.TruncateAt.END);
                 titles.addView(location);
@@ -1716,7 +1720,7 @@ public final class MainActivity extends Activity {
     private void translationSettings(){
         LinearLayout page=sheet("Translation");Dialog dialog=activeDialog;dialog.setOnDismissListener(d->{if(activeDialog==dialog){activeDialog=null;show();}});
         caption(page,"Choose the translation shown below each ayah.");gap(page,12);
-        if(readerSurah==1){
+        if(readerSurah==1&&(app.translations==null||!app.translations.easyHindi.available())){
             page.addView(button((useFatihaHindi()?"✓ ":"")+"आसान हिंदी · अल-फ़ातिहा",()->{
                 fatihaEasyHindi=true;translationId="hindi_omari";
                 learning.set("fatiha_easy_hindi","true");learning.set("translation_edition",translationId);dialog.dismiss();
@@ -1725,13 +1729,14 @@ public final class MainActivity extends Activity {
         }
         if(app.translations==null){caption(page,"The archived translations could not be opened.");return;}
         for(TranslationStore.Edition e:app.translations.editions){
-            boolean selected=translationId.equals(e.id)&&!useFatihaHindi();
+            boolean selected=translationId.equals(e.id)&&(EasyHindiStore.ID.equals(e.id)||!useFatihaHindi());
             page.addView(button((selected?"✓ ":"")+e.title,()->{
                 if(readerSurah==1&&"hindi_omari".equals(e.id)){
                     fatihaEasyHindi=false;learning.set("fatiha_easy_hindi","false");
                 }
                 translationId=e.id;learning.set("translation_edition",e.id);dialog.dismiss();
             }));
+            if(EasyHindiStore.ID.equals(e.id))caption(page,e.description);
             gap(page,8);
         }
         gap(page,8);
@@ -2073,7 +2078,8 @@ public final class MainActivity extends Activity {
         LinearLayout page=sheet("Compare translations · "+a.surah+":"+a.number);page.addView(arabic(a.arabic,28));
         if(app.translations==null){caption(page,"No translation pack is installed.");return;}
         for(TranslationStore.Edition edition:app.translations.editions){
-            TranslationStore.Entry entry=app.translations.get(edition.id,a.id);if(entry==null)continue;
+            TranslationStore.Entry entry=app.translations.get(edition.id,a.id);
+            if(entry==null||!entry.edition.id.equals(edition.id))continue;
             LinearLayout c=card(page,Surface.Kind.PANEL);c.addView(label(languageName(edition.language)));
             TextView text=text(this,entry.text,appearance.translationSize,appearance.translationInk());text.setTextIsSelectable(true);text.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);c.addView(text);
             caption(c,edition.attribution());if(!entry.footnotes.isEmpty())caption(c,entry.footnotes);

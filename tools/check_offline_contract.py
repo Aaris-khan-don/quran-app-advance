@@ -28,6 +28,12 @@ ALLOWED_BUILD_SCRIPTS={
     "tools/prepare_open_hadith_data.py",
     "tools/build_hadith.py",
     "tools/build_translations.py",
+    # Reviewed local-only Hindi compiler, authored note lookup and structural validator.
+    # These read checked-in text/JSON only; none imports a network client or executes downloads.
+    "tools/build_easy_hindi.py",
+    "tools/easy_hindi_notes.py",
+    "tools/easy_hindi_clauses.py",
+    "tools/validate_easy_hindi.py",
     # Network-free HadeethEnc source readers used only against checked-in, hash-locked XLSX files.
     "tools/hadeethenc_source.py",
     "tools/hadeethenc_xlsx.py",

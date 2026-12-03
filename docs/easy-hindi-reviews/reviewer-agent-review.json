@@ -1,0 +1,474 @@
+{
+  "formatVersion": 1,
+  "reviewerAgent": "quran_review",
+  "reviewDate": "2026-12-03",
+  "status": "assigned_ai_review_completed",
+  "approvalScope": "AI content and data review only. No qualified human Quran-scholar approval or 100-percent semantic guarantee is claimed.",
+  "completedIndependentContentCoverage": [
+    {
+      "surah": 4,
+      "ayahRanges": [
+        [
+          1,
+          176
+        ]
+      ],
+      "ayahCount": 176,
+      "method": "Read complete final marked Hindi against canonical Arabic and supplied Saheeh English. Read Jalandhari additionally for1–25,41–55,86–99,128–176, and supplied Omari on interpretation-sensitive cases. Checked inheritance arithmetic, prohibitions/exceptions, speakers, negations, covenant reasons and Jesus passages. Selected word links inspected and corrected; this was not a second semantic examination of every individual source group."
+    },
+    {
+      "surah": 5,
+      "ayahRanges": [
+        [
+          1,
+          60
+        ],
+        [
+          89,
+          95
+        ],
+        [
+          103,
+          118
+        ]
+      ],
+      "ayahCount": 83,
+      "method": "Read complete final marked Hindi against canonical Arabic, Saheeh English and Jalandhari for all listed ranges. Checked food and purification conditions, life/retribution clauses, allies terminology, oath expiation, hunting penalties, animal-custom terms, witnesses and Jesus question-and-answer speech."
+    },
+    {
+      "surah": 6,
+      "ayahRanges": [
+        [
+          1,
+          165
+        ]
+      ],
+      "ayahCount": 165,
+      "method": "Independent review of another agents prose while manually mapping every canonical Arabic source position to real Hindi spans. Arabic compared throughout. Additional multi-translation checks of interpretation-sensitive passages including6:103,105,128,129,131,138,143–146,151,158. This is distinct from an independent second semantic audit of this reviewers own resulting alignments."
+    }
+  ],
+  "independentContentAyahsTotal": 424,
+  "earlierWorkAuthorship": {
+    "originalProseSurahs": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "originalProseAyahs": 519,
+    "manualAlignmentSurahs": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "manualAlignmentAyahs": 575,
+    "separationOfDuties": "This reviewer does not label their own original7–10 prose as independently approved. Parent separately reviewed7–9, and parent owns10 final alignment."
+  },
+  "structuralValidation": [
+    {
+      "surah": 4,
+      "ayahs": 176,
+      "canonicalBodyWords": 3747,
+      "alignedGroups": 3545,
+      "result": "passed",
+      "checks": [
+        "unchanged canonical Arabic body coverage",
+        "all source positions covered exactly once by group identities",
+        "no overlapping or missing positions",
+        "only valid source-backed Hindi link references",
+        "exact Hindi reconstruction per clause and full ayah",
+        "banned words, brackets and placeholders checked by validator"
+      ]
+    },
+    {
+      "surah": 5,
+      "ayahs": 120,
+      "canonicalBodyWords": 2804,
+      "alignedGroups": 2680,
+      "result": "passed",
+      "checks": [
+        "unchanged canonical Arabic body coverage",
+        "all source positions covered exactly once by group identities",
+        "no overlapping or missing positions",
+        "only valid source-backed Hindi link references",
+        "exact Hindi reconstruction per clause and full ayah",
+        "banned words, brackets and placeholders checked by validator"
+      ]
+    },
+    {
+      "surah": 6,
+      "ayahs": 165,
+      "canonicalBodyWords": 3050,
+      "alignedGroups": 2932,
+      "result": "passed",
+      "checks": [
+        "unchanged canonical Arabic body coverage",
+        "all source positions covered exactly once by group identities",
+        "no overlapping or missing positions",
+        "only valid source-backed Hindi link references",
+        "exact Hindi reconstruction per clause and full ayah",
+        "banned words, brackets and placeholders checked by validator"
+      ]
+    }
+  ],
+  "materialFindingsResolved": [
+    {
+      "refs": [
+        "4:3",
+        "4:24",
+        "4:25",
+        "4:36"
+      ],
+      "finding": "Hard ownership/slavery vocabulary obscured the meaning for young readers.",
+      "resolution": "Used explicit gulam auraten jin ke tum malik ho or gulam wording while preserving ownership and marriage exceptions."
+    },
+    {
+      "refs": [
+        "4:11",
+        "4:12",
+        "4:176"
+      ],
+      "finding": "Inheritance arithmetic and kalala/sibling scopes required exact comparison.",
+      "resolution": "Confirmed stated fractions and conditions. Recorded conventional two-or-more daughters reading, maternal siblings in4:12 versus full/paternal siblings in4:176, and no-child/no-father definition rather than incorrectly requiring no mother."
+    },
+    {
+      "refs": [
+        "4:34"
+      ],
+      "finding": "The separate explanation of the traditional strike rendering lacked the attested restriction.",
+      "resolution": "Kept the selected literal action; added a concise separate note on the non-severe restriction from Muslim1218a and following arbitration verse4:35. No extra Arabic adverb was invented."
+    },
+    {
+      "refs": [
+        "4:43",
+        "4:159"
+      ],
+      "finding": "Prior flags were not actually stored as editorialNotes.",
+      "resolution": "Persisted explicit interpretation metadata: prayer-place passage versus traveler exception, sexual-contact reading of lamastum, and the selected Jesus-death pronoun antecedent versus the alternate individual-death reading."
+    },
+    {
+      "refs": [
+        "4:46",
+        "4:155"
+      ],
+      "finding": "Negative-plus-exception Hindi had misleading fragment links or awkward prose.",
+      "resolution": "Grouped the constructions honestly into little-belief meanings and recorded the alternate few-people reading."
+    },
+    {
+      "refs": [
+        "4:53",
+        "5:5",
+        "5:41",
+        "5:42"
+      ],
+      "finding": "Some Hindi pronouns or conjunctions were attached to the wrong Arabic word.",
+      "resolution": "Moved pronoun fragments to the plural predicate, conjunctions to the prefixed word or grammar-only0 where actually supplied, and retained exact Hindi reconstruction."
+    },
+    {
+      "refs": [
+        "4:70",
+        "4:84",
+        "4:102"
+      ],
+      "finding": "Knower/might/precaution phrases contained awkward or weakened Hindi.",
+      "resolution": "Clarified Allah as Knower, restored comparative might and made taking precaution idiomatic while retaining weapons."
+    },
+    {
+      "refs": [
+        "4:92"
+      ],
+      "finding": "The vague final this-not-available clause could imply that fasting replaces the deceased familys compensation too.",
+      "resolution": "Explicitly identified inability to free a slave as the antecedent of the two-month fasting fallback; separate compensation right remains."
+    },
+    {
+      "refs": [
+        "4:140"
+      ],
+      "finding": "Tab-to after the until-subject-changes clause could reverse the relevant condition.",
+      "resolution": "Changed the consequence to varna, so resemblance follows remaining during ridicule, not waiting for a new topic."
+    },
+    {
+      "refs": [
+        "4:155"
+      ],
+      "finding": "The anaphoric yah ... tha could attach the reasons to the prior covenant instead of punishment.",
+      "resolution": "Restored the omitted removal-from-mercy outcome supported by all three supplied references, documented the alternative link to4:160, and used one manually justified clause-sized group1–13 instead of inventing a one-word predicate link."
+    },
+    {
+      "refs": [
+        "4:171"
+      ],
+      "finding": "Kalima and ruh required understandable, doctrinally careful local notes.",
+      "resolution": "Explained kalima as word with Quran3:59 creation-command comparison; retained the verses own messenger and no-divine-offspring language."
+    },
+    {
+      "refs": [
+        "5:3",
+        "6:145"
+      ],
+      "finding": "Generic dead-animal wording could include all ordinarily slaughtered meat to a child.",
+      "resolution": "Clarified carrion as an animal dead without slaughter and preserved all separate categories and necessity exceptions. Parent owns harmonization of2:173."
+    },
+    {
+      "refs": [
+        "5:6"
+      ],
+      "finding": "Humbistar was harder language and reaching a hand toward earth suggested an unnecessary extra ritual step.",
+      "resolution": "Used the already established physical-contact wording and taking recourse to clean earth, retaining washing/wiping/no-water conditions."
+    },
+    {
+      "refs": [
+        "5:41"
+      ],
+      "finding": "Generic trial for fitnah obscured the specific misguidance context.",
+      "resolution": "Selected misguidance following Jalandhari and the Saheeh explanatory footnote; documented the choice."
+    },
+    {
+      "refs": [
+        "5:89",
+        "5:95",
+        "5:106",
+        "5:107"
+      ],
+      "finding": "Legal alternatives and witness rules required preservation of number, conditions and sequence.",
+      "resolution": "Confirmed10 needy people, alternatives before inability-only fasting,2 just game assessors, intentional ihram violation,2 witnesses/2 replacements, prayer/doubt/oath clauses and claim priority. No unsupported consecutive-days requirement added."
+    },
+    {
+      "refs": [
+        "5:103"
+      ],
+      "finding": "The four unusual animal categories required an attested concrete explanation.",
+      "resolution": "Independently checked the selected definitions in Bukhari4623, attributed term explanations to Said ibn al-Musayyab, preserved the distinct prophetic report, and corrected feminine agreement in khuli chhodi gai."
+    },
+    {
+      "refs": [
+        "5:110",
+        "5:112",
+        "5:114",
+        "5:116",
+        "5:117",
+        "5:118"
+      ],
+      "finding": "Miracles, table terminology, speech attribution, death/taking and conditional forgiveness required care.",
+      "resolution": "Confirmed all by-My-permission phrases; preserved clear food-table wording, reported questions and denials, selected taking-up interpretation and both conditional punishment/forgiveness clauses. Added interpretation metadata without invented narrative."
+    },
+    {
+      "refs": [
+        "6:99"
+      ],
+      "finding": "A verb governed plant-growth objects across an earlier clause cut.",
+      "resolution": "Repartitioned source spans1–6,7–32,33–44 and repeated the real source verb within its clause rather than inventing an unlinked grew verb."
+    },
+    {
+      "refs": [
+        "6:105"
+      ],
+      "finding": "The bundled Jalandhari line contains a negative nah absent from the canonical wa-liyaqulu.",
+      "resolution": "Followed the positive Arabic reported accusation, corroborated by Omari and Saheeh; persisted editorial note."
+    },
+    {
+      "refs": [
+        "6:128",
+        "6:129",
+        "6:131",
+        "6:138",
+        "6:143",
+        "6:144",
+        "6:146",
+        "6:151",
+        "6:158"
+      ],
+      "finding": "High-risk referents, counts, food exceptions and negation scope.",
+      "resolution": "Checked gathering many humans, selected allies/dominance and unjustly readings, riding/load prohibition, eight mates rather than eight pairs, three fat exceptions, present poverty/provision order, and prior-faith OR prior-good-deeds condition.6:151 explicitly prohibits taking the life Allah forbade, instead of substituting a vague sacred-life phrase."
+    }
+  ],
+  "externalPrimarySourcesIndependentlyOpened": [
+    {
+      "url": "https://sunnah.com/muslim:1218a",
+      "usedFor": "Separate4:34 non-severe restriction note; report of Jabir about the farewell pilgrimage.",
+      "opened": "2026-12-03"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:4623",
+      "usedFor": "Selected definitions of pre-Islamic animal customs in5:103; narrator-versus-prophetic attribution distinguished.",
+      "opened": "2026-12-03"
+    }
+  ],
+  "editorialMetadataLocation": "Interpretation notes were written to authored verse rows, not only this report, so rebuilding from original inputs preserves them.",
+  "limitations": [
+    "Recognized interpretive differences are recorded; selecting an attested reading is not proof that no other reading exists.",
+    "Mechanical position, link and reconstruction validation does not establish religious interpretation or independent word-level semantic correctness.",
+    "Full-prose comparison4/5 included targeted source-link checks, not an exhaustive second semantic audit of every group.6 mapping checked every position during composition, but is not itself a second independent audit of the new mapping.",
+    "No independent full-prose review of5:61–88,96–102 or119–120 is claimed by this agent. Parent reviewed/mapped those sections separately.",
+    "No human scholarly certification has occurred in this workflow."
+  ],
+  "finalInputSnapshots": [
+    {
+      "path": "alignment-overrides/marked-004.json",
+      "sha256": "37da134924ddd74dc69ed78e8a804e231c48ea695e4583edc916faac04329911"
+    },
+    {
+      "path": "authored/surah-004.json",
+      "sha256": "93ef75469e6803d306478f83e8878d1389052b439fa93d466a496f514634ab2a"
+    },
+    {
+      "path": "alignment-overrides/marked-005.json",
+      "sha256": "83d06c2249aa66063f5ac466d779a4f11c1b1ecd28e3de7a1bd69fffcdb680fc"
+    },
+    {
+      "path": "alignment-overrides/marked-005-root.json",
+      "sha256": "400dedf0d92e19e3251d4207fa3dc62436b704d4d5273ba43bebc8c86ee2aabb"
+    },
+    {
+      "path": "authored/surah-005.json",
+      "sha256": "32ec5cb8562e8284d59f42f6ab00ef42a020f4e198a1037dba78b8ab3a06ebbd"
+    },
+    {
+      "path": "alignment-overrides/marked-006.json",
+      "sha256": "2a88206f2383a438b3b02784ff98173f155e2d7bf398a01e647d6e5f226762b0"
+    },
+    {
+      "path": "authored/surah-006.json",
+      "sha256": "ad8eb7ea7dad52108e35de07bbf26c32b9e00885cc064a5a23668dd0182a5906"
+    }
+  ],
+  "reviewPassCorrections": [
+    {
+      "ref": "4:3",
+      "beforeHindi": "और अगर तुम्हें डर हो कि यतीम लड़कियों के साथ इंसाफ़ नहीं कर सकोगे, तो औरतों में से जो तुम्हें पसंद हों, दो, तीन या चार से निकाह कर लो। लेकिन अगर डर हो कि बराबरी का इंसाफ़ नहीं कर सकोगे, तो एक ही से निकाह करो, या अपनी मिल्कियत में मौजूद दासी तक रहो। यह बेइंसाफ़ी से बचने के ज़्यादा करीब है।",
+      "afterHindi": "और अगर तुम्हें डर हो कि यतीम लड़कियों के साथ इंसाफ़ नहीं कर सकोगे, तो औरतों में से जो तुम्हें पसंद हों, दो, तीन या चार से निकाह कर लो। लेकिन अगर डर हो कि बराबरी का इंसाफ़ नहीं कर सकोगे, तो एक ही से निकाह करो, या उन गुलाम औरतों तक रहो जिनके तुम मालिक हो। यह बेइंसाफ़ी से बचने के ज़्यादा करीब है।"
+    },
+    {
+      "ref": "4:24",
+      "beforeHindi": "और पहले से किसी के निकाह में बँधी हुई औरतें भी हराम हैं, सिवाय उन दासियों के जो तुम्हारी मिल्कियत में हों। यह अल्लाह का तुम्हारे लिए तय हुक्म है। और इनके अलावा दूसरी औरतों से तुम्हारे लिए निकाह हलाल है, जब अपना माल खर्च करके शादी का पाक रिश्ता चाहो, बदकारी नहीं। फिर उनमें से जिससे तुम शादी का सुख पाओ, उन्हें उनका मेहर ज़रूरी हक़ समझकर दो। मेहर तय होने के बाद तुम दोनों आपसी रज़ामंदी से जो तय कर लो, उसमें तुम पर कोई गुनाह नहीं। अल्लाह सचमुच सब जानने वाला और पूरी समझ वाला है।",
+      "afterHindi": "और पहले से किसी के निकाह में बँधी हुई औरतें भी हराम हैं, सिवाय उन गुलाम औरतों के जिनके तुम मालिक हो। यह अल्लाह का तुम्हारे लिए तय हुक्म है। और इनके अलावा दूसरी औरतों से तुम्हारे लिए निकाह हलाल है, जब अपना माल खर्च करके शादी का पाक रिश्ता चाहो, बदकारी नहीं। फिर उनमें से जिससे तुम शादी का सुख पाओ, उन्हें उनका मेहर ज़रूरी हक़ समझकर दो। मेहर तय होने के बाद तुम दोनों आपसी रज़ामंदी से जो तय कर लो, उसमें तुम पर कोई गुनाह नहीं। अल्लाह सचमुच सब जानने वाला और पूरी समझ वाला है।"
+    },
+    {
+      "ref": "4:25",
+      "beforeHindi": "और तुममें जो ईमान वाली आज़ाद औरतों से निकाह का खर्च नहीं उठा सकता, वह तुम्हारी मिल्कियत में मौजूद ईमान वाली दासियों में से किसी से निकाह कर ले। अल्लाह तुम्हारे ईमान को सबसे अच्छी तरह जानता है। तुम सब एक-दूसरे से हो। तो उनके मालिकों की इजाज़त से उनसे निकाह करो और अच्छे तरीके से उनका मेहर दो। वे पाक दामन हों, बदकारी करने वाली न हों और न छिपे प्रेमी रखने वाली। फिर जब उनका निकाह हो जाए, अगर बदकारी करें, तो उन्हें आज़ाद औरतों को मिलने वाली सज़ा में से आधी मिलेगी। यह इजाज़त तुममें उसके लिए है जिसे गुनाह में पड़ने का डर हो। और सब्र करना तुम्हारे लिए बेहतर है। अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।",
+      "afterHindi": "और तुममें जो ईमान वाली आज़ाद औरतों से निकाह का खर्च नहीं उठा सकता, वह ईमान वाली उन गुलाम औरतों में से किसी से निकाह कर ले जिनके तुम मालिक हो। अल्लाह तुम्हारे ईमान को सबसे अच्छी तरह जानता है। तुम सब एक-दूसरे से हो। तो उनके मालिकों की इजाज़त से उनसे निकाह करो और अच्छे तरीके से उनका मेहर दो। वे पाक दामन हों, बदकारी करने वाली न हों और न छिपे प्रेमी रखने वाली। फिर जब उनका निकाह हो जाए, अगर बदकारी करें, तो उन्हें आज़ाद औरतों को मिलने वाली सज़ा में से आधी मिलेगी। यह इजाज़त तुममें उसके लिए है जिसे गुनाह में पड़ने का डर हो। और सब्र करना तुम्हारे लिए बेहतर है। अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।"
+    },
+    {
+      "ref": "4:35",
+      "beforeHindi": "और अगर तुम्हें पति-पत्नी के बीच टूट पड़ने का डर हो, तो एक फैसला कराने वाला पति के घर से और एक फैसला कराने वाला पत्नी के घर से भेजो। अगर सुधार वे चाहेंगे, तो अल्लाह दोनों के बीच मेल करा देगा। अल्लाह सचमुच सब जानने वाला और हर बात की खबर रखने वाला है।",
+      "afterHindi": "और अगर तुम्हें पति-पत्नी के बीच फूट पड़ने का डर हो, तो एक फैसला कराने वाला पति के घर से और एक फैसला कराने वाला पत्नी के घर से भेजो। अगर वे सुधार चाहेंगे, तो अल्लाह दोनों के बीच मेल करा देगा। अल्लाह सचमुच सब जानने वाला और हर बात की खबर रखने वाला है।"
+    },
+    {
+      "ref": "4:36",
+      "beforeHindi": "अल्लाह की इबादत करो और किसी चीज़ को उसका साझी मत बनाओ। और माँ-बाप, रिश्तेदारों, यतीमों, गरीबों, रिश्तेदार पड़ोसी, दूसरे पड़ोसी, पास रहने वाले साथी, मुसाफिर और अपने दास-दासियों के साथ अच्छा व्यवहार करो। अल्लाह सचमुच उसे पसंद नहीं करता जो अकड़ने वाला और अपनी बड़ाई करने वाला हो।",
+      "afterHindi": "अल्लाह की इबादत करो और किसी चीज़ को उसका साझी मत बनाओ। और माँ-बाप, रिश्तेदारों, यतीमों, गरीबों, रिश्तेदार पड़ोसी, दूसरे पड़ोसी, पास रहने वाले साथी, मुसाफिर और अपने गुलामों के साथ अच्छा व्यवहार करो। अल्लाह सचमुच उसे पसंद नहीं करता जो अकड़ने वाला और अपनी बड़ाई करने वाला हो।"
+    },
+    {
+      "ref": "4:43",
+      "beforeHindi": "ऐ ईमान वालो! जब तुम नशे में हो, नमाज़ के करीब मत जाओ, जब तक समझने न लगो कि तुम क्या कह रहे हो। और जब ऐसी नापाकी हो जिसमें नहाना ज़रूरी है, नहाने तक नमाज़ की जगह के करीब न जाओ, सिवाय वहाँ से होकर गुज़रने के। और अगर तुम बीमार हो, या सफर में हो, या तुममें से कोई शौच से लौटा हो, या औरतों के साथ तुमने शारीरिक संबंध बनाया हो, फिर पानी न मिले, तो साफ़ मिट्टी का सहारा लो और उससे अपने चेहरों और हाथों पर फेर लो। अल्लाह सचमुच बहुत माफ़ करने वाला, गुनाह बख्शने वाला है।",
+      "afterHindi": "ऐ ईमान वालो! जब तुम नशे में हो, नमाज़ के करीब मत जाओ, जब तक समझने न लगो कि तुम क्या कह रहे हो। और जब ऐसी नापाकी हो जिसमें नहाना ज़रूरी है, नहाने तक नमाज़ की जगह के करीब न जाओ, सिवाय वहाँ से होकर गुज़रने के। और अगर तुम बीमार हो, या सफर में हो, या तुममें से कोई शौच से लौटा हो, या औरतों के साथ तुमने शारीरिक संबंध बनाया हो, फिर पानी न मिले, तो साफ़ मिट्टी का सहारा लो और उससे अपने चेहरों और हाथों पर फेर लो। अल्लाह सचमुच बहुत माफ़ करने वाला, गुनाह बख्शने वाला है।"
+    },
+    {
+      "ref": "4:46",
+      "beforeHindi": "यहूदियों में से कुछ लोग शब्दों को उनकी सही जगह से फेर देते हैं। वे कहते हैं, हमने सुना और नहीं माना; सुनो, तुम्हें कुछ सुनना न नसीब हो; और हमारा खयाल रखो—अपनी ज़बान मोड़कर और दीन पर ताना मारकर। अगर वे कहते, हमने सुना और माना; हमारी बात सुनो और हमें मौका दो, तो यह उनके लिए बेहतर और ज़्यादा सीधा होता। लेकिन उनके इनकार की वजह से अल्लाह ने उन्हें अपनी रहमत से दूर कर दिया, इसलिए थोड़ा-सा छोड़कर वे ईमान नहीं लाते।",
+      "afterHindi": "यहूदियों में से कुछ लोग शब्दों को उनकी सही जगह से फेर देते हैं। वे कहते हैं, हमने सुना और नहीं माना; सुनो, तुम्हें कुछ सुनना न नसीब हो; और हमारा खयाल रखो—अपनी ज़बान मोड़कर और दीन पर ताना मारकर। अगर वे कहते, हमने सुना और माना; हमारी बात सुनो और हमें मौका दो, तो यह उनके लिए बेहतर और ज़्यादा सीधा होता। लेकिन उनके इनकार की वजह से अल्लाह ने उन्हें अपनी रहमत से दूर कर दिया, इसलिए वे बहुत कम ईमान लाते हैं।"
+    },
+    {
+      "ref": "4:50",
+      "beforeHindi": "देखो, अल्लाह पर कैसे झूठ वे गढ़ते हैं! और खुला गुनाह होने के लिए यही काफी है।",
+      "afterHindi": "देखो, वे अल्लाह पर कैसे झूठ गढ़ते हैं! और खुला गुनाह होने के लिए यही काफी है।"
+    },
+    {
+      "ref": "4:53",
+      "beforeHindi": "क्या हुकूमत में उनका कोई हिस्सा है? अगर होता, तो लोगों को खजूर की गुठली के छोटे निशान जितना भी कुछ वे न देते।",
+      "afterHindi": "क्या हुकूमत में उनका कोई हिस्सा है? अगर होता, तो वे लोगों को खजूर की गुठली के छोटे निशान जितना भी कुछ न देते।"
+    },
+    {
+      "ref": "4:54",
+      "beforeHindi": "या लोगों से इस बात पर वे जलते हैं कि अल्लाह ने अपनी मेहरबानी से उन्हें दिया है? हम तो इबराहीम के घराने को किताब और सही समझ दे चुके हैं, और उन्हें बड़ी हुकूमत भी दी थी।",
+      "afterHindi": "या वे लोगों से इस बात पर जलते हैं कि अल्लाह ने अपनी मेहरबानी से उन्हें दिया है? हम तो इबराहीम के घराने को किताब और सही समझ दे चुके हैं, और उन्हें बड़ी हुकूमत भी दी थी।"
+    },
+    {
+      "ref": "4:70",
+      "beforeHindi": "यह मेहरबानी अल्लाह की तरफ़ से है। और जानने के लिए अल्लाह काफी है।",
+      "afterHindi": "यह मेहरबानी अल्लाह की तरफ़ से है। और सब जानने वाला अल्लाह काफी है।"
+    },
+    {
+      "ref": "4:84",
+      "beforeHindi": "तो अल्लाह की राह में लड़ो। तुम पर अपनी ज़िम्मेदारी के सिवा कोई बोझ नहीं डाला गया है। और ईमान वालों का हौसला बढ़ाओ। उम्मीद है कि अल्लाह इनकार करने वालों का ज़ोर रोक दे। अल्लाह ताकत में बहुत ज़्यादा सख्त है और सज़ा देने में भी बहुत ज़्यादा सख्त है।",
+      "afterHindi": "तो अल्लाह की राह में लड़ो। तुम पर अपनी ज़िम्मेदारी के सिवा कोई बोझ नहीं डाला गया है। और ईमान वालों का हौसला बढ़ाओ। उम्मीद है कि अल्लाह इनकार करने वालों का ज़ोर रोक दे। अल्लाह की ताकत कहीं ज़्यादा बढ़कर है और वह सज़ा देने में भी कहीं ज़्यादा सख्त है।"
+    },
+    {
+      "ref": "4:92",
+      "beforeHindi": "किसी ईमान वाले का काम नहीं कि दूसरे ईमान वाले की जान ले, सिवाय गलती से हो जाने के। और जो किसी ईमान वाले को गलती से मार डाले, वह एक ईमान वाला गुलाम आज़ाद करे और खून का मुआवज़ा मारे गए के परिवार को दे, जब तक वे खुद माफ़ न कर दें। फिर अगर वह तुम्हारी दुश्मन क़ौम से हो, लेकिन वह खुद ईमान वाला हो, तो एक ईमान वाला गुलाम आज़ाद करना है। और अगर वह ऐसी क़ौम से हो कि तुम्हारे और उनके बीच समझौता है, तो मुआवज़ा उसके परिवार को देना और एक ईमान वाला गुलाम आज़ाद करना है। फिर जिसे यह न मिले, वह लगातार दो महीने रोज़े रखे। यह अल्लाह की तरफ़ से तौबा का रास्ता है। और अल्लाह सब जानता है और हर फ़ैसला समझ के साथ करता है।",
+      "afterHindi": "किसी ईमान वाले का काम नहीं कि दूसरे ईमान वाले की जान ले, सिवाय गलती से हो जाने के। और जो किसी ईमान वाले को गलती से मार डाले, वह एक ईमान वाला गुलाम आज़ाद करे और खून का मुआवज़ा मारे गए के परिवार को दे, जब तक वे खुद माफ़ न कर दें। फिर अगर वह तुम्हारी दुश्मन क़ौम से हो, लेकिन वह खुद ईमान वाला हो, तो एक ईमान वाला गुलाम आज़ाद करना है। और अगर वह ऐसी क़ौम से हो कि तुम्हारे और उनके बीच समझौता है, तो मुआवज़ा उसके परिवार को देना और एक ईमान वाला गुलाम आज़ाद करना है। फिर जो गुलाम आज़ाद न कर सके, वह लगातार दो महीने रोज़े रखे। यह अल्लाह की तरफ़ से तौबा का रास्ता है। और अल्लाह सब जानता है और हर फ़ैसला समझ के साथ करता है।"
+    },
+    {
+      "ref": "4:102",
+      "beforeHindi": "और जब तुम उनके बीच हो और उन्हें नमाज़ पढ़ाओ, तो उनमें से एक टोली तुम्हारे साथ खड़ी हो और अपने हथियार साथ रखे। फिर जब वे सजदा कर लें, तो तुम्हारे पीछे हो जाएँ। और दूसरी टोली आए जिसने नमाज़ नहीं पढ़ी, तो वह तुम्हारे साथ नमाज़ पढ़े। और वह सावधानी और अपने हथियार साथ रखे। इनकार करने वाले चाहते हैं कि तुम अपने हथियारों और सामान से बेख़बर हो जाओ, तो वे एक ही बार में तुम पर टूट पड़ें। और अगर तुम्हें बारिश से तकलीफ़ हो या तुम बीमार हो, तो अपने हथियार रख देने में तुम पर कोई गुनाह नहीं, लेकिन अपनी सुरक्षा का ध्यान रखो। सचमुच अल्लाह ने इनकार करने वालों के लिए बेइज़्ज़त करने वाला अज़ाब तैयार किया है।",
+      "afterHindi": "और जब तुम उनके बीच हो और उन्हें नमाज़ पढ़ाओ, तो उनमें से एक टोली तुम्हारे साथ खड़ी हो और अपने हथियार साथ रखे। फिर जब वे सजदा कर लें, तो तुम्हारे पीछे हो जाएँ। और दूसरी टोली आए जिसने नमाज़ नहीं पढ़ी, तो वह तुम्हारे साथ नमाज़ पढ़े। और वह सावधानी बरते और अपने हथियार साथ रखे। इनकार करने वाले चाहते हैं कि तुम अपने हथियारों और सामान से बेख़बर हो जाओ, तो वे एक ही बार में तुम पर टूट पड़ें। और अगर तुम्हें बारिश से तकलीफ़ हो या तुम बीमार हो, तो अपने हथियार रख देने में तुम पर कोई गुनाह नहीं, लेकिन अपनी सुरक्षा का ध्यान रखो। सचमुच अल्लाह ने इनकार करने वालों के लिए बेइज़्ज़त करने वाला अज़ाब तैयार किया है।"
+    },
+    {
+      "ref": "4:108",
+      "beforeHindi": "वे लोगों से छिपते हैं, लेकिन अल्लाह से नहीं छिपते। और वह उनके साथ होता है जब वे रात में ऐसी बातों की योजना बनाते हैं जो उसे पसंद नहीं। और अल्लाह उनके किए कामों को पूरी तरह अपने ज्ञान में घेरे हुए है।",
+      "afterHindi": "वे लोगों से छिपते हैं, लेकिन अल्लाह से नहीं छिपते। और वह उनके साथ होता है जब वे रात में ऐसी बातों की योजना बनाते हैं जो उसे पसंद नहीं। और अल्लाह उनके किए कामों को पूरी तरह अपनी जानकारी में घेरे हुए है।"
+    },
+    {
+      "ref": "4:140",
+      "beforeHindi": "और वह किताब में तुम्हारे लिए यह उतार चुका है कि जब तुम सुनो कि अल्लाह की आयतों का इनकार और मज़ाक किया जा रहा है, तो उनके साथ मत बैठो, जब तक वे किसी दूसरी बात में न लग जाएँ। तब तो तुम सचमुच उन्हीं जैसे हो जाओगे। सचमुच अल्लाह दोहरे चेहरे वालों और इनकार करने वालों को जहन्नम में एक साथ जमा करेगा।",
+      "afterHindi": "और वह किताब में तुम्हारे लिए यह उतार चुका है कि जब तुम सुनो कि अल्लाह की आयतों का इनकार और मज़ाक किया जा रहा है, तो उनके साथ मत बैठो, जब तक वे किसी दूसरी बात में न लग जाएँ। वरना तुम सचमुच उन्हीं जैसे हो जाओगे। सचमुच अल्लाह दोहरे चेहरे वालों और इनकार करने वालों को जहन्नम में एक साथ जमा करेगा।"
+    },
+    {
+      "ref": "4:155",
+      "beforeHindi": "यह उनका वादा तोड़ने, अल्लाह की आयतों का इनकार करने, नबियों को बिना किसी हक़ के मार डालने और यह कहने की वजह से था कि हमारे दिल ढके हुए हैं। बल्कि उनके इनकार की वजह से अल्लाह ने उनके दिलों पर मुहर लगा दी, इसलिए बहुत थोड़ा ही वे ईमान लाते हैं।",
+      "afterHindi": "उनके वादा तोड़ने, अल्लाह की आयतों का इनकार करने, नबियों को बिना किसी हक़ के मार डालने और यह कहने की वजह से कि हमारे दिल ढके हुए हैं, हमने उन्हें अपनी रहमत से दूर कर दिया। बल्कि उनके इनकार की वजह से अल्लाह ने उनके दिलों पर मुहर लगा दी, इसलिए वे बहुत कम ईमान लाते हैं।"
+    },
+    {
+      "ref": "4:157",
+      "beforeHindi": "और उनके यह कहने की वजह से कि सचमुच हमने मरयम के बेटे मसीह ईसा को, अल्लाह के रसूल को, मार डाला। लेकिन उन्होंने उन्हें मार नहीं डाला, न उन्हें सूली पर चढ़ाया, बल्कि उन्हें बात वैसी दिखाई गई। और सचमुच जो उनके बारे में अलग-अलग बातें करते हैं वे ज़रूर उनके बारे में शक में हैं। उनके पास इसका ज़रा भी ज्ञान नहीं, सिर्फ़ अंदाज़ों के पीछे चलते हैं। पक्की बात है, उन्होंने उन्हें नहीं मार डाला।",
+      "afterHindi": "और उनके यह कहने की वजह से कि सचमुच हमने मरयम के बेटे मसीह ईसा को, अल्लाह के रसूल को, मार डाला। लेकिन उन्होंने उन्हें मार नहीं डाला, न उन्हें सूली पर चढ़ाया, बल्कि उन्हें बात वैसी दिखाई गई। और सचमुच जो उनके बारे में अलग-अलग बातें करते हैं वे ज़रूर उनके बारे में शक में हैं। उनके पास इसका ज़रा भी जानकारी नहीं, सिर्फ़ अंदाज़ों के पीछे चलते हैं। पक्की बात है, उन्होंने उन्हें नहीं मार डाला।"
+    },
+    {
+      "ref": "4:162",
+      "beforeHindi": "लेकिन उनमें ज्ञान में पक्के लोग और ईमान वाले उस पर ईमान रखते हैं जो तुम पर उतारा गया और जो तुमसे पहले उतारा गया। और जो नमाज़ क़ायम करते हैं, ज़कात देते हैं और अल्लाह और आख़िरत के दिन पर ईमान रखते हैं, यही लोग हैं जिन्हें हम बड़ा इनाम देंगे।",
+      "afterHindi": "लेकिन उनमें से जिनकी जानकारी पक्की है और ईमान वाले उस पर ईमान रखते हैं जो तुम पर उतारा गया और जो तुमसे पहले उतारा गया। और जो नमाज़ क़ायम करते हैं, ज़कात देते हैं और अल्लाह और आख़िरत के दिन पर ईमान रखते हैं, यही लोग हैं जिन्हें हम बड़ा इनाम देंगे।"
+    },
+    {
+      "ref": "4:166",
+      "beforeHindi": "लेकिन अल्लाह उसकी गवाही देता है जो उसने तुम पर उतारा है। अपने ज्ञान से उसे उतारा है। और फ़रिश्ते गवाही देते हैं। और गवाह के लिए अल्लाह काफ़ी है।",
+      "afterHindi": "लेकिन अल्लाह उसकी गवाही देता है जो उसने तुम पर उतारा है। अपनी जानकारी के साथ उसे उतारा है। और फ़रिश्ते गवाही देते हैं। और गवाह के लिए अल्लाह काफ़ी है।"
+    },
+    {
+      "ref": "5:3",
+      "beforeHindi": "तुम्हारे लिए मरा हुआ जानवर, खून, सूअर का गोश्त और वह जानवर हराम हैं जिस पर अल्लाह के सिवा किसी और का नाम पुकारा गया हो। गला घुटने से मरा जानवर, चोट से मरा, ऊँचाई से गिरकर मरा, सींग लगने से मरा और जिसे किसी दरिंदे ने खाया हो, सिवाय उसके जिसे तुम मरने से पहले ज़बह कर लो। और वह जानवर भी जिसे बुतों के चबूतरों पर ज़बह किया गया हो, और तीरों से अपनी क़िस्मत का फ़ैसला करना भी। ये सब नाफ़रमानी के काम हैं। आज इनकार करने वाले तुम्हारे दीन के बारे में मायूस हो गए हैं। इसलिए उनसे मत डरो, और मुझसे डरो। आज मैंने तुम्हारे लिए तुम्हारा दीन पूरा कर दिया, तुम पर अपनी नेमत पूरी कर दी और तुम्हारे लिए इस्लाम को दीन के तौर पर पसंद कर लिया। फिर जो सख़्त भूख से मजबूर हो जाए, गुनाह की ओर झुकने वाला न हो, तो सचमुच अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।",
+      "afterHindi": "तुम्हारे लिए बिना ज़बह किए मरा हुआ जानवर, खून, सूअर का गोश्त और वह जानवर हराम हैं जिस पर अल्लाह के सिवा किसी और का नाम पुकारा गया हो। गला घुटने से मरा जानवर, चोट से मरा, ऊँचाई से गिरकर मरा, सींग लगने से मरा और जिसे किसी दरिंदे ने खाया हो, सिवाय उसके जिसे तुम मरने से पहले ज़बह कर लो। और वह जानवर भी जिसे बुतों के चबूतरों पर ज़बह किया गया हो, और तीरों से अपनी क़िस्मत का फ़ैसला करना भी। ये सब नाफ़रमानी के काम हैं। आज इनकार करने वाले तुम्हारे दीन के बारे में मायूस हो गए हैं। इसलिए उनसे मत डरो, और मुझसे डरो। आज मैंने तुम्हारे लिए तुम्हारा दीन पूरा कर दिया, तुम पर अपनी नेमत पूरी कर दी और तुम्हारे लिए इस्लाम को दीन के तौर पर पसंद कर लिया। फिर जो सख़्त भूख से मजबूर हो जाए, गुनाह की ओर झुकने वाला न हो, तो सचमुच अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।"
+    },
+    {
+      "ref": "5:5",
+      "beforeHindi": "आज तुम्हारे लिए पाक और अच्छी चीज़ें हलाल कर दी गई हैं। और जिन लोगों को किताब दी गई, उनका खाना तुम्हारे लिए हलाल है और तुम्हारा खाना उनके लिए हलाल है। ईमान वाली औरतों में से पाक-दामन औरतें और पाक-दामन औरतें उन लोगों में से जिन्हें तुमसे पहले किताब दी गई, तुम्हारे लिए हलाल हैं, जब तुम उन्हें उनका महर दे दो। निकाह में रहने वाले बनो, बदकारी करने वाले न बनो, न छिपे हुए प्रेमी बनाने वाले। और जो ईमान से इनकार करे, तो सचमुच उसका किया-धरा बेकार हो गया। और वह आख़िरत में नुकसान उठाने वालों में होगा।",
+      "afterHindi": "आज तुम्हारे लिए पाक और अच्छी चीज़ें हलाल कर दी गई हैं। और जिन लोगों को किताब दी गई, उनका खाना तुम्हारे लिए हलाल है और तुम्हारा खाना उनके लिए हलाल है। ईमान वाली औरतों में से पाक-दामन औरतें और पाक-दामन औरतें उन लोगों में से जिन्हें तुमसे पहले किताब दी गई, तुम्हारे लिए हलाल हैं, जब तुम उन्हें उनका महर दे दो। निकाह में रहने वाले बनो, बदकारी करने वाले न बनो, न छिपे हुए प्रेमी बनाने वाले। और जो ईमान से इनकार करे, तो सचमुच उसका किया-धरा बेकार हो गया। और वह आख़िरत में नुकसान उठाने वालों में होगा।"
+    },
+    {
+      "ref": "5:6",
+      "beforeHindi": "ऐ ईमान वालो! जब नमाज़ के लिए उठो, तो अपने चेहरे और हाथ कोहनियों तक धो लो, अपने सिरों पर गीला हाथ फेरो और अपने पाँव टखनों तक धो लो। और अगर तुम ऐसी नापाकी की हालत में हो जिसमें नहाना ज़रूरी है, तो नहाकर पाक हो जाओ। और अगर तुम बीमार हो, या सफ़र में हो, या तुममें से कोई शौच से आया हो, या औरतों के साथ हमबिस्तर हुए हो, फिर पानी न मिले, तो साफ़ मिट्टी की ओर हाथ बढ़ाओ, उससे अपने चेहरे और हाथों पर फेर लो। अल्लाह तुम पर कोई मुश्किल डालना नहीं चाहता। बल्कि वह तुम्हें पाक करना और तुम पर अपनी नेमत पूरी करना चाहता है, ताकि तुम शुक्र करो।",
+      "afterHindi": "ऐ ईमान वालो! जब नमाज़ के लिए उठो, तो अपने चेहरे और हाथ कोहनियों तक धो लो, अपने सिरों पर गीला हाथ फेरो और अपने पाँव टखनों तक धो लो। और अगर तुम ऐसी नापाकी की हालत में हो जिसमें नहाना ज़रूरी है, तो नहाकर पाक हो जाओ। और अगर तुम बीमार हो, या सफ़र में हो, या तुममें से कोई शौच से आया हो, या औरतों के साथ तुमने शारीरिक संबंध बनाया हो, फिर पानी न मिले, तो साफ़ मिट्टी का सहारा लो, उससे अपने चेहरे और हाथों पर फेर लो। अल्लाह तुम पर कोई मुश्किल डालना नहीं चाहता। बल्कि वह तुम्हें पाक करना और तुम पर अपनी नेमत पूरी करना चाहता है, ताकि तुम शुक्र करो।"
+    },
+    {
+      "ref": "5:41",
+      "beforeHindi": "ऐ रसूल! जो लोग इनकार की ओर दौड़ते हैं, वे तुम्हें दुखी न करें, उनमें से जो अपने मुँह से कहते हैं हम ईमान लाए, मगर उनके दिल ईमान नहीं लाए, और यहूदियों में से भी। वे झूठ बहुत सुनते हैं और उन दूसरे लोगों के लिए कान लगाए रहते हैं जो तुम्हारे पास नहीं आए। वे बातों को उनके ठिकाने तय होने के बाद बदल देते हैं। वे कहते हैं, अगर तुम्हें यही फ़ैसला मिले तो मान लेना, और अगर तुम्हें यह न मिले तो बचकर रहना। और जिसे अल्लाह आज़माइश में डालना चाहे, उसके लिए तुम अल्लाह के सामने कुछ भी हरगिज़ नहीं कर सकोगे। ये वे लोग हैं जिनके दिलों को अल्लाह ने पाक करना नहीं चाहा। उनके लिए दुनिया में बेइज़्ज़ती है और उनके लिए आख़िरत में बहुत बड़ी सज़ा है।",
+      "afterHindi": "ऐ रसूल! जो लोग इनकार की ओर दौड़ते हैं, वे तुम्हें दुखी न करें, उनमें से जो अपने मुँह से कहते हैं हम ईमान लाए, मगर उनके दिल ईमान नहीं लाए, और यहूदियों में से भी। वे झूठ बहुत सुनते हैं और उन दूसरे लोगों के लिए कान लगाए रहते हैं जो तुम्हारे पास नहीं आए। वे बातों को उनके ठिकाने तय होने के बाद बदल देते हैं। वे कहते हैं, अगर तुम्हें यही फ़ैसला मिले तो मान लेना, और अगर तुम्हें यह न मिले तो बचकर रहना। और जिसे अल्लाह राह से भटकाना चाहे, उसके लिए तुम अल्लाह के सामने कुछ भी हरगिज़ नहीं कर सकोगे। ये वे लोग हैं जिनके दिलों को अल्लाह ने पाक करना नहीं चाहा। उनके लिए दुनिया में बेइज़्ज़ती है और उनके लिए आख़िरत में बहुत बड़ी सज़ा है।"
+    },
+    {
+      "ref": "5:42",
+      "beforeHindi": "वे झूठ सुनने के शौक़ीन और हराम माल बहुत खाने वाले हैं। फिर अगर वे तुम्हारे पास आएँ, तो उनके बीच फ़ैसला करो या उनसे अलग रहो। और अगर उनसे अलग रहोगे, तो वे तुम्हें ज़रा भी नहीं नुकसान पहुँचा सकेंगे। और अगर फ़ैसला करो, तो उनके बीच इंसाफ़ से फ़ैसला करो। सचमुच अल्लाह इंसाफ़ करने वालों से प्यार करता है।",
+      "afterHindi": "वे झूठ सुनने के शौक़ीन और हराम माल बहुत खाने वाले हैं। फिर अगर वे तुम्हारे पास आएँ, तो उनके बीच फ़ैसला करो या उनसे अलग रहो। और अगर उनसे अलग रहोगे, तो वे तुम्हें ज़रा भी नुकसान नहीं पहुँचा सकेंगे। और अगर फ़ैसला करो, तो उनके बीच इंसाफ़ से फ़ैसला करो। सचमुच अल्लाह इंसाफ़ करने वालों से प्यार करता है।"
+    },
+    {
+      "ref": "5:103",
+      "beforeHindi": "अल्लाह ने न दूध को बुतों के लिए रोककर छोड़ी गई ऊँटनी को, न बुतों के नाम खुला छोड़ी गई ऊँटनी को, न लगातार दो मादा बच्चे जनने पर छोड़ी गई ऊँटनी को और न बच्चे पैदा कराने का तय काम पूरा कर चुके नर ऊँट को किसी तरह भी ऐसे छोड़ने का हुक्म दिया है। लेकिन इनकार करने वाले अल्लाह पर झूठ गढ़ते हैं, और उनमें से ज़्यादातर लोग समझ से काम नहीं लेते।",
+      "afterHindi": "अल्लाह ने न दूध को बुतों के लिए रोककर छोड़ी गई ऊँटनी को, न बुतों के नाम खुली छोड़ी गई ऊँटनी को, न लगातार दो मादा बच्चे जनने पर छोड़ी गई ऊँटनी को और न बच्चे पैदा कराने का तय काम पूरा कर चुके नर ऊँट को किसी तरह भी ऐसे छोड़ने का हुक्म दिया है। लेकिन इनकार करने वाले अल्लाह पर झूठ गढ़ते हैं, और उनमें से ज़्यादातर लोग समझ से काम नहीं लेते।"
+    },
+    {
+      "ref": "6:145",
+      "beforeHindi": "कह दो, “जो मुझे भेजा गया है, उसमें किसी खाने वाले के लिए उस चीज़ को जो वह खाता है, हराम मैं नहीं पाता, सिवाय इसके कि मरा हुआ जानवर हो, या बहता हुआ खून या सूअर का गोश्त—क्योंकि वह नापाक है—या हुक्म तोड़कर जिस पर अल्लाह के सिवा किसी और का नाम पुकारा गया हो। फिर जो मजबूर हो जाए, लेकिन मनमानी करने वाला न हो और न हद से बढ़ने वाला, तो बेशक तुम्हारा रब बहुत माफ़ करने वाला, बेहद रहम करने वाला है।”",
+      "afterHindi": "कह दो, “जो मुझे भेजा गया है, उसमें किसी खाने वाले के लिए उस चीज़ को जो वह खाता है, हराम मैं नहीं पाता, सिवाय इसके कि बिना ज़बह किए मरा हुआ जानवर हो, या बहता हुआ खून या सूअर का गोश्त—क्योंकि वह नापाक है—या हुक्म तोड़कर जिस पर अल्लाह के सिवा किसी और का नाम पुकारा गया हो। फिर जो मजबूर हो जाए, लेकिन मनमानी करने वाला न हो और न हद से बढ़ने वाला, तो बेशक तुम्हारा रब बहुत माफ़ करने वाला, बेहद रहम करने वाला है।”"
+    }
+  ],
+  "correctionLedger": "reviewer-corrections.json"
+}

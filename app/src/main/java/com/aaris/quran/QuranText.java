@@ -89,7 +89,7 @@ final class QuranText extends ArabicText {
 
         @Override public void onClick(View widget) { wordListener.onWord(word, QuranText.this); }
         @Override public void updateDrawState(TextPaint paint) {
-            boolean flipped = start == flippedStart && end == flippedEnd;
+            boolean flipped = flipText != null && start >= flippedStart && end <= flippedEnd;
             boolean matched = start >= linkedStart && end <= linkedEnd;
             paint.setColor(flipped ? 0x00000000 : matched ? linkedInk : getCurrentTextColor());
             paint.setUnderlineText(matched && !flipped);
@@ -171,10 +171,14 @@ final class QuranText extends ArabicText {
     boolean isMeaningFlipped() { return flipText != null; }
 
     void flipMeaning(ContentStore.Word word, String meaning, int background, int ink) {
+        flipAlignedMeaning(word.start, word.end, meaning, background, ink);
+    }
+
+    void flipAlignedMeaning(int sourceStart, int sourceEnd, String meaning, int background, int ink) {
         Layout layout = getLayout();
         if (layout == null) return;
-        int start = source.offsetByCodePoints(0, word.start);
-        int end = source.offsetByCodePoints(0, word.end);
+        int start = source.offsetByCodePoints(0, sourceStart);
+        int end = source.offsetByCodePoints(0, sourceEnd);
         int line = layout.getLineForOffset(start);
         if (line != layout.getLineForOffset(end - 1) || !highlight.boundsForLine(layout, start, end, line, flipBounds)) return;
         flipBounds.offset(getTotalPaddingLeft(), getTotalPaddingTop());

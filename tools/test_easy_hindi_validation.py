@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Offline corruption tests for the Quran alignment release gate.
+
+These tests exercise risks that can silently show a different Arabic word, break the
+Hindi reading order, or hide unfinished content. They do not assert theological review.
+"""
+import unittest
+from easy_hindi_markup import parse_clause
+from validate_easy_hindi import InvalidContent, canonical_words, check_row
+from build_easy_hindi import expanded
+from easy_hindi_notes import lexical, enrich
+from easy_hindi_clauses import refine
+
+class AlignmentReleaseGate(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.canonical = canonical_words()
+
+    def fixture(self):
+        marked = '{2}हम{1} सिर्फ़ तेरी{2} इबादत करते हैं{3} और सिर्फ़ तुझसे{4} मदद माँगते हैं।'
+        clause = parse_clause(marked, 1, 4)
+        clause.update(startWord=1, endWord=4, connector=None,
+                      note='इबादत और मदद के लिए हम अल्लाह ही की ओर लौटते हैं।')
+        return {'ref':'1:5', 'fullAyahEasy':clause['clauseHindi'],
+                'teacherSummary':'हम सिर्फ़ अल्लाह की इबादत करते हैं और उससे मदद माँगते हैं।',
+                'clauses':[clause]}
+
+    def test_arabic_body_excludes_prefatory_bismillah(self):
+        self.assertEqual(len(self.canonical['1:1']), 4)
+        self.assertEqual(len(self.canonical['7:1']), 1)
+        self.assertEqual(len(self.canonical['8:1']), 18)
+        self.assertEqual(len(self.canonical['9:1']), 9)
+        self.assertEqual(len(self.canonical['8:6']), 12)
+
+    def test_split_hindi_realization_and_reordering_are_valid(self):
+        row = self.fixture()
+        self.assertEqual(check_row(row, self.canonical)['groups'], 4)
+        target_ids = [part[0] for part in row['clauses'][0]['hindi']]
+        self.assertEqual(target_ids, [2, 1, 2, 3, 4])
+        check_row(expanded(row, self.canonical[row['ref']]), self.canonical)
+
+    def test_pending_is_never_release_ready_by_default(self):
+        row = self.fixture()
+        del row['clauses'][0]['links']; del row['clauses'][0]['hindi']
+        with self.assertRaisesRegex(InvalidContent, 'alignment not authored'):
+            check_row(row, self.canonical)
+        self.assertEqual(check_row(row, self.canonical, allow_pending=True)['pendingClauses'], 1)
+
+    def test_source_word_cannot_disappear(self):
+        row = self.fixture(); row['clauses'][0]['links'].pop()
+        with self.assertRaisesRegex(InvalidContent, 'omit final'):
+            check_row(row, self.canonical)
+
+    def test_source_groups_cannot_overlap(self):
+        row = self.fixture(); row['clauses'][0]['links'][0][1] = 2
+        with self.assertRaisesRegex(InvalidContent, 'overlap'):
+            check_row(row, self.canonical)
+
+    def test_unknown_hindi_link_is_rejected(self):
+        row = self.fixture(); row['clauses'][0]['hindi'][0][0] = 99
+        with self.assertRaisesRegex(InvalidContent, 'unknown or cross-clause'):
+            check_row(row, self.canonical)
+
+    def test_displayed_text_must_reconstruct_exactly(self):
+        row = self.fixture(); row['clauses'][0]['hindi'][0][1] = 'तुम'
+        with self.assertRaisesRegex(InvalidContent, 'reconstruct'):
+            check_row(row, self.canonical)
+        row = self.fixture(); row['fullAyahEasy'] += ' और भी।'
+        with self.assertRaisesRegex(InvalidContent, 'reconstruct fullAyahEasy'):
+            check_row(row, self.canonical)
+
+    def test_expanded_arabic_text_cannot_be_normalized_or_replaced(self):
+        row = self.fixture(); out = expanded(row, self.canonical[row['ref']])
+        out['clauses'][0]['arTokens'][0]['text'] = 'اياك'
+        with self.assertRaisesRegex(InvalidContent, 'canonical'):
+            check_row(out, self.canonical)
+
+    def test_expanded_colors_and_target_groups_must_agree(self):
+        row = self.fixture(); out = expanded(row, self.canonical[row['ref']])
+        out['clauses'][0]['hiTokens'][0]['color'] = '#FFFFFF'
+        with self.assertRaisesRegex(InvalidContent, 'colors differ'):
+            check_row(out, self.canonical)
+        out = expanded(row, self.canonical[row['ref']])
+        out['clauses'][0]['hiTokens'][0]['wordIds'] = ['w3']
+        with self.assertRaisesRegex(InvalidContent, 'wordIds do not match'):
+            check_row(out, self.canonical)
+
+    def test_reader_text_rejects_notes_and_heavy_words(self):
+        for bad in ('तथा', 'निश्चय ही', '(यहाँ अर्थ)', '[12]'):
+            row = self.fixture(); row['teacherSummary'] = bad
+            with self.assertRaises(InvalidContent):
+                check_row(row, self.canonical)
+
+    def test_markup_requires_coverage_even_when_text_looks_complete(self):
+        with self.assertRaisesRegex(ValueError, 'omitted'):
+            parse_clause('{2}हम इबादत करते हैं{3} और सिर्फ़ तुझसे{4} मदद माँगते हैं।', 1, 4)
+        with self.assertRaisesRegex(ValueError, 'Conflicting definitions'):
+            parse_clause('{1-2}हम तेरी इबादत करते हैं{1} तेरी{3-4} और तुझसे मदद माँगते हैं।', 1, 4)
+
+    def test_learning_base_meanings_do_not_merge_different_vowels(self):
+        self.assertEqual(lexical('مِنْ')[0], 'से या में से')
+        self.assertEqual(lexical('مَنْ')[0], 'जो या कौन')
+        self.assertIsNone(lexical('قُبُلًا'))
+        self.assertIsNotNone(lexical('قَبْلِ'))
+
+    def test_known_word_inside_group_does_not_claim_group_meaning_is_individual(self):
+        marked = '{1-4}अल्लाह के नाम से, जो बहुत मेहरबान, बहुत रहम करने वाला है।'
+        clause = parse_clause(marked, 1, 4)
+        clause.update(startWord=1, endWord=4, connector=None, note='अल्लाह के नाम से शुरुआत है।')
+        row = {'ref':'1:1','fullAyahEasy':clause['clauseHindi'],
+               'teacherSummary':'अल्लाह के नाम से शुरुआत है।','clauses':[clause]}
+        enrich(row, self.canonical['1:1'])
+        out = expanded(row, self.canonical['1:1'])
+        check_row(out, self.canonical)
+        name = out['clauses'][0]['arTokens'][1]
+        self.assertEqual(name['baseMeaning'], 'अल्लाह')
+        self.assertEqual(name['meaningScope'], 'aligned_phrase')
+        self.assertEqual(name['contextMeaning'], name['groupMeaning'])
+        self.assertEqual(out['clauses'][0]['hiTokens'][0]['wordIds'], ['w1','w2','w3','w4'])
+
+    def test_shared_attribute_words_do_not_invent_the_subject(self):
+        # 7:109 describes a magician as alim; 9:128 describes the Messenger as rahim.
+        # A lexical note must not silently replace either subject with Allah.
+        for form in ('عَلِيمٌ', 'رَّحِيمٌ', 'حَلِيمٌ'):
+            base, note = lexical(form)
+            self.assertNotIn('अल्लाह', note)
+            self.assertNotEqual(base, 'सब जानने वाला')
+
+    def test_unknown_member_base_is_explicitly_a_phrase_fallback(self):
+        words = self.canonical['6:16']
+        line = 'जिससे उस दिन सज़ा टाल दी गई, उस पर अल्लाह ने रहम किया। यही साफ़ कामयाबी है।'
+        clause = parse_clause('{1-'+str(len(words))+'}'+line, 1, len(words))
+        clause.update(startWord=1, endWord=len(words), connector=None, note='यह पूरी बात का जुड़ा हुआ अर्थ है।')
+        row = {'ref':'6:16','fullAyahEasy':line,'teacherSummary':'सज़ा से बचना अल्लाह का रहम है।','clauses':[clause]}
+        out = expanded(row, words)
+        check_row(out, self.canonical)
+        token = out['clauses'][0]['arTokens'][2]
+        self.assertEqual(token['baseMeaningScope'], 'aligned_phrase')
+        self.assertEqual(token['baseMeaningSource'], 'aligned_phrase')
+        self.assertEqual(token['baseMeaning'], token['groupMeaning'])
+        token['baseMeaningSource'] = 'lexicon'
+        with self.assertRaisesRegex(InvalidContent, 'unqualified phrase base meaning'):
+            check_row(out, self.canonical)
+
+    def test_sentence_pauses_split_without_changing_paragraph_or_source_positions(self):
+        row = self.fixture()
+        clause = parse_clause('{2}हम{1} सिर्फ़ तेरी{2} इबादत करते हैं।{3} और सिर्फ़ तुझसे{4} मदद माँगते हैं।', 1, 4)
+        clause.update(startWord=1, endWord=4, connector=None, note='अल्लाह से दुआ है।')
+        row['clauses'] = [clause]; row['fullAyahEasy'] = clause['clauseHindi']
+        before = row['fullAyahEasy']
+        refine(row)
+        self.assertEqual([(c['startWord'], c['endWord']) for c in row['clauses']], [(1,2),(3,4)])
+        self.assertEqual(row['clauses'][1]['connector'], 'और')
+        self.assertEqual(' '.join(c['clauseHindi'] for c in row['clauses']), before)
+        check_row(row, self.canonical)
+
+    def test_shared_phrase_is_not_split_at_a_sentence_pause(self):
+        row = self.fixture()
+        clause = parse_clause('{1-4}हम तेरी इबादत करते हैं। {1-4}और तुझसे मदद माँगते हैं।', 1, 4)
+        clause.update(startWord=1, endWord=4, connector=None, note='पूरी बात साथ समझो।')
+        row['clauses'] = [clause]; row['fullAyahEasy'] = clause['clauseHindi']
+        refine(row)
+        self.assertEqual(len(row['clauses']), 1)
+        check_row(row, self.canonical)
+
+    def test_reordered_source_groups_are_not_cut_into_wrong_order(self):
+        row = self.fixture()
+        clause = parse_clause('{3-4}हम तुझसे मदद माँगते हैं। {1-2}और तेरी इबादत करते हैं।', 1, 4)
+        clause.update(startWord=1, endWord=4, connector=None, note='हिंदी का क्रम रखा गया है।')
+        row['clauses'] = [clause]; row['fullAyahEasy'] = clause['clauseHindi']
+        refine(row)
+        self.assertEqual(len(row['clauses']), 1)
+        check_row(row, self.canonical)
+
+if __name__ == '__main__':
+    unittest.main()

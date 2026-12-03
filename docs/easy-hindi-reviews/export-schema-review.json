@@ -1,0 +1,8 @@
+{
+  "reviewer": "quran_sources bounded code/data review",
+  "reviewDate": "2026-12-03",
+  "coverage": "build_easy_hindi.py, easy_hindi_notes.py, easy_hindi_clauses.py and nine representative generated verses",
+  "finding": "Unknown members of phrase groups had a whole-phrase baseMeaning with no independent base scope. Android already displayed the whole source group correctly.",
+  "resolution": "Every expanded Arabic token now carries baseMeaningScope and baseMeaningSource. Phrase fallback bases remain explicitly aligned_phrase. A focused regression test checks the real6:16 example and rejects contradictory lexical attribution.",
+  "limits": "Representative schema and code review, not another full semantic review of all ayahs."
+}
