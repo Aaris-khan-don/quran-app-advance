@@ -9,6 +9,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.nio.charset.StandardCharsets;
 
 /** Authored Hindi reading layer. Source translations and canonical Arabic stay independent. */
 final class EasyHindiStore {
@@ -32,6 +33,11 @@ final class EasyHindiStore {
             if (manifest.getInt("schema") != 1 || !ID.equals(manifest.getString("editionId"))
                     || manifest.getInt("ayahCount") != 1473 || surahs.length() != 9) {
                 throw new IllegalArgumentException("Incomplete easy Hindi pack");
+            }
+            String fatiha = ContentStore.asset(context, "fatiha-hindi.json");
+            if (!ReadingAlignment.sha256(fatiha.getBytes(StandardCharsets.UTF_8))
+                    .equals(manifest.getString("fatihaSha256"))) {
+                throw new IllegalArgumentException("Fatiha checksum differs from easy Hindi manifest");
             }
             for (int i = 0; i < surahs.length(); i++) {
                 JSONObject row = surahs.getJSONObject(i);
