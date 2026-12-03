@@ -14,17 +14,24 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.security.MessageDigest;
 
 /** Offline learning notes keyed by the positions of existing source words. */
 final class ReadingAlignment {
     static final class Link {
         final int firstWord, lastWord;
-        final String gloss;
+        final String gloss, baseMeaning, teacherNote;
 
         Link(int firstWord, int lastWord, String gloss) {
+            this(firstWord, lastWord, gloss, gloss, "");
+        }
+
+        Link(int firstWord, int lastWord, String gloss, String baseMeaning, String teacherNote) {
             this.firstWord = firstWord;
             this.lastWord = lastWord;
             this.gloss = gloss;
+            this.baseMeaning = baseMeaning;
+            this.teacherNote = teacherNote;
         }
     }
 
@@ -41,23 +48,89 @@ final class ReadingAlignment {
     static final class Clause {
         final List<Link> links;
         final List<Segment> hindi;
-        final String note;
+        final String note, connector;
 
         Clause(List<Link> links, List<Segment> hindi, String note) {
+            this(links, hindi, note, "");
+        }
+
+        Clause(List<Link> links, List<Segment> hindi, String note, String connector) {
             this.links = Collections.unmodifiableList(links);
             this.hindi = Collections.unmodifiableList(hindi);
             this.note = note;
+            this.connector = connector;
         }
     }
 
     private final Map<Integer, List<Clause>> verses;
+    private final Map<Integer, String> texts;
 
     private ReadingAlignment(Map<Integer, List<Clause>> verses) {
         this.verses = verses;
+        this.texts = new HashMap<>();
+        for (Map.Entry<Integer, List<Clause>> row : verses.entrySet()) {
+            StringBuilder text = new StringBuilder();
+            for (Clause clause : row.getValue()) {
+                if (text.length() > 0) text.append(' ');
+                for (Segment segment : clause.hindi) text.append(segment.text);
+            }
+            texts.put(row.getKey(), text.toString());
+        }
     }
 
     List<Clause> verse(int number) {
         return verses.getOrDefault(number, Collections.emptyList());
+    }
+
+    String text(int number) { return texts.get(number); }
+
+    Map<Integer, String> texts() { return Collections.unmodifiableMap(texts); }
+
+    static ReadingAlignment loadSurah(Context context, int surah, int expectedCount, String expectedHash) {
+        if (surah == 1) return loadFatiha(context);
+        String path = String.format(java.util.Locale.ROOT, "easy-hindi/%03d.json", surah);
+        try (InputStream stream = context.getAssets().open(path)) {
+            ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+            byte[] chunk = new byte[8192];
+            for (int read; (read = stream.read(chunk)) != -1; ) bytes.write(chunk, 0, read);
+            byte[] raw = bytes.toByteArray();
+            StringBuilder digest = new StringBuilder();
+            for (byte value : MessageDigest.getInstance("SHA-256").digest(raw)) {
+                digest.append(String.format(java.util.Locale.ROOT, "%02x", value & 0xff));
+            }
+            if (!digest.toString().equals(expectedHash)) throw new IOException("Easy Hindi checksum mismatch");
+            JSONObject data = new JSONObject(new String(raw, StandardCharsets.UTF_8));
+            if (data.getInt("format") != 2 || data.getInt("surah") != surah) throw new JSONException("Invalid easy Hindi identity");
+            JSONObject rows = data.getJSONObject("verses");
+            if (rows.length() != expectedCount) throw new JSONException("Incomplete easy Hindi surah");
+            Map<Integer, List<Clause>> verses = new HashMap<>();
+            for (int number = 1; number <= expectedCount; number++) {
+                JSONObject row = rows.getJSONObject(Integer.toString(number));
+                JSONArray passages = row.getJSONArray("clauses");
+                List<Clause> clauses = new ArrayList<>();
+                int nextWord = 1;
+                StringBuilder text = new StringBuilder();
+                for (int index = 0; index < passages.length(); index++) {
+                    Clause clause = readClause(passages.getJSONObject(index));
+                    for (Link link : clause.links) {
+                        if (link.firstWord != nextWord) throw new JSONException("Non-contiguous easy Hindi source links");
+                        nextWord = link.lastWord + 1;
+                    }
+                    if (text.length() > 0) text.append(' ');
+                    for (Segment segment : clause.hindi) text.append(segment.text);
+                    clauses.add(clause);
+                }
+                if (clauses.isEmpty() || nextWord - 1 != row.getInt("wordCount")
+                        || !text.toString().equals(row.getString("fullAyahEasy"))) {
+                    throw new JSONException("Easy Hindi text or word coverage mismatch");
+                }
+                verses.put(number, Collections.unmodifiableList(clauses));
+            }
+            return new ReadingAlignment(verses);
+        } catch (IOException | JSONException | java.security.NoSuchAlgorithmException error) {
+            Log.e("ReadingAlignment", "Could not load offline easy Hindi surah " + surah, error);
+            return new ReadingAlignment(Collections.emptyMap());
+        }
     }
 
     static ReadingAlignment loadFatiha(Context context) {
@@ -97,7 +170,8 @@ final class ReadingAlignment {
         Map<Integer, Link> byFirstWord = new HashMap<>();
         for (int i = 0; i < sources.length(); i++) {
             JSONArray source = sources.getJSONArray(i);
-            Link link = new Link(source.getInt(0), source.getInt(1), source.getString(2));
+            Link link = new Link(source.getInt(0), source.getInt(1), source.getString(2),
+                    source.getString(2), source.optString(3, ""));
             if (link.firstWord < 1 || link.lastWord < link.firstWord || link.gloss.trim().isEmpty()
                     || byFirstWord.put(link.firstWord, link) != null) {
                 throw new JSONException("Invalid source link");
@@ -117,6 +191,6 @@ final class ReadingAlignment {
             if (link != null) referenced.add(link);
         }
         if (links.isEmpty() || !referenced.containsAll(links)) throw new JSONException("Incomplete clause alignment");
-        return new Clause(links, hindi, row.getString("note"));
+        return new Clause(links, hindi, row.getString("note"), row.isNull("connector") ? "" : row.optString("connector", ""));
     }
 }
