@@ -468,7 +468,8 @@ def main():
     def java_method(name, return_type='void', marker=None):
         marker = marker or f'    private {return_type} {name}('
         start = main_activity_text.index(marker)
-        end = main_activity_text.find('\n    private ', start + len(marker))
+        indent = marker[:len(marker) - len(marker.lstrip())]
+        end = main_activity_text.find(f'\n{indent}private ', start + len(marker))
         return main_activity_text[start:] if end < 0 else main_activity_text[start:end]
     restore_import_delivery = java_method('deliverRestoreImportResult')
     assert 'QuranApp.RestoreImportResult result=app.peekRestoreImportResult();' in restore_import_delivery, 'Restore confirmation must read the retained validated backup instead of Activity-local state'
@@ -486,8 +487,12 @@ def main():
     today_method = java_method('today')
     assert 'final Ayah resumeTarget=resume;' in today_method and 'audioControls(resumeTarget)' in today_method, 'Today recitation controls must target the exact ayah shown in Where You Left Off'
     assert 'audioControls(content.ayah("Q:"+readerSurah+":"+readerStart))' not in today_method, 'Today recitation controls must not regress to the canonical 8-ayah page start'
-    for method in ('hadithCollection', 'hadithBook', 'hadithRecordsPage', 'hadithRecord'):
+    for method in ('hadithCollection', 'hadithBook', 'hadithRecordsPage'):
         assert 'hadithBrowseWorker.submit' in java_method(method), f'{method} must load Hadith data off the UI thread'
+    assert 'new HadithRecordReader(store,bookId,chapterId,back).load(id)' in java_method('hadithRecord'), 'Hadith details must open through the scoped reader'
+    hadith_reader_load = java_method('load', marker='        private void load(String id){')
+    assert 'hadithBrowseWorker.submit' in hadith_reader_load and 'store.neighbors(record,bookId,chapterId)' in hadith_reader_load, 'Hadith reader must load source data and neighbors off the UI thread'
+    assert 'liveHadithBrowse(generation,page)' in hadith_reader_load, 'Hadith reader must ignore stale loads'
     hadith_collection = java_method('hadithCollection')
     hadith_book = java_method('hadithBook')
     hadith_records_page = java_method('hadithRecordsPage')
