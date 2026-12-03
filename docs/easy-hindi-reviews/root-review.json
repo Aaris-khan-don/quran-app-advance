@@ -1,0 +1,164 @@
+{
+  "reviewer": "root integration and source comparison",
+  "reviewDate": "2026-12-03",
+  "fullIndependentProseReview": {
+    "surahs": [
+      7,
+      8,
+      9
+    ],
+    "ayahs": 410,
+    "method": "Read every canonical Arabic and current Hindi paragraph with bundled Jalandhari and Saheeh comparison cards; checked speakers, negation, conditions, quantities, imagery, and source-linked Hindi spans."
+  },
+  "manualAlignmentAndSourceReading": {
+    "ranges": {
+      "2": "1–30",
+      "3": "101–200",
+      "5": "61–120",
+      "10": "1–109"
+    },
+    "ayahs": 299,
+    "method": "Read canonical word positions and complete comparison verses while authoring each Hindi alignment. Corrected text where the existing draft omitted or displaced meanings. Subsequent language/reviewer cross-checks are recorded separately."
+  },
+  "patches": [
+    {
+      "refs": [
+        "5:89"
+      ],
+      "change": "Explained oath-breaking context and kept the three-day inability condition; no simplified general permission."
+    },
+    {
+      "refs": [
+        "5:103"
+      ],
+      "change": "Explained four named pre-Islamic animal rules using Said ibn al-Musayyab report in Bukhari4623; explanations are marked as the selected report rather than one universal dictionary definition."
+    },
+    {
+      "refs": [
+        "5:110"
+      ],
+      "change": "White-patch skin-illness description kept consistent with3:49; no exact modern diagnosis asserted."
+    },
+    {
+      "refs": [
+        "5:112",
+        "5:114"
+      ],
+      "change": "Replaced unfamiliar dastarkhan with खाने से सजी मेज़."
+    },
+    {
+      "refs": [
+        "7:20"
+      ],
+      "change": "Restored the prevention/purpose scope in Satan’s false claim; original Hindi could reverse the reason for forbidding the tree."
+    },
+    {
+      "refs": [
+        "7:32",
+        "7:37",
+        "7:51",
+        "7:69",
+        "7:162",
+        "7:171",
+        "7:179",
+        "7:190",
+        "7:191"
+      ],
+      "change": "Simplified word order and visual wording while retaining quantities and pronouns."
+    },
+    {
+      "refs": [
+        "7:124"
+      ],
+      "change": "Explained opposite-side hand/foot cutting as a phrase, with the complete source group retained."
+    },
+    {
+      "refs": [
+        "7:127",
+        "7:141",
+        "8:17"
+      ],
+      "change": "Made killing explicit as मार डालना; avoided ambiguous मारना."
+    },
+    {
+      "refs": [
+        "7:147",
+        "7:155"
+      ],
+      "change": "Clarified facing the hereafter and restored the active causative verb in leading astray."
+    },
+    {
+      "refs": [
+        "2:57",
+        "7:160"
+      ],
+      "change": "Manna is explained by its edible sweetness in the paragraph, with the traditional name in a note; birds explained locally."
+    },
+    {
+      "refs": [
+        "8:11",
+        "8:12",
+        "8:35",
+        "8:38",
+        "8:42"
+      ],
+      "change": "Clarified light sleep, agreement, negative-exception sentence order, past precedent, and hypothetical missed appointment."
+    },
+    {
+      "refs": [
+        "8:72"
+      ],
+      "change": "Made the treaty exception explicit without omitting its limiting condition."
+    },
+    {
+      "refs": [
+        "9:29",
+        "9:33",
+        "9:34",
+        "9:35"
+      ],
+      "change": "Explained jizya as a named tax, corrected natural verb/subject scope, and described body flanks plainly."
+    },
+    {
+      "refs": [
+        "9:71",
+        "9:91",
+        "9:92",
+        "9:94",
+        "9:105",
+        "9:109",
+        "9:114"
+      ],
+      "change": "Reordered awkward Hindi; clarified no-blame condition, crumbling bank, and Abraham’s patience without invented motive."
+    },
+    {
+      "refs": [
+        "9:120"
+      ],
+      "change": "Preserved universal reward scope through the complete negative-exception structure and short teaching explanation."
+    },
+    {
+      "refs": [
+        "2:173"
+      ],
+      "change": "Harmonized carrion as बिना ज़बह किए मरा हुआ जानवर with the reviewer’s5:3/6:145 description."
+    }
+  ],
+  "documentedInterpretiveChoices": [
+    "3:140 witnesses follows selected Jalandhari reading; martyr interpretation recorded.",
+    "5:117 taking/raising wording follows selected Jalandhari reading; no extra chronological doctrine inserted.",
+    "7:54 day/night covering phrasing follows Omari and Junagarhi; Arsh retained without invented manner.",
+    "8:39 fitna as religious persecution;8:64 Allah suffices Prophet and followers;8:67 decisive battlefield subduing, with source differences noted.",
+    "9:112 fasting reading of saihun and9:122 group-departure reading retained with editorial alternatives.",
+    "10:87 qibla understood as making homes places of prayer, following selected contextual Jalandhari interpretation."
+  ],
+  "primarySources": [
+    "https://sunnah.com/bukhari:4623",
+    "https://www.arabic-english-dictionary.com/content/02_b/073_brs",
+    "https://www.laneslexicon.com/word/برص/n2287",
+    "https://tanzil.net/docs/Text_License",
+    "https://tanzil.net/trans/"
+  ],
+  "structuralChecks": "Complete disjoint canonical word coverage; exact reconstruction of Hindi paragraphs; same IDs/colors for linked targets; generated runtime/export hashes and counts; immutable Quran/source editions.",
+  "reviewLimits": "AI translation, source comparison and independent AI review. No human scholar certification, universal interpretive consensus, device usability study, or guaranteed semantic infallibility is claimed."
+}
