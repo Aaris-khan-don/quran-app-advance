@@ -256,3 +256,5 @@ if __name__ == '__main__':
     build()
     from build_translations import main as build_translations
     build_translations()
+    from build_easy_hindi import main as build_easy_hindi
+    build_easy_hindi()

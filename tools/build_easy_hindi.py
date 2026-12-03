@@ -9,14 +9,26 @@ equivalences where the two languages need a phrase.
 from __future__ import annotations
 import hashlib
 import json
+import copy
 from pathlib import Path
 from validate_easy_hindi import COUNTS, canonical_words, check_row, read_rows
+from easy_hindi_notes import enrich, lexical
+from easy_hindi_clauses import refine
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'source-vault/easy-hindi'
 ASSETS = ROOT / 'app/src/main/assets/easy-hindi'
 EXPORT = ROOT / 'data/easy-hindi'
 PALETTE = ('#23785D', '#91661F', '#476B9F', '#865B83', '#A25048', '#597D3E')
+FATIHA_SUMMARIES = (
+    'अल्लाह के नाम से शुरुआत है। वह बहुत मेहरबान, बहुत रहम करने वाला है।',
+    'सारी तारीफ़ अल्लाह के लिए है। वही सारे जहानों का रब है।',
+    'अल्लाह की मेहरबानी और उसके रहम की याद दिलाई गई है।',
+    'हिसाब के दिन का मालिक अल्लाह है।',
+    'हम सिर्फ़ अल्लाह की इबादत करते हैं और उसी से मदद माँगते हैं।',
+    'यह अल्लाह से सही रास्ता दिखाने की दुआ है।',
+    'हम उन लोगों की राह माँगते हैं जिन्हें अल्लाह ने नेमतें दीं। उसकी नाराज़गी और भटकाव से बचना चाहते हैं।'
+)
 
 
 def encode(value):
@@ -50,16 +62,22 @@ def expanded(row, arabic):
             for position in range(first, last + 1):
                 custom = row.get('wordMeanings', {}).get(str(position), {})
                 note = custom.get('teacherNote') or (notes[0] if notes else clause['note'])
+                known = lexical(arabic[position - 1])
                 token = {
                     'id': f'w{position}', 'text': arabic[position - 1],
-                    'baseMeaning': custom.get('baseMeaning', gloss),
+                    'baseMeaning': custom.get('baseMeaning', known[0] if known else gloss),
+                    'baseMeaningScope': 'word' if custom.get('baseMeaning') or known or first == last else 'aligned_phrase',
+                    'baseMeaningSource': ('editorial' if custom.get('baseMeaning') else
+                                          'lexicon' if known else
+                                          'local_context' if first == last else 'aligned_phrase'),
                     'contextMeaning': custom.get('contextMeaning', gloss),
                     'teacherNote': note, 'color': color
                 }
                 if first != last:
                     # A phrase meaning belongs to the group, not to each Arabic word alone.
                     token['groupId'] = group_id
-                    token['meaningScope'] = 'word' if custom else 'aligned_phrase'
+                    token['meaningScope'] = 'word' if custom.get('contextMeaning') else 'aligned_phrase'
+                    token['groupMeaning'] = gloss
                 item['arTokens'].append(token)
         for first, fragment in clause['hindi']:
             if first:
@@ -74,6 +92,27 @@ def expanded(row, arabic):
     return out
 
 
+def fatiha_export(canonical):
+    """Export the existing accepted Fatiha text without rewriting its runtime asset."""
+    data = json.loads((ROOT/'app/src/main/assets/fatiha-hindi.json').read_text())
+    exported = []
+    for number in range(1, 8):
+        clauses = copy.deepcopy(data['verses'][str(number)])
+        for clause in clauses:
+            clause['startWord'] = clause['links'][0][0]
+            clause['endWord'] = clause['links'][-1][1]
+            clause['clauseHindi'] = ''.join(text for _, text in clause['hindi'])
+            clause.setdefault('connector', None)
+        row = {'ref': f'1:{number}', 'teacherSummary': FATIHA_SUMMARIES[number-1],
+               'fullAyahEasy': ' '.join(c['clauseHindi'] for c in clauses), 'clauses': clauses}
+        enrich(row, canonical[row['ref']])
+        check_row(row, canonical)
+        item = expanded(row, canonical[row['ref']])
+        check_row(item, canonical)
+        exported.append(item)
+    return encode(exported)
+
+
 def main():
     canonical = canonical_words(ROOT)
     staged = []
@@ -81,12 +120,15 @@ def main():
         'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.0.0',
         'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': 1473,
         'newAyahCount': 1466, 'surahRange': [1, 10],
-        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
+        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; INDEPENDENT_AI_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
         'arabicSource': 'https://tanzil.net/',
         'comparisonSources': ['Tanzil ur.jalandhry', 'QuranEnc hindi_omari', 'QuranEnc english_saheeh'],
         'surahs': [],
         'fatihaSha256': hashlib.sha256((ROOT/'app/src/main/assets/fatiha-hindi.json').read_bytes()).hexdigest()
     }
+    fatiha = fatiha_export(canonical)
+    staged.append((EXPORT/'001.json', fatiha))
+    manifest['fatihaExportSha256'] = hashlib.sha256(fatiha).hexdigest()
     for surah in range(2, 11):
         path = SOURCE / f'surah-{surah:03d}.json'
         rows = read_rows(path)
@@ -96,7 +138,8 @@ def main():
         runtime = {'format': 2, 'surah': surah, 'verses': {}}
         export = []
         groups = 0
-        for row in rows:
+        for authored in rows:
+            row = enrich(refine(copy.deepcopy(authored)), canonical[authored['ref']])
             stats = check_row(row, canonical)
             groups += stats['groups']
             number = row['ref'].split(':')[1]
@@ -104,9 +147,17 @@ def main():
                 'fullAyahEasy': row['fullAyahEasy'],
                 'teacherSummary': row['teacherSummary'],
                 'wordCount': len(canonical[row['ref']]),
-                'clauses': [{key: c[key] for key in ('links', 'hindi', 'note', 'connector')}
-                            for c in row['clauses']]
+                'clauses': []
             }
+            for clause in row['clauses']:
+                compact = {key: clause[key] for key in ('hindi', 'note', 'connector')}
+                compact['links'] = []
+                for first, last, gloss, note in clause['links']:
+                    known = lexical(canonical[row['ref']][first-1]) if first == last else None
+                    custom = row.get('wordMeanings', {}).get(str(first), {}) if first == last else {}
+                    base = custom.get('baseMeaning', known[0] if known else gloss)
+                    compact['links'].append([first, last, gloss, note, base])
+                runtime['verses'][number]['clauses'].append(compact)
             item = expanded(row, canonical[row['ref']])
             check_row(item, canonical)
             export.append(item)
@@ -118,11 +169,21 @@ def main():
                                    'sourceSha256': hashlib.sha256(path.read_bytes()).hexdigest()})
         staged.append((ASSETS/f'{surah:03d}.json', data))
         staged.append((EXPORT/f'{surah:03d}.json', encode(export)))
+    manifest['newWordCount'] = sum(row['wordCount'] for row in manifest['surahs'])
+    manifest['wordCount'] = manifest['newWordCount'] + sum(len(canonical[f'1:{a}']) for a in range(1,8))
     # No output is promoted until all nine surahs pass, preventing a partial default pack.
     for path, data in staged:
         atomic_write(path, data)
     atomic_write(ASSETS/'manifest.json', encode(manifest))
     atomic_write(EXPORT/'manifest.json', encode(manifest))
+    attribution = (ROOT/'source-vault/tanzil/quran-uthmani.txt').read_text().split('# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK')[1:]
+    notice = ('Arabic Quran text: Tanzil Uthmani 1.1, https://tanzil.net/; CC BY 3.0.\n'
+              'Arabic spelling is preserved verbatim; only verse/word segmentation changes.\n'
+              'Easy Hindi is an independent Aaris reading layer, not a Jalandhari edition.\n'
+              'AI authored, source compared and independently AI reviewed; no human scholarly certification is claimed.\n')
+    if attribution:
+        notice += '\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK' + attribution[0]
+    atomic_write(EXPORT/'ATTRIBUTION.txt', notice.encode('utf-8'))
     print('PASS: 1,466 authored ayahs + 7 existing Fatiha ayahs; complete offline Hindi layer')
 
 

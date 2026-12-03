@@ -6,6 +6,7 @@ explicit development flags only while authoring; release checks must use neither
 """
 from __future__ import annotations
 import argparse
+import hashlib
 import json
 import re
 from collections import Counter
@@ -112,6 +113,13 @@ def check_expanded(clause, canonical, start, end, where):
         require(token.get('text')==canonical[position-1],at,'Arabic token differs from immutable canonical source')
         for key in ('baseMeaning','contextMeaning','teacherNote'):
             text(token.get(key),at+'.'+key)
+        if 'baseMeaningScope' in token:
+            require(token['baseMeaningScope'] in ('word','aligned_phrase'),at,'invalid base meaning scope')
+            require(token.get('baseMeaningSource') in ('editorial','lexicon','local_context','aligned_phrase'),
+                    at,'missing base meaning source')
+            if token['baseMeaningScope']=='aligned_phrase':
+                require(token.get('groupId') and token.get('groupMeaning')==token['baseMeaning']
+                        and token['baseMeaningSource']=='aligned_phrase',at,'unqualified phrase base meaning')
         require(isinstance(token.get('color'),str) and bool(COLOR.fullmatch(token['color'])),at,'invalid color')
         by[identity]=token
         group=token.get('groupId',identity)
@@ -173,6 +181,84 @@ def check_row(row, canonical, *, allow_pending=False):
     require(next_word==len(canonical[ref])+1,ref,'clauses omit canonical final word(s)')
     require(' '.join(c['clauseHindi'] for c in clauses)==full,ref,'clauses do not reconstruct fullAyahEasy exactly')
     return {'clauses':len(clauses),'groups':groups,'pendingClauses':pending}
+
+def check_runtime_pack(root=ROOT):
+    """Verify the exact shipped bytes, full export and canonical coordinates together."""
+    assets=root/'app/src/main/assets'
+    folder=assets/'easy-hindi'
+    export=root/'data/easy-hindi'
+    canonical=canonical_words(root)
+    manifest_bytes=(folder/'manifest.json').read_bytes()
+    manifest=json.loads(manifest_bytes)
+    require((export/'manifest.json').read_bytes()==manifest_bytes,'manifest','runtime/export manifests differ')
+    require(manifest.get('editionId')=='aaris_easy_hindi' and manifest.get('schema')==1,
+            'manifest','unexpected edition or schema')
+    require(manifest.get('ayahCount')==1473 and manifest.get('newAyahCount')==1466,
+            'manifest','incomplete ayah counts')
+    require(manifest.get('surahRange')==[1,10],'manifest','unexpected surah range')
+    require(hashlib.sha256((assets/'fatiha-hindi.json').read_bytes()).hexdigest()==manifest.get('fatihaSha256'),
+            'Fatiha','accepted runtime asset hash differs')
+    require(hashlib.sha256((export/'001.json').read_bytes()).hexdigest()==manifest.get('fatihaExportSha256'),
+            'Fatiha','export hash differs')
+    entries=manifest.get('surahs',[])
+    require([entry.get('surah') for entry in entries]==list(range(2,11)),
+            'manifest','surah sequence is incomplete')
+    totals=Counter()
+    fatiha=json.loads((assets/'fatiha-hindi.json').read_text())['verses']
+    for surah in range(1,11):
+        expanded=read_rows(export/f'{surah:03d}.json')
+        expected=[f'{surah}:{a}' for a in range(1,COUNTS[surah]+1)]
+        require([r.get('ref') for r in expanded]==expected,str(surah),'export coordinates differ')
+        if surah>1:
+            entry=entries[surah-2]
+            raw=(folder/f'{surah:03d}.json').read_bytes()
+            require(hashlib.sha256(raw).hexdigest()==entry.get('sha256'),str(surah),'runtime hash differs')
+            authored=root/'source-vault/easy-hindi'/f'surah-{surah:03d}.json'
+            require(hashlib.sha256(authored.read_bytes()).hexdigest()==entry.get('sourceSha256'),
+                    str(surah),'runtime pack is stale relative to authored text')
+            runtime=json.loads(raw)
+            require(runtime.get('format')==2 and runtime.get('surah')==surah,str(surah),'runtime identity differs')
+            rows=runtime['verses']
+            require(set(rows)=={str(a) for a in range(1,COUNTS[surah]+1)},str(surah),'runtime coordinates differ')
+            require(entry.get('ayahCount')==COUNTS[surah],str(surah),'manifest ayah count differs')
+        groups=words=0
+        for item in expanded:
+            ref=item['ref'];number=ref.split(':')[1]
+            stats=check_row(item,canonical)
+            for clause in item['clauses']:
+                for token in clause['arTokens']:
+                    require('baseMeaningScope' in token and 'baseMeaningSource' in token,
+                            ref,'export base meaning lacks scope/source')
+            totals.update(stats);totals['ayahs']+=1
+            groups+=stats['groups'];words+=len(canonical[ref])
+            if surah==1:
+                paragraph=' '.join(''.join(t for _,t in c['hindi']) for c in fatiha[number])
+                require(paragraph==item['fullAyahEasy'],ref,'Fatiha paragraph changed')
+                continue
+            runtime_row=rows[number]
+            require(runtime_row['wordCount']==len(canonical[ref]),ref,'runtime word count differs')
+            for key in ('fullAyahEasy','teacherSummary'):
+                require(runtime_row[key]==item[key],ref,'runtime/export '+key+' differs')
+            compact=[]
+            require(len(runtime_row['clauses'])==len(item['clauses']),ref,'runtime/export clause counts differ')
+            for source,expanded_clause in zip(runtime_row['clauses'],item['clauses']):
+                for link in source['links']:
+                    require(len(link)==5,ref,'runtime link lacks local note or base meaning')
+                    text(link[4],ref+'.baseMeaning')
+                clause={**source,'links':[link[:4] for link in source['links']],
+                        'startWord':source['links'][0][0],'endWord':source['links'][-1][1],
+                        'clauseHindi':''.join(t for _,t in source['hindi'])}
+                require(clause['clauseHindi']==expanded_clause['clauseHindi'],ref,'runtime/export clause text differs')
+                require(clause.get('connector')==expanded_clause.get('connector'),ref,'connector differs')
+                compact.append(clause)
+            check_row({**runtime_row,'ref':ref,'clauses':compact},canonical)
+        if surah>1:
+            require(groups==entry.get('alignmentGroups') and words==entry.get('wordCount'),
+                    str(surah),'manifest word/group count differs')
+    require(manifest.get('wordCount')==28113 and manifest.get('newWordCount')==28084,
+            'manifest','canonical word totals differ')
+    require(totals['ayahs']==1473,'runtime','incomplete default edition')
+    return dict(totals)
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
