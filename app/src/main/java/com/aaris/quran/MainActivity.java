@@ -91,8 +91,10 @@ public final class MainActivity extends Activity {
     }
     private static final class HadithDetailMeta {
         final HadithStore.Record record;final List<String> grades,references;
-        HadithDetailMeta(HadithStore.Record record,List<String> grades,List<String> references){
+        final HadithStore.Neighbors neighbors;
+        HadithDetailMeta(HadithStore.Record record,List<String> grades,List<String> references,HadithStore.Neighbors neighbors){
             this.record=record;
+            this.neighbors=neighbors;
             this.grades=grades==null?Collections.emptyList():grades;
             this.references=references==null?Collections.emptyList():references;
         }
@@ -762,9 +764,9 @@ public final class MainActivity extends Activity {
     private void renderHadithRecordsPage(LinearLayout page,String title,String collectionId,String bookId,String chapterId,int offset,List<HadithStore.Record> records,Runnable back){
         final int size=50,visibleCount=Math.min(size,records.size());boolean hasNext=records.size()>size;
         caption(page,"Records "+(visibleCount==0?0:offset+1)+"–"+(offset+visibleCount)+" · Offline");gap(page,12);
+        Runnable returnToPage=()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset,back);
         for(HadithStore.Record record:records.subList(0,visibleCount)){
-            Runnable returnToPage=()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset,back);
-            page.addView(settingsRow("hadith","Hadith "+record.number,()->hadithRecord(record.id,returnToPage)));gap(page,8);
+            page.addView(settingsRow("hadith","Hadith "+record.number,()->hadithRecord(record.id,bookId,chapterId,returnToPage)));gap(page,8);
         }
         if(visibleCount==0)caption(page,"No records in this section.");
         if(offset>0||hasNext){
@@ -795,36 +797,106 @@ public final class MainActivity extends Activity {
         }catch(RejectedExecutionException rejected){page.removeAllViews();caption(page,"Hadith browsing could not start. Please try again.");}
     }
 
-    private void hadithRecord(String id,Runnable back){
-        HadithStore store=app.hadith;if(store==null)return;
-        int generation=beginHadithBrowse();LinearLayout page=sheet("Hadith details",back);
-        page.addView(premiumLoading("Opening Hadith","Loading source text and local evidence…"));
-        try{
-            hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
-                try{
-                    HadithStore.Record record=store.record(id);
-                    final HadithDetailMeta detail=record==null?null:new HadithDetailMeta(
-                        record,store.grades(id),store.references(id));
-                    ui.post(()->{
-                        if(!liveHadithBrowse(generation,page))return;
-                        page.removeAllViews();
-                        if(detail==null){caption(page,"This Hadith record is not available in the installed edition.");return;}
-                        HadithStore.Record recordUi=detail.record;HadithStore.CollectionInfo info=store.collection(recordUi.collectionId);
-                        page.addView(label((info==null?"Hadith":info.nameEn)+" · "+recordUi.number));gap(page,10);
-                        ArabicText source=hadithArabic(recordUi.arabic,appearance.arabicSize);source.setTextIsSelectable(true);page.addView(source);gap(page,14);
-                        if(!detail.grades.isEmpty()){gap(page,12);page.addView(label("GRADING"));for(String grade:detail.grades)caption(page,grade);}
-                        if(!detail.references.isEmpty()){gap(page,12);page.addView(label("REFERENCES"));for(String ref:detail.references)caption(page,ref);}
-                        gap(page,12);caption(page,"Source record: "+recordUi.sourceRef+"\nPack: "+store.packId+" · "+store.contentVersion);
-                    });
-                }catch(Exception error){
-                    android.util.Log.w("AarisHadith","Hadith record could not open",error);
-                    ui.post(()->{if(liveHadithBrowse(generation,page)){page.removeAllViews();caption(page,"This Hadith record could not be opened. Please try again.");}});
-                }
-            });
-        }catch(RejectedExecutionException rejected){page.removeAllViews();caption(page,"Hadith browsing could not start. Please try again.");}
+    private void hadithRecord(String id,String bookId,String chapterId,Runnable back){
+        HadithStore store=app.hadith;
+        if(store!=null)new HadithRecordReader(store,bookId,chapterId,back).load(id);
     }
-    private void hadithRecord(String id){hadithRecord(id,null);}
+    private void hadithRecord(String id){hadithRecord(id,null,null,null);}
+    private final class HadithRecordReader {
+        private final HadithStore store;
+        private final String bookId,chapterId;
+        private final LinearLayout page;
+        private final View previous,next;
+        private final TextView position;
+        private HadithStore.Neighbors neighbors;
+        private boolean loading;
 
+        HadithRecordReader(HadithStore store,String bookId,String chapterId,Runnable back){
+            this.store=store;
+            this.bookId=bookId;
+            this.chapterId=chapterId;
+            LinearLayout footer=column(MainActivity.this);
+            View divider=new View(MainActivity.this);
+            divider.setBackgroundColor(Appearance.mix(appearance.effectiveSurface(),appearance.accent,.18f));
+            footer.addView(divider,new LinearLayout.LayoutParams(-1,dp(MainActivity.this,1)));
+            gap(footer,8);
+            LinearLayout navigation=row(MainActivity.this);
+            navigation.setGravity(Gravity.CENTER_VERTICAL);
+            previous=iconButton("back","Previous Hadith",()->step(false));
+            next=iconButton("next","Next Hadith",()->step(true));
+            int touchSize=dp(MainActivity.this,48);
+            navigation.addView(previous,new LinearLayout.LayoutParams(touchSize,touchSize));
+            position=text(MainActivity.this,"",14,INK);
+            position.setGravity(Gravity.CENTER);
+            position.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+            navigation.addView(position,new LinearLayout.LayoutParams(0,-2,1));
+            navigation.addView(next,new LinearLayout.LayoutParams(touchSize,touchSize));
+            footer.addView(navigation);
+            updateNavigation();
+            page=sheet("Hadith details",back,null,footer);
+            page.addView(premiumLoading("Opening Hadith","Loading source text and local evidence…"));
+        }
+        private void step(boolean forward){
+            if(loading||neighbors==null)return;
+            String id=forward?neighbors.nextId:neighbors.previousId;
+            if(id!=null)load(id);
+        }
+        private void load(String id){
+            int generation=beginHadithBrowse();
+            loading=true;
+            try{
+                hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
+                    try{
+                        HadithStore.Record record=store.record(id);
+                        HadithDetailMeta detail=record==null?null:new HadithDetailMeta(
+                            record,store.grades(id),store.references(id),store.neighbors(record,bookId,chapterId));
+                        ui.post(()->{
+                            if(!liveHadithBrowse(generation,page))return;
+                            loading=false;
+                            if(detail==null)showFailure("This Hadith record is not available in the installed edition.");
+                            else render(detail);
+                        });
+                    }catch(Exception error){
+                        android.util.Log.w("AarisHadith","Hadith record could not open",error);
+                        ui.post(()->{
+                            if(liveHadithBrowse(generation,page))showFailure("This Hadith record could not be opened. Please try again.");
+                        });
+                    }
+                });
+            }catch(RejectedExecutionException rejected){
+                showFailure("Hadith browsing could not start. Please try again.");
+            }
+        }
+        private void showFailure(String message){
+            loading=false;
+            if(neighbors!=null){toast(message);return;}
+            page.removeAllViews();
+            caption(page,message);
+        }
+        private void updateNavigation(){
+            boolean hasPrevious=neighbors!=null&&neighbors.previousId!=null;
+            boolean hasNext=neighbors!=null&&neighbors.nextId!=null;
+            previous.setEnabled(hasPrevious);
+            previous.setAlpha(hasPrevious?1f:.36f);
+            next.setEnabled(hasNext);
+            next.setAlpha(hasNext?1f:.36f);
+        }
+        private void render(HadithDetailMeta detail){
+            page.removeAllViews();
+            HadithStore.Record record=detail.record;
+            HadithStore.CollectionInfo info=store.collection(record.collectionId);
+            if(info!=null){page.addView(label(info.nameEn));gap(page,10);}
+            ArabicText source=hadithArabic(record.arabic,appearance.arabicSize);
+            source.setTextIsSelectable(true);page.addView(source);gap(page,14);
+            if(!detail.grades.isEmpty()){gap(page,12);page.addView(label("GRADING"));for(String grade:detail.grades)caption(page,grade);}
+            if(!detail.references.isEmpty()){gap(page,12);page.addView(label("REFERENCES"));for(String ref:detail.references)caption(page,ref);}
+            gap(page,12);caption(page,"Source record: "+record.sourceRef+"\nPack: "+store.packId+" · "+store.contentVersion);
+            ((ScrollView)page.getParent()).scrollTo(0,0);
+            position.setText("Hadith "+record.number);
+            neighbors=detail.neighbors;
+            updateNavigation();
+        }
+    }
     private void openWebsite(Uri uri){hideKeyboard();try{startActivity(new Intent(Intent.ACTION_VIEW,uri));}catch(ActivityNotFoundException e){toast("Install a browser to open this link");}}
     private int ambientItems(){int count=0;for(Recall.State state:learning.states().values())if(state.active&&content.hasRecallTarget(state.target)){ContentStore.Word w=content.word(state.target);if(w==null||w.hasGloss(language))count++;}return count;}
     private void ambientCard(LinearLayout page){
@@ -1987,7 +2059,8 @@ public final class MainActivity extends Activity {
 
     private LinearLayout sheet(String title){return sheet(title,null);}
     private LinearLayout sheet(String title,Runnable back){return sheet(title,back,null);}
-    private LinearLayout sheet(String title,Runnable back,String subtitle){
+    private LinearLayout sheet(String title,Runnable back,String subtitle){return sheet(title,back,subtitle,null);}
+    private LinearLayout sheet(String title,Runnable back,String subtitle,View footer){
         wordAudioPromptGeneration++;
         hidePeek();
         Dialog previous=activeDialog;activeDialog=null;if(previous!=null)previous.dismiss();
@@ -2015,9 +2088,22 @@ public final class MainActivity extends Activity {
         View close=iconButton("close","Close",dialog::dismiss);
         if(subtitle!=null)stylePaperIcon(close);
         bar.addView(close);outer.addView(bar);gap(outer,12);
-        ScrollView scroll=new ScrollView(this);scroll.setFillViewport(false);LinearLayout inside=column(this);scroll.addView(inside);outer.addView(scroll,new LinearLayout.LayoutParams(-1,-2));
+        ScrollView scroll=new ScrollView(this);scroll.setFillViewport(false);LinearLayout inside=column(this);scroll.addView(inside);
+        if(footer==null)outer.addView(scroll,new LinearLayout.LayoutParams(-1,-2));
+        else{
+            outer.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
+            outer.addView(footer,new LinearLayout.LayoutParams(-1,-2));
+        }
         dialog.setContentView(outer);Window w=dialog.getWindow();if(w!=null){w.setBackgroundDrawableResource(android.R.color.transparent);w.setDimAmount(.4f);w.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);w.setGravity(Gravity.BOTTOM);w.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);}
-        dialog.show();Glass.revealSheet(outer);if(w!=null){w.setLayout(-1,-2);int max=(int)(getResources().getDisplayMetrics().heightPixels*.82);outer.post(()->{if(outer.getHeight()>max)w.setLayout(-1,max);});}
+        dialog.show();Glass.revealSheet(outer);
+        if(w!=null){
+            int max=(int)(getResources().getDisplayMetrics().heightPixels*.82);
+            if(footer!=null)w.setLayout(-1,max);
+            else{
+                w.setLayout(-1,-2);
+                outer.post(()->{if(outer.getHeight()>max)w.setLayout(-1,max);});
+            }
+        }
         return inside;
     }
     private void wordDetails(ContentStore.Word word){
