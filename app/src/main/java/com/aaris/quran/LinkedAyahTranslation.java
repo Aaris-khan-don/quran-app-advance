@@ -196,12 +196,17 @@ final class LinkedAyahTranslation extends LinearLayout {
         text.setTextDirection(TEXT_DIRECTION_LTR);
         text.setGravity(Gravity.START);
     }
-    private void showGloss(ContentStore.Word word, String meaning) {
-        SpannableStringBuilder text = new SpannableStringBuilder(BidiFormatter.getInstance(false).unicodeWrap(word.arabic));
+    private void showGloss(Target target) {
+        StringBuilder phrase = new StringBuilder();
+        for (int position = target.link.firstWord; position <= target.link.lastWord; position++) {
+            if (phrase.length() > 0) phrase.append(' ');
+            phrase.append(wordAt(position).arabic);
+        }
+        SpannableStringBuilder text = new SpannableStringBuilder(BidiFormatter.getInstance(false).unicodeWrap(phrase.toString()));
         int arabicEnd = text.length();
         text.setSpan(new ForegroundColorSpan(wordColor), 0, arabicEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         text.setSpan(new RelativeSizeSpan(1.22f), 0, arabicEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-        text.append("  ·  ").append(meaning);
+        text.append("  ·  ").append(target.link.gloss);
         gloss.setText(text);
     }
     private ContentStore.Word wordAt(int position) { return words.get(position - 1); }
@@ -277,7 +282,8 @@ final class LinkedAyahTranslation extends LinearLayout {
                 clearSelection();
                 return false;
             }
-            arabic.flipMeaning(word, next.link.gloss, clauseColor, wordColor);
+            arabic.flipAlignedMeaning(wordAt(next.link.firstWord).start, wordAt(next.link.lastWord).end,
+                    next.link.gloss, clauseColor, wordColor);
             if (!pinned) scheduleClear();
             return false;
         }
@@ -290,8 +296,12 @@ final class LinkedAyahTranslation extends LinearLayout {
         translation.invalidate();
         arabic.selectAligned(wordAt(passage.first).start, wordAt(passage.last).end,
                 wordAt(next.link.firstWord).start, wordAt(next.link.lastWord).end, clauseColor, wordColor);
-        showGloss(word, next.link.gloss);
-        note.setText(next.link.teacherNote.isEmpty() ? passage.clause.note : next.link.teacherNote);
+        showGloss(next);
+        String learningNote = next.link.teacherNote.isEmpty() ? passage.clause.note : next.link.teacherNote;
+        if (next.link.firstWord == next.link.lastWord && !next.link.baseMeaning.equals(next.link.gloss)) {
+            learningNote = "आम अर्थ: " + next.link.baseMeaning + "\n" + learningNote;
+        }
+        note.setText(learningNote);
         note.setVisibility(pinned ? VISIBLE : GONE);
         details.setVisibility(pinned ? VISIBLE : GONE);
         explanation.setVisibility(VISIBLE);
