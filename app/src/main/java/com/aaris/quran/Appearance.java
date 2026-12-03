@@ -12,10 +12,11 @@ import java.util.Map;
 final class Appearance {
     static final int TEXT_PLAIN=0,TEXT_SOFT=1,TEXT_GLASS=2,TEXT_FOIL=3;
     static final String[] TEXT_FINISHES={"Plain","Soft","Glass","Foil"};
+    private static final int IVORY_PAPER = 12;
     static final String[] PRESETS={
         "Moonlit Emerald","Light Parchment","Rose Dusk","Ivory Mint","Moonlit Sapphire",
         "Amethyst Night","Copper Noir","Arctic Teal","Pearl Lilac","Sandstone Olive",
-        "Graphite Cyan","Plum Rose"
+        "Graphite Cyan","Plum Rose","Ivory Paper"
     };
     static final String[] FONTS={"Amiri Quran","Amiri Naskh","Amiri Naskh Bold","Scheherazade New","Lateef","Harmattan","Noto Naskh Arabic","Noto Kufi Arabic"};
     private static final String[] FONT_FILES={"AmiriQuran.ttf","Amiri-Regular.ttf","Amiri-Bold.ttf","ScheherazadeNew-Regular.ttf","Lateef-Regular.ttf","Harmattan-Regular.ttf","NotoNaskhArabic.ttf","NotoKufiArabic.ttf"};
@@ -29,7 +30,14 @@ final class Appearance {
     boolean glass=true,textGlass=false,gradient=true,reducedEffects=false;
     String name=PRESETS[0];
     private static final Map<Integer,Typeface> fonts=new HashMap<>();
-    static Appearance load(Context context){return decode(context.getSharedPreferences("appearance",0).getString("current","{}"));}
+    static Appearance load(Context context) {
+        String saved = context.getSharedPreferences("appearance", 0).getString("current", null);
+        if (saved != null) return decode(saved);
+        Appearance appearance = new Appearance();
+        appearance.preset(IVORY_PAPER);
+        return appearance;
+    }
+    boolean isIvoryPaper() { return PRESETS[IVORY_PAPER].equals(name) && luminance(surface) > .6; }
     static Appearance decode(String raw){
         Appearance a=new Appearance();try{JSONObject j=new JSONObject(raw);
             a.background=j.optInt("background",a.background)|0xff000000;a.surface=j.optInt("surface",a.surface)|0xff000000;
@@ -158,13 +166,21 @@ final class Appearance {
                 glassStrength=84;borderStrength=70;glow=1;textSheen=18;
                 textDepth=1;shadowStrength=14;shadowSoftness=6;corners=28;
                 break;
-            default: // Plum Rose: rich plum with rose accent and soft ivory scripture.
+            case 11: // Plum Rose: rich plum with rose accent and soft ivory scripture.
                 palette(0xff1b0c18,0xff3b1a35,0xfff08bb9,0xfffff0f8,0xfff2d7e7,0xff501f45);
                 appText=0xffffedf7;buttonColor=0xff48203f;
                 font=0;arabicSize=38;translationSize=18;spacing=11;
                 glass=true;textGlass=true;gradient=true;scene=3;opacity=84;
                 glassStrength=88;borderStrength=72;glow=1;textSheen=24;
                 textDepth=1;shadowStrength=14;shadowSoftness=7;corners=30;
+                break;
+            default: // Ivory Paper
+                palette(0xfff7f2e8, 0xfffffcf5, 0xff145a49, 0xff152c23, 0xff253a31, 0xfff7f2e8);
+                appText=0xff163129;buttonColor=0xfffbf7ed;
+                arabicSize=36;translationSize=18;spacing=7;opacity=100;corners=19;
+                glass=false;textGlass=false;gradient=false;scene=0;
+                glassStrength=0;borderStrength=68;glow=0;textSheen=0;
+                textDepth=0;shadowStrength=0;shadowSoftness=0;
                 break;
         }
         textFinish=textGlass?TEXT_GLASS:TEXT_PLAIN;
