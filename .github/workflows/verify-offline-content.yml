@@ -14,6 +14,10 @@ on:
       - '.github/workflows/release-build.yml'
       - 'tools/**'
       - 'source-vault/translations/**'
+      - 'source-vault/easy-hindi/**'
+      - 'app/src/main/assets/easy-hindi/**'
+      - 'app/src/main/assets/fatiha-hindi.json'
+      - 'data/easy-hindi/**'
       - 'source-vault/hadith/hadeethenc/**'
       - 'source-vault/hadith/open-hadith-data/**'
       - 'build.gradle'
@@ -35,6 +39,10 @@ on:
       - '.github/workflows/release-build.yml'
       - 'tools/**'
       - 'source-vault/translations/**'
+      - 'source-vault/easy-hindi/**'
+      - 'app/src/main/assets/easy-hindi/**'
+      - 'app/src/main/assets/fatiha-hindi.json'
+      - 'data/easy-hindi/**'
       - 'source-vault/hadith/hadeethenc/**'
       - 'source-vault/hadith/open-hadith-data/**'
       - 'build.gradle'
@@ -115,6 +123,8 @@ jobs:
             ANDROID_HOME="${ANDROID_HOME:-}" RUNNER_TEMP="$RUNNER_TEMP" \
             bash -euo pipefail <<'OFFLINE'
           python3 tools/build_content.py
+          python3 tools/validate_easy_hindi.py
+          python3 tools/test_easy_hindi_validation.py
           python3 tools/prepare_open_hadith_data.py
           python3 tools/build_hadith.py --source build/generated/hadith-source
           ANDROID_JAR="${ANDROID_HOME:-}/platforms/android-35/android.jar"
