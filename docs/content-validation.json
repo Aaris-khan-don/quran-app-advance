@@ -3,8 +3,18 @@
     "surahs": 114,
     "ayahs": 6236,
     "words": 77881,
-    "source_aligned_words": 77766,
-    "unmapped_ayah_count": 9
+    "source_aligned_words": 77781,
+    "audio_alignment_words": 77326,
+    "audio_deferred_text_aligned_words": 7,
+    "unmapped_ayah_count": 7,
+    "backup_quran_verified_ayahs": 6229,
+    "backup_quran_unverified_ayahs": 7
+  },
+  "backup_source": {
+    "name": "Data Quran mirror of Quran.com Uthmani word text",
+    "commit": "023b2f59edcf5cea0f4218a50039c6e6fc7154bc",
+    "sha256": "c80daa2598285477d9333d7e387372c388b3649b67c668c664921c6a62decfa9",
+    "policy": "SECOND_SOURCE_VERIFICATION_ONLY; TANZIL_REMAINS_CANONICAL"
   },
   "unmapped": [
     {
@@ -48,19 +58,7 @@
       "source_words": 4,
       "gloss_words": 4,
       "reason": "word count or Arabic parity mismatch; no body gloss attached"
-    },
-    {
-      "ayah": "Q:95:1",
-      "source_words": 6,
-      "gloss_words": 2,
-      "reason": "word count or Arabic parity mismatch; no body gloss attached"
-    },
-    {
-      "ayah": "Q:97:1",
-      "source_words": 9,
-      "gloss_words": 5,
-      "reason": "word count or Arabic parity mismatch; no body gloss attached"
     }
   ],
-  "policy": "Fail closed per ayah; never shift word mappings after a mismatch."
+  "policy": "Fail closed per ayah; never shift word mappings after a mismatch. The Quran.com/Data-Quran word text is a second-source verification lane only and never overwrites canonical Tanzil display text. Text-aligned words excluded from the pinned audio v1 identity remain explicitly marked until replacement audio containers are published."
 }
