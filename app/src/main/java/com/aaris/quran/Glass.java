@@ -3,6 +3,7 @@ package com.aaris.quran;
 import android.content.Context;
 import android.graphics.*;
 import android.graphics.drawable.Drawable;
+import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.RippleDrawable;
 import android.content.res.ColorStateList;
 import android.animation.*;
@@ -42,7 +43,7 @@ final class Glass {
             if(cachedAccent!=appearance.accent||cachedBackground!=appearance.background||cachedEnd!=appearance.gradientEnd||cachedScene!=appearance.scene||cachedStrength!=appearance.sceneStrength||cachedGradientAngle!=appearance.gradientAngle)onSizeChanged(getWidth(),getHeight(),getWidth(),getHeight());
             canvas.drawColor(BACKGROUND);
             if(!highContrast&&appearance.rendersGradient()&&backgroundGradient!=null){paint.setShader(backgroundGradient);canvas.drawRect(0,0,getWidth(),getHeight(),paint);}
-            if(!highContrast&&!appearance.reducedEffects&&ambient!=null){paint.setShader(ambient);canvas.drawRect(0,0,getWidth(),getHeight(),paint);}
+            if(!highContrast&&!appearance.reducedEffects&&!appearance.isIvoryPaper()&&ambient!=null){paint.setShader(ambient);canvas.drawRect(0,0,getWidth(),getHeight(),paint);}
             if(!highContrast&&!appearance.reducedEffects&&appearance.scene>0)drawScene(canvas);
         }
         private void drawScene(Canvas canvas){
@@ -258,8 +259,11 @@ final class Glass {
             int[] colors=new int[]{(highlight&0xffffff)|(cardAlpha<<24),(base&0xffffff)|(cardAlpha<<24)};
             fill=new LinearGradient(outer.left,outer.top,outer.right,outer.bottom,colors,null,Shader.TileMode.CLAMP);
             int border=appearance.effectiveBorderStrength();
+            int rimColor = appearance.isIvoryPaper() ? 0x00a78655 : appearance.accent & 0xffffff;
+            int rimTop = (appearance.isIvoryPaper() ? 164 : 112) * border / 100;
+            int rimBottom = (appearance.isIvoryPaper() ? 118 : 23) * border / 100;
             rim=new LinearGradient(outer.left,outer.top,outer.right,outer.bottom,
-                new int[]{(appearance.accent&0xffffff)|((112*border/100)<<24),(appearance.accent&0xffffff)|((23*border/100)<<24)},null,Shader.TileMode.CLAMP);
+                new int[]{rimColor|(rimTop<<24),rimColor|(rimBottom<<24)},null,Shader.TileMode.CLAMP);
         }
         @Override public void draw(Canvas canvas){
             if(fill==null||outer.isEmpty())return;
@@ -274,7 +278,7 @@ final class Glass {
             p.setStyle(Paint.Style.STROKE);p.setStrokeWidth(stroke);p.setShader(rim);p.setAlpha(opacity);
             canvas.drawRoundRect(outer,radius,radius,p);p.setShader(null);
             int border=appearance.effectiveBorderStrength();
-            if(!solid&&!appearance.reducedEffects&&border>0&&(kind==Kind.MUSHAF||kind==Kind.HERO)){
+            if(!solid&&!appearance.reducedEffects&&!appearance.isIvoryPaper()&&border>0&&(kind==Kind.MUSHAF||kind==Kind.HERO)){
                 p.setColor(0xFF8EA18F);p.setAlpha(18*opacity*border/255/100);p.setStrokeWidth(stroke*.6f);
                 canvas.drawRoundRect(inner,Math.max(0,radius-inset),Math.max(0,radius-inset),p);
             }
@@ -327,7 +331,8 @@ final class Glass {
                 case "focus":c.drawLine(4,9,4,4,p);c.drawLine(4,4,9,4,p);c.drawLine(15,4,20,4,p);c.drawLine(20,4,20,9,p);c.drawLine(20,15,20,20,p);c.drawLine(20,20,15,20,p);c.drawLine(9,20,4,20,p);c.drawLine(4,20,4,15,p);c.drawCircle(12,12,2.5f,p);break;
                 case "plus":c.drawLine(12,4,12,20,p);c.drawLine(4,12,20,12,p);break;
                 case "repeat":c.drawArc(4,5,20,17,205,245,false,p);c.drawLine(5,7,5,3,p);c.drawLine(5,3,9,3,p);c.drawArc(4,7,20,19,25,245,false,p);c.drawLine(19,17,19,21,p);c.drawLine(19,21,15,21,p);break;
-                case "text":c.drawLine(4,6,14,6,p);c.drawLine(9,6,9,19,p);c.drawLine(17,10,21,10,p);c.drawLine(19,10,19,19,p);break;
+                case "text":a.moveTo(2,19);a.lineTo(7,5);a.lineTo(12,19);c.drawPath(a,p);c.drawLine(4,14,10,14,p);
+                    c.drawOval(14,11,21,19,p);c.drawLine(21,11,21,19,p);break;
                 case "more":p.setStyle(Paint.Style.FILL);for(int i=0;i<3;i++)c.drawCircle(5+i*7,12,1.25f,p);break;
                 default:p.setStyle(Paint.Style.FILL);for(int i=0;i<3;i++)c.drawCircle(5+i*7,12,1f,p);
             }c.restore();
@@ -336,6 +341,17 @@ final class Glass {
     static Drawable touch(Context c,Surface.Kind kind,boolean solid){
         int ripple=(appearance.accent&0x00ffffff)|0x24000000;
         return new RippleDrawable(ColorStateList.valueOf(ripple),new Surface(c,kind,solid),new Surface(c,Surface.Kind.PRIMARY,true));
+    }
+    static Drawable roundedTouch(Context context, int fill, int border, int radiusDp) {
+        float radius = dp(context, radiusDp);
+        GradientDrawable background = new GradientDrawable();
+        background.setColor(fill);
+        background.setCornerRadius(radius);
+        if (border != Color.TRANSPARENT) background.setStroke(dp(context, 1), border);
+        GradientDrawable mask = new GradientDrawable();
+        mask.setColor(Color.WHITE);
+        mask.setCornerRadius(radius);
+        return new RippleDrawable(ColorStateList.valueOf((appearance.accent & 0xffffff) | 0x24000000), background, mask);
     }
     private static boolean motionEnabled(){return !appearance.reducedEffects&&ValueAnimator.areAnimatorsEnabled();}
     static <T extends View> T motion(T view){

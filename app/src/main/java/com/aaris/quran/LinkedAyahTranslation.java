@@ -2,19 +2,23 @@ package com.aaris.quran;
 
 import android.animation.ValueAnimator;
 import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
+import android.text.BidiFormatter;
 import android.text.Layout;
-import android.text.Spannable;
 import android.text.SpannableStringBuilder;
 import android.text.Spanned;
 import android.text.TextPaint;
 import android.text.method.LinkMovementMethod;
-import android.text.style.BackgroundColorSpan;
 import android.text.style.ClickableSpan;
+import android.text.style.ForegroundColorSpan;
+import android.text.style.RelativeSizeSpan;
 import android.view.Gravity;
 import android.view.View;
 import android.view.accessibility.AccessibilityManager;
+import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import java.util.HashMap;
@@ -40,7 +44,7 @@ final class LinkedAyahTranslation extends LinearLayout {
     private final Runnable endSelection = this::clearSelection;
     private Target selected;
     private ContentStore.Word selectedWord;
-    private BackgroundColorSpan hindiHighlight;
+    private final RoundedTextHighlight highlight;
     private boolean pinned;
 
     private static final class Passage {
@@ -84,11 +88,20 @@ final class LinkedAyahTranslation extends LinearLayout {
         this.appearance = appearance;
         setOrientation(VERTICAL);
         setLayoutDirection(LAYOUT_DIRECTION_LTR);
+        highlight = new RoundedTextHighlight(context);
         int surface = appearance.effectiveSurface();
-        clauseColor = Appearance.mix(surface, appearance.accent, highContrast ? .22f : .075f);
+        clauseColor = Appearance.mix(surface, appearance.accent, highContrast ? .22f : .10f);
         wordColor = Appearance.readableAcross(appearance.accent, surface, clauseColor);
         translationColor = Appearance.readableAcross(appearance.translationInk(), surface, clauseColor);
-        translation = text(appearance.translationSize, translationColor);
+        translation = new TextView(context) {
+            @Override protected void onDraw(Canvas canvas) {
+                Target active = selected;
+                if (active != null) highlight.draw(canvas, this, active.passage.textStart, active.passage.textEnd, clauseColor);
+                super.onDraw(canvas);
+            }
+        };
+        styleText(translation, appearance.translationSize, translationColor);
+        translation.setPadding(Glass.dp(context, 3), 0, Glass.dp(context, 3), 0);
         translation.setLineSpacing(Glass.dp(context, 4), 1.12f);
         translation.setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
         translation.setHighlightColor(0x00000000);
@@ -126,22 +139,42 @@ final class LinkedAyahTranslation extends LinearLayout {
 
         explanation = new LinearLayout(context);
         explanation.setOrientation(VERTICAL);
-        explanation.setPadding(Glass.dp(context, 12), Glass.dp(context, 8), Glass.dp(context, 12), Glass.dp(context, 8));
         GradientDrawable background = new GradientDrawable();
-        background.setCornerRadius(Glass.dp(context, 12));
+        background.setCornerRadius(Glass.dp(context, Math.min(appearance.corners, 16)));
         background.setColor(clauseColor);
+        background.setStroke(Glass.dp(context, 1), Appearance.mix(surface, appearance.accent, .22f));
         explanation.setBackground(background);
         LayoutParams explanationSize = new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT);
         explanationSize.topMargin = Glass.dp(context, 9);
         addView(explanation, explanationSize);
-        gloss = text(Math.max(15, appearance.translationSize - 1), wordColor);
+
+        LinearLayout summary = new LinearLayout(context);
+        summary.setGravity(Gravity.CENTER_VERTICAL);
+        explanation.addView(summary, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+        gloss = text(Math.max(15, appearance.translationSize - 1), translationColor);
+        gloss.setPadding(Glass.dp(context, 12), Glass.dp(context, 5), 0, Glass.dp(context, 5));
         gloss.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
-        explanation.addView(gloss);
+        summary.addView(gloss, new LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
+        String clearLabel = "Clear word highlight";
+        FrameLayout clear = new FrameLayout(context);
+        clear.setContentDescription(clearLabel);
+        clear.setTooltipText(clearLabel);
+        clear.setFocusable(true);
+        clear.setBackground(Glass.roundedTouch(context, Color.TRANSPARENT, Color.TRANSPARENT, 12));
+        Glass.Icon close = new Glass.Icon(context, "close");
+        close.color = wordColor;
+        int glyph = Glass.dp(context, 19);
+        clear.addView(close, new FrameLayout.LayoutParams(glyph, glyph, Gravity.CENTER));
+        clear.setOnClickListener(view -> clearSelection());
+        summary.addView(clear, new LayoutParams(Glass.dp(context, 48), Glass.dp(context, 48)));
+
         note = text(Math.max(14, appearance.translationSize - 2), translationColor);
+        note.setPadding(Glass.dp(context, 12), 0, Glass.dp(context, 12), 0);
         note.setLineSpacing(Glass.dp(context, 2), 1.08f);
         explanation.addView(note);
         details = text(14, wordColor);
         details.setText("और समझें");
+        details.setPadding(Glass.dp(context, 12), 0, Glass.dp(context, 12), 0);
         details.setMinHeight(Glass.dp(context, 48));
         details.setGravity(Gravity.CENTER_VERTICAL | Gravity.START);
         details.setFocusable(true);
@@ -155,14 +188,24 @@ final class LinkedAyahTranslation extends LinearLayout {
 
     private TextView text(float size, int color) {
         TextView text = new TextView(getContext());
+        styleText(text, size, color);
+        return text;
+    }
+    private static void styleText(TextView text, float size, int color) {
         text.setTextSize(size);
         text.setTextColor(color);
         text.setTextLocale(Locale.forLanguageTag("hi-IN"));
         text.setTextDirection(TEXT_DIRECTION_LTR);
         text.setGravity(Gravity.START);
-        return text;
     }
-
+    private void showGloss(ContentStore.Word word, String meaning) {
+        SpannableStringBuilder text = new SpannableStringBuilder(BidiFormatter.getInstance(false).unicodeWrap(word.arabic));
+        int arabicEnd = text.length();
+        text.setSpan(new ForegroundColorSpan(wordColor), 0, arabicEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        text.setSpan(new RelativeSizeSpan(1.22f), 0, arabicEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        text.append("  ·  ").append(meaning);
+        gloss.setText(text);
+    }
     private ContentStore.Word wordAt(int position) { return words.get(position - 1); }
 
     boolean select(ContentStore.Word word, boolean fromArabic, boolean hold) {
@@ -184,14 +227,10 @@ final class LinkedAyahTranslation extends LinearLayout {
         selected = next;
         selectedWord = word;
         Passage passage = next.passage;
-        Spannable text = (Spannable) translation.getText();
-        if (hindiHighlight != null) text.removeSpan(hindiHighlight);
-        hindiHighlight = new BackgroundColorSpan(clauseColor);
-        text.setSpan(hindiHighlight, passage.textStart, passage.textEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         translation.invalidate();
         arabic.selectAligned(wordAt(passage.first).start, wordAt(passage.last).end,
                 wordAt(next.link.firstWord).start, wordAt(next.link.lastWord).end, clauseColor, wordColor);
-        gloss.setText(next.link.gloss);
+        showGloss(word, next.link.gloss);
         note.setText(passage.clause.note);
         note.setVisibility(pinned ? VISIBLE : GONE);
         details.setVisibility(pinned ? VISIBLE : GONE);
@@ -222,8 +261,6 @@ final class LinkedAyahTranslation extends LinearLayout {
         selected = null;
         selectedWord = null;
         pinned = false;
-        ((Spannable) translation.getText()).removeSpan(hindiHighlight);
-        hindiHighlight = null;
         translation.invalidate();
         arabic.select(null);
         explanation.animate().cancel();

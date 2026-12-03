@@ -6,13 +6,11 @@ import android.graphics.Typeface;
 import android.graphics.Rect;
 import android.graphics.Canvas;
 import android.graphics.Paint;
-import android.graphics.Path;
 import android.graphics.RectF;
 import android.util.TypedValue;
 import android.view.accessibility.AccessibilityManager;
 import android.text.*;
 import android.text.style.ClickableSpan;
-import android.text.style.BackgroundColorSpan;
 import android.text.method.LinkMovementMethod;
 import android.view.*;
 import com.aaris.quran.core.Ayah;
@@ -21,14 +19,15 @@ import java.util.*;
 /** Android's text layout owns shaping and wrapping; spans retain exact source word ranges. */
 final class QuranText extends ArabicText {
     interface Listener { void onWord(ContentStore.Word word,QuranText owner); }
-    private BackgroundColorSpan selected,pressedHighlight;
+    private final RoundedTextHighlight highlight;
+    private int clauseStart = -1, clauseEnd = -1, clauseInk;
+    private int flippedStart = -1, flippedEnd = -1;
     private Listener wordListener, holdListener;
     private int linkedStart = -1, linkedEnd = -1, linkedInk;
     private final Paint flipPanel = new Paint(Paint.ANTI_ALIAS_FLAG);
-    private final Path flipPath = new Path();
     private final RectF flipBounds = new RectF();
     private StaticLayout flipText;
-    private int flipBackground, flipMask;
+    private int flipBackground;
     private final Runnable closeFlip = this::closeMeaningFlip;
     private final String source;
     private final int touchSlop;
@@ -46,7 +45,7 @@ final class QuranText extends ArabicText {
     };
     @SuppressLint("WrongConstant") // SDK 35 annotates this API with LineBreaker constants that are unavailable below API 29.
     QuranText(Context c,Typeface font,Ayah ayah,List<ContentStore.Word> words,float size,Listener listener) {
-        super(c);wordListener=listener;source=ayah.arabic;touchSlop=ViewConfiguration.get(c).getScaledTouchSlop();setTypeface(font);setTextSize(size);
+        super(c);highlight=new RoundedTextHighlight(c);wordListener=listener;source=ayah.arabic;touchSlop=ViewConfiguration.get(c).getScaledTouchSlop();setTypeface(font);setTextSize(size);
         setTextDirection(View.TEXT_DIRECTION_RTL);setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         setGravity(Gravity.START);setIncludeFontPadding(true);setLineSpacing(Glass.dp(c,10),1.08f);
         setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE);setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
@@ -90,9 +89,14 @@ final class QuranText extends ArabicText {
 
         @Override public void onClick(View widget) { wordListener.onWord(word, QuranText.this); }
         @Override public void updateDrawState(TextPaint paint) {
+            boolean flipped = start == flippedStart && end == flippedEnd;
             boolean matched = start >= linkedStart && end <= linkedEnd;
-            paint.setColor(matched ? linkedInk : getCurrentTextColor());
-            paint.setUnderlineText(matched);
+            paint.setColor(flipped ? 0x00000000 : matched ? linkedInk : getCurrentTextColor());
+            paint.setUnderlineText(matched && !flipped);
+            if (flipped) {
+                paint.setShader(null);
+                paint.clearShadowLayer();
+            }
         }
     }
     private WordSpan spanAt(MotionEvent event){
@@ -110,16 +114,9 @@ final class QuranText extends ArabicText {
     }
     private void clearPress(){
         removeCallbacks(longPress);
-        CharSequence value=getText();if(pressedHighlight!=null&&value instanceof Spannable)((Spannable)value).removeSpan(pressedHighlight);
-        pressedHighlight=null;pressedSpan=null;setPressed(false);invalidate();
-    }
-    private void showPress(WordSpan span){
-        CharSequence value=getText();if(span==null||!(value instanceof Spannable))return;
-        Spannable text=(Spannable)value;int start=text.getSpanStart(span),end=text.getSpanEnd(span);
-        if(start<0||end<=start)return;
-        if(pressedHighlight!=null)text.removeSpan(pressedHighlight);
-        pressedHighlight=new BackgroundColorSpan(Glass.WORD_HIGHLIGHT);
-        text.setSpan(pressedHighlight,start,end,Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);invalidate();
+        pressedSpan=null;
+        setPressed(false);
+        invalidate();
     }
     @Override public boolean onTouchEvent(MotionEvent event){
         switch(event.getActionMasked()){
@@ -127,7 +124,7 @@ final class QuranText extends ArabicText {
                 removeCallbacks(longPress);longPressTriggered=false;
                 pressedSpan=spanAt(event);downX=event.getX();downY=event.getY();
                 if(pressedSpan==null)return false;
-                setPressed(true);showPress(pressedSpan);postDelayed(longPress,ViewConfiguration.getLongPressTimeout());return true;
+                setPressed(true);invalidate();postDelayed(longPress,ViewConfiguration.getLongPressTimeout());return true;
             case MotionEvent.ACTION_MOVE:
                 if(pressedSpan==null)return longPressTriggered;
                 if(Math.abs(event.getX()-downX)>touchSlop||Math.abs(event.getY()-downY)>touchSlop){
@@ -151,25 +148,26 @@ final class QuranText extends ArabicText {
     }
     @Override public boolean performClick(){super.performClick();return true;}
     void select(ContentStore.Word word) {
-        linkedStart=linkedEnd=-1;
+        linkedStart = linkedEnd = -1;
         closeMeaningFlip();
-        Spannable value=(Spannable)getText();if(selected!=null)value.removeSpan(selected);selected=null;
-        Selection.removeSelection(value);
-        setWordHighlighted(word!=null);
-        if(word!=null){selected=new BackgroundColorSpan(Glass.WORD_HIGHLIGHT);value.setSpan(selected,
-            source.offsetByCodePoints(0,word.start),source.offsetByCodePoints(0,word.end),Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);}
+        Selection.removeSelection((Spannable)getText());
+        clauseStart = word == null ? -1 : source.offsetByCodePoints(0, word.start);
+        clauseEnd = word == null ? -1 : source.offsetByCodePoints(0, word.end);
+        clauseInk = Glass.WORD_HIGHLIGHT;
+        setWordHighlighted(word != null);
+        invalidate();
     }
     void selectAligned(int phraseStart, int phraseEnd, int wordStart, int wordEnd, int background, int ink) {
         select(null);
         linkedStart = source.offsetByCodePoints(0, wordStart);
         linkedEnd = source.offsetByCodePoints(0, wordEnd);
         linkedInk = ink;
-        selected = new BackgroundColorSpan(background);
-        ((Spannable) getText()).setSpan(selected, source.offsetByCodePoints(0, phraseStart),
-                source.offsetByCodePoints(0, phraseEnd), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        clauseStart = source.offsetByCodePoints(0, phraseStart);
+        clauseEnd = source.offsetByCodePoints(0, phraseEnd);
+        clauseInk = background;
         setWordHighlighted(true);
+        invalidate();
     }
-
     boolean isMeaningFlipped() { return flipText != null; }
 
     void flipMeaning(ContentStore.Word word, String meaning, int background, int ink) {
@@ -177,16 +175,13 @@ final class QuranText extends ArabicText {
         if (layout == null) return;
         int start = source.offsetByCodePoints(0, word.start);
         int end = source.offsetByCodePoints(0, word.end);
-        if (layout.getLineForOffset(start) != layout.getLineForOffset(end - 1)) return;
-        flipPath.reset();
-        layout.getSelectionPath(start, end, flipPath);
-        flipPath.computeBounds(flipBounds, true);
+        int line = layout.getLineForOffset(start);
+        if (line != layout.getLineForOffset(end - 1) || !highlight.boundsForLine(layout, start, end, line, flipBounds)) return;
         flipBounds.offset(getTotalPaddingLeft(), getTotalPaddingTop());
         int inset = Glass.dp(getContext(), 2);
         int width = (int) flipBounds.width() - 2 * inset;
         if (width < Glass.dp(getContext(), 22)) return;
-        flipMask = background;
-        flipBackground = Appearance.mix(background, ink, .15f);
+        flipBackground = Appearance.mix(background, ink, .12f);
         TextPaint paint = new TextPaint(Paint.ANTI_ALIAS_FLAG);
         paint.setColor(Appearance.readable(ink, flipBackground));
         paint.setTextLocale(java.util.Locale.forLanguageTag("hi-IN"));
@@ -203,6 +198,8 @@ final class QuranText extends ArabicText {
                     .setAlignment(Layout.Alignment.ALIGN_CENTER)
                     .setTextDirection(TextDirectionHeuristics.LTR).setIncludePad(true).build();
             if (candidate.getLineCount() <= 2 && candidate.getHeight() <= flipBounds.height() - 2 * inset) {
+                flippedStart = start;
+                flippedEnd = end;
                 flipText = candidate;
                 break;
             }
@@ -223,17 +220,18 @@ final class QuranText extends ArabicText {
         removeCallbacks(closeFlip);
         if (flipText != null) {
             flipText = null;
+            flippedStart = flippedEnd = -1;
             invalidate();
         }
     }
 
     @Override protected void onDraw(Canvas canvas) {
+        highlight.draw(canvas, this, clauseStart, clauseEnd, clauseInk);
+        if (pressedSpan != null) highlight.draw(canvas, this, pressedSpan.start, pressedSpan.end, Glass.WORD_HIGHLIGHT);
         super.onDraw(canvas);
         if (flipText == null) return;
         int saved = canvas.save();
         canvas.clipRect(flipBounds);
-        flipPanel.setColor(flipMask);
-        canvas.drawRect(flipBounds, flipPanel);
         flipPanel.setColor(flipBackground);
         float radius = Glass.dp(getContext(), 6);
         float halfHeight = flipText.getHeight() / 2f + radius;
