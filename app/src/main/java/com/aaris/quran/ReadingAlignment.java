@@ -86,6 +86,14 @@ final class ReadingAlignment {
 
     Map<Integer, String> texts() { return Collections.unmodifiableMap(texts); }
 
+    static String sha256(byte[] raw) throws java.security.NoSuchAlgorithmException {
+        StringBuilder digest = new StringBuilder();
+        for (byte value : MessageDigest.getInstance("SHA-256").digest(raw)) {
+            digest.append(String.format(java.util.Locale.ROOT, "%02x", value & 0xff));
+        }
+        return digest.toString();
+    }
+
     static ReadingAlignment loadSurah(Context context, int surah, int expectedCount, String expectedHash) {
         if (surah == 1) return loadFatiha(context);
         String path = String.format(java.util.Locale.ROOT, "easy-hindi/%03d.json", surah);
@@ -94,11 +102,7 @@ final class ReadingAlignment {
             byte[] chunk = new byte[8192];
             for (int read; (read = stream.read(chunk)) != -1; ) bytes.write(chunk, 0, read);
             byte[] raw = bytes.toByteArray();
-            StringBuilder digest = new StringBuilder();
-            for (byte value : MessageDigest.getInstance("SHA-256").digest(raw)) {
-                digest.append(String.format(java.util.Locale.ROOT, "%02x", value & 0xff));
-            }
-            if (!digest.toString().equals(expectedHash)) throw new IOException("Easy Hindi checksum mismatch");
+            if (!sha256(raw).equals(expectedHash)) throw new IOException("Easy Hindi checksum mismatch");
             JSONObject data = new JSONObject(new String(raw, StandardCharsets.UTF_8));
             if (data.getInt("format") != 2 || data.getInt("surah") != surah) throw new JSONException("Invalid easy Hindi identity");
             JSONObject rows = data.getJSONObject("verses");
@@ -171,7 +175,7 @@ final class ReadingAlignment {
         for (int i = 0; i < sources.length(); i++) {
             JSONArray source = sources.getJSONArray(i);
             Link link = new Link(source.getInt(0), source.getInt(1), source.getString(2),
-                    source.getString(2), source.optString(3, ""));
+                    source.optString(4, source.getString(2)), source.optString(3, ""));
             if (link.firstWord < 1 || link.lastWord < link.firstWord || link.gloss.trim().isEmpty()
                     || byFirstWord.put(link.firstWord, link) != null) {
                 throw new JSONException("Invalid source link");
