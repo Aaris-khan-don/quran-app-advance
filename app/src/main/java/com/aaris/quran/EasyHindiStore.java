@@ -1,0 +1,91 @@
+package com.aaris.quran;
+
+import android.content.Context;
+import android.util.Log;
+import org.json.JSONArray;
+import org.json.JSONObject;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+/** Authored Hindi reading layer. Source translations and canonical Arabic stay independent. */
+final class EasyHindiStore {
+    static final String ID = "aaris_easy_hindi";
+    private static final int[] COUNTS = {0, 7, 286, 200, 176, 120, 165, 206, 75, 129, 109};
+    private final Context context;
+    private final Map<Integer, String> hashes = new HashMap<>();
+    private final LinkedHashMap<Integer, ReadingAlignment> cache =
+            new LinkedHashMap<Integer, ReadingAlignment>(3, .75f, true) {
+                @Override protected boolean removeEldestEntry(Map.Entry<Integer, ReadingAlignment> entry) {
+                    return size() > 2;
+                }
+            };
+    private boolean available;
+
+    EasyHindiStore(Context context) {
+        this.context = context.getApplicationContext();
+        try {
+            JSONObject manifest = new JSONObject(ContentStore.asset(context, "easy-hindi/manifest.json"));
+            JSONArray surahs = manifest.getJSONArray("surahs");
+            if (manifest.getInt("schema") != 1 || !ID.equals(manifest.getString("editionId"))
+                    || manifest.getInt("ayahCount") != 1473 || surahs.length() != 9) {
+                throw new IllegalArgumentException("Incomplete easy Hindi pack");
+            }
+            for (int i = 0; i < surahs.length(); i++) {
+                JSONObject row = surahs.getJSONObject(i);
+                int surah = row.getInt("surah");
+                String hash = row.getString("sha256");
+                if (surah != i + 2 || row.getInt("ayahCount") != COUNTS[surah]
+                        || !hash.matches("[a-f0-9]{64}")) {
+                    throw new IllegalArgumentException("Invalid easy Hindi manifest row");
+                }
+                hashes.put(surah, hash);
+            }
+            available = true;
+        } catch (Exception error) {
+            hashes.clear();
+            Log.e("EasyHindiStore", "Easy Hindi pack unavailable; keeping source translations available", error);
+        }
+    }
+
+    boolean available() { return available; }
+    boolean covers(int surah) { return available && surah >= 1 && surah <= 10; }
+
+    synchronized ReadingAlignment surah(int number) {
+        if (!covers(number)) return null;
+        ReadingAlignment data = cache.get(number);
+        if (data == null) {
+            data = ReadingAlignment.loadSurah(context, number, COUNTS[number], hashes.get(number));
+            cache.put(number, data);
+        }
+        return data;
+    }
+
+    List<ReadingAlignment.Clause> clauses(int surah, int ayah) {
+        ReadingAlignment data = surah(surah);
+        return data == null ? Collections.emptyList() : data.verse(ayah);
+    }
+
+    String text(String ayahId) {
+        if (ayahId == null || !ayahId.matches("Q:[0-9]+:[0-9]+")) return null;
+        String[] parts = ayahId.split(":");
+        try {
+            ReadingAlignment data = surah(Integer.parseInt(parts[1]));
+            return data == null ? null : data.text(Integer.parseInt(parts[2]));
+        } catch (NumberFormatException invalid) { return null; }
+    }
+
+    Map<String, String> searchText() {
+        Map<String, String> result = new HashMap<>();
+        if (!available) return result;
+        for (int number = 1; number <= 10; number++) {
+            ReadingAlignment data = surah(number);
+            for (Map.Entry<Integer, String> row : data.texts().entrySet()) {
+                result.put("Q:" + number + ":" + row.getKey(), row.getValue());
+            }
+        }
+        return result;
+    }
+}
