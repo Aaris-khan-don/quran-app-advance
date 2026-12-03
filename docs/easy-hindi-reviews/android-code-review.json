@@ -1,0 +1,116 @@
+{
+  "formatVersion": 1,
+  "reviewer": "quran_review",
+  "date": "2026-12-03",
+  "status": "pass_after_three_resolved_findings",
+  "remainingBlockers": [],
+  "scope": "Bounded read-only review of current Android integration relative to main, focused on crashes, fallback attribution, canonical word coordinates, tap/long-press behavior and new-install defaults. Source code fixes were applied by the parent agent, not this reviewer.",
+  "baseMainCommit": "069642861592b7516294b069e99e4b59c0dc87bb",
+  "reviewedFiles": [
+    "app/src/main/java/com/aaris/quran/EasyHindiStore.java",
+    "app/src/main/java/com/aaris/quran/ReadingAlignment.java",
+    "app/src/main/java/com/aaris/quran/LinkedAyahTranslation.java",
+    "app/src/main/java/com/aaris/quran/QuranText.java",
+    "app/src/main/java/com/aaris/quran/TranslationStore.java",
+    "app/src/main/java/com/aaris/quran/MainActivity.java"
+  ],
+  "resolvedFindings": [
+    {
+      "id": "grouped_flip_visibility",
+      "severity": "medium",
+      "location": "app/src/main/java/com/aaris/quran/QuranText.java:WordSpan.updateDrawState",
+      "problem": "The new grouped flip used a multiword source range, while each WordSpan was hidden only when its individual endpoints exactly equaled that whole range. Original Arabic could remain visible around or under the replacement Hindi panel.",
+      "fix": "Require an active flip and hide every individual word wholly contained in flippedStart..flippedEnd.",
+      "verification": "Read the applied fix: flipText != null && start >= flippedStart && end <= flippedEnd. Selection changes already clear the prior flip. No device visual assertion is claimed."
+    },
+    {
+      "id": "compare_fallback_attribution",
+      "severity": "medium",
+      "location": "app/src/main/java/com/aaris/quran/MainActivity.java:compareTranslations",
+      "problem": "When an easy-edition request fell back to Omari outside1–10 or after a per-surah load failure, comparison captioned the returned Omari text with the originally requested Aaris edition and also showed a duplicate Omari row.",
+      "fix": "Skip compare entries whose actual entry.edition.id differs from the edition being compared. The genuine Omari edition still renders its own row.",
+      "verification": "Read the applied entry==null || !entry.edition.id.equals(edition.id) guard. Normal reading, copy, TTS and ResearchExport already consume the actual returned Entry edition."
+    },
+    {
+      "id": "failed_pack_reader_label",
+      "severity": "medium",
+      "location": "app/src/main/java/com/aaris/quran/MainActivity.java:useFatihaHindi",
+      "problem": "covers() represents manifest/range availability; a later checksum or parse failure returned an empty alignment while the header still called the fallback page easy Hindi.",
+      "fix": "Require a nonempty loaded easyHindi.clauses(readerSurah,readerStart) before entering the linked easy reader path.",
+      "verification": "Read the applied nonempty-clause guard. An empty failed load now follows the ordinary renderer, which uses the actual Omari Entry attribution."
+    }
+  ],
+  "performedCrosschecks": [
+    {
+      "kind": "read_only_sqlite_to_runtime_alignment",
+      "coverage": "All1466 ayahs in surahs2–10",
+      "result": "No mismatches",
+      "detail": "Runtime wordCount equals SQLite body-word count after the same :W: and positive-position filter as LinkedAyahTranslation. Every body list is ordered1..N."
+    },
+    {
+      "kind": "read_only_canonical_source_offsets",
+      "coverage": "28145 stored word spans in surahs1–10, including prefatory Bismillah words",
+      "result": "No mismatches",
+      "detail": "Each stored Unicode code-point substring equals its Arabic word. QuranText converts these offsets with offsetByCodePoints for Android UTF-16 spans."
+    },
+    {
+      "kind": "static_bismillah_scope",
+      "coverage": "Fatiha, first ayahs with prefatory Bismillah, and9:1",
+      "result": "Pass",
+      "detail": "Prefatory :B: words use nonpositive positions and are excluded from body alignments; taps route to existing word details. Fatiha own Bismillah stays :W: body words. Rendering replaces a separator with a same-length newline, preserving offsets."
+    },
+    {
+      "kind": "static_loader_and_fallback_paths",
+      "result": "Pass after label fix",
+      "detail": "Manifest identity/count/hash checks and per-surah integrity, complete contiguous link coverage, Hindi target references and text reconstruction fail to empty alignment rather than a partially loaded source map. TranslationStore then falls back to an actual Omari Entry."
+    },
+    {
+      "kind": "static_default_and_existing_preference",
+      "result": "Pass",
+      "detail": "New-install translation_edition default is aaris_easy_hindi; valid prior explicit editions are preserved. Missing/unavailable edition selection uses preferredEdition fallback."
+    },
+    {
+      "kind": "static_tap_and_hold_flow",
+      "result": "No additional concrete blocker found",
+      "detail": "Hindi holds call selection with hold=true and consume release; Arabic long presses preserve their existing non-tap path. Pinned notes remain until selection clearing. Active selection changes and detach remove relevant clear callbacks. Runtime gesture behavior was not exercised."
+    },
+    {
+      "kind": "static_sharing_and_speech_attribution",
+      "result": "Pass",
+      "detail": "Reader renderTranslation, copy, translation speech and ResearchExport use actual returned Entry text/language/attribution, including fallback."
+    }
+  ],
+  "limits": [
+    "No Android emulator, device, touch injection, screenshot or accessibility-service run was performed by this reviewer.",
+    "Physical long-press timing, selection relayout/scroll interactions and visual fit on different displays remain outside this bounded static review.",
+    "This reviewer did not rerun Gradle or Java compilation; parent owns final compile/resource/check.py gates after the fixes.",
+    "No broad performance, memory, Android API compatibility or unrelated application redesign audit was attempted.",
+    "A static pass and data-coordinate crosschecks do not guarantee absence of every runtime bug."
+  ],
+  "reviewedSourceSnapshots": [
+    {
+      "path": "app/src/main/java/com/aaris/quran/EasyHindiStore.java",
+      "sha256": "d7ab4cff81e32308bb974489ceebd31efcc7376beb660ef6a66a356807af5bd2"
+    },
+    {
+      "path": "app/src/main/java/com/aaris/quran/ReadingAlignment.java",
+      "sha256": "b0452ca32d53ca466a4fcbf48e98b6002b22834fffb6c2131ec45a900b40c1ae"
+    },
+    {
+      "path": "app/src/main/java/com/aaris/quran/LinkedAyahTranslation.java",
+      "sha256": "b61fe02b1fc30e959416a1fcec9d0ade3430eb93505feaca6368945f8f63b267"
+    },
+    {
+      "path": "app/src/main/java/com/aaris/quran/QuranText.java",
+      "sha256": "af3bb018e8635b7da17138f5ec092f71e40435c47cb310ed6d3d408805ad7830"
+    },
+    {
+      "path": "app/src/main/java/com/aaris/quran/TranslationStore.java",
+      "sha256": "331b08efee4f38938e41e6833c4c66d294556c2bfb12280b66ab252179e26e24"
+    },
+    {
+      "path": "app/src/main/java/com/aaris/quran/MainActivity.java",
+      "sha256": "b7bca28eae106df3aca5a4064baa627c018a6631ed01b9abb050bca1745cfba8"
+    }
+  ]
+}
