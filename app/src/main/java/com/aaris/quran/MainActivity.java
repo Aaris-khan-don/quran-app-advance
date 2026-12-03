@@ -390,20 +390,18 @@ public final class MainActivity extends Activity {
         TextView label=text(this,title,15,INK);label.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));pad(label,12,0);row.addView(label,new LinearLayout.LayoutParams(0,-2,1));
         row.setContentDescription(title);row.setTooltipText(title);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(row);return row;
     }
-    private View quickAction(String icon,String title,String meta,Runnable click){
-        return quickAction(icon,title,meta,click,false);
-    }
-    private View primaryQuickAction(String icon,String title,String meta,Runnable click){
-        return quickAction(icon,title,meta,click,true);
-    }
-    private View quickAction(String icon,String title,String meta,Runnable click,boolean primary){
-        LinearLayout box=column(this);box.setGravity(Gravity.CENTER);pad(box,8,10);box.setMinimumHeight(dp(this,82));
-        box.setBackground(Glass.touch(this,primary?Surface.Kind.PRIMARY:Surface.Kind.BUTTON,highContrast));box.setFocusable(true);box.setClickable(true);
-        int actionInk=primary?appearance.buttonInk():INK,glyphInk=primary?appearance.buttonInk():MINT,metaInk=primary?appearance.buttonInk():MUTED;
-        Glass.Icon glyph=new Glass.Icon(this,icon);glyph.color=glyphInk;LinearLayout.LayoutParams gp=new LinearLayout.LayoutParams(dp(this,28),dp(this,28));gp.gravity=Gravity.CENTER;box.addView(glyph,gp);
-        TextView name=text(this,title,13,actionInk);name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));name.setGravity(Gravity.CENTER);box.addView(name);
-        if(meta!=null&&!meta.isEmpty()){TextView small=text(this,meta,10,metaInk);small.setGravity(Gravity.CENTER);box.addView(small);}
-        box.setContentDescription(title+(meta==null||meta.isEmpty()?"":", "+meta));box.setTooltipText(title);box.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});Glass.motion(box);return box;
+    private LinearLayout ayahShortcut(String icon,String title,Runnable click) {
+        LinearLayout box=column(this);box.setGravity(Gravity.CENTER);pad(box,8,8);
+        box.setMinimumHeight(dp(this,66));box.setFocusable(true);
+        box.setBackground(Glass.roundedTouch(this,appearance.buttonSurface(),readerToolBorder(),Math.min(appearance.corners,14)));
+        Glass.Icon glyph=new Glass.Icon(this,icon);glyph.color=appearance.buttonInk();
+        box.addView(glyph,new LinearLayout.LayoutParams(dp(this,24),dp(this,24)));
+        TextView name=text(this,title,13,appearance.buttonInk());
+        name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));name.setGravity(Gravity.CENTER);
+        box.addView(name);
+        box.setContentDescription(title);box.setTooltipText(title);
+        box.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);click.run();});
+        Glass.motion(box);return box;
     }
     private View actionChip(String icon,String title,Runnable click){
         return actionChip(icon,title,click,false);
@@ -432,44 +430,86 @@ public final class MainActivity extends Activity {
     private void caption(LinearLayout v,String value){TextView t=text(this,value,13,MUTED);t.setLineSpacing(dp(this,3),1.12f);v.addView(t);}
     private void toast(String value){if(!isDestroyed()&&!isFinishing())Toast.makeText(this,value,Toast.LENGTH_SHORT).show();}
 
+    private void mainTabHeading(String title) {
+        pad(header,16,8);
+        header.setGravity(Gravity.CENTER_VERTICAL);
+        TextView name=text(this,title,26,INK);
+        name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+        if(Build.VERSION.SDK_INT>=28)name.setAccessibilityHeading(true);
+        header.addView(name,new LinearLayout.LayoutParams(0,-2,1));
+        View settings=iconButton("settings","Settings",this::settings);
+        stylePaperIcon(settings);
+        header.addView(settings);
+    }
+    private LinearLayout groupedRows(LinearLayout parent,String title,boolean boxed) {
+        if(title!=null){
+            TextView heading=text(this,title,15,INK);
+            heading.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+            if(Build.VERSION.SDK_INT>=28)heading.setAccessibilityHeading(true);
+            LinearLayout.LayoutParams size=new LinearLayout.LayoutParams(-1,-2);
+            size.bottomMargin=dp(this,6);
+            parent.addView(heading,size);
+        }
+        if(boxed){
+            LinearLayout group=card(parent,Surface.Kind.PANEL);
+            pad(group,5,4);
+            return group;
+        }
+        LinearLayout group=column(this);
+        parent.addView(group,new LinearLayout.LayoutParams(-1,-2));
+        return group;
+    }
+    private void addGroupRow(LinearLayout group,View entry) {
+        if(group.getChildCount()>0){
+            View rule=new View(this);
+            rule.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+            rule.setBackgroundColor(Appearance.mix(appearance.effectiveSurface(),appearance.accent,.14f));
+            LinearLayout.LayoutParams size=new LinearLayout.LayoutParams(-1,dp(this,1));
+            size.setMarginStart(dp(this,12));size.setMarginEnd(dp(this,12));
+            group.addView(rule,size);
+        }
+        entry.setBackground(Glass.roundedTouch(this,Color.TRANSPARENT,Color.TRANSPARENT,Math.min(appearance.corners,12)));
+        group.addView(entry,new LinearLayout.LayoutParams(-1,-2));
+    }
+    private void emphasizeAction(LinearLayout button) {
+        int fill=Appearance.readable(appearance.accent,appearance.background);
+        int ink=Appearance.readable(appearance.background,fill);
+        button.setBackground(Glass.roundedTouch(this,fill,Color.TRANSPARENT,Math.min(appearance.corners,14)));
+        Glass.Icon glyph=(Glass.Icon)button.getChildAt(0);
+        glyph.color=ink;glyph.invalidate();
+        ((TextView)button.getChildAt(1)).setTextColor(ink);
+    }
     private void today(){
-        heading("QURAN, WITH YOU", "Aaris");LinearLayout page=scrollBody();
-
-        TextView intro=text(this,"A little time.\nPeace for the heart.",29,INK);
-        intro.setTypeface(Typeface.create("serif",Typeface.NORMAL));page.addView(intro);gap(page,8);
-        caption(page,"The Quran is always here for you.");gap(page,20);
-
+        mainTabHeading("Today");
+        LinearLayout page=scrollBody();pad(page,16,4);
         ContentStore.Surah s=content.surah(readerSurah);
-        int resumeAyah=readingPosition==null?readerStart:RecallTarget.parse(readingPosition.anchorId).ayah;
+        RecallTarget lastPlace=readingPosition==null?null:RecallTarget.parse(readingPosition.anchorId);
+        int resumeAyah=lastPlace==null?readerStart:lastPlace.ayah;
         Ayah resume=content.ayah("Q:"+readerSurah+":"+resumeAyah);
         if(resume==null){resumeAyah=readerStart;resume=content.ayah("Q:"+readerSurah+":"+resumeAyah);}
         if(resume==null){readerSurah=1;resumeAyah=1;s=content.surah(1);resume=content.ayah("Q:1:1");}
         final Ayah resumeTarget=resume;
 
-        LinearLayout hero=card(page,Surface.Kind.HERO);
-        hero.addView(label("WHERE YOU LEFT OFF"));gap(hero,18);
-        hero.addView(arabic(resume.arabic,34));gap(hero,20);
-        hero.addView(text(this,"Surah "+s.name,22,INK));
-        caption(hero,"Ayah "+resumeAyah+" · Your last place");gap(hero,18);
-
-        LinearLayout actions=row(this);
+        LinearLayout hero=card(page,Surface.Kind.HERO);pad(hero,18,15);
+        TextView title=text(this,s.name,24,INK);
+        title.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+        hero.addView(title);
+        caption(hero,"Ayah "+resumeAyah+" of "+s.count);
+        TextView preview=arabic(resume.arabic,33);
+        preview.setMaxLines(2);preview.setEllipsize(TextUtils.TruncateAt.END);
+        hero.addView(preview);gap(hero,8);
         View openQuran=primaryActionChip("book","Continue reading",()->{tab=1;reading=true;show();});
-        View openBookmarks=actionChip("bookmark","Bookmarks",this::bookmarks);
-        LinearLayout.LayoutParams left=new LinearLayout.LayoutParams(0,-2,1);
-        left.setMarginEnd(dp(this,6));
-        LinearLayout.LayoutParams right=new LinearLayout.LayoutParams(0,-2,1);
-        right.setMarginStart(dp(this,6));
-        actions.addView(openQuran,left);actions.addView(openBookmarks,right);
-        hero.addView(actions);gap(hero,10);
+        emphasizeAction((LinearLayout)openQuran);
+        hero.addView(openQuran,new LinearLayout.LayoutParams(-1,-2));
 
-        TextView bookmarkCount=text(this,learning.bookmarks().size()+" bookmarks · Always offline",11,MUTED);
-        bookmarkCount.setGravity(Gravity.CENTER);hero.addView(bookmarkCount);
-        gap(page,18);
-        LinearLayout personal=card(page,Surface.Kind.PANEL);personal.addView(label("PERSONALIZE AARIS"));gap(personal,10);
-        personal.addView(settingsRow("settings","Appearance · Colors & fonts",this::appearanceStudio));gap(personal,8);
-        personal.addView(settingsRow("text","Translation & reading",this::settings));gap(personal,8);
-        personal.addView(settingsRow("speaker","Reciter & downloads",()->audioControls(resumeTarget)));gap(personal,8);
-        personal.addView(settingsRow("bookmark","Study · Pins & collections",this::studyLibrary));
+        LinearLayout library=groupedRows(page,"Saved and study",true);
+        addGroupRow(library,settingsRow("bookmark","Bookmarks · "+learning.bookmarks().size()+" saved",this::bookmarks));
+        addGroupRow(library,settingsRow("book","Study library",this::studyLibrary));
+
+        LinearLayout preferences=groupedRows(page,"Reading preferences",true);
+        addGroupRow(preferences,settingsRow("text","Appearance · Colors & fonts",this::appearanceStudio));
+        addGroupRow(preferences,settingsRow("settings","Translation & reading",this::settings));
+        addGroupRow(preferences,settingsRow("speaker","Reciter & downloads",()->audioControls(resumeTarget)));
     }
     private void appearanceStudio(){
         Dialog previous=activeDialog;activeDialog=null;if(previous!=null)previous.dismiss();
@@ -480,53 +520,76 @@ public final class MainActivity extends Activity {
         });
     }
     private void hadithLibrary(){
-        heading("HADITH · OFFLINE", "Hadith Library");
-        hadithHits.clear();selectedHadith.clear();hadithTotal=0;LinearLayout page=scrollBody();
+        mainTabHeading("Hadith");
+        hadithHits.clear();selectedHadith.clear();hadithTotal=0;
+        LinearLayout page=scrollBody();pad(page,16,4);
         HadithStore store=app.hadith;
         if(store==null){
             LinearLayout unavailable=card(page,Surface.Kind.HERO);
             if(app.hadithLoading){
-                unavailable.removeAllViews();
-                unavailable.addView(premiumLoading("Opening Hadith Library","Preparing verified local evidence…"));
+                unavailable.addView(premiumLoading("Opening Hadith Library","Loading the offline collections…"));
             }else{
-                unavailable.addView(label("LOCAL CONTENT ONLY"));gap(unavailable,12);
-                unavailable.addView(text(this,"Offline Hadith pack\nnot installed yet.",26,INK));gap(unavailable,12);
-                caption(unavailable,app.hadithLoadError==null?"This screen no longer opens a website. A verified Hadith pack must be bundled in the APK before collections are shown.":app.hadithLoadError);
-                gap(unavailable,14);caption(unavailable,"Quran remains fully offline and unchanged.");
+                unavailable.addView(text(this,"Hadith pack unavailable",21,INK));gap(unavailable,8);
+                caption(unavailable,app.hadithLoadError==null?"This app build has no offline Hadith pack.":app.hadithLoadError);
             }
             return;
         }
 
-        LinearLayout intro=card(page,Surface.Kind.HERO);
-        intro.addView(label(store.collectionCount+" COLLECTIONS · "+store.recordCount+" RECORDS"));gap(intro,10);
-        intro.addView(text(this,"Read Hadith,\nwithout leaving Aaris.",27,INK));gap(intro,10);
-        caption(intro,"Arabic-only Hadith edition · Offline");
-        intro.addView(button("About this edition",()->{
+        View searchEntry=settingsRow("search","Search Quran & Hadith",()->{searchScope=UnifiedQuery.ALL;searchScreen();});
+        searchEntry.setBackground(Glass.roundedTouch(this,appearance.buttonSurface(),readerToolBorder(),Math.min(appearance.corners,14)));
+        page.addView(searchEntry,new LinearLayout.LayoutParams(-1,-2));gap(page,10);
+
+        List<HadithStore.CollectionInfo> collections=new ArrayList<>();
+        for(HadithStore.CollectionInfo info:store.collections()){
+            if(!"HadeethEnc — Arabic Hadiths".equals(info.nameEn))collections.add(info);
+        }
+        LinearLayout catalog=row(this);catalog.setGravity(Gravity.CENTER_VERTICAL);
+        LinearLayout listing=column(this);
+        TextView label=text(this,collections.size()+" collections",17,INK);
+        label.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+        if(Build.VERSION.SDK_INT>=28)label.setAccessibilityHeading(true);
+        listing.addView(label);caption(listing,"Available offline");
+        catalog.addView(listing,new LinearLayout.LayoutParams(0,-2,1));
+        View about=iconButton("info","About this edition",()->{
             LinearLayout details=sheet("Hadith edition");caption(details,store.sourceName+" · "+store.sourceVersion);
             caption(details,store.redistributionBasis);caption(details,"Reference numbering follows this edition. Other editions can use different numbers.");
-        }));
-        View searchEntry=settingsRow("search","Search Quran & Hadith",()->{searchScope=UnifiedQuery.ALL;searchScreen();});
-        page.addView(searchEntry,new LinearLayout.LayoutParams(-1,-2));gap(page,14);
-        LinearLayout list=column(this);page.addView(list);
-
-        Runnable collections=()->{
-            list.removeAllViews();int index=0;
-            for(HadithStore.CollectionInfo info:store.collections()){
-                if("HadeethEnc — Arabic Hadiths".equals(info.nameEn))continue;
-                LinearLayout c=card(list,Surface.Kind.PANEL);LinearLayout line=row(this);
-                TextView number=text(this,String.format(Locale.ROOT,"%02d",++index),12,GOLD);
-                line.addView(number,new LinearLayout.LayoutParams(dp(this,38),-2));
-                LinearLayout names=column(this);names.addView(text(this,info.nameEn,18,INK));
-                TextView ar=hadithArabic(info.nameAr,24);names.addView(ar);
-                line.addView(names,new LinearLayout.LayoutParams(0,-2,1));
-                Glass.Icon arrow=new Glass.Icon(this,"next");arrow.color=MUTED;line.addView(arrow,new LinearLayout.LayoutParams(dp(this,20),dp(this,20)));c.addView(line);gap(c,8);
-                caption(c,info.count+" Hadith records · Offline");
-                c.setFocusable(true);c.setContentDescription(info.nameEn+", "+info.count+" records, offline");
-                c.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hadithCollection(info.id);});Glass.cardMotion(c);
-            }
-        };
-        collections.run();
-
+        });
+        stylePaperIcon(about);catalog.addView(about);
+        page.addView(catalog);gap(page,7);
+        LinearLayout list=groupedRows(page,null,true);
+        for(HadithStore.CollectionInfo info:collections){
+            addGroupRow(list,hadithCatalogRow(info.nameEn,info.nameAr,info.count,()->hadithCollection(info.id)));
+        }
+    }
+    private String hadithRecordCount(int count) {
+        return String.format(Locale.getDefault(),"%,d",count)+(count==1?" record":" records");
+    }
+    private View hadithCatalogRow(String title,String arabicName,int count,Runnable open) {
+        LinearLayout entry=row(this);entry.setGravity(Gravity.CENTER_VERTICAL);
+        entry.setPaddingRelative(dp(this,12),dp(this,9),dp(this,12),dp(this,9));
+        entry.setMinimumHeight(dp(this,64));entry.setFocusable(true);
+        LinearLayout names=column(this);
+        TextView name=text(this,title,17,INK);
+        name.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+        names.addView(name);
+        LinearLayout details=row(this);details.setGravity(Gravity.CENTER_VERTICAL);
+        String recordCount=hadithRecordCount(count);
+        details.addView(text(this,recordCount,12,MUTED),new LinearLayout.LayoutParams(-2,-2));
+        if(arabicName!=null&&!arabicName.isEmpty()){
+            TextView original=hadithArabic(arabicName,21);
+            original.setIncludeFontPadding(false);original.setLineSpacing(0,1f);
+            LinearLayout.LayoutParams originalSize=new LinearLayout.LayoutParams(0,-2,1);
+            originalSize.setMarginStart(dp(this,8));details.addView(original,originalSize);
+        }
+        names.addView(details);
+        entry.addView(names,new LinearLayout.LayoutParams(0,-2,1));
+        Glass.Icon arrow=new Glass.Icon(this,"next");arrow.color=MUTED;
+        LinearLayout.LayoutParams arrowSize=new LinearLayout.LayoutParams(dp(this,20),dp(this,20));
+        arrowSize.setMarginStart(dp(this,8));entry.addView(arrow,arrowSize);
+        entry.setContentDescription(title+", "+recordCount+(arabicName==null?"":", "+arabicName));
+        entry.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);open.run();});
+        Glass.cardMotion(entry);
+        return entry;
     }
     private void cancelSearchWork(){
         setSearchBusy(false);
@@ -637,7 +700,7 @@ public final class MainActivity extends Activity {
     private void hadithCollection(String collectionId){
         HadithStore store=app.hadith;if(store==null)return;
         HadithStore.CollectionInfo info=store.collection(collectionId);if(info==null)return;
-        int generation=beginHadithBrowse();LinearLayout page=sheet(info.nameEn);
+        int generation=beginHadithBrowse();LinearLayout page=sheet(info.nameEn,null,hadithRecordCount(info.count)+" · Offline");
         page.addView(premiumLoading("Opening "+info.nameEn,"Loading books from the verified local Hadith pack…"));
         try{
             hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
@@ -648,17 +711,11 @@ public final class MainActivity extends Activity {
                         if(!liveHadithBrowse(generation,page))return;
                         page.removeAllViews();
                         if(books.isEmpty()){renderHadithRecordsPage(page,info.nameEn,collectionId,null,null,0,direct,()->hadithCollection(collectionId));return;}
-                        TextView ar=arabic(info.nameAr,28);page.addView(ar);gap(page,8);
-                        caption(page,info.count+" records · "+info.edition+" · Offline");gap(page,14);
+                        caption(page,info.edition);gap(page,12);
+                        LinearLayout list=groupedRows(page,"Books",true);
                         for(HadithStore.BookInfo book:books){
-                            LinearLayout row=Glass.row(this);pad(row,14,12);row.setBackground(Glass.touch(this,Surface.Kind.PANEL,highContrast));
-                            String bookLabel=book.nameEn==null?"Book "+book.number:book.nameEn;
-                            TextView n=text(this,book.number,12,GOLD);row.addView(n,new LinearLayout.LayoutParams(dp(this,42),-2));
-                            LinearLayout names=column(this);names.addView(text(this,bookLabel,16,INK));
-                            if(book.nameAr!=null){TextView nameAr=hadithArabic(book.nameAr,22);names.addView(nameAr);}
-                            names.addView(text(this,book.count+" records",11,MUTED));row.addView(names,new LinearLayout.LayoutParams(0,-2,1));
-                            row.setContentDescription(bookLabel+". "+book.count+" records");row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);hadithBook(collectionId,book);});Glass.motion(row);
-                            LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-1,-2);lp.bottomMargin=dp(this,8);page.addView(row,lp);
+                            String bookLabel=book.nameEn==null?"Book "+book.number:book.number+" · "+book.nameEn;
+                            addGroupRow(list,hadithCatalogRow(bookLabel,book.nameAr,book.count,()->hadithBook(collectionId,book)));
                         }
                     });
                 }catch(Exception error){
@@ -815,11 +872,19 @@ public final class MainActivity extends Activity {
             page.addView(actionRow("close","Stop timer",()->{openOtherAppsAfterAmbientStart=false;AmbientSettings.status(this,false,"Stopped");stopService(new Intent(this,AmbientRecallService.class));dialog.dismiss();ui.postDelayed(this::show,250);}));
         }
     }
-    private void chooseAmbientItems(){
+    private void chooseAmbientItems(){chooseRecallItems(true);}
+    private void chooseRecallItems(boolean timerFlow){
         LinearLayout page=sheet("Add recall items");
+        Dialog dialog=activeDialog;
+        if(!timerFlow)dialog.setOnDismissListener(d->{
+            if(activeDialog!=dialog)return;
+            activeDialog=null;
+            if(tab==3&&!searching)show();
+        });
+        Runnable done=timerFlow?this::ambientSettings:dialog::dismiss;
         Ayah a=content.ayah(readingPosition==null?"Q:"+readerSurah+":"+readerStart:readingPosition.anchorId);if(a==null)return;
         page.addView(label(content.surah(a.surah).name+" · "+a.surah+":"+a.number));gap(page,10);
-        page.addView(button("Add this ayah",()->{enroll(a.id,a.id);ambientSettings();}));gap(page,12);
+        page.addView(button("Add this ayah",()->{enroll(a.id,a.id);done.run();}));gap(page,12);
         Map<String,Recall.State> savedStates=learning.states();
         int count=0;for(ContentStore.Word word:content.words(a.id))if(word.hasGloss(language)){
             if(count++==8)break;LinearLayout row=Glass.row(this);pad(row,8,10);TextView ar=arabic(word.arabic,30);row.addView(ar,new LinearLayout.LayoutParams(0,-2,1));
@@ -829,8 +894,8 @@ public final class MainActivity extends Activity {
             row.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);enroll(word.id,word.ayahId);meaning.setText(gloss+" ✓");row.setContentDescription(word.arabic+". "+gloss+". Remembered");});Glass.motion(row);
             page.addView(row);gap(page,8);
         }
-        gap(page,10);page.addView(primary("Back to timer",this::ambientSettings));gap(page,8);
-        page.addView(button("Open another ayah",()->{activeDialog.dismiss();tab=1;reading=false;show();}));
+        gap(page,10);page.addView(primary(timerFlow?"Back to timer":"Done",done));gap(page,8);
+        page.addView(button("Open another ayah",()->{dialog.dismiss();tab=1;reading=false;show();}));
     }
     private void openOtherApps(){
         try{
@@ -1280,7 +1345,7 @@ public final class MainActivity extends Activity {
         String description=(active?(paused?"Resume ayah ":"Pause ayah "):"Listen to ayah ")+a.number;
         action.setSelected(active&&!paused);action.setContentDescription(description);action.setTooltipText(description);
         if(action.getChildCount()>0&&action.getChildAt(0) instanceof Glass.Icon){
-            Glass.Icon icon=(Glass.Icon)action.getChildAt(0);icon.setType(active&&!paused?"pause":"play");icon.color=appearance.buttonInk();icon.invalidate();
+            Glass.Icon icon=(Glass.Icon)action.getChildAt(0);icon.setType(active&&!paused?"pause":"play");
         }
         if(action.getChildCount()>1&&action.getChildAt(1) instanceof TextView)((TextView)action.getChildAt(1)).setText(title);
     }
@@ -1921,7 +1986,8 @@ public final class MainActivity extends Activity {
     }
 
     private LinearLayout sheet(String title){return sheet(title,null);}
-    private LinearLayout sheet(String title,Runnable back){
+    private LinearLayout sheet(String title,Runnable back){return sheet(title,back,null);}
+    private LinearLayout sheet(String title,Runnable back,String subtitle){
         wordAudioPromptGeneration++;
         hidePeek();
         Dialog previous=activeDialog;activeDialog=null;if(previous!=null)previous.dismiss();
@@ -1937,7 +2003,18 @@ public final class MainActivity extends Activity {
         if(back!=null){
             View up=iconButton("back","Back",back);LinearLayout.LayoutParams upSize=new LinearLayout.LayoutParams(dp(this,48),dp(this,48));upSize.setMarginEnd(dp(this,8));bar.addView(up,upSize);
         }
-        TextView heading=text(this,title,22,INK);heading.setSingleLine(true);heading.setEllipsize(TextUtils.TruncateAt.END);bar.addView(heading,new LinearLayout.LayoutParams(0,-2,1));bar.addView(iconButton("close","Close",dialog::dismiss));outer.addView(bar);gap(outer,12);
+        bar.setGravity(Gravity.CENTER_VERTICAL);
+        LinearLayout titles=column(this);
+        TextView heading=text(this,title,22,INK);
+        heading.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+        heading.setMaxLines(subtitle==null?1:2);heading.setEllipsize(TextUtils.TruncateAt.END);
+        if(Build.VERSION.SDK_INT>=28)heading.setAccessibilityHeading(true);
+        titles.addView(heading);
+        if(subtitle!=null)titles.addView(text(this,subtitle,13,MUTED));
+        bar.addView(titles,new LinearLayout.LayoutParams(0,-2,1));
+        View close=iconButton("close","Close",dialog::dismiss);
+        if(subtitle!=null)stylePaperIcon(close);
+        bar.addView(close);outer.addView(bar);gap(outer,12);
         ScrollView scroll=new ScrollView(this);scroll.setFillViewport(false);LinearLayout inside=column(this);scroll.addView(inside);outer.addView(scroll,new LinearLayout.LayoutParams(-1,-2));
         dialog.setContentView(outer);Window w=dialog.getWindow();if(w!=null){w.setBackgroundDrawableResource(android.R.color.transparent);w.setDimAmount(.4f);w.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);w.setGravity(Gravity.BOTTOM);w.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);}
         dialog.show();Glass.revealSheet(outer);if(w!=null){w.setLayout(-1,-2);int max=(int)(getResources().getDisplayMetrics().heightPixels*.82);outer.post(()->{if(outer.getHeight()>max)w.setLayout(-1,max);});}
@@ -1964,7 +2041,13 @@ public final class MainActivity extends Activity {
         toast("Saved to Recall");
     }
     private void ayahActions(Ayah a){
-        LinearLayout page=sheet(content.surah(a.surah).name+" · "+a.number);Dialog dialog=activeDialog;
+        ContentStore.Surah surah=content.surah(a.surah);
+        LinearLayout page=sheet("Ayah "+a.surah+":"+a.number,null,surah.name);
+        Dialog dialog=activeDialog;
+        TextView preview=arabic(a.arabic,28);
+        preview.setMaxLines(2);preview.setEllipsize(TextUtils.TruncateAt.END);
+        preview.setLineSpacing(0,1f);
+        page.addView(preview);gap(page,10);
         boolean saved=learning.bookmarked(a.id),evidenceSelected=selectedEvidence.contains(a.id);
         boolean activeAyah=app!=null&&app.recitationActive&&app.recitationSurah==a.surah&&app.recitationAyah==a.number;
         boolean pausedAyah=activeAyah&&app.recitationPaused;
@@ -1972,35 +2055,56 @@ public final class MainActivity extends Activity {
         String listenIcon=activeAyah&&!pausedAyah?"pause":"play";
 
         LinearLayout quick=row(this);quick.setGravity(Gravity.CENTER);
-        View listen=primaryQuickAction(listenIcon,listenTitle,"Ayah",()->{if(dialog!=null)dialog.dismiss();toggleReaderPlayback(a);});
-        ayahActionDialog=dialog;ayahActionListen=(LinearLayout)listen;ayahActionListenId=a.id;
+        LinearLayout listen=ayahShortcut(listenIcon,listenTitle,()->{if(dialog!=null)dialog.dismiss();toggleReaderPlayback(a);});
+        emphasizeAction(listen);
+        ayahActionDialog=dialog;ayahActionListen=listen;ayahActionListenId=a.id;
         dialog.setOnDismissListener(d->{if(activeDialog==dialog)activeDialog=null;if(ayahActionDialog==dialog){ayahActionDialog=null;ayahActionListen=null;ayahActionListenId=null;}});
         refreshAyahActionPlaybackUi();
-        View bookmark=quickAction(saved?"bookmark-filled":"bookmark",saved?"Saved":"Save","Bookmark",()->{
+        View bookmark=ayahShortcut(saved?"bookmark-filled":"bookmark",saved?"Saved":"Save",()->{
             boolean nowSaved=learning.toggleBookmark(a.id);updateReaderBookmarkUi(a.id,nowSaved);toast(nowSaved?"Bookmark saved":"Bookmark removed");if(dialog!=null)dialog.dismiss();
         });
-        View share=quickAction("share","Share","Ayah",()->{if(dialog!=null)dialog.dismiss();shareText(a.arabic+"\n["+a.id+"]\nTanzil Project · https://tanzil.net/");});
+        String bookmarkAction=saved?"Remove ayah bookmark":"Save ayah bookmark";
+        bookmark.setContentDescription(bookmarkAction);bookmark.setTooltipText(bookmarkAction);
+        View share=ayahShortcut("share","Share",()->{if(dialog!=null)dialog.dismiss();shareText(a.arabic+"\n["+a.id+"]\nTanzil Project · https://tanzil.net/");});
         LinearLayout.LayoutParams quickSize=new LinearLayout.LayoutParams(0,-2,1);
         quick.addView(listen,quickSize);
         LinearLayout.LayoutParams bookmarkSize=new LinearLayout.LayoutParams(0,-2,1);bookmarkSize.setMarginStart(dp(this,8));quick.addView(bookmark,bookmarkSize);
         LinearLayout.LayoutParams shareSize=new LinearLayout.LayoutParams(0,-2,1);shareSize.setMarginStart(dp(this,8));quick.addView(share,shareSize);
-        page.addView(quick);gap(page,14);
+        page.addView(quick);gap(page,18);
 
-        page.addView(settingsRow("book","Study · Translations & compare",()->studyAyah(a)));gap(page,9);
-        page.addView(settingsRow("speaker","Reciter & audio",()->audioControls(a)));gap(page,9);
-        if(app.translations!=null){page.addView(actionRow("speaker","Listen to translation · Device voice",()->{stopService(new Intent(this,RecitationService.class));if(app.audio!=null)app.audio.stop();translationSpeech.speak(app.translations.get(translationId,a.id));}));gap(page,9);}
-        page.addView(actionRow("copy","Copy ayah",()->{((android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(a.id,a.arabic+"\n["+a.id+"]"));toast("Ayah copied");}));gap(page,9);
-        page.addView(actionRow("cards","Recall · Full ayah",()->{enroll(a.id,a.id);if(dialog!=null)dialog.dismiss();}));gap(page,9);
-        page.addView(settingsRow("plus","Recall · Passage",()->choosePhrase(a)));gap(page,9);
-        if(a.number<content.surah(a.surah).count){page.addView(settingsRow("repeat","Practice next-ayah transition",()->review(RecallTarget.transition(a.id,a.number+1))));gap(page,9);}
-        page.addView(settingsRow("text","Word meanings",()->wordList(a)));gap(page,9);
-        page.addView(settingsRow("text","My note",()->editNote(a.id)));gap(page,9);
-        page.addView(actionRow(evidenceSelected?"check":"plus",evidenceSelected?"Evidence · Selected":"Add to evidence",()->{
+        LinearLayout study=groupedRows(page,"Study",false);
+        addGroupRow(study,settingsRow("book","Translations & compare",()->studyAyah(a)));
+        addGroupRow(study,settingsRow("text","Word meanings",()->wordList(a)));
+        addGroupRow(study,settingsRow("speaker","Reciter & audio",()->audioControls(a)));
+        if(app.translations!=null){
+            addGroupRow(study,actionRow("speaker","Listen to translation · Device voice",()->{
+                stopService(new Intent(this,RecitationService.class));
+                if(app.audio!=null)app.audio.stop();
+                translationSpeech.speak(app.translations.get(translationId,a.id));
+            }));
+        }
+        gap(page,16);
+
+        LinearLayout practice=groupedRows(page,"Recall",false);
+        addGroupRow(practice,actionRow("cards","Save the full ayah",()->{enroll(a.id,a.id);if(dialog!=null)dialog.dismiss();}));
+        addGroupRow(practice,settingsRow("plus","Choose a passage",()->choosePhrase(a)));
+        if(a.number<surah.count){
+            addGroupRow(practice,settingsRow("repeat","Practice next-ayah transition",()->review(RecallTarget.transition(a.id,a.number+1))));
+        }
+        gap(page,16);
+
+        LinearLayout more=groupedRows(page,"More",false);
+        addGroupRow(more,settingsRow("text","My note",()->editNote(a.id)));
+        addGroupRow(more,actionRow("copy","Copy ayah",()->{
+            ((android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(a.id,a.arabic+"\n["+a.id+"]"));
+            toast("Ayah copied");
+        }));
+        addGroupRow(more,actionRow(evidenceSelected?"check":"plus",evidenceSelected?"Evidence · Selected":"Add to evidence",()->{
             if(selectedEvidence.contains(a.id)){selectedEvidence.remove(a.id);selectionTrace.remove(a.id);toast("Removed from evidence");}
             else{if(selectedEvidence.size()>=50){toast("Select up to 50 ayahs per bundle");return;}selectedEvidence.add(a.id);selectionTrace.put(a.id,selectionOrigin("READER_SELECTION"));toast("Evidence selection: "+selectedEvidence.size());}
             if(dialog!=null)dialog.dismiss();
-        }));gap(page,9);
-        page.addView(settingsRow("book","Continue from this ayah",()->{if(dialog!=null)dialog.dismiss();open(a.surah,a.number);}));
+        }));
+        addGroupRow(more,settingsRow("book","Continue from this ayah",()->{if(dialog!=null)dialog.dismiss();open(a.surah,a.number);}));
     }
     private void voiceSearch(){
         if(pendingVoiceScope>=0){toast("Voice search is already open");return;}
@@ -2147,37 +2251,48 @@ public final class MainActivity extends Activity {
         for(String id:ids){Ayah a=content.ayah(id);if(a==null)continue;page.addView(settingsRow("bookmark",content.surah(a.surah).name+" · Ayah "+a.number,()->{activeDialog.dismiss();open(a.surah,a.number);}));gap(page,10);}
     }
     private void map(){
-        heading("LEARN · REVIEW · REMEMBER","Recall");LinearLayout page=scrollBody();Map<String,Recall.State> states=learning.states();
-        int active=0;for(Recall.State state:states.values())if(state.active)active++;
-        final int savedCount=active;List<Recall.State> due=dueQueue();final int dueCount=due.size();
-
-        LinearLayout actions=row(this);
-        LinearLayout.LayoutParams actionLp=new LinearLayout.LayoutParams(0,-2,1);actionLp.setMarginEnd(dp(this,7));
-        actions.addView(quickAction("clock","Timer",app.ambientRunning?AmbientSettings.minutes(this)+" min":"Off",this::ambientSettings),actionLp);
-        LinearLayout.LayoutParams addLp=new LinearLayout.LayoutParams(0,-2,1);addLp.setMarginEnd(dp(this,7));
-        actions.addView(quickAction("plus","Add","Word / ayah",this::chooseAmbientItems),addLp);
-        actions.addView(quickAction("repeat","Review",dueCount+" due",()->{
-            List<Recall.State> queue=dueQueue();
-            if(!queue.isEmpty())review(queue.get(0).target);
-            else toast(savedCount==0?"Add something first":"Nothing due right now");
-        }),new LinearLayout.LayoutParams(0,-2,1));
-        page.addView(actions);gap(page,14);
-
-        LinearLayout summary=card(page,Surface.Kind.HERO);LinearLayout metrics=row(this);
-        LinearLayout left=column(this);TextView saved=text(this,""+savedCount,28,INK);saved.setGravity(Gravity.CENTER);left.addView(saved);TextView savedLabel=text(this,"Saved",12,MUTED);savedLabel.setGravity(Gravity.CENTER);left.addView(savedLabel);metrics.addView(left,new LinearLayout.LayoutParams(0,-2,1));
-        LinearLayout right=column(this);TextView dueText=text(this,""+dueCount,28,INK);dueText.setGravity(Gravity.CENTER);right.addView(dueText);TextView dueLabel=text(this,"Due",12,MUTED);dueLabel.setGravity(Gravity.CENTER);right.addView(dueLabel);metrics.addView(right,new LinearLayout.LayoutParams(0,-2,1));
-        summary.addView(metrics);
-
+        mainTabHeading("Recall");
+        LinearLayout page=scrollBody();pad(page,16,4);
+        Map<String,Recall.State> states=learning.states();
+        int savedCount=0;
+        for(Recall.State state:states.values())if(state.active)savedCount++;
+        List<Recall.State> queue=dueQueue();
+        LinearLayout summary=card(page,Surface.Kind.HERO);pad(summary,18,17);
+        String headline=savedCount==0?"Add your first item":queue.isEmpty()?"Nothing due right now":"Ready to review";
+        TextView heading=text(this,headline,23,INK);
+        heading.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+        summary.addView(heading);gap(summary,5);
         if(savedCount==0){
-            LinearLayout empty=card(page,Surface.Kind.PANEL);empty.setGravity(Gravity.CENTER);
-            Glass.Icon addIcon=new Glass.Icon(this,"plus");addIcon.color=MINT;LinearLayout.LayoutParams ip=new LinearLayout.LayoutParams(dp(this,34),dp(this,34));ip.gravity=Gravity.CENTER;empty.addView(addIcon,ip);gap(empty,8);
-            TextView title=text(this,"Add your first item",18,INK);title.setGravity(Gravity.CENTER);empty.addView(title);gap(empty,10);
-            empty.addView(primary("Add",this::chooseAmbientItems));
+            caption(summary,"Save a word or ayah from your reading to practice it here.");gap(summary,14);
+            LinearLayout add=(LinearLayout)primaryActionChip("plus","Add to Recall",()->chooseRecallItems(false));
+            emphasizeAction(add);summary.addView(add,new LinearLayout.LayoutParams(-1,-2));
+        }else if(!queue.isEmpty()){
+            int ready=queue.size();
+            caption(summary,ready+(ready==1?" item":" items")+" in this session");gap(summary,14);
+            LinearLayout review=(LinearLayout)primaryActionChip("repeat","Start review",()->{
+                List<Recall.State> current=dueQueue();
+                if(current.isEmpty())show();else review(current.get(0).target);
+            });
+            emphasizeAction(review);summary.addView(review,new LinearLayout.LayoutParams(-1,-2));
+        }else{
+            caption(summary,"You can review any of your saved items below.");
         }
 
+        LinearLayout controls=groupedRows(page,"Recall tools",true);
+        if(savedCount>0)addGroupRow(controls,settingsRow("plus","Add a word or ayah",()->chooseRecallItems(false)));
+        String timer=app.ambientRunning?AmbientSettings.minutes(this)+" min":"Off";
+        addGroupRow(controls,settingsRow("clock","Timer · "+timer,this::ambientSettings));
+        if(savedCount==0)return;
+
+        TextView saved=text(this,"Saved items · "+savedCount,15,INK);
+        saved.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
+        if(Build.VERSION.SDK_INT>=28)saved.setAccessibilityHeading(true);
+        page.addView(saved);gap(page,7);
         for(Recall.State state:states.values())if(state.active){
-            ContentStore.Word w=content.word(state.target);Ayah a=content.contextFor(state.target);if(a==null||!content.hasRecallTarget(state.target))continue;
-            LinearLayout c=card(page,Surface.Kind.PANEL);AyahTransition transition=content.transition(state.target);
+            ContentStore.Word w=content.word(state.target);Ayah a=content.contextFor(state.target);
+            if(a==null||!content.hasRecallTarget(state.target))continue;
+            LinearLayout c=card(page,Surface.Kind.PANEL);pad(c,16,12);
+            AyahTransition transition=content.transition(state.target);
             c.addView(text(this,content.surah(a.surah).name+" · "+a.number+(transition==null?"":" → "+transition.to.number+" · Transition"),13,GOLD));
             c.addView(arabic(transition!=null?transition.ending.text:w==null?firstWords(content.recallText(state.target),5):w.arabic,28));
             caption(c,state.label()+" · "+dueLabel(state.due));gap(c,10);

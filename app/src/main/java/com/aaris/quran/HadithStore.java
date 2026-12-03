@@ -6,6 +6,7 @@ import com.aaris.quran.core.TextMatch;
 import com.aaris.quran.core.HadithQuery;
 import com.aaris.quran.core.HadithSearchPlan;
 import com.aaris.quran.core.HadithRecallQuery;
+import android.os.Build;
 import android.os.CancellationSignal;
 import java.util.concurrent.CancellationException;
 import android.database.Cursor;
@@ -65,6 +66,19 @@ final class HadithStore implements AutoCloseable {
 
     private static String verificationValue(String hash,long bytes,long modified){
         return hash+"\n"+bytes+"\n"+modified+"\n";
+    }
+    private static void verifyInstalledPack(File target,String packHash) throws Exception {
+        // Newer SQLite versions ask FTS5 to run its integrity-check command during quick_check.
+        // Verify the already checksummed private file with a writable connection for that check.
+        int flags=SQLiteDatabase.OPEN_READWRITE|SQLiteDatabase.NO_LOCALIZED_COLLATORS;
+        SQLiteDatabase verification=Build.VERSION.SDK_INT>=28
+                ? SQLiteDatabase.openDatabase(target,new SQLiteDatabase.OpenParams.Builder()
+                        .setOpenFlags(flags).setJournalMode(SQLiteDatabase.JOURNAL_MODE_DELETE).build())
+                : SQLiteDatabase.openDatabase(target.getAbsolutePath(),null,flags);
+        try(SQLiteDatabase opened=verification;Cursor result=opened.rawQuery("PRAGMA quick_check",null)){
+            if(!result.moveToFirst()||!"ok".equals(result.getString(0)))throw new IOException("Hadith integrity check failed");
+        }
+        if(!packHash.equals(ContentStore.hash(target)))throw new IOException("Hadith pack changed during verification");
     }
     private static boolean verificationMarkerMatches(File marker,File target,String hash,long bytes){
         if(!marker.isFile()||!target.isFile()||target.length()!=bytes)return false;
@@ -141,12 +155,10 @@ final class HadithStore implements AutoCloseable {
                 if(target.exists()&&!target.delete()){staging.delete();throw new IOException("Cannot replace corrupt Hadith pack");}
                 if(!staging.renameTo(target))throw new IOException("Hadith pack install failed");
             }
+            verifyInstalledPack(target,packHash);
         }
         SQLiteDatabase opened=SQLiteDatabase.openDatabase(target.getAbsolutePath(),null,SQLiteDatabase.OPEN_READONLY);
         try{
-            if(fullVerification)try(Cursor c=opened.rawQuery("PRAGMA quick_check",null)){
-                if(!c.moveToFirst()||!"ok".equals(c.getString(0)))throw new IOException("Hadith integrity check failed");
-            }
             try(Cursor c=opened.rawQuery("PRAGMA user_version",null)){
                 if(!c.moveToFirst()||c.getInt(0)!=3)throw new IOException("Hadith schema mismatch");
             }
