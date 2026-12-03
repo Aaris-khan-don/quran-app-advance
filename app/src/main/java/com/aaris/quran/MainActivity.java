@@ -970,7 +970,8 @@ public final class MainActivity extends Activity {
         });
     }
     private boolean useFatihaHindi(){
-        return (EasyHindiStore.ID.equals(translationId)&&app.translations!=null&&app.translations.easyHindi.covers(readerSurah))
+        return (EasyHindiStore.ID.equals(translationId)&&app.translations!=null&&app.translations.easyHindi.covers(readerSurah)
+                &&!app.translations.easyHindi.clauses(readerSurah,readerStart).isEmpty())
             || (readerSurah==1&&fatihaEasyHindi&&"hindi_omari".equals(translationId));
     }
     private String readerTranslationLabel(){
@@ -2077,7 +2078,8 @@ public final class MainActivity extends Activity {
         LinearLayout page=sheet("Compare translations · "+a.surah+":"+a.number);page.addView(arabic(a.arabic,28));
         if(app.translations==null){caption(page,"No translation pack is installed.");return;}
         for(TranslationStore.Edition edition:app.translations.editions){
-            TranslationStore.Entry entry=app.translations.get(edition.id,a.id);if(entry==null)continue;
+            TranslationStore.Entry entry=app.translations.get(edition.id,a.id);
+            if(entry==null||!entry.edition.id.equals(edition.id))continue;
             LinearLayout c=card(page,Surface.Kind.PANEL);c.addView(label(languageName(edition.language)));
             TextView text=text(this,entry.text,appearance.translationSize,appearance.translationInk());text.setTextIsSelectable(true);text.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);c.addView(text);
             caption(c,edition.attribution());if(!entry.footnotes.isEmpty())caption(c,entry.footnotes);
