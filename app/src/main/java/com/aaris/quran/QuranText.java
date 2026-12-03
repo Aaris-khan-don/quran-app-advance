@@ -182,7 +182,7 @@ final class QuranText extends ArabicText {
         layout.getSelectionPath(start, end, flipPath);
         flipPath.computeBounds(flipBounds, true);
         flipBounds.offset(getTotalPaddingLeft(), getTotalPaddingTop());
-        int inset = Glass.dp(getContext(), 4);
+        int inset = Glass.dp(getContext(), 2);
         int width = (int) flipBounds.width() - 2 * inset;
         if (width < Glass.dp(getContext(), 22)) return;
         flipMask = background;
@@ -193,9 +193,12 @@ final class QuranText extends ArabicText {
         String[] units = meaning.split("\\s+");
         for (int size = 17; size >= 12; size--) {
             paint.setTextSize(TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, size, getResources().getDisplayMetrics()));
-            boolean wholeWords = true;
-            for (String unit : units) wholeWords &= paint.measureText(unit) <= width;
-            if (!wholeWords) continue;
+            paint.setTextScaleX(1f);
+            float widest = 1f;
+            for (String unit : units) widest = Math.max(widest, paint.measureText(unit));
+            float scale = Math.min(1f, (width - 1f) / widest);
+            if (scale < .84f) continue;
+            paint.setTextScaleX(scale);
             StaticLayout candidate = StaticLayout.Builder.obtain(meaning, 0, meaning.length(), paint, width)
                     .setAlignment(Layout.Alignment.ALIGN_CENTER)
                     .setTextDirection(TextDirectionHeuristics.LTR).setIncludePad(true).build();
