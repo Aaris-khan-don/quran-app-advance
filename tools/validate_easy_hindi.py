@@ -1,0 +1,213 @@
+#!/usr/bin/env python3
+"""Check authored easy-Hindi coverage and real Arabic–Hindi links, entirely offline.
+
+Structural validation is not a scholarly or line-by-line semantic approval. Use the
+explicit development flags only while authoring; release checks must use neither.
+"""
+from __future__ import annotations
+import argparse
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+COUNTS = {1:7, 2:286, 3:200, 4:176, 5:120, 6:165, 7:206, 8:75, 9:129, 10:109}
+BANNED = ('तथा','यद्यपि','तनिक','किंतु','परंतु','कदापि','अत्यंत','सचेत','निश्चय ही',
+          'पश्चात','क्षमा','दयालु','संदेह','परोक्ष निंदा','संबंधी','अग्नि','गगन','ग्रंथ')
+HEAVY = re.compile(r'(?<![\w\u0900-\u097f])(?:'+'|'.join(map(re.escape,BANNED))+r')(?![\w\u0900-\u097f])')
+COLOR = re.compile(r'#[0-9A-Fa-f]{6}')
+
+class InvalidContent(ValueError):
+    pass
+
+def require(condition, where, message):
+    if not condition:
+        raise InvalidContent(f'{where}: {message}')
+
+def text(value, where, *, empty=False):
+    require(isinstance(value,str),where,'expected text')
+    require(empty or bool(value.strip()),where,'empty text')
+    require(not any(c in value for c in '()[]'),where,'brackets or footnote markers in reading text')
+    require('MISSING' not in value and '\ufffd' not in value,where,'missing-source placeholder or broken Unicode')
+    match=HEAVY.search(value)
+    require(match is None,where,'heavy word: '+(match.group() if match else ''))
+    return value
+
+def canonical_words(root=ROOT):
+    result={}
+    for line in (root/'source-vault/tanzil/quran-uthmani.txt').read_text().splitlines():
+        if not re.match(r'^\d+\|\d+\|',line):
+            continue
+        s,a,arabic=line.split('|',2);s,a=int(s),int(a)
+        if s not in COUNTS:
+            continue
+        words=[m.group() for m in re.finditer(r'\S+',arabic)
+               if any('\u0621'<=c<='\u064a' or c=='ٱ' for c in m.group())]
+        if a==1 and s not in (1,9):
+            words=words[4:]
+        result[f'{s}:{a}']=words
+    for s,count in COUNTS.items():
+        require(sum(ref.startswith(f'{s}:') for ref in result)==count,'canonical','surah coordinate count differs')
+    return result
+
+def read_rows(path):
+    data=json.loads(path.read_text())
+    if isinstance(data,list):
+        return data
+    require(isinstance(data,dict),str(path),'expected JSON object or array')
+    if 'ref' in data:
+        return [data]
+    for key in ('ayahs','verses','rows'):
+        if key in data:
+            value=data[key]
+            if isinstance(value,list):
+                return value
+            if isinstance(value,dict):
+                return list(value.values())
+    raise InvalidContent(f'{path}: missing ayah array')
+
+def check_compact(clause, start, end, where):
+    links=clause.get('links');targets=clause.get('hindi')
+    require(isinstance(links,list) and bool(links),where,'missing source links')
+    require(isinstance(targets,list) and bool(targets),where,'missing Hindi link spans')
+    by={};next_word=start
+    for i,link in enumerate(links):
+        at=f'{where}.links[{i}]'
+        require(isinstance(link,list) and len(link) in (3,4),at,'expected [start,end,gloss,optionalNote]')
+        first,last=link[:2]
+        require(type(first) is int and type(last) is int,at,'word positions must be integers')
+        require(first==next_word and first<=last<=end,at,'gap, overlap or out-of-range source group')
+        text(link[2],at+'.gloss')
+        if len(link)==4:
+            text(link[3],at+'.note')
+        by[first]=link;next_word=last+1
+    require(next_word==end+1,where,'source links omit final word(s)')
+    referenced=set();hindi=[]
+    for i,target in enumerate(targets):
+        at=f'{where}.hindi[{i}]'
+        require(isinstance(target,list) and len(target)==2,at,'expected [sourceGroupStart,text]')
+        first,fragment=target
+        require(type(first) is int and (first==0 or first in by),at,'unknown or cross-clause link')
+        text(fragment,at,empty=True)
+        require(fragment!='',at,'empty Hindi span')
+        hindi.append(fragment)
+        if first:
+            require(bool(fragment.strip()),at,'linked whitespace has no meaning')
+            referenced.add(first)
+    require(referenced==set(by),where,'source group has no linked Hindi meaning')
+    require(''.join(hindi)==clause['clauseHindi'],where,'Hindi spans do not reconstruct clauseHindi exactly')
+    return len(links)
+
+def check_expanded(clause, canonical, start, end, where):
+    tokens=clause.get('arTokens');targets=clause.get('hiTokens')
+    require(isinstance(tokens,list) and len(tokens)==end-start+1,where,'arTokens count differs from canonical clause words')
+    require(isinstance(targets,list) and bool(targets),where,'missing hiTokens')
+    by={};groups={}
+    for position,token in zip(range(start,end+1),tokens):
+        at=f'{where}.arTokens[{position}]'
+        require(isinstance(token,dict),at,'expected Arabic token object')
+        identity=token.get('id')
+        require(isinstance(identity,str) and identity and identity not in by,at,'missing/duplicate Arabic token ID')
+        require(token.get('text')==canonical[position-1],at,'Arabic token differs from immutable canonical source')
+        for key in ('baseMeaning','contextMeaning','teacherNote'):
+            text(token.get(key),at+'.'+key)
+        require(isinstance(token.get('color'),str) and bool(COLOR.fullmatch(token['color'])),at,'invalid color')
+        by[identity]=token
+        group=token.get('groupId',identity)
+        groups.setdefault(group,[]).append(token)
+    used=set();fragments=[]
+    for i,target in enumerate(targets):
+        at=f'{where}.hiTokens[{i}]'
+        require(isinstance(target,dict),at,'expected Hindi token object')
+        fragment=text(target.get('text'),at+'.text',empty=True)
+        require(fragment!='',at,'empty Hindi span')
+        fragments.append(fragment)
+        link=target.get('linkId')
+        # Null/0 are allowed only for explicitly unaligned grammar and punctuation.
+        if link in (None,0,''):
+            require(not target.get('wordIds'),at,'unaligned span contains source word IDs')
+            continue
+        linked=groups.get(link) or ([by[link]] if link in by else None)
+        require(linked is not None,at,'unknown or cross-clause linkId')
+        word_ids=target.get('wordIds')
+        if word_ids is not None:
+            require(isinstance(word_ids,list) and set(word_ids)=={t['id'] for t in linked},at,'wordIds do not match source group')
+        require(all(target.get('color')==t['color'] for t in linked),at,'Arabic/Hindi link colors differ')
+        used.update(t['id'] for t in linked)
+    require(used==set(by),where,'Arabic tokens without linked Hindi spans')
+    require(''.join(fragments)==clause['clauseHindi'],where,'hiTokens do not reconstruct clauseHindi exactly')
+    return len(groups)
+
+def check_row(row, canonical, *, allow_pending=False):
+    require(isinstance(row,dict),'row','expected object')
+    ref=row.get('ref');require(ref in canonical,str(ref),'unknown Quran coordinate')
+    full=text(row.get('fullAyahEasy'),ref+'.fullAyahEasy')
+    text(row.get('teacherSummary'),ref+'.teacherSummary')
+    clauses=row.get('clauses');require(isinstance(clauses,list) and bool(clauses),ref,'missing clauses')
+    next_word=1;pending=0;groups=0;ids=set()
+    for index,clause in enumerate(clauses):
+        at=f'{ref}.clauses[{index}]'
+        require(isinstance(clause,dict),at,'expected clause object')
+        start,end=clause.get('startWord'),clause.get('endWord')
+        require(type(start) is int and type(end) is int,at,'missing integer canonical word range')
+        require(start==next_word and start<=end<=len(canonical[ref]),at,'source clause gap/overlap/out-of-range')
+        next_word=end+1
+        line=text(clause.get('clauseHindi'),at+'.clauseHindi')
+        if 'note' in clause:
+            text(clause['note'],at+'.note',empty=allow_pending)
+        connector=clause.get('connector')
+        if connector is not None:
+            text(connector,at+'.connector')
+            require(line.lstrip('“"').startswith(connector),at,'connector is not at clause beginning')
+        if 'links' in clause or 'hindi' in clause:
+            groups+=check_compact(clause,start,end,at)
+        elif 'arTokens' in clause or 'hiTokens' in clause:
+            groups+=check_expanded(clause,canonical[ref],start,end,at)
+            for token in clause['arTokens']:
+                require(token['id'] not in ids,at,'duplicate token ID across clauses')
+                ids.add(token['id'])
+        else:
+            require(allow_pending,at,'alignment not authored')
+            pending+=1
+    require(next_word==len(canonical[ref])+1,ref,'clauses omit canonical final word(s)')
+    require(' '.join(c['clauseHindi'] for c in clauses)==full,ref,'clauses do not reconstruct fullAyahEasy exactly')
+    return {'clauses':len(clauses),'groups':groups,'pendingClauses':pending}
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('paths',nargs='*',type=Path)
+    parser.add_argument('--surahs',default='2-10')
+    parser.add_argument('--allow-partial',action='store_true',help='development only: report incomplete coverage')
+    parser.add_argument('--allow-pending-alignments',action='store_true',help='development only: report unauthored alignments')
+    args=parser.parse_args()
+    surahs=set()
+    for part in args.surahs.split(','):
+        ends=part.split('-');surahs.update(range(int(ends[0]),int(ends[-1])+1))
+    require(surahs<=set(COUNTS),'scope','supported scope is surahs 1–10')
+    paths=args.paths or [ROOT/'source-vault/easy-hindi']
+    files=[]
+    for path in paths:
+        files.extend(sorted(path.glob('surah-*.json')) if path.is_dir() else [path])
+    require(bool(files),'input','no authored surah JSON files found')
+    canonical=canonical_words();found=set();stats=Counter()
+    for path in files:
+        require(path.is_file(),str(path),'missing data file')
+        for row in read_rows(path):
+            ref=row.get('ref')
+            require(ref not in found,str(ref),'duplicate coordinate')
+            require(isinstance(ref,str) and int(ref.split(':')[0]) in surahs,str(ref),'outside requested scope')
+            found.add(ref);stats.update(check_row(row,canonical,allow_pending=args.allow_pending_alignments))
+    expected={f'{s}:{a}' for s in surahs for a in range(1,COUNTS[s]+1)}
+    missing=expected-found
+    require(args.allow_partial or not missing,'coverage',f'{len(missing)} requested ayahs are missing')
+    result={'check':'STRUCTURE_ONLY_NOT_SCHOLARLY_APPROVAL','ayahs':len(found),'expectedAyahs':len(expected),
+            'missingAyahs':len(missing),**dict(stats)}
+    result['readyForStructuralRelease']=not missing and not stats['pendingClauses']
+    print(json.dumps(result,ensure_ascii=False,indent=2))
+
+if __name__=='__main__':
+    try:
+        main()
+    except (InvalidContent,ValueError,KeyError,TypeError) as exc:
+        raise SystemExit('EASY HINDI CHECK FAILED: '+str(exc))
