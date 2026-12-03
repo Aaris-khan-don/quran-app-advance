@@ -4,8 +4,9 @@
 
 The requested expansion covers Al-Baqarah through Yunus, surahs 2–10: 1,466
 ayahs. Al-Fatihah is the existing seven-ayah pack. This document records source
-availability and authoring rules; it is not a statement that all 1,466 new
-translations or word links have passed language review.
+availability and authoring rules. The separate records in `easy-hindi-reviews/`
+describe actual authoring, comparison, correction and review coverage; structural
+validation is not a substitute for that review.
 
 | Surah | Ayahs | Canonical body words |
 | --- | ---: | ---: |
@@ -115,3 +116,24 @@ Structural coverage, hashes and valid JSON do not establish semantic accuracy.
 Track which ayahs actually received source reading, independent rewriting and
 review. Do not label an unreviewed row as checked merely because it passes a
 schema validator.
+
+## Additional references used for difficult words and context
+
+- Sahih al-Bukhari 4505 and 4507, the reported context and elderly-person
+  discussion around 2:184: <https://sunnah.com/bukhari:4505> and
+  <https://sunnah.com/bukhari:4507>.
+- Sahih al-Bukhari 4623, Said ibn al-Musayyab's definitions of the animal-custom
+  terms in 5:103: <https://sunnah.com/bukhari:4623>. These definitions are
+  attributed to the narrator's explanation, not silently presented as a direct
+  prophetic quotation or the only historical formulation.
+- Sahih Muslim 1218a, the separate non-severe restriction used in a teaching
+  note for the selected traditional reading of 4:34:
+  <https://sunnah.com/muslim:1218a>.
+- Lane's Arabic-English Lexicon, the original lexical entry for `برص` used to
+  describe 3:49 and 5:110 without asserting a specific modern medical diagnosis:
+  <https://www.arabic-english-dictionary.com/content/02_b/073_brs> and
+  <https://www.laneslexicon.com/word/برص/n2287>.
+
+The Quran remains the translation source. These references inform explicitly
+separate context notes and recorded interpretation choices; they do not license
+adding an unsupported story to the verse paragraph.
