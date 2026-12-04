@@ -707,7 +707,8 @@ public final class MainActivity extends Activity {
         HadithStore store=app.hadith;if(store==null)return;
         HadithStore.CollectionInfo info=store.collection(collectionId);if(info==null)return;
         int generation=beginHadithBrowse();
-        LinearLayout page=new HadithPage(info.nameEn,null,null).content;
+        HadithPage screen=new HadithPage(info.nameEn,null,null);
+        LinearLayout page=screen.content;
         page.addView(premiumLoading("Opening "+info.nameEn,"Loading books from the verified local Hadith pack…"));
         try{
             hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
@@ -717,7 +718,7 @@ public final class MainActivity extends Activity {
                     ui.post(()->{
                         if(!liveHadithBrowse(generation,page))return;
                         page.removeAllViews();
-                        if(books.isEmpty()){renderHadithRecordsPage(page,info.nameEn,collectionId,null,null,0,direct,null);return;}
+                        if(books.isEmpty()){renderHadithRecordsPage(screen,info.nameEn,collectionId,null,null,0,direct,null);return;}
                         caption(page,info.edition);gap(page,12);
                         LinearLayout list=groupedRows(page,"Books",true);
                         for(HadithStore.BookInfo book:books){
@@ -737,7 +738,8 @@ public final class MainActivity extends Activity {
         HadithStore store=app.hadith;if(store==null)return;
         String title=book.nameEn==null?"Book "+book.number:book.nameEn;
         int generation=beginHadithBrowse();
-        LinearLayout page=new HadithPage(title,()->hadithCollection(collectionId),null).content;
+        HadithPage screen=new HadithPage(title,()->hadithCollection(collectionId),null);
+        LinearLayout page=screen.content;
         page.addView(premiumLoading("Opening "+title,"Loading chapters from the verified local Hadith pack…"));
         try{
             hadithBrowseTask=app.hadithBrowseWorker.submit(()->{
@@ -747,7 +749,7 @@ public final class MainActivity extends Activity {
                     ui.post(()->{
                         if(!liveHadithBrowse(generation,page))return;
                         page.removeAllViews();
-                        if(chapters.isEmpty()){renderHadithRecordsPage(page,title,collectionId,book.id,null,0,direct,()->hadithCollection(collectionId));return;}
+                        if(chapters.isEmpty()){renderHadithRecordsPage(screen,title,collectionId,book.id,null,0,direct,()->hadithCollection(collectionId));return;}
                         if(book.nameAr!=null)page.addView(arabic(book.nameAr,26));gap(page,10);
                         Runnable backToBook=()->hadithBook(collectionId,book);
                         page.addView(button("Browse all "+book.count+" records",()->hadithRecordsPage(title,collectionId,book.id,null,0,backToBook)));gap(page,14);
@@ -767,27 +769,46 @@ public final class MainActivity extends Activity {
         }catch(RejectedExecutionException rejected){page.removeAllViews();caption(page,"Hadith browsing could not start. Please try again.");}
     }
 
-    private void renderHadithRecordsPage(LinearLayout page,String title,String collectionId,String bookId,String chapterId,int offset,List<HadithStore.Record> records,Runnable back){
-        final int size=50,visibleCount=Math.min(size,records.size());boolean hasNext=records.size()>size;
-        caption(page,"Records "+(visibleCount==0?0:offset+1)+"–"+(offset+visibleCount)+" · Offline");gap(page,12);
+    private void renderHadithRecordsPage(HadithPage screen,String title,String collectionId,String bookId,String chapterId,int offset,List<HadithStore.Record> records,Runnable back){
+        final int size=50,visibleCount=Math.min(size,records.size());
+        boolean hasPrevious=offset>0;
+        boolean hasNext=records.size()>size;
+        LinearLayout page=screen.content;
+        if(visibleCount==0){
+            caption(page,"No records in this section.");
+            return;
+        }
+        String recordRange="Records "+(offset+1)+"–"+(offset+visibleCount);
+        if(!hasPrevious&&!hasNext){
+            caption(page,recordRange+" · Offline");
+            gap(page,12);
+        }
         LinearLayout recordsList=groupedRows(page,null,true);
-        ScrollView listScroll=(ScrollView)page.getParent();
         for(HadithStore.Record record:records.subList(0,visibleCount)){
             addGroupRow(recordsList,settingsRow("hadith","Hadith "+record.number,()->{
-                int scrollY=listScroll.getScrollY();
+                int scrollY=screen.scroll.getScrollY();
                 Runnable returnToPage=()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset,back,scrollY);
                 hadithRecord(record.id,bookId,chapterId,returnToPage);
             }));
         }
-        if(visibleCount==0)caption(page,"No records in this section.");
-        if(offset>0||hasNext){
-            gap(page,10);LinearLayout nav=row(this);nav.setGravity(Gravity.CENTER_VERTICAL);
-            View previous=iconButton("back",offset>0?"Previous Hadith page":"First Hadith page",()->hadithRecordsPage(title,collectionId,bookId,chapterId,Math.max(0,offset-size),back));
-            previous.setEnabled(offset>0);previous.setAlpha(offset>0?1f:.42f);nav.addView(previous,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));
-            TextView pageNumber=text(this,"Page "+(offset/size+1),12,MUTED);pageNumber.setGravity(Gravity.CENTER);nav.addView(pageNumber,new LinearLayout.LayoutParams(0,-2,1));
-            View next=iconButton("next",hasNext?"Next Hadith page":"Last Hadith page",()->hadithRecordsPage(title,collectionId,bookId,chapterId,offset+size,back));
-            next.setEnabled(hasNext);next.setAlpha(hasNext?1f:.42f);nav.addView(next,new LinearLayout.LayoutParams(dp(this,52),dp(this,52)));
-            page.addView(nav);
+        if(hasPrevious||hasNext){
+            LinearLayout nav=row(this);pad(nav,20,7);
+            nav.setGravity(Gravity.CENTER_VERTICAL);
+            nav.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
+            int touchSize=dp(this,48);
+            View previous=iconButton("back","Previous Hadith page",()->
+                hadithRecordsPage(title,collectionId,bookId,chapterId,Math.max(0,offset-size),back));
+            previous.setEnabled(hasPrevious);previous.setAlpha(hasPrevious?1f:.36f);
+            nav.addView(previous,new LinearLayout.LayoutParams(touchSize,touchSize));
+            TextView range=text(this,recordRange,14,INK);
+            range.setGravity(Gravity.CENTER);
+            range.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+            nav.addView(range,new LinearLayout.LayoutParams(0,-2,1));
+            View next=iconButton("next","Next Hadith page",()->
+                hadithRecordsPage(title,collectionId,bookId,chapterId,offset+size,back));
+            next.setEnabled(hasNext);next.setAlpha(hasNext?1f:.36f);
+            nav.addView(next,new LinearLayout.LayoutParams(touchSize,touchSize));
+            screen.setFooter(nav);
         }
     }
 
@@ -807,7 +828,7 @@ public final class MainActivity extends Activity {
                     ui.post(()->{
                         if(!liveHadithBrowse(generation,page))return;
                         page.removeAllViews();
-                        renderHadithRecordsPage(page,title,collectionId,bookId,chapterId,offset,records,back);
+                        renderHadithRecordsPage(screen,title,collectionId,bookId,chapterId,offset,records,back);
                         if(scrollY>0)page.addOnLayoutChangeListener(new View.OnLayoutChangeListener(){
                             @Override public void onLayoutChange(View v,int l,int t,int r,int b,int oldL,int oldT,int oldR,int oldB){
                                 v.removeOnLayoutChangeListener(this);
@@ -832,6 +853,7 @@ public final class MainActivity extends Activity {
         final TextView title;
         final ScrollView scroll;
         final LinearLayout content;
+        private final LinearLayout footerArea;
 
         HadithPage(String name,Runnable back,View footer){
             wordAudioPromptGeneration++;
@@ -872,10 +894,9 @@ public final class MainActivity extends Activity {
             content=column(MainActivity.this);pad(content,20,14);
             scroll.addView(content);
             screen.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
-            if(footer!=null){
-                sectionDivider(screen,20);
-                screen.addView(footer,new LinearLayout.LayoutParams(-1,-2));
-            }
+            footerArea=column(MainActivity.this);
+            screen.addView(footerArea,new LinearLayout.LayoutParams(-1,-2));
+            setFooter(footer);
             dialog.setContentView(screen);
             Window window=dialog.getWindow();
             if(window!=null){
@@ -886,6 +907,13 @@ public final class MainActivity extends Activity {
             dialog.show();
             if(window!=null){window.setLayout(-1,-1);applyWindowBars(window);}
             screen.requestApplyInsets();
+        }
+        private void setFooter(View footer){
+            footerArea.removeAllViews();
+            footerArea.setVisibility(footer==null?View.GONE:View.VISIBLE);
+            if(footer==null)return;
+            sectionDivider(footerArea,20);
+            footerArea.addView(footer,new LinearLayout.LayoutParams(-1,-2));
         }
     }
     private final class HadithRecordReader {
