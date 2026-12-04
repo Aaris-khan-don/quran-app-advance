@@ -19,6 +19,28 @@ def key(value):
 LEXICON = {}
 
 
+def vocalized_key(value):
+    """Ignore recitation/layout signs, but retain vowels, shadda and dagger alif.
+
+    The consonant-only key is useful for search, not sufficient to identify a
+    learning meaning: لِمَ / لَمْ and إِلًّا / إِلَّا are different words.
+    NFC also makes the two Unicode orderings of a vowel and shadda equivalent.
+    This is lookup-only; canonical Arabic is never rewritten.
+    """
+    value = unicodedata.normalize('NFC', value).replace('ٱ', 'ا')
+    return ''.join(c for c in value if
+                   ('\u0621' <= c <= '\u0652' and c != '\u0640') or c == '\u0670')
+
+
+VOCALIZED_LEXICON = {}
+SENSITIVE_KEYS = {'من', 'لم', 'إذا', 'قبل', 'هم', 'أنا', 'إلا', 'قل'}
+
+
+def add_vocalized(forms, base, note):
+    for form in forms.split('|'):
+        VOCALIZED_LEXICON[vocalized_key(form)] = (base, note)
+
+
 def add(forms, base, note):
     for form in forms.split('|'):
         LEXICON[key(form)] = (base, note)
@@ -102,20 +124,44 @@ add('ٱلْقِيَٰمَةِ', 'क़यामत', 'यह दोबारा
 add('ٱلدُّنْيَا', 'दुनिया', 'यह हमारी अभी की ज़िंदगी और उसके सामान की बात करता है।')
 
 
+# Enumerate reviewed forms of ambiguous consonant keys. An unknown form falls
+# back to its authored context, never to a different word's dictionary entry.
+add_vocalized('مِنْ|مِن|مِنَ|مِّنْ|مِّن|مِّنَ', 'से या में से',
+              'यह शुरुआत, जगह या किसी समूह में से होने की बात जोड़ता है।')
+add_vocalized('مَنْ|مَن|مَنِ|مَّنْ|مَّن|مَّنِ', 'जो या कौन',
+              'यह किसी की पहचान बताता है या उसके बारे में सवाल करता है।')
+add_vocalized('مَنَّ|مَّنَّ', 'मेहरबानी की / एहसान किया',
+              'यह किसी पर मेहरबानी या एहसान करने की क्रिया है।')
+add_vocalized('لَمْ|لَّمْ', *LEXICON[key('لَمْ')])
+add_vocalized('لِمَ', 'क्यों', 'यह किसी बात का कारण पूछता है।')
+add_vocalized('إِذَا', *LEXICON[key('إِذَا')])
+add_vocalized('إِذًا', 'तो / ऐसी स्थिति में',
+              'यह पिछली बात या शर्त का नतीजा बताता है।')
+add_vocalized('قَبْلُ|قَبْلِ|قَبْلَ', *LEXICON[key('قَبْلَ')])
+# قِبَلَ has direction and capacity senses (2:177 / 27:37); use verse context.
+# قُبُلٍ and قُبُلًا are not the temporal قَبْلَ either.
+add_vocalized('هُمْ|هُمُ|هُم', *LEXICON[key('هُمْ')])
+add_vocalized('هَمَّ', 'इरादा किया', 'यह किसी काम का इरादा करने की क्रिया है।')
+add_vocalized('أَنَا', *LEXICON[key('أَنَا')])
+add_vocalized('أَنَّا', 'कि हम', 'इसमें कि के साथ हम भी जुड़ा है।')
+add_vocalized('إِلَّا', *LEXICON[key('إِلَّا')])
+add_vocalized('إِلًّا', 'रिश्ता / नाता',
+              'यहाँ रिश्तेदारी या नाते का लिहाज़ रखने की बात है।')
+add_vocalized('قُلْ|قُل|قُلِ', *LEXICON[key('قُلْ')])
+add_vocalized('قَلَّ', 'थोड़ा हो', 'यह कम या थोड़ा होने की क्रिया है।')
+# Keep the dagger alif: قَٰلَ must not inherit the imperative قُلْ meaning.
+
+
 def lexical(arabic):
-    if key(arabic) == 'من':
-        unstacked = arabic.replace('ّ', '')
-        if unstacked.startswith('مِ'):
-            return ('से या में से', 'यह शुरुआत, जगह या किसी समूह में से होने की बात जोड़ता है।')
-        return ('जो या कौन', 'यह किसी की पहचान बताता है या उसके बारे में सवाल करता है।')
-    if key(arabic) == 'قبل' and arabic.startswith('قُ'):
-        return None  # Qubulan, face to face, is not qabla, before.
+    consonants = key(arabic)
+    if consonants in SENSITIVE_KEYS:
+        return VOCALIZED_LEXICON.get(vocalized_key(arabic))
     # Do not conflate inna/anna with in/an by stripping their vowels.
-    if key(arabic) in ('إن', 'أن', 'وإن', 'وأن', 'فإن', 'فأن'):
+    if consonants in ('إن', 'أن', 'وإن', 'وأن', 'فإن', 'فأن'):
         if 'نَّ' in arabic or 'نّ' in arabic:
             return ('बेशक या कि', 'यह किसी बात पर ज़ोर देता है या उसे पिछली बात से जोड़ता है। यहाँ का रूप वाक्य में देखो।')
         return None
-    return LEXICON.get(key(arabic))
+    return LEXICON.get(consonants)
 
 
 def note_for(row, first, last, gloss, arabic, supplied=None):
