@@ -1,7 +1,7 @@
 {
   "phase": "COMPLETE_DEFAULT_PACK_ACTIVE",
-  "authoredAyahs": 2476,
-  "manuallyAlignedAyahs": 2476,
+  "authoredAyahs": 3462,
+  "manuallyAlignedAyahs": 3462,
   "defaultPackActivated": true,
   "surahs": [
     {
@@ -117,19 +117,91 @@
       "authored": 135,
       "manuallyAligned": 135,
       "alignmentGroups": 1240
+    },
+    {
+      "surah": 21,
+      "authored": 112,
+      "manuallyAligned": 112,
+      "alignmentGroups": 1105
+    },
+    {
+      "surah": 22,
+      "authored": 78,
+      "manuallyAligned": 78,
+      "alignmentGroups": 1223
+    },
+    {
+      "surah": 23,
+      "authored": 118,
+      "manuallyAligned": 118,
+      "alignmentGroups": 986
+    },
+    {
+      "surah": 24,
+      "authored": 64,
+      "manuallyAligned": 64,
+      "alignmentGroups": 1241
+    },
+    {
+      "surah": 25,
+      "authored": 77,
+      "manuallyAligned": 77,
+      "alignmentGroups": 834
+    },
+    {
+      "surah": 26,
+      "authored": 227,
+      "manuallyAligned": 227,
+      "alignmentGroups": 1260
+    },
+    {
+      "surah": 27,
+      "authored": 93,
+      "manuallyAligned": 93,
+      "alignmentGroups": 1097
+    },
+    {
+      "surah": 28,
+      "authored": 88,
+      "manuallyAligned": 88,
+      "alignmentGroups": 1353
+    },
+    {
+      "surah": 29,
+      "authored": 69,
+      "manuallyAligned": 69,
+      "alignmentGroups": 927
+    },
+    {
+      "surah": 30,
+      "authored": 60,
+      "manuallyAligned": 60,
+      "alignmentGroups": 766
     }
   ],
   "reviewStatus": "AI_AUTHORED_SOURCE_COMPARED; INDEPENDENT_AI_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED",
-  "totalAyahs": 2483,
-  "newAyahs": 2476,
+  "totalAyahs": 3469,
+  "newAyahs": 3462,
   "acceptedFatihaAyahs": 7,
-  "canonicalBodyWords": 41421,
+  "canonicalBodyWords": 52815,
   "appVersion": "0.5.0",
-  "runtimeClauses": 6601,
-  "newAlignmentGroups": 38968,
-  "runtimeAlignmentGroups": 38997,
+  "runtimeClauses": 8494,
+  "newAlignmentGroups": 49760,
+  "runtimeAlignmentGroups": 49789,
   "reviewRecords": "docs/easy-hindi-reviews/",
-  "extensionAyahs": 1010,
-  "preservedFirstTenAyahs": 1473,
-  "editionVersion": "1.1.0"
+  "extensionAyahs": 986,
+  "extensionSurahRange": [
+    21,
+    30
+  ],
+  "preservedFirstTwentyAyahs": 2483,
+  "continuityReviewedAyahs": 135,
+  "requestedSurahRange": [
+    20,
+    30
+  ],
+  "requestedAyahsIncludingContinuity": 1121,
+  "editionVersion": "1.2.0",
+  "lastCompletedRef": "30:60",
+  "nextRef": "31:1"
 }

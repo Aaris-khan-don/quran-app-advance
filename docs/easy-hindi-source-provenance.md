@@ -318,3 +318,114 @@ reference. It is not relabeled as Jalandhari's own Hindi translation.
 Selected readings and differences from a comparison edition belong in each
 row's `editorialNotes` and separate teaching notes. They do not appear as
 brackets or footnote markers inside the reader's Hindi paragraph.
+
+## Extension through Ar-Rum: surahs 21–30
+
+Version 1.2.0 adds the following 986 ayahs and 11,394 canonical body words.
+The accepted 1–20 editable, runtime and expanded ayah files are preserved.
+Surah 20 was included in an independent continuity reread because the request
+specified 20–30; its 135 ayahs were already present in the accepted edition.
+
+| Surah | Ayahs | Canonical body words |
+| --- | ---: | ---: |
+| 21 Al-Anbiya | 112 | 1,169 |
+| 22 Al-Hajj | 78 | 1,274 |
+| 23 Al-Muminun | 118 | 1,050 |
+| 24 An-Nur | 64 | 1,316 |
+| 25 Al-Furqan | 77 | 893 |
+| 26 Ash-Shuara | 227 | 1,318 |
+| 27 An-Naml | 93 | 1,151 |
+| 28 Al-Qasas | 88 | 1,430 |
+| 29 Al-Ankabut | 69 | 976 |
+| 30 Ar-Rum | 60 | 817 |
+| **Extension total** | **986** | **11,394** |
+
+### Fresh Jalandhari retrieval
+
+The complete 6,236-ayah text at <https://tanzil.net/trans/ur.jalandhry> was
+retrieved on 2026-12-04. Its SHA-256 is
+`c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a`.
+Every one of the 1,121 requested 20–30 Urdu entries matched the existing
+archive as an exact Unicode string. The full fetched corpus also has differences
+outside this scope; these are recorded without changing any archived edition.
+See `easy-hindi-reviews/21-30-source-retrieval.json` for coordinates and method.
+
+Matching two electronic copies does not establish that their wording covers
+every Arabic word. The source and error reviews record omitted or conflicting
+wording, including the fear alongside hope in 21:90, the mother and son as a
+sign in 21:91, relatives in 24:31, the unmarried people in 24:32, the mirage in
+24:39, knowing in 24:64, warning the worlds in 25:1, the messenger noun in
+26:107 and 26:143, the purposeless activity in 26:128, and the plotting in
+27:50. The independent Hindi follows the canonical Arabic in these places.
+These findings concern the checked electronic reference, not a claim about
+every printed Jalandhari edition. The original Urdu files remain unchanged.
+
+### Review roles and evidence
+
+Three agents have distinct responsibilities: fresh source retrieval and source
+comparison, easy Hindi editing, and independent error review. Drafting was
+shared: the root authored 21–24, the source reader authored 25–26, and the
+Hindi editor authored 27–30. Each author's own source or readability pass is
+distinguished from an independent review. The source reader independently
+compares the other 682 new rows; the Hindi editor reads all 986 rows, with its
+own 310-row drafting/returned pass identified separately; the error reviewer
+independently checks all 986 new rows and the preserved 135 rows of surah 20.
+The review records describe actual completed coverage and later changed-row
+checks, with input snapshots kept distinct from final accepted hashes.
+
+- `20-continuity-independent-review.json`: the preserved Ta-Ha reread.
+- `21-30-source-authoring.json`: source reader's own 25–26 drafting receipts.
+- `21-30-source-author-return.json`: source author's returned check of changes
+  to those 304 rows, explicitly separate from independent review.
+- `21-30-independent-source-review.json`: source comparison of other authors.
+- `21-30-language-review.json`: Hindi reading and simplification coverage.
+- `21-30-independent-review.json`: independent error review and correction closure.
+- `21-30-integration-review.json`: release integration, final hashes and preservation.
+
+All filenames above are under `docs/easy-hindi-reviews/`. The source review
+reads the actual Arabic and freshly retrieved Urdu alongside the Hindi,
+conditions, quantities, speakers, summaries, authored links and separate notes.
+Final changed-row checks prevent a correction made after the original pass
+from being silently covered by an obsolete snapshot. These remain AI editorial
+reviews; the release does not claim human scholarly certification.
+
+### Interpretation references in this extension
+
+Selected readings are documented in the affected rows and review records.
+The following primary commentary pages inform specific checks:
+
+- Al-Anbiya 21:65: the reversal after briefly admitting wrongdoing and the
+  related lowered-head explanation are discussed in Ibn Kathir:
+  <https://quran.com/al-anbiya/65/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Anbiya 21:87: `نقدر` is understood as constraining or placing in distress;
+  the Hindi does not turn it into a denial of Allah's power:
+  <https://quran.com/al-anbiya/87/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Anbiya 21:95: the return is contextualized as return to worldly life,
+  with the supplied context kept separate from Arabic word coordinates:
+  <https://quran.com/al-anbiya/95/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Hajj 22:15: the rope image is a rhetorical challenge in the passage;
+  the selected reading and pronoun context are explained separately:
+  <https://www.alim.org/quran/tafsir/ibn-kathir/surah/22/15/> and the Arabic
+  commentary at <https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya15.html>.
+- Al-Furqan 25:50: the selected rain/water antecedent follows the surrounding
+  verses and Ibn Kathir. The Urdu comparison's Quran parenthesis is a different
+  interpretive choice, rather than a missing Arabic word:
+  <https://quran.com/al-furqan/50/tafsirs/en-tafisr-ibn-kathir>.
+- Ash-Shuara 26:193, 26:219 and 26:225: separate notes explain the trustworthy
+  Spirit as Jibril, the prayer context of movement among those prostrating, and
+  the poets' wandering valleys as an image of ranging through subjects and
+  claims. Literal images and explanatory notes stay distinguishable:
+  <https://quran.com/ash-shuara/193/tafsirs/en-tafisr-ibn-kathir>,
+  <https://quran.com/ash-shuara/219/tafsirs/en-tafisr-ibn-kathir> and
+  <https://quran.com/ash-shuara/225/tafsirs/en-tafisr-ibn-kathir>.
+- An-Naml 27:25: the negative-result reading follows the preceding account
+  of being turned away from the path; the Urdu comparison uses a question:
+  <https://quran.com/an-naml/25/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Qasas 28:88: the Face wording is retained while its explained reference
+  to Allah Himself appears in a separate note:
+  <https://quran.com/al-qasas/88/tafsirs/en-tafisr-ibn-kathir>.
+- Al-Ankabut 29:3 and 29:11: the testing and making known of truthful,
+  believing or hypocritical people is distinguished from implying that
+  Allah lacked prior knowledge:
+  <https://quran.com/al-ankabut/3/tafsirs/en-tafisr-ibn-kathir> and
+  <https://quran.com/al-ankabut/11/tafsirs/en-tafisr-ibn-kathir>.

@@ -15,7 +15,8 @@ import java.nio.charset.StandardCharsets;
 final class EasyHindiStore {
     static final String ID = "aaris_easy_hindi";
     private static final int[] COUNTS = {0, 7, 286, 200, 176, 120, 165, 206, 75, 129, 109,
-            123, 111, 43, 52, 99, 128, 111, 110, 98, 135};
+            123, 111, 43, 52, 99, 128, 111, 110, 98, 135,
+            112, 78, 118, 64, 77, 227, 93, 88, 69, 60};
     static final int LAST_SURAH = COUNTS.length - 1;
     private final Context context;
     private final Map<Integer, String> hashes = new HashMap<>();

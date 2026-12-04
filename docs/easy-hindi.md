@@ -1,10 +1,10 @@
-# Easy Hindi for surahs 1–20
+# Easy Hindi for surahs 1–30
 
-The Aaris Hindi edition contains the accepted seven Al-Fatihah ayahs and 2,476
-authored ayahs from Al-Baqarah through Ta-Ha. This includes the preserved first
-release through Yunus and 1,010 additional ayahs in surahs 11–20. It is included in the APK and
+The Aaris Hindi edition contains the accepted seven Al-Fatihah ayahs and 3,462
+authored ayahs from Al-Baqarah through Ar-Rum. Version 1.2.0 preserves all 2,483
+ayahs through Ta-Ha and adds 986 ayahs in surahs 21–30. It is included in the APK and
 is the initial translation choice on a fresh installation. A saved translation
-choice on an existing installation is respected. For surahs 21–114 the app uses
+choice on an existing installation is respected. For surahs 31–114 the app uses
 the installed Al-Omari edition and keeps its actual attribution.
 
 ## Reader behavior
@@ -34,10 +34,10 @@ behavior.
 
 | Location | Purpose |
 | --- | --- |
-| `source-vault/easy-hindi/surah-002.json` through `surah-020.json` | Editable original Hindi, source ranges, manually authored alignments, summaries, glossary notes, and documented interpretation choices. One ayah per line. |
-| `app/src/main/assets/easy-hindi/002.json` through `020.json` | Compact Android runtime files, generated from the editable data. |
+| `source-vault/easy-hindi/surah-002.json` through `surah-030.json` | Editable original Hindi, source ranges, manually authored alignments, summaries, glossary notes, and documented interpretation choices. One ayah per line. |
+| `app/src/main/assets/easy-hindi/002.json` through `030.json` | Compact Android runtime files, generated from the editable data. |
 | `app/src/main/assets/fatiha-hindi.json` | Existing accepted Al-Fatihah runtime asset, unchanged by this expansion. |
-| `data/easy-hindi/001.json` through `020.json` | Expanded JSON with canonical Arabic, Hindi tokens, link IDs, colors, base/context meanings, and teaching notes. |
+| `data/easy-hindi/001.json` through `030.json` | Expanded JSON with canonical Arabic, Hindi tokens, link IDs, colors, base/context meanings, and teaching notes. |
 | `data/easy-hindi/manifest.json` | Coverage, source/runtime SHA-256 values, edition identity, and review status. |
 | `docs/easy-hindi-reviews/` | Dated source, language, and integration review records. |
 
@@ -53,7 +53,7 @@ python3 tools/test_easy_hindi_validation.py
 `tools/check.py` additionally verifies the exact shipped runtime bytes, source
 hashes, all expanded exports, all canonical word ranges, and agreement between
 runtime and export paragraphs. The normal Android/CI path runs these gates.
-All nineteen editable surahs must pass before the builder promotes any output file; the
+All twenty-nine editable surahs must pass before the builder promotes any output file; the
 runtime manifest is written last. Runtime surah loads check SHA-256 and complete
 coverage before use. An invalid surah falls back to the preserved source edition.
 
@@ -115,3 +115,19 @@ also records a duplicated passage in the electronic Jalandhari text of 11:108;
 that reference file is preserved, while the original Hindi follows the canonical
 Arabic ayah. Contextual word-meaning overrides identify human masters in Yusuf
 where the Arabic word normally translated as “Rab” refers to a person.
+
+The 21–30 extension preserves every accepted 1–20 editable, runtime and expanded
+ayah file. Ta-Ha 20:1–135 was independently reread as the continuity check for
+the requested 20–30 range. The new coverage ends at Ar-Rum 30:60; the next
+untranslated ayah in this independent edition is Luqman 31:1.
+
+Three separate agents perform source comparison, Hindi editing, and independent
+error review. Source-based drafting was shared to keep the work moving; a
+draft author's own pass is identified separately from independent review.
+The `21-30-*.json` records identify each stage's actual coordinates, findings
+and reviewed hashes. Final integration records and generated manifests pin the
+combined release. A fresh retrieval of the complete Jalandhari edition on
+2026-12-04 matched the archived text at every requested 20–30 coordinate.
+That match does not imply the electronic Urdu has no omissions: recorded
+differences are resolved against the canonical Arabic without modifying the
+reference archive or attributing the new Hindi to Jalandhari.
