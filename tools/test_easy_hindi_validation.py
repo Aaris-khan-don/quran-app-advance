@@ -201,6 +201,86 @@ class AlignmentReleaseGate(unittest.TestCase):
                             with self.subTest(ref=row['ref'], word=first):
                                 self.assertIsNone(pronoun.search(gloss), gloss)
 
+    def test_juz20_30_popup_homographs_keep_the_reviewed_context(self):
+        # Stripping Arabic vowels conflates jinn/Paradise and there/then; a
+        # generic worldly-life note also cannot describe the nearest sky.
+        # Check both export tokens and the singleton Android popups that ship.
+        cases = [(32,13,14,'जिन्न'), (37,158,4,'जिन्न'),
+                 (37,158,8,'जिन्न'), (114,6,2,'जिन्न'),
+                 (37,6,4,'क़रीब'), (41,12,13,'क़रीबी'), (67,5,4,'क़रीबी'),
+                 (68,17,6,'बाग़'), (76,20,3,'वहाँ'), (81,21,2,'वहाँ')]
+        for surah, ayah, word, meaning in cases:
+            rows = json.loads((ROOT/f'data/easy-hindi/{surah:03}.json').read_text())
+            tokens = [t for c in rows[ayah-1]['clauses'] for t in c['arTokens']]
+            token = next(t for t in tokens if t['id'] == f'w{word}')
+            pack = json.loads((ROOT/f'app/src/main/assets/easy-hindi/{surah:03}.json').read_text())
+            link = next(l for c in pack['verses'][str(ayah)]['clauses'] for l in c['links']
+                        if l[0] <= word <= l[1])
+            with self.subTest(ref=f'{surah}:{ayah}', word=word):
+                self.assertIn(meaning, token['baseMeaning'])
+                if link[0] == link[1]:
+                    self.assertIn(meaning, link[4])
+                    self.assertEqual(link[3], token['teacherNote'])
+                if meaning == 'वहाँ':
+                    self.assertNotIn('अगला पड़ाव', token['teacherNote'])
+                if meaning == 'जिन्न':
+                    self.assertNotIn('हमेशा के अच्छे ठिकाने', token['teacherNote'])
+
+    def test_juz20_30_context_notes_do_not_turn_statements_into_addresses(self):
+        statements = [(34,26,4),(35,34,9),(36,16,2),(41,14,16),(41,30,4),
+                      (42,15,20),(43,14,3),(46,13,4),(68,32,9),(72,3,4),(76,10,4)]
+        for surah, ayah, word in statements:
+            pack = json.loads((ROOT/f'app/src/main/assets/easy-hindi/{surah:03}.json').read_text())
+            link = next(l for c in pack['verses'][str(ayah)]['clauses'] for l in c['links']
+                        if l[0] == l[1] == word)
+            with self.subTest(ref=f'{surah}:{ayah}', word=word):
+                self.assertNotIn('दुआ में', link[3])
+                self.assertIn('हमारा', link[4])
+        # Actual direct addresses continue to carry the original prayer note.
+        pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/060.json').read_text())
+        link = next(l for c in pack['verses']['5']['clauses'] for l in c['links']
+                    if l[0] == l[1] == 1)
+        self.assertIn('दुआ में', link[3])
+
+    def test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word(self):
+        rows = json.loads((ROOT/'data/easy-hindi/071.json').read_text())
+        token = next(t for c in rows[3]['clauses'] for t in c['arTokens'] if t['id']=='w3')
+        self.assertEqual(token['meaningScope'], 'aligned_phrase')
+        self.assertEqual(token['contextMeaning'], token['groupMeaning'])
+        self.assertNotIn('माफ़', token['baseMeaning'])
+        rows = json.loads((ROOT/'data/easy-hindi/073.json').read_text())
+        tokens = {t['id']:t for c in rows[9]['clauses'] for t in c['arTokens']}
+        self.assertEqual({tokens[f'w{i}']['groupId'] for i in (5,6,7)}, {'g5_7'})
+        self.assertEqual(tokens['w6']['meaningScope'], 'aligned_phrase')
+        self.assertIn('अलग', tokens['w6']['baseMeaning'])
+        self.assertNotEqual(tokens['w6']['baseMeaning'], 'ढंग से')
+
+    def test_juz20_keeps_both_deed_conditions_and_the_observation(self):
+        # The old paragraph omitted the second explicit condition in 28:84,
+        # and 28:23 lost the first وجد while retaining its surrounding scene.
+        pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/028.json').read_text())
+        self.assertIn('जो नेकी लेकर आएगा', pack['verses']['84']['fullAyahEasy'])
+        self.assertIn('जो बुराई लेकर आएगा', pack['verses']['84']['fullAyahEasy'])
+        self.assertIn('केवल', pack['verses']['84']['fullAyahEasy'])
+        self.assertIn('उन्होंने देखा', pack['verses']['23']['fullAyahEasy'])
+
+    def test_juz20_grouped_popups_keep_existing_teaching_explanations(self):
+        # A correct expanded word note can still disappear from the Android
+        # popup when its word is folded into a phrase. Exercise the shipped
+        # phrase note, which is what the reader actually displays.
+        pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/029.json').read_text())
+        cases = [
+            (3, 6, 11, ('अल्लाह पहले अनजान',)),
+            (11, 1, 6, ('अल्लाह पहले अनजान', 'ईमान का दिखावा')),
+            (20, 11, 13, ('मरने के बाद फिर ज़िंदा',)),
+        ]
+        for ayah, first, last, explanations in cases:
+            with self.subTest(ref=f'29:{ayah}'):
+                link = next(link for clause in pack['verses'][str(ayah)]['clauses']
+                            for link in clause['links'] if link[:2] == [first, last])
+                for explanation in explanations:
+                    self.assertIn(explanation, link[3])
+
     def test_reviewed_verb_subjects_survive_clause_and_export_compilation(self):
         # Both directions of a tap use the same group. A subject must stay on its
         # verb after clause splitting/enrichment, not leak onto a nearby name.

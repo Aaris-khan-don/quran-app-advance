@@ -6,6 +6,13 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.4 updates **juz 20–30**, from **27:56 through 114:6** (3,022 ayahs).
+Two AI reviewer agents and the integrating reviewer read the complete range
+against Tanzil Arabic and Jalandhari Urdu, including word meanings, summaries
+and teaching notes. Corrections affect 124 ayahs, with full paragraph changes
+in four; all corrections received an independent AI review.
+[Juz 20–30 review and corrections](easy-hindi-reviews/juz-20-30-audit-2026-12-04.md).
+
 Version 1.3.3 completes the recovered **juz 1–10 word-meaning and note fixes**.
 It preserves the later juz 10–20 main-text corrections while resolving all 42
 reported reader-visible findings, the 4:7 export issue, and hidden explanations.
