@@ -73,8 +73,8 @@ final class TranslationStore implements AutoCloseable {
         db=opened;
         easyHindi=new EasyHindiStore(c);
         if(easyHindi.available())editions.add(0,new Edition(EasyHindiStore.ID,"hi","आसान हिंदी · Aaris",
-            "सूरह 1–"+EasyHindiStore.LAST_SURAH+" का आसान हिंदी अर्थ। आगे की सूरहों में अल-ओमारी का अनुवाद उपलब्ध है।",
-            "1.2.0","Aaris · आसान हिंदी"));
+            "पूरे क़ुरआन की सभी "+EasyHindiStore.LAST_SURAH+" सूरहों का आसान हिंदी अर्थ।",
+            "1.3.0","Aaris · आसान हिंदी"));
         File[] old=c.getFilesDir().listFiles();
         if(old!=null)for(File file:old)if(file.isFile()&&!file.equals(target)&&
             ((file.getName().startsWith("translations-")&&file.getName().endsWith(".sqlite"))||
@@ -94,7 +94,7 @@ final class TranslationStore implements AutoCloseable {
         if(EasyHindiStore.ID.equals(editionId)){
             String easy=easyHindi.text(ayahId);
             if(easy!=null)return new Entry(edition,easy,"");
-            // A partial reading layer must never relabel the unchanged fallback translation.
+            // A missing or invalid reading row must retain the source edition attribution.
             return get("hindi_omari",ayahId);
         }
         String key=cacheKey(edition.id,ayahId);Entry cached=entryCache.get(key);if(cached!=null)return cached;

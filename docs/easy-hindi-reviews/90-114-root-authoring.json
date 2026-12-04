@@ -1,0 +1,748 @@
+{
+  "author": "root",
+  "scope": "90:1–114:6",
+  "authoredAyahs": 213,
+  "canonicalBodyWords": 892,
+  "status": "SOURCE_READ_AND_MANUALLY_AUTHORED_RELEASED_TO_THREE_AGENT_REVIEW",
+  "recordedAtUtc": "2026-12-04T04:32:01.918119+00:00",
+  "method": "Personally read every numbered canonical Arabic body and same-session fetched Jalandhari row before writing original easy Devanagari Hindi, summaries, notes and explicit phrase/word alignments. Initial snapshots are authorship evidence, not independent or final review. No positional alignment or automatic translation was used.",
+  "referenceSha256": "604782bee501d61721440a8c92d9213dad4ef8c243c078190db889eec262d2cb",
+  "fetchedJalandhariSha256": "c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a",
+  "hashSerializer": "sha256(json.dumps(row,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8'))",
+  "batches": [
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "90:1",
+        "90:2",
+        "90:3",
+        "90:4",
+        "90:5",
+        "90:6",
+        "90:7",
+        "90:8",
+        "90:9",
+        "90:10",
+        "90:11",
+        "90:12",
+        "90:13",
+        "90:14",
+        "90:15",
+        "90:16",
+        "90:17",
+        "90:18",
+        "90:19",
+        "90:20"
+      ],
+      "initialDraftRowSha256": {
+        "90:1": "280005098203f0310ceaac317cab6adbed0f3f1d4857cf095baea4b964df5176",
+        "90:2": "bce70285dfcad039a472027b640a8d573028f4cb7c88d6668d97ff14a82e3fdb",
+        "90:3": "f16ec3ab20df7e9024bf101260ee11529e88f7ba0a55d319db95fd8a9edb0c8e",
+        "90:4": "5be320ba55b99ecb4928924b35c94e991ca1d71906fbdf5043933415191da09d",
+        "90:5": "b5816d424f21ddaed488ce6f1d1affe43b589d0339c3fbfb58094c0e3f2ea7ad",
+        "90:6": "89969e09bbed4e4c618c3e5284794230d7be2fa7e6954c57f4ae174649c17200",
+        "90:7": "c00ea2fd0965f9f4a29c04d85df5dee62ce5cac68d43c6d60afe43ee3e20bd9b",
+        "90:8": "225fdf9dfe71017d750c173caed62628108d7f49c16966681f786a33e0dc3b33",
+        "90:9": "c1996c6453eada6b69430772bf4731977f89e458ac85a7f52bcb64eb60912cb5",
+        "90:10": "5c5b31d793a2a5940cf99699f4547f2c21926e51ce269595ff7aac3471ddfefd",
+        "90:11": "fccdd960bd50e4ffb4bb16627cd7c210d77904d605058e7b48b390344cac548c",
+        "90:12": "a2cd43be58ad8e51260481ef9986951057aeedf814899cffbfe5e4b5d1252aee",
+        "90:13": "c03f49b2d9b8e6b475048f7649f39d449ab56607ed6bdce19b24f8dfc79df310",
+        "90:14": "cd8331428d27c5941fc7be41e1d9e68178c226d88a7704fb6dae26a7c543737c",
+        "90:15": "04e487337dc6b1138c48ad1ec5c53876fb176327b42fdde2aa121c955e70c89b",
+        "90:16": "17d6202b28b07797a2c414ce4a1eb63957cf4836770445550a5cc9ba3450da89",
+        "90:17": "a9e1da3e2b44d36bbf3135c04aeaba236bea51d852be79671ad6abd315840f8a",
+        "90:18": "6b0ed9111e76cf3853c7643e165bc466e75c446f47995620cdd085a79cb1ec3d",
+        "90:19": "0114380900941352d5f08e593f8fce7285ba17ff14e84a0e8556a64369ee3da6",
+        "90:20": "f269687d8d6a6689fd6d9d6d842d2487f9e169cf50da44db850d8f6c53ecb6e1"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/090-001-020.json",
+      "snapshotSha256": "0a35ad46c8a4df0558b060a8ecf749fa4aef0aa8ac6b98acb4c142e6ddcf6c1f"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "91:1",
+        "91:2",
+        "91:3",
+        "91:4",
+        "91:5",
+        "91:6",
+        "91:7",
+        "91:8",
+        "91:9",
+        "91:10",
+        "91:11",
+        "91:12",
+        "91:13",
+        "91:14",
+        "91:15"
+      ],
+      "initialDraftRowSha256": {
+        "91:1": "57a09c184f1a6c1872f61fd3bdcc85cb21a8db3568108afce71a1b3ddac55785",
+        "91:2": "59318534ed636a246dada6077140ca1620a47ab34eca326660d0ed2a4cee0b94",
+        "91:3": "239f0e1330db1f862085116e825032e5bf128b76c4c5ba6f946fff8f4a0df9ab",
+        "91:4": "8f225d9f198469e1736fceeb8833fe8c88f2a92e344eca97202739087e5ded73",
+        "91:5": "4dfdf041300e1366817b2b90597a1116f1647758de63ad17b69ab227e94587d5",
+        "91:6": "69c8f5ab0af45f50c7dece1c5cc064db906ee49f9534901ce574da854ba5fa62",
+        "91:7": "3308aeea9ea755aa415bf6a5543a966b316202243435eafd9f0bf3d636d0cb0c",
+        "91:8": "dd378a7fe4729f9ad78f4321552f25c4cb624667352d233064dc44375ec6956e",
+        "91:9": "2690d415258ddd9135366b64de332745d2e47ec20f8cfd19a381ca65910f52c6",
+        "91:10": "8dfe483f75332b999d895eb8b02c83b6ecf1a53ad9b55f097b9653c5d93fdbe4",
+        "91:11": "e331cf9b0ecee94c699f407a40cc207787e18d713afb63abf2f8f460237704a2",
+        "91:12": "f6bc56e98c27bb0804dd03e150760f730652f467bd03da9b78d1d1ac078fbe42",
+        "91:13": "f74e69ea6f9c18cd0322fed36a1dea6e1555e4747b5f9e2bd7f0ae8a99e09bab",
+        "91:14": "9ff0292ce49b555e0bf50f6edd74e4f9c0a6f74bd9b57c1ad5ff38a90f968228",
+        "91:15": "07ac0b929c353887de32e04d5de3bdba79b97a43e633e875523d15acc3a1e794"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/091-001-015.json",
+      "snapshotSha256": "e018cd93cc405cbf1871229144435a21beff208c26d80e0a35e7fce5a8a4e9d0"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "92:1",
+        "92:2",
+        "92:3",
+        "92:4",
+        "92:5",
+        "92:6",
+        "92:7",
+        "92:8",
+        "92:9",
+        "92:10",
+        "92:11",
+        "92:12",
+        "92:13",
+        "92:14",
+        "92:15",
+        "92:16",
+        "92:17",
+        "92:18",
+        "92:19",
+        "92:20",
+        "92:21"
+      ],
+      "initialDraftRowSha256": {
+        "92:1": "835f4ef97a00247af81391c066253c8c3d62d82d0f9e3789bd6a7cf2351696fe",
+        "92:2": "a16516036d0e08ec13de08209d89ec84d017f164920e38ae6c6f03daeecee901",
+        "92:3": "737802a8c324087aa042d5a5da8d608ac247d8e5777f7f8edd87bcc4088815fd",
+        "92:4": "e46a32396536489073d4fda6fd6263784fed890ac3bd691f3821d303fc4c93ae",
+        "92:5": "1a23173d786e2fcf8c4cc3b749d972739f45392fda18d4dfacf3dd7635e19096",
+        "92:6": "e085a3536957dfb000465c202e50b5d89aae36365ac4d6d4fad8867d81d7215f",
+        "92:7": "8f31f99a0cdf46ee4aeebbfe2a20783cd4288e7ebe3a42f94f8dc425dbab6a80",
+        "92:8": "b04780afcebc6429ba5603a18a3a0a19947c31de606aa40e093ca0cc6184c31d",
+        "92:9": "8f86be71eb436891b306e9110d98dfecfe499eca17b7e856bf17293e86acb525",
+        "92:10": "aac58d6d36723b59eaaa94d74ba4ad2af68eb91d5d23e06af74ac7c4eb33cb51",
+        "92:11": "72b3046f1716232a986c3cfcf373f2ad746cb29ec807063bb4bf3065f5fa76ed",
+        "92:12": "1b86de2a777a8b5d3d515cca547fb6dd28171de5be7296b38b118b72257a8229",
+        "92:13": "35a7af19f7776a03b94481bfb5ffeed200210ccb266d01433b9aff8ea2e129a7",
+        "92:14": "acdc7731733fe0667d0680e4980a52083d5c8e2eb631b89db9e83b0cec5f1e36",
+        "92:15": "6f7b1d61af2c3ec1b951727291eb5c0e6f904fcca157dfd9ec115f711ce732f8",
+        "92:16": "df88823257afe4149e1e34694bccd8fde798f6033788de1a32be8a0e9084a92c",
+        "92:17": "b7dc1a17fcea6d3fc67d64ed809935e39725a77b9ac58f751a6c765d08475532",
+        "92:18": "660e58130c01e6a152fbdf8409ab27edf76f8fee83424c5a66768b3102c76d2f",
+        "92:19": "5bbc51a11c4832d8fd3845f29cf8b29085bd727eb50ef1d49886d8a8ebc0fdb8",
+        "92:20": "52db5175f33a33bd82146b0af34a192d0599122efd25ea6e43dd1c9a0292260c",
+        "92:21": "ab8ef8f687e6b5c15eb29bedef8fbc868bfe31abb70a164b3018c6791e2ca19e"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/092-001-021.json",
+      "snapshotSha256": "132c829e3ae6c37cc213c4fb66971410f2614fdf82fb941b8e8131aa3b1b1974"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "93:1",
+        "93:2",
+        "93:3",
+        "93:4",
+        "93:5",
+        "93:6",
+        "93:7",
+        "93:8",
+        "93:9",
+        "93:10",
+        "93:11"
+      ],
+      "initialDraftRowSha256": {
+        "93:1": "f9dc594be7e961b0a85440ae7f5559fd1043aef2c4758bb1f9aeba2a6195c6fa",
+        "93:2": "b975b2aa1232483ef28e8d39c3154f2ce7736b1675bb438bee3fcd405ca561bc",
+        "93:3": "fc53e95b19f49a5dbf85edd1c033a9ddf269486f377d7bf07680dd8580c7cc6f",
+        "93:4": "068f3faada2293c01e9cc9dd93a24c27d1c1af0420dd77dd417e8cee24e029ec",
+        "93:5": "0d4da1d96496a66bb363fcbc4af4c75468956178cce1cdec25da7abbb394e5ef",
+        "93:6": "b6d9b5e118675cf7226e08fcee38e17b84484e88ff97e1aa43ecea073dca13b7",
+        "93:7": "44aecf45e640799ff4a56e4be06a6c192ce1844028f22e583c07455b02c06817",
+        "93:8": "5efeccff6f258b325efea94246b485fee21b85831a48146787d21f7647fe937e",
+        "93:9": "640f857a463d5afc6c935c0626cb4bb819156727339f707bb0135c9c2237c032",
+        "93:10": "041244596ae43c289b67df8427b3e26e9e6b5ede26ae70b4a3c23a61fa3c4164",
+        "93:11": "7daeb8a4b7de595d816957259c874a58d9d992aa1a8c394b387fae85f946fa25"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/093-001-011.json",
+      "snapshotSha256": "88533f21b88595605b48b8f81fb735a8ae8feb131c54a44e365c3ff12404669d"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "94:1",
+        "94:2",
+        "94:3",
+        "94:4",
+        "94:5",
+        "94:6",
+        "94:7",
+        "94:8"
+      ],
+      "initialDraftRowSha256": {
+        "94:1": "0d8780ec779ea34142f36fbae8f636cf0e7977ee4194d270fe5de1503c24e9f8",
+        "94:2": "433f8ba6187fdd7f786db630f3a937972e9708e0a62befe0fa155109981939ba",
+        "94:3": "5d2a7e550ee0b3652c571584b0e634cfc6cfa222a2965ce0e18484ae47d9bd10",
+        "94:4": "049724740fa1c5fb04143e0c8ab9cba870c2e5f13da31afe1efd3851a7429a79",
+        "94:5": "11cbadced24780782aa6ece27abcbfde0396d28af855f76c2fa8cb64514d6c38",
+        "94:6": "eeff39f09757c52c1e57c5260f46072b8733a68e85c13c83d74fddfa2fc9c1bf",
+        "94:7": "56f1db82575a33c041ad331bdfae7d1a4b0af40634db55a34ba4e23e3e224fba",
+        "94:8": "c1710927fc561c01af3b25d65a8c4ec596f5f66299292c3c81ae8f845742de01"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/094-001-008.json",
+      "snapshotSha256": "b0607eedbdfb3fc1e530b1dee309f671e6af289b9dc8097c0ddf60758e47812c"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "95:1",
+        "95:2",
+        "95:3",
+        "95:4",
+        "95:5",
+        "95:6",
+        "95:7",
+        "95:8"
+      ],
+      "initialDraftRowSha256": {
+        "95:1": "147e706b6bc6f984eb4901dbfd05589909a610fcc6fefd49b9d47adee95eac28",
+        "95:2": "a6409286f66f59923835031d7c6eb65ff38e56ec444704b1456737d82848ba91",
+        "95:3": "e11719c23c25a4eef8e0a13747e84100523c9f342a974901b3add36fcd02b5b5",
+        "95:4": "33fe88fb07d78324c927c7ca5bc7638c7cd0102a2db95cd67a73dbcf996cd086",
+        "95:5": "c0ed1cd25f673054e7a850e08fa14f25c85413051123d039642a38e82101bae2",
+        "95:6": "1c874cdd58874bdfd5a2b1dc148a8a419861f209118a898f1ebb9e489705875e",
+        "95:7": "04bdbc0aeadce7d74841be4f4a616ddfb40a6e2282129f7d136c8307cf0f1e89",
+        "95:8": "49a1c9961877e188478cfa132c8595ee3db8c2e694538016656d2304bb739d82"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/095-001-008.json",
+      "snapshotSha256": "30a4fbd7390b7ea4fd9c7228f3e19c46551fda53592607f193040ad339453f82"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "96:1",
+        "96:2",
+        "96:3",
+        "96:4",
+        "96:5",
+        "96:6",
+        "96:7",
+        "96:8",
+        "96:9",
+        "96:10",
+        "96:11",
+        "96:12",
+        "96:13",
+        "96:14",
+        "96:15",
+        "96:16",
+        "96:17",
+        "96:18",
+        "96:19"
+      ],
+      "initialDraftRowSha256": {
+        "96:1": "e414c772c9244d5e5c15f7657905e9b234e287677677d0c6a6a9e7f0c0ca199f",
+        "96:2": "fae51e3866457c860ad9a3524087a3fef04471062642ee3dc5679040b3f528c8",
+        "96:3": "f61fd00c43f512f1f90d0464cde3091244e12e5f38dce3e6ffff50fad8f2a9d9",
+        "96:4": "08e1eadba3fa70dd7ff950fefe93e6fbb171f943d0dab57dacb52b44ce71e11c",
+        "96:5": "4bbf08f39ede31c4a1fb3c7c997a2046aba36cd53f3997ff0739a7a3c1aa979a",
+        "96:6": "1ee81e8b55f38fccee82a58e59b5c69885b43db205033c40c8b442d2211ad61a",
+        "96:7": "8dc20f469c54a9ebca92d059668286541e77d1b7a8bb87a631d66fc65525a5da",
+        "96:8": "e3a7ade5696dbe0525f4aa25d6e3f9b4050bda4a5ed69fbab408e5c2716fc04e",
+        "96:9": "e2271c090ad7bf9aa67dbb33422b885ce90089434ad4fec4d24c28bf8dd26724",
+        "96:10": "241adf7ae87690f2b00a7aab9ac64291f5a3fc03ae71f9437f263a7d1824055f",
+        "96:11": "9caa44ca21b8821329e32bb1221f867891d2d37da08bddd54c7b5ed353bf630e",
+        "96:12": "b2613be084861972e09d52188551855fe9d609e12917152e8811ce53bdb911b1",
+        "96:13": "83ff8115a61505e1d5eb8415dc1b1a7c7c4e6d3d7f9b6b37644a0b8cd5eb3649",
+        "96:14": "e4ca28bf3c265f84c4d9c1bc1c004515a873b13ec406016f99feaa0f617b630a",
+        "96:15": "c00b1e634190192593acbcc95ee2db41240d8e4a3c1ed08092d0e30fdd28035b",
+        "96:16": "9a313d21914f9ae75a196ec82f74904f6d05e58460e1eec92784945631d6303f",
+        "96:17": "00e06f4cf1aa3cd28c7fc0c6c848821820af3fd3a24194c8e231bb16741680f0",
+        "96:18": "c7a599d6405cb6e78a7aeadba50aa3684c3e044487bb1eec22e5dfd127f53b60",
+        "96:19": "cb5172884b5a6d71a1698e028eb500e445e2e36bd197f3afc5dd4c4b6e8a584f"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/096-001-019.json",
+      "snapshotSha256": "4992ce3479e95fb615ef2daf3a020d0d99178340fde017bca8299f918363140a"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "97:1",
+        "97:2",
+        "97:3",
+        "97:4",
+        "97:5"
+      ],
+      "initialDraftRowSha256": {
+        "97:1": "bdc982e3d57974e7148fffa8da0869bcbfec8bdfe435066e500b713233658042",
+        "97:2": "2c6e43994e0cfdb9caa3aa1834705e55868e47f63520b57b6ffa3a4b861e36e2",
+        "97:3": "45636f6c28dfe10c5c2ddaca6ab22988384dc1218daa69352e54e08173298be7",
+        "97:4": "489853d2badcc953a1c4fbc3b25ae1adbb992685e99c16f1bafc9591d3ddeb15",
+        "97:5": "4670489000593771b1387f18ac921f6da5c46b4139c6efb45041f271340bdd73"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/097-001-005.json",
+      "snapshotSha256": "cbda454be8bbdf96cd1978c8603ed9543f280ca527d106f3f05007923eca1d9c"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "98:1",
+        "98:2",
+        "98:3",
+        "98:4",
+        "98:5",
+        "98:6",
+        "98:7",
+        "98:8"
+      ],
+      "initialDraftRowSha256": {
+        "98:1": "f416e98ada2e830a0d3d01a36d17f132b478ea5dce2d081254419ca255e29dcf",
+        "98:2": "4410d6b677c475d145e4ec0739086077e6eb096b91a5cafc1a83e0905671a41a",
+        "98:3": "5b45dca45d60a3b19cff2603d51075e1b2780bd41dffa089c81ba33e4dbc40de",
+        "98:4": "731d5398c86656b9b9714e4d295f81f28113edc20507ac32da47bde58d16631a",
+        "98:5": "7ab5ee008150fc6e6e4a0b13445a9901d05b92354512cfe46ee4ecab5fe9479e",
+        "98:6": "568e782afd6b357bc80eb8f325516da06019bc60046b8d9ad02944d4430e007f",
+        "98:7": "1e99b7febd72ea125fe44e0105e353e37ecde0ab26b2e8c3ff6a5f7285d24f87",
+        "98:8": "3ac0c5af2034ce56fc5e7ae746afa27db785b6aadb1478699d6cf46f2be47645"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/098-001-008.json",
+      "snapshotSha256": "19e25ba046626b7cbd636d8dbe4e634c83e432b9968d62ef2d762bf7ee871c04"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "99:1",
+        "99:2",
+        "99:3",
+        "99:4",
+        "99:5",
+        "99:6",
+        "99:7",
+        "99:8"
+      ],
+      "initialDraftRowSha256": {
+        "99:1": "ca03e4693f3fcf51a3f7dd26dfd816f14c32cacdafa3c6c02f27d3f466642ead",
+        "99:2": "7a3aa4ba26489e9f0a39e43135235010456718235642a6b0c4cc34bf48b57653",
+        "99:3": "81249b36f183c863a8c482bb1d1205f1fd15648c6992b856f911d25859bb4944",
+        "99:4": "9f6f4d91efc9dd147d86c9df813ab7b06e1b6ab11932690f247ab26412ef4d2b",
+        "99:5": "741c1c9e8531d03dfa6b0a9c466138c52d090a19098de23ef05469ae29c71add",
+        "99:6": "c0709081741c8050095fba66a0ef135543aefe5ab9cf22feef95e70fa8adb7ac",
+        "99:7": "8756001b56ae6e9bc769e449b3e1d28b5c39fbdda72747e8005fb7b029fb4521",
+        "99:8": "3caa3248e6968c0db015cb6cfc0e1247db9f648e35236c853a022d1386cc286f"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/099-001-008.json",
+      "snapshotSha256": "32c56faab5c32d796a6d01d6301ae6eec2923c689d3ddf9d4690a2172c668120"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "100:1",
+        "100:2",
+        "100:3",
+        "100:4",
+        "100:5",
+        "100:6",
+        "100:7",
+        "100:8",
+        "100:9",
+        "100:10",
+        "100:11"
+      ],
+      "initialDraftRowSha256": {
+        "100:1": "593c4353dbd30cdc1d5d2f118832a56411f458638cfe58a721aab0438cdd71b6",
+        "100:2": "c4182a987020942ba10c3315f9facdc72dc6a22d86a0df55db7091c0faa085d8",
+        "100:3": "0a722163beac9265f9d4fdbd14a36cc8061543e5acd94125c1fd071313288d39",
+        "100:4": "8da4bab0595a80517e709db5fc348673771756d74bceaaf25273eb7cedb59834",
+        "100:5": "040a2f97d7ab628470c2950e271f668abf6a0f4eece6636ed2a20ed85e3234c8",
+        "100:6": "4d2fe2580eda9050e23655898af0af0a078a4939622795f1c43a7c93cff51fbc",
+        "100:7": "bfd1ebaaa05c0dd3b730aa820bc44099a7e69ee6808d7deeee31a3d784678323",
+        "100:8": "8c156653d09fbc19eada3d86293e8bc668e0cd643d48f9b7bcb3839374d28e95",
+        "100:9": "bf477949d9d3146988bda139560e6a3c244bea99d159659d9c7cf905d69e3d81",
+        "100:10": "ec42241865f0258ed290850f7fc7818645e09e6f69678ef6dcd915ebe42d5c92",
+        "100:11": "81c22b4a0e5a6d229f38ac63c0b787d51f1486418f05362bd42ac535d036210e"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/100-001-011.json",
+      "snapshotSha256": "ad6b2877c0908b79a4ae6553cb05f73e6b5354ce5c843ce794e965605fe07eaf"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "101:1",
+        "101:2",
+        "101:3",
+        "101:4",
+        "101:5",
+        "101:6",
+        "101:7",
+        "101:8",
+        "101:9",
+        "101:10",
+        "101:11"
+      ],
+      "initialDraftRowSha256": {
+        "101:1": "4e437c7ebab1b6a4ae949947eaf72e8d1e75781abb8495dc9b69c69d5103c808",
+        "101:2": "97f208726ad9a6cb45fb230ad34f4d47bb14b991247be7a977d25818e978edc9",
+        "101:3": "87a748e7c1c3792ee7ed47de981ab562dc52e8bff744b42c0529b5408f808738",
+        "101:4": "3596ed14c52a6e841fa482b364777ec79e6f1bc59636153d309ddbc8bfeeb6f4",
+        "101:5": "d84cf9698540e00750244996f4b40e2c05982ddc57efb9cea9770179726df28a",
+        "101:6": "81c8bb87e330f3578bf4ca82af4c728e702e1d91a34284c89e786346a35f003c",
+        "101:7": "af2835553d7165a673979f6dd71f76cf2790518dd51acc573fd51dcef308256d",
+        "101:8": "092f027889b99fbcdf46a7ee205eb7660810e40959ff2db7c8b1d3f7866dbe97",
+        "101:9": "9789fb211d9dfa79294ae284b0680c5784c7af20d1024eb03fab7d71f02e7778",
+        "101:10": "4925b5aa8284020fa44ef8b353d9ff4f26c1788fe18af12fb90fc6911b27b9eb",
+        "101:11": "fabd580b5e2d236c92e8196f5d30c41b9a292a9c2d498c4442b22c0bc87c4672"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/101-001-011.json",
+      "snapshotSha256": "3f51ffeb5d7013f30f5de54fda9d378b7bba9d3e6bafdbe47c5aa86044e786d9"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "102:1",
+        "102:2",
+        "102:3",
+        "102:4",
+        "102:5",
+        "102:6",
+        "102:7",
+        "102:8"
+      ],
+      "initialDraftRowSha256": {
+        "102:1": "5b0dda3d9bc3b44a2c59f3afd7a2dc602d8bf1703dac95f2fc8aee772aede924",
+        "102:2": "5f4040f7bfe17a0d7016fb4dffbff17cafa557d295f6986220ca93fec9279505",
+        "102:3": "5d074b3ec28bf3cb180f4cbc15388038eed9b64b089852c272ca1de001a9b8c7",
+        "102:4": "7bbda26fb2d440bc816ba75f87ecc86edef51298eb7dab50e8e11452d807f04e",
+        "102:5": "cc0b580b087793507e137991f57a95447f66959ebe33623fc0693498f4c302f4",
+        "102:6": "ade7e5d2fa6351a30a5b0c5dc4094901dab340d3120be887ac5fe4b943f6ea65",
+        "102:7": "8d89f8c2a54282f1a3e881fc7fa0b09f982d9346a39e45ed74b1e77c4b463d47",
+        "102:8": "d5552824713ac5d7aa514247c41f9bf0b5746fb53d5a707d4143f9fbcbe948bc"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/102-001-008.json",
+      "snapshotSha256": "61d28249fa9c48d313cc6613eace4ffdf768765d50ef6baf43e8602f78cd4db4"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "103:1",
+        "103:2",
+        "103:3"
+      ],
+      "initialDraftRowSha256": {
+        "103:1": "89ea1273ebf82b59de79dfeac5ffca072142155445d0e4c32b387dd7ad629356",
+        "103:2": "6cc83ba30a92ce0c4eb10555aceb28e01aa7924246390e2cf0112ca79bdd1a97",
+        "103:3": "3a82a504bd16d3257b983927f9cb9043b13a20d07c9309cf35316fce59afd7cf"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/103-001-003.json",
+      "snapshotSha256": "9fb7d7b3a5b265fcfa975ffe6935202c57bc4c3035857e92ce833db19355580e"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "104:1",
+        "104:2",
+        "104:3",
+        "104:4",
+        "104:5",
+        "104:6",
+        "104:7",
+        "104:8",
+        "104:9"
+      ],
+      "initialDraftRowSha256": {
+        "104:1": "27f9a804c79b1c5694e84337bae631329588f77bd6a52a9af6d267c221c01ca3",
+        "104:2": "b1531e7e670a5ee4799c0f5f637dfb70384f82c9d2d76029b8337715c7c76139",
+        "104:3": "4b837902f44b459d8097fab9cee113456a012f35e7ffee642a18cc8ebef479d7",
+        "104:4": "eac6a24a5d729aa1fc7d459b7c56b3f059449113b65d3191eb2e216dcb362ca4",
+        "104:5": "8b88398e935bff51b51a4e8b8d338d27d3b5aa0153c915d15fc2992494aa18c8",
+        "104:6": "dab4f6084f1bf132fc9c34c8f183619e877c5baca0a88136b263b7f4a896b5d2",
+        "104:7": "4cafe3e413d77fdf15ffbb412474a7366b80662c0dc3dcb50f9d380da1de5403",
+        "104:8": "5be188ade062a1fd21b4d72c15b4fb8f62eb56ba76b2c24daf434188aa3a2eb8",
+        "104:9": "e44439ba9bba6f74eeba7a7f715eb35e7f5c4c3adc25703f6a54527f428da2c3"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/104-001-009.json",
+      "snapshotSha256": "d23bddd7092ca286573bb041acee040d7cdead5f6820bd1616dad6130463c2f6"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "105:1",
+        "105:2",
+        "105:3",
+        "105:4",
+        "105:5"
+      ],
+      "initialDraftRowSha256": {
+        "105:1": "9ada1200c1adc2e2e11963b9ac9f6443564c6102f4e227682eaf3b260f3ef213",
+        "105:2": "377530314f1f48fe2faca3521dd953b6ce5845eac8342a1ac3a82fe999676dc4",
+        "105:3": "b834a873ae4f5fd77dcdb3dcb1ff2e18829c0c33f6108a953ea19c4d939ed604",
+        "105:4": "86dbe69f5fa8b6cd2dcd3daa8e840cb54b6e5ff6ac2c6b0cd930ebca3366ec0c",
+        "105:5": "91918482d95b883bb92334e91ea72c109fc47431264ba925dc9a3d5d107db291"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/105-001-005.json",
+      "snapshotSha256": "33ba6f21759a2dc4e60304a74941838db04a0fa1a9bbe6b190123fb1de21e1eb"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "106:1",
+        "106:2",
+        "106:3",
+        "106:4"
+      ],
+      "initialDraftRowSha256": {
+        "106:1": "92e24751a2d68347016edabc710aeb2cee8c49b3f089b1939ba285ed36c6577c",
+        "106:2": "10ef16f2fae3ef07b52e48add2792a1526a2fece5453eb8d40fadac7129c5f68",
+        "106:3": "c8a107d4a8eebaed78077c551918a95113c79b52340fac4b85eb59679079e814",
+        "106:4": "7ad947bfce36f97c944ae7d7753d0ca2c3a51caf3aba36f5e39ef6e0731665e8"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/106-001-004.json",
+      "snapshotSha256": "06713b111595c67ad4af7700f30673cf8596b388932cb9f47c69cda7594d7496"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "107:1",
+        "107:2",
+        "107:3",
+        "107:4",
+        "107:5",
+        "107:6",
+        "107:7"
+      ],
+      "initialDraftRowSha256": {
+        "107:1": "7574d24aba45bd6882227639b917c220dfc8bb7dd17dda796034127c592319bb",
+        "107:2": "f45c3da93d4807fec2ce8f57ed65b231853b6fa275b23cfda94aaf4ee8e9e001",
+        "107:3": "217e8f515c42cbab487062714b780b2334375ce988047a750ed97d0d04fc9297",
+        "107:4": "eafef7c6102a7e926b12011d4ca6991ba84f51843b7864cd83e50dc630280d22",
+        "107:5": "9012542191c4867da06e4c7fa0602f287828292367edf6baeb48bc8489dfe1d5",
+        "107:6": "b2f095f38498dcee7d63762501b94bc048572ed69b11d08cae1842fad6d72653",
+        "107:7": "5e21630afcd8aa4a1754054cd08762fee05ab6135190874e46a6af40b8f75101"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/107-001-007.json",
+      "snapshotSha256": "0d7b62f1a58fe1c00e395acb8ea3a6fb8f70aa02701ccb45ca7619fb0ffafec1"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "108:1",
+        "108:2",
+        "108:3"
+      ],
+      "initialDraftRowSha256": {
+        "108:1": "584526b5fa50e8aa2f41b870a4fea043c89f22eba244f1a64545244ff628e2df",
+        "108:2": "879e1bd2e30f0845921418450683fbb5d303ae40bbe28f1a41a3cbbeb05be451",
+        "108:3": "c66ecb77b55751f072383e678877b4af7e5cce297d61ae7eabc4ba2fe8aed4a7"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/108-001-003.json",
+      "snapshotSha256": "ba48cb3176ca046c49c5d8a8f86d7539731decb7a886fbc3823fcd4ca12b5696"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "109:1",
+        "109:2",
+        "109:3",
+        "109:4",
+        "109:5",
+        "109:6"
+      ],
+      "initialDraftRowSha256": {
+        "109:1": "d28deec3511dde74b182d7bce47394e8e315112e08e0b9beec7eff9ff9295632",
+        "109:2": "c0410c908bf28d4e85b0e2be94c39a2ace4cd545ce61738c48f0e4b76523594e",
+        "109:3": "7edfdf71bccb64f7adc9c50a290bf1bba880a1a35072cf0bf68d8f6fe7c2cc08",
+        "109:4": "4de787d7ec63cc06f07bcea0f796eb6a0ba63009e2c0c64b479dd906c3e358f1",
+        "109:5": "56515cf7dec8fca199f2c6e6968ec1d9c8894267862970b6a4c04e810bd20fe1",
+        "109:6": "d26860b31b9aa81ad0dbc028d35d7125f0ca07968b6b23a049b3e27494e4797b"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/109-001-006.json",
+      "snapshotSha256": "a70f39a8abf3f8073856795aba79db255e557ff1934c021ac3f234e76adf44ad"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "110:1",
+        "110:2",
+        "110:3"
+      ],
+      "initialDraftRowSha256": {
+        "110:1": "e252a93974e6ac48e688dd4a97e022b2b7c28d36bcd5af7759904a6ff55d24f2",
+        "110:2": "0f9ace2427d79fd201466f0fb3e78bdbf9755c3a27f09ac044910965d142b2ed",
+        "110:3": "dd4a278b41d53182f36bca046d7b4dab40e49c39e38d95394f3a60081bab8e81"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/110-001-003.json",
+      "snapshotSha256": "371517e4cd41eff67ee5f7cff7b6e0f68793bded56d4877ba4c8239b9c59923b"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "111:1",
+        "111:2",
+        "111:3",
+        "111:4",
+        "111:5"
+      ],
+      "initialDraftRowSha256": {
+        "111:1": "4113c10db6fa212767500bf502ac3b20e0713efb85b1d0254203d6f7303da956",
+        "111:2": "709daa47e32353533f77be5d5a279fc625216bf415308e033f3d8f24955b536c",
+        "111:3": "3605c6da22d0e138ca3637b103cde62d24caffd0e99d3950fadbf45f96c95f97",
+        "111:4": "7f1bb7b641395a69cf64b0829078a23165754bd3ace2b6d62405e12d53ca8d1d",
+        "111:5": "f3c1c7a5cb49c367dfe23649ba7e21f9dc15c848f64a1896d56d3961a9b1233c"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/111-001-005.json",
+      "snapshotSha256": "b6b41b176df0291e015ce3338cf6b870d4f996f64175b1ae272886685d131a87"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "112:1",
+        "112:2",
+        "112:3",
+        "112:4"
+      ],
+      "initialDraftRowSha256": {
+        "112:1": "0ad8c1e8c6e83c5ed7eb20656b3a492c438699c9ce0853f5c469700899229e77",
+        "112:2": "94476de3bfb27cf6160d808443867054f9ecd502989e7e649d0490e466a5aef1",
+        "112:3": "722d0426c3fa718425642344f7232afb8636a23c4a06dab9dead6a56d09fb817",
+        "112:4": "373fa7296d5da47db22f893aff4f427532e2b0695a1188019c3e36873f76a452"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/112-001-004.json",
+      "snapshotSha256": "3b36a4a0cc33d9cda2292c9f0f1636e08a1b9546261fc8dd267bf31bc53a7038"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "113:1",
+        "113:2",
+        "113:3",
+        "113:4",
+        "113:5"
+      ],
+      "initialDraftRowSha256": {
+        "113:1": "a2eb7d60c3dd0b765e1998ee89dcb988b561783c4e1c9650bae8098f4305cd88",
+        "113:2": "01ffac6f14d29af491faa172b7b90e7ac56c46db5729119bf125c7bd3b1e085b",
+        "113:3": "b20f23e991d450a7f57226e08852a6d52e9d6ac073833a365999bc19c7716bd4",
+        "113:4": "e35e6ff9e98b03b9b682a1f587222454f07ae602453b8d3abf814589305e0f26",
+        "113:5": "0424c014f920a7dbd0edffe5cece59afc2c3ee72742d027ea4fb702880013411"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/113-001-005.json",
+      "snapshotSha256": "83c8464ea967b790baa47c6546cca97de60ee512ef7d756d53cbb058dd7de05e"
+    },
+    {
+      "actualArabicFreshJalandhariReadRefs": [
+        "114:1",
+        "114:2",
+        "114:3",
+        "114:4",
+        "114:5",
+        "114:6"
+      ],
+      "initialDraftRowSha256": {
+        "114:1": "1c14a58d2493ab97fdedfff6d8bf8f08dc8329ba08914d29ba218e8f31807e49",
+        "114:2": "2d3502bba8bec78bfaa4009daed7cfb9011a03a82d75e25de0bcb59e904a1d3f",
+        "114:3": "c4e98d95d8502ffce87eedb4e2fcb0e06d112099e1a4370604130f66368a951b",
+        "114:4": "b6524d84b9116f62fc35bbbe18e7c8fd4128ae6f6b087022ff0d5fd90599dc16",
+        "114:5": "3f783279fa292cdc72237e20edebfef4b006537ceb9cbf9017197367374ee394",
+        "114:6": "603de7f52a88adf327db815a8098e35dfe198cfaeab99e670652a234d9b2b02d"
+      },
+      "snapshot": "/workspace/scratch/14b9676e797c/completion-31-114/draft-batches/root/114-001-006.json",
+      "snapshotSha256": "f78b36f8de307bb7022ba3ec3a705b99dc63d8763f2a40e9909851a639c63f82"
+    }
+  ],
+  "personallyReadPrimaryChecks": [
+    {
+      "scope": "90:1–4",
+      "url": "https://quran.com/al-balad/2/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "90:2",
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura90-aya2.html"
+    },
+    {
+      "scope": "90:2",
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura90-aya2.html"
+    },
+    {
+      "scope": "91:1–10",
+      "url": "https://quran.com/ash-shams/8/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "91:11–15",
+      "url": "https://quran.com/ash-shams/14/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "92:1–11",
+      "url": "https://quran.com/al-layl/6/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "92:12–21",
+      "url": "https://quran.com/al-layl/20/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "93:1–11",
+      "url": "https://quran.com/ad-duhaa/7/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "94:1–8",
+      "url": "https://quran.com/ash-sharh/7/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "95:1–8",
+      "url": "https://quran.com/at-tin/5/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "95:7",
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura95-aya7.html"
+    },
+    {
+      "scope": "96:9–19",
+      "url": "https://quran.com/al-alaq/11/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "97:1–5",
+      "url": "https://quran.com/al-qadr/4/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "98:1–5",
+      "url": "https://quran.com/al-bayyinah/1/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "100:1–11",
+      "url": "https://quran.com/al-adiyat/1/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "101:1–11",
+      "url": "https://quran.com/al-qariah/9/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "102:1–2",
+      "url": "https://quran.com/at-takathur/2/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "103:1–3",
+      "url": "https://quran.com/al-asr/1/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "104:1–9",
+      "url": "https://quran.com/al-humazah/9/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "106:1–4",
+      "url": "https://quran.com/quraysh/1/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "107:1–7",
+      "url": "https://quran.com/al-maun/7/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "108:1–3",
+      "url": "https://quran.com/al-kawthar/1/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "112:1–4",
+      "url": "https://quran.com/al-ikhlas/2/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "113:1–5",
+      "url": "https://quran.com/al-falaq/4/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "scope": "114:1–6",
+      "url": "https://quran.com/an-nas/6/tafsirs/en-tafisr-ibn-kathir"
+    }
+  ],
+  "finalReviewRecords": [
+    "31-114-independent-source-review.json",
+    "31-114-language-review.json",
+    "31-114-independent-review.json"
+  ],
+  "limits": "This receipt records the original author reading the sources and relevant primary explanations. It does not certify subsequent editorial changes, independent review, human scholarly review, or the final combined edition. Changed rows must be actually reread by the relevant independent stages before final hashes are accepted."
+}

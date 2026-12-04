@@ -1,0 +1,193 @@
+{
+  "reviewer": "root",
+  "reviewType": "OWN_AUTHORED_ROWS_TARGETED_RUNTIME_NOTE_VISIBILITY_RETURN",
+  "scope": "15 specifically listed rows in 31–37; not a new full semantic audit",
+  "actualCompleteRowSourceAndNotesReadRefs": [
+    "31:16",
+    "31:27",
+    "31:32",
+    "32:21",
+    "33:6",
+    "33:17",
+    "33:37",
+    "33:43",
+    "33:51",
+    "33:55",
+    "34:6",
+    "34:12",
+    "34:14",
+    "35:8",
+    "37:103"
+  ],
+  "changedRefs": [
+    "31:16",
+    "31:27",
+    "31:32",
+    "33:6",
+    "33:17",
+    "33:37",
+    "33:43",
+    "33:51",
+    "33:55",
+    "34:6",
+    "34:12",
+    "34:14",
+    "35:8",
+    "37:103"
+  ],
+  "mainHindiSummaryAndManualCoordinatesUnchanged": true,
+  "existingFourthFieldsPreserved": true,
+  "method": "After a read-only call of the actual enrich function identified unreachable notes, personally read all 15 full Hindi paragraphs, summaries, manual Arabic links, fresh Jalandhari rows and note fields. Reanchor 13 existing glossary explanations to actual meaningful tap targets, and put one existing custom word explanation on its containing phrase group. One already-equivalent visible note required no edit. Actual changed-row rereads and final hashes must be closed by the independent source/language/error stages.",
+  "rows": [
+    {
+      "ref": "31:16",
+      "changed": true,
+      "beforeRowSha256": "05c9dcc4435509a2057e57f9b6787d1ef2b9da8bcddd36bcebcc46c240dfb002",
+      "afterRowSha256": "35dce983204881242560aeff57547120198a0f0c10985c7bda6bc08633792cce",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "31:27",
+      "changed": true,
+      "beforeRowSha256": "0eed52b27e2970bc1a81aa0e1e54a5b95f301284114335016e154f5619ca5d24",
+      "afterRowSha256": "efd5dd1442f1bc351f8c4688fdefd74caea8dde5db4522037188a77ba5d2b095",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "31:32",
+      "changed": true,
+      "beforeRowSha256": "0f68888cabf8767d4923d4752c0811065529768095e4290c17ad233d16e9155a",
+      "afterRowSha256": "e6bf03472f2c0306b1e17d560204305a1498087d1bc1ce48c55d72a9ba0c40fd",
+      "change": "Existing word note supplied to its actual phrase group"
+    },
+    {
+      "ref": "32:21",
+      "changed": false,
+      "beforeRowSha256": "0b91e40a2ca8d56b23b11038ffb88749e228a4baf4c017e4be8dae5ae11ad9b3",
+      "afterRowSha256": "0b91e40a2ca8d56b23b11038ffb88749e228a4baf4c017e4be8dae5ae11ad9b3",
+      "change": "Existing custom word note already makes the meaning visible; unchanged"
+    },
+    {
+      "ref": "33:6",
+      "changed": true,
+      "beforeRowSha256": "4909f6a020dd20e9dd4ee482b76532d9d9d2ada471b84cecd69ae12857e350ff",
+      "afterRowSha256": "f8896eda3c3149391eaa8dd7eafe325bea21100d4c7546ec307957a8174115b2",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "33:17",
+      "changed": true,
+      "beforeRowSha256": "7346fa018c43075c44a8cf74e6b786d5c5f7231fde708a23ecc6d6d29aaa7ffa",
+      "afterRowSha256": "2ef8776990f347b723acb833be81546b07596075074cc84121cb75aa6242bd54",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "33:37",
+      "changed": true,
+      "beforeRowSha256": "7f368baf03be12a7fb112dc3994fd005f9f185e776fe2f3d6e9db88b9daa9178",
+      "afterRowSha256": "73d4bf1c2b3b00fd4217a02ec840779f9933e163f019ad9ecc51a906ddbf0b10",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "33:43",
+      "changed": true,
+      "beforeRowSha256": "83561d272a12ee7ac4675c48a055e7e087b1f9604384394931a9c48accf4c133",
+      "afterRowSha256": "e9e4de52d89919907b54302a32d35b7ea6a79883a57d5f9ccd884e68fe264e59",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "33:51",
+      "changed": true,
+      "beforeRowSha256": "956c7eebe6314185e4ffe4363e8a1789557c33ffa2e4d9cc3910c68b8a32ad65",
+      "afterRowSha256": "5181e9e30184e823dfab0387b0b422da81346822fd640c200ffb84fe0305a5fc",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "33:55",
+      "changed": true,
+      "beforeRowSha256": "3213f5a952ce066f7c7e6cbfbc581a53ce1fcca06786506557578acc840c287b",
+      "afterRowSha256": "0796fd1f7af40e88e3049e51487fe2eece537aa6eaedbea395ea1cb564592650",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "34:6",
+      "changed": true,
+      "beforeRowSha256": "544d0da99d3222378be7b94811de769031bfbc5ef763f010315f4b71f623e9c1",
+      "afterRowSha256": "3eb6df8dfe3d4ca4551ca70662bde154aac4a57c0220b067c20c1c55b5923d15",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "34:12",
+      "changed": true,
+      "beforeRowSha256": "4c789afb4443090341fd560961ff1af58f51e08eab42d553ef8dc25ac4b66294",
+      "afterRowSha256": "481cae4ddeec7119de7d277507b369862e1cd1440f4381c2c499ac764a19dc79",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "34:14",
+      "changed": true,
+      "beforeRowSha256": "f6b496dbe2e82930c0e8856fafc0260ff83b5d09fc2efec0f8233cb9c9482323",
+      "afterRowSha256": "8038af81d2bc1d15560da1188f47a69916eaeb221935e9629ef25370d0eff512",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "35:8",
+      "changed": true,
+      "beforeRowSha256": "d49ccc41b662bd25b5a296570b230e4d4b184e4d9b0169af1e5ea71026dbae8a",
+      "afterRowSha256": "6c99b07a947b3ea5b6316217a2da19d19e78afc0890bdd7b0de66706d4917075",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    },
+    {
+      "ref": "37:103",
+      "changed": true,
+      "beforeRowSha256": "f33c242af67e97cfc35f88924a4db2d8c0a356b8f0c00a8b0d0da144c9160e7a",
+      "afterRowSha256": "afea82077207505da4169636ce902b8af83d49a6d3b550c3392069ff2d64cb6c",
+      "change": "Existing context note reanchored to a manually selected visible gloss"
+    }
+  ],
+  "snapshots": [
+    {
+      "surah": 31,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/031-before.json",
+      "beforeSha256": "5580ef902a83aadfb529412bcfd9648ac2718671cfc279202d98487971d497cc",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/031-after.json",
+      "afterSha256": "7000e7bd17bd8b1c19ac617122fb7206684a9bfb4d5f0089f90cf21a0b80cee2"
+    },
+    {
+      "surah": 32,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/032-before.json",
+      "beforeSha256": "c6ec3db4e9c37699b49fca86ba7a3c91584760d944d69e6e1a6b1dbce6b96801",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/032-after.json",
+      "afterSha256": "c6ec3db4e9c37699b49fca86ba7a3c91584760d944d69e6e1a6b1dbce6b96801"
+    },
+    {
+      "surah": 33,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/033-before.json",
+      "beforeSha256": "cd9b767b4dd7f7cfefdcbadec5fcc7261510ec85307a3361f53a7f36c4222a4f",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/033-after.json",
+      "afterSha256": "43fbeaa327d5e1d2c47081ca1e6f786c474ef59b4062f42cba301c184e4bc8dc"
+    },
+    {
+      "surah": 34,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/034-before.json",
+      "beforeSha256": "856ada2b64358323693f38d0ec9025ded6dcb1a04fd800d9423aeb50a23b848a",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/034-after.json",
+      "afterSha256": "44dfcea002ba339c837e3a6836ec6d8d185aa56e732a29dbd9437eeeb7426652"
+    },
+    {
+      "surah": 35,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/035-before.json",
+      "beforeSha256": "5e62bd840a19324fc97ed415e391bca4bcdae6565a770c8a286ed460b43d3d02",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/035-after.json",
+      "afterSha256": "aed8a38c10c796409897118dc3aa242c166c3798f89f1800f9c4087231934a40"
+    },
+    {
+      "surah": 37,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/037-before.json",
+      "beforeSha256": "d8481d5c37adef11f5bd267ad3c7ea761b741deeb5ee84ae4e20d98be4c4b575",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-return-note-visibility-snapshots/037-after.json",
+      "afterSha256": "6256bfa1f5d93b4702ca429b2e2e6b17253af0f6ae707e9ce5dd566a74611d18"
+    }
+  ],
+  "handedBackAtUtc": "2026-12-04T05:05:50.427165+00:00"
+}

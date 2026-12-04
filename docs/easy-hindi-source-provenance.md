@@ -429,3 +429,120 @@ The following primary commentary pages inform specific checks:
   Allah lacked prior knowledge:
   <https://quran.com/al-ankabut/3/tafsirs/en-tafisr-ibn-kathir> and
   <https://quran.com/al-ankabut/11/tafsirs/en-tafisr-ibn-kathir>.
+
+## Completion through An-Nas: surahs 31–114
+
+Version 1.3.0 adds the final 2,767 ayahs, from Luqman 31:1 through An-Nas
+114:6. The complete edition contains 6,236 ayahs and 77,433 canonical body
+words. The accepted 3,469 ayahs in surahs 1–30 retain their editable, runtime
+and expanded-export bytes. The original Arabic and reference translations
+remain unchanged.
+
+| Authored range | Ayahs | Canonical body words | Initial author |
+| --- | ---: | ---: | --- |
+| 31–40 | 749 | 8,573 | Root |
+| 41–55 | 761 | 7,505 | Source reader |
+| 56–84 | 930 | 7,177 | Hindi editor |
+| 85–89 | 114 | 471 | Root |
+| 90–114 | 213 | 892 | Root |
+| **Final extension** | **2,767** | **24,618** | |
+
+The body-word count excludes prefatory Bismillah words outside the canonical
+ayah body. The full source-range integrity check separately counts 77,881
+words, including those 448 prefatory words. These are different, documented
+coordinate counts rather than competing claims about the Arabic text.
+
+### Retrieved Urdu and Arabic fidelity
+
+The complete Jalandhari Urdu text actually fetched from
+<https://tanzil.net/trans/ur.jalandhry> at 2026-12-04T01:47:01.553685+00:00 is
+reused for this continuation. Its SHA-256 is
+`c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a`.
+This records reuse of that same-session retrieval, not another network fetch.
+Within 31–114, 2,745 Urdu rows match the pinned archive exactly. The other 22
+have punctuation-only differences: 19 missing initial opening parentheses
+and three added final exclamation marks. There are no lexical differences
+between these two electronic copies in this extension. The complete comparison
+is in `easy-hindi-reviews/31-114-source-retrieval.json`.
+
+Canonical Arabic remains the source of the original Hindi. Matching electronic
+Urdu copies may both omit a phrase or include an interpretation. For example,
+the checked Urdu line at 40:7 does not separately express the angels believing
+in Allah, and the line at 96:19 does not separately express the command to
+prostrate. Both meanings are retained from the Arabic. These observations
+concern the retrieved electronic reference, not every printed Jalandhari
+edition. No original reference file is silently corrected.
+
+### Authorship, review and final-byte evidence
+
+Every new ayah has a source-informed draft, a language pass and an independent
+error pass. Drafting and returned work by the same author are identified
+separately from independent reading:
+
+| Stage | Independent reading | Own-author work |
+| --- | ---: | ---: |
+| Source reader | 2,006 ayahs authored by the root or Hindi editor | Source-based authoring and returned-change checks for its own 761 ayahs |
+| Hindi editor | 1,837 ayahs authored by the root or source reader | Authoring and returned readability checks for its own 930 ayahs |
+| Error reviewer | All 2,767 new ayahs | None of the initial drafts |
+
+The root's authoring evidence is recorded in `31-40-root-authoring.json`,
+`85-89-root-authoring.json` and `90-114-root-authoring.json`.
+Surahs 85–89 were handed from the Hindi editor to the root before drafting,
+allowing the editor to start its independent language queue sooner.
+Any root readability return is additional work
+by the same author and is recorded in `31-40-root-return-readability.json`;
+it does not replace the independent language stage. Further root receipts record
+the targeted marker/source returns in 85–114 and runtime-note repairs in 31–40.
+The `67-84-root-targeted-source-assist.json` receipt separately identifies 21
+other-authored rows actually read by the root, with 20 targeted corrections and
+one unchanged verification. This assist preserves the initial author's
+attribution and does not replace either agent's complete required reading.
+The source reader's
+`31-114-source-authoring.json` and `31-114-source-author-return.json` similarly
+distinguish its own work from `31-114-independent-source-review.json`.
+`31-114-language-review.json` and `31-114-independent-review.json` describe
+the other two stages. All of these files are in `docs/easy-hindi-reviews/`.
+
+Input snapshots identify the text actually read at that stage. If a later
+edit changes meaning, wording, alignment or a teaching note, the affected
+stages read that changed row before accepting its final hash. A status-only
+change with identical reviewed content is recorded as such, never called a
+new semantic reading. The integration receipt reconciles the actual reading
+coordinates, final hashes and preserved files before the normal offline build.
+Hash equality and valid JSON are not evidence of semantic accuracy by
+themselves. These are AI editorial checks, with no human scholarly
+certification claimed.
+
+### Examples of separately recorded interpretation choices
+
+- At 40:11, the two deaths and two lives are explained with the sequence also
+  found in 2:28; no reincarnation claim is introduced:
+  <https://quran.com/ghafir/11/tafsirs/en-tafisr-ibn-kathir>.
+- At 90:2, Jalandhari's resident-in-the-city reading is also recorded by
+  Al-Qurtubi. Another established explanation concerns the specific temporary
+  permission given to the Prophet at the conquest of Makkah. The visible note
+  distinguishes these interpretations:
+  <https://quran.ksu.edu.sa/tafseer/qortobi/sura90-aya2.html>.
+- At 91:8, the note explains recognition of good and evil; the verse is not
+  rewritten as a command to commit evil:
+  <https://quran.com/ash-shams/8/tafsirs/en-tafisr-ibn-kathir>.
+- At 93:7, the unfamiliar-path wording is explained through knowledge given
+  by revelation, with 42:52 as the cross-reference:
+  <https://quran.com/ad-duhaa/7/tafsirs/en-tafisr-ibn-kathir>.
+- At 95:5, the lowest-condition image is retained while the separate note
+  records the punishment and old-age explanations. At 95:7, the selected
+  human-addressee reading is distinguished from the other interpretation:
+  <https://quran.com/at-tin/5/tafsirs/en-tafisr-ibn-kathir> and
+  <https://quran.ksu.edu.sa/tafseer/tabary/sura95-aya7.html>.
+- At 107:4–5, the warning remains connected to neglecting prayer and showing
+  off. It is not presented as condemnation of everyone who prays or of every
+  unintentional wandering thought:
+  <https://quran.com/al-maun/7/tafsirs/en-tafisr-ibn-kathir>.
+- At 108:1 and 108:3, the notes distinguish abundant good, the Kawthar river
+  and the broader cut-off meaning, without reducing the final phrase to a
+  biological childlessness claim:
+  <https://quran.com/al-kawthar/1/tafsirs/en-tafisr-ibn-kathir>.
+
+The affected rows retain further primary-reference URLs and decision notes.
+Reader explanations remain separate from the main Hindi paragraph, and
+supplied grammatical/context words do not receive invented Arabic IDs.
