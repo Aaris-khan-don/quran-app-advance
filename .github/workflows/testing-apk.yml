@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
       - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961
         with:
@@ -50,7 +50,8 @@ jobs:
       - name: Build debug-signed testing APK
         run: |
           set -euo pipefail
-          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace :app:assembleDebug
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --console=plain --stacktrace \
+            :app:assembleDebug :app:signingReport | tee testing-signing-report.txt
           mkdir -p testing-download
           cp app/build/outputs/apk/debug/app-debug.apk "testing-download/$APK_FILENAME"
       - name: Verify signing, install identity and full offline content

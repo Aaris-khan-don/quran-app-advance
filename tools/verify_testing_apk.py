@@ -34,14 +34,23 @@ signature = subprocess.check_output(
 subprocess.run([str(build_tools / "zipalign"), "-c", "4", str(apk)], check=True)
 signer = re.search(r"Signer #1 certificate SHA-256 digest: ([0-9a-fA-F]+)", signature)
 require(signer is not None, "Verified APK signer fingerprint is missing")
-debug_keystore = Path.home() / ".android/debug.keystore"
-require(debug_keystore.is_file(), "The runner debug keystore is missing")
-debug_certificate = subprocess.check_output([
-    "keytool", "-exportcert", "-keystore", str(debug_keystore),
-    "-alias", "androiddebugkey", "-storepass", "android",
-])
-require(hashlib.sha256(debug_certificate).hexdigest() == signer.group(1).lower(),
-        "APK was not signed by this runner's debug certificate")
+signing_report = Path("testing-signing-report.txt")
+require(signing_report.is_file(), "Gradle signing report is missing")
+debug_config = None
+debug_fingerprint = None
+in_debug_variant = False
+for raw_line in signing_report.read_text().splitlines():
+    line = raw_line.strip()
+    if line.startswith("Variant: "):
+        in_debug_variant = line == "Variant: debug"
+    elif in_debug_variant and line.startswith("Config: "):
+        debug_config = line.removeprefix("Config: ")
+    elif in_debug_variant and line.startswith("SHA-256: "):
+        debug_fingerprint = line.removeprefix("SHA-256: ").replace(":", "").lower()
+require(debug_config == "debug" and debug_fingerprint is not None,
+        "Gradle did not report a debug signing identity")
+require(debug_fingerprint == signer.group(1).lower(),
+        "APK signer does not match Gradle's actual debug signing identity")
 
 analyzers = [sdk / "cmdline-tools/latest/bin/apkanalyzer"]
 analyzers.extend(sorted(sdk.glob("cmdline-tools/*/bin/apkanalyzer")))
