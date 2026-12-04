@@ -74,7 +74,7 @@ final class TranslationStore implements AutoCloseable {
         easyHindi=new EasyHindiStore(c);
         if(easyHindi.available())editions.add(0,new Edition(EasyHindiStore.ID,"hi","आसान हिंदी · Aaris",
             "सूरह 1–"+EasyHindiStore.LAST_SURAH+" का आसान हिंदी अर्थ। आगे की सूरहों में अल-ओमारी का अनुवाद उपलब्ध है।",
-            "1.1.0","Aaris · आसान हिंदी"));
+            "1.2.0","Aaris · आसान हिंदी"));
         File[] old=c.getFilesDir().listFiles();
         if(old!=null)for(File file:old)if(file.isFile()&&!file.equals(target)&&
             ((file.getName().startsWith("translations-")&&file.getName().endsWith(".sqlite"))||

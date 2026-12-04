@@ -1,0 +1,158 @@
+{
+  "reviewer": "root",
+  "status": "COMPLETE_REVIEWED_CONTENT_VERIFIED_JVM_AND_ANDROID_PENDING_CI",
+  "completedAtUtc": "2026-12-04T02:39:14.267958+00:00",
+  "completedDateAsiaKolkata": "2026-12-04",
+  "requestedScope": "20:1–30:60",
+  "newScope": "21:1–30:60",
+  "newAyahs": 986,
+  "totalEditionAyahs": 3469,
+  "sourceWordsInExtension": 11394,
+  "publicationBaseCommit": "09bdfb373275b049fd61ec8202e89aa2dd01559b",
+  "publicationBaseTree": "340b0c6b59c7b22b2a69949cbe82fc1dc2511c5c",
+  "upstreamIntegration": {
+    "baseCommit": "09bdfb373275b049fd61ec8202e89aa2dd01559b",
+    "baseTree": "340b0c6b59c7b22b2a69949cbe82fc1dc2511c5c",
+    "previousBaseCommit": "fa955e7e9aa2d09b7883604c705b82dfe6342eb7",
+    "upstreamFiles": [
+      "app/src/main/java/com/aaris/quran/MainActivity.java",
+      "tools/check.py"
+    ],
+    "reason": "Main advanced by one non-overlapping UI/Hadith commit during translation work; imported exact blobs before final validation.",
+    "upstreamBlobSha1": {
+      "app/src/main/java/com/aaris/quran/MainActivity.java": "fdb87e4c42245e6ce371bbb62e8466fbbc630d0f",
+      "tools/check.py": "dcc63759bb6b07c7b5a104d21d8beac60c405173"
+    }
+  },
+  "method": "Integrate the three-agent editorial pipeline; verify actual read coordinates and final accepted row hashes against frozen source; rebuild the offline pack; verify runtime/export/source identity and original-file preservation. Mechanical audits do not substitute for the documented source, Hindi and independent error reading.",
+  "rootAuthoredScope": "21:1–24:64",
+  "rootAuthoredAyahs": 372,
+  "additionalInitialHindiReadabilityAyahs": 364,
+  "additionalInitialHindiReadabilityScope": "25:1–26:227 and30:1–30:60",
+  "rootSemanticReviewLimit": "The root authored21–24, performed the separately recorded initial readability pass on25–26/30, checked interpretation references and targeted generated lexical notes, and verified integration. This record does not claim a new root word-by-word source audit of every final new ayah.",
+  "finalHashSerializer": "sha256(json.dumps(row,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8'))",
+  "coverage": {
+    "independentSourceReadAyahs": 682,
+    "ownSourceAuthoredAyahs": 304,
+    "languageReadAyahs": 986,
+    "independentErrorReadAyahs": 986,
+    "continuityReviewedAyahs": 135,
+    "finalHashClosure": {
+      "source": 682,
+      "sourceAuthorReturn": 304,
+      "language": 986,
+      "error": 986
+    }
+  },
+  "sourceFileSha256": {
+    "21": "f9c7db2254171e021650a351cc5bf56f69d4ae222d543a4c6dcd2c9c6e47907f",
+    "22": "8de266e06db9fd296930c313d1015e9b9075f3c52d17bb2f28b8bf1e0226042c",
+    "23": "38ef710c0a55fc32dfa5f56232dab56ce8e03716fe26708fd9051855176d4dd5",
+    "24": "9dcaa1fa94119b61f4adbed3bda66c8176b7efd7647403e23845af6575a3647e",
+    "25": "e41fd863ac43566d9d17d93571f5202d7e7ce5cc4d28b9a71b4b6b2383a8192e",
+    "26": "1f6a3eb934217ba93a78f52409c6d8b744f1f94aaa90f2080f5873dda4b073b8",
+    "27": "7549caa50fa2916bb33068470cbdd575aeb3e1f9f4d637e677b7d8828c6e3fe6",
+    "28": "f8a350b33b69676702cc87c51ee6be91deb955847521ffee44a637ec70868b56",
+    "29": "e7ceb5f33a0e31a0e99463af3d249b6caeeec2c80303f7f51e496c288012dcb3",
+    "30": "2ff3e6ea52edefd89a36b9618a99ac194d161436d27add17faaf47c832961c30"
+  },
+  "runtimeManifestSha256": "fdfa0222d0f33361b1ef3266ae8a85ef553a02dd4b9946cd1a5668dfc5bb6d91",
+  "exports": [
+    {
+      "surah": 21,
+      "sha256": "5cc2536ce07b271c212a4905fb5315cc0602ba40cd708fdb0d866974d07004fe"
+    },
+    {
+      "surah": 22,
+      "sha256": "19afc548a46e698f2a5916653198b1b851123449362ba771a9bb48328b2771af"
+    },
+    {
+      "surah": 23,
+      "sha256": "a4354d269d55f3a78feaa83f165f941ac4377e5b10586eebcac8150b9c13655f"
+    },
+    {
+      "surah": 24,
+      "sha256": "6c2edcc1881083334a52602e2ac3ac7901349b2300ba8d2de648cfaf4e561ad9"
+    },
+    {
+      "surah": 25,
+      "sha256": "3d2901e83c1e1f1be13e8e773e6ed4c34968185c53660860198f807cbd95c76d"
+    },
+    {
+      "surah": 26,
+      "sha256": "cf60ce8553a575ad9a1c682e2fd5c4756a11ab19ceecc4b1858739758e357880"
+    },
+    {
+      "surah": 27,
+      "sha256": "277c96798f295a8c70cddf671776969e7e477f3f06cb6bb8d5292ff73311dfcb"
+    },
+    {
+      "surah": 28,
+      "sha256": "1c33ab550faa3722f674ca3e36aab50eee9f57e040f3e58390835137d6783edf"
+    },
+    {
+      "surah": 29,
+      "sha256": "a5a35e937b5e2e6ab4f34ecd82c4f1fb79be25b23bbd395a9ef2c3bac3b2d977"
+    },
+    {
+      "surah": 30,
+      "sha256": "7f86a75ea7b8f9f884e1eb040cb9256ab5269f1a79924e2760e742010c8b15dd"
+    }
+  ],
+  "reviewReceiptSha256": {
+    "20-continuity-independent-review.json": "b9d2251d2bd105702cd3f97e0cd7ac663427651401e22441bc29313bf105d2e6",
+    "21-30-source-retrieval.json": "f417d5b5c5e35f21d6dc5fd656206d0942adbb85f48a882e4f3ce233e18d8502",
+    "21-30-source-authoring.json": "c1972133ffa83216f6531f8053caba3623f84cc9a215220d42b204f45ef2b4eb",
+    "21-30-source-author-return.json": "004c711cc5c27ba6cf80002de3e9c01fc81d53752f9c21a100d4373c9345a9f1",
+    "21-30-independent-source-review.json": "02afb23e215f58f78d43c7b7a8d294dc49f7f53ee9fe875267df8229b9f78835",
+    "21-30-language-review.json": "39eda781b326f6bf18ba1cf8a982eb351782aab9ba00800d1e7c2084415ebcaf",
+    "21-30-independent-review.json": "e3fa7c3ac0891960c5c035cf085365a16e63feb303b79c55385747fd79651870",
+    "21-30-additional-root-readability.json": "ca4f03c6294830badbe2670ae74745d69ffd7a4f7231eabecb080f47457b7681",
+    "021-initial-root-corrections.json": "79856bbefd8d27394c5deebe2ce0f438f7fef161f4ccbe0027902630f75ed27a",
+    "024-initial-root-correction.json": "b5d42d461a33d4b1432dd2695194378f4d8af681ac9051501861d93c26bc4a59"
+  },
+  "preservation": {
+    "baseCommit": "fa955e7e9aa2d09b7883604c705b82dfe6342eb7",
+    "baseTree": "82afe3e1de5b472d47ca8bb9bb4cf541a5b95f5a",
+    "protectedFilesVerified": 151,
+    "acceptedFirstTwentyAyahs": 2483,
+    "sourceRuntimeAndExpandedAyahFilesUnchanged": true,
+    "originalArabicAndTranslationArchivesUnchanged": true
+  },
+  "localValidation": [
+    {
+      "name": "Review coverage, final review hashes and preservation",
+      "exitCode": 0,
+      "logSha256": "5c94f49b0674004fecc3c30e42b22a5ad291dbb40114859ee1b307b7a766366d"
+    },
+    {
+      "name": "Normal offline content build",
+      "exitCode": 0,
+      "logSha256": "f3ad7d968836992b1d4d01b298686d90463c8db4295cd93859085000896e7130"
+    },
+    {
+      "name": "Strict authored Quran coordinates and Hindi links",
+      "exitCode": 0,
+      "logSha256": "255f3720b6e3f9bac51e260fe5b8c5b233eac74d4d6c7af5e4e1a6b3e1c19592"
+    },
+    {
+      "name": "Alignment corruption and scope regression tests",
+      "exitCode": 0,
+      "logSha256": "c87c1656b0d06b32d3bebf0a071b8aab6867a28f6e151c6e3469641527c3bee5"
+    },
+    {
+      "name": "Shipped pack integrity, original source checks and JVM regressions",
+      "exitCode": 1,
+      "logSha256": "874ca6c572c1ea6514e6986c6514f111d8235f36c37c6322dd34d716f2abdbbe"
+    },
+    {
+      "name": "Post-build final hashes, preservation and runtime/export equality",
+      "exitCode": 0,
+      "logSha256": "82dc36aeff561df65b17c4ab3fb8dc0e8504d991068d4f5bfa246533ce5364b6"
+    }
+  ],
+  "localJavaLimitation": "The installed Java 21 runtime has compiler modules but no lib/ct.sym; javac --release 17 is unsupported. The existing check was not weakened or changed. Full JVM gates run on the CI JDK 17 installation.",
+  "androidValidation": "Local Android SDK was unavailable. Existing repository CI separately runs debug APK, release APK, lint and release AAB on the published code; consult the PR check result.",
+  "deviceOrEmulatorTestPerformed": false,
+  "humanScholarlyCertification": false
+}
