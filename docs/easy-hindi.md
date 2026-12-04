@@ -6,13 +6,14 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
-Version 1.3.1 audits the first **ten juz/paras**, from **1:1 through 9:92**
-(1,327 ayahs). It corrects meaning, readability, summaries and selected word
-links within that range. The current pass rereads every Hindi paragraph and
-compares flagged passages with Arabic and a fresh Jalandhari download; it also
-reuses the recorded earlier full-source audit. The latest changes have a single
-AI review, not a new independent review. See the
-[scoped audit and exact change list](easy-hindi-reviews/juz-01-10-audit-2026-12-04.md).
+Version 1.3.2 updates **juz 10–20**, from **8:41 through 29:45** (2,185 ayahs).
+Three AI reviewers compared every Hindi paragraph in that range with Tanzil Arabic
+and Fateh Muhammad Jalandhari Urdu. The update applies corrections to the main
+text, tap-to-open meanings and teaching notes.
+[Juz 10–20 review and corrections](easy-hindi-reviews/juz-10-20-audit-2026-12-04.md).
+
+Version 1.3.1 covered **juz 1–10**, from **1:1 through 9:92** (1,327 ayahs).
+[Juz 1–10 review and corrections](easy-hindi-reviews/juz-01-10-audit-2026-12-04.md).
 
 The edition is included in the APK and is the initial translation choice on a
 fresh installation. A saved translation choice on an existing installation is
