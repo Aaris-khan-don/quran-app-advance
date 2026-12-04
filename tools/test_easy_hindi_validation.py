@@ -156,6 +156,41 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertEqual(name['contextMeaning'], name['groupMeaning'])
         self.assertEqual(out['clauses'][0]['hiTokens'][0]['wordIds'], ['w1','w2','w3','w4'])
 
+    def test_compact_group_preserves_reviewed_member_note_and_shared_gloss(self):
+        assets = ROOT / 'app/src/main/assets/easy-hindi'
+        row = json.loads((assets / '002.json').read_text())['verses']['108']
+        clause = next(clause for clause in row['clauses'] if '15' in clause.get('wordMeanings', {}))
+        target = next(link for link in clause['links'] if link[:2] == [15, 16])
+        self.assertEqual(target[2], 'वह भटक गया')
+        self.assertIn('भटकने का अर्थ अगली क्रिया में है', target[3])
+        self.assertEqual(clause['wordMeanings']['15']['baseMeaning'], 'तो बेशक')
+        self.assertIn('वह वाला सर्वनाम', clause['wordMeanings']['15']['teacherNote'])
+        self.assertNotIn('teacherNote', clause['wordMeanings']['16'])
+
+    def test_fatiha_notes_attach_to_the_selected_word(self):
+        verses = json.loads((ROOT / 'app/src/main/assets/fatiha-hindi.json').read_text())['verses']
+        for clauses in verses.values():
+            for clause in clauses:
+                for first, last, gloss, note in clause['links']:
+                    self.assertEqual(first, last)
+                    self.assertTrue(note.strip())
+        praise, _, sustainer, _ = verses['2'][0]['links']
+        self.assertIn('तारीफ़', praise[3])
+        self.assertIn('पालने', sustainer[3])
+        self.assertNotEqual(praise[3], sustainer[3])
+
+    def test_shared_hindi_preposition_points_to_both_arabic_occurrences(self):
+        assets = ROOT / 'app/src/main/assets/easy-hindi'
+        verses = json.loads((assets / '002.json').read_text())['verses']
+        for ayah, expected in {
+            '7': {3: ['पर'], 4: ['उनके दिलों'], 5: ['और', 'पर'], 6: ['उनकी सुनने की ताक़त']},
+            '8': {6: ['अल्लाह पर'], 7: ['और', 'दिन पर']},
+        }.items():
+            for word, fragments in expected.items():
+                with self.subTest(ayah=ayah, word=word):
+                    self.assertEqual([fragment.strip() for clause in verses[ayah]['clauses']
+                                      for first, fragment in clause['hindi'] if first == word], fragments)
+
     def test_shared_attribute_words_do_not_invent_the_subject(self):
         # 7:109 describes a magician as alim; 9:128 describes the Messenger as rahim.
         # A lexical note must not silently replace either subject with Allah.

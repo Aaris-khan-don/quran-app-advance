@@ -26,6 +26,7 @@ final class QuranText extends ArabicText {
     private int linkedStart = -1, linkedEnd = -1, linkedInk;
     private final Paint flipPanel = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final RectF flipBounds = new RectF();
+    private final RectF touchBounds = new RectF();
     private StaticLayout flipText;
     private int flipBackground;
     private final Runnable closeFlip = this::closeMeaningFlip;
@@ -108,9 +109,13 @@ final class QuranText extends ArabicText {
         float left=Math.min(layout.getLineLeft(line),layout.getLineRight(line));
         float right=Math.max(layout.getLineLeft(line),layout.getLineRight(line));
         if(x<left||x>right)return null;
-        int offset=Math.min(text.length()-1,Math.max(0,layout.getOffsetForHorizontal(line,x)));
-        WordSpan[] spans=((Spanned)text).getSpans(offset,offset+1,WordSpan.class);
-        return spans.length==0?null:spans[0];
+        int start=layout.getLineStart(line),end=layout.getLineVisibleEnd(line);
+        for(WordSpan span:((Spanned)text).getSpans(start,end,WordSpan.class)){
+            int from=Math.max(start,span.start),to=Math.min(end,span.end);
+            // The nearest caret can be outside the glyph the reader touched.
+            if(from<to&&highlight.boundsForLine(layout,from,to,line,touchBounds)&&touchBounds.contains(x,y))return span;
+        }
+        return null;
     }
     private void clearPress(){
         removeCallbacks(longPress);

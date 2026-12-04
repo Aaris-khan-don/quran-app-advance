@@ -45,20 +45,29 @@ final class ReadingAlignment {
         }
     }
 
+    static final class WordMeaning {
+        final String baseMeaning, contextMeaning, teacherNote;
+
+        WordMeaning(JSONObject row) {
+            baseMeaning = row.optString("baseMeaning");
+            contextMeaning = row.optString("contextMeaning");
+            teacherNote = row.optString("teacherNote");
+        }
+    }
+
     static final class Clause {
         final List<Link> links;
         final List<Segment> hindi;
         final String note, connector;
+        final Map<Integer, WordMeaning> wordMeanings;
 
-        Clause(List<Link> links, List<Segment> hindi, String note) {
-            this(links, hindi, note, "");
-        }
-
-        Clause(List<Link> links, List<Segment> hindi, String note, String connector) {
+        Clause(List<Link> links, List<Segment> hindi, String note, String connector,
+               Map<Integer, WordMeaning> wordMeanings) {
             this.links = Collections.unmodifiableList(links);
             this.hindi = Collections.unmodifiableList(hindi);
             this.note = note;
             this.connector = connector;
+            this.wordMeanings = Collections.unmodifiableMap(wordMeanings);
         }
     }
 
@@ -172,6 +181,8 @@ final class ReadingAlignment {
         JSONArray sources = row.getJSONArray("links");
         List<Link> links = new ArrayList<>();
         Map<Integer, Link> byFirstWord = new HashMap<>();
+        JSONObject meanings = row.optJSONObject("wordMeanings");
+        Map<Integer, WordMeaning> wordMeanings = new HashMap<>();
         for (int i = 0; i < sources.length(); i++) {
             JSONArray source = sources.getJSONArray(i);
             Link link = new Link(source.getInt(0), source.getInt(1), source.getString(2),
@@ -181,7 +192,14 @@ final class ReadingAlignment {
                 throw new JSONException("Invalid source link");
             }
             links.add(link);
+            if (meanings != null && link.firstWord != link.lastWord) {
+                for (int word = link.firstWord; word <= link.lastWord; word++) {
+                    String key = Integer.toString(word);
+                    if (meanings.has(key)) wordMeanings.put(word, new WordMeaning(meanings.getJSONObject(key)));
+                }
+            }
         }
+        if (meanings != null && meanings.length() != wordMeanings.size()) throw new JSONException("Unknown word meaning position");
         JSONArray targets = row.getJSONArray("hindi");
         List<Segment> hindi = new ArrayList<>();
         List<Link> referenced = new ArrayList<>();
@@ -195,6 +213,7 @@ final class ReadingAlignment {
             if (link != null) referenced.add(link);
         }
         if (links.isEmpty() || !referenced.containsAll(links)) throw new JSONException("Incomplete clause alignment");
-        return new Clause(links, hindi, row.getString("note"), row.isNull("connector") ? "" : row.optString("connector", ""));
+        String connector = row.isNull("connector") ? "" : row.optString("connector", "");
+        return new Clause(links, hindi, row.getString("note"), connector, wordMeanings);
     }
 }

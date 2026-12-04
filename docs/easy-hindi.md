@@ -41,9 +41,10 @@ keeps its own edition attribution.
 The normal reader shows a continuous Hindi paragraph. Tapping an Arabic word or
 its linked Hindi span exposes the short meaning and highlights the corresponding
 source word or phrase. The selected paragraph then opens into its authored
-reading clauses, with connectors emphasized. Long-press keeps a short teaching
-note visible. A phrase is highlighted as a phrase when the two languages do not
-have an honest one-word correspondence.
+reading clauses, with connectors emphasized. Tap shows the teaching note.
+Long-press keeps the selection visible. A phrase is highlighted as a phrase
+when it has a single Hindi equivalent. A separately authored meaning or note
+for an individual word appears when that Arabic word is tapped.
 
 Hindi order is independent of Arabic order. Repeated Hindi spans can point to
 one Arabic source group. Supplied connective grammar, punctuation and explicitly
@@ -96,7 +97,9 @@ For an ordinary single-word link, `arTokens[].id` and `hiTokens[].linkId` are
 the same `wN` ID, and both colors match. IDs are scoped to their ayah. Android
 resolves the same one-based body positions through its stable
 `Q:surah:ayah:W:position` IDs. Prefatory Bismillah words are outside the body
-coordinate sequence except in Al-Fatihah; At-Tawbah has no prefatory Bismillah.
+coordinate sequence except in Al-Fatihah. The reader links the prefatory words
+to the Hindi spans and teaching notes from Al-Fatihah 1:1. At-Tawbah has no
+prefatory Bismillah.
 
 For a necessary phrase link, Arabic tokens share a `groupId` such as `g3_4`.
 The Hindi span points to that group and lists its `wordIds`. `groupMeaning` is

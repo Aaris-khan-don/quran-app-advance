@@ -39,31 +39,36 @@ final class LinkedAyahTranslation extends LinearLayout {
 
     private static final int HIGHLIGHT_MILLIS = 3200;
     private final QuranText arabic;
-    private final List<ContentStore.Word> words;
     private final Appearance appearance;
     private final TextView translation, gloss, note, details;
     private final LinearLayout explanation;
     private final int clauseColor, wordColor, translationColor;
-    private final Map<Integer, Target> targets = new HashMap<>();
-    private final List<Passage> passages = new ArrayList<>();
+    private final Map<String, Target> targets = new HashMap<>();
+    private final List<Passage> passages;
     private final Selection selection;
     private final Runnable endSelection = this::clearSelection;
     private Target selected;
     private ContentStore.Word selectedWord;
     private final RoundedTextHighlight highlight;
     private boolean pinned;
+    private boolean selectedFromArabic;
     private boolean hindiHeld;
 
     private static final class Passage {
         final ReadingAlignment.Clause clause;
+        final List<ContentStore.Word> words;
+        final boolean opening;
         final int first, last;
-        int textStart, textEnd;
 
-        Passage(ReadingAlignment.Clause clause) {
+        Passage(ReadingAlignment.Clause clause, List<ContentStore.Word> words, boolean opening) {
             this.clause = clause;
+            this.words = words;
+            this.opening = opening;
             first = clause.links.get(0).firstWord;
             last = clause.links.get(clause.links.size() - 1).lastWord;
         }
+
+        ContentStore.Word wordAt(int position) { return words.get(position - 1); }
     }
 
     private static final class Target {
@@ -77,25 +82,36 @@ final class LinkedAyahTranslation extends LinearLayout {
     }
 
     static LinkedAyahTranslation create(Context context, QuranText arabic, List<ContentStore.Word> words,
-                                       List<ReadingAlignment.Clause> clauses, Appearance appearance,
+                                       List<ReadingAlignment.Clause> clauses, List<ReadingAlignment.Clause> opening,
+                                       Appearance appearance,
                                        boolean highContrast, Selection selection, Consumer<ContentStore.Word> openDetails) {
-        // Opening Bismillah words have separate :B: identities and are not part of the ayah body.
         List<ContentStore.Word> body = new ArrayList<>();
-        for (ContentStore.Word word : words) if (word.id.contains(":W:") && word.position > 0) body.add(word);
-        words = body;
-        if (clauses.isEmpty() || words.isEmpty()) return null;
+        List<ContentStore.Word> prefix = new ArrayList<>();
+        for (ContentStore.Word word : words) {
+            if (word.id.contains(":W:") && word.position > 0) body.add(word);
+            else if (word.id.contains(":B:")) prefix.add(word);
+        }
+        if (clauses.isEmpty() || body.isEmpty()) return null;
         List<ReadingAlignment.Link> lastClause = clauses.get(clauses.size() - 1).links;
-        if (lastClause.get(lastClause.size() - 1).lastWord != words.size()) return null;
-        for (int i = 0; i < words.size(); i++) if (words.get(i).position != i + 1) return null;
-        return new LinkedAyahTranslation(context, arabic, words, clauses, appearance, highContrast, selection, openDetails);
+        if (lastClause.get(lastClause.size() - 1).lastWord != body.size()) return null;
+        for (int i = 0; i < body.size(); i++) if (body.get(i).position != i + 1) return null;
+        List<Passage> passages = new ArrayList<>();
+        // The unnumbered opening reuses Al-Fatihah 1:1 with its own word IDs and offsets.
+        if (!opening.isEmpty() && !prefix.isEmpty()) {
+            List<ReadingAlignment.Link> lastOpening = opening.get(opening.size() - 1).links;
+            if (lastOpening.get(lastOpening.size() - 1).lastWord == prefix.size()) {
+                for (ReadingAlignment.Clause clause : opening) passages.add(new Passage(clause, prefix, true));
+            }
+        }
+        for (ReadingAlignment.Clause clause : clauses) passages.add(new Passage(clause, body, false));
+        return new LinkedAyahTranslation(context, arabic, passages, appearance, highContrast, selection, openDetails);
     }
 
-    private LinkedAyahTranslation(Context context, QuranText arabic, List<ContentStore.Word> words,
-                                  List<ReadingAlignment.Clause> clauses, Appearance appearance,
+    private LinkedAyahTranslation(Context context, QuranText arabic, List<Passage> passages, Appearance appearance,
                                   boolean highContrast, Selection selection, Consumer<ContentStore.Word> openDetails) {
         super(context);
         this.arabic = arabic;
-        this.words = words;
+        this.passages = passages;
         this.appearance = appearance;
         this.selection = selection;
         setOrientation(VERTICAL);
@@ -108,7 +124,14 @@ final class LinkedAyahTranslation extends LinearLayout {
         translation = new TextView(context) {
             @Override protected void onDraw(Canvas canvas) {
                 Target active = selected;
-                if (active != null) highlight.draw(canvas, this, active.passage.textStart, active.passage.textEnd, clauseColor);
+                if (active != null && getText() instanceof Spanned) {
+                    Spanned hindi = (Spanned) getText();
+                    for (HindiSpan span : hindi.getSpans(0, hindi.length(), HindiSpan.class)) {
+                        if (span.target == active) {
+                            highlight.draw(canvas, this, hindi.getSpanStart(span), hindi.getSpanEnd(span), clauseColor);
+                        }
+                    }
+                }
                 super.onDraw(canvas);
             }
         };
@@ -118,12 +141,12 @@ final class LinkedAyahTranslation extends LinearLayout {
         translation.setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);
         translation.setHighlightColor(0x00000000);
         translation.setMovementMethod(LinkMovementMethod.getInstance());
-        for (ReadingAlignment.Clause clause : clauses) {
-            Passage passage = new Passage(clause);
-            passages.add(passage);
-            for (ReadingAlignment.Link link : clause.links) {
+        for (Passage passage : passages) {
+            for (ReadingAlignment.Link link : passage.clause.links) {
                 Target target = new Target(passage, link);
-                for (int word = link.firstWord; word <= link.lastWord; word++) targets.put(word, target);
+                for (int word = link.firstWord; word <= link.lastWord; word++) {
+                    targets.put(passage.wordAt(word).id, target);
+                }
             }
         }
         renderTranslation(false);
@@ -176,10 +199,10 @@ final class LinkedAyahTranslation extends LinearLayout {
         explanation.setVisibility(GONE);
 
         arabic.setWordListeners((word, view) -> {
-            if (word.position < 1 || word.id.contains(":B:")) { clearSelection(); openDetails.accept(word); }
+            if (!targets.containsKey(word.id)) { clearSelection(); openDetails.accept(word); }
             else selection.choose(this, word, true, false);
         }, (word, view) -> {
-            if (word.position < 1 || word.id.contains(":B:")) { clearSelection(); openDetails.accept(word); }
+            if (!targets.containsKey(word.id)) { clearSelection(); openDetails.accept(word); }
             else selection.choose(this, word, true, true);
         });
     }
@@ -200,7 +223,7 @@ final class LinkedAyahTranslation extends LinearLayout {
         StringBuilder phrase = new StringBuilder();
         for (int position = target.link.firstWord; position <= target.link.lastWord; position++) {
             if (phrase.length() > 0) phrase.append(' ');
-            phrase.append(wordAt(position).arabic);
+            phrase.append(target.passage.wordAt(position).arabic);
         }
         SpannableStringBuilder text = new SpannableStringBuilder(BidiFormatter.getInstance(false).unicodeWrap(phrase.toString()));
         int arabicEnd = text.length();
@@ -209,13 +232,11 @@ final class LinkedAyahTranslation extends LinearLayout {
         text.append("  ·  ").append(target.link.gloss);
         gloss.setText(text);
     }
-    private ContentStore.Word wordAt(int position) { return words.get(position - 1); }
-
     private final class HindiSpan extends ClickableSpan {
         final Target target;
         HindiSpan(Target target) { this.target = target; }
         @Override public void onClick(View widget) {
-            selection.choose(LinkedAyahTranslation.this, wordAt(target.link.firstWord), false, false);
+            selection.choose(LinkedAyahTranslation.this, target.passage.wordAt(target.link.firstWord), false, false);
         }
         @Override public void updateDrawState(TextPaint paint) {
             paint.setColor(selected == target ? wordColor : translationColor);
@@ -225,23 +246,24 @@ final class LinkedAyahTranslation extends LinearLayout {
 
     private void renderTranslation(boolean expanded) {
         SpannableStringBuilder hindi = new SpannableStringBuilder();
+        boolean afterOpening = false;
         for (Passage passage : passages) {
-            if (hindi.length() > 0) hindi.append(expanded ? "\n\n" : " ");
-            passage.textStart = hindi.length();
+            if (hindi.length() > 0) hindi.append(expanded || (afterOpening && !passage.opening) ? "\n\n" : " ");
+            afterOpening = passage.opening;
+            int clauseStart = hindi.length();
             for (ReadingAlignment.Segment segment : passage.clause.hindi) {
                 int start = hindi.length();
                 hindi.append(segment.text);
                 if (segment.link == null) continue;
                 while (start < hindi.length() && Character.isWhitespace(hindi.charAt(start))) start++;
-                if (start < hindi.length()) hindi.setSpan(new HindiSpan(targets.get(segment.link.firstWord)),
+                if (start < hindi.length()) hindi.setSpan(new HindiSpan(targets.get(passage.wordAt(segment.link.firstWord).id)),
                         start, hindi.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
             }
-            passage.textEnd = hindi.length();
             String connector = passage.clause.connector;
             if (expanded && connector != null && !connector.isEmpty()
-                    && hindi.subSequence(passage.textStart, passage.textEnd).toString().startsWith(connector)) {
-                hindi.setSpan(new StyleSpan(Typeface.BOLD), passage.textStart,
-                        passage.textStart + connector.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                    && hindi.subSequence(clauseStart, hindi.length()).toString().startsWith(connector)) {
+                hindi.setSpan(new StyleSpan(Typeface.BOLD), clauseStart,
+                        clauseStart + connector.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
             }
         }
         translation.setText(hindi, TextView.BufferType.SPANNABLE);
@@ -258,7 +280,8 @@ final class LinkedAyahTranslation extends LinearLayout {
                 if (spans.length == 0) return;
                 hindiHeld = true;
                 translation.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS);
-                selection.choose(LinkedAyahTranslation.this, wordAt(spans[0].target.link.firstWord), false, true);
+                Target target = spans[0].target;
+                selection.choose(LinkedAyahTranslation.this, target.passage.wordAt(target.link.firstWord), false, true);
             }
         });
         translation.setOnTouchListener((view, event) -> {
@@ -273,17 +296,19 @@ final class LinkedAyahTranslation extends LinearLayout {
     }
 
     boolean select(ContentStore.Word word, boolean fromArabic, boolean hold) {
-        Target next = targets.get(word.position);
+        Target next = targets.get(word.id);
         if (next == null) return false;
         removeCallbacks(endSelection);
-        boolean sameWord = selectedWord != null && selectedWord.id.equals(word.id);
+        Passage passage = next.passage;
+        ContentStore.Word first = passage.wordAt(next.link.firstWord);
+        ContentStore.Word last = passage.wordAt(next.link.lastWord);
+        boolean sameWord = selectedWord != null && selectedWord.id.equals(word.id) && selectedFromArabic == fromArabic;
         if (sameWord && !hold) {
             if (!fromArabic || arabic.isMeaningFlipped()) {
                 clearSelection();
                 return false;
             }
-            arabic.flipAlignedMeaning(wordAt(next.link.firstWord).start, wordAt(next.link.lastWord).end,
-                    next.link.gloss, clauseColor, wordColor);
+            arabic.flipAlignedMeaning(first.start, last.end, next.link.gloss, clauseColor, wordColor);
             if (!pinned) scheduleClear();
             return false;
         }
@@ -291,18 +316,14 @@ final class LinkedAyahTranslation extends LinearLayout {
         pinned = hold || pinned;
         selected = next;
         selectedWord = word;
+        selectedFromArabic = fromArabic;
         if (firstSelection) renderTranslation(true);
-        Passage passage = next.passage;
         translation.invalidate();
-        arabic.selectAligned(wordAt(passage.first).start, wordAt(passage.last).end,
-                wordAt(next.link.firstWord).start, wordAt(next.link.lastWord).end, clauseColor, wordColor);
+        arabic.selectAligned(passage.wordAt(passage.first).start, passage.wordAt(passage.last).end,
+                first.start, last.end, clauseColor, wordColor);
         showGloss(next);
-        String learningNote = next.link.teacherNote.isEmpty() ? passage.clause.note : next.link.teacherNote;
-        if (next.link.firstWord == next.link.lastWord && !next.link.baseMeaning.equals(next.link.gloss)) {
-            learningNote = "आम अर्थ: " + next.link.baseMeaning + "\n" + learningNote;
-        }
-        note.setText(learningNote);
-        note.setVisibility(pinned ? VISIBLE : GONE);
+        note.setText(learningNote(next, word, fromArabic));
+        note.setVisibility(VISIBLE);
         details.setVisibility(pinned ? VISIBLE : GONE);
         explanation.setVisibility(VISIBLE);
         if (firstSelection && !appearance.reducedEffects && ValueAnimator.areAnimatorsEnabled()) {
@@ -312,6 +333,27 @@ final class LinkedAyahTranslation extends LinearLayout {
         translation.announceForAccessibility(next.link.gloss);
         if (!pinned) scheduleClear();
         return !sameWord || hold;
+    }
+
+    private String learningNote(Target target, ContentStore.Word word, boolean fromArabic) {
+        ReadingAlignment.Link link = target.link;
+        ReadingAlignment.Clause clause = target.passage.clause;
+        String result = link.teacherNote.isEmpty() ? clause.note : link.teacherNote;
+        String context = link.gloss;
+        String base = link.firstWord == link.lastWord ? link.baseMeaning : "";
+        ReadingAlignment.WordMeaning specific = fromArabic ? clause.wordMeanings.get(word.position) : null;
+        if (specific != null) {
+            if (!specific.teacherNote.isEmpty() && !specific.teacherNote.equals(result)) {
+                result = specific.teacherNote + "\n" + result;
+            }
+            if (!specific.contextMeaning.isEmpty() && !specific.contextMeaning.equals(context)) {
+                context = specific.contextMeaning;
+                result = "इस शब्द का संदर्भ में अर्थ है " + context + "।\n" + result;
+            }
+            base = specific.baseMeaning;
+        }
+        if (!base.isEmpty() && !base.equals(context)) result = "आम अर्थ: " + base + "\n" + result;
+        return result;
     }
 
     private void scheduleClear() {

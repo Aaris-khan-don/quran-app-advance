@@ -29,6 +29,8 @@ SURAHS = tuple(COUNTS)
 AUTHORED_SURAHS = tuple(surah for surah in SURAHS if surah != 1)
 AYAH_COUNT = sum(COUNTS.values())
 AUTHORED_AYAH_COUNT = AYAH_COUNT - COUNTS[1]
+# Keep later juz on their current reader data while the first batch is audited.
+GROUPED_WORD_MEANINGS_END = (9, 92)
 BANNED = ('तथा','यद्यपि','तनिक','किंतु','परंतु','कदापि','अत्यंत','सचेत','निश्चय ही',
           'पश्चात','क्षमा','दयालु','संदेह','परोक्ष निंदा','संबंधी','अग्नि','गगन','ग्रंथ')
 HEAVY = re.compile(r'(?<![\w\u0900-\u097f])(?:'+'|'.join(map(re.escape,BANNED))+r')(?![\w\u0900-\u097f])')
@@ -231,6 +233,7 @@ def check_runtime_pack(root=ROOT):
             authored=root/'source-vault/easy-hindi'/f'surah-{surah:03d}.json'
             require(hashlib.sha256(authored.read_bytes()).hexdigest()==entry.get('sourceSha256'),
                     str(surah),'runtime pack is stale relative to authored text')
+            authored_rows={row['ref']:row for row in read_rows(authored)}
             runtime=json.loads(raw)
             require(runtime.get('format')==2 and runtime.get('surah')==surah,str(surah),'runtime identity differs')
             rows=runtime['verses']
@@ -257,9 +260,34 @@ def check_runtime_pack(root=ROOT):
             compact=[]
             require(len(runtime_row['clauses'])==len(item['clauses']),ref,'runtime/export clause counts differ')
             for source,expanded_clause in zip(runtime_row['clauses'],item['clauses']):
+                expected_meanings={}
+                authored_meanings=(authored_rows[ref].get('wordMeanings',{})
+                                   if (surah,int(number))<=GROUPED_WORD_MEANINGS_END else {})
+                target_starts={None:0}
+                start_word=source['links'][0][0]
                 for link in source['links']:
                     require(len(link)==5,ref,'runtime link lacks local note or base meaning')
-                    text(link[4],ref+'.baseMeaning')
+                    first,last,gloss,note,base=link
+                    text(base,ref+'.baseMeaning')
+                    target_starts[f'w{first}' if first==last else f'g{first}_{last}']=first
+                    for position in range(first,last+1):
+                        token=expanded_clause['arTokens'][position-start_word]
+                        require(token['id']==f'w{position}',ref,'runtime/export source positions differ')
+                        if first!=last:
+                            require(token.get('groupId')==f'g{first}_{last}' and token.get('groupMeaning')==gloss,
+                                    ref,'runtime/export source groups differ')
+                            custom=authored_meanings.get(str(position))
+                            if custom:
+                                expected_meanings[str(position)]=custom
+                                for field,value in custom.items():
+                                    require(token.get(field)==value,ref,'runtime/export grouped word meaning differs')
+                        else:
+                            require('groupId' not in token and token['baseMeaning']==base and token['teacherNote']==note,
+                                    ref,'runtime/export standalone word meaning differs')
+                require(source.get('wordMeanings',{})==expected_meanings,ref,'runtime grouped word meanings missing or stale')
+                require(source['hindi']==[[target_starts.get(target['linkId']),target['text']]
+                                          for target in expanded_clause['hiTokens']],
+                        ref,'runtime/export Hindi span coordinates differ')
                 clause={**source,'links':[link[:4] for link in source['links']],
                         'startWord':source['links'][0][0],'endWord':source['links'][-1][1],
                         'clauseHindi':''.join(t for _,t in source['hindi'])}
