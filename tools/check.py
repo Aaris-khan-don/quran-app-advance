@@ -396,7 +396,7 @@ def main():
     assert 'settingsRow("download","Export backup",this::backup)' in main_activity_text and 'settingsRow("cards","Restore backup",this::restorePicker)' in main_activity_text, 'Backup settings must describe the actual export and restore actions without ambiguous duplicate wording'
     assert 'private LinearLayout sheet(String title){return sheet(title,null);}' in main_activity_text and 'private LinearLayout sheet(String title,Runnable back)' in main_activity_text and 'if(back!=null){' in main_activity_text and 'iconButton("back","Back",back)' in main_activity_text, 'Nested bottom sheets need one native icon-only back affordance while root sheets keep the existing close-only header'
     assert 'dialog.setOnDismissListener(d->{if(activeDialog==dialog)activeDialog=null;});' in main_activity_text, 'Generic bottom sheets must clear their active-dialog reference when dismissed so later actions never target stale UI state'
-    assert 'new HadithPage(title,()->hadithCollection(collectionId),null).content' in main_activity_text and 'Runnable backToBook=()->hadithBook(collectionId,book);' in main_activity_text, 'Hadith collection and book hierarchy must remain navigable after opening deeper local evidence'
+    assert 'new HadithPage(title,()->hadithCollection(collectionId),null)' in main_activity_text and 'Runnable backToBook=()->hadithBook(collectionId,book);' in main_activity_text, 'Hadith collection and book hierarchy must remain navigable after opening deeper local evidence'
     assert 'hadithRecordsPage(title,collectionId,bookId,chapterId,offset,back,scrollY)' in main_activity_text and 'hadithRecord(record.id,bookId,chapterId,returnToPage)' in main_activity_text and 'screen.scroll.scrollTo(0,scrollY)' in main_activity_text, 'Hadith detail must return to the original list and scroll position'
     assert 'new HadithPage("Hadith",back,navigation)' in main_activity_text and 'window.setLayout(-1,-1);applyWindowBars(window)' in main_activity_text and 'iconButton("back","Back",dialog::cancel)' in main_activity_text, 'Hadith reading must fill the window and return through the page back action'
     assert 'Gravity.LEFT' not in main_activity_text and 'Gravity.RIGHT' not in main_activity_text, 'Main activity UI must use semantic START/END gravity so Arabic/Urdu and mirrored layouts stay coherent'
@@ -506,6 +506,8 @@ def main():
     assert 'store.records(collectionId,bookId,chapterId,51,offset)' in hadith_records_page, 'Hadith record pages must fetch one lookahead row'
     assert 'boolean hasNext=records.size()>size;' in hadith_records_render, 'Hadith pager must derive Next from a real lookahead row'
     assert 'records.subList(0,visibleCount)' in hadith_records_render, 'Hadith pager must not render the lookahead row'
+    assert 'screen.setFooter(nav)' in hadith_records_render and 'screen.addView(footerArea' in main_activity_text, 'Hadith page controls must sit outside the scrolling list'
+    assert 'previous.setEnabled(hasPrevious)' in hadith_records_render and 'next.setEnabled(hasNext)' in hadith_records_render, 'Hadith page controls must stop at the collection boundaries'
     assert 'records.size()==size' not in hadith_records_render, 'A full final Hadith page must not expose a false Next action'
     hadith_search_page = java_method('loadHadithSearch')
     hadith_search_batch = java_method('appendHadithBatch')
