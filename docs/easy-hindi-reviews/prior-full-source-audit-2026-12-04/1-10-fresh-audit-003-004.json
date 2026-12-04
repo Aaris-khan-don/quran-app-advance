@@ -1,0 +1,5635 @@
+{
+  "reviewer": "review_integration",
+  "task": "Fresh complete semantic comparison of Surahs3–4",
+  "status": "COMPLETE_SOURCE_COMPARISON_CROSS_REVIEW_AND_LOCAL_INTEGRATION",
+  "baselineCommit": "f172ea7479956895045310f427595b9d2011db11",
+  "scope": [
+    "3:1–3:200",
+    "4:1–4:176"
+  ],
+  "expectedAyahs": 376,
+  "actualReadAyahs": 376,
+  "actualReadBatches": [
+    {
+      "count": 12,
+      "range": "3:1–12",
+      "read": [
+        "full canonical Arabic",
+        "full archived Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic change.3:2 retains Arabic al-Qayyum despite abbreviated Urdu;3:7 retains recorded stop-at-Allah interpretation;3:3–4 continuation retained."
+      ]
+    },
+    {
+      "count": 13,
+      "range": "3:13–25",
+      "read": [
+        "full canonical Arabic",
+        "full archived Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "3:15 ridwan should unambiguously convey Allah being pleased/His approval, not generic happiness coming from Him. Other meanings retained;3:18 divine subject of qa’im bil-qist followsArabic;3:20 non-scripture-community rendering retained."
+      ]
+    },
+    {
+      "count": 15,
+      "range": "3:26–40",
+      "read": [
+        "full canonical Arabic",
+        "full archived Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "3:34 drops the explicit some-from-others qualifier and sounds universally reciprocal; restore partial genealogy.3:26–27 continuing quotation,3:28 protective exception,3:36 uninterpolated gender wording,3:39 self-restraint interpretation retained."
+      ]
+    },
+    {
+      "range": "3:41–3:50",
+      "count": 10,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "3:48 al-kitab retained as writing/reading, consistent Jalandhari; summary wrongly calls all taught books previously revealed and needs neutral wording.",
+        "3:49 repeated divine permission, congenital blindness, storage and conditional iman are present."
+      ]
+    },
+    {
+      "range": "3:51–3:65",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary main-paragraph correction identified.",
+        "3:55 mutawaffika retained as taking Jesus; does not resolve disputed chronology or add death/sleep to Arabic. Jalandhari supplies duration-of-worldly-stay gloss.",
+        "3:52 omits Urdu parenthetical intention to kill, correctly not explicit in Arabic."
+      ]
+    },
+    {
+      "range": "3:66–3:80",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "3:73 allocation of quotations follows Jalandhari interpretation of the interrupted speech; retained rather than silently imposing alternative syntax.",
+        "3:69,72,75,78 preserve some/a group qualifiers. 3:75 ummiyyin retains contextual people without earlier scripture.",
+        "3:79 judgment/authority rendering differs from Urdu government but is supported by Arabic al-hukm."
+      ]
+    },
+    {
+      "range": "3:81–3:95",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "3:81 covenant obligation preserves both believing and helping. 3:89 repentance exception and 3:90 increasing disbelief remain distinct. 3:91 death in disbelief and hypothetical ransom retained.",
+        "3:93 exception and before-Torah chronology retained; Israel identified as Jacob in summary only."
+      ]
+    },
+    {
+      "range": "3:96–3:110",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "3:97 retains ability-to-reach condition for Hajj. 3:100 preserves one-group qualification; 3:110 retains believing subset versus disobedient majority.",
+        "3:105–107 cross-verse context and referents retained without importing Urdu parenthetical additions into main text."
+      ]
+    },
+    {
+      "range": "3:111–3:125",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "3:112 protection exception and stated causes retained; 3:113 explicitly preserves not-all-alike qualification.",
+        "3:120 Arabic taqwa translated as God-conscious conduct rather than Urdu contextual distancing gloss.",
+        "3:124–125 numbers three/five thousand and patience/taqwa/attack conditions retained."
+      ]
+    },
+    {
+      "range": "3:126–3:140",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "3:130 multiplied interest qualifier retained without implying a separate ruling on lesser interest.",
+        "3:140 shuhada rendered witnesses, matching Jalandhari; battlefield martyr interpretation remains an interpretive alternative, not silently inserted."
+      ]
+    },
+    {
+      "range": "3:141–3:150",
+      "count": 10,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "3:144 both death and being killed retained; returning back is not expanded into separate legal implications.",
+        "3:145 limited giving from worldly/hereafter reward preserved. 3:148 Arabic perfect gave retained while Urdu adds future parenthesis."
+      ]
+    },
+    {
+      "range": "3:151–3:157",
+      "count": 7,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified in the long Uhud paragraphs.",
+        "3:152 divine promise, wavering, dispute/disobedience, different motives, trial and pardon are all present. 3:154 both groups, both quotations, counterfactual and purification purposes retained.",
+        "3:155 partial causal qualifier retained. 3:156 preserves distinction of natural death and being killed."
+      ]
+    },
+    {
+      "range": "3:158–3:170",
+      "count": 13,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "3:159 pardon, seek forgiveness, consultation and trust after decision all retained. 3:165 double-loss quantity retained.",
+        "3:166–167 continuous syntax and knowing/testing interpretation retained. 3:167 know about fighting rendering matches Jalandhari.",
+        "3:169 location with their Lord and provision preserved rather than adding earthly life details."
+      ]
+    },
+    {
+      "range": "3:171–3:185",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No main-paragraph correction identified.",
+        "3:172 among-them condition retained; 3:175 frightening believers with Satan’s allies matches Jalandhari.",
+        "3:180 summary unnecessarily weakens categorical condemnation of miserliness into not-always-beneficial withholding; revise only summary to name miserliness and categorical bad outcome."
+      ]
+    },
+    {
+      "range": "3:186–3:200",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "3:186 trial of property/lives and hurtful speech kept; 3:187 covenant prohibition of concealment retained.",
+        "3:195 both sexes, multiple hardships and two emphatic reward promises all present. 3:199 some of people of scripture retained; 3:200 distinct patience, steadfast contest and vigilance maintained."
+      ]
+    },
+    {
+      "range": "4:1–4:10",
+      "count": 10,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:1 source text prefixes basmala; normal verse paragraph follows ayah text with basmala handled separately by corpus design.",
+        "4:5 amwalakum means your property despite Urdu their property; Hindi retained. 4:6 ibtalu means test, accurately retained despite Urdu keep occupied.",
+        "4:3 conditional justice, two/three/four and one alternative retained. 4:6 marriageable age plus sound judgment both present."
+      ]
+    },
+    {
+      "range": "4:11–4:17",
+      "count": 7,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary correction identified. Inheritance fractions and conditions read in full: daughters two-thirds/half; parents sixth/third/sixth; spouses half/quarter/eighth; kalala siblings sixth/shared third; testament/debt and no-harm condition present.",
+        "4:11 two or more daughters is traditional legal rendering (Arabic fawqa ithnatayn literally above two; Jalandhari expressly includes two parenthetically). Retained with distinction documented.",
+        "4:12 kalala expanded as no descendants/father in established interpretation; sibling maternal restriction is not explicit in Arabic/Jalandhari and is not inserted into main sentence.",
+        "4:16 masculine dual retained as two people, leaving traditional referent differences open rather than forcing Urdu two men."
+      ]
+    },
+    {
+      "range": "4:18–4:25",
+      "count": 8,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:19 bad-conduct exception follows Arabic; Urdu supplied parenthesis contains an apparent contrary wording and is not imposed.",
+        "4:23 prohibited relationships, nursing relationships, consummation exception, biological sons and simultaneous sisters all present.",
+        "4:24 captive/slave exception kept at Arabic level rather than importing additional fiqh conditions into main verse. 4:25 lack-of-means condition, owners permission, mahr, chastity, marriage, half punishment, hardship qualification and patience all present.",
+        "4:25 plural your ownership is communal/contextual, as subsequent permission of their owners indicates; not read as instructing individual to marry his own slave."
+      ]
+    },
+    {
+      "range": "4:26–4:40",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:29 mutual-consent commerce and prohibition on taking lives retained. 4:31 lesser misdeeds explicated from major/minor contrast, consistent Urdu parenthetical.",
+        "4:32 earning retained as broad Arabic kasb, not restricted to money despite wording; Urdu emphasizes reward of deeds.",
+        "4:34 qawwamun as responsible maintainers retained; obedient/guarding what Allah protects, nushuz and three stated actions all present, without deleting strike or adding unattested severity/permission. Interpretive disagreements are not resolved in this audit.",
+        "4:35 dual desire for repair retained without specifying arbitrators versus spouses. 4:36 all named recipient groups present."
+      ]
+    },
+    {
+      "range": "4:41–4:55",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "Also read existing editorial and clause notes at 4:12,34,43,46 in full. They already transparently record maternal sibling interpretation, non-severe strike hadith context, mosque-passage/traveler alternative and little-belief/few-believers ambiguity.",
+        "4:43 prayer-place passing interpretation differs from Jalandhari traveler reading and is explicitly disclosed in existing editorialNotes. 4:46 degree-of-faith rendering is disclosed as an alternative, not an unnoticed omission of few-people qualifier.",
+        "4:47 destruction/turning faces, Sabbath comparison and alternatives all present; 4:48 shirk exception versus lesser sins retained."
+      ]
+    },
+    {
+      "range": "4:56–4:70",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:56 renewed skins and purpose explicit; 4:57 perpetual gardens/purified spouses/shade retained. 4:58 trusts and justice both preserved.",
+        "4:59 authority within community and dispute referral condition retained. 4:64 conditional coming/seeking forgiveness plus messenger prayer retained.",
+        "4:65 negation/until and inward acceptance both explicit. 4:66 counterfactual severity and few-person exception retained; 4:67–68 maintain conditional continuation."
+      ]
+    },
+    {
+      "range": "4:71–4:85",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "Main passages preserve conditions and referents. 4:74 summary promises remaining steadfast instead of the actual promised reward; correction queued.",
+        "4:75 all three oppressed groups and both guardian/helper requests present. 4:77 limited group, more-intense-fear and request for delay retained.",
+        "4:78–79 distinct divine origin and human responsibility formulations maintained. 4:81 one plotting group preserved; 4:83 both sources to consult and except-few qualifier present."
+      ]
+    },
+    {
+      "range": "4:86–4:94",
+      "count": 9,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "4:94 generic benefits loses concrete maghanim war-spoils meaning; correction queued.",
+        "4:89 read with both treaty/nonfighting exceptions in 4:90 and all three negative conditions in 4:91; no condition omitted.",
+        "4:92 accidental killing, family waiver, enemy-community believer, treaty community, believing slave and consecutive two months all retained. 4:93 deliberate killing distinct.",
+        "4:87 no-doubt phrase present from Arabic though omitted in archived Urdu."
+      ]
+    },
+    {
+      "range": "4:95–4:104",
+      "count": 10,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:95 disability/excuse restriction, both promises and comparative ranks present. 4:97–99 genuine inability exception read together.",
+        "4:100 leaving home before death and established reward preserved. 4:101 literal fear condition retained without injecting later legal generalization into verse.",
+        "4:102 two prayer groups, weapons, adversary intent, rain/illness exception and continued caution all present; 4:103 timed obligation preserved."
+      ]
+    },
+    {
+      "range": "4:105–4:120",
+      "count": 16,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:105 do not defend betrayers preserved with correct side; 4:107 their own selves maintained despite Urdu fellow people gloss.",
+        "4:112 crime versus innocent accused, 4:113 one-group and ownselves qualifications, 4:114 many-private-talks qualification all present.",
+        "4:117 inathan as female deities is contextual rather than ordinary women. 4:118 share of servants becoming followers follows Arabic and is preferable to Urdu parenthetical monetary-offering gloss; retained."
+      ]
+    },
+    {
+      "range": "4:121–4:135",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:124 sex-independent promise retains believer condition. 4:127 wanting to marry orphans follows Jalandhari; the alternative unwilling-to-marry interpretation is not imposed.",
+        "4:128 husband misconduct/aversion, settlement and selfish inclination present. 4:129 no-total-inclination proviso preserved; summary explains emotional equality as familiar interpretation.",
+        "4:135 testimony against self/parents/kin, rich/poor, desires and distortion/avoidance all retained."
+      ]
+    },
+    {
+      "range": "4:136–4:150",
+      "count": 15,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:136 enumerated faith objects complete; 4:137 repeated belief/rejection sequence and increasing disbelief retained.",
+        "4:140 limit until a different discussion, 4:141 opportunistic conditional claims, 4:142 little remembrance all present.",
+        "4:146 repentance/reform/holding firmly/sincerity exception complete; 4:148 wronged-person exception retained."
+      ]
+    },
+    {
+      "range": "4:151–4:163",
+      "count": 13,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "No necessary semantic correction identified.",
+        "4:153 demand, thunderbolt, calf, pardon and Moses authority/evidence present; 4:154 both commands and covenant present.",
+        "4:155 supplied consequence follows Jalandhari elliptical completion; review existing explanatory metadata before finalizing. 4:159 selects Jesus death antecedent; review disclosed alternative metadata.",
+        "4:157 both not-killed/not-crucified, appearance, doubt, conjecture and repeated certainty negation preserved; no named substitute invented.",
+        "4:161 among-them limitation and 4:162 learned/believing exception retained. 4:163 after Noah follows Arabic min badihi.",
+        "Existing full editorialNotes and clause notes at 4:155 and 4:159 were then read: both explicitly document elliptical outcome and death-pronoun alternatives. Retained."
+      ]
+    },
+    {
+      "range": "4:164–4:176",
+      "count": 13,
+      "read": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "full current Hindi",
+        "teacherSummary"
+      ],
+      "notes": [
+        "4:168 summary omits explicit negative force before forgiveness/right guidance, producing ambiguous wording; correction queued.",
+        "4:171 messenger/word/spirit, no three, divine oneness/no child, ownership and sufficiency all present.",
+        "4:176 no descendants/father interpretation of kalala is retained rather than Urdu no-parents gloss; sister half, brother inheritance, two sisters two-thirds and mixed 2:1 ratio present."
+      ]
+    }
+  ],
+  "sourceFileSha256Before": {
+    "3": "5025c5c394ee3072719646e34e3ab4bb7ac2b49abc00128f8c84a6f35f0a3eab",
+    "4": "2d35ce8587a285583784ae3bec45c1013e3511917fbb08c5512af59cbf262146"
+  },
+  "rowBaselines": [
+    {
+      "ref": "3:1",
+      "beforeSha256": "6108335049a0b57aad6171cdb8c7a4b1c19d85a91193fd38b15749c2149d275d"
+    },
+    {
+      "ref": "3:2",
+      "beforeSha256": "205f65f34de867337f6d8a1d9a9b1d91b0c03199fba4599f15eed86734b58ea5"
+    },
+    {
+      "ref": "3:3",
+      "beforeSha256": "bbf10b4423fbdb2eaf1aa774874f94a2e1d2c14a4795d759298b8bd943733fb7"
+    },
+    {
+      "ref": "3:4",
+      "beforeSha256": "c5a7254e3092524724936a020c62540f65069e35475ad385d6b61226d93e2074"
+    },
+    {
+      "ref": "3:5",
+      "beforeSha256": "a3a67bdd028eb8f4eb6dfed8f545bb7708692ad75caa4585f72c5ba4530b2787"
+    },
+    {
+      "ref": "3:6",
+      "beforeSha256": "20fb5e5aa122f7b8c1c482f65405a527367037250c87408d16b786da3af7c133"
+    },
+    {
+      "ref": "3:7",
+      "beforeSha256": "7f4bebe23b7f618664dbc82281bfe8dc7a4934433346fca758078c2292f011d9"
+    },
+    {
+      "ref": "3:8",
+      "beforeSha256": "20720c3f1b8c0e8aa80aca735d257e5f7e5c030b9cb65dde73bea977ed91927f"
+    },
+    {
+      "ref": "3:9",
+      "beforeSha256": "bcb67fab0ef5c16c55a0015bb575091b45f580e7dee2a1cb42411829fbac6336"
+    },
+    {
+      "ref": "3:10",
+      "beforeSha256": "b16ed8ca09b1f8ccffe20a3a419a3870217d4c3f9def7410253df02e22e4d140"
+    },
+    {
+      "ref": "3:11",
+      "beforeSha256": "7fc4f76ffc2cfc23fc658967f3d24bb3f1fab96f94e0de8c57199306becf5181"
+    },
+    {
+      "ref": "3:12",
+      "beforeSha256": "2e33c815c166ba9f616f8ada33852f7f90088607e302e744c28515a03887c143"
+    },
+    {
+      "ref": "3:13",
+      "beforeSha256": "0caeb5546491bb43cec6c827a9f47d9292bbc6bf91cff430ae484fdb52b1bcbf"
+    },
+    {
+      "ref": "3:14",
+      "beforeSha256": "ee38da18177b084b4cf8c7f71d3cf1865846aec4c90f5ec9092bd0bf19c23edb"
+    },
+    {
+      "ref": "3:15",
+      "beforeSha256": "d83f837e024f2431f1533cd9e6f31c8adaf13285b60c94a02768c8661b096ff1"
+    },
+    {
+      "ref": "3:16",
+      "beforeSha256": "680b16d680043991bcbf1cd5c8ff85255e6752748d5f7c656e0e7a09a6299b41"
+    },
+    {
+      "ref": "3:17",
+      "beforeSha256": "8135a131ad588ad87354b94e4d49147b55622c2b06bf1b75b49532defa71743f"
+    },
+    {
+      "ref": "3:18",
+      "beforeSha256": "5f04bf5ded3204965fa6c0ac91576f61439b79426eb537b31f63416af9b7231d"
+    },
+    {
+      "ref": "3:19",
+      "beforeSha256": "8c7628b58f2fcb10f2105390eecde37d55f2142d9a475fb04c16ed2e5723050d"
+    },
+    {
+      "ref": "3:20",
+      "beforeSha256": "a2746bef1ae37a8b6e5b2714af8d6b2486a3ec0acaebc56eae065bd35edfffc7"
+    },
+    {
+      "ref": "3:21",
+      "beforeSha256": "533c5f633f1b5fc0a308d115c4630c4c14150f50cda9efd6f2484ed7621ce2f5"
+    },
+    {
+      "ref": "3:22",
+      "beforeSha256": "231b51e66f4ac025683a34475615a6e9839458a2856492076c7ef4092c54ae09"
+    },
+    {
+      "ref": "3:23",
+      "beforeSha256": "ef55771248210a7f97fe0eeafdc7df160f8e33230d5e136e40d612d084dade9e"
+    },
+    {
+      "ref": "3:24",
+      "beforeSha256": "d3addfefd422c41e56d302850380cb17315a241e402a7a093b35bb459b3b6e5c"
+    },
+    {
+      "ref": "3:25",
+      "beforeSha256": "f96a4634258e1752b19e8ff9620c5a81607625b0d4089305335cea3963df7b52"
+    },
+    {
+      "ref": "3:26",
+      "beforeSha256": "7b7ba25d9089d85f3f8dd2a6bb39111bb43155bb3100790cf112aa255bc9f109"
+    },
+    {
+      "ref": "3:27",
+      "beforeSha256": "fe4f27f5626566e8d6e335b30351b6eae07a923d8045283e6c0a3d89de343255"
+    },
+    {
+      "ref": "3:28",
+      "beforeSha256": "875de28d4fbf1dc29ac9fecb263ca2533dbcbc1bc97ace83e219dfbde1d0c12d"
+    },
+    {
+      "ref": "3:29",
+      "beforeSha256": "7e8c02e100e07668136108d83c4970e7f0e9f351f24e716be92e694bbbf550f0"
+    },
+    {
+      "ref": "3:30",
+      "beforeSha256": "bd5351f32ab9abe0605033cd0452ec7ee1c1c9d722dbd0c1dacef1fb61be12ce"
+    },
+    {
+      "ref": "3:31",
+      "beforeSha256": "8a7448884a26cb92bf8fc07e17afaf79e518df8a34cdd42cf0a8f26b84a1fa59"
+    },
+    {
+      "ref": "3:32",
+      "beforeSha256": "711104d92d466a7693ec614ead1a4efef5e96ebdce44fd54e09c445ecbc418c0"
+    },
+    {
+      "ref": "3:33",
+      "beforeSha256": "92d205ac6041dc3e62f78a4582911eaaa13755b5a9e03c7385bc1ec2e37bbd5a"
+    },
+    {
+      "ref": "3:34",
+      "beforeSha256": "49da3869f02be710407b197fdf1d7cd6eb4644f5ba7052a39cdb35616f240d34"
+    },
+    {
+      "ref": "3:35",
+      "beforeSha256": "fbd17f3b525aefad8c3370074b8936034aba09a635c6ed0da7a4e7300539647c"
+    },
+    {
+      "ref": "3:36",
+      "beforeSha256": "6cd5e4a5198111a3dbdec7098697ab48d305b9232818ba5101390cf23c0bdc64"
+    },
+    {
+      "ref": "3:37",
+      "beforeSha256": "3a51dbc89399b9e582968c0186dbe31d3852b45e37e2415f450b8375e53f8222"
+    },
+    {
+      "ref": "3:38",
+      "beforeSha256": "a51309c7b470a840323aef2d0ee78b39ccae8a94f82d05eb156a326f0ee0a8e6"
+    },
+    {
+      "ref": "3:39",
+      "beforeSha256": "5f3907b6e2764955ed58425133d902852a4445b7cdb0876977599b230cf78d8e"
+    },
+    {
+      "ref": "3:40",
+      "beforeSha256": "4c78ea017ac54017629f106afc7a6392d0f7d277c295f2fba3d142bc7a762beb"
+    },
+    {
+      "ref": "3:41",
+      "beforeSha256": "ebb259b7d0606561a673bf8a82ecf3dbd863a273f49d8b0ff15fb528cc547f7f"
+    },
+    {
+      "ref": "3:42",
+      "beforeSha256": "d359452d1e16c12bde9b20efd66525220ab9638fdd5564b983ad57d635c541ef"
+    },
+    {
+      "ref": "3:43",
+      "beforeSha256": "73f8bd8d9039e6652eed5fdf5df312b722dc9ca1cb01d9a188f7756acd4009a7"
+    },
+    {
+      "ref": "3:44",
+      "beforeSha256": "683e31b5fd7e504f48ad31d7b88fd5c7895e5c41a25087cc4087e0b1666447c2"
+    },
+    {
+      "ref": "3:45",
+      "beforeSha256": "30cfcb198e24d249385c19676185e52581564c152968ea8590e68bc7281de4b8"
+    },
+    {
+      "ref": "3:46",
+      "beforeSha256": "1d06ef60b0a86e112decf6de890d76825b834e1a0195c59e6f58dabea04fbfb3"
+    },
+    {
+      "ref": "3:47",
+      "beforeSha256": "46b5d972d2e582eb0cb882ed7072ad2c76919e81df70e17263cb28a16c3f31e3"
+    },
+    {
+      "ref": "3:48",
+      "beforeSha256": "0a4f1e5c05783c1df30fec81a1139078891ab5c6d12a41368d18c55c6f22bf78"
+    },
+    {
+      "ref": "3:49",
+      "beforeSha256": "e16df36b7ae34b6284ee4951399fd6a5d224568fcca51507b5a8d3cb64634eee"
+    },
+    {
+      "ref": "3:50",
+      "beforeSha256": "55e702d605a7a1cafd1a6746ecbab88637c65e43c83a8a416c28d06178274ec6"
+    },
+    {
+      "ref": "3:51",
+      "beforeSha256": "427d533b418b8005bdb096c9f6185f2b28111d70b5613f813946238f4e6dd6b4"
+    },
+    {
+      "ref": "3:52",
+      "beforeSha256": "4c1eba6b42c25909353d09450f2ba1bc2b3fa3e7f636a1567f68ce649dcb717b"
+    },
+    {
+      "ref": "3:53",
+      "beforeSha256": "29fc3318a56d3314c09a7e5f0077f3324db346f3a0902a1a4cbf3590d2ad73d5"
+    },
+    {
+      "ref": "3:54",
+      "beforeSha256": "0e806e67deb1f0937a031a175c66e6d3058e057986a13911fb7575b1ce22c118"
+    },
+    {
+      "ref": "3:55",
+      "beforeSha256": "251f7a128085cb8402dd5f73f2cf6df6a0f199993b3a69593157fc302fb67150"
+    },
+    {
+      "ref": "3:56",
+      "beforeSha256": "74068f0310416f69a84161b275e63982899b2a4b1b4ef838a0482607133d9b25"
+    },
+    {
+      "ref": "3:57",
+      "beforeSha256": "0325a9c9ee6af2f55bc5f294b77a819f653ff6aca04abcb3477391a1178c6edc"
+    },
+    {
+      "ref": "3:58",
+      "beforeSha256": "949352aa6ddf0c64f2de5fbe8dd509a39ca2e716bb7014f2a7a30b95b5d0918f"
+    },
+    {
+      "ref": "3:59",
+      "beforeSha256": "83978835fa4e58a79fcb64c6fe33e933ce11d3347f30568463b88adaefa30b84"
+    },
+    {
+      "ref": "3:60",
+      "beforeSha256": "1b16975d4afde0fecc79e553a1a190561d7b39d788cf6fcf2d464a98e4634a0f"
+    },
+    {
+      "ref": "3:61",
+      "beforeSha256": "1cecceb10c923d9b8cc31865063152ce66921877b95f7ec6e937a4682c707e29"
+    },
+    {
+      "ref": "3:62",
+      "beforeSha256": "c0f2ae9119759c6beca7cb6fa76dd7469f535da4e5185bcb1bb1bc186992ce07"
+    },
+    {
+      "ref": "3:63",
+      "beforeSha256": "77a1a41556ca73d4570d661d5011ae94c2f9bf808861c0b9dd6e4adf746037b9"
+    },
+    {
+      "ref": "3:64",
+      "beforeSha256": "79056ec68473c662071d808a1bc8ab6283c23fdcb4282404add26103cd5c3ca1"
+    },
+    {
+      "ref": "3:65",
+      "beforeSha256": "2ef4b80c493c6aa3b78ef37d2e6907b3bfdbcee0570c459906e87482f77f8b08"
+    },
+    {
+      "ref": "3:66",
+      "beforeSha256": "0064e2607d1e9df5c1d11a4e073fdc8847d1f648c733c1df4ede831a423a09b8"
+    },
+    {
+      "ref": "3:67",
+      "beforeSha256": "a3e06994dbc184274a349217fcca6e250571e925ac457b8b12868641e571e2a8"
+    },
+    {
+      "ref": "3:68",
+      "beforeSha256": "e423acfc5a5bf34b9e2701d141a9de3abdf36df18e18699f1556a1383e22fc1b"
+    },
+    {
+      "ref": "3:69",
+      "beforeSha256": "4074161449b584d418943aca9061a690c3d446efc525fd2b2747e6ef64fa4ca8"
+    },
+    {
+      "ref": "3:70",
+      "beforeSha256": "c40a1c376df9a6d0c8573d4b8c0da3a39fe739882456e2f8199673dea527d754"
+    },
+    {
+      "ref": "3:71",
+      "beforeSha256": "acd333e0d0fc6cdb89034860e35201e25f6052750578d1c90561686a7974fa3a"
+    },
+    {
+      "ref": "3:72",
+      "beforeSha256": "04066764b2d9a2e3f789dcb83c48f1b86529381a8864e37604a2ea9efed8065c"
+    },
+    {
+      "ref": "3:73",
+      "beforeSha256": "d5584a0526c47c4d67a87461e14e4b65f90398af7b8e47e37f94cdd28e995a8d"
+    },
+    {
+      "ref": "3:74",
+      "beforeSha256": "072c10f8766055b7033a76f680a2a527e910667b033fa63f41e9e28f65f344eb"
+    },
+    {
+      "ref": "3:75",
+      "beforeSha256": "486a6f3e21f0b6640259821a0cae56893402e5d65701cc02c530ec07eea603ea"
+    },
+    {
+      "ref": "3:76",
+      "beforeSha256": "d491aeee4b766117eb46ac6fa368f52635a10f181a9bba28a560fc58a503307a"
+    },
+    {
+      "ref": "3:77",
+      "beforeSha256": "86706827248fd916e573310171c889a77b02a690ba69f1e8b69b0ee21dace0f0"
+    },
+    {
+      "ref": "3:78",
+      "beforeSha256": "dc54e67b70ff9676f07495537ecdc1287c29621c54531275a7c44b5583312e45"
+    },
+    {
+      "ref": "3:79",
+      "beforeSha256": "53c5449b8ca8fcf8791f1783747fedc79ce84aafafa605be08fc7638afe335d7"
+    },
+    {
+      "ref": "3:80",
+      "beforeSha256": "d6c6215e071eb98b81805ec437e5c51a1e3776dfabdd07c5ba4ee08f46147af0"
+    },
+    {
+      "ref": "3:81",
+      "beforeSha256": "4ec9ac34c64fc75dfb9e74d045322abf28f0403057201dd1e6d82ec7c88e3e86"
+    },
+    {
+      "ref": "3:82",
+      "beforeSha256": "185ab14fb7f4cab4707071bab53199b0bc698b1685dfb0fd4beff1b974edcd5b"
+    },
+    {
+      "ref": "3:83",
+      "beforeSha256": "c688d4686e0c2e5257ea0666bfaef1509447ef1d1eba7d126bfb8e53a47b1fb4"
+    },
+    {
+      "ref": "3:84",
+      "beforeSha256": "c74dfacc52c6cd1b87b06a55076b5ba3e109c76488ba5023a4eef2e419e781f5"
+    },
+    {
+      "ref": "3:85",
+      "beforeSha256": "be01aa06c87256edb8573a1f7ae2d397a3679bd5cf1a647c7635b09805cf99f4"
+    },
+    {
+      "ref": "3:86",
+      "beforeSha256": "04722af877372e6aaddc1dd8a013b06e3c542822c5439cb10265f5056ebd5167"
+    },
+    {
+      "ref": "3:87",
+      "beforeSha256": "329d7aa9fe537c1720784f5b204f2c3f923790579215958e779ef95438c2a9a7"
+    },
+    {
+      "ref": "3:88",
+      "beforeSha256": "4678f2af33be37c82abcaaceb81c1a58d69038617e954924c5ab74990cae4d9f"
+    },
+    {
+      "ref": "3:89",
+      "beforeSha256": "27d1a1c9845b3fc27e9a42f42a50a8543645ce0098427680a2efef7580ded7f7"
+    },
+    {
+      "ref": "3:90",
+      "beforeSha256": "d6f91d911ca264773ef52430106ec8a58ba0968e097849f633a12b231cee10b4"
+    },
+    {
+      "ref": "3:91",
+      "beforeSha256": "ce2466de5d1d86aaef325f837b31091222fe5521104de7202ab1b37b19330cf4"
+    },
+    {
+      "ref": "3:92",
+      "beforeSha256": "1452627ef95faabc9f45a9e4ea532fae73d9b2d81776f6633057ce5352ee141e"
+    },
+    {
+      "ref": "3:93",
+      "beforeSha256": "277f327f1bf0871b20c7c3e0b9de07215d0ce2342db4cded5d4d87f1e0a85872"
+    },
+    {
+      "ref": "3:94",
+      "beforeSha256": "9aae4b143e50f2178095805619db9b06d908963abc30c7dff0b637da937dfa0e"
+    },
+    {
+      "ref": "3:95",
+      "beforeSha256": "d047d0c63875b9699c3947ad4597de9c085fba6d6b9fdb399496d3abb0eb9141"
+    },
+    {
+      "ref": "3:96",
+      "beforeSha256": "2adb7f4a9bf7dab25b48f576ee1e8817d29de556d10b394f19b7a8072e95acf2"
+    },
+    {
+      "ref": "3:97",
+      "beforeSha256": "6da726e107151ad31e099792abcdaf70222a10fc5e2d0f2ee1503be456e39503"
+    },
+    {
+      "ref": "3:98",
+      "beforeSha256": "f0cd32f1b8fcc7e7c603c9caa8f34a1ec962e5f7507bc9965fc99e3a2239cb85"
+    },
+    {
+      "ref": "3:99",
+      "beforeSha256": "9b855689d46ba36b4fec79a748bc71b1bbb283e8bf39d7689d84a367a93d7ec4"
+    },
+    {
+      "ref": "3:100",
+      "beforeSha256": "b5a653932ac9d3c0a89c7774fda05873ad17bc6b72927abf752a5f5d956242a1"
+    },
+    {
+      "ref": "3:101",
+      "beforeSha256": "fb5b712b1f8c865935c040e5bd90dcf36b42f5e28f99be380b13cc9d5451eb7b"
+    },
+    {
+      "ref": "3:102",
+      "beforeSha256": "5cfc22806bc378299a943aa0fd12d407a78738f80cd947c473465932ce099465"
+    },
+    {
+      "ref": "3:103",
+      "beforeSha256": "d51060923c1d21c1f5afea4029f527f2c515e3825185d4cf44ef57c2e6b5b0a8"
+    },
+    {
+      "ref": "3:104",
+      "beforeSha256": "a7917813cb9ede5f81c50c5b4eca71f52a42a5e9a65211a6c82eb6149dc381b9"
+    },
+    {
+      "ref": "3:105",
+      "beforeSha256": "916af5276ce377bcd0c69111ae9e379a441a6bbd142485daeed341dc4a225897"
+    },
+    {
+      "ref": "3:106",
+      "beforeSha256": "1bfe2538bbac6a1af528772a4bcc4ad71bbde262ef871c7849ac8dba8fa85966"
+    },
+    {
+      "ref": "3:107",
+      "beforeSha256": "abb463ab48ce95f934a299b7e8db4bf78b85d9de53ed554dcbdae89111eaff61"
+    },
+    {
+      "ref": "3:108",
+      "beforeSha256": "84392f36c9f037c51b413b603824b63f19ab523c8fd2e02246bbe9c131a194ab"
+    },
+    {
+      "ref": "3:109",
+      "beforeSha256": "925e7ea0d57a279001c7c6675dc1d47d90e86c6f8ddbd0b03e4ad83f33507370"
+    },
+    {
+      "ref": "3:110",
+      "beforeSha256": "50fc3461eb34d4afd4c865f9105e4d9e324a8ef65bbed88906c7a8346a4c60a4"
+    },
+    {
+      "ref": "3:111",
+      "beforeSha256": "bf154aec4e647294683f20789f08290b931263daf4bf9d4965d05073297aec7b"
+    },
+    {
+      "ref": "3:112",
+      "beforeSha256": "e6d781706db32060f6f1167ea06ed0fbe77a10b7dc9d3b777b60311f934f4236"
+    },
+    {
+      "ref": "3:113",
+      "beforeSha256": "aeea04b4cccd276408dde589884e74f101b4113a3ef114894cc1ab2b4d3e790f"
+    },
+    {
+      "ref": "3:114",
+      "beforeSha256": "a67ab9761b11112cd694a2e6059a5e451b7373a414ba88284085d9d0384e72c9"
+    },
+    {
+      "ref": "3:115",
+      "beforeSha256": "739b89aac2bada04b4f4afb4c03ffce2cf819ddb1ad9028756c9397b91fc0204"
+    },
+    {
+      "ref": "3:116",
+      "beforeSha256": "1716e62d456bcde3b6d64c1ea2445060ccea712c1baeebaeba18eff73eeef782"
+    },
+    {
+      "ref": "3:117",
+      "beforeSha256": "3d76b09c3fa2d228dedbade093cbbfd2733eeb9b645a35936ab58594c59010c8"
+    },
+    {
+      "ref": "3:118",
+      "beforeSha256": "b1f49f76d76f4b5f9ee6a9093de33548c65b24bf9ef0b7b804bd247e009f5ac4"
+    },
+    {
+      "ref": "3:119",
+      "beforeSha256": "457df75c1f381831eda1eb8b430089fa3edeff52604ab1cbed4a7bbc1d67febc"
+    },
+    {
+      "ref": "3:120",
+      "beforeSha256": "1cb55ed5e1d7996c65dc1a486c91df0410f8c554f488a94d2fb9cde981af60ad"
+    },
+    {
+      "ref": "3:121",
+      "beforeSha256": "a08b8e4e85d700adb8128b450a79fff07f149187803ce622f3897986a6c75a55"
+    },
+    {
+      "ref": "3:122",
+      "beforeSha256": "5bf68fbf823c9445b00f8eba54905068e6f969a4a25b4cd6e3acbf67ed54d3ab"
+    },
+    {
+      "ref": "3:123",
+      "beforeSha256": "fa49375a2d5f7b4eaaa599b3fc02c0e27ac45930e531be5e46eb96d8910684cc"
+    },
+    {
+      "ref": "3:124",
+      "beforeSha256": "c9e153aef03e81cb9ba9c85715be0dcf37530bcfdb4c0b0ab14aa7b4ada88c2c"
+    },
+    {
+      "ref": "3:125",
+      "beforeSha256": "3d9be72888da1f8762e892ca5cbbcd1c9b6aee5f5c7a2578963b86279872265e"
+    },
+    {
+      "ref": "3:126",
+      "beforeSha256": "f69223b89dbb40bf4f994f2f9c46cbbc37cca1a4e744d0f67945ae16be486158"
+    },
+    {
+      "ref": "3:127",
+      "beforeSha256": "6e9b8f951d19d467a1475b098398dc725123d69b19b853fcedfa1de786f4a119"
+    },
+    {
+      "ref": "3:128",
+      "beforeSha256": "a80eddaeb08c5d8c9a7b94d045f25950cf72e0c78812ffd3777ac41df6a4785e"
+    },
+    {
+      "ref": "3:129",
+      "beforeSha256": "9b4dd62c8c138708efd6f77790ed232542c7451e40ec0d5af5070167353cf3c9"
+    },
+    {
+      "ref": "3:130",
+      "beforeSha256": "1ea5c9c1ca1b7b5c615804c6b2cfcdccc19d79c7166f2198fd7e3906e113abbb"
+    },
+    {
+      "ref": "3:131",
+      "beforeSha256": "0d9580c0ae2c9c2e2e8fbca19fe3b99dc49f1a5f0df3590962c2109453b2c894"
+    },
+    {
+      "ref": "3:132",
+      "beforeSha256": "f6e8153cdde832f592822c8cd98042c68d3ced24bc63996f43e6483ebfad37ea"
+    },
+    {
+      "ref": "3:133",
+      "beforeSha256": "d08d415980d20c295c675c7cccf9f03ea11c4d4995eb3f2d4e5936180262f978"
+    },
+    {
+      "ref": "3:134",
+      "beforeSha256": "b6f0012968903480310963ce932e8cdecc3463e303fba9fbe61bc0d5f3b87942"
+    },
+    {
+      "ref": "3:135",
+      "beforeSha256": "6dfb65e190c32c021e9e12b3ab30b1a31efdb5d79a49957e86c17c1947a6d8ae"
+    },
+    {
+      "ref": "3:136",
+      "beforeSha256": "69cde33daf4c0388bf5a39455bf2e5b8aed4e476135818e0da65fa7e83007e74"
+    },
+    {
+      "ref": "3:137",
+      "beforeSha256": "68f1fa5655e8c4d121279e4520219d52f4bccf22aeba2927412f2e6fd237f596"
+    },
+    {
+      "ref": "3:138",
+      "beforeSha256": "8585053538aa37c59585fedfc4a55d8e8eef672aed2757f00cdae65a8371c103"
+    },
+    {
+      "ref": "3:139",
+      "beforeSha256": "338b2ea361cbc95d10f8f0caef6371b3f2e0a45df404e2f1b700d489e4a10d35"
+    },
+    {
+      "ref": "3:140",
+      "beforeSha256": "55f6075616a36726de0773388b225fdda6529557591c66bcdd7ded8442e3e69e"
+    },
+    {
+      "ref": "3:141",
+      "beforeSha256": "076d21d9461e8daa6ac7892dd3d28e569cc0efff9a2b8aaf4efb8baa46bacdb4"
+    },
+    {
+      "ref": "3:142",
+      "beforeSha256": "3ecdcf932a4769def06bba7861543c21ded5e06a84846dd8b25235139a441b59"
+    },
+    {
+      "ref": "3:143",
+      "beforeSha256": "86d26e1b29c461ff8962f7f4fb5c4ba14aa00e61886599e6dffef6e41a14d15a"
+    },
+    {
+      "ref": "3:144",
+      "beforeSha256": "0721d94b6feb2a271650c4e8c320e8e2a0bb4f7d3101bb627f51c55eebb6d95c"
+    },
+    {
+      "ref": "3:145",
+      "beforeSha256": "76138e61e1ed78b244fc2a199efdcc760033c24a01fc5e6db24a7164decaef79"
+    },
+    {
+      "ref": "3:146",
+      "beforeSha256": "2172a727049a71a04bb4358c229ae7f402be04c20b95ef779761e854620f3570"
+    },
+    {
+      "ref": "3:147",
+      "beforeSha256": "0b32306ea617ac5b9b7dabea9ef7216870151974ae0b059c2264f50f6e5dec08"
+    },
+    {
+      "ref": "3:148",
+      "beforeSha256": "4b56b8508490fc562276d1938ede8fa05c8a04373da1fd3c5d538eec7c5f9898"
+    },
+    {
+      "ref": "3:149",
+      "beforeSha256": "dab7862f5a182b49c6dfed99db5099ae668bb3b4786101f03f0427a3a5684668"
+    },
+    {
+      "ref": "3:150",
+      "beforeSha256": "8d2a50cc2c1a140b508a0dd21ab16894a49308798668bb3d857f9a94eb822657"
+    },
+    {
+      "ref": "3:151",
+      "beforeSha256": "fe8777160a45051afbac9d0dc7dfc68b27ea80329b6c0685656ddc939d0be457"
+    },
+    {
+      "ref": "3:152",
+      "beforeSha256": "4f9cccadede6de3bb2d9753c41238f09e925472415893d395870bcc1aab37e93"
+    },
+    {
+      "ref": "3:153",
+      "beforeSha256": "57612aa99ffff34ff14c2ef06c447daae44f0671a9c190482b2d68ed6e67949b"
+    },
+    {
+      "ref": "3:154",
+      "beforeSha256": "45de678c0ce157b5434778b55efedb55c313e460a93bf30b44a65e44cca05dcb"
+    },
+    {
+      "ref": "3:155",
+      "beforeSha256": "35c9d3212047e86818ca37cd9e9829ede1fbd91a124e80bd1147ddb029ef48c3"
+    },
+    {
+      "ref": "3:156",
+      "beforeSha256": "72430e28d60b2ce456508ea2b5251dcdd7f9acf4b504df23488c14c843669368"
+    },
+    {
+      "ref": "3:157",
+      "beforeSha256": "7b29f54995618cce142b3411a82c11b6296a12f0935a94d1c906b9911b1dc766"
+    },
+    {
+      "ref": "3:158",
+      "beforeSha256": "661ff08005093d8aecfd0aee9f9b2e0aebd7255ab335d3be9df3871f8f60b53b"
+    },
+    {
+      "ref": "3:159",
+      "beforeSha256": "61165477320806048a62e6e31f5b00469081909be82b0ae963223041dae317f9"
+    },
+    {
+      "ref": "3:160",
+      "beforeSha256": "d721a5f337edaea445a1ea310a45c115861e49830ea643fae9d977d2f75e99fc"
+    },
+    {
+      "ref": "3:161",
+      "beforeSha256": "5d93ff0ef23146a14d2748aba7242b1fe5b469477056d2464a1d82a48412117a"
+    },
+    {
+      "ref": "3:162",
+      "beforeSha256": "0b463fd998e31173f2885e0cea2f1e4837a1ae09fe3bb956a2e790cafcc5c0cb"
+    },
+    {
+      "ref": "3:163",
+      "beforeSha256": "5fc4aae33c6b6bb06eb99f3a15c152f64d65a6a06ce197d81f539b15bb78aada"
+    },
+    {
+      "ref": "3:164",
+      "beforeSha256": "aebcdffda4bca551d6c333a83d60ad44b8e1afe1e9c52d54688e567472fa6ef1"
+    },
+    {
+      "ref": "3:165",
+      "beforeSha256": "2ebbba7d84af95d2f55b1d3ff5f710b141c33fd3ced6111dbd758afc99b2982f"
+    },
+    {
+      "ref": "3:166",
+      "beforeSha256": "727c80452516ed2bc357548b8b03fdb70a1d64ee3dfba34c9faab0f68203d490"
+    },
+    {
+      "ref": "3:167",
+      "beforeSha256": "19aef22e55f72f260bf40b2af1ae8de134b9706c67d65ca017aa04e430f038ec"
+    },
+    {
+      "ref": "3:168",
+      "beforeSha256": "0eb41c31ab336774bc4c33fab3a476ad6791bf1b006f5f064ba26da64d8119e9"
+    },
+    {
+      "ref": "3:169",
+      "beforeSha256": "1e1ec9dd79c87e415d5c03fa0e7656ff28da4a248dc9e694e3c98fe5f2461835"
+    },
+    {
+      "ref": "3:170",
+      "beforeSha256": "a3d4061512f3d19d21d7febdd2aa6f7b1a65824d0f00ab67ac0d1d7c26f38ee9"
+    },
+    {
+      "ref": "3:171",
+      "beforeSha256": "cc062137fb125aa69d2deb884d3eb871bc1981d2be33ba6f76c83b0353d9d715"
+    },
+    {
+      "ref": "3:172",
+      "beforeSha256": "926bc48d0f9c6ccc05dac92d8b9de7eca65a4470b7c26943fd3acb500b53fa1d"
+    },
+    {
+      "ref": "3:173",
+      "beforeSha256": "5789bb28531dcfd81bdddc6c81ad7089521909b7c4be061ddc147d45b047563a"
+    },
+    {
+      "ref": "3:174",
+      "beforeSha256": "4339af3a077763057505ba744da5c35cf25b09cf9681ee5920f5fa4644341cc8"
+    },
+    {
+      "ref": "3:175",
+      "beforeSha256": "f082a00e73fbb10adba12939354e11dc2af48d345ab19a10c4386cf523934922"
+    },
+    {
+      "ref": "3:176",
+      "beforeSha256": "bd5f5bfe8d9f06b8e42be6e008e184d88d2e8f1acf444dc3d1d2eb156058d339"
+    },
+    {
+      "ref": "3:177",
+      "beforeSha256": "d7dba5d7f8008557766609b9a2fc74bfb0f5a7645e71d17f759dee7799496a3c"
+    },
+    {
+      "ref": "3:178",
+      "beforeSha256": "d721b8880a41476a1c4bcc73833a9617242f21f5bd1e4a5e29c805e798f24df9"
+    },
+    {
+      "ref": "3:179",
+      "beforeSha256": "ec82ecb0cabd0d98f6144162b219f6f31b510bdf26fd4c567676a89aef5ab8c9"
+    },
+    {
+      "ref": "3:180",
+      "beforeSha256": "dbdefcc190ef18935928d1fb2924494744f28db71d7e02bb2ff0f4a972010e7f"
+    },
+    {
+      "ref": "3:181",
+      "beforeSha256": "958ec2de8b191ddd3d2c57836dd1b663e6c3d233eee1cf3e3294e19d7b81f183"
+    },
+    {
+      "ref": "3:182",
+      "beforeSha256": "2f7c0c7631149db8023d8aa77d78d3de5307bb2a8a13dc84334df2c34f783837"
+    },
+    {
+      "ref": "3:183",
+      "beforeSha256": "9ac77f41b6fb38d914f25c7c82e327aee6daa4a842af28163d432385f94a86c0"
+    },
+    {
+      "ref": "3:184",
+      "beforeSha256": "46fddf293f91638d241aa92c629a5266410694583b48d63e3cbbf00ea9b3f401"
+    },
+    {
+      "ref": "3:185",
+      "beforeSha256": "f5f97f37118dd0bc0fcf10d905f81d1018e07d13bc9e6e83880955154eac9929"
+    },
+    {
+      "ref": "3:186",
+      "beforeSha256": "4d6e9608a0b6a0e553bb496eff78c4f2202831237eb0e003d5787129865822fe"
+    },
+    {
+      "ref": "3:187",
+      "beforeSha256": "8b3f3fd3d482c8b657cffd2e9cb1eb9cadf5725ba78fa8c9bdd8402f44591836"
+    },
+    {
+      "ref": "3:188",
+      "beforeSha256": "c5a59f2853e2889e1fa2213cef90b02fd9347eebe14d6b976639c7c878814955"
+    },
+    {
+      "ref": "3:189",
+      "beforeSha256": "a6e96ae21ce9dffc2fcb0ddfbfc5bee118766b7382ea8eff4b44ef882976a26a"
+    },
+    {
+      "ref": "3:190",
+      "beforeSha256": "064930e74e2f6d0ad523ff8a80a0592bf55764315400b2f8d0368785cf559a55"
+    },
+    {
+      "ref": "3:191",
+      "beforeSha256": "a8d3344082aea1938c35ba9e7f072ea1b4070a9f4966c1c2b9356e756356ced0"
+    },
+    {
+      "ref": "3:192",
+      "beforeSha256": "0f48223a5b2875beb429769a613cd519a98e6d01c210e77c1caf600d652c8194"
+    },
+    {
+      "ref": "3:193",
+      "beforeSha256": "7262c3bd9057f011c54b94dea77dfe7007043cb6ede543396a94b6b84ed254b6"
+    },
+    {
+      "ref": "3:194",
+      "beforeSha256": "ae38acafeab4ce76153c7dacd80802fb97c256de86a71d8771161c41f171ab3f"
+    },
+    {
+      "ref": "3:195",
+      "beforeSha256": "d4ad518727cd6d1de93a5e049f2fc14da5844fedf134bcafe2e955ee8be9eebc"
+    },
+    {
+      "ref": "3:196",
+      "beforeSha256": "52e9c17892960ef18af93670af5c3055add4e21a8087dc80c30d1e7890a6a929"
+    },
+    {
+      "ref": "3:197",
+      "beforeSha256": "262c97bd2211596096cee50cb72a7cf0a374634017216350ce352c77dadb1762"
+    },
+    {
+      "ref": "3:198",
+      "beforeSha256": "8a9e554e57b1d4b66334fce8fa3ca601922847eeebb0ece3738623d494cacd98"
+    },
+    {
+      "ref": "3:199",
+      "beforeSha256": "36489d6bfbf0ca7fb17b446a48240668acb71080c2e512c9c1746e84699fed41"
+    },
+    {
+      "ref": "3:200",
+      "beforeSha256": "a7dda9a5c240d9bbbd934ad9be11cee406efa787e773d4b7fc1eb3dec088ba2d"
+    },
+    {
+      "ref": "4:1",
+      "beforeSha256": "a1eb648c0d8548f43684d2c6c73a41045a4e0160cf8f7d65257dca817fe72a5e"
+    },
+    {
+      "ref": "4:2",
+      "beforeSha256": "e2ac4128370aafdd1a75c0bcbd2e52994af861f9e16497525b2b038352e25131"
+    },
+    {
+      "ref": "4:3",
+      "beforeSha256": "9bbd63cdb32efe1f42efba9a0563fe12fa1868714674c6fc00c1aef21f1c7f3d"
+    },
+    {
+      "ref": "4:4",
+      "beforeSha256": "a61d8bb8b3484bbba56ffcf49c220bfedde92bf1f113657993d3e388fe41bd99"
+    },
+    {
+      "ref": "4:5",
+      "beforeSha256": "34c6e667eb82379a303e437f83f96f94bbd4cf59c344b1f301cf7513fc8d2817"
+    },
+    {
+      "ref": "4:6",
+      "beforeSha256": "223044adff9faa0532274a010fab9639b0e1e023b7d53dd9431a97588291bb1a"
+    },
+    {
+      "ref": "4:7",
+      "beforeSha256": "011d824df5c9b109be2ae2aedfccaa184ebd21d2ba01331a35c148aa9f7c1141"
+    },
+    {
+      "ref": "4:8",
+      "beforeSha256": "7701c542d2862621c9fae5a086730955cf9d34392fffb2e5af79d4e2d57e6e35"
+    },
+    {
+      "ref": "4:9",
+      "beforeSha256": "9ebf1e97a86d5e96a3c625047375661c7e8b85814021a2ab68f5826581921b4a"
+    },
+    {
+      "ref": "4:10",
+      "beforeSha256": "cf10aff148deaa4d5196a56abdb62b886c2aff8fed903f28f0ab86045bb0cb0a"
+    },
+    {
+      "ref": "4:11",
+      "beforeSha256": "5eb2e9ba4eb5881615e47d13c0795dc105bf3919be81a0aada34578eb7575a61"
+    },
+    {
+      "ref": "4:12",
+      "beforeSha256": "d83199f2b6794db304fc522954658003bdf8fc3c04fe72209bd13083398f7aba"
+    },
+    {
+      "ref": "4:13",
+      "beforeSha256": "4108cc16e729429178619c22b37efc13d3441256376d5d4150f455bbd25ae594"
+    },
+    {
+      "ref": "4:14",
+      "beforeSha256": "38697cdbf6a1b2085c2fb5744b98e1702db980c863d741acfc104349224e3a0a"
+    },
+    {
+      "ref": "4:15",
+      "beforeSha256": "788a0f7626d9e305e9ddd980cc8ba5e652b7baac425f669c69b0a84e8bc1a98e"
+    },
+    {
+      "ref": "4:16",
+      "beforeSha256": "c543c1a85f2ed2515949f76548c8dd366ed5fbd74b7a65c64b10cba6ec5e419e"
+    },
+    {
+      "ref": "4:17",
+      "beforeSha256": "480bdc3e547f8eb4f8574634829dde28e9754d998de888e00d4e69b620ed5e38"
+    },
+    {
+      "ref": "4:18",
+      "beforeSha256": "d057eefdcedaafe31d28b24475f63b4e790cadf915aa9de455ac0b5166f9ee7a"
+    },
+    {
+      "ref": "4:19",
+      "beforeSha256": "5bba48e788122d6eda50f84fedf440f9c58c04a39189652355b67f9c36a1d602"
+    },
+    {
+      "ref": "4:20",
+      "beforeSha256": "edb9fa5f35046da7f18e6d88a1501593dc6fbc8a8ba9622c2fce62d049140128"
+    },
+    {
+      "ref": "4:21",
+      "beforeSha256": "3e07d9b80527f4d51a76ee693a53a9ac42b1a04b6bbfc75c1288399db02134c5"
+    },
+    {
+      "ref": "4:22",
+      "beforeSha256": "709dac6b1f20be7704de85d8b5dfd0899149b6bc3536a7508d3b01a80153bd53"
+    },
+    {
+      "ref": "4:23",
+      "beforeSha256": "176d832862a9ed4351d0333f46a43827cc20614feb46ba5e3b2c276e5a2ae60f"
+    },
+    {
+      "ref": "4:24",
+      "beforeSha256": "86468b3627d4e5212026c634a1b069a8a16e6b4b8cc84741c969435888d09f71"
+    },
+    {
+      "ref": "4:25",
+      "beforeSha256": "a7eb76764348f057017fd894a290c3578fdb114d43396ee0cda82edb3d5caa37"
+    },
+    {
+      "ref": "4:26",
+      "beforeSha256": "020841a57cf92007f36492f59b71b263c9a29354e45ff437e36db5cc217c7736"
+    },
+    {
+      "ref": "4:27",
+      "beforeSha256": "2371a1a5dc5231cc1c480350b215901e72e82592e27173729fd838aa2e2d4aa1"
+    },
+    {
+      "ref": "4:28",
+      "beforeSha256": "3911689e79f48b4b21bfe23a04aa864f987633e2259936ef980825bb4a67a3be"
+    },
+    {
+      "ref": "4:29",
+      "beforeSha256": "4eb32014d4de82fa12966a0f2907d92218d17612899e8145eb2b723448f3fa08"
+    },
+    {
+      "ref": "4:30",
+      "beforeSha256": "591828b2bc09c31a1b572b617c87c4293439e770724d248efe40e968842bc9f5"
+    },
+    {
+      "ref": "4:31",
+      "beforeSha256": "17cfb35e5ce5be9a8b40b5da53bea59a66e2d54ea7c558d6120632cce3999346"
+    },
+    {
+      "ref": "4:32",
+      "beforeSha256": "280c4c96b38e3f281ad0e02be6709879bb7cebe0df86d3e18c28c4b66e5f3b9c"
+    },
+    {
+      "ref": "4:33",
+      "beforeSha256": "0ca6ba0ec467a050ebb78d3f7b37f03929a5982d730b4d7ccb16c774557736c0"
+    },
+    {
+      "ref": "4:34",
+      "beforeSha256": "0eb24fe3f762cd1c8ade149bbae7942a7263f35618ac44de1b1847fd144e0753"
+    },
+    {
+      "ref": "4:35",
+      "beforeSha256": "721568cef9c40cef5849c5625f20d1513449987d6c6682fbe7dc244d3e866bb0"
+    },
+    {
+      "ref": "4:36",
+      "beforeSha256": "7d52ae57e5fba0a0319a9cc4606d3de2dd36a2ec89706b3d43dc2a3587951137"
+    },
+    {
+      "ref": "4:37",
+      "beforeSha256": "46638ec0a929aa8848d36f338eb3a8c279266859245e6346fe034b9ffacbf757"
+    },
+    {
+      "ref": "4:38",
+      "beforeSha256": "5298be15d3a46fdd2778c2cb1adb07553033da0cf184f6e2d3f669888f9373c1"
+    },
+    {
+      "ref": "4:39",
+      "beforeSha256": "9c89ae5f425dd3b4a7c313b5f1e10aa5e0c30b67df46a2173abfc56eae880303"
+    },
+    {
+      "ref": "4:40",
+      "beforeSha256": "8475c05ffabb77736fe27b0a40e18d31172b16dbb41731a157208b6eba336a77"
+    },
+    {
+      "ref": "4:41",
+      "beforeSha256": "88e9c7167268bbf52cbaf67bcf0db4e349d02fbb39bd98f18ad79e4201f69953"
+    },
+    {
+      "ref": "4:42",
+      "beforeSha256": "fb1eec8f5a237512334804f45f24ba50e8a07ab8baed2f5f0775ad0598948503"
+    },
+    {
+      "ref": "4:43",
+      "beforeSha256": "b87245cf927e21344df577ae9415ce978b9b4ae4002a2ef676621a824b151f0f"
+    },
+    {
+      "ref": "4:44",
+      "beforeSha256": "78fce0d8c597e0556d54b67cd2a4a92ca9adebe910ec503886c99ab8a3fb9ff2"
+    },
+    {
+      "ref": "4:45",
+      "beforeSha256": "89fa3fc35156a0e9d70dfe1fbfa5964429dcfc8ac6b878b3f724194c9ef7acf3"
+    },
+    {
+      "ref": "4:46",
+      "beforeSha256": "81b680a59bcf906d6666bb9b6fad0974d92cec2d13ff981b3caf9194361bf896"
+    },
+    {
+      "ref": "4:47",
+      "beforeSha256": "fe3189f1b4e93ca0cd857435ee60053dca28eac3bc359d7bf32f4259679a0c91"
+    },
+    {
+      "ref": "4:48",
+      "beforeSha256": "1a0634eadbc5eac818ffce7d849f142dbbf39c523a067cf3678ebfe95158081f"
+    },
+    {
+      "ref": "4:49",
+      "beforeSha256": "26c1ce1a3cf2092190e9cd91a7937f67266ae9c9599099df0e89969ca14b6c1b"
+    },
+    {
+      "ref": "4:50",
+      "beforeSha256": "385bccf02e8f982b141b3e8d24703028cc727eab5c2d133b8851d0515c2902d6"
+    },
+    {
+      "ref": "4:51",
+      "beforeSha256": "7978d0d190df1a44dfdfec952e40436a13c841de188b0f80617405b51f3ae643"
+    },
+    {
+      "ref": "4:52",
+      "beforeSha256": "18d0c89a149f68029a694a466a82b694dd4e0b02d4bd0fcc60f3c0908258a71a"
+    },
+    {
+      "ref": "4:53",
+      "beforeSha256": "e698c918a929cd73e8b04e4ab43737023ba0915f24707de503cc0811b792b490"
+    },
+    {
+      "ref": "4:54",
+      "beforeSha256": "c8cac6c2c9c99f965d31982006d3ced634eabba7067327941d66ab6128650cb5"
+    },
+    {
+      "ref": "4:55",
+      "beforeSha256": "9920c1b7d0014a9ddde9ce9895c0f788080e568f497c348074b1bcd9cf84346c"
+    },
+    {
+      "ref": "4:56",
+      "beforeSha256": "4b01c0682e0821b101d9f20945d7fc724aa0885629c3e7fa90408ab17b6e61f6"
+    },
+    {
+      "ref": "4:57",
+      "beforeSha256": "5fe6c7d2b4f3fa684be7d8fa0c6d359e7834d76c232fa499aa695635bfba810d"
+    },
+    {
+      "ref": "4:58",
+      "beforeSha256": "d4a7946c5f4f997105d1956233645e9093f3a3421ec9276371683cd76272e80f"
+    },
+    {
+      "ref": "4:59",
+      "beforeSha256": "126170c0bbe3733442baaf1a6b6aca3b60e5c6e69aba5196baff61ee228181b9"
+    },
+    {
+      "ref": "4:60",
+      "beforeSha256": "d4072a5503bc78945c032d86cc22c299d8ce54b35ded4111ee92bd0c4c5b5410"
+    },
+    {
+      "ref": "4:61",
+      "beforeSha256": "347e52275ec4533248d5bf1603a2a134a61e6616ac0d483337b63c81dbf7096a"
+    },
+    {
+      "ref": "4:62",
+      "beforeSha256": "d5d66edda462f1168b0f7a7a2f75807508c76eb25015437569cc8cda777cae60"
+    },
+    {
+      "ref": "4:63",
+      "beforeSha256": "654906cfdfec9565cd0065fa0a24947f90f23eda3cd5b75e2b44a068f87f67f6"
+    },
+    {
+      "ref": "4:64",
+      "beforeSha256": "0a29213d5abbbb5c6463074f73d98c8a807ba72bd8a771d02a85c4dfb83c9f84"
+    },
+    {
+      "ref": "4:65",
+      "beforeSha256": "3ff9c5f90700c93f570ce6c499ccfbe6c5337e25213eee844c1e73cf5dc4a925"
+    },
+    {
+      "ref": "4:66",
+      "beforeSha256": "d362a73ccbe3c901dabb1e7f5af7775eb15fec3f2d34929a767de7dd6721caee"
+    },
+    {
+      "ref": "4:67",
+      "beforeSha256": "3049e26950cbb95c94a0f4790bd33349866f0582b858a0e591341391a1035248"
+    },
+    {
+      "ref": "4:68",
+      "beforeSha256": "276e4622278b628d94229c69cd1b9f58adce8ebcb2048dcfdf17359740ff7218"
+    },
+    {
+      "ref": "4:69",
+      "beforeSha256": "6a9f48c9014ee4a5209ccec9f18b39f1d9eb5c2b35c68f85cbe2259573d4d30d"
+    },
+    {
+      "ref": "4:70",
+      "beforeSha256": "14f494ec2cec4eecff658f5e534c672f7bf071bb5b82bdef3010a0c21e733b31"
+    },
+    {
+      "ref": "4:71",
+      "beforeSha256": "14aabe17cf594b85a7758c80a3f66dac3c4c543b1bf828193c312be3e564d40e"
+    },
+    {
+      "ref": "4:72",
+      "beforeSha256": "cba1295cddcc719ad852ad9ff9321caa64c4315fcdd97cfea3b10a76a725ed5e"
+    },
+    {
+      "ref": "4:73",
+      "beforeSha256": "9cb9872611ac2354f6cb4255aad979a7477344b9bd620ab35c9a21ef0ae053c3"
+    },
+    {
+      "ref": "4:74",
+      "beforeSha256": "4e9205eb490ecb8581bf761b2dfb25b3b2a4b5213349354fd24aa6adec6cceb6"
+    },
+    {
+      "ref": "4:75",
+      "beforeSha256": "31c40348c19c12b2a087030528daa00cbd533612ef609eedaaedc827432be411"
+    },
+    {
+      "ref": "4:76",
+      "beforeSha256": "dd1fe0ab94b1d72f6c389a9c9509d6da3a3285282d994feb7c9f9295c0120930"
+    },
+    {
+      "ref": "4:77",
+      "beforeSha256": "ff6f0f4c7cf513d17735fc3f6b3818126e91d04294022520f0a644ff6ecb0918"
+    },
+    {
+      "ref": "4:78",
+      "beforeSha256": "31ecfca18153bd61a5da0ecbbf44099d4727abb3a34560969e07c47a4f4f4f6d"
+    },
+    {
+      "ref": "4:79",
+      "beforeSha256": "bb415ed486b0f582268b64dba691c0459d13ad77fbaefb52789db5d418ca35fe"
+    },
+    {
+      "ref": "4:80",
+      "beforeSha256": "45f3a1f737babb14e9cda8c54a5069cd28159813f5d12cea756563a13560e445"
+    },
+    {
+      "ref": "4:81",
+      "beforeSha256": "5a64d72a0dd3c72f1293800b4d18b67a778f997f3dd44d040a9a16ce2ec2b509"
+    },
+    {
+      "ref": "4:82",
+      "beforeSha256": "705d31951019edf1de1c07f78de41ca6ac6ff59356767bd04875876f66f19e79"
+    },
+    {
+      "ref": "4:83",
+      "beforeSha256": "e374660ff3254e3fb63e561ba727f4590724c77620cea0bc3106b8afae0aa19a"
+    },
+    {
+      "ref": "4:84",
+      "beforeSha256": "e35678aaa9cc1c6d3dbac20e57628d34fa6cfa62784c5e75f1e6aa50913bd08b"
+    },
+    {
+      "ref": "4:85",
+      "beforeSha256": "162d6933958e710482d1e4b2c96bdf3882ccb732337f2df8301e78dbf27abe6e"
+    },
+    {
+      "ref": "4:86",
+      "beforeSha256": "62ccb7a403e476315ebf4278f794ae222bcbf04ed2a67456e55b7f9eef9e1763"
+    },
+    {
+      "ref": "4:87",
+      "beforeSha256": "78c4f823165ffc2b6074646dfd83a99144ab4b1e54804c4fa0d470b66939a2d2"
+    },
+    {
+      "ref": "4:88",
+      "beforeSha256": "4cb72a234555c0f72ad4895a588535f1563a01424cc460c4adb7728a6312337e"
+    },
+    {
+      "ref": "4:89",
+      "beforeSha256": "4113f7aa26d8acdd8b8e624a8a38d8a74d8a8edde19cb6a7d54ae313612e7122"
+    },
+    {
+      "ref": "4:90",
+      "beforeSha256": "34329013c1d296de1c33adce2de621dd861666805707ebfce25cd6692d838cfc"
+    },
+    {
+      "ref": "4:91",
+      "beforeSha256": "20334ff1c78bff97ae91c6082e8eb2033603850cac4bbf77b212cd0756e28342"
+    },
+    {
+      "ref": "4:92",
+      "beforeSha256": "2e34a5043cf66bfaf7945a3942624d4a3b91910ea18cdb1fce55e1d65803e856"
+    },
+    {
+      "ref": "4:93",
+      "beforeSha256": "dc5634baca8c8bd3ef777ae22fe28c0ad6d3b9edebdeee6bc52eee51d5833bfd"
+    },
+    {
+      "ref": "4:94",
+      "beforeSha256": "f0a73188debbd6383dcc32eb178e2ffe568e108b870437a7822000bbd6891b08"
+    },
+    {
+      "ref": "4:95",
+      "beforeSha256": "76220c026f1bd76f2a5566567d947e3c94c9eb65a34f6972ca31a500c831d2f2"
+    },
+    {
+      "ref": "4:96",
+      "beforeSha256": "ba0616e90ea217eb10f2732ead4a4e983f77a9431a7719dcbbab996e43a3c15e"
+    },
+    {
+      "ref": "4:97",
+      "beforeSha256": "f8800db541b88fcd3a5b35bd06fb47bec49f0752a1445994a318eb63baeb5fd9"
+    },
+    {
+      "ref": "4:98",
+      "beforeSha256": "4a9d2850e14598ba609740271e18afa5288ceaef4c0e145fa0c8c1771b5dcf7b"
+    },
+    {
+      "ref": "4:99",
+      "beforeSha256": "c4db82ab5906acfb9404e82b48387be523df2ed09ddb79d9aecad0f8eb9ca3ea"
+    },
+    {
+      "ref": "4:100",
+      "beforeSha256": "984647eeebeba4990c1d95cd71192e2178aedbd80cc39d378626ab9b84a1dcc0"
+    },
+    {
+      "ref": "4:101",
+      "beforeSha256": "09e4fcc582a273ee07c7c018c2ca5703cb1a99d910cda3b82a6f0dcebb45b904"
+    },
+    {
+      "ref": "4:102",
+      "beforeSha256": "798d0c21e5f3025709d1f5e9996f5090ba1ffe977d960463a54ca00464d6d766"
+    },
+    {
+      "ref": "4:103",
+      "beforeSha256": "dff199c0469c325e6b51dee979e0e5f43886e2f3ba3f98c162192063b9d284ef"
+    },
+    {
+      "ref": "4:104",
+      "beforeSha256": "3c5838501876722b63d2a1fe7ae8fca568c35803acd7eb34c38da4bd578a5aaf"
+    },
+    {
+      "ref": "4:105",
+      "beforeSha256": "845eb301d2e6bff8bace15d5f04da2b7f02610aaa172315a9a7f35eadf4b8b4a"
+    },
+    {
+      "ref": "4:106",
+      "beforeSha256": "1d2005f4482c4dcc88b7ed2c066adc2707cca76d3850b09c330f765118235f7a"
+    },
+    {
+      "ref": "4:107",
+      "beforeSha256": "3e7550e7377293026f5b8d7da1fa808c6b8a5d312412d9cd216aae947dfb8ef8"
+    },
+    {
+      "ref": "4:108",
+      "beforeSha256": "afabb7d7a4d108cc07291f6710f239b6d97d81d1c8f238e79108b24aa788033f"
+    },
+    {
+      "ref": "4:109",
+      "beforeSha256": "2d2e1e2afcff38cb11eb70a84b8c1257e83148e2ef96a8d079f0e55a97b42e0c"
+    },
+    {
+      "ref": "4:110",
+      "beforeSha256": "ce6bfc4f3995fc9e8128787fc4e100c5e4c877604be720e03bc458eb9dddc462"
+    },
+    {
+      "ref": "4:111",
+      "beforeSha256": "9eb02597b62e23476d6186bd8053baed9bbf9563c15d4ba80f46d975695e5826"
+    },
+    {
+      "ref": "4:112",
+      "beforeSha256": "71690fee02876c151450d70cecc255bfa22327b69d57e58581ecd1b94c7842d7"
+    },
+    {
+      "ref": "4:113",
+      "beforeSha256": "bff1ee67b3a2bace8a3399bca5a7a8c4d39f2d3e57700ed6db039be6774ac838"
+    },
+    {
+      "ref": "4:114",
+      "beforeSha256": "27123ea5731b41b4c8ce9975c9b2ce8d5a4a0101fb3cbe1f6114c5e7a982042d"
+    },
+    {
+      "ref": "4:115",
+      "beforeSha256": "6e2b4043c3bf3cc9776087a5112f85429a0bff1dd902bc716f77338a9888674c"
+    },
+    {
+      "ref": "4:116",
+      "beforeSha256": "65e2e556c7014b22091d49e88236fe62b6d1373b197fdb8c09c13193cf9ea090"
+    },
+    {
+      "ref": "4:117",
+      "beforeSha256": "a90bb6dcf077712ea255bebfab12004ecb044751d72db28661c83c8a095e1514"
+    },
+    {
+      "ref": "4:118",
+      "beforeSha256": "9515786d98c2647dbdf8f3e93715c2bd427e12b6368b4613a263e9fe621b1577"
+    },
+    {
+      "ref": "4:119",
+      "beforeSha256": "fc6c6402dc350b570805b243389b4e7ed94e1248c7abc264042e97b33b50483d"
+    },
+    {
+      "ref": "4:120",
+      "beforeSha256": "40b8058e3d52ea2835fea04db345d1cc97a32ba4935c5583daaf3cb6c3501e08"
+    },
+    {
+      "ref": "4:121",
+      "beforeSha256": "70ba7c3aedf513c8dac94f05c4c24100781c88d6ed99ffe2825a48d5c8eaeda9"
+    },
+    {
+      "ref": "4:122",
+      "beforeSha256": "2f1be54fa46cd1034e5c951a909a99cb3d4dcd0411eb911d2337266d7a9180fa"
+    },
+    {
+      "ref": "4:123",
+      "beforeSha256": "933324158e1c685cdfd328558cdddae658e05310e1cb7670e0cb4631f5b50ce4"
+    },
+    {
+      "ref": "4:124",
+      "beforeSha256": "1cb81a008a774b6ecf544394d2c8a8d9f8cec183acf1db64dfa0c05f83d33510"
+    },
+    {
+      "ref": "4:125",
+      "beforeSha256": "b612f9bb03cb8f3507707dabfc7b2c521fb00d74d036abb085309ee0e8407f4d"
+    },
+    {
+      "ref": "4:126",
+      "beforeSha256": "888da3dba005ad0eb9b34c8a2b9812ef4ff2283985220065e62875406d53c8a1"
+    },
+    {
+      "ref": "4:127",
+      "beforeSha256": "bc8ebfe48840434cbab6076ce1a9212df63b5a80fd4fc5f5e64d0d6fc5fb2bc3"
+    },
+    {
+      "ref": "4:128",
+      "beforeSha256": "eb67490261b78ef0584f59119faadffa74f1f9f7a0dcb8ac635bcde27aaee564"
+    },
+    {
+      "ref": "4:129",
+      "beforeSha256": "245505299078e35a133fb6e9377102d4c28ff123d5bcbe923b42610e8ac391b8"
+    },
+    {
+      "ref": "4:130",
+      "beforeSha256": "bb5d9dedd54f0c3e99dfa1b314962ef6b436035150450b3578a8a6262a23cfeb"
+    },
+    {
+      "ref": "4:131",
+      "beforeSha256": "705e6b8ab9834c39cc9048858a713d496b62f64c882a32e230c168eaa4e56e1a"
+    },
+    {
+      "ref": "4:132",
+      "beforeSha256": "7fb7c996c36937303e932407a024731b7ff07be8f748fe0b4dd21785c26d834a"
+    },
+    {
+      "ref": "4:133",
+      "beforeSha256": "e0a47111173f67f8fb344470e83197d387184b9023aa8e3bf685c2c7bf90f7a5"
+    },
+    {
+      "ref": "4:134",
+      "beforeSha256": "ddafeff8b5e2b8ee878fdf01c8cb7d2eb7db5cdf859fe60d19301633cc0ce507"
+    },
+    {
+      "ref": "4:135",
+      "beforeSha256": "34d4ce2565dea8799029a54acbbc66d2f9f6053e84d99c738282981c13c99e79"
+    },
+    {
+      "ref": "4:136",
+      "beforeSha256": "35b7ade9f726dde39d6869b593f58d8e116c4265d74796e181030e02554ae479"
+    },
+    {
+      "ref": "4:137",
+      "beforeSha256": "f48f25e946c86009ef4d56cf21ff32887e04cc543c335f2a1263433326a859ca"
+    },
+    {
+      "ref": "4:138",
+      "beforeSha256": "f3932687bf203e97785bef014ff1b97477c13f7d1252717867e2791afea64865"
+    },
+    {
+      "ref": "4:139",
+      "beforeSha256": "b795e64dab747b466967656a22b52da15553947516a97cba9b0cda8762752746"
+    },
+    {
+      "ref": "4:140",
+      "beforeSha256": "fcab42393d63a44b82d124266dc170e2744f289c15d6d9495ab9ff5a901d72f2"
+    },
+    {
+      "ref": "4:141",
+      "beforeSha256": "53c7d90fdbfc50731baaadf10d94e915ea962a3b7a3f6db721262fa21926441d"
+    },
+    {
+      "ref": "4:142",
+      "beforeSha256": "afa74d4f834810c8cdeb045669613097283b871c6941559f06d06589acc8fc15"
+    },
+    {
+      "ref": "4:143",
+      "beforeSha256": "d733ec29b8999bf0a7917e75a997155f669debb8cd5922ed4c61caba919bc9fb"
+    },
+    {
+      "ref": "4:144",
+      "beforeSha256": "2c4db057261bb2f8c1007a66a876a2e15a8fee5ba2ae307be5c86be6d7def1a5"
+    },
+    {
+      "ref": "4:145",
+      "beforeSha256": "980e2f31fb1ee972e42dde473fef538047e218d4f8107df7f19c60d14fff39f1"
+    },
+    {
+      "ref": "4:146",
+      "beforeSha256": "0947ad02043947514ad5c844a9be517f96f4b99e847dedcd70a15ab174dd4ffd"
+    },
+    {
+      "ref": "4:147",
+      "beforeSha256": "2081ce747e192070ba9751a36d01e89897b57843aa01f1996171462689ed7311"
+    },
+    {
+      "ref": "4:148",
+      "beforeSha256": "c80db5a3d68000a565f360e9686f1704f7f3518097baa40775bc9d9140e179c6"
+    },
+    {
+      "ref": "4:149",
+      "beforeSha256": "fb5b7533ffc5174b74b20e4d78d0c5b3c37ec183cb3e44a4770fa94102cfa4a2"
+    },
+    {
+      "ref": "4:150",
+      "beforeSha256": "8f16456ad79d3f4252f2a7eb7de1036f42ee610f1532ff84981c52353b7bf614"
+    },
+    {
+      "ref": "4:151",
+      "beforeSha256": "3338b26423ff3bb05443d3384810999857a7fe62b19a5ee6e5870ac44eb0bb4f"
+    },
+    {
+      "ref": "4:152",
+      "beforeSha256": "ae102abc9d9f29fb7e85fa16ac1d172ed7a04d7aca16fc704cb0506708857f74"
+    },
+    {
+      "ref": "4:153",
+      "beforeSha256": "89f7056e03082ceb2376035c1ace903f8f1e2e6779fd078eb457fb33e406a9b3"
+    },
+    {
+      "ref": "4:154",
+      "beforeSha256": "b567e761670fedf727d095d43fcb33ae67a1bd4a81ddff11dcc3ae589399b466"
+    },
+    {
+      "ref": "4:155",
+      "beforeSha256": "d55793b46bebad1cc20b96e881faf43dfc53c8e022d06fdc4a71c60358f96efd"
+    },
+    {
+      "ref": "4:156",
+      "beforeSha256": "f82b012116bf94149fe9d0e314efbccc1b37431745f46e0f7b0336a2539136be"
+    },
+    {
+      "ref": "4:157",
+      "beforeSha256": "d1fed51f9ed2fa88165dfb742249880d3b6e4d3a7416b3f99cc33f88295b7e3e"
+    },
+    {
+      "ref": "4:158",
+      "beforeSha256": "24c0d1f780fd9effe34122e0cb7ceb196aeb8bbf9a5ac98b26268cf1ac3f32b9"
+    },
+    {
+      "ref": "4:159",
+      "beforeSha256": "80b4d13c169577b35968b976d4e17ca61968605f43a4f46651e7501d2df95612"
+    },
+    {
+      "ref": "4:160",
+      "beforeSha256": "92bacdc848986a9e4d2240831e6709f2e502023b6f5ccc11ce5459258b55b1ad"
+    },
+    {
+      "ref": "4:161",
+      "beforeSha256": "580c67d467bed6b8bdd82971bb28169819e983cbed3896b54ebd8617ae9baacb"
+    },
+    {
+      "ref": "4:162",
+      "beforeSha256": "3cfae5e3661a060605c21d2f19aa393b9702c69cc115bc94d310b3bfb6eacf6e"
+    },
+    {
+      "ref": "4:163",
+      "beforeSha256": "3615e0706ecc5fa06c1b6670cf46cc54f7064f692f7a53ad8c197369d984875f"
+    },
+    {
+      "ref": "4:164",
+      "beforeSha256": "80afa754173f30d2ecb08c55f3767ef80826f6c97e711b8429a42cc598dbf8cd"
+    },
+    {
+      "ref": "4:165",
+      "beforeSha256": "a0931c76f0756549408e1fe5ae2599e224a23cbced9ec7140a397c78b79c3464"
+    },
+    {
+      "ref": "4:166",
+      "beforeSha256": "93a608233663a30c577ca587c505736b963eb950b9101b86c9a57ad22d215ac0"
+    },
+    {
+      "ref": "4:167",
+      "beforeSha256": "22fa8fcc431f1bfb83a4c33c963b7d6f2df4a90897bc32c36d2ce27d8bc81a1e"
+    },
+    {
+      "ref": "4:168",
+      "beforeSha256": "e8c604655d02b65a9ccfff623a5c54abf138f333bdf3abd19cb6af86f7e1837f"
+    },
+    {
+      "ref": "4:169",
+      "beforeSha256": "bf5a617899bfd33e853978be4c96fe139663e6eb5c0b04d73c3c19c7ce174af8"
+    },
+    {
+      "ref": "4:170",
+      "beforeSha256": "4b39f5e3b25a7e2a2457c7da7f1b55465757e3e9ae3eb8cc352ad8024e9e65ef"
+    },
+    {
+      "ref": "4:171",
+      "beforeSha256": "b3c7bb10be272a6c5e37885b48205f5274de979f0121d2cfd12d694456a9f9b3"
+    },
+    {
+      "ref": "4:172",
+      "beforeSha256": "edf85404bec528b9ba2b014d63b579bfe737ed1acb1980b5d7e26a63aebb0291"
+    },
+    {
+      "ref": "4:173",
+      "beforeSha256": "527637bee111128abb0f053b6f5217ce573165453fb5afa7643aa10c166dee3e"
+    },
+    {
+      "ref": "4:174",
+      "beforeSha256": "b78c519933c2fdf9b8ef7408e61168c8cad9dc0dcae783dc564de4a3ee1ab905"
+    },
+    {
+      "ref": "4:175",
+      "beforeSha256": "a311042174eb3667aa46447c2a9a900c959be649de4005b1e74e4c0c7523c0ed"
+    },
+    {
+      "ref": "4:176",
+      "beforeSha256": "7adae6a52e54a79d9f4abcf99cb05dc82fb4ebee4a13be0033dab5130d03e688"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "3:15",
+      "reason": "Clarify whose approval is promised: Allah is pleased with them, rather than unspecified happiness supplied by Allah. Group 19–21 remains aligned as one semantic phrase.",
+      "sourceEvidence": "3:15 وَرِضْوَٰنٌ مِّنَ ٱللَّهِ; Jalandhari خدا کی خوشنودی",
+      "before": {
+        "ref": "3:15",
+        "fullAyahEasy": "कह दो, “क्या मैं तुम्हें इनसे बेहतर चीज़ बताऊँ? जो अल्लाह से डरकर चलते हैं, उनके लिए उनके रब के पास बाग़ हैं, जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे, और उनके लिए पाक-साफ़ जीवनसाथी होंगे और ख़ुशी होगी अल्लाह की ओर से।” और अल्लाह अपने बंदों को देख रहा है।",
+        "teacherSummary": "अल्लाह से डरकर चलने वालों के लिए हमेशा की जन्नत और उसकी ख़ुशी है।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 21,
+            "clauseHindi": "कह दो, “क्या मैं तुम्हें इनसे बेहतर चीज़ बताऊँ? जो अल्लाह से डरकर चलते हैं, उनके लिए उनके रब के पास बाग़ हैं, जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे, और उनके लिए पाक-साफ़ जीवनसाथी होंगे और ख़ुशी होगी अल्लाह की ओर से।”",
+            "connector": null,
+            "note": "इस हिस्से को साथ पढ़ो: कह दो, “क्या मैं तुम्हें इनसे बेहतर चीज़ बताऊँ? जो अल्लाह से डरकर चलते हैं, उनके लिए उनके रब के पास बाग़ हैं, जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे, और उनके लिए पाक-साफ़ जीवनसाथी होंगे और ख़ुशी होगी अल्लाह की ओर से।”",
+            "links": [
+              [
+                1,
+                1,
+                "कह दो"
+              ],
+              [
+                2,
+                2,
+                "क्या मैं तुम्हें बताऊँ"
+              ],
+              [
+                3,
+                3,
+                "बेहतर चीज़"
+              ],
+              [
+                4,
+                4,
+                "से"
+              ],
+              [
+                5,
+                5,
+                "इन"
+              ],
+              [
+                6,
+                6,
+                "जो उनके लिए"
+              ],
+              [
+                7,
+                7,
+                "अल्लाह से डरकर चलते हैं"
+              ],
+              [
+                8,
+                8,
+                "के पास"
+              ],
+              [
+                9,
+                9,
+                "उनके रब"
+              ],
+              [
+                10,
+                10,
+                "बाग़ हैं"
+              ],
+              [
+                11,
+                11,
+                "बहती हैं"
+              ],
+              [
+                12,
+                12,
+                "से"
+              ],
+              [
+                13,
+                13,
+                "जिनके नीचे"
+              ],
+              [
+                14,
+                14,
+                "नहरें"
+              ],
+              [
+                15,
+                15,
+                "हमेशा रहेंगे"
+              ],
+              [
+                16,
+                16,
+                "वे उनमें"
+              ],
+              [
+                17,
+                17,
+                "और उनके लिए जीवनसाथी होंगे"
+              ],
+              [
+                18,
+                18,
+                "पाक-साफ़"
+              ],
+              [
+                19,
+                19,
+                "और ख़ुशी होगी"
+              ],
+              [
+                20,
+                20,
+                "की ओर से"
+              ],
+              [
+                21,
+                21,
+                "अल्लाह"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "कह दो,"
+              ],
+              [
+                2,
+                " “क्या मैं तुम्हें"
+              ],
+              [
+                5,
+                " इन"
+              ],
+              [
+                4,
+                "से"
+              ],
+              [
+                3,
+                " बेहतर चीज़"
+              ],
+              [
+                2,
+                " बताऊँ?"
+              ],
+              [
+                6,
+                " जो"
+              ],
+              [
+                7,
+                " अल्लाह से डरकर चलते हैं,"
+              ],
+              [
+                6,
+                " उनके लिए"
+              ],
+              [
+                9,
+                " उनके रब"
+              ],
+              [
+                8,
+                " के पास"
+              ],
+              [
+                10,
+                " बाग़ हैं,"
+              ],
+              [
+                13,
+                " जिनके नीचे"
+              ],
+              [
+                12,
+                " से"
+              ],
+              [
+                14,
+                " नहरें"
+              ],
+              [
+                11,
+                " बहती हैं।"
+              ],
+              [
+                16,
+                " वे उनमें"
+              ],
+              [
+                15,
+                " हमेशा रहेंगे,"
+              ],
+              [
+                17,
+                " और उनके लिए"
+              ],
+              [
+                18,
+                " पाक-साफ़"
+              ],
+              [
+                17,
+                " जीवनसाथी होंगे"
+              ],
+              [
+                19,
+                " और ख़ुशी होगी"
+              ],
+              [
+                21,
+                " अल्लाह"
+              ],
+              [
+                20,
+                " की ओर से।”"
+              ]
+            ]
+          },
+          {
+            "startWord": 22,
+            "endWord": 24,
+            "clauseHindi": "और अल्लाह अपने बंदों को देख रहा है।",
+            "connector": "और",
+            "note": "इस हिस्से को साथ पढ़ो: और अल्लाह अपने बंदों को देख रहा है।",
+            "links": [
+              [
+                22,
+                22,
+                "और अल्लाह"
+              ],
+              [
+                23,
+                23,
+                "देख रहा है"
+              ],
+              [
+                24,
+                24,
+                "अपने बंदों को"
+              ]
+            ],
+            "hindi": [
+              [
+                22,
+                "और अल्लाह"
+              ],
+              [
+                24,
+                " अपने बंदों को"
+              ],
+              [
+                23,
+                " देख रहा है।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "after": {
+        "ref": "3:15",
+        "fullAyahEasy": "कह दो, “क्या मैं तुम्हें इनसे बेहतर चीज़ बताऊँ? जो अल्लाह से डरकर चलते हैं, उनके लिए उनके रब के पास बाग़ हैं, जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे, और उनके लिए पाक-साफ़ जीवनसाथी होंगे और अल्लाह उनसे राज़ी होगा।” और अल्लाह अपने बंदों को देख रहा है।",
+        "teacherSummary": "अल्लाह से डरकर चलने वालों के लिए हमेशा की जन्नत है, और अल्लाह उनसे राज़ी होगा।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 21,
+            "clauseHindi": "कह दो, “क्या मैं तुम्हें इनसे बेहतर चीज़ बताऊँ? जो अल्लाह से डरकर चलते हैं, उनके लिए उनके रब के पास बाग़ हैं, जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे, और उनके लिए पाक-साफ़ जीवनसाथी होंगे और अल्लाह उनसे राज़ी होगा।”",
+            "connector": null,
+            "note": "इस हिस्से को साथ पढ़ो: कह दो, “क्या मैं तुम्हें इनसे बेहतर चीज़ बताऊँ? जो अल्लाह से डरकर चलते हैं, उनके लिए उनके रब के पास बाग़ हैं, जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे, और उनके लिए पाक-साफ़ जीवनसाथी होंगे और अल्लाह उनसे राज़ी होगा।”",
+            "links": [
+              [
+                1,
+                1,
+                "कह दो"
+              ],
+              [
+                2,
+                2,
+                "क्या मैं तुम्हें बताऊँ"
+              ],
+              [
+                3,
+                3,
+                "बेहतर चीज़"
+              ],
+              [
+                4,
+                4,
+                "से"
+              ],
+              [
+                5,
+                5,
+                "इन"
+              ],
+              [
+                6,
+                6,
+                "जो उनके लिए"
+              ],
+              [
+                7,
+                7,
+                "अल्लाह से डरकर चलते हैं"
+              ],
+              [
+                8,
+                8,
+                "के पास"
+              ],
+              [
+                9,
+                9,
+                "उनके रब"
+              ],
+              [
+                10,
+                10,
+                "बाग़ हैं"
+              ],
+              [
+                11,
+                11,
+                "बहती हैं"
+              ],
+              [
+                12,
+                12,
+                "से"
+              ],
+              [
+                13,
+                13,
+                "जिनके नीचे"
+              ],
+              [
+                14,
+                14,
+                "नहरें"
+              ],
+              [
+                15,
+                15,
+                "हमेशा रहेंगे"
+              ],
+              [
+                16,
+                16,
+                "वे उनमें"
+              ],
+              [
+                17,
+                17,
+                "और उनके लिए जीवनसाथी होंगे"
+              ],
+              [
+                18,
+                18,
+                "पाक-साफ़"
+              ],
+              [
+                19,
+                21,
+                "और अल्लाह उनसे राज़ी होगा"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "कह दो,"
+              ],
+              [
+                2,
+                " “क्या मैं तुम्हें"
+              ],
+              [
+                5,
+                " इन"
+              ],
+              [
+                4,
+                "से"
+              ],
+              [
+                3,
+                " बेहतर चीज़"
+              ],
+              [
+                2,
+                " बताऊँ?"
+              ],
+              [
+                6,
+                " जो"
+              ],
+              [
+                7,
+                " अल्लाह से डरकर चलते हैं,"
+              ],
+              [
+                6,
+                " उनके लिए"
+              ],
+              [
+                9,
+                " उनके रब"
+              ],
+              [
+                8,
+                " के पास"
+              ],
+              [
+                10,
+                " बाग़ हैं,"
+              ],
+              [
+                13,
+                " जिनके नीचे"
+              ],
+              [
+                12,
+                " से"
+              ],
+              [
+                14,
+                " नहरें"
+              ],
+              [
+                11,
+                " बहती हैं।"
+              ],
+              [
+                16,
+                " वे उनमें"
+              ],
+              [
+                15,
+                " हमेशा रहेंगे,"
+              ],
+              [
+                17,
+                " और उनके लिए"
+              ],
+              [
+                18,
+                " पाक-साफ़"
+              ],
+              [
+                17,
+                " जीवनसाथी होंगे"
+              ],
+              [
+                19,
+                " और अल्लाह उनसे राज़ी होगा।”"
+              ]
+            ]
+          },
+          {
+            "startWord": 22,
+            "endWord": 24,
+            "clauseHindi": "और अल्लाह अपने बंदों को देख रहा है।",
+            "connector": "और",
+            "note": "इस हिस्से को साथ पढ़ो: और अल्लाह अपने बंदों को देख रहा है।",
+            "links": [
+              [
+                22,
+                22,
+                "और अल्लाह"
+              ],
+              [
+                23,
+                23,
+                "देख रहा है"
+              ],
+              [
+                24,
+                24,
+                "अपने बंदों को"
+              ]
+            ],
+            "hindi": [
+              [
+                22,
+                "और अल्लाह"
+              ],
+              [
+                24,
+                " अपने बंदों को"
+              ],
+              [
+                23,
+                " देख रहा है।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "changedFields": [
+        "fullAyahEasy",
+        "teacherSummary",
+        "clauses"
+      ],
+      "beforeSha256": "d83f837e024f2431f1533cd9e6f31c8adaf13285b60c94a02768c8661b096ff1",
+      "afterSha256": "f6ad8d54c787b79ef4c40ec68975efb27e832233cc2dff7f89e28d4682e61692"
+    },
+    {
+      "ref": "3:34",
+      "reason": "Restore some-of-them/others qualifier; remove implication of universal reciprocal offspring. Explicit word alignment for ba‘duha/min/ba‘d.",
+      "sourceEvidence": "3:34 ذُرِّيَّةًۢ بَعْضُهَا مِنۢ بَعْضٍ; Jalandhari ان میں سے بعض بعض کی اولاد تھے",
+      "before": {
+        "ref": "3:34",
+        "fullAyahEasy": "वे एक-दूसरे की औलाद थे। और अल्लाह सब सुनने वाला, सब जानने वाला है।",
+        "teacherSummary": "इन परिवारों का रिश्ता एक-दूसरे से जुड़ा था। अल्लाह हर बात सुनता और जानता है।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 7,
+            "clauseHindi": "वे एक-दूसरे की औलाद थे। और अल्लाह सब सुनने वाला, सब जानने वाला है।",
+            "connector": null,
+            "note": "इन परिवारों का रिश्ता एक-दूसरे से जुड़ा था। अल्लाह हर बात सुनता और जानता है।",
+            "links": [
+              [
+                1,
+                1,
+                "वे औलाद थे"
+              ],
+              [
+                2,
+                4,
+                "एक-दूसरे की"
+              ],
+              [
+                5,
+                5,
+                "और अल्लाह"
+              ],
+              [
+                6,
+                6,
+                "सब सुनने वाला"
+              ],
+              [
+                7,
+                7,
+                "सब जानने वाला है"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "वे"
+              ],
+              [
+                2,
+                " एक-दूसरे की"
+              ],
+              [
+                1,
+                " औलाद थे।"
+              ],
+              [
+                5,
+                " और अल्लाह"
+              ],
+              [
+                6,
+                " सब सुनने वाला,"
+              ],
+              [
+                7,
+                " सब जानने वाला है।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "after": {
+        "ref": "3:34",
+        "fullAyahEasy": "उनमें कुछ लोग दूसरों की औलाद थे। और अल्लाह सब सुनने वाला, सब जानने वाला है।",
+        "teacherSummary": "इन परिवारों का रिश्ता एक-दूसरे से जुड़ा था। अल्लाह हर बात सुनता और जानता है।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 7,
+            "clauseHindi": "उनमें कुछ लोग दूसरों की औलाद थे। और अल्लाह सब सुनने वाला, सब जानने वाला है।",
+            "connector": null,
+            "note": "इन परिवारों का रिश्ता एक-दूसरे से जुड़ा था। अल्लाह हर बात सुनता और जानता है।",
+            "links": [
+              [
+                1,
+                1,
+                "औलाद थे"
+              ],
+              [
+                2,
+                2,
+                "उनमें कुछ लोग"
+              ],
+              [
+                3,
+                3,
+                "की"
+              ],
+              [
+                4,
+                4,
+                "दूसरों"
+              ],
+              [
+                5,
+                5,
+                "और अल्लाह"
+              ],
+              [
+                6,
+                6,
+                "सब सुनने वाला"
+              ],
+              [
+                7,
+                7,
+                "सब जानने वाला है"
+              ]
+            ],
+            "hindi": [
+              [
+                2,
+                "उनमें कुछ लोग"
+              ],
+              [
+                4,
+                " दूसरों"
+              ],
+              [
+                3,
+                " की"
+              ],
+              [
+                1,
+                " औलाद थे।"
+              ],
+              [
+                5,
+                " और अल्लाह"
+              ],
+              [
+                6,
+                " सब सुनने वाला,"
+              ],
+              [
+                7,
+                " सब जानने वाला है।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "changedFields": [
+        "fullAyahEasy",
+        "clauses"
+      ],
+      "beforeSha256": "49da3869f02be710407b197fdf1d7cd6eb4644f5ba7052a39cdb35616f240d34",
+      "afterSha256": "854b367899522b6342ac8aac49720d71a4ecdf83be24e81820ce50bf97777952"
+    },
+    {
+      "ref": "3:48",
+      "reason": "Remove unsupported previously-revealed temporal claim from summary and matching note; main translation unchanged.",
+      "sourceEvidence": "3:48 وَيُعَلِّمُهُ ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ; Jalandhari تورات اور انجیل سکھائے گا",
+      "before": {
+        "ref": "3:48",
+        "fullAyahEasy": "और वह उसे लिखना-पढ़ना, समझ-बूझ, तौरात और इंजील सिखाएगा।",
+        "teacherSummary": "अल्लाह ईसा को ज्ञान, सही समझ और अपनी पहले उतारी हुई किताबें सिखाएगा।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 5,
+            "clauseHindi": "और वह उसे लिखना-पढ़ना, समझ-बूझ, तौरात और इंजील सिखाएगा।",
+            "connector": "और",
+            "note": "अल्लाह ईसा को ज्ञान, सही समझ और अपनी पहले उतारी हुई किताबें सिखाएगा।",
+            "links": [
+              [
+                1,
+                1,
+                "और वह उसे सिखाएगा"
+              ],
+              [
+                2,
+                2,
+                "लिखना-पढ़ना"
+              ],
+              [
+                3,
+                3,
+                "समझ-बूझ"
+              ],
+              [
+                4,
+                4,
+                "तौरात"
+              ],
+              [
+                5,
+                5,
+                "और इंजील"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "और वह उसे"
+              ],
+              [
+                2,
+                " लिखना-पढ़ना,"
+              ],
+              [
+                3,
+                " समझ-बूझ,"
+              ],
+              [
+                4,
+                " तौरात"
+              ],
+              [
+                5,
+                " और इंजील"
+              ],
+              [
+                1,
+                " सिखाएगा।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "after": {
+        "ref": "3:48",
+        "fullAyahEasy": "और वह उसे लिखना-पढ़ना, समझ-बूझ, तौरात और इंजील सिखाएगा।",
+        "teacherSummary": "अल्लाह ईसा को ज्ञान, सही समझ और अपनी किताबें सिखाएगा।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 5,
+            "clauseHindi": "और वह उसे लिखना-पढ़ना, समझ-बूझ, तौरात और इंजील सिखाएगा।",
+            "connector": "और",
+            "note": "अल्लाह ईसा को ज्ञान, सही समझ और अपनी किताबें सिखाएगा।",
+            "links": [
+              [
+                1,
+                1,
+                "और वह उसे सिखाएगा"
+              ],
+              [
+                2,
+                2,
+                "लिखना-पढ़ना"
+              ],
+              [
+                3,
+                3,
+                "समझ-बूझ"
+              ],
+              [
+                4,
+                4,
+                "तौरात"
+              ],
+              [
+                5,
+                5,
+                "और इंजील"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "और वह उसे"
+              ],
+              [
+                2,
+                " लिखना-पढ़ना,"
+              ],
+              [
+                3,
+                " समझ-बूझ,"
+              ],
+              [
+                4,
+                " तौरात"
+              ],
+              [
+                5,
+                " और इंजील"
+              ],
+              [
+                1,
+                " सिखाएगा।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "changedFields": [
+        "teacherSummary",
+        "clauses"
+      ],
+      "beforeSha256": "0a4f1e5c05783c1df30fec81a1139078891ab5c6d12a41368d18c55c6f22bf78",
+      "afterSha256": "3ef072b5da5422288142889e70a6ae6c4ac2dd876e80eb021f3d5d7655563ba9"
+    },
+    {
+      "ref": "3:180",
+      "reason": "Summary now names miserliness and preserves categorical bad outcome instead of saying withholding is not always beneficial; main text unchanged.",
+      "sourceEvidence": "3:180 بَلْ هُوَ شَرٌّ لَّهُم; Jalandhari بلکہ ان کے لئے برا ہے",
+      "before": {
+        "ref": "3:180",
+        "fullAyahEasy": "और अल्लाह ने अपनी मेहरबानी से जो उन्हें दिया है, उसमें कंजूसी करने वाले लोग यह हरगिज़ न समझें कि वह उनके लिए अच्छा है। बल्कि वह उनके लिए बुरा है। जिस चीज़ में वे कंजूसी करते थे, क़यामत के दिन वही उनके गले में डाल दी जाएगी। और आसमानों और ज़मीन का सब कुछ आख़िर अल्लाह ही का रह जाता है। और अल्लाह उन सब कामों की पूरी ख़बर रखता है जो तुम करते हो।",
+        "teacherSummary": "अल्लाह का दिया हुआ रोककर रखना हमेशा फ़ायदा नहीं होता। उसका हिसाब क़यामत में सामने आएगा।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 16,
+            "clauseHindi": "और अल्लाह ने अपनी मेहरबानी से जो उन्हें दिया है, उसमें कंजूसी करने वाले लोग यह हरगिज़ न समझें कि वह उनके लिए अच्छा है। बल्कि वह उनके लिए बुरा है।",
+            "connector": "और",
+            "note": "इस हिस्से को साथ पढ़ो: और अल्लाह ने अपनी मेहरबानी से जो उन्हें दिया है, उसमें कंजूसी करने वाले लोग यह हरगिज़ न समझें कि वह उनके लिए अच्छा है। बल्कि वह उनके लिए बुरा है।",
+            "links": [
+              [
+                1,
+                1,
+                "और न"
+              ],
+              [
+                2,
+                2,
+                "यह हरगिज़ समझें कि"
+              ],
+              [
+                3,
+                3,
+                "लोग"
+              ],
+              [
+                4,
+                4,
+                "कंजूसी करने वाले"
+              ],
+              [
+                5,
+                5,
+                "जो उसमें"
+              ],
+              [
+                6,
+                6,
+                "उन्हें दिया है"
+              ],
+              [
+                7,
+                7,
+                "अल्लाह ने"
+              ],
+              [
+                8,
+                8,
+                "से"
+              ],
+              [
+                9,
+                9,
+                "अपनी मेहरबानी"
+              ],
+              [
+                10,
+                10,
+                "वह"
+              ],
+              [
+                11,
+                11,
+                "अच्छा है"
+              ],
+              [
+                12,
+                12,
+                "उनके लिए"
+              ],
+              [
+                13,
+                13,
+                "बल्कि"
+              ],
+              [
+                14,
+                14,
+                "वह"
+              ],
+              [
+                15,
+                15,
+                "बुरा है"
+              ],
+              [
+                16,
+                16,
+                "उनके लिए"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "और "
+              ],
+              [
+                7,
+                "अल्लाह ने "
+              ],
+              [
+                9,
+                "अपनी मेहरबानी "
+              ],
+              [
+                8,
+                "से "
+              ],
+              [
+                5,
+                "जो "
+              ],
+              [
+                6,
+                "उन्हें दिया है, "
+              ],
+              [
+                5,
+                "उसमें "
+              ],
+              [
+                4,
+                "कंजूसी करने वाले "
+              ],
+              [
+                3,
+                "लोग "
+              ],
+              [
+                2,
+                "यह हरगिज़ "
+              ],
+              [
+                1,
+                "न "
+              ],
+              [
+                2,
+                "समझें कि "
+              ],
+              [
+                10,
+                "वह "
+              ],
+              [
+                12,
+                "उनके लिए "
+              ],
+              [
+                11,
+                "अच्छा है। "
+              ],
+              [
+                13,
+                "बल्कि "
+              ],
+              [
+                14,
+                "वह "
+              ],
+              [
+                16,
+                "उनके लिए "
+              ],
+              [
+                15,
+                "बुरा है।"
+              ]
+            ]
+          },
+          {
+            "startWord": 17,
+            "endWord": 22,
+            "clauseHindi": "जिस चीज़ में वे कंजूसी करते थे, क़यामत के दिन वही उनके गले में डाल दी जाएगी।",
+            "connector": null,
+            "note": "इस हिस्से को साथ पढ़ो: जिस चीज़ में वे कंजूसी करते थे, क़यामत के दिन वही उनके गले में डाल दी जाएगी।",
+            "links": [
+              [
+                17,
+                17,
+                "वही उनके गले में डाल दी जाएगी"
+              ],
+              [
+                18,
+                18,
+                "जिस चीज़"
+              ],
+              [
+                19,
+                19,
+                "वे कंजूसी करते थे"
+              ],
+              [
+                20,
+                20,
+                "में"
+              ],
+              [
+                21,
+                21,
+                "दिन"
+              ],
+              [
+                22,
+                22,
+                "क़यामत के"
+              ]
+            ],
+            "hindi": [
+              [
+                18,
+                "जिस चीज़ "
+              ],
+              [
+                20,
+                "में "
+              ],
+              [
+                19,
+                "वे कंजूसी करते थे, "
+              ],
+              [
+                22,
+                "क़यामत के "
+              ],
+              [
+                21,
+                "दिन "
+              ],
+              [
+                17,
+                "वही उनके गले में डाल दी जाएगी।"
+              ]
+            ]
+          },
+          {
+            "startWord": 23,
+            "endWord": 30,
+            "clauseHindi": "और आसमानों और ज़मीन का सब कुछ आख़िर अल्लाह ही का रह जाता है। और अल्लाह उन सब कामों की पूरी ख़बर रखता है जो तुम करते हो।",
+            "connector": "और",
+            "note": "इस हिस्से को साथ पढ़ो: और आसमानों और ज़मीन का सब कुछ आख़िर अल्लाह ही का रह जाता है। और अल्लाह उन सब कामों की पूरी ख़बर रखता है जो तुम करते हो।",
+            "links": [
+              [
+                23,
+                23,
+                "और अल्लाह ही का रह जाता है"
+              ],
+              [
+                24,
+                24,
+                "सब कुछ आख़िर"
+              ],
+              [
+                25,
+                25,
+                "आसमानों"
+              ],
+              [
+                26,
+                26,
+                "और ज़मीन का"
+              ],
+              [
+                27,
+                27,
+                "और अल्लाह"
+              ],
+              [
+                28,
+                28,
+                "उन सब कामों की"
+              ],
+              [
+                29,
+                29,
+                "जो तुम करते हो"
+              ],
+              [
+                30,
+                30,
+                "पूरी ख़बर रखता है"
+              ]
+            ],
+            "hindi": [
+              [
+                23,
+                "और "
+              ],
+              [
+                25,
+                "आसमानों "
+              ],
+              [
+                26,
+                "और ज़मीन का "
+              ],
+              [
+                24,
+                "सब कुछ आख़िर "
+              ],
+              [
+                23,
+                "अल्लाह ही का रह जाता है। "
+              ],
+              [
+                27,
+                "और अल्लाह "
+              ],
+              [
+                28,
+                "उन सब कामों की "
+              ],
+              [
+                30,
+                "पूरी ख़बर रखता है "
+              ],
+              [
+                29,
+                "जो तुम करते हो।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "after": {
+        "ref": "3:180",
+        "fullAyahEasy": "और अल्लाह ने अपनी मेहरबानी से जो उन्हें दिया है, उसमें कंजूसी करने वाले लोग यह हरगिज़ न समझें कि वह उनके लिए अच्छा है। बल्कि वह उनके लिए बुरा है। जिस चीज़ में वे कंजूसी करते थे, क़यामत के दिन वही उनके गले में डाल दी जाएगी। और आसमानों और ज़मीन का सब कुछ आख़िर अल्लाह ही का रह जाता है। और अल्लाह उन सब कामों की पूरी ख़बर रखता है जो तुम करते हो।",
+        "teacherSummary": "अल्लाह के दिए माल में कंजूसी को अपना फ़ायदा न समझो। क़यामत में उसका बुरा अंजाम सामने आएगा।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 16,
+            "clauseHindi": "और अल्लाह ने अपनी मेहरबानी से जो उन्हें दिया है, उसमें कंजूसी करने वाले लोग यह हरगिज़ न समझें कि वह उनके लिए अच्छा है। बल्कि वह उनके लिए बुरा है।",
+            "connector": "और",
+            "note": "इस हिस्से को साथ पढ़ो: और अल्लाह ने अपनी मेहरबानी से जो उन्हें दिया है, उसमें कंजूसी करने वाले लोग यह हरगिज़ न समझें कि वह उनके लिए अच्छा है। बल्कि वह उनके लिए बुरा है।",
+            "links": [
+              [
+                1,
+                1,
+                "और न"
+              ],
+              [
+                2,
+                2,
+                "यह हरगिज़ समझें कि"
+              ],
+              [
+                3,
+                3,
+                "लोग"
+              ],
+              [
+                4,
+                4,
+                "कंजूसी करने वाले"
+              ],
+              [
+                5,
+                5,
+                "जो उसमें"
+              ],
+              [
+                6,
+                6,
+                "उन्हें दिया है"
+              ],
+              [
+                7,
+                7,
+                "अल्लाह ने"
+              ],
+              [
+                8,
+                8,
+                "से"
+              ],
+              [
+                9,
+                9,
+                "अपनी मेहरबानी"
+              ],
+              [
+                10,
+                10,
+                "वह"
+              ],
+              [
+                11,
+                11,
+                "अच्छा है"
+              ],
+              [
+                12,
+                12,
+                "उनके लिए"
+              ],
+              [
+                13,
+                13,
+                "बल्कि"
+              ],
+              [
+                14,
+                14,
+                "वह"
+              ],
+              [
+                15,
+                15,
+                "बुरा है"
+              ],
+              [
+                16,
+                16,
+                "उनके लिए"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "और "
+              ],
+              [
+                7,
+                "अल्लाह ने "
+              ],
+              [
+                9,
+                "अपनी मेहरबानी "
+              ],
+              [
+                8,
+                "से "
+              ],
+              [
+                5,
+                "जो "
+              ],
+              [
+                6,
+                "उन्हें दिया है, "
+              ],
+              [
+                5,
+                "उसमें "
+              ],
+              [
+                4,
+                "कंजूसी करने वाले "
+              ],
+              [
+                3,
+                "लोग "
+              ],
+              [
+                2,
+                "यह हरगिज़ "
+              ],
+              [
+                1,
+                "न "
+              ],
+              [
+                2,
+                "समझें कि "
+              ],
+              [
+                10,
+                "वह "
+              ],
+              [
+                12,
+                "उनके लिए "
+              ],
+              [
+                11,
+                "अच्छा है। "
+              ],
+              [
+                13,
+                "बल्कि "
+              ],
+              [
+                14,
+                "वह "
+              ],
+              [
+                16,
+                "उनके लिए "
+              ],
+              [
+                15,
+                "बुरा है।"
+              ]
+            ]
+          },
+          {
+            "startWord": 17,
+            "endWord": 22,
+            "clauseHindi": "जिस चीज़ में वे कंजूसी करते थे, क़यामत के दिन वही उनके गले में डाल दी जाएगी।",
+            "connector": null,
+            "note": "इस हिस्से को साथ पढ़ो: जिस चीज़ में वे कंजूसी करते थे, क़यामत के दिन वही उनके गले में डाल दी जाएगी।",
+            "links": [
+              [
+                17,
+                17,
+                "वही उनके गले में डाल दी जाएगी"
+              ],
+              [
+                18,
+                18,
+                "जिस चीज़"
+              ],
+              [
+                19,
+                19,
+                "वे कंजूसी करते थे"
+              ],
+              [
+                20,
+                20,
+                "में"
+              ],
+              [
+                21,
+                21,
+                "दिन"
+              ],
+              [
+                22,
+                22,
+                "क़यामत के"
+              ]
+            ],
+            "hindi": [
+              [
+                18,
+                "जिस चीज़ "
+              ],
+              [
+                20,
+                "में "
+              ],
+              [
+                19,
+                "वे कंजूसी करते थे, "
+              ],
+              [
+                22,
+                "क़यामत के "
+              ],
+              [
+                21,
+                "दिन "
+              ],
+              [
+                17,
+                "वही उनके गले में डाल दी जाएगी।"
+              ]
+            ]
+          },
+          {
+            "startWord": 23,
+            "endWord": 30,
+            "clauseHindi": "और आसमानों और ज़मीन का सब कुछ आख़िर अल्लाह ही का रह जाता है। और अल्लाह उन सब कामों की पूरी ख़बर रखता है जो तुम करते हो।",
+            "connector": "और",
+            "note": "इस हिस्से को साथ पढ़ो: और आसमानों और ज़मीन का सब कुछ आख़िर अल्लाह ही का रह जाता है। और अल्लाह उन सब कामों की पूरी ख़बर रखता है जो तुम करते हो।",
+            "links": [
+              [
+                23,
+                23,
+                "और अल्लाह ही का रह जाता है"
+              ],
+              [
+                24,
+                24,
+                "सब कुछ आख़िर"
+              ],
+              [
+                25,
+                25,
+                "आसमानों"
+              ],
+              [
+                26,
+                26,
+                "और ज़मीन का"
+              ],
+              [
+                27,
+                27,
+                "और अल्लाह"
+              ],
+              [
+                28,
+                28,
+                "उन सब कामों की"
+              ],
+              [
+                29,
+                29,
+                "जो तुम करते हो"
+              ],
+              [
+                30,
+                30,
+                "पूरी ख़बर रखता है"
+              ]
+            ],
+            "hindi": [
+              [
+                23,
+                "और "
+              ],
+              [
+                25,
+                "आसमानों "
+              ],
+              [
+                26,
+                "और ज़मीन का "
+              ],
+              [
+                24,
+                "सब कुछ आख़िर "
+              ],
+              [
+                23,
+                "अल्लाह ही का रह जाता है। "
+              ],
+              [
+                27,
+                "और अल्लाह "
+              ],
+              [
+                28,
+                "उन सब कामों की "
+              ],
+              [
+                30,
+                "पूरी ख़बर रखता है "
+              ],
+              [
+                29,
+                "जो तुम करते हो।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "changedFields": [
+        "teacherSummary"
+      ],
+      "beforeSha256": "dbdefcc190ef18935928d1fb2924494744f28db71d7e02bb2ff0f4a972010e7f",
+      "afterSha256": "248e5a3175ecd321c68259fbcea397073bb6eb8e057f4b7a0eb80176c0a47568"
+    },
+    {
+      "ref": "4:74",
+      "reason": "Summary and companion note now identify the promised great reward after death/victory, not a promise of steadfastness; main unchanged.",
+      "sourceEvidence": "4:74 فَيُقْتَلْ أَوْ يَغْلِبْ فَسَوْفَ نُؤْتِيهِ أَجْرًا عَظِيمًا; Jalandhari شہید ہوجائے یا غلبہ پائے ... بڑا ثواب دیں گے",
+      "before": {
+        "ref": "4:74",
+        "fullAyahEasy": "तो अल्लाह की राह में वे लड़ें जो दुनिया की ज़िंदगी आख़िरत के बदले बेच देते हैं। और जो अल्लाह की राह में लड़े, फिर मारा जाए या जीत जाए, तो जल्द हम उसे बड़ा इनाम देंगे।",
+        "teacherSummary": "इस लड़ाई के संदर्भ में दुनिया से बढ़कर आख़िरत चाहने वालों को डटे रहने का वादा दिया गया है।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 9,
+            "clauseHindi": "तो अल्लाह की राह में वे लड़ें जो दुनिया की ज़िंदगी आख़िरत के बदले बेच देते हैं।",
+            "connector": "तो",
+            "note": "आयत के आसपास के युद्ध-संदर्भ को साथ पढ़ो।",
+            "links": [
+              [
+                1,
+                1,
+                "तो लड़ें जो"
+              ],
+              [
+                2,
+                2,
+                "में"
+              ],
+              [
+                3,
+                3,
+                "राह"
+              ],
+              [
+                4,
+                4,
+                "अल्लाह की"
+              ],
+              [
+                5,
+                5,
+                "वे"
+              ],
+              [
+                6,
+                6,
+                "बेच देते हैं"
+              ],
+              [
+                7,
+                7,
+                "ज़िंदगी"
+              ],
+              [
+                8,
+                8,
+                "दुनिया की"
+              ],
+              [
+                9,
+                9,
+                "आख़िरत के बदले"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "तो "
+              ],
+              [
+                4,
+                "अल्लाह की "
+              ],
+              [
+                3,
+                "राह "
+              ],
+              [
+                2,
+                "में "
+              ],
+              [
+                5,
+                "वे "
+              ],
+              [
+                1,
+                "लड़ें जो "
+              ],
+              [
+                8,
+                "दुनिया की "
+              ],
+              [
+                7,
+                "ज़िंदगी "
+              ],
+              [
+                9,
+                "आख़िरत के बदले "
+              ],
+              [
+                6,
+                "बेच देते हैं।"
+              ]
+            ]
+          },
+          {
+            "startWord": 10,
+            "endWord": 21,
+            "clauseHindi": "और जो अल्लाह की राह में लड़े, फिर मारा जाए या जीत जाए, तो जल्द हम उसे बड़ा इनाम देंगे।",
+            "connector": "और",
+            "note": "सच्ची नीयत और अल्लाह की राह के लिए किए काम का वादा है।",
+            "links": [
+              [
+                10,
+                10,
+                "और जो"
+              ],
+              [
+                11,
+                11,
+                "लड़े"
+              ],
+              [
+                12,
+                12,
+                "में"
+              ],
+              [
+                13,
+                13,
+                "राह"
+              ],
+              [
+                14,
+                14,
+                "अल्लाह की"
+              ],
+              [
+                15,
+                15,
+                "फिर मारा जाए"
+              ],
+              [
+                16,
+                16,
+                "या"
+              ],
+              [
+                17,
+                17,
+                "जीत जाए"
+              ],
+              [
+                18,
+                18,
+                "तो जल्द"
+              ],
+              [
+                19,
+                19,
+                "हम उसे देंगे"
+              ],
+              [
+                20,
+                20,
+                "इनाम"
+              ],
+              [
+                21,
+                21,
+                "बड़ा"
+              ]
+            ],
+            "hindi": [
+              [
+                10,
+                "और जो "
+              ],
+              [
+                14,
+                "अल्लाह की "
+              ],
+              [
+                13,
+                "राह "
+              ],
+              [
+                12,
+                "में "
+              ],
+              [
+                11,
+                "लड़े, "
+              ],
+              [
+                15,
+                "फिर मारा जाए "
+              ],
+              [
+                16,
+                "या "
+              ],
+              [
+                17,
+                "जीत जाए, "
+              ],
+              [
+                18,
+                "तो जल्द "
+              ],
+              [
+                19,
+                "हम उसे "
+              ],
+              [
+                21,
+                "बड़ा "
+              ],
+              [
+                20,
+                "इनाम "
+              ],
+              [
+                19,
+                "देंगे।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "after": {
+        "ref": "4:74",
+        "fullAyahEasy": "तो अल्लाह की राह में वे लड़ें जो दुनिया की ज़िंदगी आख़िरत के बदले बेच देते हैं। और जो अल्लाह की राह में लड़े, फिर मारा जाए या जीत जाए, तो जल्द हम उसे बड़ा इनाम देंगे।",
+        "teacherSummary": "अल्लाह की राह में लड़ने वाले के लिए बड़ा इनाम है, चाहे वह मारा जाए या जीत जाए।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 9,
+            "clauseHindi": "तो अल्लाह की राह में वे लड़ें जो दुनिया की ज़िंदगी आख़िरत के बदले बेच देते हैं।",
+            "connector": "तो",
+            "note": "आयत के आसपास के युद्ध-संदर्भ को साथ पढ़ो।",
+            "links": [
+              [
+                1,
+                1,
+                "तो लड़ें जो"
+              ],
+              [
+                2,
+                2,
+                "में"
+              ],
+              [
+                3,
+                3,
+                "राह"
+              ],
+              [
+                4,
+                4,
+                "अल्लाह की"
+              ],
+              [
+                5,
+                5,
+                "वे"
+              ],
+              [
+                6,
+                6,
+                "बेच देते हैं"
+              ],
+              [
+                7,
+                7,
+                "ज़िंदगी"
+              ],
+              [
+                8,
+                8,
+                "दुनिया की"
+              ],
+              [
+                9,
+                9,
+                "आख़िरत के बदले"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "तो "
+              ],
+              [
+                4,
+                "अल्लाह की "
+              ],
+              [
+                3,
+                "राह "
+              ],
+              [
+                2,
+                "में "
+              ],
+              [
+                5,
+                "वे "
+              ],
+              [
+                1,
+                "लड़ें जो "
+              ],
+              [
+                8,
+                "दुनिया की "
+              ],
+              [
+                7,
+                "ज़िंदगी "
+              ],
+              [
+                9,
+                "आख़िरत के बदले "
+              ],
+              [
+                6,
+                "बेच देते हैं।"
+              ]
+            ]
+          },
+          {
+            "startWord": 10,
+            "endWord": 21,
+            "clauseHindi": "और जो अल्लाह की राह में लड़े, फिर मारा जाए या जीत जाए, तो जल्द हम उसे बड़ा इनाम देंगे।",
+            "connector": "और",
+            "note": "मारे जाने या जीतने, दोनों हाल में बड़े इनाम का वादा है।",
+            "links": [
+              [
+                10,
+                10,
+                "और जो"
+              ],
+              [
+                11,
+                11,
+                "लड़े"
+              ],
+              [
+                12,
+                12,
+                "में"
+              ],
+              [
+                13,
+                13,
+                "राह"
+              ],
+              [
+                14,
+                14,
+                "अल्लाह की"
+              ],
+              [
+                15,
+                15,
+                "फिर मारा जाए"
+              ],
+              [
+                16,
+                16,
+                "या"
+              ],
+              [
+                17,
+                17,
+                "जीत जाए"
+              ],
+              [
+                18,
+                18,
+                "तो जल्द"
+              ],
+              [
+                19,
+                19,
+                "हम उसे देंगे"
+              ],
+              [
+                20,
+                20,
+                "इनाम"
+              ],
+              [
+                21,
+                21,
+                "बड़ा"
+              ]
+            ],
+            "hindi": [
+              [
+                10,
+                "और जो "
+              ],
+              [
+                14,
+                "अल्लाह की "
+              ],
+              [
+                13,
+                "राह "
+              ],
+              [
+                12,
+                "में "
+              ],
+              [
+                11,
+                "लड़े, "
+              ],
+              [
+                15,
+                "फिर मारा जाए "
+              ],
+              [
+                16,
+                "या "
+              ],
+              [
+                17,
+                "जीत जाए, "
+              ],
+              [
+                18,
+                "तो जल्द "
+              ],
+              [
+                19,
+                "हम उसे "
+              ],
+              [
+                21,
+                "बड़ा "
+              ],
+              [
+                20,
+                "इनाम "
+              ],
+              [
+                19,
+                "देंगे।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "changedFields": [
+        "teacherSummary",
+        "clauses"
+      ],
+      "beforeSha256": "4e9205eb490ecb8581bf761b2dfb25b3b2a4b5213349354fd24aa6adec6cceb6",
+      "afterSha256": "df7b9dadd26dfae4760f946e4e0e14122bfbedef2d03b2d05e0446aa0bb5cda1"
+    },
+    {
+      "ref": "4:94",
+      "reason": "Restore concrete spoils/war-gains meaning of maghanim, formerly reduced to generic benefits. Familiar Hindi paraphrase replaces jargon and word24 alignment is kept precise.",
+      "sourceEvidence": "4:94 فَعِندَ ٱللَّهِ مَغَانِمُ كَثِيرَةٌ; Jalandhari خدا کے نزدیک بہت سے غنیمتیں ہیں",
+      "before": {
+        "ref": "4:94",
+        "fullAyahEasy": "ऐ ईमान वालो! जब अल्लाह की राह में निकलो, तो अच्छी तरह जाँच लिया करो। और जो तुम्हें सलाम करे, उससे यह मत कहो कि तुम ईमान वाले नहीं हो, इस इरादे से कि दुनिया की ज़िंदगी का सामान पा लो। तो अल्लाह के पास बहुत-से फ़ायदे हैं। पहले तुम भी ऐसे ही थे, फिर अल्लाह ने तुम पर एहसान किया। इसलिए अच्छी तरह जाँचो। सचमुच अल्लाह तुम्हारे किए कामों की पूरी ख़बर रखने वाला है।",
+        "teacherSummary": "दुनियावी लाभ के लिए किसी के ईमान का इनकार मत करो। बात की पूरी जाँच करो।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 9,
+            "clauseHindi": "ऐ ईमान वालो! जब अल्लाह की राह में निकलो, तो अच्छी तरह जाँच लिया करो।",
+            "connector": null,
+            "note": "जल्दबाज़ी में जान का फैसला मत करो।",
+            "links": [
+              [
+                1,
+                1,
+                "ऐ"
+              ],
+              [
+                2,
+                3,
+                "ईमान वालो"
+              ],
+              [
+                4,
+                4,
+                "जब"
+              ],
+              [
+                5,
+                5,
+                "निकलो"
+              ],
+              [
+                6,
+                6,
+                "में"
+              ],
+              [
+                7,
+                7,
+                "की राह"
+              ],
+              [
+                8,
+                8,
+                "अल्लाह"
+              ],
+              [
+                9,
+                9,
+                "तो अच्छी तरह जाँच लिया करो"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "ऐ "
+              ],
+              [
+                2,
+                "ईमान वालो! "
+              ],
+              [
+                4,
+                "जब "
+              ],
+              [
+                8,
+                "अल्लाह "
+              ],
+              [
+                7,
+                "की राह "
+              ],
+              [
+                6,
+                "में "
+              ],
+              [
+                5,
+                "निकलो, "
+              ],
+              [
+                9,
+                "तो अच्छी तरह जाँच लिया करो।"
+              ]
+            ]
+          },
+          {
+            "startWord": 10,
+            "endWord": 21,
+            "clauseHindi": "और जो तुम्हें सलाम करे, उससे यह मत कहो कि तुम ईमान वाले नहीं हो, इस इरादे से कि दुनिया की ज़िंदगी का सामान पा लो।",
+            "connector": "और",
+            "note": "माल की चाह किसी की गवाही ठुकराने का आधार नहीं है।",
+            "links": [
+              [
+                10,
+                10,
+                "और मत"
+              ],
+              [
+                11,
+                11,
+                "यह कहो"
+              ],
+              [
+                12,
+                12,
+                "जो उससे"
+              ],
+              [
+                13,
+                13,
+                "करे"
+              ],
+              [
+                14,
+                14,
+                "तुम्हें"
+              ],
+              [
+                15,
+                15,
+                "सलाम"
+              ],
+              [
+                16,
+                16,
+                "तुम नहीं हो"
+              ],
+              [
+                17,
+                17,
+                "ईमान वाले"
+              ],
+              [
+                18,
+                18,
+                "इस इरादे से कि पा लो"
+              ],
+              [
+                19,
+                19,
+                "सामान"
+              ],
+              [
+                20,
+                20,
+                "की ज़िंदगी का"
+              ],
+              [
+                21,
+                21,
+                "दुनिया"
+              ]
+            ],
+            "hindi": [
+              [
+                10,
+                "और "
+              ],
+              [
+                12,
+                "जो "
+              ],
+              [
+                14,
+                "तुम्हें "
+              ],
+              [
+                15,
+                "सलाम "
+              ],
+              [
+                13,
+                "करे, "
+              ],
+              [
+                12,
+                "उससे "
+              ],
+              [
+                11,
+                "यह "
+              ],
+              [
+                10,
+                "मत "
+              ],
+              [
+                11,
+                "कहो "
+              ],
+              [
+                0,
+                "कि "
+              ],
+              [
+                16,
+                "तुम "
+              ],
+              [
+                17,
+                "ईमान वाले "
+              ],
+              [
+                16,
+                "नहीं हो, "
+              ],
+              [
+                18,
+                "इस इरादे से कि "
+              ],
+              [
+                21,
+                "दुनिया "
+              ],
+              [
+                20,
+                "की ज़िंदगी का "
+              ],
+              [
+                19,
+                "सामान "
+              ],
+              [
+                18,
+                "पा लो।"
+              ]
+            ]
+          },
+          {
+            "startWord": 22,
+            "endWord": 25,
+            "clauseHindi": "तो अल्लाह के पास बहुत-से फ़ायदे हैं।",
+            "connector": "तो",
+            "note": "गलत लाभ की चाह छोड़ो।",
+            "links": [
+              [
+                22,
+                22,
+                "तो के पास"
+              ],
+              [
+                23,
+                23,
+                "अल्लाह"
+              ],
+              [
+                24,
+                24,
+                "फ़ायदे हैं"
+              ],
+              [
+                25,
+                25,
+                "बहुत-से"
+              ]
+            ],
+            "hindi": [
+              [
+                22,
+                "तो "
+              ],
+              [
+                23,
+                "अल्लाह "
+              ],
+              [
+                22,
+                "के पास "
+              ],
+              [
+                25,
+                "बहुत-से "
+              ],
+              [
+                24,
+                "फ़ायदे हैं।"
+              ]
+            ]
+          },
+          {
+            "startWord": 26,
+            "endWord": 39,
+            "clauseHindi": "पहले तुम भी ऐसे ही थे, फिर अल्लाह ने तुम पर एहसान किया। इसलिए अच्छी तरह जाँचो। सचमुच अल्लाह तुम्हारे किए कामों की पूरी ख़बर रखने वाला है।",
+            "connector": null,
+            "note": "अपने पहले हाल को याद करके दूसरों पर जल्द फैसला न करो।",
+            "links": [
+              [
+                26,
+                26,
+                "ऐसे ही"
+              ],
+              [
+                27,
+                27,
+                "तुम भी थे"
+              ],
+              [
+                28,
+                29,
+                "पहले"
+              ],
+              [
+                30,
+                30,
+                "फिर एहसान किया"
+              ],
+              [
+                31,
+                31,
+                "अल्लाह ने"
+              ],
+              [
+                32,
+                32,
+                "तुम पर"
+              ],
+              [
+                33,
+                33,
+                "इसलिए अच्छी तरह जाँचो"
+              ],
+              [
+                34,
+                34,
+                "सचमुच"
+              ],
+              [
+                35,
+                35,
+                "अल्लाह"
+              ],
+              [
+                36,
+                36,
+                "है"
+              ],
+              [
+                37,
+                37,
+                "की"
+              ],
+              [
+                38,
+                38,
+                "तुम्हारे किए कामों"
+              ],
+              [
+                39,
+                39,
+                "पूरी ख़बर रखने वाला"
+              ]
+            ],
+            "hindi": [
+              [
+                28,
+                "पहले "
+              ],
+              [
+                27,
+                "तुम भी "
+              ],
+              [
+                26,
+                "ऐसे ही "
+              ],
+              [
+                27,
+                "थे, "
+              ],
+              [
+                30,
+                "फिर "
+              ],
+              [
+                31,
+                "अल्लाह ने "
+              ],
+              [
+                32,
+                "तुम पर "
+              ],
+              [
+                30,
+                "एहसान किया। "
+              ],
+              [
+                33,
+                "इसलिए अच्छी तरह जाँचो। "
+              ],
+              [
+                34,
+                "सचमुच "
+              ],
+              [
+                35,
+                "अल्लाह "
+              ],
+              [
+                38,
+                "तुम्हारे किए कामों "
+              ],
+              [
+                37,
+                "की "
+              ],
+              [
+                39,
+                "पूरी ख़बर रखने वाला "
+              ],
+              [
+                36,
+                "है।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "after": {
+        "ref": "4:94",
+        "fullAyahEasy": "ऐ ईमान वालो! जब अल्लाह की राह में निकलो, तो अच्छी तरह जाँच लिया करो। और जो तुम्हें सलाम करे, उससे यह मत कहो कि तुम ईमान वाले नहीं हो, इस इरादे से कि दुनिया की ज़िंदगी का सामान पा लो। तो अल्लाह के पास लड़ाई में मिलने वाला बहुत-सा माल है। पहले तुम भी ऐसे ही थे, फिर अल्लाह ने तुम पर एहसान किया। इसलिए अच्छी तरह जाँचो। सचमुच अल्लाह तुम्हारे किए कामों की पूरी ख़बर रखने वाला है।",
+        "teacherSummary": "दुनियावी लाभ के लिए किसी के ईमान का इनकार मत करो। बात की पूरी जाँच करो।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 9,
+            "clauseHindi": "ऐ ईमान वालो! जब अल्लाह की राह में निकलो, तो अच्छी तरह जाँच लिया करो।",
+            "connector": null,
+            "note": "जल्दबाज़ी में जान का फैसला मत करो।",
+            "links": [
+              [
+                1,
+                1,
+                "ऐ"
+              ],
+              [
+                2,
+                3,
+                "ईमान वालो"
+              ],
+              [
+                4,
+                4,
+                "जब"
+              ],
+              [
+                5,
+                5,
+                "निकलो"
+              ],
+              [
+                6,
+                6,
+                "में"
+              ],
+              [
+                7,
+                7,
+                "की राह"
+              ],
+              [
+                8,
+                8,
+                "अल्लाह"
+              ],
+              [
+                9,
+                9,
+                "तो अच्छी तरह जाँच लिया करो"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "ऐ "
+              ],
+              [
+                2,
+                "ईमान वालो! "
+              ],
+              [
+                4,
+                "जब "
+              ],
+              [
+                8,
+                "अल्लाह "
+              ],
+              [
+                7,
+                "की राह "
+              ],
+              [
+                6,
+                "में "
+              ],
+              [
+                5,
+                "निकलो, "
+              ],
+              [
+                9,
+                "तो अच्छी तरह जाँच लिया करो।"
+              ]
+            ]
+          },
+          {
+            "startWord": 10,
+            "endWord": 21,
+            "clauseHindi": "और जो तुम्हें सलाम करे, उससे यह मत कहो कि तुम ईमान वाले नहीं हो, इस इरादे से कि दुनिया की ज़िंदगी का सामान पा लो।",
+            "connector": "और",
+            "note": "माल की चाह किसी की गवाही ठुकराने का आधार नहीं है।",
+            "links": [
+              [
+                10,
+                10,
+                "और मत"
+              ],
+              [
+                11,
+                11,
+                "यह कहो"
+              ],
+              [
+                12,
+                12,
+                "जो उससे"
+              ],
+              [
+                13,
+                13,
+                "करे"
+              ],
+              [
+                14,
+                14,
+                "तुम्हें"
+              ],
+              [
+                15,
+                15,
+                "सलाम"
+              ],
+              [
+                16,
+                16,
+                "तुम नहीं हो"
+              ],
+              [
+                17,
+                17,
+                "ईमान वाले"
+              ],
+              [
+                18,
+                18,
+                "इस इरादे से कि पा लो"
+              ],
+              [
+                19,
+                19,
+                "सामान"
+              ],
+              [
+                20,
+                20,
+                "की ज़िंदगी का"
+              ],
+              [
+                21,
+                21,
+                "दुनिया"
+              ]
+            ],
+            "hindi": [
+              [
+                10,
+                "और "
+              ],
+              [
+                12,
+                "जो "
+              ],
+              [
+                14,
+                "तुम्हें "
+              ],
+              [
+                15,
+                "सलाम "
+              ],
+              [
+                13,
+                "करे, "
+              ],
+              [
+                12,
+                "उससे "
+              ],
+              [
+                11,
+                "यह "
+              ],
+              [
+                10,
+                "मत "
+              ],
+              [
+                11,
+                "कहो "
+              ],
+              [
+                0,
+                "कि "
+              ],
+              [
+                16,
+                "तुम "
+              ],
+              [
+                17,
+                "ईमान वाले "
+              ],
+              [
+                16,
+                "नहीं हो, "
+              ],
+              [
+                18,
+                "इस इरादे से कि "
+              ],
+              [
+                21,
+                "दुनिया "
+              ],
+              [
+                20,
+                "की ज़िंदगी का "
+              ],
+              [
+                19,
+                "सामान "
+              ],
+              [
+                18,
+                "पा लो।"
+              ]
+            ]
+          },
+          {
+            "startWord": 22,
+            "endWord": 25,
+            "clauseHindi": "तो अल्लाह के पास लड़ाई में मिलने वाला बहुत-सा माल है।",
+            "connector": "तो",
+            "note": "यहाँ लड़ाई में मिलने वाले माल का ज़िक्र है। गलत लाभ की चाह छोड़ो।",
+            "links": [
+              [
+                22,
+                22,
+                "तो के पास"
+              ],
+              [
+                23,
+                23,
+                "अल्लाह"
+              ],
+              [
+                24,
+                24,
+                "लड़ाई में मिलने वाला माल है"
+              ],
+              [
+                25,
+                25,
+                "बहुत-सा"
+              ]
+            ],
+            "hindi": [
+              [
+                22,
+                "तो "
+              ],
+              [
+                23,
+                "अल्लाह "
+              ],
+              [
+                22,
+                "के पास "
+              ],
+              [
+                24,
+                "लड़ाई में मिलने वाला "
+              ],
+              [
+                25,
+                "बहुत-सा "
+              ],
+              [
+                24,
+                "माल है।"
+              ]
+            ]
+          },
+          {
+            "startWord": 26,
+            "endWord": 39,
+            "clauseHindi": "पहले तुम भी ऐसे ही थे, फिर अल्लाह ने तुम पर एहसान किया। इसलिए अच्छी तरह जाँचो। सचमुच अल्लाह तुम्हारे किए कामों की पूरी ख़बर रखने वाला है।",
+            "connector": null,
+            "note": "अपने पहले हाल को याद करके दूसरों पर जल्द फैसला न करो।",
+            "links": [
+              [
+                26,
+                26,
+                "ऐसे ही"
+              ],
+              [
+                27,
+                27,
+                "तुम भी थे"
+              ],
+              [
+                28,
+                29,
+                "पहले"
+              ],
+              [
+                30,
+                30,
+                "फिर एहसान किया"
+              ],
+              [
+                31,
+                31,
+                "अल्लाह ने"
+              ],
+              [
+                32,
+                32,
+                "तुम पर"
+              ],
+              [
+                33,
+                33,
+                "इसलिए अच्छी तरह जाँचो"
+              ],
+              [
+                34,
+                34,
+                "सचमुच"
+              ],
+              [
+                35,
+                35,
+                "अल्लाह"
+              ],
+              [
+                36,
+                36,
+                "है"
+              ],
+              [
+                37,
+                37,
+                "की"
+              ],
+              [
+                38,
+                38,
+                "तुम्हारे किए कामों"
+              ],
+              [
+                39,
+                39,
+                "पूरी ख़बर रखने वाला"
+              ]
+            ],
+            "hindi": [
+              [
+                28,
+                "पहले "
+              ],
+              [
+                27,
+                "तुम भी "
+              ],
+              [
+                26,
+                "ऐसे ही "
+              ],
+              [
+                27,
+                "थे, "
+              ],
+              [
+                30,
+                "फिर "
+              ],
+              [
+                31,
+                "अल्लाह ने "
+              ],
+              [
+                32,
+                "तुम पर "
+              ],
+              [
+                30,
+                "एहसान किया। "
+              ],
+              [
+                33,
+                "इसलिए अच्छी तरह जाँचो। "
+              ],
+              [
+                34,
+                "सचमुच "
+              ],
+              [
+                35,
+                "अल्लाह "
+              ],
+              [
+                38,
+                "तुम्हारे किए कामों "
+              ],
+              [
+                37,
+                "की "
+              ],
+              [
+                39,
+                "पूरी ख़बर रखने वाला "
+              ],
+              [
+                36,
+                "है।"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "changedFields": [
+        "fullAyahEasy",
+        "clauses"
+      ],
+      "beforeSha256": "f0a73188debbd6383dcc32eb178e2ffe568e108b870437a7822000bbd6891b08",
+      "afterSha256": "45f3e0a859268d056ecb944afb9e4a76685fb322bc5fab4fa1ed64999c677efb"
+    },
+    {
+      "ref": "4:168",
+      "reason": "Summary restores the negative force before forgiveness and right guidance; main already has both negations and remains unchanged.",
+      "sourceEvidence": "4:168 لَمْ يَكُنِ ٱللَّهُ لِيَغْفِرَ لَهُمْ وَلَا لِيَهْدِيَهُمْ طَرِيقًا; Jalandhari نہ تو بخشے گا ... نہ انہیں رستہ",
+      "before": {
+        "ref": "4:168",
+        "fullAyahEasy": "सचमुच जिन्होंने इनकार किया और ज़ुल्म किया, अल्लाह उन्हें माफ़ करने वाला नहीं है और न कोई रास्ता दिखाने वाला—",
+        "teacherSummary": "इनकार और ज़ुल्म पर टिके रहने वालों के लिए माफ़ी और सही रास्ते की चेतावनी है।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 12,
+            "clauseHindi": "सचमुच जिन्होंने इनकार किया और ज़ुल्म किया, अल्लाह उन्हें माफ़ करने वाला नहीं है और न कोई रास्ता दिखाने वाला—",
+            "connector": null,
+            "note": "अगली आयत इस रास्ते की बात पूरी करती है।",
+            "links": [
+              [
+                1,
+                1,
+                "सचमुच"
+              ],
+              [
+                2,
+                2,
+                "जिन्होंने"
+              ],
+              [
+                3,
+                3,
+                "इनकार किया"
+              ],
+              [
+                4,
+                4,
+                "और ज़ुल्म किया"
+              ],
+              [
+                5,
+                5,
+                "नहीं"
+              ],
+              [
+                6,
+                6,
+                "है"
+              ],
+              [
+                7,
+                7,
+                "अल्लाह"
+              ],
+              [
+                8,
+                8,
+                "माफ़ करने वाला"
+              ],
+              [
+                9,
+                9,
+                "उन्हें"
+              ],
+              [
+                10,
+                10,
+                "और न"
+              ],
+              [
+                11,
+                11,
+                "दिखाने वाला"
+              ],
+              [
+                12,
+                12,
+                "कोई रास्ता"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "सचमुच "
+              ],
+              [
+                2,
+                "जिन्होंने "
+              ],
+              [
+                3,
+                "इनकार किया "
+              ],
+              [
+                4,
+                "और ज़ुल्म किया, "
+              ],
+              [
+                7,
+                "अल्लाह "
+              ],
+              [
+                9,
+                "उन्हें "
+              ],
+              [
+                8,
+                "माफ़ करने वाला "
+              ],
+              [
+                5,
+                "नहीं "
+              ],
+              [
+                6,
+                "है "
+              ],
+              [
+                10,
+                "और न "
+              ],
+              [
+                12,
+                "कोई रास्ता "
+              ],
+              [
+                11,
+                "दिखाने वाला—"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "after": {
+        "ref": "4:168",
+        "fullAyahEasy": "सचमुच जिन्होंने इनकार किया और ज़ुल्म किया, अल्लाह उन्हें माफ़ करने वाला नहीं है और न कोई रास्ता दिखाने वाला—",
+        "teacherSummary": "इनकार और ज़ुल्म पर टिके रहने वालों को माफ़ी और सही रास्ता न मिलने की चेतावनी है।",
+        "clauses": [
+          {
+            "startWord": 1,
+            "endWord": 12,
+            "clauseHindi": "सचमुच जिन्होंने इनकार किया और ज़ुल्म किया, अल्लाह उन्हें माफ़ करने वाला नहीं है और न कोई रास्ता दिखाने वाला—",
+            "connector": null,
+            "note": "अगली आयत इस रास्ते की बात पूरी करती है।",
+            "links": [
+              [
+                1,
+                1,
+                "सचमुच"
+              ],
+              [
+                2,
+                2,
+                "जिन्होंने"
+              ],
+              [
+                3,
+                3,
+                "इनकार किया"
+              ],
+              [
+                4,
+                4,
+                "और ज़ुल्म किया"
+              ],
+              [
+                5,
+                5,
+                "नहीं"
+              ],
+              [
+                6,
+                6,
+                "है"
+              ],
+              [
+                7,
+                7,
+                "अल्लाह"
+              ],
+              [
+                8,
+                8,
+                "माफ़ करने वाला"
+              ],
+              [
+                9,
+                9,
+                "उन्हें"
+              ],
+              [
+                10,
+                10,
+                "और न"
+              ],
+              [
+                11,
+                11,
+                "दिखाने वाला"
+              ],
+              [
+                12,
+                12,
+                "कोई रास्ता"
+              ]
+            ],
+            "hindi": [
+              [
+                1,
+                "सचमुच "
+              ],
+              [
+                2,
+                "जिन्होंने "
+              ],
+              [
+                3,
+                "इनकार किया "
+              ],
+              [
+                4,
+                "और ज़ुल्म किया, "
+              ],
+              [
+                7,
+                "अल्लाह "
+              ],
+              [
+                9,
+                "उन्हें "
+              ],
+              [
+                8,
+                "माफ़ करने वाला "
+              ],
+              [
+                5,
+                "नहीं "
+              ],
+              [
+                6,
+                "है "
+              ],
+              [
+                10,
+                "और न "
+              ],
+              [
+                12,
+                "कोई रास्ता "
+              ],
+              [
+                11,
+                "दिखाने वाला—"
+              ]
+            ]
+          }
+        ],
+        "authoringStatus": "AI_SOURCE_COMPARED_MANUALLY_ALIGNED"
+      },
+      "changedFields": [
+        "teacherSummary"
+      ],
+      "beforeSha256": "e8c604655d02b65a9ccfff623a5c54abf138f333bdf3abd19cb6af86f7e1837f",
+      "afterSha256": "5678f5fb2b845ba55710a629f16d16e1f530a0a3153c25280068cc1af5a3b815"
+    }
+  ],
+  "retainedChoices": [
+    {
+      "refs": [
+        "3:2"
+      ],
+      "choice": "Al-Qayyum meaning retained from Arabic despite abbreviated Jalandhari."
+    },
+    {
+      "refs": [
+        "3:7"
+      ],
+      "choice": "Stop-after-Allah reading for knowledge of tawil retained."
+    },
+    {
+      "refs": [
+        "3:13"
+      ],
+      "choice": "Double-seeing pronoun reading matching Jalandhari retained."
+    },
+    {
+      "refs": [
+        "3:20",
+        "3:75"
+      ],
+      "choice": "Ummiyyin as community without earlier scripture retained."
+    },
+    {
+      "refs": [
+        "3:36"
+      ],
+      "choice": "Urdu parenthetical female-weakness explanation not imported into Arabic gender comparison."
+    },
+    {
+      "refs": [
+        "3:48"
+      ],
+      "choice": "Al-kitab as literacy matches Jalandhari; main retained."
+    },
+    {
+      "refs": [
+        "3:55"
+      ],
+      "choice": "Mutawaffika as taking Jesus; no death/sleep chronology resolution inserted."
+    },
+    {
+      "refs": [
+        "3:73"
+      ],
+      "choice": "Quoted speech division follows Jalandhari interpretation."
+    },
+    {
+      "refs": [
+        "3:140"
+      ],
+      "choice": "Shuhada as witnesses matches Jalandhari; martyr alternative not silently inserted."
+    },
+    {
+      "refs": [
+        "4:5",
+        "4:6"
+      ],
+      "choice": "Your property and test follow Arabic despite different Urdu phrasing."
+    },
+    {
+      "refs": [
+        "4:11"
+      ],
+      "choice": "Two-or-more daughters is established legal rendering, supported by Jalandhari parenthesis; literal above two documented."
+    },
+    {
+      "refs": [
+        "4:12",
+        "4:176"
+      ],
+      "choice": "Kalala as no descendants/father, not no mother; existing maternal sibling note for4:12 read and retained."
+    },
+    {
+      "refs": [
+        "4:16"
+      ],
+      "choice": "Masculine dual as two people preserves possible referents."
+    },
+    {
+      "refs": [
+        "4:19"
+      ],
+      "choice": "Exception follows Arabic despite contrary-looking Jalandhari parenthesis."
+    },
+    {
+      "refs": [
+        "4:25"
+      ],
+      "choice": "Plural ownership read communally in context of permission of owners, not individual marriage to own slave."
+    },
+    {
+      "refs": [
+        "4:34"
+      ],
+      "choice": "Responsible-maintainers and traditional strike reading retained; separately attributed hadith/context notes read but not re-authenticated."
+    },
+    {
+      "refs": [
+        "4:35"
+      ],
+      "choice": "Dual desire for reconciliation not forced to spouses versus arbitrators."
+    },
+    {
+      "refs": [
+        "4:43"
+      ],
+      "choice": "Prayer-place passage reading retained with traveler alternative disclosed; sexual contact reading retained; Saheeh/Omari full references checked."
+    },
+    {
+      "refs": [
+        "4:46"
+      ],
+      "choice": "Little belief supported by Saheeh footnote191 and Omari; few believers alternative disclosed."
+    },
+    {
+      "refs": [
+        "4:118"
+      ],
+      "choice": "Share of servants as followers follows Arabic, rather than Urdu monetary-offering parenthetical."
+    },
+    {
+      "refs": [
+        "4:127"
+      ],
+      "choice": "Desire to marry follows Jalandhari; unwilling-to-marry alternative not imposed."
+    },
+    {
+      "refs": [
+        "4:155"
+      ],
+      "choice": "Supplied curse consequence is explicitly documented ellipsis resolution; alternative connection to4:160 disclosed."
+    },
+    {
+      "refs": [
+        "4:159"
+      ],
+      "choice": "Before Jesus death antecedent retained; before each scriptural-person death alternative disclosed."
+    }
+  ],
+  "limits": [
+    "Every full Hindi main verse and teacher summary in3:1–200 and4:1–176 was actually read against full Arabic and full Jalandhari. Batches record actual review, not hash-based semantic claims.",
+    "Existing notes/metadata were inspected for changed rows and selected interpretive ambiguities. Unchanged individual word glosses, all notes and every token were not independently semantically re-audited; all owned rows passed structural link/coverage checks.",
+    "No claim that one disclosed interpretive/legal reading is uniquely correct.",
+    "Fresh Jalandhari identical-text confirmation supplied by parent with retrieval SHA256; agent read identical archived rows rather than independently downloading.",
+    "No generated assets, full build, APK, remote publication or device tests performed by this agent in this task."
+  ],
+  "pendingFindings": [],
+  "freshReferenceConfirmation": "Root retrieved Tanzil ur.jalandhry SHA256 c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a and confirmed all Surah3–4 archived rows match exactly.",
+  "additionalReadReferences": [
+    {
+      "file": "source-vault/translations/english_saheeh.json",
+      "refs": [
+        "4:43",
+        "4:46"
+      ],
+      "parts": [
+        "full text",
+        "full footnotes"
+      ],
+      "finding": "Passing prayer place supported at 4:43; little belief alternative explicitly in 4:46 footnote191."
+    },
+    {
+      "file": "source-vault/translations/hindi_omari.json",
+      "refs": [
+        "4:43",
+        "4:46"
+      ],
+      "parts": [
+        "full text",
+        "full footnotes"
+      ],
+      "finding": "Both selected existing Hindi readings supported; no forced replacement with Jalandhari alternative."
+    }
+  ],
+  "sourceFileSha256After": {
+    "3": "49aa30a69a79fc115506cb6da309d48c0e2e4b2044e302bc064ac7fe9ac71521",
+    "4": "a1ea159c9c28a7ac0e509af808bb9c320c03e57d10b9ae2dc7400cd74f7a331d"
+  },
+  "validation": {
+    "method": "Read-only canonical_words and check_row on exclusively owned Surahs 3–4; no generated assets/builds or remote changes.",
+    "result": "PASS",
+    "counts": {
+      "clauses": 794,
+      "groups": 6870,
+      "pendingClauses": 0,
+      "rows": 376
+    },
+    "oneAyahPerLine": true,
+    "unchangedOtherSourceRows": 369,
+    "changedRows": 7,
+    "changedMainParagraphRefs": [
+      "3:15",
+      "3:34",
+      "4:94"
+    ],
+    "summaryOnlyRefs": [
+      "3:48",
+      "3:180",
+      "4:74",
+      "4:168"
+    ],
+    "ledgerBeforeAfterMatchesFiles": true
+  },
+  "referenceFileSha256": {
+    "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9",
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/translations/english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439",
+    "source-vault/translations/hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a"
+  },
+  "reviewDate": "2026-12-04",
+  "actualReadRefs": [
+    "3:1",
+    "3:2",
+    "3:3",
+    "3:4",
+    "3:5",
+    "3:6",
+    "3:7",
+    "3:8",
+    "3:9",
+    "3:10",
+    "3:11",
+    "3:12",
+    "3:13",
+    "3:14",
+    "3:15",
+    "3:16",
+    "3:17",
+    "3:18",
+    "3:19",
+    "3:20",
+    "3:21",
+    "3:22",
+    "3:23",
+    "3:24",
+    "3:25",
+    "3:26",
+    "3:27",
+    "3:28",
+    "3:29",
+    "3:30",
+    "3:31",
+    "3:32",
+    "3:33",
+    "3:34",
+    "3:35",
+    "3:36",
+    "3:37",
+    "3:38",
+    "3:39",
+    "3:40",
+    "3:41",
+    "3:42",
+    "3:43",
+    "3:44",
+    "3:45",
+    "3:46",
+    "3:47",
+    "3:48",
+    "3:49",
+    "3:50",
+    "3:51",
+    "3:52",
+    "3:53",
+    "3:54",
+    "3:55",
+    "3:56",
+    "3:57",
+    "3:58",
+    "3:59",
+    "3:60",
+    "3:61",
+    "3:62",
+    "3:63",
+    "3:64",
+    "3:65",
+    "3:66",
+    "3:67",
+    "3:68",
+    "3:69",
+    "3:70",
+    "3:71",
+    "3:72",
+    "3:73",
+    "3:74",
+    "3:75",
+    "3:76",
+    "3:77",
+    "3:78",
+    "3:79",
+    "3:80",
+    "3:81",
+    "3:82",
+    "3:83",
+    "3:84",
+    "3:85",
+    "3:86",
+    "3:87",
+    "3:88",
+    "3:89",
+    "3:90",
+    "3:91",
+    "3:92",
+    "3:93",
+    "3:94",
+    "3:95",
+    "3:96",
+    "3:97",
+    "3:98",
+    "3:99",
+    "3:100",
+    "3:101",
+    "3:102",
+    "3:103",
+    "3:104",
+    "3:105",
+    "3:106",
+    "3:107",
+    "3:108",
+    "3:109",
+    "3:110",
+    "3:111",
+    "3:112",
+    "3:113",
+    "3:114",
+    "3:115",
+    "3:116",
+    "3:117",
+    "3:118",
+    "3:119",
+    "3:120",
+    "3:121",
+    "3:122",
+    "3:123",
+    "3:124",
+    "3:125",
+    "3:126",
+    "3:127",
+    "3:128",
+    "3:129",
+    "3:130",
+    "3:131",
+    "3:132",
+    "3:133",
+    "3:134",
+    "3:135",
+    "3:136",
+    "3:137",
+    "3:138",
+    "3:139",
+    "3:140",
+    "3:141",
+    "3:142",
+    "3:143",
+    "3:144",
+    "3:145",
+    "3:146",
+    "3:147",
+    "3:148",
+    "3:149",
+    "3:150",
+    "3:151",
+    "3:152",
+    "3:153",
+    "3:154",
+    "3:155",
+    "3:156",
+    "3:157",
+    "3:158",
+    "3:159",
+    "3:160",
+    "3:161",
+    "3:162",
+    "3:163",
+    "3:164",
+    "3:165",
+    "3:166",
+    "3:167",
+    "3:168",
+    "3:169",
+    "3:170",
+    "3:171",
+    "3:172",
+    "3:173",
+    "3:174",
+    "3:175",
+    "3:176",
+    "3:177",
+    "3:178",
+    "3:179",
+    "3:180",
+    "3:181",
+    "3:182",
+    "3:183",
+    "3:184",
+    "3:185",
+    "3:186",
+    "3:187",
+    "3:188",
+    "3:189",
+    "3:190",
+    "3:191",
+    "3:192",
+    "3:193",
+    "3:194",
+    "3:195",
+    "3:196",
+    "3:197",
+    "3:198",
+    "3:199",
+    "3:200",
+    "4:1",
+    "4:2",
+    "4:3",
+    "4:4",
+    "4:5",
+    "4:6",
+    "4:7",
+    "4:8",
+    "4:9",
+    "4:10",
+    "4:11",
+    "4:12",
+    "4:13",
+    "4:14",
+    "4:15",
+    "4:16",
+    "4:17",
+    "4:18",
+    "4:19",
+    "4:20",
+    "4:21",
+    "4:22",
+    "4:23",
+    "4:24",
+    "4:25",
+    "4:26",
+    "4:27",
+    "4:28",
+    "4:29",
+    "4:30",
+    "4:31",
+    "4:32",
+    "4:33",
+    "4:34",
+    "4:35",
+    "4:36",
+    "4:37",
+    "4:38",
+    "4:39",
+    "4:40",
+    "4:41",
+    "4:42",
+    "4:43",
+    "4:44",
+    "4:45",
+    "4:46",
+    "4:47",
+    "4:48",
+    "4:49",
+    "4:50",
+    "4:51",
+    "4:52",
+    "4:53",
+    "4:54",
+    "4:55",
+    "4:56",
+    "4:57",
+    "4:58",
+    "4:59",
+    "4:60",
+    "4:61",
+    "4:62",
+    "4:63",
+    "4:64",
+    "4:65",
+    "4:66",
+    "4:67",
+    "4:68",
+    "4:69",
+    "4:70",
+    "4:71",
+    "4:72",
+    "4:73",
+    "4:74",
+    "4:75",
+    "4:76",
+    "4:77",
+    "4:78",
+    "4:79",
+    "4:80",
+    "4:81",
+    "4:82",
+    "4:83",
+    "4:84",
+    "4:85",
+    "4:86",
+    "4:87",
+    "4:88",
+    "4:89",
+    "4:90",
+    "4:91",
+    "4:92",
+    "4:93",
+    "4:94",
+    "4:95",
+    "4:96",
+    "4:97",
+    "4:98",
+    "4:99",
+    "4:100",
+    "4:101",
+    "4:102",
+    "4:103",
+    "4:104",
+    "4:105",
+    "4:106",
+    "4:107",
+    "4:108",
+    "4:109",
+    "4:110",
+    "4:111",
+    "4:112",
+    "4:113",
+    "4:114",
+    "4:115",
+    "4:116",
+    "4:117",
+    "4:118",
+    "4:119",
+    "4:120",
+    "4:121",
+    "4:122",
+    "4:123",
+    "4:124",
+    "4:125",
+    "4:126",
+    "4:127",
+    "4:128",
+    "4:129",
+    "4:130",
+    "4:131",
+    "4:132",
+    "4:133",
+    "4:134",
+    "4:135",
+    "4:136",
+    "4:137",
+    "4:138",
+    "4:139",
+    "4:140",
+    "4:141",
+    "4:142",
+    "4:143",
+    "4:144",
+    "4:145",
+    "4:146",
+    "4:147",
+    "4:148",
+    "4:149",
+    "4:150",
+    "4:151",
+    "4:152",
+    "4:153",
+    "4:154",
+    "4:155",
+    "4:156",
+    "4:157",
+    "4:158",
+    "4:159",
+    "4:160",
+    "4:161",
+    "4:162",
+    "4:163",
+    "4:164",
+    "4:165",
+    "4:166",
+    "4:167",
+    "4:168",
+    "4:169",
+    "4:170",
+    "4:171",
+    "4:172",
+    "4:173",
+    "4:174",
+    "4:175",
+    "4:176"
+  ],
+  "independentCrossReview": "docs/easy-hindi-reviews/1-10-fresh-cross-review-003-004-008-010.json",
+  "integrationReport": "docs/easy-hindi-reviews/1-10-fresh-integration.json"
+}

@@ -5,10 +5,13 @@ These tests exercise risks that can silently show a different Arabic word, break
 Hindi reading order, or hide unfinished content. They do not assert theological review.
 """
 import unittest
+import copy
+import json
+import re
 from easy_hindi_markup import parse_clause
 from validate_easy_hindi import InvalidContent, canonical_words, check_row
-from build_easy_hindi import expanded
-from easy_hindi_notes import lexical, enrich
+from build_easy_hindi import ROOT, expanded
+from easy_hindi_notes import lexical, enrich, key
 from easy_hindi_clauses import refine
 
 class AlignmentReleaseGate(unittest.TestCase):
@@ -159,6 +162,39 @@ class AlignmentReleaseGate(unittest.TestCase):
             base, note = lexical(form)
             self.assertNotIn('अल्लाह', note)
             self.assertNotEqual(base, 'सब जानने वाला')
+
+    def test_reviewed_god_name_links_do_not_absorb_human_subjects(self):
+        # A paragraph can be correct while tapping Allah wrongly teaches वे/तुम.
+        # This catches the actual data error found in the first ten juz.
+        pronoun = re.compile(r'(?<!\S)(?:वे|वह|तुम|हम|हमने|तुमने|उन्होंने)(?!\S)')
+        for surah in range(2, 10):
+            rows = json.loads((ROOT/f'source-vault/easy-hindi/surah-{surah:03}.json').read_text())
+            for row in rows:
+                if surah == 9 and int(row['ref'].split(':')[1]) > 92:
+                    continue
+                for clause in row['clauses']:
+                    for first, last, gloss, *notes in clause['links']:
+                        if first == last and key(self.canonical[row['ref']][first-1]) in {'الله','والله','بالله','لله'}:
+                            with self.subTest(ref=row['ref'], word=first):
+                                self.assertIsNone(pronoun.search(gloss), gloss)
+
+    def test_reviewed_verb_subjects_survive_clause_and_export_compilation(self):
+        # Both directions of a tap use the same group. A subject must stay on its
+        # verb after clause splitting/enrichment, not leak onto a nearby name.
+        cases = [('3:157',2,'तुम'), ('5:106',32,'वे'), ('5:106',37,'हम'),
+                 ('5:107',15,'वे'), ('5:107',22,'हमने'), ('9:61',12,'वे')]
+        for ref, word, pronoun in cases:
+            surah, ayah = map(int, ref.split(':'))
+            source = json.loads((ROOT/f'source-vault/easy-hindi/surah-{surah:03}.json').read_text())[ayah-1]
+            row = enrich(refine(copy.deepcopy(source)), self.canonical[ref])
+            result = expanded(row, self.canonical[ref])
+            check_row(result, self.canonical)
+            arabic = {token['id']:token for clause in result['clauses'] for token in clause['arTokens']}
+            hindi = [token['text'] for clause in result['clauses'] for token in clause['hiTokens']
+                     if token['linkId'] == f'w{word}']
+            with self.subTest(ref=ref, word=word):
+                self.assertRegex(arabic[f'w{word}']['contextMeaning'], rf'(?<!\S){pronoun}(?!\S)')
+                self.assertRegex(' '.join(hindi), rf'(?<!\S){pronoun}(?!\S)')
 
     def test_unknown_member_base_is_explicitly_a_phrase_fallback(self):
         words = self.canonical['6:16']

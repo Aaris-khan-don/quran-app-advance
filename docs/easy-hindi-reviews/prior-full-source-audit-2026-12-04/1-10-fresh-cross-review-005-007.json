@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "status": "COMPLETE_ALL_CHANGED_ROWS_ACCEPTED_AFTER_ONE_RESOLVED_ALIGNMENT_REVISION",
+  "reviewer": "review_integration",
+  "scope": "Independent cross-review of every changed source row in Surahs5–7 against synthetic local HEAD matching actual main f172ea7479956895045310f427595b9d2011db11",
+  "reviewDate": "2026-12-04",
+  "reviewedRows": [
+    {
+      "ref": "5:72",
+      "baselineRowSha256": "4e0eee72a3bf9178edcef16b58e6b5b7d2ba40a49cd2b7b389bdad603c1f3782",
+      "reviewedRowSha256": "1a1bb24c07c894b88e8616ac2397c311c02cf0a4cfbfda3fa9666cbce5ee8455",
+      "decision": "ACCEPT",
+      "reason": "Yushrik billah means assigning partners to Allah; corrected phrase restores that scope without restricting it to an overt act of worship. Full remainder, summary, notes and links read; word21 correctly carries the changed phrase.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata"
+      ],
+      "mainBefore": "जिन लोगों ने कहा कि अल्लाह ही मरयम के बेटे मसीह हैं, उन्होंने बेशक सच का इनकार किया। जबकि मसीह ने कहा था, “ऐ बनी इसराईल! अल्लाह की इबादत करो, जो मेरा रब और तुम्हारा भी रब है। बेशक, जो अल्लाह के साथ किसी और को पूजता है, अल्लाह ने उसके लिए जन्नत हराम कर दी है। और उसका ठिकाना आग है और ज़ुल्म करने वालों का कोई मददगार नहीं।”",
+      "mainAfter": "जिन लोगों ने कहा कि अल्लाह ही मरयम के बेटे मसीह हैं, उन्होंने बेशक सच का इनकार किया। जबकि मसीह ने कहा था, “ऐ बनी इसराईल! अल्लाह की इबादत करो, जो मेरा रब और तुम्हारा भी रब है। बेशक, जो अल्लाह के साथ किसी को साझी ठहराता है, अल्लाह ने उसके लिए जन्नत हराम कर दी है। और उसका ठिकाना आग है और ज़ुल्म करने वालों का कोई मददगार नहीं।”"
+    },
+    {
+      "ref": "5:103",
+      "baselineRowSha256": "010f373c983445a601ea136509ab8cb4c768d2d74f5441d5da9182c7502695b7",
+      "reviewedRowSha256": "78bc429e2273862f3b90c4ececf708a6665500a2d348fbddb2809266a03ae7ca",
+      "decision": "ACCEPT",
+      "reason": "First two female births is more precise than any consecutive two births. Independently read both Arabic and English Bukhari4623; source explicitly describes the first and second births. Word9, paragraph and glossary all match. Existing source attribution and recognition of variant reports retained.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata"
+      ],
+      "mainBefore": "अल्लाह ने न दूध को बुतों के लिए रोककर छोड़ी गई ऊँटनी को, न बुतों के नाम खुली छोड़ी गई ऊँटनी को, न लगातार दो मादा बच्चे जनने पर छोड़ी गई ऊँटनी को और न बच्चे पैदा कराने का तय काम पूरा कर चुके नर ऊँट को किसी तरह भी ऐसे छोड़ने का हुक्म दिया है। लेकिन इनकार करने वाले अल्लाह पर झूठ गढ़ते हैं, और उनमें से ज़्यादातर लोग समझ से काम नहीं लेते।",
+      "mainAfter": "अल्लाह ने न दूध को बुतों के लिए रोककर छोड़ी गई ऊँटनी को, न बुतों के नाम खुली छोड़ी गई ऊँटनी को, न पहले दो बार मादा बच्चे जनने पर छोड़ी गई ऊँटनी को और न बच्चे पैदा कराने का तय काम पूरा कर चुके नर ऊँट को किसी तरह भी ऐसे छोड़ने का हुक्म दिया है। लेकिन इनकार करने वाले अल्लाह पर झूठ गढ़ते हैं, और उनमें से ज़्यादातर लोग समझ से काम नहीं लेते।"
+    },
+    {
+      "ref": "6:9",
+      "baselineRowSha256": "7bdaed5992c94d5366f27d2c5fe8f1c77b944ec0ce5ece4c5b534a8c17918217",
+      "reviewedRowSha256": "3c8e9b724254e4ef95b6429bb84ccd3f36e2b68526c64c8660b641a2618b7ab3",
+      "decision": "ACCEPT_AFTER_REVISION",
+      "reason": "Human-form clarification supported by Jalandhari/context. Source group4–5 accurately labels the whole contextual rendering; no longer teaches jaalnahu alone as send.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata"
+      ],
+      "mainBefore": "और अगर हम रसूल को फ़रिश्ता बनाते, तो उसे आदमी ही बनाते। और उन्हें उसी उलझन में डाल देते जिसमें वे अब पड़े हैं।",
+      "mainAfter": "और अगर हम रसूल को फ़रिश्ता बनाते, तो उसे आदमी के रूप में ही भेजते। और उन्हें उसी उलझन में डाल देते जिसमें वे अब पड़े हैं।",
+      "reviewHistory": [
+        {
+          "previousRowSha256": "2b6cb47d812c2f22dd652c549c388e0047ac80bd06a8ff708301f453fd817770",
+          "decision": "REQUEST_ALIGNMENT_REVISION",
+          "reason": "Main clarification of angel appearing in human form is supported by Jalandhari and context. However single link4 for jaalnahu gives send rather than make; requested grouping words4–5 as whole contextual phrase to avoid a misleading individual teaching gloss."
+        },
+        {
+          "decision": "ACCEPT_AFTER_REVISION",
+          "reason": "Source author grouped4–5 into whole contextual phrase; reviewer re-read entire revised row with Arabic/Urdu and verified proper group use."
+        }
+      ]
+    },
+    {
+      "ref": "6:14",
+      "baselineRowSha256": "355b96a504857d37ddce1d83d400a9b540f7b4ab8233db636de1071d4eb18126",
+      "reviewedRowSha256": "37b626f7764effbc0319db27756ae236661b2848e40627e3b78d497d706c2d17",
+      "decision": "ACCEPT",
+      "reason": "Mushrikin rendered associating partners instead of restricted worship phrasing. Full verse negations and first-to-submit phrase preserved; word24 and displayed Hindi agree.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata"
+      ],
+      "mainBefore": "कह दो, “क्या अल्लाह के अलावा कोई सहारा मैं बनाऊँ? आसमानों और ज़मीन को वही बनाने वाला है। और वह सबको खिलाता है और खुद खिलाया नहीं जाता।” कह दो, “मुझे हुक्म मिला है कि उसके आगे झुकने वालों में सबसे पहला बनूँ।” और अल्लाह के साथ दूसरों को पूजने वालों में तुम हरगिज़ न होना।",
+      "mainAfter": "कह दो, “क्या अल्लाह के अलावा कोई सहारा मैं बनाऊँ? आसमानों और ज़मीन को वही बनाने वाला है। और वह सबको खिलाता है और खुद खिलाया नहीं जाता।” कह दो, “मुझे हुक्म मिला है कि उसके आगे झुकने वालों में सबसे पहला बनूँ।” और अल्लाह के साथ दूसरों को साझी ठहराने वालों में तुम हरगिज़ न होना।"
+    },
+    {
+      "ref": "6:112",
+      "baselineRowSha256": "1d195bcce0b308fc876d0eb5e77309ad57a5123d9c989de407d1d8d539c3dcfe",
+      "reviewedRowSha256": "e36d402286920a5eff2b318f79a6bf1b0e096cf374326ab0bc16efc8b85f0172",
+      "decision": "ACCEPT",
+      "reason": "Moves one another to the verb of inspiring/suggesting speech, avoiding accidental claim that the sole target of deception is one another. Arabic yuhi baduhum ila bad and ghurura, plus full Jalandhari, support change; summary and Hindi spans agree.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata"
+      ],
+      "mainBefore": "और इसी तरह हर नबी के लिए इंसानों और जिन्नों के शैतानों को दुश्मन हमने बनाया। वे एक दूसरे को धोखा देने के लिए चमक-दमक वाली बातें सुझाते हैं। और अगर तुम्हारा रब चाहता, तो वे ऐसा न करते। इसलिए उन्हें और जो झूठ वे गढ़ते हैं, उसे छोड़ दो।",
+      "mainAfter": "और इसी तरह हर नबी के लिए इंसानों और जिन्नों के शैतानों को दुश्मन हमने बनाया। वे धोखा देने के लिए एक दूसरे को चमक-दमक वाली बातें सुझाते हैं। और अगर तुम्हारा रब चाहता, तो वे ऐसा न करते। इसलिए उन्हें और जो झूठ वे गढ़ते हैं, उसे छोड़ दो।"
+    },
+    {
+      "ref": "6:134",
+      "baselineRowSha256": "7bdf0aaa8c318d82a9881c4cb0a588cfdca2e0ca19a210f27f1ec0ada95c85f2",
+      "reviewedRowSha256": "9782ebaddb88c95cb120ef1865d0c8013696a14c9523aece843af8c350ae3159",
+      "decision": "ACCEPT",
+      "reason": "Explicit Allah resolves antecedent ambiguity of the prior it/him, supported by Jalandhari supplied object and surrounding context. Cannot frustrate/render powerless force preserved; full summary, note and links read.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata"
+      ],
+      "mainBefore": "बेशक जिस बात का तुमसे वादा किया जा रहा है, वह ज़रूर आने वाली है। और तुम उसे बेबस नहीं कर सकते।",
+      "mainAfter": "बेशक जिस बात का तुमसे वादा किया जा रहा है, वह ज़रूर आने वाली है। और तुम अल्लाह को बेबस नहीं कर सकते।"
+    },
+    {
+      "ref": "7:77",
+      "baselineRowSha256": "6187337f044502d8c3bf52359edec9fa4fa343a9e449a30a8073e3a1ff5e855a",
+      "reviewedRowSha256": "7d9f47ce4b219e9dabf0d4fc1cd06e737c46dcb4218311b7e7dc8ac53c8dbb6c",
+      "decision": "ACCEPT",
+      "reason": "Removes unsupported entire-leg cutting detail. Arabic aqara and Jalandhari hamstringing imply disabling/slaughtering, not amputating whole legs. Plain killed rendering is independently supported by full Hindi Omari; main, word1 and spans agree. Specific manner is not newly invented.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata",
+        "full Saheeh and Omari references including supplied footnotes"
+      ],
+      "mainBefore": "फिर उन्होंने ऊँटनी की टाँगें काटकर उसे मार दिया और अपने रब के हुक्म से अकड़कर मुँह मोड़ा। और उन्होंने कहा, “ऐ सालेह! अगर तुम रसूलों में से हो, तो वह सज़ा हमारे पास ले आओ जिसकी हमें चेतावनी देते हो!”",
+      "mainAfter": "फिर उन्होंने ऊँटनी को मार डाला और अपने रब के हुक्म से अकड़कर मुँह मोड़ा। और उन्होंने कहा, “ऐ सालेह! अगर तुम रसूलों में से हो, तो वह सज़ा हमारे पास ले आओ जिसकी हमें चेतावनी देते हो!”"
+    },
+    {
+      "ref": "7:103",
+      "baselineRowSha256": "f039a9b58e614a0d22ebc41fb356fb0d61d8161bcbf0f84b5e11415277a80e92",
+      "reviewedRowSha256": "27c7d64ba2a188e0ea3dc3c23798839e974e99c7f5ca45f82c82840f0729d30d",
+      "decision": "ACCEPT",
+      "reason": "Zalamu biha clarified as wrongfully rejecting the signs. Keeps wrongfulness with nahak and rejection explicit as in Jalandhari; does not invent a separate violent act against signs. Links10–11 preserve verb and referent.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata"
+      ],
+      "mainBefore": "फिर उनके बाद हमने मूसा को अपनी निशानियों के साथ फ़िरऔन और उसके सरदारों के पास भेजा। उन्होंने उन निशानियों के साथ ज़ुल्म किया। तो देखो, बिगाड़ करने वालों का अंजाम कैसा हुआ!",
+      "mainAfter": "फिर उनके बाद हमने मूसा को अपनी निशानियों के साथ फ़िरऔन और उसके सरदारों के पास भेजा। उन्होंने उन निशानियों को नाहक ठुकरा दिया। तो देखो, बिगाड़ करने वालों का अंजाम कैसा हुआ!"
+    },
+    {
+      "ref": "7:111",
+      "baselineRowSha256": "cbcda463a97a2e0b1c7d1842cff1435f2b014d36fae84f726a8d98221f29b125",
+      "reviewedRowSha256": "e9b69a255985672cd21702cd69b6d4dfa1d2d587da2ba31808e7631d975fcfae",
+      "decision": "ACCEPT",
+      "reason": "Arjih is postponement; delaying the case avoids unintended physical detention reading of roke rakho. Jalandhari likewise postpones the matter. Links2–3 and continuing quote into7:112 remain coherent.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata"
+      ],
+      "mainBefore": "उन्होंने कहा, “उसे और उसके भाई को अभी रोक रखो, और शहरों में लोगों को जमा करने वाले भेज दो—",
+      "mainAfter": "उन्होंने कहा, “उसके और उसके भाई के मामले को अभी टाल दो, और शहरों में लोगों को जमा करने वाले भेज दो—"
+    },
+    {
+      "ref": "7:163",
+      "baselineRowSha256": "198b76b7573e9f2f456bb4e180c89a51cbea18128d30069daf639335d05d21c5",
+      "reviewedRowSha256": "941ba089196e3211f1c5434f0f8db7f741c428222d3cdced6df51a7b5407310e",
+      "decision": "ACCEPT",
+      "reason": "Replaces personal choice not to observe Saturday with the calendar contrast of non-Sabbath days. Full Jalandhari, Saheeh and Omari support it. Arabic18–20 is honestly grouped as the idiomatic calendar phrase; both separate negations remain.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata",
+        "full Saheeh and Omari references including supplied footnotes"
+      ],
+      "mainBefore": "और उनसे उस बस्ती के बारे में पूछो जो समुद्र के किनारे थी। जब वे शनिवार के हुक्म में हद तोड़ते थे। जब उनके शनिवार के दिन उनकी मछलियाँ खुलकर सामने आती थीं, और जिस दिन वे शनिवार नहीं मनाते थे, नहीं आती थीं। उनके हुक्म तोड़ने के कारण हम उन्हें इसी तरह आज़माते थे।",
+      "mainAfter": "और उनसे उस बस्ती के बारे में पूछो जो समुद्र के किनारे थी। जब वे शनिवार के हुक्म में हद तोड़ते थे। जब उनके शनिवार के दिन उनकी मछलियाँ खुलकर सामने आती थीं, और जिस दिन शनिवार नहीं होता था, नहीं आती थीं। उनके हुक्म तोड़ने के कारण हम उन्हें इसी तरह आज़माते थे।"
+    },
+    {
+      "ref": "7:206",
+      "baselineRowSha256": "a944bb15a897423b1be38b86dd7742c9e57825705b50e4aef1c2a5c53dc05827",
+      "reviewedRowSha256": "2d6cda00e3314f798485460f2a839b88c32af93557ef38b02e457062ae724e60",
+      "decision": "ACCEPT",
+      "reason": "Yastakbiruna an ibadatihi means arrogance causing refusal of worship, not pride arising from worship. New main/summary/notes convey refusing through arrogance, and full Saheeh supports this. Word6 spans carry the whole verbal phrase with separate negation5 and preposition7.",
+      "readLayers": [
+        "full Arabic",
+        "full Jalandhari Urdu",
+        "baseline and proposed Hindi main paragraph",
+        "baseline and proposed summary",
+        "all current clauses, links, Hindi spans and notes",
+        "all current editorial/glossary metadata",
+        "full Saheeh and Omari references including supplied footnotes"
+      ],
+      "mainBefore": "बेशक जो तुम्हारे रब के पास हैं, वे उसकी इबादत से घमंड नहीं करते। और वे उसकी पाकी बयान करते हैं और उसी को सजदा करते हैं।",
+      "mainAfter": "बेशक जो तुम्हारे रब के पास हैं, वे घमंड करके उसकी इबादत से मुँह नहीं मोड़ते। और वे उसकी पाकी बयान करते हैं और उसी को सजदा करते हैं।"
+    }
+  ],
+  "primarySourceChecks": [
+    {
+      "url": "https://sunnah.com/bukhari:4623",
+      "retrievedByReviewer": true,
+      "webRef": "turn141932678view0",
+      "read": [
+        "full Arabic report",
+        "full English report"
+      ],
+      "finding": "Wasila description specifies first and second deliveries as female; selected report attribution verified."
+    }
+  ],
+  "limits": [
+    "Changed rows only; no claim of an independent full reading of unchanged Surah5–7 verses.",
+    "AI source review, not human scholarly certification.",
+    "No source edits or remote mutations by this cross-reviewer."
+  ],
+  "sourceFreezeVerified": true,
+  "finalSourceFileSha256": {
+    "source-vault/easy-hindi/surah-005.json": "a4e01391aeeab85858cbbfcec81fed33e88d2dcbce6b3c0ffdd8923fbebb53a9",
+    "source-vault/easy-hindi/surah-006.json": "88c2a909ebbe02159814789f5202439fdc783c6ccafd7c1027125049a46c0433",
+    "source-vault/easy-hindi/surah-007.json": "2a0946b6ddec0c9056c6a161f995052471d81573b0415c2406f71edd88169d2b"
+  },
+  "actualReviewedRefs": [
+    "5:72",
+    "5:103",
+    "6:9",
+    "6:14",
+    "6:112",
+    "6:134",
+    "7:77",
+    "7:103",
+    "7:111",
+    "7:163",
+    "7:206"
+  ],
+  "validation": {
+    "result": "PASS",
+    "counts": {
+      "clauses": 22,
+      "groups": 184,
+      "pendingClauses": 0,
+      "rows": 11
+    },
+    "allGitDiffChangedRowsReviewed": true,
+    "allReviewedHashesMatchFrozenSource": true,
+    "testScope": "Changed rows only; no full project rebuild/runtime mutation."
+  },
+  "additionalReferenceReads": [
+    {
+      "file": "source-vault/translations/english_saheeh.json",
+      "refs": [
+        "7:77",
+        "7:163",
+        "7:206"
+      ],
+      "parts": "full text and available footnotes"
+    },
+    {
+      "file": "source-vault/translations/hindi_omari.json",
+      "refs": [
+        "7:77",
+        "7:163",
+        "7:206"
+      ],
+      "parts": "full text and available footnotes"
+    }
+  ],
+  "scopeAssessment": "All11 changes address semantic scope, source specificity, referent/idiom ambiguity or erroneous descriptive details. No gratuitous stylistic rewriting found. One newly misleading individual teaching gloss at6:9 was corrected before approval.",
+  "openFindings": []
+}

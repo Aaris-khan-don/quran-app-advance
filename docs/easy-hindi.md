@@ -6,6 +6,14 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.1 audits the first **ten juz/paras**, from **1:1 through 9:92**
+(1,327 ayahs). It corrects meaning, readability, summaries and selected word
+links within that range. The current pass rereads every Hindi paragraph and
+compares flagged passages with Arabic and a fresh Jalandhari download; it also
+reuses the recorded earlier full-source audit. The latest changes have a single
+AI review, not a new independent review. See the
+[scoped audit and exact change list](easy-hindi-reviews/juz-01-10-audit-2026-12-04.md).
+
 The edition is included in the APK and is the initial translation choice on a
 fresh installation. A saved translation choice on an existing installation is
 respected. The source editions remain separately attributed and available. If a
@@ -58,7 +66,7 @@ python3 tools/test_easy_hindi_validation.py
 `tools/check.py` additionally verifies the exact shipped runtime bytes, source
 hashes, all expanded exports, all canonical word ranges, and agreement between
 runtime and export paragraphs. The normal Android/CI path runs these gates.
-All twenty-nine editable surahs must pass before the builder promotes any output file; the
+All 113 editable surahs must pass before the builder promotes any output file; the
 runtime manifest is written last. Runtime surah loads check SHA-256 and complete
 coverage before use. An invalid surah falls back to the preserved source edition.
 

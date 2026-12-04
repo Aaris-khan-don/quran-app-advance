@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-04",
+  "reviewer": "root",
+  "status": "COMPLETE_ALL_CHANGED_ROWS_ACCEPTED",
+  "baseCommit": "f172ea7479956895045310f427595b9d2011db11",
+  "scope": [
+    "3:15",
+    "3:34",
+    "3:48",
+    "3:180",
+    "4:74",
+    "4:94",
+    "4:168",
+    "8:69",
+    "9:12",
+    "9:15",
+    "9:53",
+    "9:57",
+    "9:127",
+    "10:6"
+  ],
+  "method": "Independent actual reading of full Arabic, full Jalandhari Urdu, before/after main paragraph and summary for every changed row; each changed clause, note, link and Hindi span shown in the diff was reviewed. This is targeted change cross-review, not a claim to have independently reread all unchanged individual word glosses. Root is distinct from the two source authors.",
+  "sourceFileSha256": {
+    "source-vault/easy-hindi/surah-003.json": "49aa30a69a79fc115506cb6da309d48c0e2e4b2044e302bc064ac7fe9ac71521",
+    "source-vault/easy-hindi/surah-004.json": "a1ea159c9c28a7ac0e509af808bb9c320c03e57d10b9ae2dc7400cd74f7a331d",
+    "source-vault/easy-hindi/surah-008.json": "05f9de245a193912ddd6657367d5b6fddf2b64b0af07bc531401eda08e564dc5",
+    "source-vault/easy-hindi/surah-009.json": "ea4fdbff451af44ff2d82708fd8f253a19d17dd88844bdcc37329108acb226ab",
+    "source-vault/easy-hindi/surah-010.json": "c43606195c3b62206f10e384ae5df61aedba38743cae2cdc83e431f23c96ab5c"
+  },
+  "rowHashMethod": "sha256 of UTF-8 JSON with ensure_ascii=False, sort_keys=True, separators=(comma,colon)",
+  "decisions": [
+    {
+      "ref": "3:15",
+      "decision": "ACCEPT",
+      "classification": "approval_clarification",
+      "reason": "Allah being pleased with them is explicit in Jalandhari and fits ridwan; the revised group19–21 preserves the complete approval phrase instead of suggesting unspecified happiness.",
+      "beforeRowSha256": "d83f837e024f2431f1533cd9e6f31c8adaf13285b60c94a02768c8661b096ff1",
+      "afterRowSha256": "f6ad8d54c787b79ef4c40ec68975efb27e832233cc2dff7f89e28d4682e61692",
+      "mainParagraphChanged": true,
+      "summaryChanged": true
+    },
+    {
+      "ref": "3:34",
+      "decision": "ACCEPT",
+      "classification": "relationship_qualifier",
+      "reason": "Some are descendants of others, preserving baʿduha min baʿd without suggesting all are reciprocally each other’s offspring. The revised individual links2–4 match the source sequence.",
+      "beforeRowSha256": "49da3869f02be710407b197fdf1d7cd6eb4644f5ba7052a39cdb35616f240d34",
+      "afterRowSha256": "854b367899522b6342ac8aac49720d71a4ecdf83be24e81820ce50bf97777952",
+      "mainParagraphChanged": true,
+      "summaryChanged": false
+    },
+    {
+      "ref": "3:48",
+      "decision": "ACCEPT",
+      "classification": "summary_timing_repair",
+      "reason": "The teaching promise does not state both named revelations were already revealed. Removing that extra timing qualifier restores the verse-bound summary and note.",
+      "beforeRowSha256": "0a4f1e5c05783c1df30fec81a1139078891ab5c6d12a41368d18c55c6f22bf78",
+      "afterRowSha256": "3ef072b5da5422288142889e70a6ae6c4ac2dd876e80eb021f3d5d7655563ba9",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "ref": "3:180",
+      "decision": "ACCEPT",
+      "classification": "summary_warning_repair",
+      "reason": "The verse calls the miserliness bad for them. The prior not-always-beneficial summary weakened the warning; the correction keeps its definite force.",
+      "beforeRowSha256": "dbdefcc190ef18935928d1fb2924494744f28db71d7e02bb2ff0f4a972010e7f",
+      "afterRowSha256": "248e5a3175ecd321c68259fbcea397073bb6eb8e057f4b7a0eb80176c0a47568",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "ref": "4:74",
+      "decision": "ACCEPT",
+      "classification": "summary_object_repair",
+      "reason": "The promised outcome is a great reward whether slain or victorious, not a promise of standing firm. Main paragraph was already accurate.",
+      "beforeRowSha256": "4e9205eb490ecb8581bf761b2dfb25b3b2a4b5213349354fd24aa6adec6cceb6",
+      "afterRowSha256": "df7b9dadd26dfae4760f946e4e0e14122bfbedef2d03b2d05e0446aa0bb5cda1",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "ref": "4:94",
+      "decision": "ACCEPT",
+      "classification": "specificity_repair",
+      "reason": "Maghanim and Jalandhari ghanimaten name spoils of war; the new Hindi states that material sense rather than generic benefits. Current link24 and span refer to the same noun.",
+      "beforeRowSha256": "f0a73188debbd6383dcc32eb178e2ffe568e108b870437a7822000bbd6891b08",
+      "afterRowSha256": "45f3e0a859268d056ecb944afb9e4a76685fb322bc5fab4fa1ed64999c677efb",
+      "mainParagraphChanged": true,
+      "summaryChanged": false
+    },
+    {
+      "ref": "4:168",
+      "decision": "ACCEPT",
+      "classification": "summary_negation_repair",
+      "reason": "The summary now retains the stated nonforgiveness and nonguidance; the prior wording lost the negation. Main paragraph was already accurate.",
+      "beforeRowSha256": "e8c604655d02b65a9ccfff623a5c54abf138f333bdf3abd19cb6af86f7e1837f",
+      "afterRowSha256": "5678f5fb2b845ba55710a629f16d16e1f530a0a3153c25280068cc1af5a3b815",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "ref": "8:69",
+      "decision": "ACCEPT",
+      "classification": "summary_state_repair",
+      "reason": "Halalan tayyiban describes the allowed booty. The summary no longer suggests a separate act of making it lawful and good.",
+      "beforeRowSha256": "ceff9d95d0b14dee987115a6fea37695d395feccf450832c635bea329513c13e",
+      "afterRowSha256": "94897f85d352fa93b740584f5426ea0faa08ac859b5719eb01e8920ea45470ac",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "ref": "9:12",
+      "decision": "ACCEPT",
+      "classification": "idiom_clarification",
+      "reason": "Taʿanu fi dinikum and Jalandhari taʿne describe disparagement. Saying the religion is spoken ill of removes the potentially physical sense of चोट; the treaty-breaking condition is retained.",
+      "beforeRowSha256": "a36e2f4a6d74d78f933f0cd0751179558e6737c7572c5c92dd00ad1d9c9e350d",
+      "afterRowSha256": "053f422ff178721eb1afd3c0113f7bd79856e3a6695f6fc882d81be1d6206702",
+      "mainParagraphChanged": true,
+      "summaryChanged": true
+    },
+    {
+      "ref": "9:15",
+      "decision": "ACCEPT",
+      "classification": "summary_agency_precision",
+      "reason": "Yatubu Allahu ala is rendered consistently with the accurate main paragraph as acceptance of repentance. Jalandhari’s mercy wording is compatible but is not used to reverse agency.",
+      "beforeRowSha256": "2ddb292993c283280af68f98f0d668a7c657568a75d57745e2f78826de7539e8",
+      "afterRowSha256": "0a691bb4fd63e5c8c874df3fa2a8a0d052f838096a3ccdd1bcf3fbda4b7ffbb5",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "ref": "9:53",
+      "decision": "ACCEPT",
+      "classification": "summary_force_repair",
+      "reason": "Lan yutaqabbala is emphatic nonacceptance. The corrected summary restores it instead of reducing it to absence of a guarantee.",
+      "beforeRowSha256": "62d1b6aafd4e8a69226338eee3193977343566d19d09384b95aff4b2e8cf85c6",
+      "afterRowSha256": "e4af93e01e5487028ed4189e78bb304860fa2e028e3306d8a767a3d90ceb1059",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "ref": "9:57",
+      "decision": "ACCEPT",
+      "classification": "manner_clarification",
+      "reason": "Yajmahun and Jalandhari’s escaping headlong sense support बेतहाशा भागें. बेधड़क could incorrectly suggest fearless or unconcerned action.",
+      "beforeRowSha256": "7fdc5dccaa1e197baeae17c26a6ef86986094cffcc14619bb0ac322fda0c2739",
+      "afterRowSha256": "f91a6ab6813998e5ea7cbda384520f1a36fe9538995af3c35d2eab9ec73c0a90",
+      "mainParagraphChanged": true,
+      "summaryChanged": false
+    },
+    {
+      "ref": "9:127",
+      "decision": "ACCEPT",
+      "classification": "summary_agency_repair",
+      "reason": "Sarafa Allahu names Allah as the actor turning the hearts; the new summary retains that subject and the stated lack-of-understanding reason.",
+      "beforeRowSha256": "15249c433d63f5becbea8a2419df5ede7c15021fa754d8ef31abd509b368d696",
+      "afterRowSha256": "56248fbb56dc81e4577beb71cd38b646fd31af0aff53932340bdc48b0eaa4d5c",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "ref": "10:6",
+      "decision": "ACCEPT",
+      "classification": "summary_audience_repair",
+      "reason": "The addressed group is those with taqwa, not merely people who think. The corrected summary matches the main paragraph and both source texts.",
+      "beforeRowSha256": "8308bd5573768ad68db826f3525a9b1de654c8a60134a51222e100762ad9950e",
+      "afterRowSha256": "607a036470a658460243432eb61bdf74cd9bdc17f51591eb7f81317da3981dc4",
+      "mainParagraphChanged": false,
+      "summaryChanged": true
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "method": "Existing check_row against canonical Arabic",
+    "totals": {
+      "ayahs": 14,
+      "clauses": 29,
+      "groups": 228,
+      "pendingClauses": 0
+    }
+  },
+  "openFindings": [],
+  "limitations": [
+    "AI independent review; no human scholarly certification.",
+    "Valid interpretive alternatives were retained unless a concrete loss, addition, ambiguity or mismatch was identified."
+  ]
+}

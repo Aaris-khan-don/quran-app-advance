@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-04",
+  "reviewer": "root fresh source comparison",
+  "status": "COMPLETE_SOURCE_COMPARISON_CROSS_REVIEW_AND_LOCAL_INTEGRATION",
+  "baseCommit": "f172ea7479956895045310f427595b9d2011db11",
+  "scope": {
+    "1": [
+      1,
+      7
+    ],
+    "2": [
+      1,
+      286
+    ]
+  },
+  "actualReadRanges": {
+    "1": [
+      [
+        1,
+        7
+      ]
+    ],
+    "2": [
+      [
+        1,
+        20
+      ],
+      [
+        21,
+        40
+      ],
+      [
+        41,
+        60
+      ],
+      [
+        61,
+        75
+      ],
+      [
+        76,
+        95
+      ],
+      [
+        85,
+        87
+      ],
+      [
+        96,
+        108
+      ],
+      [
+        109,
+        125
+      ],
+      [
+        126,
+        140
+      ],
+      [
+        141,
+        155
+      ],
+      [
+        156,
+        170
+      ],
+      [
+        171,
+        180
+      ],
+      [
+        181,
+        190
+      ],
+      [
+        191,
+        200
+      ],
+      [
+        201,
+        216
+      ],
+      [
+        217,
+        225
+      ],
+      [
+        226,
+        233
+      ],
+      [
+        234,
+        245
+      ],
+      [
+        246,
+        255
+      ],
+      [
+        256,
+        267
+      ],
+      [
+        260,
+        260
+      ],
+      [
+        268,
+        279
+      ],
+      [
+        280,
+        283
+      ],
+      [
+        284,
+        286
+      ]
+    ]
+  },
+  "method": "Read every recorded complete Arabic, complete Jalandhari Urdu, current Hindi paragraph, summary and authored clause notes. Reread85–87 after output truncation. Review targets omissions/additions, negation, conditions, agents, comparison and numbers. Individual word-link semantic inspection is targeted to corrections and interpretive questions, with complete structural checks later.",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-002.json": "9ce3088ff54bd4d5fe6716e82ed7d2efdb0a89186cdf6cc4cce787f6dd7f0498",
+    "app/src/main/assets/fatiha-hindi.json": "5c5f4ef0b4204dc40956a958b4cede65c4e3005dbb54bb79276d592294d9cde7"
+  },
+  "corrections": [
+    {
+      "ref": "2:73",
+      "before": "तो हमने कहा, “गाय का एक टुकड़ा उस मारे गए इंसान को लगाओ।” इसी तरह अल्लाह मुरदों को ज़िंदा करता है और तुम्हें अपनी निशानियाँ दिखाता है, ताकि तुम समझो।",
+      "after": "तो हमने कहा, “गाय के एक टुकड़े से उस मारे गए इंसान को मारो।” इसी तरह अल्लाह मुरदों को ज़िंदा करता है और तुम्हें अपनी निशानियाँ दिखाता है, ताकि तुम समझो।",
+      "reason": "Restore the explicit strike action; लगाओ can mean apply/touch and hides the verb اضربوه. The person is already slain, so मारो here means strike, not kill.",
+      "arabicEvidence": "ٱضْرِبُوهُ بِبَعْضِهَا",
+      "jalandhariEvidence": "اس بیل کا کوئی سا ٹکڑا مقتول کو مارو",
+      "fieldsChanged": [
+        "fullAyahEasy",
+        "clauses.clauseHindi",
+        "clauses.note",
+        "clauses.links",
+        "clauses.hindi"
+      ],
+      "independentReview": "ACCEPTED_IN_fresh-cross-review-root.json"
+    },
+    {
+      "ref": "2:106",
+      "before": "हम जिस आयत का हुक्म हटाते हैं या उसे भुला देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं। क्या तुम नहीं जानते कि अल्लाह हर चीज़ कर सकता है?",
+      "after": "हम जिस आयत का हुक्म हटाते हैं या उसे भुलवा देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं। क्या तुम नहीं जानते कि अल्लाह हर चीज़ कर सकता है?",
+      "reason": "Make the causative sense explicit: God causes the ayah to be forgotten, not himself forgetting.",
+      "arabicEvidence": "نُنسِهَا",
+      "jalandhariEvidence": "اسے فراموش کرا دیتے",
+      "fieldsChanged": [
+        "fullAyahEasy",
+        "clauses.clauseHindi",
+        "clauses.note",
+        "clauses.links",
+        "clauses.hindi"
+      ],
+      "independentReview": "ACCEPTED_IN_fresh-cross-review-root.json"
+    },
+    {
+      "ref": "2:221",
+      "category": "term_scope_clarification",
+      "before": "और अल्लाह के साथ दूसरों को पूजने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ। और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को पूजने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो। और अपनी औरतों की शादी अल्लाह के साथ दूसरों को पूजने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ। और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को पूजने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो। वे आग की ओर बुलाते हैं, और अल्लाह अपनी इजाज़त से जन्नत और माफ़ी की ओर बुलाता है। और वह लोगों के लिए अपनी आयतें साफ़ करता है ताकि वे सीख लें।",
+      "after": "और अल्लाह के साथ दूसरों को साझी ठहराने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ। और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को साझी ठहराने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो। और अपनी औरतों की शादी अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ। और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो। वे आग की ओर बुलाते हैं, और अल्लाह अपनी इजाज़त से जन्नत और माफ़ी की ओर बुलाता है। और वह लोगों के लिए अपनी आयतें साफ़ करता है ताकि वे सीख लें।",
+      "reason": "The broad marriage category المشركات/المشركين is association of partners with Allah; replacing the narrower worship-action paraphrase with the established first-ten साझी ठहराने terminology. This is a fidelity clarification, not a claim that every contextual idol-worship paraphrase is wrong.",
+      "arabicEvidence": "ٱلْمُشْرِكَٰتِ / ٱلْمُشْرِكِينَ",
+      "jalandhariEvidence": "مشرک عورتوں / مشرک مرد",
+      "fieldsChanged": [
+        "fullAyahEasy",
+        "clauses.clauseHindi",
+        "clauses.note",
+        "clauses.links",
+        "clauses.hindi"
+      ],
+      "independentReview": "ACCEPTED_IN_fresh-cross-review-root.json"
+    },
+    {
+      "ref": "2:239",
+      "category": "summary_fidelity",
+      "beforeSummary": "ख़तरे में नमाज़ की छूट है; अमन मिले तो सिखाया हुआ तरीक़ा अपनाओ।",
+      "afterSummary": "ख़तरे में पैदल चलते हुए या सवारी पर नमाज़ पढ़ने की छूट है; अमन मिले तो सिखाया हुआ तरीक़ा अपनाओ।",
+      "mainParagraphChanged": false,
+      "reason": "The summary नमाज़ की छूट could be understood as permission to omit prayer; the verse grants a concession in how to perform it. Main paragraph is unchanged.",
+      "arabicEvidence": "فَرِجَالًا أَوْ رُكْبَانًا",
+      "fieldsChanged": [
+        "teacherSummary"
+      ],
+      "independentReview": "ACCEPTED_IN_fresh-cross-review-root.json"
+    },
+    {
+      "ref": "2:271",
+      "category": "summary_fidelity",
+      "beforeSummary": "छिपकर मदद करना लेने वाले की इज़्ज़त और देने वाले की नीयत सँभालता है।",
+      "afterSummary": "खुलकर सदक़ा देना अच्छा है, लेकिन ज़रूरतमंद को छिपकर देना बेहतर है। अल्लाह इससे कुछ गुनाह मिटा देता है।",
+      "mainParagraphChanged": false,
+      "reason": "Replace inferred reasons about dignity and intention with the actual stated comparison and forgiveness. Main paragraph is unchanged.",
+      "arabicEvidence": "وَإِن تُخْفُوهَا وَتُؤْتُوهَا ٱلْفُقَرَآءَ فَهُوَ خَيْرٌ لَّكُمْ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمْ",
+      "fieldsChanged": [
+        "teacherSummary"
+      ],
+      "independentReview": "ACCEPTED_IN_fresh-cross-review-root.json"
+    }
+  ],
+  "pendingCandidates": [],
+  "retainedInterpretiveChoices": [
+    {
+      "refs": [
+        "2:26"
+      ],
+      "reason": "فما فوقها retained as उससे बढ़कर, matching Jalandhari; do not silently choose a competing size interpretation."
+    },
+    {
+      "refs": [
+        "2:30"
+      ],
+      "reason": "ख़लीफ़ा explanation in a separate glossary retains responsibility and succession; no new claimed Arabic one-word link."
+    },
+    {
+      "refs": [
+        "2:53"
+      ],
+      "reason": "الفرقان retained as a criterion distinguishing right/wrong; Jalandhari uses miracles, so literal Hindi is not an omission."
+    },
+    {
+      "refs": [
+        "2:61"
+      ],
+      "reason": "فوم retained as wheat consistent with Jalandhari; other established readings exist, not an automatic error."
+    },
+    {
+      "refs": [
+        "2:62"
+      ],
+      "reason": "Sabi preserved as the named group; Jalandhari’s identification as star-worshippers not inserted as an uncontested literal equivalent."
+    },
+    {
+      "refs": [
+        "2:67",
+        "2:68",
+        "2:69",
+        "2:70",
+        "2:71",
+        "2:73"
+      ],
+      "reason": "Cow retained for بقرة despite Urdu bull, supported by canonical Arabic and secondary translations."
+    },
+    {
+      "refs": [
+        "2:97"
+      ],
+      "reason": "Did not copy Jalandhari parenthetical anger/death wording absent from Arabic main clause."
+    },
+    {
+      "refs": [
+        "2:115"
+      ],
+      "reason": "Retained existing literal وجه rendering and separate contextual summary; not changed to a claim about bodily form or physical location."
+    },
+    {
+      "refs": [
+        "2:204"
+      ],
+      "reason": "Retained the existing speech-about-worldly-life construction: Hindi Omari explicitly supports this parsing of في الحياة الدنيا, while Jalandhari/Saheeh use in worldly life. Not treated as a proven error."
+    },
+    {
+      "refs": [
+        "2:184"
+      ],
+      "reason": "Retained literal ability phrasing following Jalandhari and existing contextual hadith notes; fasting versus feeding history is not silently flattened into another fiqh reading."
+    },
+    {
+      "refs": [
+        "2:210"
+      ],
+      "reason": "Existing main text follows the Arabic subject Allah; Jalandhari inserts punishment parenthetically. The parenthetical was not made into an obligatory literal replacement."
+    },
+    {
+      "refs": [
+        "2:228"
+      ],
+      "reason": "The selected three menstrual periods reading agrees with Jalandhari; separate note already acknowledges the alternate purity-period interpretation."
+    },
+    {
+      "refs": [
+        "2:231",
+        "2:232"
+      ],
+      "reason": "Preserved near-end versus completed waiting-period distinction and former husbands in2:232, supported by Arabic context and Saheeh; did not force Jalandhari wording other husbands."
+    },
+    {
+      "refs": [
+        "2:255"
+      ],
+      "reason": "Preserved literal kursi rather than imposing Jalandhari’s explanatory kingship/knowledge paraphrase; retains all named divine attributes."
+    },
+    {
+      "refs": [
+        "2:260"
+      ],
+      "reason": "The four birds, bringing near, distributed parts and recall are present; note explains parts without importing an extra narrated method into the paragraph."
+    },
+    {
+      "refs": [
+        "2:282"
+      ],
+      "reason": "Preserved passive no-scribe-or-witness-should-be-harmed rendering of ولا يضار كاتب ولا شهيد; Jalandhari uses an active reading. Both established constructions are recorded, not presented as accidental reversed agency."
+    }
+  ],
+  "limitations": [
+    "AI semantic comparison; no human scholarly certification."
+  ],
+  "referenceTextObservations": [
+    {
+      "ref": "2:154",
+      "observation": "Both freshly retrieved official Tanzil and archive have an apparent missing negation in the Urdu phrase ان کی نسبت یہ کہنا کہ وہ مرے ہوئے ہیں. Arabic ولا تقولوا clearly negates it, and current Hindi correctly says मत कहो. No Hindi change; no reference-archive rewrite."
+    },
+    {
+      "ref": "2:187",
+      "observation": "Digital Urdu opening پاس جانا کردیا گیا ہے appears to omit the permissibility word. Arabic أحل لكم and current Hindi हलाल किया गया है explicitly preserve permission. No Hindi change."
+    },
+    {
+      "ref": "2:244",
+      "observation": "Digital Urdu closing خدا (سب کچھ) جانتا ہے does not separately render سميع. Current Hindi correctly retains both सुनता and जानता, following Arabic."
+    }
+  ],
+  "actualUniqueAyahCount": 293,
+  "outputHashes": {
+    "source-vault/easy-hindi/surah-002.json": "9d6345ec7555d09b1f5bb1a7fe05627372095233794f7246ad724db00a187b30",
+    "app/src/main/assets/fatiha-hindi.json": "5c5f4ef0b4204dc40956a958b4cede65c4e3005dbb54bb79276d592294d9cde7"
+  },
+  "independentCrossReview": "docs/easy-hindi-reviews/fresh-cross-review-root.json",
+  "integrationReport": "docs/easy-hindi-reviews/1-10-fresh-integration.json"
+}

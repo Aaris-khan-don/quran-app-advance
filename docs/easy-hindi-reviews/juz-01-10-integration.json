@@ -1,0 +1,3075 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-04",
+  "editionVersion": "1.3.1",
+  "baseCommit": "f172ea7479956895045310f427595b9d2011db11",
+  "baseTree": "d0eb8d94230666fc529338ec4495b6d0d1a074c0",
+  "status": "LOCAL_CONTENT_AND_ALIGNMENT_VALIDATED_GITHUB_CI_PENDING",
+  "scope": {
+    "juzRange": [
+      1,
+      10
+    ],
+    "firstRef": "1:1",
+    "lastRef": "9:92",
+    "ayahs": 1327,
+    "canonicalBodyWords": 25527
+  },
+  "currentReview": {
+    "reviewer": "single root AI; no agents used in the current pass",
+    "fullHindiParagraphsRead": 1327,
+    "actualReadRanges": {
+      "1": [
+        [
+          1,
+          7
+        ]
+      ],
+      "2": [
+        [
+          1,
+          286
+        ]
+      ],
+      "3": [
+        [
+          1,
+          200
+        ]
+      ],
+      "4": [
+        [
+          1,
+          176
+        ]
+      ],
+      "5": [
+        [
+          1,
+          120
+        ]
+      ],
+      "6": [
+        [
+          1,
+          165
+        ]
+      ],
+      "7": [
+        [
+          1,
+          206
+        ]
+      ],
+      "8": [
+        [
+          1,
+          75
+        ]
+      ],
+      "9": [
+        [
+          1,
+          92
+        ]
+      ]
+    },
+    "method": "Fresh full-Hindi reading of all 1,327 ayahs, with targeted Arabic/Jalandhari rereads for potential issues and corrections. The earlier full-source audit is reused as baseline evidence, not counted as a new read.",
+    "finalChangedParagraphsAndSummariesReread": true,
+    "independentReviewOfLatestChanges": false,
+    "allIndividualUnchangedWordMeaningsSemanticallyReread": false
+  },
+  "priorFullSourceEvidence": [
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-audit-001-002.json",
+      "sha256": "71101c3ca6efb56ccdad0206b7e4b4f52b10fadabd1377b79033177be87af70f"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-audit-003-004.json",
+      "sha256": "a398b99f233e628794f6e801631415dc7894de4f831987752fc81ac9040d353a"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-audit-005-007.json",
+      "sha256": "3ec83b8802365fa26df1d2b197b755e9b8aff19a104d55c686f968d0ba981ffd"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-audit-007-root-assist.json",
+      "sha256": "c010457b1213ad721429e43a8550fcee50ce6797e3a674bbd38451c73e3696a6"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-audit-008-010.json",
+      "sha256": "9169c9a153898728a3159dc68647e6cb8d15ceb3e28853875c2d0dd21ee20ba7"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/fresh-cross-review-root.json",
+      "sha256": "4ec920f18e9c158b803cfa8d2e1fb1cf85ee9a19d5e101484722b35303ac9fe3"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-cross-review-003-004-008-010.json",
+      "sha256": "00b47852cac7bbe5e7d0f17ff36ee1bfc3c45bba142890d19205f030301b1170"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-cross-review-005-007.json",
+      "sha256": "936f639b13487a4c1aa39b176838623cfd0926fdae202f5fba5b6555d5bff3e4"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-integration.json",
+      "sha256": "5ae3989fd12cabc599255d2eeb15f7e8b67d7b67564be391a620911250d49338"
+    },
+    {
+      "file": "prior-full-source-audit-2026-12-04/1-10-fresh-source-retrieval.json",
+      "sha256": "e6af1b3a2493745ca085d3b5273af146fa82d5aad9ff58e5b165568422403088"
+    }
+  ],
+  "carriedCorrections": 28,
+  "newOrFurtherReviewedCorrectionRefs": 57,
+  "changedAyahs": 84,
+  "changedMainParagraphs": 67,
+  "linkChangesWithoutMainTextChange": 8,
+  "teachingOnlyChanges": 9,
+  "unchangedAyahsWithinScope": 1243,
+  "perSurah": [
+    {
+      "surah": 1,
+      "ayahsRead": 7,
+      "changedRows": 0,
+      "mainParagraphs": 0,
+      "linkChangesWithoutMain": 0,
+      "teachingOnly": 0
+    },
+    {
+      "surah": 2,
+      "ayahsRead": 286,
+      "changedRows": 10,
+      "mainParagraphs": 8,
+      "linkChangesWithoutMain": 0,
+      "teachingOnly": 2
+    },
+    {
+      "surah": 3,
+      "ayahsRead": 200,
+      "changedRows": 21,
+      "mainParagraphs": 14,
+      "linkChangesWithoutMain": 5,
+      "teachingOnly": 2
+    },
+    {
+      "surah": 4,
+      "ayahsRead": 176,
+      "changedRows": 12,
+      "mainParagraphs": 10,
+      "linkChangesWithoutMain": 0,
+      "teachingOnly": 2
+    },
+    {
+      "surah": 5,
+      "ayahsRead": 120,
+      "changedRows": 7,
+      "mainParagraphs": 5,
+      "linkChangesWithoutMain": 2,
+      "teachingOnly": 0
+    },
+    {
+      "surah": 6,
+      "ayahsRead": 165,
+      "changedRows": 9,
+      "mainParagraphs": 9,
+      "linkChangesWithoutMain": 0,
+      "teachingOnly": 0
+    },
+    {
+      "surah": 7,
+      "ayahsRead": 206,
+      "changedRows": 10,
+      "mainParagraphs": 10,
+      "linkChangesWithoutMain": 0,
+      "teachingOnly": 0
+    },
+    {
+      "surah": 8,
+      "ayahsRead": 75,
+      "changedRows": 3,
+      "mainParagraphs": 2,
+      "linkChangesWithoutMain": 0,
+      "teachingOnly": 1
+    },
+    {
+      "surah": 9,
+      "ayahsRead": 92,
+      "changedRows": 12,
+      "mainParagraphs": 9,
+      "linkChangesWithoutMain": 1,
+      "teachingOnly": 2
+    }
+  ],
+  "changes": [
+    {
+      "ref": "2:73",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "952fda08880d9027c62501a069412bb7cbff9de17acd7facbfaa2b4055b938e0",
+      "sourceRowSha256After": "f321143c497b434f1663a24b950895045db93b50437f9e01c457fb31faf3d86c",
+      "mainBefore": "तो हमने कहा, “गाय का एक टुकड़ा उस मारे गए इंसान को लगाओ।” इसी तरह अल्लाह मुरदों को ज़िंदा करता है और तुम्हें अपनी निशानियाँ दिखाता है, ताकि तुम समझो।",
+      "mainAfter": "तो हमने कहा, “गाय के एक टुकड़े से उस मारे गए इंसान पर वार करो।” इसी तरह अल्लाह मुरदों को ज़िंदा करता है और तुम्हें अपनी निशानियाँ दिखाता है, ताकि तुम समझो।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Restore the instruction to strike with a piece of the cow; later clarified again in this pass."
+        },
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Keep the explicit strike in اضربوه; replace the confusing repetition मारे गए … मारो with वार करो."
+        }
+      ]
+    },
+    {
+      "ref": "2:106",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "ef51f5125989e81a02eb938d877c26472ddde2840a771dd81e5fe4e530964fec",
+      "sourceRowSha256After": "7febe70de263b4636541a470f0c029bcc88e197df3aa0e3fc788897cdc13b51e",
+      "mainBefore": "हम जिस आयत का हुक्म हटाते हैं या उसे भुला देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं। क्या तुम नहीं जानते कि अल्लाह हर चीज़ कर सकता है?",
+      "mainAfter": "हम जिस आयत का हुक्म हटाते हैं या उसे भुलवा देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं। क्या तुम नहीं जानते कि अल्लाह हर चीज़ कर सकता है?",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Preserve the causative: cause the verse to be forgotten, not Allah forgetting it."
+        }
+      ]
+    },
+    {
+      "ref": "2:133",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "1ffd65a7c9497f43ddffe0337065ef2000ee6a8d603145793fd4643846f5bd4a",
+      "sourceRowSha256After": "87de0cc7a7cd58979cbd03125e0751928086f9c3d05051f19355b39d2d3a5f15",
+      "mainBefore": "क्या तुम वहाँ मौजूद थे जब याक़ूब के पास मौत आ पहुँची? जब उन्होंने अपने बेटों से पूछा, “मेरे बाद किसकी तुम इबादत करोगे?” उन्होंने कहा, “हम आपके अल्लाह और आपके बड़ों इबराहीम, इसमाईल और इसहाक़ के अल्लाह की इबादत करेंगे—उस एक ही अल्लाह की। और हम उसी के आगे झुके हैं।”",
+      "mainAfter": "क्या तुम वहाँ मौजूद थे जब याक़ूब के पास मौत आ पहुँची? जब उन्होंने अपने बेटों से पूछा, “मेरे बाद तुम किसकी इबादत करोगे?” उन्होंने कहा, “हम आपके ख़ुदा और आपके बड़ों इबराहीम, इसमाईल और इसहाक़ के ख़ुदा की इबादत करेंगे—उस एक ही ख़ुदा की। और हम उसी के आगे झुके हैं।”",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "lexical-and-clarity",
+          "reason": "Render common noun इलाह as ख़ुदा, not as the proper name अल्लाह in three word meanings; make the question natural Hindi."
+        }
+      ]
+    },
+    {
+      "ref": "2:163",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "d215ea8f58d22cddee3c89ebe96710a2bc1e3c733ed5071489cb514d577b1005",
+      "sourceRowSha256After": "44ac6ad25dd5957ed93061c3128edaeeaa7d024dd38b1158adf91c89fb7032eb",
+      "mainBefore": "और तुम सबका अल्लाह एक ही अल्लाह है। उसके सिवा कोई इबादत के लायक़ नहीं। वह बहुत मेहरबान और बेहद रहम करने वाला है।",
+      "mainAfter": "और तुम सबका ख़ुदा एक ही ख़ुदा है। उसके सिवा कोई इबादत के लायक़ नहीं। वह बहुत मेहरबान और बेहद रहम करने वाला है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "lexical",
+          "reason": "Keep the distinction between इलाह, a word for deity/object of worship, and the proper name अल्लाह; Jalandhari uses माबूद/ख़ुदा here."
+        }
+      ]
+    },
+    {
+      "ref": "2:164",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "8178c15b4ef1adac81a644d60148e3c9e4bcbaae9dfdab8ede6395d0d3867ba6",
+      "sourceRowSha256After": "c3734e44a3eab15427825f0c4d9a3f15842549a864a47add3aecfa23265871d6",
+      "mainBefore": "बेशक आसमानों और ज़मीन की बनावट में, रात और दिन के बदलने में, लोगों को फ़ायदा देने वाला सामान लेकर समुंदर में चलने वाली उन नावों में, अल्लाह ने आसमान से जो पानी उतारा, उसमें, जिससे उसने ज़मीन को उसके मर जाने के बाद ज़िंदा किया और उस पर हर तरह के जीव फैला दिए, हवाओं के बदलने में और बादलों में जो आसमान और ज़मीन के बीच हुक्म से चलाए जाते हैं—इन सबमें समझने वाले लोगों के लिए निशानियाँ हैं।",
+      "mainAfter": "बेशक आसमानों और ज़मीन की बनावट में, रात और दिन के बदलने में, लोगों को फ़ायदा देने वाला सामान लेकर समुंदर में चलने वाली उन नावों में, और उस पानी में जो अल्लाह ने आसमान से उतारा, जिससे उसने ज़मीन को उसके मर जाने के बाद ज़िंदा किया और उस पर हर तरह के जीव फैला दिए, हवाओं के बदलने में और बादलों में जो आसमान और ज़मीन के बीच हुक्म से चलाए जाते हैं—इन सबमें समझने वाले लोगों के लिए निशानियाँ हैं।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-links",
+          "reason": "Remove the broken nested phrase पानी उतारा, उसमें, जिससे; retain every listed sign and link समझने वाले to يعقلون instead of putting contextual इन सबमें on the people phrase."
+        }
+      ]
+    },
+    {
+      "ref": "2:165",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "057e922e404a7541f4ba44bfe7bc71e22127fcd433f445695111a1e5dfe5e49b",
+      "sourceRowSha256After": "a183f6723cbc114f521fe1abcceea43386560cb33f3345c7801d2908f108fb9d",
+      "mainBefore": "लोगों में कुछ ऐसे हैं जो अल्लाह के सिवा दूसरों को उसके बराबर ठहराते हैं। उनसे वैसी मोहब्बत करते हैं जैसी अल्लाह से। लेकिन जो ईमान लाए, वे अल्लाह से कहीं बढ़कर मोहब्बत करते हैं। काश ज़ुल्म करने वाले अभी वह बात समझ लेते जो सज़ा देखने पर समझेंगे—कि सारी ताक़त अल्लाह ही की है और अल्लाह की सज़ा बहुत कड़ी है।",
+      "mainAfter": "लोगों में कुछ ऐसे हैं जो अल्लाह के सिवा दूसरों को उसके बराबर ठहराते हैं। उनसे वैसी मोहब्बत करते हैं जैसी अल्लाह से। लेकिन जो ईमान लाए, उनकी मोहब्बत अल्लाह के लिए कहीं बढ़कर है। काश ज़ुल्म करने वाले अभी वह बात समझ लेते जो सज़ा देखने पर समझेंगे—कि सारी ताक़त अल्लाह ही की है और अल्लाह की सज़ा बहुत कड़ी है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-link",
+          "reason": "Make stronger love for Allah unambiguous, avoid reading अल्लाह से as the standard of a comparison, and attach the resumed subject to الذين rather than لله."
+        }
+      ]
+    },
+    {
+      "ref": "2:221",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "96d5f500989cc31506cd63de464e21074866cba0c899a658fa37cb5065b38a9c",
+      "sourceRowSha256After": "93e03542e0bd42881207a98b9d505d6f34443bc984341b819142b7129a3e7dda",
+      "mainBefore": "और अल्लाह के साथ दूसरों को पूजने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ। और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को पूजने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो। और अपनी औरतों की शादी अल्लाह के साथ दूसरों को पूजने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ। और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को पूजने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो। वे आग की ओर बुलाते हैं, और अल्लाह अपनी इजाज़त से जन्नत और माफ़ी की ओर बुलाता है। और वह लोगों के लिए अपनी आयतें साफ़ करता है ताकि वे सीख लें।",
+      "mainAfter": "और अल्लाह के साथ दूसरों को साझी ठहराने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ। और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को साझी ठहराने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो। और अपनी औरतों की शादी अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ। और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो। वे आग की ओर बुलाते हैं, और अल्लाह अपनी इजाज़त से जन्नत और माफ़ी की ओर बुलाता है। और वह लोगों के लिए अपनी आयतें साफ़ करता है ताकि वे सीख लें।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Preserve the broader meaning of associating partners in the marriage prohibition."
+        }
+      ]
+    },
+    {
+      "ref": "2:239",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "1c185e5144797f6c677d9341ec3b53372720a2d3fd5f6ad8b7e5fbb8a11c857a",
+      "sourceRowSha256After": "df7c3241433ed377282d0e70dacf41ef5d43051743ba24ce52518a6be32de417",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "ख़तरे में नमाज़ की छूट है; अमन मिले तो सिखाया हुआ तरीक़ा अपनाओ।",
+      "summaryAfter": "ख़तरे में पैदल चलते हुए या सवारी पर नमाज़ पढ़ने की छूट है; अमन मिले तो सिखाया हुआ तरीक़ा अपनाओ।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Explain prayer on foot or riding during danger; do not imply permission to skip prayer."
+        }
+      ]
+    },
+    {
+      "ref": "2:271",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "45e02c2bd78367f8a15d5714ee3c6677024dc80c22e0585e67ef6d1e2d31bb2d",
+      "sourceRowSha256After": "84d43c23ed32b9f1843dc5951705e546b51294114ce74e5dfcffe2211190f3c7",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "छिपकर मदद करना लेने वाले की इज़्ज़त और देने वाले की नीयत सँभालता है।",
+      "summaryAfter": "खुलकर सदक़ा देना अच्छा है, लेकिन ज़रूरतमंद को छिपकर देना बेहतर है। अल्लाह इससे कुछ गुनाह मिटा देता है।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Keep the stated charity comparison and removal of sins; remove invented motives."
+        }
+      ]
+    },
+    {
+      "ref": "2:273",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "f53ef760bae314029b9793d74558a9f2f22fcbaec3d975f7f8a7531691c09c2c",
+      "sourceRowSha256After": "8175224dcbe97f4519310f92c29fbdf7b4695344d38e9b7350b10ed0a46df4d6",
+      "mainBefore": "यह मदद उन ज़रूरतमंदों के लिए है जो अल्लाह की राह में रोक दिए गए हैं और ज़मीन में कमाने के लिए आ-जा नहीं सकते। माँगने से बचने की वजह से अनजान आदमी उन्हें पैसे वाला समझता है। उनकी निशानियों से तुम उन्हें पहचान लेते हो। लोगों से चिपककर नहीं माँगते। और जो भी अच्छा माल तुम ख़र्च करते हो, तो बेशक अल्लाह उसे अच्छी तरह जानता है।",
+      "mainAfter": "यह मदद उन ज़रूरतमंदों के लिए है जो अल्लाह की राह में रोक दिए गए हैं और ज़मीन में कमाने के लिए आ-जा नहीं सकते। माँगने से बचने की वजह से उनका हाल न जानने वाला उन्हें पैसे वाला समझता है। उनकी निशानियों से तुम उन्हें पहचान लेते हो। लोगों से ज़िद करके नहीं माँगते। और जो भी अच्छा माल तुम ख़र्च करते हो, तो बेशक अल्लाह उसे अच्छी तरह जानता है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Make الجاهل mean unaware of their circumstances rather than a stranger; express إلحافا as persistent asking rather than physically clinging."
+        }
+      ]
+    },
+    {
+      "ref": "3:7",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "7f4bebe23b7f618664dbc82281bfe8dc7a4934433346fca758078c2292f011d9",
+      "sourceRowSha256After": "218268ceeb306657ec5b403f295b531fdcf4a881976a49a2458fe850b13313a6",
+      "mainBefore": "वही है जिसने तुम पर यह किताब उतारी। इसमें कुछ आयतों का मतलब बिल्कुल साफ़ है, वे इस किताब की बुनियाद हैं, और कुछ दूसरी आयतों का मतलब पूरी तरह खुला नहीं है। तो जिनके दिलों में टेढ़ापन है, उलझन फैलाने के लिए और उनका मतलब निकालने के लिए उसमें से वे उन आयतों के पीछे पड़ते हैं जिनका मतलब पूरी तरह खुला नहीं है। और उनका असली मतलब अल्लाह के सिवा कोई नहीं जानता। और जो पक्के हैं जानने-समझने में, वे कहते हैं, “हम इन पर ईमान लाए। यह सब हमारे रब की ओर से है।” और समझ वालों के सिवा कोई सीख नहीं लेता।",
+      "mainAfter": "वही है जिसने तुम पर यह किताब उतारी। इसमें कुछ आयतों का मतलब बिल्कुल साफ़ है, वे इस किताब की बुनियाद हैं, और कुछ दूसरी आयतों का मतलब पूरी तरह खुला नहीं है। तो जिनके दिलों में टेढ़ापन है, वे इस किताब में से उन आयतों के पीछे पड़ते हैं जिनका मतलब पूरी तरह खुला नहीं है। उनका मकसद उलझन फैलाना और उनका मतलब निकालना होता है। और उनका असली मतलब अल्लाह के सिवा कोई नहीं जानता। और जो जानने-समझने में पक्के हैं, वे कहते हैं, “हम इन पर ईमान लाए। यह सब हमारे रब की ओर से है।” और समझ वालों के सिवा कोई सीख नहीं लेता।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-links",
+          "reason": "Place the subject before the long purpose phrase; retain the existing interpretive stop after Allah; attach हम to آمنا, not به."
+        }
+      ]
+    },
+    {
+      "ref": "3:8",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "20720c3f1b8c0e8aa80aca735d257e5f7e5c030b9cb65dde73bea977ed91927f",
+      "sourceRowSha256After": "2e0e47b1d9f328d0663b68881533cc4bdc3b4f2f8e2a80d4d303e31f9f5af483",
+      "mainBefore": "हमारे रब! तूने हमें जो सही राह दिखाई है, उस वक़्त के बाद हमारे दिलों को भटका न देना, और अपनी ओर से हमें रहमत दे। बेशक तू, तू ही बहुत देने वाला है।",
+      "mainAfter": "हमारे रब! जब तूने हमें सही राह दिखा दी है, तो इसके बाद हमारे दिलों को भटका न देना, और अपनी ओर से हमें रहमत दे। बेशक तू, तू ही बहुत देने वाला है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Replace the cumbersome relative phrase उस वक़्त के बाद with a clear time clause while preserving the plea and its sequence."
+        }
+      ]
+    },
+    {
+      "ref": "3:13",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "0caeb5546491bb43cec6c827a9f47d9292bbc6bf91cff430ae484fdb52b1bcbf",
+      "sourceRowSha256After": "dc84580e6bbf3214c0110f8fe139b60baed97e9765f8ca1f1c3f35188a7af0dc",
+      "mainBefore": "सच में तुम्हारे लिए उन दो दलों में एक निशानी थी जो आपस में भिड़े। एक दल अल्लाह की राह में लड़ रहा था और दूसरा इनकार करने वालों का था। अपनी आँखों से अपने से दुगुना वे उन्हें देख रहे थे। और अल्लाह जिसे चाहता है, अपनी मदद से ताक़त देता है। बेशक इसमें देखने-समझने वालों के लिए बड़ी सीख है।",
+      "mainAfter": "सच में तुम्हारे लिए उन दो दलों में एक निशानी थी जो आपस में भिड़े। एक दल अल्लाह की राह में लड़ रहा था और दूसरा इनकार करने वालों का था। इनकार करने वाले उन्हें अपनी आँखों से अपने से दुगुना देख रहे थे। और अल्लाह जिसे चाहता है, अपनी मदद से ताक़त देता है। बेशक इसमें देखने-समझने वालों के लिए बड़ी सीख है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "referent-clarity",
+          "reason": "Resolve वे/उन्हें by naming the seeing group in line with Jalandhari, and make the viewing sentence natural. This is an explicit interpretive choice, not rejection of other attested readings."
+        },
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Keep the reader note focused on the meaning; record the Jalandhari comparison in the audit, rather than editorial process in the reading flow."
+        }
+      ]
+    },
+    {
+      "ref": "3:15",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "d83f837e024f2431f1533cd9e6f31c8adaf13285b60c94a02768c8661b096ff1",
+      "sourceRowSha256After": "f6ad8d54c787b79ef4c40ec68975efb27e832233cc2dff7f89e28d4682e61692",
+      "mainBefore": "कह दो, “क्या मैं तुम्हें इनसे बेहतर चीज़ बताऊँ? जो अल्लाह से डरकर चलते हैं, उनके लिए उनके रब के पास बाग़ हैं, जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे, और उनके लिए पाक-साफ़ जीवनसाथी होंगे और ख़ुशी होगी अल्लाह की ओर से।” और अल्लाह अपने बंदों को देख रहा है।",
+      "mainAfter": "कह दो, “क्या मैं तुम्हें इनसे बेहतर चीज़ बताऊँ? जो अल्लाह से डरकर चलते हैं, उनके लिए उनके रब के पास बाग़ हैं, जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे, और उनके लिए पाक-साफ़ जीवनसाथी होंगे और अल्लाह उनसे राज़ी होगा।” और अल्लाह अपने बंदों को देख रहा है।",
+      "summaryBefore": "अल्लाह से डरकर चलने वालों के लिए हमेशा की जन्नत और उसकी ख़ुशी है।",
+      "summaryAfter": "अल्लाह से डरकर चलने वालों के लिए हमेशा की जन्नत है, और अल्लाह उनसे राज़ी होगा।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Make clear that divine approval, not unspecified happiness, is promised."
+        }
+      ]
+    },
+    {
+      "ref": "3:34",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "49da3869f02be710407b197fdf1d7cd6eb4644f5ba7052a39cdb35616f240d34",
+      "sourceRowSha256After": "854b367899522b6342ac8aac49720d71a4ecdf83be24e81820ce50bf97777952",
+      "mainBefore": "वे एक-दूसरे की औलाद थे। और अल्लाह सब सुनने वाला, सब जानने वाला है।",
+      "mainAfter": "उनमें कुछ लोग दूसरों की औलाद थे। और अल्लाह सब सुनने वाला, सब जानने वाला है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Some are descendants of others; not all reciprocally each other’s children."
+        }
+      ]
+    },
+    {
+      "ref": "3:35",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "fbd17f3b525aefad8c3370074b8936034aba09a635c6ed0da7a4e7300539647c",
+      "sourceRowSha256After": "a36299313d14efa593c26b8e5b1347fac812fbe031e5ce4713b99cab952be3cf",
+      "mainBefore": "जब इमरान की पत्नी ने कहा, “मेरे रब! बेशक मैंने जो बच्चा मेरे पेट में है, उसे दूसरे कामों से अलग करके तेरी सेवा के लिए दे देने की मन्नत मानी है। तो मेरी ओर से इसे क़बूल कर ले। बेशक तू, तू ही सब सुनने वाला, सब जानने वाला है।”",
+      "mainAfter": "जब इमरान की पत्नी ने कहा, “मेरे रब! बेशक, मेरे पेट में जो बच्चा है, मैंने उसे दूसरे कामों से अलग करके तेरी सेवा के लिए देने की मन्नत मानी है। तो मेरी ओर से इसे क़बूल कर ले। बेशक तू, तू ही सब सुनने वाला, सब जानने वाला है।”",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Untangle मैंने जो बच्चा मेरे पेट में है while preserving the vow and its object."
+        }
+      ]
+    },
+    {
+      "ref": "3:39",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "5f3907b6e2764955ed58425133d902852a4445b7cdb0876977599b230cf78d8e",
+      "sourceRowSha256After": "8d9a44b3ffd0110bf4cd530f3df1cdc21be33d4ed83e2bcadd90f50e0c193677",
+      "mainBefore": "फिर फ़रिश्तों ने उन्हें पुकारा, जबकि वे इबादत के कमरे में खड़े नमाज़ पढ़ रहे थे, “बेशक अल्लाह यह्या की तुम्हें ख़ुशख़बरी देता है। वह अल्लाह की ओर से आए एक कलमे को सच्चा मानेगा, और सरदार होगा, और शारीरिक चाहतों पर क़ाबू रखने वाला होगा, और नबी होगा अच्छे लोगों में से।”",
+      "mainAfter": "फिर फ़रिश्तों ने उन्हें पुकारा, जबकि वे इबादत के कमरे में खड़े नमाज़ पढ़ रहे थे, “बेशक अल्लाह यह्या की तुम्हें ख़ुशख़बरी देता है। वह अल्लाह की ओर से आए एक कलमे को सच्चा मानेगा, और सरदार होगा, और शारीरिक चाहतों पर क़ाबू रखने वाला होगा, और अच्छे लोगों में से एक नबी होगा।”",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-links",
+          "reason": "Move वह off the Allah word onto مصدقا and put अच्छे लोगों में से before नबी होगा."
+        }
+      ]
+    },
+    {
+      "ref": "3:48",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "0a4f1e5c05783c1df30fec81a1139078891ab5c6d12a41368d18c55c6f22bf78",
+      "sourceRowSha256After": "3ef072b5da5422288142889e70a6ae6c4ac2dd876e80eb021f3d5d7655563ba9",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "अल्लाह ईसा को ज्ञान, सही समझ और अपनी पहले उतारी हुई किताबें सिखाएगा।",
+      "summaryAfter": "अल्लाह ईसा को ज्ञान, सही समझ और अपनी किताबें सिखाएगा।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Remove an unsupported earlier-revelation timing claim from the summary."
+        }
+      ]
+    },
+    {
+      "ref": "3:54",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "0e806e67deb1f0937a031a175c66e6d3058e057986a13911fb7575b1ce22c118",
+      "sourceRowSha256After": "86b939db1d6962ba1229f67bb28f6cb9a7980cfbcc79a78cdec0b47fcd0ebbe5",
+      "mainBefore": "और उन्होंने चाल चली और अल्लाह ने अपनी चाल चली। और अल्लाह चाल चलने वालों में सबसे बेहतर है।",
+      "mainAfter": "और उन्होंने चाल चली और अल्लाह ने अपनी योजना बनाई। और अल्लाह योजना बनाने वालों में सबसे बेहतर है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom-clarity",
+          "reason": "Render the divine response as योजना so the everyday Hindi implication of malicious trickery in चाल does not mislead; preserve the opponents’ plot and the superlative."
+        }
+      ]
+    },
+    {
+      "ref": "3:75",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "486a6f3e21f0b6640259821a0cae56893402e5d65701cc02c530ec07eea603ea",
+      "sourceRowSha256After": "a27b2c2a088b526f3845f8a699bcd0b4a6249876c0830dca22eedcf121b4eea1",
+      "mainBefore": "और किताब वालों में कोई ऐसा है कि अगर माल का ढेर उसके भरोसे रख दो, तो तुम्हें लौटा देगा। और उनमें कोई ऐसा है कि अगर सोने का एक सिक्का उसके भरोसे रखो, तो जब तक उसके सिर पर खड़े न रहो, तुम्हें वह उसे नहीं लौटाएगा। यह इसलिए कि वे कहते हैं, “जिन्हें अल्लाह की किताब नहीं मिली, उनके मामले में हम पर कोई पकड़ नहीं होगी।” और वे जानते-बूझते अल्लाह पर झूठ बोलते हैं।",
+      "mainAfter": "और किताब वालों में कोई ऐसा है कि अगर माल का ढेर उसके भरोसे रख दो, तो तुम्हें लौटा देगा। और उनमें कोई ऐसा है कि अगर सोने का एक सिक्का उसके भरोसे रखो, तो वह उसे तुम्हें नहीं लौटाएगा, जब तक तुम उसके सिर पर खड़े न रहो। यह इसलिए कि वे कहते हैं, “जिन्हें अल्लाह की किताब नहीं मिली, उनके मामले में हम पर कोई पकड़ नहीं होगी।” और वे जानते-बूझते अल्लाह पर झूठ बोलते हैं।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Repair तुम्हें वह उसे word order without weakening the condition that persistent demand is required."
+        }
+      ]
+    },
+    {
+      "ref": "3:81",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "4ec9ac34c64fc75dfb9e74d045322abf28f0403057201dd1e6d82ec7c88e3e86",
+      "sourceRowSha256After": "4a6119b156b187de59c58223cb083e2c73f0371b3e28683f37d97721a25f1e91",
+      "mainBefore": "और जब अल्लाह ने नबियों से पक्का वादा लिया, “मैं तुम्हें जो भी किताब और समझ-बूझ दूँ, फिर कोई रसूल तुम्हारे पास आए जो उसे सच्चा बताए जो तुम्हारे पास है, तो उस पर तुम्हें ज़रूर ईमान लाना होगा और उसकी ज़रूर मदद करनी होगी।” उसने पूछा, “क्या तुमने मान लिया और ले ली इस पर मेरी ओर से रखी ज़िम्मेदारी?” उन्होंने कहा, “हमने मान लिया।” उसने कहा, “तो गवाह रहो, और मैं तुम्हारे साथ गवाही देने वालों में हूँ।”",
+      "mainAfter": "और जब अल्लाह ने नबियों से पक्का वादा लिया, “मैं तुम्हें जो भी किताब और समझ-बूझ दूँ, फिर कोई रसूल तुम्हारे पास आए जो उसे सच्चा बताए जो तुम्हारे पास है, तो उस पर तुम्हें ज़रूर ईमान लाना होगा और उसकी ज़रूर मदद करनी होगी।” उसने पूछा, “क्या तुमने मान लिया और इस पर मेरी ओर से रखी ज़िम्मेदारी ले ली?” उन्होंने कहा, “हमने मान लिया।” उसने कहा, “तो गवाह रहो, और मैं तुम्हारे साथ गवाही देने वालों में हूँ।”",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Place the object before ले ली so that the question is understandable on first reading."
+        }
+      ]
+    },
+    {
+      "ref": "3:100",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "b5a653932ac9d3c0a89c7774fda05873ad17bc6b72927abf752a5f5d956242a1",
+      "sourceRowSha256After": "5567e61ef24f5141defafa260289b0caae6edda96a0809b5e8346c75ceea2fad",
+      "mainBefore": "ऐ ईमान वालो! अगर जिन लोगों को किताब दी गई, उनमें से एक गिरोह की तुम बात मानोगे, तो अपने ईमान के बाद इनकार करने वाले वे तुम्हें फिर बना देंगे।",
+      "mainAfter": "ऐ ईमान वालो! अगर जिन लोगों को किताब दी गई, उनमें से एक गिरोह की तुम बात मानोगे, तो वे तुम्हें तुम्हारे ईमान लाने के बाद फिर से इनकार करने वाले बना देंगे।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-links",
+          "reason": "Identify whose faith is meant; fix the inverted object/subject order and keep return-to-disbelief on يردوكم."
+        }
+      ]
+    },
+    {
+      "ref": "3:112",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "e6d781706db32060f6f1167ea06ed0fbe77a10b7dc9d3b777b60311f934f4236",
+      "sourceRowSha256After": "5090a0616d2a789de6bc832a21f2f6f77fba16c0a623d76551f99c6ecc17c8c3",
+      "mainBefore": "जहाँ भी वे पाए गए, उन पर बेइज़्ज़ती चिपका दी गई, सिवाय इसके कि अल्लाह की ओर से मिले सहारे और लोगों की ओर से मिले सहारे के साथ हों। और वे अल्लाह की ओर से ग़ुस्सा लेकर लौटे और तंगी उन पर चिपका दी गई। यह इसलिए कि वे अल्लाह की आयतों से इनकार करते और नबियों को बिना किसी हक़ के क़त्ल करते थे। यह इसलिए था कि वे हुक्म तोड़ते और हद पार करते रहते थे।",
+      "mainAfter": "जहाँ भी वे पाए गए, उन पर बेइज़्ज़ती थोप दी गई, सिवाय इसके कि अल्लाह की ओर से मिले सहारे और लोगों की ओर से मिले सहारे के साथ हों। और वे अल्लाह की ओर से ग़ुस्से के हक़दार हुए और तंगी उन पर थोप दी गई। यह इसलिए कि वे अल्लाह की आयतों से इनकार करते और नबियों को बिना किसी हक़ के क़त्ल करते थे। यह इसलिए था कि वे हुक्म तोड़ते और हद पार करते रहते थे।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom-and-links",
+          "reason": "Translate the imposed-condition idiom naturally, rather than physically sticking poverty to someone or carrying anger back; detach वे from the Allah link."
+        }
+      ]
+    },
+    {
+      "ref": "3:154",
+      "kind": "links_without_main_change",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "45de678c0ce157b5434778b55efedb55c313e460a93bf30b44a65e44cca05dcb",
+      "sourceRowSha256After": "2145b6a9056973e3abd9d2a06ef99104f1fc7ffe3700db90d08dce0f6cb62c00",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "word-link",
+          "reason": "Keep the paragraph unchanged; attach grammatical subjects to أنزل, يظنون, يخفون, قتلنا and لبرز, and mark supplied Hindi conditional connectors as context."
+        }
+      ]
+    },
+    {
+      "ref": "3:157",
+      "kind": "links_without_main_change",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "7b29f54995618cce142b3411a82c11b6296a12f0935a94d1c906b9911b1dc766",
+      "sourceRowSha256After": "8267e2b20ed10b80752d9f3143fa7419361e191f893788309eb446c707099a7f",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "word-link",
+          "reason": "Move तुम to قتلتم and the response connector तो to لمغفرة; neither is a meaning of Allah."
+        }
+      ]
+    },
+    {
+      "ref": "3:162",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "0b463fd998e31173f2885e0cea2f1e4837a1ae09fe3bb956a2e790cafcc5c0cb",
+      "sourceRowSha256After": "143ebed6054c1a819162bbe357805cb71b0ddf9da583215280aeec5ad12be90d",
+      "mainBefore": "तो क्या अल्लाह की ख़ुशी के पीछे चलने वाला उस जैसा हो सकता है जो अल्लाह की ओर से ग़ुस्सा लेकर लौटे और जिसका ठिकाना जहन्नम हो? और वह कितना बुरा लौटने का ठिकाना है!",
+      "mainAfter": "तो क्या अल्लाह को राज़ी करने की राह पर चलने वाला उस जैसा हो सकता है जो अल्लाह की ओर से ग़ुस्से का हक़दार बने और जिसका ठिकाना जहन्नम हो? और वह कितना बुरा लौटने का ठिकाना है!",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom",
+          "reason": "Express following divine approval and incurring displeasure clearly; avoid implying physically walking behind happiness or carrying anger."
+        }
+      ]
+    },
+    {
+      "ref": "3:166",
+      "kind": "links_without_main_change",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "727c80452516ed2bc357548b8b03fdb70a1d64ee3dfba34c9faab0f68203d490",
+      "sourceRowSha256After": "3be0b8b889ba396dd93cfeadea9244cb66cb64deec1e848ec3e38bb88673b2fd",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "word-link",
+          "reason": "Link the resumed what happened pronoun to ما, not to Allah."
+        }
+      ]
+    },
+    {
+      "ref": "3:174",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "4339af3a077763057505ba744da5c35cf25b09cf9681ee5920f5fa4644341cc8",
+      "sourceRowSha256After": "cfea8b3b38cbdc06febda653813c2924450174ae835613735352165d3395b04a",
+      "mainBefore": "फिर वे अल्लाह की ओर से मिले इनाम और मेहरबानी के साथ लौटे। कोई बुराई उन्हें नहीं छू सकी और वे अल्लाह की ख़ुशी के पीछे चले। और अल्लाह बहुत बड़ी मेहरबानी का मालिक है।",
+      "mainAfter": "फिर वे अल्लाह की ओर से मिले इनाम और मेहरबानी के साथ लौटे। कोई बुराई उन्हें नहीं छू सकी और वे अल्लाह को राज़ी करने की राह पर चले। और अल्लाह बहुत बड़ी मेहरबानी का मालिक है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom",
+          "reason": "Use a clear Hindi phrase for following divine approval, consistent with 3:162."
+        }
+      ]
+    },
+    {
+      "ref": "3:177",
+      "kind": "links_without_main_change",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "d7dba5d7f8008557766609b9a2fc74bfb0f5a7645e71d17f759dee7799496a3c",
+      "sourceRowSha256After": "d44932e44be2211079bfd4fa211f687fd49152dd966c160a0e4929d5f576561e",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "word-link",
+          "reason": "The plural subject belongs to يضروا; Allah is its object."
+        }
+      ]
+    },
+    {
+      "ref": "3:180",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "dbdefcc190ef18935928d1fb2924494744f28db71d7e02bb2ff0f4a972010e7f",
+      "sourceRowSha256After": "248e5a3175ecd321c68259fbcea397073bb6eb8e057f4b7a0eb80176c0a47568",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "अल्लाह का दिया हुआ रोककर रखना हमेशा फ़ायदा नहीं होता। उसका हिसाब क़यामत में सामने आएगा।",
+      "summaryAfter": "अल्लाह के दिए माल में कंजूसी को अपना फ़ायदा न समझो। क़यामत में उसका बुरा अंजाम सामने आएगा।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Keep the firm prohibition against considering miserliness beneficial."
+        }
+      ]
+    },
+    {
+      "ref": "3:199",
+      "kind": "links_without_main_change",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "36489d6bfbf0ca7fb17b446a48240668acb71080c2e512c9c1746e84699fed41",
+      "sourceRowSha256After": "560962f9efef21eb2bd3b55c78711b39541d58a68dd68ebf2a637eeba2281b89",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "word-link",
+          "reason": "Move the plural subject to خاشعين, keeping لله limited to before/for Allah."
+        }
+      ]
+    },
+    {
+      "ref": "4:13",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "4108cc16e729429178619c22b37efc13d3441256376d5d4150f455bbd25ae594",
+      "sourceRowSha256After": "5af2766d27b895a5964527a3892ea47b22b05bb71256e7819b128e7f62e352f8",
+      "mainBefore": "ये अल्लाह की तय की हुई हदें हैं। और जो अल्लाह और उसके रसूल की बात मानेगा, वह उसे ऐसे बागों में दाखिल करेगा जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे। और यही बड़ी कामयाबी है।",
+      "mainAfter": "ये अल्लाह की तय की हुई हदें हैं। और जो अल्लाह और उसके रसूल की बात मानेगा, अल्लाह उसे ऐसे बागों में दाखिल करेगा जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे। और यही बड़ी कामयाबी है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "referent-and-links",
+          "reason": "Name Allah as the giver of the reward, avoiding a confusing वह after the human subject; move दाखिल करेगा to يدخلْه and वे to the plural abiding phrase."
+        }
+      ]
+    },
+    {
+      "ref": "4:14",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "38697cdbf6a1b2085c2fb5744b98e1702db980c863d741acfc104349224e3a0a",
+      "sourceRowSha256After": "f102504ab77cf6e616c4c6f8fa5afb6c34e2c147a6ec1bba3d76e9cfbba3877b",
+      "mainBefore": "और जो अल्लाह और उसके रसूल की बात न माने और उसकी तय की हुई हदें लाँघे, वह उसे आग में डालेगा, जहाँ वह हमेशा रहेगा। और उसके लिए बेइज़्ज़त करने वाली सज़ा होगी।",
+      "mainAfter": "और जो अल्लाह और उसके रसूल की बात न माने और उसकी तय की हुई हदें लाँघे, अल्लाह उसे आग में डालेगा, जहाँ वह हमेशा रहेगा। और उसके लिए बेइज़्ज़त करने वाली सज़ा होगी।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "referent-clarity",
+          "reason": "Explicitly identify the divine subject instead of letting वह appear to refer to the disobedient person."
+        }
+      ]
+    },
+    {
+      "ref": "4:25",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "a7eb76764348f057017fd894a290c3578fdb114d43396ee0cda82edb3d5caa37",
+      "sourceRowSha256After": "60769e207a81514ee81fabfeca571efd43dd2e4d065ed2ca24e89213c424591c",
+      "mainBefore": "और तुममें जो ईमान वाली आज़ाद औरतों से निकाह का खर्च नहीं उठा सकता, वह ईमान वाली उन गुलाम औरतों में से किसी से निकाह कर ले जिनके तुम मालिक हो। अल्लाह तुम्हारे ईमान को सबसे अच्छी तरह जानता है। तुम सब एक-दूसरे से हो। तो उनके मालिकों की इजाज़त से उनसे निकाह करो और अच्छे तरीके से उनका मेहर दो। वे पाक दामन हों, बदकारी करने वाली न हों और न छिपे प्रेमी रखने वाली। फिर जब उनका निकाह हो जाए, अगर बदकारी करें, तो उन्हें आज़ाद औरतों को मिलने वाली सज़ा में से आधी मिलेगी। यह इजाज़त तुममें उसके लिए है जिसे गुनाह में पड़ने का डर हो। और सब्र करना तुम्हारे लिए बेहतर है। अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।",
+      "mainAfter": "और तुममें जो ईमान वाली आज़ाद औरतों से निकाह का खर्च नहीं उठा सकता, वह ईमान वाली उन गुलाम औरतों में से किसी से निकाह कर ले जो तुम लोगों के अधिकार में हैं। अल्लाह तुम्हारे ईमान को सबसे अच्छी तरह जानता है। तुम सब एक-दूसरे से हो। तो उनके मालिकों की इजाज़त से उनसे निकाह करो और अच्छे तरीके से उनका मेहर दो। वे पाक दामन हों, बदकारी करने वाली न हों और न छिपे प्रेमी रखने वाली। फिर जब उनका निकाह हो जाए, अगर बदकारी करें, तो उन्हें आज़ाद औरतों को मिलने वाली सज़ा में से आधी मिलेगी। यह इजाज़त तुममें उसके लिए है जिसे गुनाह में पड़ने का डर हो। और सब्र करना तुम्हारे लिए बेहतर है। अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "referent-clarity",
+          "reason": "Make the collective address explicit so the reader does not mistake this for marrying a woman he personally owns; preserve the stated owners-permission condition in the following clause."
+        }
+      ]
+    },
+    {
+      "ref": "4:74",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "4e9205eb490ecb8581bf761b2dfb25b3b2a4b5213349354fd24aa6adec6cceb6",
+      "sourceRowSha256After": "df7b9dadd26dfae4760f946e4e0e14122bfbedef2d03b2d05e0446aa0bb5cda1",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "इस लड़ाई के संदर्भ में दुनिया से बढ़कर आख़िरत चाहने वालों को डटे रहने का वादा दिया गया है।",
+      "summaryAfter": "अल्लाह की राह में लड़ने वाले के लिए बड़ा इनाम है, चाहे वह मारा जाए या जीत जाए।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Preserve the reward whether killed or victorious."
+        }
+      ]
+    },
+    {
+      "ref": "4:83",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "e374660ff3254e3fb63e561ba727f4590724c77620cea0bc3106b8afae0aa19a",
+      "sourceRowSha256After": "40d45ad8057ae60e5f703a4a206eedec494e5a38b4c7df9054cf925fbfe9102b",
+      "mainBefore": "जब अमन या खतरे की कोई खबर उनके पास आती है, तो उसे वे फैला देते हैं। अगर रसूल तक और अपने बीच ज़िम्मेदारी रखने वालों तक वे उसे पहुँचाते, तो उनमें से जो लोग बात की तह तक पहुँचने की समझ रखते हैं, वे उसकी सच्चाई जान लेते। और अगर तुम पर अल्लाह की मेहरबानी और उसकी रहमत न होती, तो थोड़े लोगों को छोड़कर शैतान के तुम पीछे चल पड़ते।",
+      "mainAfter": "जब अमन या खतरे की कोई खबर उनके पास आती है, तो वे उसे फैला देते हैं। अगर वे उसे रसूल तक और अपने बीच ज़िम्मेदारी रखने वालों तक पहुँचाते, तो उनमें से जो लोग बात की तह तक पहुँचने की समझ रखते हैं, वे उसकी सच्चाई जान लेते। और अगर तुम पर अल्लाह की मेहरबानी और उसकी रहमत न होती, तो थोड़े लोगों को छोड़कर तुम शैतान के पीछे चल पड़ते।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-links",
+          "reason": "Repair unnatural subject/object order, especially शैतान के तुम पीछे; keep split Hindi pronouns and verbs attached to their own Arabic word, and link the conditional result तो to لاتبعتم instead of the exception."
+        }
+      ]
+    },
+    {
+      "ref": "4:94",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "f0a73188debbd6383dcc32eb178e2ffe568e108b870437a7822000bbd6891b08",
+      "sourceRowSha256After": "45f3e0a859268d056ecb944afb9e4a76685fb322bc5fab4fa1ed64999c677efb",
+      "mainBefore": "ऐ ईमान वालो! जब अल्लाह की राह में निकलो, तो अच्छी तरह जाँच लिया करो। और जो तुम्हें सलाम करे, उससे यह मत कहो कि तुम ईमान वाले नहीं हो, इस इरादे से कि दुनिया की ज़िंदगी का सामान पा लो। तो अल्लाह के पास बहुत-से फ़ायदे हैं। पहले तुम भी ऐसे ही थे, फिर अल्लाह ने तुम पर एहसान किया। इसलिए अच्छी तरह जाँचो। सचमुच अल्लाह तुम्हारे किए कामों की पूरी ख़बर रखने वाला है।",
+      "mainAfter": "ऐ ईमान वालो! जब अल्लाह की राह में निकलो, तो अच्छी तरह जाँच लिया करो। और जो तुम्हें सलाम करे, उससे यह मत कहो कि तुम ईमान वाले नहीं हो, इस इरादे से कि दुनिया की ज़िंदगी का सामान पा लो। तो अल्लाह के पास लड़ाई में मिलने वाला बहुत-सा माल है। पहले तुम भी ऐसे ही थे, फिर अल्लाह ने तुम पर एहसान किया। इसलिए अच्छी तरह जाँचो। सचमुच अल्लाह तुम्हारे किए कामों की पूरी ख़बर रखने वाला है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Render maghanim as spoils rather than unspecified benefits."
+        }
+      ]
+    },
+    {
+      "ref": "4:123",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "933324158e1c685cdfd328558cdddae658e05310e1cb7670e0cb4631f5b50ce4",
+      "sourceRowSha256After": "1ce0d8eb5ff585b65c034171742a5d8d96dca292e1e2264e67c5bf4852593116",
+      "mainBefore": "बात तुम्हारी मन की उम्मीदों पर नहीं है, और न किताब वालों की उम्मीदों पर। जो बुराई करेगा, उसका बदला पाएगा और अल्लाह के अलावा अपने लिए कोई रखवाला नहीं पाएगा और न मददगार।",
+      "mainAfter": "बात तुम्हारे मन की उम्मीदों पर नहीं है, और न किताब वालों की उम्मीदों पर। जो बुराई करेगा, उसका बदला पाएगा और अल्लाह के अलावा अपने लिए कोई रखवाला नहीं पाएगा और न मददगार।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Fix grammatical agreement: तुम्हारी मन → तुम्हारे मन."
+        }
+      ]
+    },
+    {
+      "ref": "4:127",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "bc8ebfe48840434cbab6076ce1a9212df63b5a80fd4fc5f5e64d0d6fc5fb2bc3",
+      "sourceRowSha256After": "9970192391ee9571146a066167db9bd9f46cb6f274a83871d66242b562bf7e53",
+      "mainBefore": "और वे तुमसे औरतों के बारे में हुक्म पूछते हैं। कह दो, अल्लाह तुम्हें उनके बारे में हुक्म बताता है। और किताब में जो तुम्हें सुनाया जाता है वह उन यतीम लड़कियों के बारे में है जिन्हें तुम वह नहीं देते जो उनके लिए तय किया गया है, और उनसे निकाह करना चाहते हो। और बच्चों में से कमज़ोरों के बारे में, और यह कि तुम यतीमों के साथ इंसाफ़ पर डटे रहो। और भलाई में से जो भी तुम करते हो, तो सचमुच अल्लाह उसे जानता है।",
+      "mainAfter": "और वे तुमसे औरतों के बारे में हुक्म पूछते हैं। कह दो, अल्लाह तुम्हें उनके बारे में हुक्म बताता है। और किताब में जो तुम्हें सुनाया जाता है वह उन यतीम लड़कियों के बारे में है जिन्हें तुम वह नहीं देते जो उनके लिए तय किया गया है, और उनसे निकाह करना चाहते हो। और बच्चों में से कमज़ोरों के बारे में भी हुक्म है। और यह भी हुक्म है कि तुम यतीमों के साथ इंसाफ़ पर डटे रहो। और भलाई में से जो भी तुम करते हो, तो सचमुच अल्लाह उसे जानता है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-links",
+          "reason": "Complete the dangling sentence about vulnerable children and justice; supplied हुक्म wording is explicitly contextual and does not invent a word link."
+        }
+      ]
+    },
+    {
+      "ref": "4:157",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "d1fed51f9ed2fa88165dfb742249880d3b6e4d3a7416b3f99cc33f88295b7e3e",
+      "sourceRowSha256After": "11248c01fa903351a4a599159f6b0dc987f2ceb39b3e2ac754387d5683244ea6",
+      "mainBefore": "और उनके यह कहने की वजह से कि सचमुच हमने मरयम के बेटे मसीह ईसा को, अल्लाह के रसूल को, मार डाला। लेकिन उन्होंने उन्हें मार नहीं डाला, न उन्हें सूली पर चढ़ाया, बल्कि उन्हें बात वैसी दिखाई गई। और सचमुच जो उनके बारे में अलग-अलग बातें करते हैं वे ज़रूर उनके बारे में शक में हैं। उनके पास इसका ज़रा भी जानकारी नहीं, सिर्फ़ अंदाज़ों के पीछे चलते हैं। पक्की बात है, उन्होंने उन्हें नहीं मार डाला।",
+      "mainAfter": "और उनके यह कहने की वजह से कि सचमुच हमने मरयम के बेटे मसीह ईसा को, अल्लाह के रसूल को, मार डाला। लेकिन उन्होंने उन्हें मार नहीं डाला, न उन्हें सूली पर चढ़ाया, बल्कि उन्हें बात वैसी दिखाई गई। और सचमुच जो उनके बारे में अलग-अलग बातें करते हैं वे ज़रूर उनके बारे में शक में हैं। उनके पास इसकी ज़रा भी जानकारी नहीं, सिर्फ़ अंदाज़ों के पीछे चलते हैं। पक्की बात है, उन्होंने उन्हें नहीं मार डाला।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Fix feminine agreement जानकारी: इसका → इसकी; preserve the denial and uncertainty distinction."
+        }
+      ]
+    },
+    {
+      "ref": "4:168",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "e8c604655d02b65a9ccfff623a5c54abf138f333bdf3abd19cb6af86f7e1837f",
+      "sourceRowSha256After": "5678f5fb2b845ba55710a629f16d16e1f530a0a3153c25280068cc1af5a3b815",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "इनकार और ज़ुल्म पर टिके रहने वालों के लिए माफ़ी और सही रास्ते की चेतावनी है।",
+      "summaryAfter": "इनकार और ज़ुल्म पर टिके रहने वालों को माफ़ी और सही रास्ता न मिलने की चेतावनी है।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Keep the warning of no forgiveness and no right way in the summary."
+        }
+      ]
+    },
+    {
+      "ref": "4:170",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "4b39f5e3b25a7e2a2457c7da7f1b55465757e3e9ae3eb8cc352ad8024e9e65ef",
+      "sourceRowSha256After": "b2c318fae6a78bf04ddd8b3905f3ed10e8ed8d66fee40d3fb80404010af0c3f3",
+      "mainBefore": "ऐ लोगो! रसूल तुम्हारे रब की तरफ़ से सच लेकर तुम्हारे पास आ गए हैं। तो ईमान लाओ, यही तुम्हारे लिए बेहतर है। और अगर तुम इनकार करो, तो सचमुच आसमानों और ज़मीन में जो कुछ है वह सब अल्लाह ही का है। और अल्लाह सब जानता है और हर फ़ैसला समझ के साथ करता है।",
+      "mainAfter": "ऐ लोगो! बेशक रसूल तुम्हारे रब की तरफ़ से सच लेकर तुम्हारे पास आ गए हैं। तो ईमान लाओ, यही तुम्हारे लिए बेहतर है। और अगर तुम इनकार करो, तो सचमुच आसमानों और ज़मीन में जो कुछ है वह सब अल्लाह ही का है। और अल्लाह सब जानता है और हर फ़ैसला समझ के साथ करता है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-link",
+          "reason": "Restore قد as certainty, keep the complete arrival verb under جاءكم, and attach वह सब to ما rather than لله."
+        }
+      ]
+    },
+    {
+      "ref": "4:171",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "b3c7bb10be272a6c5e37885b48205f5274de979f0121d2cfd12d694456a9f9b3",
+      "sourceRowSha256After": "9110ccb5a88026358aacbc6fb090e926c2d8d43c55a441385792f6afb63a9708",
+      "mainBefore": "ऐ किताब वालो! अपने दीन में हद से आगे मत बढ़ो और अल्लाह के बारे में सच के अलावा कुछ मत कहो। मरयम के बेटे मसीह ईसा अल्लाह के रसूल ही हैं, और उसका वह कलिमा हैं जो उसने मरयम तक पहुँचाया, और उसकी तरफ़ से एक रूह हैं। तो अल्लाह और उसके रसूलों पर ईमान लाओ। और तीन मत कहो। रुक जाओ, यही तुम्हारे लिए बेहतर है। अल्लाह तो एक ही इबादत के लायक है। वह इससे पाक है कि उसकी कोई औलाद हो। आसमानों में जो कुछ है और जो कुछ ज़मीन में है, सब उसी का है। और काम सँभालने के लिए अल्लाह काफ़ी है।",
+      "mainAfter": "ऐ किताब वालो! अपने दीन में हद से आगे मत बढ़ो और अल्लाह के बारे में सच के अलावा कुछ मत कहो। मरयम के बेटे मसीह ईसा अल्लाह के रसूल ही हैं, और उसका वह कलिमा हैं जो उसने मरयम तक पहुँचाया, और उसकी तरफ़ से एक रूह हैं। तो अल्लाह और उसके रसूलों पर ईमान लाओ। और यह मत कहो कि ख़ुदा तीन हैं। रुक जाओ, यही तुम्हारे लिए बेहतर है। अल्लाह ही इबादत के लायक है। वह एक है। वह इससे पाक है कि उसकी कोई औलाद हो। आसमानों में जो कुछ है और जो कुछ ज़मीन में है, सब उसी का है। और काम सँभालने के लिए अल्लाह काफ़ी है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity-and-links",
+          "reason": "Clarify what तीन refers to using explicitly supplied context, as Jalandhari does; split the awkward एक ही इबादत के लायक phrase into two clear statements without changing the claim."
+        }
+      ]
+    },
+    {
+      "ref": "5:2",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "74b6d54e56e5c2646b858e488393f81bf5d44c7a757982e83dedd04eced3f269",
+      "sourceRowSha256After": "c19a0bbe38da810d577e678053a4c3432a4e3d7fc20cf28187f8dd0044d2085c",
+      "mainBefore": "ऐ ईमान वालो! अल्लाह की निशानियों की बेअदबी मत करो, न इज़्ज़त वाले महीने की, न क़ुर्बानी के जानवरों की, न गले में निशानी के पट्टे बँधे जानवरों की, और न उन लोगों की जो अपने रब की तरफ़ से मेहरबानी और उसकी ख़ुशी पाने के लिए पवित्र घर काबा की ओर जा रहे हों। और जब इहराम से बाहर आ जाओ, तो शिकार कर सकते हो। और किसी गिरोह की दुश्मनी तुम्हें इस पर न उकसाए कि तुम हद से बढ़ जाओ, इसलिए कि उसने तुम्हें मस्जिदे-हराम से रोका था। और नेकी और अल्लाह से डरकर जीने में एक-दूसरे की मदद करो। और गुनाह और ज़ुल्म में एक-दूसरे की मदद मत करो। और अल्लाह से डरो। सचमुच अल्लाह की सज़ा बहुत सख़्त है।",
+      "mainAfter": "ऐ ईमान वालो! अल्लाह की निशानियों की बेअदबी मत करो, न इज़्ज़त वाले महीने की, न क़ुर्बानी के जानवरों की, न गले में निशानी के पट्टे बँधे जानवरों की, और न उन लोगों की जो अपने रब की तरफ़ से मेहरबानी और उसकी ख़ुशी पाने के लिए पवित्र घर काबा की ओर जा रहे हों। और जब इहराम से बाहर आ जाओ, तो शिकार कर सकते हो। और किसी गिरोह से दुश्मनी तुम्हें इस पर न उकसाए कि तुम हद से बढ़ जाओ, इसलिए कि उसने तुम्हें मस्जिदे-हराम से रोका था। और नेकी और अल्लाह से डरकर जीने में एक-दूसरे की मदद करो। और गुनाह और ज़ुल्म में एक-दूसरे की मदद मत करो। और अल्लाह से डरो। सचमुच अल्लाह की सज़ा बहुत सख़्त है।",
+      "summaryBefore": "पवित्र चीज़ों और लोगों की इज़्ज़त रखो। किसी की दुश्मनी भी तुम्हें ज़ुल्म पर न ले जाए; नेकी में एक-दूसरे का साथ दो।",
+      "summaryAfter": "पवित्र चीज़ों और लोगों की इज़्ज़त रखो। किसी से दुश्मनी भी तुम्हें ज़ुल्म पर न ले जाए; नेकी में एक-दूसरे का साथ दो।",
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "referent-clarity",
+          "reason": "Use किसी गिरोह से दुश्मनी so hostility towards a group cannot be misread only as that group’s hostility towards the reader."
+        }
+      ]
+    },
+    {
+      "ref": "5:8",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "7491f5f3e713bdd4b584446f4a95bd5853fa9042545b2d102032b72cd5b915f9",
+      "sourceRowSha256After": "fabfe65fc30a1fd9493b8b615389db027df2b02474fbd2f5ac5a5ca66931cb11",
+      "mainBefore": "ऐ ईमान वालो! अल्लाह के लिए मज़बूती से खड़े रहो, इंसाफ़ के साथ गवाही देने वाले बनो। और किसी गिरोह की दुश्मनी तुम्हें इंसाफ़ छोड़ने पर न उकसाए। इंसाफ़ करो, यही अल्लाह से डरकर जीने के ज़्यादा क़रीब है। और अल्लाह से डरो। सचमुच अल्लाह तुम्हारे किए कामों की पूरी ख़बर रखता है।",
+      "mainAfter": "ऐ ईमान वालो! अल्लाह के लिए मज़बूती से खड़े रहो, इंसाफ़ के साथ गवाही देने वाले बनो। और किसी गिरोह से दुश्मनी तुम्हें इंसाफ़ छोड़ने पर न उकसाए। इंसाफ़ करो, यही अल्लाह से डरकर जीने के ज़्यादा क़रीब है। और अल्लाह से डरो। सचमुच अल्लाह तुम्हारे किए कामों की पूरी ख़बर रखता है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "referent-clarity",
+          "reason": "Make the direction of hostility clear and keep the justice requirement unqualified."
+        }
+      ]
+    },
+    {
+      "ref": "5:16",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "f120a6ba2e3e64889fbeb3ea163f577635122c48a2215d825cf763790a98b6e4",
+      "sourceRowSha256After": "390bbf8ec8f6d44a0ea0ed7226442aae97ac24fa9031d55998445196e06fe682",
+      "mainBefore": "इसके ज़रिए अल्लाह उन लोगों को सलामती के रास्ते दिखाता है जो उसकी ख़ुशी के पीछे चलते हैं। और उन्हें अपनी इजाज़त से अँधेरों से रोशनी की ओर निकालता है और उन्हें सीधे रास्ते की ओर ले जाता है।",
+      "mainAfter": "इसके ज़रिए अल्लाह उन लोगों को सलामती के रास्ते दिखाता है जो उसे राज़ी करने की राह पर चलते हैं। और उन्हें अपनी इजाज़त से अँधेरों से रोशनी की ओर निकालता है और उन्हें सीधे रास्ते की ओर ले जाता है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom",
+          "reason": "Clarify the idiom following divine approval, consistently with 3:162 and 3:174."
+        }
+      ]
+    },
+    {
+      "ref": "5:72",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "4e0eee72a3bf9178edcef16b58e6b5b7d2ba40a49cd2b7b389bdad603c1f3782",
+      "sourceRowSha256After": "1a1bb24c07c894b88e8616ac2397c311c02cf0a4cfbfda3fa9666cbce5ee8455",
+      "mainBefore": "जिन लोगों ने कहा कि अल्लाह ही मरयम के बेटे मसीह हैं, उन्होंने बेशक सच का इनकार किया। जबकि मसीह ने कहा था, “ऐ बनी इसराईल! अल्लाह की इबादत करो, जो मेरा रब और तुम्हारा भी रब है। बेशक, जो अल्लाह के साथ किसी और को पूजता है, अल्लाह ने उसके लिए जन्नत हराम कर दी है। और उसका ठिकाना आग है और ज़ुल्म करने वालों का कोई मददगार नहीं।”",
+      "mainAfter": "जिन लोगों ने कहा कि अल्लाह ही मरयम के बेटे मसीह हैं, उन्होंने बेशक सच का इनकार किया। जबकि मसीह ने कहा था, “ऐ बनी इसराईल! अल्लाह की इबादत करो, जो मेरा रब और तुम्हारा भी रब है। बेशक, जो अल्लाह के साथ किसी को साझी ठहराता है, अल्लाह ने उसके लिए जन्नत हराम कर दी है। और उसका ठिकाना आग है और ज़ुल्म करने वालों का कोई मददगार नहीं।”",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Preserve the broad prohibition of associating partners."
+        }
+      ]
+    },
+    {
+      "ref": "5:103",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "010f373c983445a601ea136509ab8cb4c768d2d74f5441d5da9182c7502695b7",
+      "sourceRowSha256After": "78bc429e2273862f3b90c4ececf708a6665500a2d348fbddb2809266a03ae7ca",
+      "mainBefore": "अल्लाह ने न दूध को बुतों के लिए रोककर छोड़ी गई ऊँटनी को, न बुतों के नाम खुली छोड़ी गई ऊँटनी को, न लगातार दो मादा बच्चे जनने पर छोड़ी गई ऊँटनी को और न बच्चे पैदा कराने का तय काम पूरा कर चुके नर ऊँट को किसी तरह भी ऐसे छोड़ने का हुक्म दिया है। लेकिन इनकार करने वाले अल्लाह पर झूठ गढ़ते हैं, और उनमें से ज़्यादातर लोग समझ से काम नहीं लेते।",
+      "mainAfter": "अल्लाह ने न दूध को बुतों के लिए रोककर छोड़ी गई ऊँटनी को, न बुतों के नाम खुली छोड़ी गई ऊँटनी को, न पहले दो बार मादा बच्चे जनने पर छोड़ी गई ऊँटनी को और न बच्चे पैदा कराने का तय काम पूरा कर चुके नर ऊँट को किसी तरह भी ऐसे छोड़ने का हुक्म दिया है। लेकिन इनकार करने वाले अल्लाह पर झूठ गढ़ते हैं, और उनमें से ज़्यादातर लोग समझ से काम नहीं लेते।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Clarify the first two female births in the existing wasilah explanation, reviewed against Bukhari 4623."
+        }
+      ]
+    },
+    {
+      "ref": "5:106",
+      "kind": "links_without_main_change",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "0d1c3448c32cb98e20259e53a5c3952f074c587fc349a55d7ca8beb0f3c02e27",
+      "sourceRowSha256After": "3b6d515d450ee58d39c480b03facb290101459d210bf5fd9b1049c749f6bf6df",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "word-link",
+          "reason": "Move the oath subject to فيقسمان and the first-person subject to نشتري; keep the supplied conditional तो off الصلاة."
+        }
+      ]
+    },
+    {
+      "ref": "5:107",
+      "kind": "links_without_main_change",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "383a5d2b3bd4c1274bffca19a52b63483ee660bdcc32132d357849ee74f41e8d",
+      "sourceRowSha256After": "28bb27fe8247185c7c52b070ebda02fae30651b674291d8ed2b463eee4c79e08",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "word-link",
+          "reason": "Attach oath and first-person subjects to فيقسمان and اعتدينا instead of بالله and the negative particle."
+        }
+      ]
+    },
+    {
+      "ref": "6:9",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "7bdaed5992c94d5366f27d2c5fe8f1c77b944ec0ce5ece4c5b534a8c17918217",
+      "sourceRowSha256After": "3c8e9b724254e4ef95b6429bb84ccd3f36e2b68526c64c8660b641a2618b7ab3",
+      "mainBefore": "और अगर हम रसूल को फ़रिश्ता बनाते, तो उसे आदमी ही बनाते। और उन्हें उसी उलझन में डाल देते जिसमें वे अब पड़े हैं।",
+      "mainAfter": "और अगर हम रसूल को फ़रिश्ता बनाते, तो उसे आदमी के रूप में ही भेजते। और उन्हें उसी उलझन में डाल देते जिसमें वे अब पड़े हैं।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "An angelic messenger would appear in human form; avoid implying an angel changes species."
+        }
+      ]
+    },
+    {
+      "ref": "6:14",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "355b96a504857d37ddce1d83d400a9b540f7b4ab8233db636de1071d4eb18126",
+      "sourceRowSha256After": "37b626f7764effbc0319db27756ae236661b2848e40627e3b78d497d706c2d17",
+      "mainBefore": "कह दो, “क्या अल्लाह के अलावा कोई सहारा मैं बनाऊँ? आसमानों और ज़मीन को वही बनाने वाला है। और वह सबको खिलाता है और खुद खिलाया नहीं जाता।” कह दो, “मुझे हुक्म मिला है कि उसके आगे झुकने वालों में सबसे पहला बनूँ।” और अल्लाह के साथ दूसरों को पूजने वालों में तुम हरगिज़ न होना।",
+      "mainAfter": "कह दो, “क्या अल्लाह के अलावा कोई सहारा मैं बनाऊँ? आसमानों और ज़मीन को वही बनाने वाला है। और वह सबको खिलाता है और खुद खिलाया नहीं जाता।” कह दो, “मुझे हुक्म मिला है कि उसके आगे झुकने वालों में सबसे पहला बनूँ।” और अल्लाह के साथ दूसरों को साझी ठहराने वालों में तुम हरगिज़ न होना।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Preserve the broad prohibition of associating partners."
+        }
+      ]
+    },
+    {
+      "ref": "6:24",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "c967fddbb638db666592e441bfdc6500021d167c32b6c9c8b2b16df305bdd836",
+      "sourceRowSha256After": "e797dfc4c8c8f974b650a08b6de5b82e4ffd6ca6f4f9e28bfc1c7d669bcacb91",
+      "mainBefore": "देखो, अपने बारे में कैसा उन्होंने झूठ कहा! और जो बातें वे गढ़ते थे, उनसे खो गईं।",
+      "mainAfter": "देखो, अपने बारे में कैसा उन्होंने झूठ कहा! और जो कुछ वे गढ़ते थे, वह उनसे गायब हो गया।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Replace the unnatural बातें उनसे खो गईं with a grammatical rendering of ما كانوا يفترون; preserve the reference without inventing a new object."
+        }
+      ]
+    },
+    {
+      "ref": "6:54",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "9c9d77fc420e051b8cafb887e85fabb5fe6330a9a77d1d35592c648bb606c4b7",
+      "sourceRowSha256After": "ff5967a1037b04d194e9ef9957715365cc75863afa286490b60919848257db63",
+      "mainBefore": "और जब वे लोग तुम्हारे पास आएँ जो हमारी आयतों पर ईमान रखते हैं, तो कहो, “तुम पर सलामती हो। तुम्हारे रब ने अपने ऊपर रहमत करना तय किया है। बेशक तुममें से जो नादानी में बुरा काम कर बैठे, फिर उसके बाद तौबा करे और खुद को सुधार ले, तो वह बहुत माफ़ करने वाला, बेहद रहम करने वाला है।”",
+      "mainAfter": "और जब वे लोग तुम्हारे पास आएँ जो हमारी आयतों पर ईमान रखते हैं, तो कहो, “तुम पर सलामती हो। तुम्हारे रब ने अपने ऊपर रहमत करना तय किया है। बेशक तुममें से जो नादानी में बुरा काम कर बैठे, फिर उसके बाद तौबा करे और खुद को सुधार ले, तो अल्लाह बहुत माफ़ करने वाला, बेहद रहम करने वाला है।”",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "referent-clarity",
+          "reason": "Make the referent of فأنه explicit so forgiving and merciful cannot be attributed to the person who has just repented."
+        }
+      ]
+    },
+    {
+      "ref": "6:68",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "4d8c7a1796fb8ed80f6510b870f8761bd3e97bd484ca2c0fcc609f3c462d8c09",
+      "sourceRowSha256After": "d9d92be40544419d5aaa7bbec80d44d10d1beb85eea6e7ca33ca45121fed6b67",
+      "mainBefore": "और जब उन लोगों को तुम देखो जो हमारी आयतों के बारे में उलटी-सीधी बातें करते हैं, तो उनसे अलग हो जाओ, जब तक कोई दूसरी बात में वे न लग जाएँ। और अगर शैतान तुम्हें भुला दे, तो याद आ जाने के बाद ज़ुल्म करने वाले लोगों के साथ मत बैठो।",
+      "mainAfter": "और जब उन लोगों को तुम देखो जो हमारी आयतों के बारे में उलटी-सीधी बातें करते हैं, तो उनसे अलग हो जाओ, जब तक वे किसी दूसरी बात में न लग जाएँ। और अगर शैतान तुम्हें यह बात भुलवा दे, तो याद आ जाने के बाद ज़ुल्म करने वाले लोगों के साथ मत बैठो।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "meaning-and-grammar",
+          "reason": "Preserve the causative يُنسينّك: Satan causes the person to forget the instruction, rather than forgetting the person. Also repair कोई दूसरी बात में."
+        }
+      ]
+    },
+    {
+      "ref": "6:112",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "1d195bcce0b308fc876d0eb5e77309ad57a5123d9c989de407d1d8d539c3dcfe",
+      "sourceRowSha256After": "e36d402286920a5eff2b318f79a6bf1b0e096cf374326ab0bc16efc8b85f0172",
+      "mainBefore": "और इसी तरह हर नबी के लिए इंसानों और जिन्नों के शैतानों को दुश्मन हमने बनाया। वे एक दूसरे को धोखा देने के लिए चमक-दमक वाली बातें सुझाते हैं। और अगर तुम्हारा रब चाहता, तो वे ऐसा न करते। इसलिए उन्हें और जो झूठ वे गढ़ते हैं, उसे छोड़ दो।",
+      "mainAfter": "और इसी तरह हर नबी के लिए इंसानों और जिन्नों के शैतानों को दुश्मन हमने बनाया। वे धोखा देने के लिए एक दूसरे को चमक-दमक वाली बातें सुझाते हैं। और अगर तुम्हारा रब चाहता, तो वे ऐसा न करते। इसलिए उन्हें और जो झूठ वे गढ़ते हैं, उसे छोड़ दो।",
+      "summaryBefore": "हर नबी के विरोध में इंसानों और जिनों के शैतान रहे हैं। वे सजाकर कही बातों से एक-दूसरे को धोखा देते हैं।",
+      "summaryAfter": "हर नबी के विरोध में इंसानों और जिनों के शैतान रहे हैं। वे धोखा देने के लिए एक-दूसरे को सजाकर कही गई बातें सुझाते हैं।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "They suggest deceptive speech to one another; they are not necessarily deceiving one another."
+        }
+      ]
+    },
+    {
+      "ref": "6:123",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "077dd862f9f9cadae465a9a026d3f96068731bcf7fe22fb787a105d3f3aca311",
+      "sourceRowSha256After": "79d0e7885a8543204f54a6f3a0a0a30591c4971c8dd2277bf93d07590a4b88ed",
+      "mainBefore": "और इसी तरह हर बस्ती में वहाँ के गुनाहगारों को बड़ा हमने बनाया, ताकि उसमें वे चालें चलें। वे सिर्फ़ अपने ही खिलाफ चाल चल रहे हैं, मगर उन्हें एहसास नहीं होता।",
+      "mainAfter": "और इसी तरह हमने हर बस्ती में वहाँ के बड़े-बड़े गुनाहगारों को रखा, ताकि वे उसमें चालें चलें। वे सिर्फ़ अपने ही खिलाफ चाल चल रहे हैं, मगर उन्हें एहसास नहीं होता।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Make أكابر مجرميها a clear noun phrase rather than the awkward गुनाहगारों को बड़ा हमने बनाया; checked against Arabic, Jalandhari and Saheeh."
+        }
+      ]
+    },
+    {
+      "ref": "6:134",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "7bdf0aaa8c318d82a9881c4cb0a588cfdca2e0ca19a210f27f1ec0ada95c85f2",
+      "sourceRowSha256After": "9782ebaddb88c95cb120ef1865d0c8013696a14c9523aece843af8c350ae3159",
+      "mainBefore": "बेशक जिस बात का तुमसे वादा किया जा रहा है, वह ज़रूर आने वाली है। और तुम उसे बेबस नहीं कर सकते।",
+      "mainAfter": "बेशक जिस बात का तुमसे वादा किया जा रहा है, वह ज़रूर आने वाली है। और तुम अल्लाह को बेबस नहीं कर सकते।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Identify Allah as the referent of the implied object."
+        }
+      ]
+    },
+    {
+      "ref": "6:146",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "e083a2ca9aacb9ec86ba6719ca64917b5e00ab54d5f0624143c449105864ae4e",
+      "sourceRowSha256After": "6affbf84c8d3ca7c9051adabdf3514402c9ce95d783e7784c4f122976fceb330",
+      "mainBefore": "और यहूदियों पर हर बिना अलग-अलग बँटे खुर या पंजे वाले जानवर को हमने हराम किया था। और गाय और भेड़-बकरी में से उनकी चर्बी उन पर हमने हराम की थी, सिवाय उस चर्बी के जो उनकी पीठ पर लगी हो या आँतों पर, या जो हड्डी के साथ मिली हो। यह हमने उन्हें बदला दिया उनकी ज़्यादती के कारण। और बेशक हम सच कहने वाले हैं।",
+      "mainAfter": "और यहूदियों पर हर ऐसे जानवर को हमने हराम किया था जिसके खुर या पंजे अलग-अलग बँटे हुए नहीं होते। और गाय और भेड़-बकरी में से उनकी चर्बी उन पर हमने हराम की थी, सिवाय उस चर्बी के जो उनकी पीठ पर लगी हो या आँतों पर, या जो हड्डी के साथ मिली हो। यह हमने उन्हें बदला दिया उनकी ज़्यादती के कारण। और बेशक हम सच कहने वाले हैं।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Unpack the dense modifier बिना अलग-अलग बँटे खुर या पंजे वाले while retaining the existing uncloven-hoof interpretation and all three fat exceptions."
+        }
+      ]
+    },
+    {
+      "ref": "7:9",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "6edded5a59246d01a5b66bf5d9453cfae7fbc437680e47b157a03ccc85295f2c",
+      "sourceRowSha256After": "13550906f518a1056a643d7cfaa0dad6e75e9be7edb4879a084c6b5f32610103",
+      "mainBefore": "और जिनके पलड़े हल्के होंगे, वे अपनी ही जानों का नुकसान कर बैठेंगे, क्योंकि वे हमारी आयतों के साथ ज़ुल्म करते थे।",
+      "mainAfter": "और जिनके पलड़े हल्के होंगे, वे अपनी ही जानों का नुकसान कर बैठेंगे, क्योंकि वे हमारी आयतों को नाहक ठुकराते थे।",
+      "summaryBefore": "अल्लाह की आयतों के साथ ज़ुल्म करने वाले खुद अपना नुकसान करेंगे।",
+      "summaryAfter": "अल्लाह की आयतों को नाहक ठुकराने वाले खुद अपना नुकसान करेंगे।",
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom-clarity",
+          "reason": "Explain wrongdoing towards the signs as their wrongful rejection, consistently with 7:103; checked against Arabic, Jalandhari and the Quran.com rendering."
+        }
+      ]
+    },
+    {
+      "ref": "7:53",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "1535b9a24b5db7213bb4825a374a9c923a2730e37c875dd1c175f6949beac6ce",
+      "sourceRowSha256After": "898b3ca7dc72f414ab4bf375d066526622641ae4e441a0c6d392e348096246f9",
+      "mainBefore": "क्या वे बस इसकी बातों का अंजाम सामने आने का इंतज़ार कर रहे हैं? जिस दिन वह अंजाम सामने आएगा, पहले इसे भुला देने वाले कहेंगे, “बेशक हमारे रब के रसूल सच लेकर आए थे। तो क्या हमारे लिए कोई सिफ़ारिश करने वाला है जो हमारे लिए सिफ़ारिश करे? या हमें वापस भेजा जा सकता है, ताकि हम जो पहले करते थे, उससे अलग काम करें?” सचमुच वे अपना ही नुकसान कर चुके होंगे, और जो वे गढ़ते रहे थे, उनसे खो जाएगा।",
+      "mainAfter": "क्या वे बस इसकी बातों का अंजाम सामने आने का इंतज़ार कर रहे हैं? जिस दिन वह अंजाम सामने आएगा, पहले इसे भुला देने वाले कहेंगे, “बेशक हमारे रब के रसूल सच लेकर आए थे। तो क्या हमारे लिए कोई सिफ़ारिश करने वाला है जो हमारे लिए सिफ़ारिश करे? या हमें वापस भेजा जा सकता है, ताकि हम जो पहले करते थे, उससे अलग काम करें?” सचमुच वे अपना ही नुकसान कर चुके होंगे, और जो कुछ वे गढ़ते रहे थे, वह उनसे गायब हो जाएगा।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Repair the dangling ending जो वे गढ़ते रहे थे, उनसे खो जाएगा and put the plural subject of loss with its verb."
+        }
+      ]
+    },
+    {
+      "ref": "7:77",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "6187337f044502d8c3bf52359edec9fa4fa343a9e449a30a8073e3a1ff5e855a",
+      "sourceRowSha256After": "7d9f47ce4b219e9dabf0d4fc1cd06e737c46dcb4218311b7e7dc8ac53c8dbb6c",
+      "mainBefore": "फिर उन्होंने ऊँटनी की टाँगें काटकर उसे मार दिया और अपने रब के हुक्म से अकड़कर मुँह मोड़ा। और उन्होंने कहा, “ऐ सालेह! अगर तुम रसूलों में से हो, तो वह सज़ा हमारे पास ले आओ जिसकी हमें चेतावनी देते हो!”",
+      "mainAfter": "फिर उन्होंने ऊँटनी को मार डाला और अपने रब के हुक्म से अकड़कर मुँह मोड़ा। और उन्होंने कहा, “ऐ सालेह! अगर तुम रसूलों में से हो, तो वह सज़ा हमारे पास ले आओ जिसकी हमें चेतावनी देते हो!”",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Remove the unsupported claim that all the camel’s legs were cut off."
+        }
+      ]
+    },
+    {
+      "ref": "7:103",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "f039a9b58e614a0d22ebc41fb356fb0d61d8161bcbf0f84b5e11415277a80e92",
+      "sourceRowSha256After": "27c7d64ba2a188e0ea3dc3c23798839e974e99c7f5ca45f82c82840f0729d30d",
+      "mainBefore": "फिर उनके बाद हमने मूसा को अपनी निशानियों के साथ फ़िरऔन और उसके सरदारों के पास भेजा। उन्होंने उन निशानियों के साथ ज़ुल्म किया। तो देखो, बिगाड़ करने वालों का अंजाम कैसा हुआ!",
+      "mainAfter": "फिर उनके बाद हमने मूसा को अपनी निशानियों के साथ फ़िरऔन और उसके सरदारों के पास भेजा। उन्होंने उन निशानियों को नाहक ठुकरा दिया। तो देखो, बिगाड़ करने वालों का अंजाम कैसा हुआ!",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Explain wrongdoing towards the signs as wrongful rejection."
+        }
+      ]
+    },
+    {
+      "ref": "7:111",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "cbcda463a97a2e0b1c7d1842cff1435f2b014d36fae84f726a8d98221f29b125",
+      "sourceRowSha256After": "e9b69a255985672cd21702cd69b6d4dfa1d2d587da2ba31808e7631d975fcfae",
+      "mainBefore": "उन्होंने कहा, “उसे और उसके भाई को अभी रोक रखो, और शहरों में लोगों को जमा करने वाले भेज दो—",
+      "mainAfter": "उन्होंने कहा, “उसके और उसके भाई के मामले को अभी टाल दो, और शहरों में लोगों को जमा करने वाले भेज दो—",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Defer their case rather than necessarily imprison the two brothers."
+        }
+      ]
+    },
+    {
+      "ref": "7:147",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "20dddc90215b6eb107af557de4f879f3562bd72967affe738fa193d56807593c",
+      "sourceRowSha256After": "afc02a2b1f46d0a01320a53181d9d0ae7836c045e9423f5ef9682748e7d63930",
+      "mainBefore": "और जिन्होंने हमारी निशानियाँ और आख़िरत का सामना झुठलाई, उनके काम बेकार हो गए। उन्हें अपने किए के सिवा और किस बात का बदला मिलेगा?",
+      "mainAfter": "और जिन्होंने हमारी निशानियों और आख़िरत के आने को झुठलाया, उनके काम बेकार हो गए। उन्हें अपने किए के सिवा और किस बात का बदला मिलेगा?",
+      "summaryBefore": "आयतों और आख़िरत की मुलाक़ात का इनकार कामों को बेकार कर देता है।",
+      "summaryAfter": "अल्लाह की निशानियों और आख़िरत को झुठलाने से काम बेकार हो जाते हैं।",
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Repair the agreement error सामना झुठलाई and express the meeting of the Hereafter clearly, following Jalandhari’s آخرت کے آنے wording."
+        }
+      ]
+    },
+    {
+      "ref": "7:163",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "198b76b7573e9f2f456bb4e180c89a51cbea18128d30069daf639335d05d21c5",
+      "sourceRowSha256After": "941ba089196e3211f1c5434f0f8db7f741c428222d3cdced6df51a7b5407310e",
+      "mainBefore": "और उनसे उस बस्ती के बारे में पूछो जो समुद्र के किनारे थी। जब वे शनिवार के हुक्म में हद तोड़ते थे। जब उनके शनिवार के दिन उनकी मछलियाँ खुलकर सामने आती थीं, और जिस दिन वे शनिवार नहीं मनाते थे, नहीं आती थीं। उनके हुक्म तोड़ने के कारण हम उन्हें इसी तरह आज़माते थे।",
+      "mainAfter": "और उनसे उस बस्ती के बारे में पूछो जो समुद्र के किनारे थी। जब वे शनिवार के हुक्म में हद तोड़ते थे। जब उनके शनिवार के दिन उनकी मछलियाँ खुलकर सामने आती थीं, और जिस दिन शनिवार नहीं होता था, नहीं आती थीं। उनके हुक्म तोड़ने के कारण हम उन्हें इसी तरह आज़माते थे।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Specify the day when it was not the Sabbath, not a choice not to observe it."
+        }
+      ]
+    },
+    {
+      "ref": "7:173",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "ace8ac7417496c13369f72f3eb43810eab0a9b26ec210dd66069df0a96c176fa",
+      "sourceRowSha256After": "2697bbe2cc74d9da60339f2e53174c1e56c3696e503b7f731cfc03aaab20fcd5",
+      "mainBefore": "या यह न कहो, “बस हमारे बाप-दादा ने पहले अल्लाह के साथ दूसरों को पूजा था। और हम उनके बाद की औलाद थे। गलत राह वालों के किए पर क्या तू हमें मिटा देगा?”",
+      "mainAfter": "या यह न कहो, “बस हमारे बाप-दादा ने पहले अल्लाह के साथ दूसरों को साझी ठहराया था। और हम उनके बाद की औलाद थे। गलत राह वालों के किए पर क्या तू हमें मिटा देगा?”",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "meaning-scope",
+          "reason": "Keep أشرك broad enough for associating partners, rather than defining it only as the act of worshipping others."
+        }
+      ]
+    },
+    {
+      "ref": "7:183",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "11af855116449a64a291d145cb02878e9ba3b551f95620f6de2d53e56262ee56",
+      "sourceRowSha256After": "797ade19b4fae434e323fce30b33d91025e2c9976be5087613e7c9da5d643fb1",
+      "mainBefore": "और मैं उन्हें मोहलत देता हूँ। बेशक मेरी चाल बहुत मज़बूत है।",
+      "mainAfter": "और मैं उन्हें मोहलत देता हूँ। बेशक मेरी योजना बहुत मज़बूत है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom-clarity",
+          "reason": "Use clear neutral Hindi योजना for the firm divine plan, consistent with Jalandhari تدبیر and Saheeh plan."
+        }
+      ]
+    },
+    {
+      "ref": "7:206",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "a944bb15a897423b1be38b86dd7742c9e57825705b50e4aef1c2a5c53dc05827",
+      "sourceRowSha256After": "2d6cda00e3314f798485460f2a839b88c32af93557ef38b02e457062ae724e60",
+      "mainBefore": "बेशक जो तुम्हारे रब के पास हैं, वे उसकी इबादत से घमंड नहीं करते। और वे उसकी पाकी बयान करते हैं और उसी को सजदा करते हैं।",
+      "mainAfter": "बेशक जो तुम्हारे रब के पास हैं, वे घमंड करके उसकी इबादत से मुँह नहीं मोड़ते। और वे उसकी पाकी बयान करते हैं और उसी को सजदा करते हैं।",
+      "summaryBefore": "रब के पास रहने वाले उसकी इबादत से घमंड नहीं करते; उसी को पाक कहते और सजदा करते हैं।",
+      "summaryAfter": "रब के पास रहने वाले घमंड करके उसकी इबादत से मुँह नहीं मोड़ते; उसी को पाक कहते और सजदा करते हैं।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "They do not arrogantly refuse worship, rather than worship without feeling proud."
+        }
+      ]
+    },
+    {
+      "ref": "8:16",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "453f0d19737031306e1c1d43c210daf9e9d907bbc1f838f995d613a7e3eaa6f9",
+      "sourceRowSha256After": "a039dc6e63db3056c330fdb27d3808989d7964714a55e56cb2921fdea05e3973",
+      "mainBefore": "और जो उस दिन उन्हें अपनी पीठ दिखाए—सिवाय लड़ाई के लिए चाल बदलने या किसी दस्ते से जा मिलने के— तो सचमुच वह अल्लाह की ओर से नाराज़गी लेकर लौटेगा। और उसका ठिकाना जहन्नम है, और वह बहुत बुरी लौटने की जगह है।",
+      "mainAfter": "और जो उस दिन उन्हें अपनी पीठ दिखाए—सिवाय लड़ाई के लिए चाल बदलने या किसी दस्ते से जा मिलने के— तो सचमुच वह अल्लाह की ओर से नाराज़गी का हक़दार होगा। और उसका ठिकाना जहन्नम है, और वह बहुत बुरी लौटने की जगह है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom-clarity",
+          "reason": "Clarify باء بغضب as incurring divine anger, not physically returning while carrying anger; retain both tactical exceptions."
+        }
+      ]
+    },
+    {
+      "ref": "8:30",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "c87be434f4164a7fae3e52f81102f77399283c20dea2d10e117213b44ff88038",
+      "sourceRowSha256After": "a1caa551dd2d8c7866d797f292669bc25c5d99edd7196b76ed27297f8ac57606",
+      "mainBefore": "और जब इनकार करने वाले तुम्हारे ख़िलाफ़ चाल चल रहे थे कि तुम्हें कैद करें या मार डालें या निकाल दें। वे चाल चल रहे थे और अल्लाह भी चाल चल रहा था। और अल्लाह सबसे बेहतर चाल चलने वाला है।",
+      "mainAfter": "और जब इनकार करने वाले तुम्हारे ख़िलाफ़ चाल चल रहे थे कि तुम्हें कैद करें या मार डालें या निकाल दें। वे चाल चल रहे थे और अल्लाह अपनी योजना बना रहा था। और अल्लाह सबसे बेहतर योजना बनाने वाला है।",
+      "summaryBefore": "नबी को कैद, कत्ल या बेघर करने की चाल चली गई; अल्लाह की चाल सबसे बेहतर रही।",
+      "summaryAfter": "नबी को क़ैद करने, मार डालने या बेघर करने की चाल चली गई; अल्लाह की योजना सबसे बेहतर थी।",
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "idiom-clarity",
+          "reason": "Use योजना for the divine response, preserving the hostile plot and the three threatened acts without suggesting malicious trickery by Allah."
+        }
+      ]
+    },
+    {
+      "ref": "8:69",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "ceff9d95d0b14dee987115a6fea37695d395feccf450832c635bea329513c13e",
+      "sourceRowSha256After": "94897f85d352fa93b740584f5426ea0faa08ac859b5719eb01e8920ea45470ac",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "मिला हुआ माल हलाल और अच्छा करके खाने की इजाज़त और रब से डरने की सीख है।",
+      "summaryAfter": "जंग में मिला माल हलाल और अच्छा है; उसे खाने की इजाज़त और अल्लाह से डरने की सीख है।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "The spoils are already lawful and good; do not invent a step of making them lawful."
+        }
+      ]
+    },
+    {
+      "ref": "9:12",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "a36e2f4a6d74d78f933f0cd0751179558e6737c7572c5c92dd00ad1d9c9e350d",
+      "sourceRowSha256After": "053f422ff178721eb1afd3c0113f7bd79856e3a6695f6fc882d81be1d6206702",
+      "mainBefore": "और अगर समझौता करने के बाद अपनी कसमें वे तोड़ दें और तुम्हारे दीन पर चोट करें, तो इनकार के सरदारों से लड़ो, क्योंकि उनकी कसमों का कोई भरोसा नहीं, ताकि वे बाज़ आ जाएँ।",
+      "mainAfter": "और अगर समझौता करने के बाद अपनी कसमें वे तोड़ दें और तुम्हारे दीन को बुरा कहें, तो इनकार के सरदारों से लड़ो, क्योंकि उनकी कसमों का कोई भरोसा नहीं, ताकि वे बाज़ आ जाएँ।",
+      "summaryBefore": "समझौता तोड़कर दीन पर हमला करने वाले सरदारों से लड़ाई का हुक्म दिया गया।",
+      "summaryAfter": "समझौता तोड़कर दीन को बुरा कहने वाले सरदारों से लड़ाई का हुक्म दिया गया।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Specify reviling the religion rather than implying only physical attack."
+        }
+      ]
+    },
+    {
+      "ref": "9:13",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "01184f4ec6d17b85af864c7ce38b53e0c615c10079f89297d19ccec71ec6c5ef",
+      "sourceRowSha256After": "23bb7e39488bee315406389152080daa9ef2261290fab467cda96948e7a63663",
+      "mainBefore": "क्या उन लोगों से तुम नहीं लड़ोगे जिन्होंने अपनी कसमें तोड़ीं, रसूल को निकालने का इरादा किया और उन्हीं ने पहली बार तुमसे शुरुआत की? क्या तुम उनसे डरते हो? अगर तुम ईमान वाले हो, तो अल्लाह ज़्यादा हक़दार है कि तुम उससे डरो।",
+      "mainAfter": "क्या उन लोगों से तुम नहीं लड़ोगे जिन्होंने अपनी कसमें तोड़ीं, रसूल को निकालने का इरादा किया और उन्हीं ने पहले तुम पर हमला शुरू किया? क्या तुम उनसे डरते हो? अगर तुम ईमान वाले हो, तो अल्लाह ज़्यादा हक़दार है कि तुम उससे डरो।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Clarify what they began against the addressees; the attack reading was already explicit in this row’s summary and is supported by Saheeh. Move तुम off the interrogative particle onto تقاتلون."
+        }
+      ]
+    },
+    {
+      "ref": "9:15",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "2ddb292993c283280af68f98f0d668a7c657568a75d57745e2f78826de7539e8",
+      "sourceRowSha256After": "0a691bb4fd63e5c8c874df3fa2a8a0d052f838096a3ccdd1bcf3fbda4b7ffbb5",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "अल्लाह दिलों का गुस्सा दूर करता है और जिसे चाहे तौबा की ओर लौटाता है।",
+      "summaryAfter": "अल्लाह दिलों का गुस्सा दूर करता है और जिसकी चाहे तौबा कबूल करता है।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Allah accepts repentance; align the summary with the main text."
+        }
+      ]
+    },
+    {
+      "ref": "9:21",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "29cd824d210cacc16ce05c14fecc984999225425db0356c139d50f31d635f727",
+      "sourceRowSha256After": "c05cc846b21648ae3f0fff79db69cc47559e3a23be8895dcdb8d8964f90adfc9",
+      "mainBefore": "उनका रब उन्हें अपनी ओर से रहमत, अपनी खुशी और बागों की खुशखबरी देता है, जिनमें उनके लिए कभी खत्म न होने वाली नेमतें हैं।",
+      "mainAfter": "उनका रब उन्हें अपनी ओर से रहमत, उनसे राज़ी होने और बागों की खुशखबरी देता है, जिनमें उनके लिए कभी खत्म न होने वाली नेमतें हैं।",
+      "summaryBefore": "रब उनकी खुशी के लिए अपनी रहमत, अपनी रज़ा और हमेशा की नेमतों वाले बागों की खबर देता है।",
+      "summaryAfter": "रब उन्हें अपनी रहमत, उनसे राज़ी होने और हमेशा की नेमतों वाले बागों की खुशखबरी देता है।",
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "meaning-clarity",
+          "reason": "Clarify divine approval in رضوان and remove the summary’s unsupported purpose उनकी खुशी के लिए."
+        }
+      ]
+    },
+    {
+      "ref": "9:31",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "8c3f7657feb4ea4caa8c75f7829b5690dcdbffe4e59dc1bc799fc77ff8ddcafd",
+      "sourceRowSha256After": "a21e88c947797ee2697a3afdfc01c11e44a6312f4be3da29e4dfa4d2503859e6",
+      "mainBefore": "उन्होंने अपने धर्म के जानकारों, अपने साधुओं और मरयम के बेटे मसीह को अल्लाह के सिवा रब बना लिया। जबकि उन्हें सिर्फ़ एक अल्लाह की इबादत करने का हुक्म दिया गया था। उसके सिवा कोई इबादत के लायक नहीं। वह उन सबसे पाक है जिन्हें ये उसका साझी बनाते हैं।",
+      "mainAfter": "उन्होंने अपने धर्म के जानकारों, अपने साधुओं और मरयम के बेटे मसीह को अल्लाह के सिवा रब बना लिया। जबकि उन्हें सिर्फ़ एक ही ख़ुदा की इबादत करने का हुक्म दिया गया था। उसके सिवा कोई इबादत के लायक नहीं। वह उन सबसे पाक है जिन्हें ये उसका साझी बनाते हैं।",
+      "summaryBefore": "इबादत और आखिरी हुक्म केवल एक अल्लाह का है; किसी इंसान को उसका दर्जा नहीं मिलता।",
+      "summaryAfter": "इबादत और आखिरी हुक्म का हक़ सिर्फ़ अल्लाह का है; किसी इंसान को उसका दर्जा नहीं मिलता।",
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "meaning-clarity",
+          "reason": "Distinguish the common noun إلها from the proper name Allah and make the one-God construction natural, consistently with 2:133 and 2:163."
+        }
+      ]
+    },
+    {
+      "ref": "9:53",
+      "kind": "teaching_only",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "62d1b6aafd4e8a69226338eee3193977343566d19d09384b95aff4b2e8cf85c6",
+      "sourceRowSha256After": "e4af93e01e5487028ed4189e78bb304860fa2e028e3306d8a767a3d90ceb1059",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": "अल्लाह को ठुकराकर केवल पैसा देना कबूल होने की गारंटी नहीं।",
+      "summaryAfter": "इन हुक्म तोड़ने वालों का दिया हुआ माल हरगिज़ कबूल नहीं होगा, चाहे वे खुशी से दें या मन मारकर।",
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Keep the firm never-accepted warning rather than no guarantee."
+        }
+      ]
+    },
+    {
+      "ref": "9:57",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "7fdc5dccaa1e197baeae17c26a6ef86986094cffcc14619bb0ac322fda0c2739",
+      "sourceRowSha256After": "f91a6ab6813998e5ea7cbda384520f1a36fe9538995af3c35d2eab9ec73c0a90",
+      "mainBefore": "अगर कोई पनाह की जगह, या गुफाएँ या घुसकर छिपने की जगह उन्हें मिल जाए, तो उसी तरफ वे मुड़ जाएँ और बेधड़क भागें।",
+      "mainAfter": "अगर कोई पनाह की जगह, या गुफाएँ या घुसकर छिपने की जगह उन्हें मिल जाए, तो उसी तरफ वे मुड़ जाएँ और बेतहाशा भागें।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "earlier source comparison",
+          "reason": "Use frantic flight instead of fearlessness."
+        }
+      ]
+    },
+    {
+      "ref": "9:61",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "179d6ac5f5f4faf1f7ab2ab2581d5756426b2e5e8e7e158100fdbe7000f62d5b",
+      "sourceRowSha256After": "d04f7aa637bc127877f3d03ea80169846236c19060725089c2e45fa82588db71",
+      "mainBefore": "और उनमें कुछ लोग नबी को दुख देते हैं और कहते हैं, “वे हर किसी की बात सुन लेते हैं।” कह दो, “तुम्हारे लिए भलाई की बात सुनने वाले हैं। वह अल्लाह पर ईमान रखते हैं, और ईमान वालों पर भरोसा करते हैं और तुममें ईमान लाने वालों के लिए रहमत हैं।” और जो अल्लाह के रसूल को दुख देते हैं, उनके लिए दर्द देने वाली सज़ा है।",
+      "mainAfter": "और उनमें कुछ लोग नबी को दुख देते हैं और कहते हैं, “वे हर किसी की बात सुन लेते हैं।” कह दो, “तुम्हारे लिए भलाई की बात सुनने वाले हैं। वे अल्लाह पर ईमान रखते हैं, और ईमान वालों पर भरोसा करते हैं और तुममें ईमान लाने वालों के लिए रहमत हैं।” और जो अल्लाह के रसूल को दुख देते हैं, उनके लिए दर्द देने वाली सज़ा है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "word-link",
+          "reason": "Move the subject to يؤمن and make the respectful Hindi pronoun agree with रखते हैं and the rest of the verse."
+        }
+      ]
+    },
+    {
+      "ref": "9:62",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "17852fe5698e8fd8e127254450f5661cbc6ca45e8276165a1b38bf8c0166b2fa",
+      "sourceRowSha256After": "5dfcdb9071ab882bcfbdab9b8b2b412686a4557b49dd2295ceb0ea5a63a1972c",
+      "mainBefore": "तुम्हें खुश करने के लिए तुम्हारे सामने अल्लाह की वे कसमें खाते हैं। अगर वे ईमान वाले हैं, तो अल्लाह और उसका रसूल ज़्यादा हक़दार हैं कि वे उन्हें राज़ी करें।",
+      "mainAfter": "वे तुम्हें खुश करने के लिए तुम्हारे सामने अल्लाह की कसमें खाते हैं। अगर वे ईमान वाले हैं, तो अल्लाह और उसका रसूल ज़्यादा हक़दार हैं कि वे उन्हें राज़ी करें।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Use a natural subject-first Hindi order while preserving all oath and purpose links."
+        }
+      ]
+    },
+    {
+      "ref": "9:67",
+      "kind": "links_without_main_change",
+      "mainParagraphChanged": false,
+      "sourceRowSha256Before": "4129063cb3e84c92c35211b6c4d8ea649d0e1e0b3f98e2a6d60758bb4f7bbbde",
+      "sourceRowSha256After": "66d53db0a073bbd1375cfd1c558b35b515d71d25b429ae128544ecb872c882d7",
+      "mainBefore": null,
+      "mainAfter": null,
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "explanation-and-link",
+          "reason": "Add the established figurative sense of divine forgetting and withholding hands, checked with Maarif al-Quran 9:67; move वे from بالمنكر to يأمرون."
+        }
+      ]
+    },
+    {
+      "ref": "9:72",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "206d5acfdb250bff9bf154edc031a4118783e9163df2cf0686b142a5a2fa845b",
+      "sourceRowSha256After": "5aa28f5ab0cafd434ab343e62438e5122158ee0662012cd20a9b40a3d56647f9",
+      "mainBefore": "अल्लाह ने ईमान वाले मर्दों और औरतों से ऐसे बागों का वादा किया है जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे। और हमेशा बसने वाले बागों में अच्छे घरों का भी। और अल्लाह की खुशी कहीं बढ़कर है। यही बहुत बड़ी कामयाबी है।",
+      "mainAfter": "अल्लाह ने ईमान वाले मर्दों और औरतों से ऐसे बागों का वादा किया है जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे। और हमेशा बसने वाले बागों में अच्छे घरों का भी। और अल्लाह का राज़ी होना कहीं बढ़कर है। यही बहुत बड़ी कामयाबी है।",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "meaning-clarity",
+          "reason": "Express رضوان as Allah’s approval, consistently with the existing summary, rather than the ambiguous अल्लाह की खुशी."
+        }
+      ]
+    },
+    {
+      "ref": "9:81",
+      "kind": "main_text",
+      "mainParagraphChanged": true,
+      "sourceRowSha256Before": "570feb7f875017163dc8d6176b62c7bdbc2c487485845772b49c0277169dcc19",
+      "sourceRowSha256After": "2ebc88eaae5d9779d5d3b720c7247826e2bd73d6d5d213dda59a65aa1014e614",
+      "mainBefore": "पीछे रह जाने वाले अल्लाह के रसूल के जाने के बाद अपने बैठे रहने पर खुश थे। उन्हें यह बुरा लगा कि अपने माल और अपनी जान से अल्लाह की राह में जूझें। और उन्होंने कहा, “गर्मी में मत निकलो।” कह दो, “जहन्नम की आग गर्मी में कहीं बढ़कर है।” काश वे समझते होते!",
+      "mainAfter": "पीछे रह जाने वाले अल्लाह के रसूल के जाने के बाद अपने बैठे रहने पर खुश थे। उन्हें यह बुरा लगा कि अपने माल और अपनी जान से अल्लाह की राह में जूझें। और उन्होंने कहा, “गर्मी में मत निकलो।” कह दो, “जहन्नम की आग इससे कहीं ज़्यादा गर्म है।” काश वे समझते होते!",
+      "summaryBefore": null,
+      "summaryAfter": null,
+      "reasons": [
+        {
+          "origin": "current single-AI follow-up",
+          "category": "clarity",
+          "reason": "Avoid गर्मी में being mistaken for during summer; preserve the comparison of heat, matching Arabic أشد حرا and Jalandhari."
+        }
+      ]
+    }
+  ],
+  "sourceRuntimeExportChangedRefSetsEqual": true,
+  "outsideScope": {
+    "unchangedAyahRecords": 4909,
+    "surah9TailUnchanged": "9:93–9:129 in source, runtime and export",
+    "byteIdenticalFiles": [
+      {
+        "path": "app/src/main/assets/easy-hindi/010.json",
+        "sha256": "11cce3b99406b1b064d022617905eefa7f6a4894cccd5bba3886a6df59b2f021"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/011.json",
+        "sha256": "127d877ffccb84c23669837184baa0b07f240f5a998dd18786d8e4092ec693fc"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/012.json",
+        "sha256": "6dc8ce0e78ad3dde5ba4dc6e6e42307e163e96912535059ced972fdcac4cebf8"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/013.json",
+        "sha256": "ef56d38debc31dad68b8021cbf21b5f98f8cc6acc031b63d6b001f9e3b3bc609"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/014.json",
+        "sha256": "fdcb00123b2f028f7b749b1bc6be6fc0ae98c21fd2507140e1e831d234349d09"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/015.json",
+        "sha256": "7d38b7d61656a7b57c1ff5965ffdeeb05fa0303b7ae8450b75471c426dda86e3"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/016.json",
+        "sha256": "e21f77b37e79b4ac631949f5b5cbc5ef9f7c4c344c64a47c02afaac0f55e9961"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/017.json",
+        "sha256": "dc1d9b5ca7c366b81defbbe879b6d181b67eaebb1d85807302f65c062e68756e"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/018.json",
+        "sha256": "9f9b1c5e63832906c72b826d540fe5c9427c72a4651f5614b5c385cf6eb6e47a"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/019.json",
+        "sha256": "ca651992f75f9151666aea38db6339542deb9e19f03b16fd87ea847982905d9e"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/020.json",
+        "sha256": "1c1a956600ea58290ad7bc9d2405461959c27077d1ed597b5ca43e73f2af0825"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/021.json",
+        "sha256": "b45c731f9ea97ebd703a6e63e4ee6d3a0a69eb893b5dbaece9f6154a94a5db56"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/022.json",
+        "sha256": "eb62c88c452fadba81c83ff7f01eb6243c61c20151019d170f7b0b765f68b2e0"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/023.json",
+        "sha256": "253b8e78dbbcaf941a102e0394f8a3d2012edc5b5e12e028fadca720a7c0d014"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/024.json",
+        "sha256": "88286ce25bcf4df455f94e07022e29c7e8d1d91b2a699994620f6f1ea5b4f1af"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/025.json",
+        "sha256": "9c6aeb3017f6ed9ebbbd36d698f28abc24099bc4c992e721da60a64733b8b146"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/026.json",
+        "sha256": "7901819e8d3f2e364bb7703ca288a4fb0b532047c2492f02f2f1e8480336dbd7"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/027.json",
+        "sha256": "0040d2cfec5b3d4e761180c1f6fa2ebf1921bfca9f38ea03cd4061431505d869"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/028.json",
+        "sha256": "966c11babbd82cff43688ef1624ce556836b6a06044ccdd3e54a85fdb72eb9ae"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/029.json",
+        "sha256": "1663b77555a66c44c7db3a088cef2fc2028968c944f4c63d54c8b7d26df2f7ba"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/030.json",
+        "sha256": "90c8db17e8ac9c9f193d6962bae876069dfb836a232dee929b68d249e98176ac"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/031.json",
+        "sha256": "65409a0289ab1cc034eb71715ee61b0413a6371b2b38f6b053779535d4195525"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/032.json",
+        "sha256": "92094ea69aa3c14ccfe4f093ebf3f70747c8092121e57a63d89da8c3e54e6d45"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/033.json",
+        "sha256": "72779d11443b49dc78aeb42e777c0399ad29f37aa17608a67847c9117a36db8c"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/034.json",
+        "sha256": "67fb1017f821fb3016e89f34a63a0a7294fb53b0310c072cd70515e962abd4a2"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/035.json",
+        "sha256": "10fedcabf01320233328f4a5b0deed5e9d115d8fb1faf5e5a78a9b7f03f3a0e0"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/036.json",
+        "sha256": "79c01c2e2f05ebebc661165573f1b821c39baa193fd205d48cd1607ef03db6b8"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/037.json",
+        "sha256": "690957104ee36cddfff7e21a725a25f67f73195efe37c64392a7b6ddd3417a3e"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/038.json",
+        "sha256": "e31c67ec948c2d4709229bfe089a5d3297bc030fbf0681fe4966d27cb0c63abf"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/039.json",
+        "sha256": "08091b9e85085b809b9fe0ff4203f4f6c5fde48b49c7f7ce26743085f9873c8f"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/040.json",
+        "sha256": "e1e53b221a751f108736d0f5ad9fdc3fef9fb7fb5c6334cfbfd0c3ba12fe5569"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/041.json",
+        "sha256": "4a4e16556ae38c2d517ce093c088632f1c5299492a86d3d4fe5a57f98cde5986"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/042.json",
+        "sha256": "1e538cd0d91f128c3dcbbdfa7eda0d33ed09e165ad544565d8dbf8c9a07b672d"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/043.json",
+        "sha256": "df151b6e3a9590d638439b8502d5142e3f777219ec383c8ebe95c668b3f06475"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/044.json",
+        "sha256": "6c14119b96ee0ffe5c8d99f6a3b7828c3eb5e97d719795fb9b30160ef58c58ba"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/045.json",
+        "sha256": "359a3e5d24a26875c63e39f7f1b9574bd6d91111f14f17fbaf9cedc1a807d89b"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/046.json",
+        "sha256": "3ba325943c1a17f2f113d4ebee0ae950b93e4d972fbe5e0b22bd46c13139ba0f"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/047.json",
+        "sha256": "20dbd1e6366829cdf66e3bccd7b420abfe0180e1ff74b1ae389c0ee006525a7a"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/048.json",
+        "sha256": "608e3c6b2eb14b137c144d309885f88a9559ce30bd4afd45aa5d5e2b8cbae67c"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/049.json",
+        "sha256": "f60eca23705a77469157fda3ba4acee5266a320eea805f330566902d4115e644"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/050.json",
+        "sha256": "ce2a35406522c61e3440c516dba833a96c8d1c68748108d0bf465526b60e3916"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/051.json",
+        "sha256": "2d23f02d5d9c1443ab2fae656de031120b36067138998fc16028413ace3172dd"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/052.json",
+        "sha256": "ab8c1157038b33391a3a0474fd6463057f464dfef9fb74398c908608047a02e3"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/053.json",
+        "sha256": "bf332514151caa4532d0e1736a315f27c2742bc13997e9d3a59addf4916d796c"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/054.json",
+        "sha256": "402eb08f2294cf2e62fd360925527d441de351b9b917c994b145591faf139267"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/055.json",
+        "sha256": "dd600902eb841f6bf300fa57e15ed0b67363761d163afb4582372a9355c5bd82"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/056.json",
+        "sha256": "cdde99b1b4baf9ed03b0d4360103f7eda94c5ed5ca9b597376230574ca86e5a3"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/057.json",
+        "sha256": "45cd4d8ec309c95026cfd844c411cb4852513bf94133f080af16b7ce2ecd76d1"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/058.json",
+        "sha256": "e909348ff3b6de42533045dded87c0209c1967622daca46068c2136b2b6ed12e"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/059.json",
+        "sha256": "aa0e1dfc652cca5c4c3b6aa22d8e308f92b18a74a5ebbe231df9352da4a1009b"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/060.json",
+        "sha256": "bcd10243dfdb8166b365a4dd478b111cf47ad61dae84721e1bc688d6f65ae009"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/061.json",
+        "sha256": "8f8c9471a08d6c6c1b0335b818f061db5c356662a824e009fa21b575981ffb4d"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/062.json",
+        "sha256": "f84d380ba0989383537169adf6c63512af04a80a6da29a409da1e80ea94f58a4"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/063.json",
+        "sha256": "df0dfc5db5e9df903e4ed5d6b60d4b2f48c9d5d30f9318e225181ef48978bc4a"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/064.json",
+        "sha256": "0b0755117d8a044c93d438a35704bc5f45d56c3a5e71a45cc05fd38cc9572f52"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/065.json",
+        "sha256": "39d165bf3bb362db535b82919716333ad1ac0aa49de76f112c8ef86816362f92"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/066.json",
+        "sha256": "81d74a4c4e58f5a4f0f14d9d42d9c6f04728fda30025a89b4157afdacee33afe"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/067.json",
+        "sha256": "26bc7e054da79ad0fed5f45a4d2c2c12b5e68ab72bdf68ee526ab23e0804338d"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/068.json",
+        "sha256": "9823473562e999840556cc59bce9b2fd3f2788a32f2a109a9a34674c7d453947"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/069.json",
+        "sha256": "48bf5c00d44a2583243fc6d3527549fe877627e8585477029316a8ebe6d13855"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/070.json",
+        "sha256": "6c109460f580fcec4156d9d6c7f80061006fc230699b0666316217e16bfab08e"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/071.json",
+        "sha256": "836dea155cb34c7a80c3edf386a0661e3062a88d3ac0f59492c394cb67d88d1d"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/072.json",
+        "sha256": "c562f39eb7a5385a74281de7b53fa1d18393b59e8bc8b24c885c8e95ddbf29f7"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/073.json",
+        "sha256": "2be953e6c038afac9cfde33b4943f27758bc34a3129e453a9247ac1e09062656"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/074.json",
+        "sha256": "c134244e857630a44670e6f12b00179b7ad0262d4d11ca20c9b0d413797603e9"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/075.json",
+        "sha256": "f99e2477fc497efefd427e166d99193ebda8cebeea7779bc0aa57fd1251d85d9"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/076.json",
+        "sha256": "4a63d319353c25404067564def89e275d1738911851bad5c561ddc60f45aee8b"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/077.json",
+        "sha256": "2ec6696d77cf4e475f37509c942ee05f8cfdb9b7f6b8120da874003ff644abb9"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/078.json",
+        "sha256": "6237432c727d2eb74d09cab45b9c8954eb12f9f34addc2fd76b9103dc856762d"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/079.json",
+        "sha256": "d921d8f047a0d6702b27429d1bddfaa99ade7bb5bc4368d0968421627a83274e"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/080.json",
+        "sha256": "8c027eb8e79de4eadbe12ff1668e97c9da1177f5f4aa909fac4887256414fd3b"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/081.json",
+        "sha256": "45e1cfa114b9895dbfe33e78326200d8b65362f5339399b154b76c098c314622"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/082.json",
+        "sha256": "50aa0e08498d14bc41fefa52e7d4f717341d01bd73a03c6e39ba32e404e0a3d2"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/083.json",
+        "sha256": "1240a705115ab751f2eeb0853da4ab9515b69f80290ebb735a6c4a8b688bda50"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/084.json",
+        "sha256": "9311ffd81c0d49bddcdee36492e301370311fb48ff62186edcc8458a59286289"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/085.json",
+        "sha256": "2e9bea16707646a99cc2fb79c7fc6b7eef49546501a94ec3e3e3cdba9138eab6"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/086.json",
+        "sha256": "efb4683c3dd4495f459b7a66f660a17782cc5b5ab1dcfddd1518cf26d61cecc9"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/087.json",
+        "sha256": "f2cbe4bb79ef797cd710b5f781aab3c645801b41453a25875b36e5e25634de55"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/088.json",
+        "sha256": "3b08bf112031f5a4a84c6df29951359e29a65227298edaabf218b976ac97fc07"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/089.json",
+        "sha256": "1936c852f84348ddd35e7dd2ecd0320dbc2e3f3e77364cafd413eac2cc32df7e"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/090.json",
+        "sha256": "066c8c40420f34b46f52b6351a0921c870e1e07bb2aec5de5ae7a9123ccce526"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/091.json",
+        "sha256": "c473c4ac053c4a63ee4626b0d98bff859f9baebc1de1758a499d4816b86cd9a6"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/092.json",
+        "sha256": "5205187994b2ff6c48bd2301ab232f15ae91c7d3d71e7c286f4d457c451feaf5"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/093.json",
+        "sha256": "5beef10e6cf360471ef3d728a8d162f7d17a7b6e82af2cb92ca928be08c5eb66"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/094.json",
+        "sha256": "4638c832d9500101a0a4281e31f17ab4f29187f3470bba2a72083dab10407ee9"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/095.json",
+        "sha256": "d6fe8ae6185e4d6c68d674279344a529eb59cd65bdf7971e5b5ac8b1141685e4"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/096.json",
+        "sha256": "016d2f98da2106e4b63c61458633cf9120928b682d036be775550ac091a9877c"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/097.json",
+        "sha256": "c2a9d6ebbffd42abd312aaf9f0707cbf9dafc0d9660715c58e71c2adba72a3d9"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/098.json",
+        "sha256": "354d4161d7c2c1345d210e145a420864a3a5d1aa816268f18a002146d99f9725"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/099.json",
+        "sha256": "92688b1dbd95f3d62bd8d1fbb327499cea25fb15e8543e6a4937e79885dc07cb"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/100.json",
+        "sha256": "f109718f4ddd357dcc81f76f732b819a8c6b36043ca473644d5fdb374a14f46f"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/101.json",
+        "sha256": "2289f797faac259e03bb56e60bc423be423a6d7043376fed22e19b14eb413890"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/102.json",
+        "sha256": "c0f576851531f1d8b2797b9af78d9c7c72eaf13efa2b5f2419ae25a9947128c6"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/103.json",
+        "sha256": "6aaeac69309d1fa9157e04966f0e6b496927cbd3e11882f4da631ffcb5dbe811"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/104.json",
+        "sha256": "a5569233c898203295738988f6f1566e8407406cfc1d07b735414a9ef99a751e"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/105.json",
+        "sha256": "e208ccb7791059ed37791cb72cef64158a3ff52b6968ce1ba53feda3206f4833"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/106.json",
+        "sha256": "5b0d12c7c36b4479fd7b6110eeb6e210729503906295ae69903a66bcfa56ece7"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/107.json",
+        "sha256": "4a59c882df5914a6587ee21af63f3f0f88c2e835d5ab4a53bccf6d96e395a5a5"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/108.json",
+        "sha256": "cc85e1b68d85fe87c4e30df2a2f66ef69c8a04443849aeb8dd1fb30e44681eff"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/109.json",
+        "sha256": "c9df5339a686e1acaa03c9d9662a663630ee06bb3b40e0a2f072a70162018877"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/110.json",
+        "sha256": "78cd6d6421be221c5d313ecab4ecfae5cb4f28533196c71948c3e0f0dfa46a0b"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/111.json",
+        "sha256": "5df6c5154a131c9c25b60a56487e100bd9012e9547d62d76b148a337b5800d55"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/112.json",
+        "sha256": "ca6c0de7ee48853a2fedcfad693bc048272f5e4bb0132f29034551c60db7f68b"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/113.json",
+        "sha256": "05856680350d08ca8726344febc0115e990659908911e9df96985a4a0ca01a60"
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/114.json",
+        "sha256": "065770f6b303272d19b762f28d3d135382cb0f3a6064ef2380c928858cbf4e71"
+      },
+      {
+        "path": "app/src/main/assets/fatiha-hindi.json",
+        "sha256": "5c5f4ef0b4204dc40956a958b4cede65c4e3005dbb54bb79276d592294d9cde7"
+      },
+      {
+        "path": "data/easy-hindi/001.json",
+        "sha256": "02b77d6fb20b8b0f00c836556540352aafc45b1bbe77104ae765a7acbdf41b2a"
+      },
+      {
+        "path": "data/easy-hindi/010.json",
+        "sha256": "763f673bc76065e3499d4337072458c1d7c5c5a91426077026a8f44c49d352d2"
+      },
+      {
+        "path": "data/easy-hindi/011.json",
+        "sha256": "648ab81fa7d991c91626275e2179fc03993cd6ef81b450db0037a27f2732c762"
+      },
+      {
+        "path": "data/easy-hindi/012.json",
+        "sha256": "745c9813d47dc528600bc2dc40ca08d8f63dff9951626c2e46fd106db43db5e9"
+      },
+      {
+        "path": "data/easy-hindi/013.json",
+        "sha256": "c0c5e39fca2b648cf1973235757617b6ebac5b1069d0b7615eebdf5d033d0148"
+      },
+      {
+        "path": "data/easy-hindi/014.json",
+        "sha256": "9463eb7698800c83463429eb17fd919ba5906cd1e58b9fea65940e1f9c31e0f5"
+      },
+      {
+        "path": "data/easy-hindi/015.json",
+        "sha256": "cb4d9ede042a24266340194217c7ca6f32f6b39c0a652eb86252cc3366ac5184"
+      },
+      {
+        "path": "data/easy-hindi/016.json",
+        "sha256": "213a069ad3f2af377f4e8276d4f6db4f45e9c837cff89cf86e84a78d5cf57e12"
+      },
+      {
+        "path": "data/easy-hindi/017.json",
+        "sha256": "355dc89690a96b4cb3ac5805eb4504aaf3b1f4a56df67ef9e89bb722128eacfc"
+      },
+      {
+        "path": "data/easy-hindi/018.json",
+        "sha256": "42dc862ca0815206849953a4131817eec855c1fed2aa1e2f2fdab45d327898ed"
+      },
+      {
+        "path": "data/easy-hindi/019.json",
+        "sha256": "632d02d3538882ee36f29299ccdb7b5e53bea69eab5bbcc13c56e1e37f689040"
+      },
+      {
+        "path": "data/easy-hindi/020.json",
+        "sha256": "b8f25596c14ed229b1cc3e0eba66340f9ddc771aee27e1b4ff94c865f11a25f4"
+      },
+      {
+        "path": "data/easy-hindi/021.json",
+        "sha256": "5cc2536ce07b271c212a4905fb5315cc0602ba40cd708fdb0d866974d07004fe"
+      },
+      {
+        "path": "data/easy-hindi/022.json",
+        "sha256": "19afc548a46e698f2a5916653198b1b851123449362ba771a9bb48328b2771af"
+      },
+      {
+        "path": "data/easy-hindi/023.json",
+        "sha256": "a4354d269d55f3a78feaa83f165f941ac4377e5b10586eebcac8150b9c13655f"
+      },
+      {
+        "path": "data/easy-hindi/024.json",
+        "sha256": "6c2edcc1881083334a52602e2ac3ac7901349b2300ba8d2de648cfaf4e561ad9"
+      },
+      {
+        "path": "data/easy-hindi/025.json",
+        "sha256": "3d2901e83c1e1f1be13e8e773e6ed4c34968185c53660860198f807cbd95c76d"
+      },
+      {
+        "path": "data/easy-hindi/026.json",
+        "sha256": "cf60ce8553a575ad9a1c682e2fd5c4756a11ab19ceecc4b1858739758e357880"
+      },
+      {
+        "path": "data/easy-hindi/027.json",
+        "sha256": "277c96798f295a8c70cddf671776969e7e477f3f06cb6bb8d5292ff73311dfcb"
+      },
+      {
+        "path": "data/easy-hindi/028.json",
+        "sha256": "1c33ab550faa3722f674ca3e36aab50eee9f57e040f3e58390835137d6783edf"
+      },
+      {
+        "path": "data/easy-hindi/029.json",
+        "sha256": "a5a35e937b5e2e6ab4f34ecd82c4f1fb79be25b23bbd395a9ef2c3bac3b2d977"
+      },
+      {
+        "path": "data/easy-hindi/030.json",
+        "sha256": "7f86a75ea7b8f9f884e1eb040cb9256ab5269f1a79924e2760e742010c8b15dd"
+      },
+      {
+        "path": "data/easy-hindi/031.json",
+        "sha256": "30f1c06ecb91c30b35a1d45ddfdf3c921497e2e34b17242f8488dbe097b45472"
+      },
+      {
+        "path": "data/easy-hindi/032.json",
+        "sha256": "95f1b24af4292f096b73906fff14b8f908af80adc33cca32c0400d00c3762eac"
+      },
+      {
+        "path": "data/easy-hindi/033.json",
+        "sha256": "d14c2fef55a58f5bdc49cb079352ddfc22634f92af628a44b09d8e841ab1cf6f"
+      },
+      {
+        "path": "data/easy-hindi/034.json",
+        "sha256": "df87cc9554d3a99694598d8b421c918643221d9934d79167778d726f28b09d53"
+      },
+      {
+        "path": "data/easy-hindi/035.json",
+        "sha256": "8db9aee4ccdba12ac84b205cff16782e8bf6ed38050e516d677adf7402cee3fd"
+      },
+      {
+        "path": "data/easy-hindi/036.json",
+        "sha256": "13baf9b5a534dc4618e393fcea25f5d7a489ddea90b1f5363b058ad521a70db2"
+      },
+      {
+        "path": "data/easy-hindi/037.json",
+        "sha256": "2ddd00cac4c7f02cb8bf641f332c94c1aaecf8a0c7b889af648ae550a368811b"
+      },
+      {
+        "path": "data/easy-hindi/038.json",
+        "sha256": "4dfa027a2dcdd2894959b4d9e8dcda45089f1b5946d1b756252d5d2ae3fc9a89"
+      },
+      {
+        "path": "data/easy-hindi/039.json",
+        "sha256": "f59eb7281cc58e7262b44b4ce096397ff3d05b1eca6f6f1a22a985c2943107d9"
+      },
+      {
+        "path": "data/easy-hindi/040.json",
+        "sha256": "b0262a671456f69fae5c81c00afee4ddb1bb2cdef4bc1ef65797b451321e2537"
+      },
+      {
+        "path": "data/easy-hindi/041.json",
+        "sha256": "b59cfeda1f079e04ebdb86bb55202c9b1379e40e9a156acb08069550506ed9e9"
+      },
+      {
+        "path": "data/easy-hindi/042.json",
+        "sha256": "1fd23dd92bad083766aeef43543263534e1395831ee6104a683d94b149f1158d"
+      },
+      {
+        "path": "data/easy-hindi/043.json",
+        "sha256": "067d8aa9903a17522267179d98530c36069375527850a09f4957bd27d7f9103f"
+      },
+      {
+        "path": "data/easy-hindi/044.json",
+        "sha256": "f936a0e633a52f115c60bec04a45f77c7058d0e810c7185209366e44b6454171"
+      },
+      {
+        "path": "data/easy-hindi/045.json",
+        "sha256": "8f93d9e0dfb24c8f6d57afa05cdf0c5e8b303c25dce4cc448e9bb9228298fb19"
+      },
+      {
+        "path": "data/easy-hindi/046.json",
+        "sha256": "04f24c0474ca0253977074b757ae8693b5cdc634b1bab72e3a5c56987081485e"
+      },
+      {
+        "path": "data/easy-hindi/047.json",
+        "sha256": "9e47ab867192965fd5df36d5174d990471762680d49fbe77776af42b07500603"
+      },
+      {
+        "path": "data/easy-hindi/048.json",
+        "sha256": "71df669acfc676bccb37dd20ad828ea4980bcdf67075092b3251d74265ac69e6"
+      },
+      {
+        "path": "data/easy-hindi/049.json",
+        "sha256": "8a37c1ef37363e74ff4e27d1ca98ae4869444bd350dc0f1d5b5758a1acac3a24"
+      },
+      {
+        "path": "data/easy-hindi/050.json",
+        "sha256": "f14dd2a51c3cc29ec75b29d75bae0b7bb2934d724ccf9b12129ba57fdf2c95f3"
+      },
+      {
+        "path": "data/easy-hindi/051.json",
+        "sha256": "0a06dcb562bc407b78ee1fcb5216064f365b01923944ed4a5f2308ee07f3380e"
+      },
+      {
+        "path": "data/easy-hindi/052.json",
+        "sha256": "c44d023ff0698c6ce3478b61da79476ed9a9e11df26c3fb79c935dc8cb87c9db"
+      },
+      {
+        "path": "data/easy-hindi/053.json",
+        "sha256": "69010ddbbe29bbcf8559c58facddd7a3509d78c924460925928f7bd8e208437e"
+      },
+      {
+        "path": "data/easy-hindi/054.json",
+        "sha256": "d0443e3e5f3d1041e565d838789dd894cd96c00471698c0ebb440a7a4629bae2"
+      },
+      {
+        "path": "data/easy-hindi/055.json",
+        "sha256": "d85b0d3d801f0affa9b1cf23b86f4a4a8679f2dbc24aa9e8e9383022a48517e4"
+      },
+      {
+        "path": "data/easy-hindi/056.json",
+        "sha256": "6a9d5fd79ba68906a4fec4d6ff0b461a8b65da8f9001465589bf5c879e4fadd7"
+      },
+      {
+        "path": "data/easy-hindi/057.json",
+        "sha256": "7190847d324d52b4bf672017dfc5f1fda36fdf22e38514e264f9390485901a03"
+      },
+      {
+        "path": "data/easy-hindi/058.json",
+        "sha256": "72c6d93cbb81089616a4bda797e24ade7bcfad1da1e34ca634fca76fd294834c"
+      },
+      {
+        "path": "data/easy-hindi/059.json",
+        "sha256": "c78fb23bf809ee1968c87af797130e04d5f703d14f1291f646bb3f3b643aba4a"
+      },
+      {
+        "path": "data/easy-hindi/060.json",
+        "sha256": "ca4c4f059db72a5e1d63cacc40d868ac41617cbe10f29783bf4babd5bf045edb"
+      },
+      {
+        "path": "data/easy-hindi/061.json",
+        "sha256": "2a3c377ff6253de6dd7e1a8b2bb72879431032621dbd3cb3c3742b8b2eccfb17"
+      },
+      {
+        "path": "data/easy-hindi/062.json",
+        "sha256": "1260c4aba223ae2e19f7e431b7c72b581939a1f1d33c06838ab04a5edde74cac"
+      },
+      {
+        "path": "data/easy-hindi/063.json",
+        "sha256": "99610b8a6858ca2f53246a484b4d8bcd9bd9197fb8450310df13f6b0907f62bc"
+      },
+      {
+        "path": "data/easy-hindi/064.json",
+        "sha256": "86fcb0aa65535669aebf11f27351fc4cfc6a9b20f69b2e91aefd29663b0d75b6"
+      },
+      {
+        "path": "data/easy-hindi/065.json",
+        "sha256": "f02561e1d8f238e62e0ca963cb2cb1a500a5dd57a7112d8fad15c61cf0cb0555"
+      },
+      {
+        "path": "data/easy-hindi/066.json",
+        "sha256": "3843dca3a9bf9ffa1f145435376e9267c6cfe50fb4e4f396115a1c7314f0833a"
+      },
+      {
+        "path": "data/easy-hindi/067.json",
+        "sha256": "e2b3173c0fe028d96251c7b45787878f1a52ff66a644d6167ee84f189cdb5d0d"
+      },
+      {
+        "path": "data/easy-hindi/068.json",
+        "sha256": "0e21647a4a7bbdbe0be7a963d49b16c4f9d7d914aa802232ad71bacc71226427"
+      },
+      {
+        "path": "data/easy-hindi/069.json",
+        "sha256": "288bf8868b2722ce635f824b851656fb878cb5660cecfb7d8dfb7e8607c52239"
+      },
+      {
+        "path": "data/easy-hindi/070.json",
+        "sha256": "3185df5de4a76577dbd1752e176e70a62fd7fd521ffa86151acbcef4ed00c72a"
+      },
+      {
+        "path": "data/easy-hindi/071.json",
+        "sha256": "7eedbe9bd7e9ce2791e35bb44661231c5bed24e5af32f1ef2efd5e33bf58c9ef"
+      },
+      {
+        "path": "data/easy-hindi/072.json",
+        "sha256": "9c6db4a479750b84975c3ab6be74b77aa0f19ad59d0aab1bb987ea1d498e8efb"
+      },
+      {
+        "path": "data/easy-hindi/073.json",
+        "sha256": "b259cb7105b9606cecc5597023abe8a1a4276f9f1e7640a215680a0734d1d869"
+      },
+      {
+        "path": "data/easy-hindi/074.json",
+        "sha256": "b1e32b99be9fbf21c4a305edd3477372d919e28f8e282af94c84a1614ccb4a42"
+      },
+      {
+        "path": "data/easy-hindi/075.json",
+        "sha256": "ad508bd89abf602a0f3e1da4a2b4c9d033456c156be5ee59baf1832f9eb24949"
+      },
+      {
+        "path": "data/easy-hindi/076.json",
+        "sha256": "d03127c31ccf7b8c0b46875d5af5d1ead3fa2e98000cb4d6effe7e65429ab69c"
+      },
+      {
+        "path": "data/easy-hindi/077.json",
+        "sha256": "139d6c849da2283ff7bc3fc0bd0936cf4cdce22437267eb1ac95db3507146606"
+      },
+      {
+        "path": "data/easy-hindi/078.json",
+        "sha256": "f0ffc30ed0fc4d540ca9a21be48af97906c0f65ae59f369b793a4432ccc881ed"
+      },
+      {
+        "path": "data/easy-hindi/079.json",
+        "sha256": "f437ae86feb3d8b26032e92b6c0abcd7682daf823e94b619e0811d69a5d5c871"
+      },
+      {
+        "path": "data/easy-hindi/080.json",
+        "sha256": "f002375fd0138006f97cb3fe9a7637b365b3386a665b7a35708dba0584c338ea"
+      },
+      {
+        "path": "data/easy-hindi/081.json",
+        "sha256": "18bc07aab0f0e547bf7c4d88e9b706c63d7da1c275608475048af81e42e0a778"
+      },
+      {
+        "path": "data/easy-hindi/082.json",
+        "sha256": "b01fb9cb1fa8eca24b630552a202947d62af7ce4162a48517b30c4fc68d6ed09"
+      },
+      {
+        "path": "data/easy-hindi/083.json",
+        "sha256": "f55a6f0d6b98f17d69eb0a44cc9bd73eda0c338954724a84ae37bed70bd5a180"
+      },
+      {
+        "path": "data/easy-hindi/084.json",
+        "sha256": "3343ab55d9fe217ff3125059a05e817527117fca92e989dc20f9adc02ffd4208"
+      },
+      {
+        "path": "data/easy-hindi/085.json",
+        "sha256": "f37806983ff0a8db8314846f24069d60512e8c0273681280e90a0bb4f989390a"
+      },
+      {
+        "path": "data/easy-hindi/086.json",
+        "sha256": "b85b5444c38c7dbff8c5dde2c582d6963e513bd49f5e22f3dbe611e5fc18b1f2"
+      },
+      {
+        "path": "data/easy-hindi/087.json",
+        "sha256": "3ae65f366413b847847bbab3dc1595a17011637ad75130b1dda7f5c5ffed50d0"
+      },
+      {
+        "path": "data/easy-hindi/088.json",
+        "sha256": "35d84b46846e48d84436cd5eff56d5d7d267b0f59087f91aa5adb993a95a6b31"
+      },
+      {
+        "path": "data/easy-hindi/089.json",
+        "sha256": "7007e60509e059ae6003694f426d3ba760e31b34f927280451c4d673ebf76ba8"
+      },
+      {
+        "path": "data/easy-hindi/090.json",
+        "sha256": "9bac8e1aba3b10df46fccf90d28072e2894671e74181816018a66c2f8faf0cf3"
+      },
+      {
+        "path": "data/easy-hindi/091.json",
+        "sha256": "6c927577bc77eca2e77daae846af1d163a9db29ea07275809e2a045041483f43"
+      },
+      {
+        "path": "data/easy-hindi/092.json",
+        "sha256": "7395a320b5f37c5389b40af6a9289ec4d85e9cb76e140539153911fc30432eeb"
+      },
+      {
+        "path": "data/easy-hindi/093.json",
+        "sha256": "cc83ba2848290dd1c08f402a07ba38b71aa9923018e732285ceb16f9cfcb9142"
+      },
+      {
+        "path": "data/easy-hindi/094.json",
+        "sha256": "2607f939cab1ec7df58a0b22a137c79695d5e7c77c8af375b9c79df7c8f9095a"
+      },
+      {
+        "path": "data/easy-hindi/095.json",
+        "sha256": "85a5058d85e4bb619fa2179c9d3dd8c04d9025970e2f4ea76c92fa9b1d496864"
+      },
+      {
+        "path": "data/easy-hindi/096.json",
+        "sha256": "74ade8774f8c05053c170960fb221764371438eeb5be9cde44fe937432d99216"
+      },
+      {
+        "path": "data/easy-hindi/097.json",
+        "sha256": "0d18960d90b8d2d3e7abfb2193a523f7afdaef037251fc30d273df69d8d80ca1"
+      },
+      {
+        "path": "data/easy-hindi/098.json",
+        "sha256": "60c890d70d7348fdc00c907e03bd1a5537904d01a53ecc026871f44a20ffa145"
+      },
+      {
+        "path": "data/easy-hindi/099.json",
+        "sha256": "ba27235f8c255d2c66804acabe9917d49892394027a9815d5d5507582d091e4c"
+      },
+      {
+        "path": "data/easy-hindi/100.json",
+        "sha256": "635112e86d07d938f5a9419971fa6dbd4e7a7e6f92eb037de791f8333207fc78"
+      },
+      {
+        "path": "data/easy-hindi/101.json",
+        "sha256": "53491e99d1e7ec1b8858e118e531b7791d1b5be8a3547b4fe16d070634a8481c"
+      },
+      {
+        "path": "data/easy-hindi/102.json",
+        "sha256": "64b3005cd3b66c7eecaf06ba98438395d45964b56ac91acf1e6a313b46a28f02"
+      },
+      {
+        "path": "data/easy-hindi/103.json",
+        "sha256": "5619e615cabdfbfcedb80c709ada61c82e4377936b7cafe3003f76179a20a749"
+      },
+      {
+        "path": "data/easy-hindi/104.json",
+        "sha256": "965809965a2555a31b716f02a36bbb18284e13fafd66b4a5af53d25c4c6f0c1f"
+      },
+      {
+        "path": "data/easy-hindi/105.json",
+        "sha256": "3efbd73ec0e3b27f991da231fbadf50fdc6348f3b284f5a11d5a34e142060efc"
+      },
+      {
+        "path": "data/easy-hindi/106.json",
+        "sha256": "2cae65ae660b70e69e39b5f00e25f742e35f53f1d46d8f2c5a2b51dd8b9e5020"
+      },
+      {
+        "path": "data/easy-hindi/107.json",
+        "sha256": "f4f08be0c4e702197cff572c7ad098f743cfcf5d0f1b096e07730fa226eea624"
+      },
+      {
+        "path": "data/easy-hindi/108.json",
+        "sha256": "29916e69424ca250313e5b18fafbe239caea1d576069385ff09289429334638d"
+      },
+      {
+        "path": "data/easy-hindi/109.json",
+        "sha256": "db4b460a2ebba6be4239270a640ba4cdcaa659bd0ec4d1eafebf6a03abc6ece5"
+      },
+      {
+        "path": "data/easy-hindi/110.json",
+        "sha256": "fddb1be303d78d947740263912b1ff5db97f805628536e40bff3fafcaeeeba06"
+      },
+      {
+        "path": "data/easy-hindi/111.json",
+        "sha256": "35f9d3d762231e216d668d04f16696c8745369df117029d249ab84721f390aad"
+      },
+      {
+        "path": "data/easy-hindi/112.json",
+        "sha256": "72e42df0c32e73d0bd9c87380183fcf953e300aa48491ea1a21508f80a744726"
+      },
+      {
+        "path": "data/easy-hindi/113.json",
+        "sha256": "c1d50cb2f0c5ecbbe3712578fe94b35f5d88b9ef386a2bec860bbc320b6420c3"
+      },
+      {
+        "path": "data/easy-hindi/114.json",
+        "sha256": "9910f0a5f39d02f344f06c65a3876ffae1447e3d51176c4bea971e3c0bfc42c7"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-010.json",
+        "sha256": "f5427d45eff819aadbbe7be090c334fd36b20de9f9ad691da492ff6deb303cba"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-011.json",
+        "sha256": "811fd4d6dd102c3ba983f5600e3b9d0ba30fafef0d5b8604d4b2242d16e4cb87"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-012.json",
+        "sha256": "76ac8546ba0266c2ccea98625de1d2e7513a804222ce2e434da1d63220e8b9ef"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-013.json",
+        "sha256": "27d97d7e1d3cec95b70db609c401bb114caa956a0bfe0531bb122e918113c962"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-014.json",
+        "sha256": "250e3d69598533925ebcf0566d3e650699f581a2ddb88627f88743545cdbaaf8"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-015.json",
+        "sha256": "f8de7a9933d10cbcb36e3efa8d708620faa779d1b5ddd9855d12ded510b6e2a3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-016.json",
+        "sha256": "1dc10bd108c5c1d7a46177c62ec3dfeff623e47ebd9b065f128d45dd0f0c53d4"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-017.json",
+        "sha256": "ea8cae521de250c2bee30b421074bbacd4f17869f36cc7e9d6169c854aa95087"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-018.json",
+        "sha256": "a38bb89728279e48acf65272f5b4c6a2af06e7e72ab2cc272da0c891b6858114"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-019.json",
+        "sha256": "f6d6dc79643f718f93af048a418e51b713b87c18ed1ccda6dff6b0f2c1c74c3f"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-020.json",
+        "sha256": "a3ef4ba314e9a1bdc68b5cabe2d9fdcd18387a73c6177738222909ca9aa46878"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-021.json",
+        "sha256": "f9c7db2254171e021650a351cc5bf56f69d4ae222d543a4c6dcd2c9c6e47907f"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-022.json",
+        "sha256": "8de266e06db9fd296930c313d1015e9b9075f3c52d17bb2f28b8bf1e0226042c"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-023.json",
+        "sha256": "38ef710c0a55fc32dfa5f56232dab56ce8e03716fe26708fd9051855176d4dd5"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-024.json",
+        "sha256": "9dcaa1fa94119b61f4adbed3bda66c8176b7efd7647403e23845af6575a3647e"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-025.json",
+        "sha256": "e41fd863ac43566d9d17d93571f5202d7e7ce5cc4d28b9a71b4b6b2383a8192e"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-026.json",
+        "sha256": "1f6a3eb934217ba93a78f52409c6d8b744f1f94aaa90f2080f5873dda4b073b8"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-027.json",
+        "sha256": "7549caa50fa2916bb33068470cbdd575aeb3e1f9f4d637e677b7d8828c6e3fe6"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-028.json",
+        "sha256": "f8a350b33b69676702cc87c51ee6be91deb955847521ffee44a637ec70868b56"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-029.json",
+        "sha256": "e7ceb5f33a0e31a0e99463af3d249b6caeeec2c80303f7f51e496c288012dcb3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-030.json",
+        "sha256": "2ff3e6ea52edefd89a36b9618a99ac194d161436d27add17faaf47c832961c30"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-031.json",
+        "sha256": "7000e7bd17bd8b1c19ac617122fb7206684a9bfb4d5f0089f90cf21a0b80cee2"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-032.json",
+        "sha256": "c6ec3db4e9c37699b49fca86ba7a3c91584760d944d69e6e1a6b1dbce6b96801"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-033.json",
+        "sha256": "43fbeaa327d5e1d2c47081ca1e6f786c474ef59b4062f42cba301c184e4bc8dc"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-034.json",
+        "sha256": "00416072f694f4c43808999e486f445490ee474f043776fc5fd461d69ce22b75"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-035.json",
+        "sha256": "d501a1fba53863a5f46a5e40b439432cd9df0aac4eb4d2efb6bf48a71519efc1"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-036.json",
+        "sha256": "55327be55c6dcf3808034f62784c16a1addacba3e0c1e031d074ab387423390f"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-037.json",
+        "sha256": "ffe2e09397012fb37dee5ff100de041ec3f7569c83fb0b57519a27b1a16f015d"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-038.json",
+        "sha256": "55a64f8d93abb4c225d7fccc92dca773f56d6727616f5d3e79f4027fdb901b5f"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-039.json",
+        "sha256": "290fd11ec04eea2ecb70de45f7061216f297a88b7813e876a7e53a089280a64d"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-040.json",
+        "sha256": "726120eb5e1ed21b1b0c6a31649e6fd0f3f9d13f38a0962c11fc0fb688c3d9c0"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-041.json",
+        "sha256": "bfbafbe24dd2d1185d866c402bde014a3ac0e25480e586316e26335763e6c50b"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-042.json",
+        "sha256": "148ebfbf86286cc7054140b247b1a22f5ba7d3efde4089dd45c6a5fa18c4ec6d"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-043.json",
+        "sha256": "683c32aacc07293da437c0b78737a0a0ce79bc25e66eb37065d2f43521fb54b9"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-044.json",
+        "sha256": "688ec20e634212b01c729bceb2cf5e1e67fdec78fe6f482e2f3bb3ef34fa68de"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-045.json",
+        "sha256": "f31165e40800e12615ac89c2b6c29bfc79895076ebc0a847bd40c99c80c07577"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-046.json",
+        "sha256": "3466cfeef89194528258178a459678429008a9b73730eaf621a57266564428d9"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-047.json",
+        "sha256": "3d7fd459ca5b21c8b8ad2c9e0b4fb9d19f574983b5753dc3718d5ebd47b15486"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-048.json",
+        "sha256": "148d8ea6359eba8ace8db4219f473fc243680a22ff4be8ac8c849d7a009dca56"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-049.json",
+        "sha256": "cd1e481c65a1eeafdeac43f5460f51bd691c68e0cc2de2a85bdf78d50d1ae6f2"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-050.json",
+        "sha256": "e26098599b7598ccc0bda597453b3a7b6ec284bef90c9406be6ff99a99b598b3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-051.json",
+        "sha256": "6cb60b1efb896956b691a5936c6308b92ced4c9ecc86b7d9a58b08c60bd2879c"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-052.json",
+        "sha256": "cd1239afc5cdb525960b00f1b0e4e21cca5807573fd88fafc7cd0627a1bcc731"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-053.json",
+        "sha256": "14b79b3c9c585ff997f6b6ea058ac7ca4baf8c9aeffc3358ebcaf28155707865"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-054.json",
+        "sha256": "b031b3e83441f12b4573db43907c639309d638293b4bce6b60dbaa2b9a000f9d"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-055.json",
+        "sha256": "5263e57cad5a9157c074296214d79cff95e52448e85e6d89c94e030415d199c8"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-056.json",
+        "sha256": "b424433b9be3c1e34b3e8cde5984b6c106f055aa4b0a00d928ed3fafd0906fb3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-057.json",
+        "sha256": "7599421c6d4005050ff3e10e4d4b5f704fc360cd0caa4f0ef645aa9401e494bc"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-058.json",
+        "sha256": "65ac6d7e32c26b17d27f9378fa5de5ccd34f9137e0fa8242273bf407cdce10a8"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-059.json",
+        "sha256": "f02ae4b8c54a645f41326bec44c3323a3b9f127f88136d496ec0a3ce5ae0939d"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-060.json",
+        "sha256": "0534e537b08334c13ce37fae24ccce3d9d437b729ee0ed42c8eb7b77824739b8"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-061.json",
+        "sha256": "7c24a4acf9178b394776f95e1082f28dc4649d1b53c9f9a8874e7092f200f7b3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-062.json",
+        "sha256": "dd792616978ae55ccd1c2672390ad2d01ddd96324ed6854b4aaca2eb21477e69"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-063.json",
+        "sha256": "afe68a374e1f07781ef814ca86e6cf66763ac83eb2c5b63a9829c1f2e34826fa"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-064.json",
+        "sha256": "17241fc419d4a7168a6bd1393e47854a22c163b4dede63113a3ff566f8d79219"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-065.json",
+        "sha256": "aea042079645cb9be386186830f1bcedd757700dda2281211b67e44c6186d5f3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-066.json",
+        "sha256": "4fa54fd88263c6e5b66b7c7221e14faedd4c33a6a1baebf4720c80f6aa81894f"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-067.json",
+        "sha256": "6d721fad739ef0d1987ebba60544cfc585ea71ed8f02fa7340770d2d1a4d1279"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-068.json",
+        "sha256": "3e083b0906da8896a17f19de5989e88f7f0fcae775e4df0934a4634493607ba3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-069.json",
+        "sha256": "c6dc38eae38fee858de7b7a62570cb6463527a1c56b09307c804f3d835d732c3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-070.json",
+        "sha256": "38bd17d0ea4748cb8107032896cb9aa52d61d1396b6b199b694f38edcc5ca29d"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-071.json",
+        "sha256": "dba531a996749e7b4ceaddb76ce5e10f7bc543fbe23b824efdb1dc2e81dd0c40"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-072.json",
+        "sha256": "3bfaea440d068e43b7e142a10ce446602c1d9fe889e13c25a754174357c86b67"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-073.json",
+        "sha256": "76f4960a7a8e6ad3035cb9830bcf32411b180057fd336183ecea9ca4c0986936"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-074.json",
+        "sha256": "43320deca81555f265f7d7292c8b8ec0d09d818dc38c0f266aa14b41bd70572b"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-075.json",
+        "sha256": "593bc26b1482542059ac516f418c924e026f9fb1a81e041c27e29dc3bc4663d0"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-076.json",
+        "sha256": "b261e570d1b2b41bd5a2307ec5ca2c96629d71331da919ec7baca7f2cd92a0ba"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-077.json",
+        "sha256": "624d88e3a8b5c5bd5253310c460a3976b1d2e649a8a0908287a5949ea4e1ec52"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-078.json",
+        "sha256": "b5492acbbc160f7aaefdf04de0f7b6e6fc453c9b8bb5bb785ddbada625013ab0"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-079.json",
+        "sha256": "218412bf18498172d01dedd74c66dc1a0b41fc574da05b6573c7bdbd18938b3a"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-080.json",
+        "sha256": "116d451425e879546a3e55af06b83a1954595e6c93396cbc9514856e5448b039"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-081.json",
+        "sha256": "0e329980f4a384b2ef1f895f42ba91630f7c6ef579e43105f04b79f8af321b2d"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-082.json",
+        "sha256": "06b0afdff2c44b3a696441da19dfb709060cdf64497661c923ce7655abd233be"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-083.json",
+        "sha256": "573a33add95bfb3425eb075de9728089317dcd903bd041d6c7f15d2ac1c4cf81"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-084.json",
+        "sha256": "36c9b6b4b3fdcbcaaec3ff13ec7a050c2cf658737c60f8245905eba841dbb5f7"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-085.json",
+        "sha256": "eb347e3b028498c1da5a874fd03c06ecee0dc6d24ad48284625f04302ad5cfe9"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-086.json",
+        "sha256": "c30d2c10d07114fe07111b04c690ad8b3dfe73f3a413e9b13c03d5de27682d53"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-087.json",
+        "sha256": "ad08f4d12f3bfcbe2064bf06b0a009e39adecc9f60730c18f68c72fdd0412c66"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-088.json",
+        "sha256": "c31414b1c537e669e929a9e9f4413d8dc0587ce03c51e788bb8e1fd8b9f76826"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-089.json",
+        "sha256": "6ef3f821a07db009074f3e73d4d78cc541dafb96fd876b398c0b1d2cf9961d19"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-090.json",
+        "sha256": "1329729a7f260586bea5379b0cf177299cee4a833a3ee59218dfb399287ac5c7"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-091.json",
+        "sha256": "6f7bf7be364d001d6628edcb03c305c7dc3a3af1da115e30feae00768e9643ae"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-092.json",
+        "sha256": "5f42eddcfb7dd1738e03ba33f6961f32406edfebe92856ac9467b3346e31cc36"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-093.json",
+        "sha256": "0ddb46507c3095863e294cf61c9ea581312d5c6d7929d367b776064442e510fa"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-094.json",
+        "sha256": "47793b0bd4acc51465f71be4d4bff7a7b2ae9f8e9653bf6a172ce4f137ec246b"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-095.json",
+        "sha256": "38c11b8604937693a4a8fc97027011224550dde4066d0bd46aa7e79b9099d7d6"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-096.json",
+        "sha256": "c90daaf5794ad37392b158d2f510584c5cdb0cd565e655427c9722564e71218f"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-097.json",
+        "sha256": "da533a338fc639c8ac737aeb3359d88f16bc89820c0eaa7d89864085e79ccbde"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-098.json",
+        "sha256": "af1a4b08a1a4418037418d679563159c2ccb4ceee4a9842786dc6bc0c260e3c5"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-099.json",
+        "sha256": "55c8913edd9a49d12ad7d3466060fd1c27ca4283eed1c5b4a65486555ae986d3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-100.json",
+        "sha256": "ab476bccb99704234d6a7b79398f028f654b7883d947693baf4b2f67554d56b3"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-101.json",
+        "sha256": "697f2968dd84ab18cc1c46eaf17417d4e1eb7bc746c92e94f5a732a782581f00"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-102.json",
+        "sha256": "e4f1ed6f094f08d328a7372dfca522becd0ce02a4aacf6e25cd5fea2e894d2cb"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-103.json",
+        "sha256": "9c79b2efecef42b7a8998e37ef96c223ecb39a9c18802e3e59a9efb96d1ddc82"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-104.json",
+        "sha256": "a4963d6841f137a5663d8bb5ff931e238de1fe332c3f30eb091a551f718b6704"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-105.json",
+        "sha256": "408ef0c1e3dcae113c8be4935d24b7964d6aa83c4dbd784f8ed315a57c8e049b"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-106.json",
+        "sha256": "017086bb6382ab358f733a16d03c3fbb23fde52408721227d557b3acc45f011d"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-107.json",
+        "sha256": "5c89793181cd1585f1058ddf30e021fc7ada36a10262d130f6609156ff6d02c1"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-108.json",
+        "sha256": "38522236fbef97ab2080329b6f34bc21b32baf5a381a86cd66a1cda810d07fe6"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-109.json",
+        "sha256": "22648700454848f997147ce3c4fb1ecefbbbd44e6f5de4d2e42300772041dc49"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-110.json",
+        "sha256": "92e7120b8e3de5fe186c170ba74ae64c93cd704ea4bffd7a90f47c3e6879cdba"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-111.json",
+        "sha256": "0c0c890572ac6b5a2a0f553ede53fdbe840ee8900213ce1f20f709b99a672d99"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-112.json",
+        "sha256": "1ba672a1baae0df1b9dbe30b2d100c5a590ed7b7964df687a3413da548d89852"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-113.json",
+        "sha256": "ff639ab35c8a1ebc3e256b5a6a910224a3bb86083fb8641935a8b806a3cf827a"
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-114.json",
+        "sha256": "ba9e563b9ea25e370a50cf62c6c329a34ecf58ff2494a8b4c1d610134d0532b4"
+      },
+      {
+        "path": "source-vault/tanzil/LICENSE_SOURCE.html",
+        "sha256": "1ef7fbb0454f64ed4cceb838337808969711155f36147d1b357fc083336f4c68"
+      },
+      {
+        "path": "source-vault/tanzil/provenance.json",
+        "sha256": "3b314dae8f814320d2c4a7c949c194649268d7d92c261ced338cbdbcb3e7643d"
+      },
+      {
+        "path": "source-vault/tanzil/quran-data.js",
+        "sha256": "aaf95d1dee4e7fa66f6d1fc6d08ecabdda334b424772ad128788bb06b6f6d66e"
+      },
+      {
+        "path": "source-vault/tanzil/quran-uthmani.txt",
+        "sha256": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f"
+      },
+      {
+        "path": "source-vault/translations/README.md",
+        "sha256": "833ccdd3d4cd8ce1b7fe9af70b15bcedd97918c99761f6273282ca44b62ac462"
+      },
+      {
+        "path": "source-vault/translations/catalogue.json",
+        "sha256": "37a001d4be7612999f2cba5d6c5bab43fa0fdb1e0591acab26f10309e901e342"
+      },
+      {
+        "path": "source-vault/translations/english_rwwad.json",
+        "sha256": "d5b599f24bc48b9759e9737afb1cb84aebc68070aa618e3afdf553857b1c7763"
+      },
+      {
+        "path": "source-vault/translations/english_saheeh.json",
+        "sha256": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439"
+      },
+      {
+        "path": "source-vault/translations/hindi_omari.json",
+        "sha256": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a"
+      },
+      {
+        "path": "source-vault/translations/manifest.json",
+        "sha256": "01b43bc1879f49e25170c0932422b6d9b47b7065a5408ba1e7f499974ad739a6"
+      },
+      {
+        "path": "source-vault/translations/urdu_jalandhari.json",
+        "sha256": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9"
+      },
+      {
+        "path": "source-vault/translations/urdu_junagarhi.json",
+        "sha256": "2741c0001abbe8a588bb70698383a7d7599af105f4e85a6013265978a2ee307d"
+      }
+    ]
+  },
+  "runtimePackValidation": {
+    "clauses": 13021,
+    "groups": 72948,
+    "pendingClauses": 0,
+    "ayahs": 6236
+  },
+  "alignmentRegressionTests": {
+    "passed": 23,
+    "newRegressionCases": 2
+  },
+  "fullOfflineBuild": "PASS: tools/build_content.py",
+  "fullJvmCheck": {
+    "localStatus": "BLOCKED_BY_HOST_JAVA_PLATFORM",
+    "message": "Host Java compiler reports release version 17 not supported. Content/hash checks before compilation passed. Standard GitHub CI remains required.",
+    "immutableReferenceTranslationCoordinatesVerified": 31180
+  },
+  "currentArtifactSha256": {
+    "app/src/main/assets/easy-hindi/002.json": "b4e8383c3d8f596fe9d6e364e94d3aa7896f362d3ac00253a806f915c0b19a6c",
+    "app/src/main/assets/easy-hindi/003.json": "15b7189146ea74c49307a18937e2fc7efb00d9a1b7987ee64c3e587510b02dee",
+    "app/src/main/assets/easy-hindi/004.json": "fc97e79d40efbecc259244adba8d863bd680a6e9cdb36a3a37408acc0427be91",
+    "app/src/main/assets/easy-hindi/005.json": "463ce1fb9b3c734718eb186d86333397e4241069e8033a98c24557337fcc2057",
+    "app/src/main/assets/easy-hindi/006.json": "855fc14ad4dbbd3d8fa0f2a020450fb1a72ba76f03f267b526ff9a56c3ec26a3",
+    "app/src/main/assets/easy-hindi/007.json": "822b7c0eeb5f3943a8d5deccc9fbc607ca7c2772b3d4170b9da2b621055d0e28",
+    "app/src/main/assets/easy-hindi/008.json": "e304d9dfbbf788aae19edf2bb525ba3f23bcd682d6814c9a76ef1e4b4b8e4775",
+    "app/src/main/assets/easy-hindi/009.json": "4f09c1be814cd26e4395abb002deef25b7badbf3cb1de43f06de32f2220ef03d",
+    "app/src/main/assets/easy-hindi/manifest.json": "eb1ffa3bb36eaed8dc1fe219580e3f7a54d0a016fbbfefca2191b7e4e437c13e",
+    "data/easy-hindi/002.json": "bc5d3691139b0d2c5319a571e556451dc0afa7f93fc5163251704920e02e3f72",
+    "data/easy-hindi/003.json": "9d2c02136185849dccea300ea96d709ad8c4e3b4ce56db4cdb8cb4a25f6124d9",
+    "data/easy-hindi/004.json": "ebe0d4c26427d8d884e6c1dab339fc793b4d681e30d0e900f7c28875b513493d",
+    "data/easy-hindi/005.json": "b0d7b951af5f1b51becf20ae2fde393edb98b91289f15f3a6b7cda0c602ddd4e",
+    "data/easy-hindi/006.json": "c563e0dcf16e2eb98f091ea4de410a87ce9dde8091f7ba2a65cb731a1b084553",
+    "data/easy-hindi/007.json": "81591c1c080485807b6c9c60a72fbc4debc9ec5b992e1f2722392d7d271ee7aa",
+    "data/easy-hindi/008.json": "ca24fa4f5e55ee3124c8219bf04e33d586e997c7e96060dfea78d2150f12b681",
+    "data/easy-hindi/009.json": "2119e6defca41496794ba3d89f84e0e17e09d0ecca27c7f2c33f5f2283fb3080",
+    "data/easy-hindi/ATTRIBUTION.txt": "6bfbfe17ee340196c1efe9122e89993c9d6f010ca4a46e51db78eeb4f20c1433",
+    "data/easy-hindi/manifest.json": "eb1ffa3bb36eaed8dc1fe219580e3f7a54d0a016fbbfefca2191b7e4e437c13e",
+    "source-vault/easy-hindi/surah-002.json": "a682f47f7ae594c4d74fff84a0990fb2e7d3a857106570df232fcde8c1ff0e0e",
+    "source-vault/easy-hindi/surah-003.json": "bef5fbd08d1ed284edeec683431710c73706b73cb44d6ffe014d99d7bc288a45",
+    "source-vault/easy-hindi/surah-004.json": "ea819d932e3322bdd2d0ebeee302d36415e18204a8fb45ed007fbd5b2591be4d",
+    "source-vault/easy-hindi/surah-005.json": "34d6f8c05a1ce2bf3b01257238dd1d3cb8741442bd6da7b57d1289bca5363a19",
+    "source-vault/easy-hindi/surah-006.json": "d2dd4d011b9d9f0e2672ea5ec322de60f97d4837931909e342db2e7589309276",
+    "source-vault/easy-hindi/surah-007.json": "491a07c23925f4b34efa92c7528bfe667d82cd395664bdf5fa40bfe7defe8187",
+    "source-vault/easy-hindi/surah-008.json": "a5038e327e5e6cc5b029f3054351b27a49fe598b5e67dc2d9dfd91a8f243dd89",
+    "source-vault/easy-hindi/surah-009.json": "f8bb4dcb31c83171f7ae43062de798850dfacc8893aa691e8eba9ef6b406c3cd"
+  },
+  "limits": [
+    "AI linguistic and source review, not human scholarly certification.",
+    "Full current Hindi reread plus targeted source comparison reuses earlier full-source reading; it is not a new complete Arabic/Urdu reread.",
+    "Structural coverage of all links is distinct from individual semantic review of every unchanged gloss.",
+    "CI and Android packaging status must be read from the resulting pull request checks."
+  ]
+}
