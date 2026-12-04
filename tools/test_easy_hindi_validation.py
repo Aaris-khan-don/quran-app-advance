@@ -8,6 +8,7 @@ import unittest
 import copy
 import json
 import re
+import unicodedata
 from easy_hindi_markup import parse_clause
 from validate_easy_hindi import InvalidContent, canonical_words, check_row
 from build_easy_hindi import ROOT, expanded
@@ -263,6 +264,256 @@ class AlignmentReleaseGate(unittest.TestCase):
         refine(row)
         self.assertEqual(len(row['clauses']), 1)
         check_row(row, self.canonical)
+
+class LearningMeaningRegression(unittest.TestCase):
+    """Keep reviewed teaching meanings attached to their actual Arabic words.
+
+    Structural coverage alone cannot detect a correct paragraph with an incorrect
+    word popup. These cases exercise the published failures, including an honest
+    phrase group when Hindi does not realize an Arabic particle independently.
+    """
+
+    COLLISIONS = (
+        ('3:65', 3, 'क्यों'), ('3:70', 3, 'क्यों'), ('3:71', 3, 'क्यों'),
+        ('3:98', 4, 'क्यों'), ('3:99', 4, 'क्यों'), ('4:77', 29, 'क्यों'),
+        ('7:164', 5, 'क्यों'), ('9:43', 4, 'क्यों'),
+        ('2:145', 30, 'तो|स्थिति'), ('4:140', 24, 'तो|स्थिति'),
+        ('5:106', 49, 'तो|स्थिति'), ('5:107', 24, 'तो|स्थिति'),
+        ('6:56', 17, 'तो|स्थिति'), ('7:90', 11, 'तो|स्थिति'),
+        ('2:177', 6, 'की ओर'), ('5:11', 9, 'इरादा'),
+        ('3:164', 2, 'एहसान|मेहरबानी'), ('6:53', 7, 'एहसान|मेहरबानी'),
+        ('4:66', 2, 'कि हम'), ('9:8', 8, 'रिश्ता|नाता'),
+        ('9:10', 5, 'रिश्ता|नाता'), ('4:7', 14, 'थोड़ा'),
+    )
+    ALIGNMENT_REFS = (
+        '2:90', '2:108', '2:137', '2:235', '2:237', '3:80', '3:185',
+        '4:25', '4:113', '6:157', '6:164', '7:62', '7:89',
+    )
+    NOTE_REFS = (
+        '2:230', '2:253', '6:23', '6:82', '6:104', '7:138', '8:42',
+        '8:73', '9:15', '9:27', '9:39', '9:40', '9:67', '26:20',
+    )
+
+    @classmethod
+    def setUpClass(cls):
+        cls.canonical = canonical_words()
+        cls.sources = {}
+        cls.compiled = {}
+        cls.runtime = {}
+        cls.exports = {}
+
+    def source(self, ref):
+        surah = int(ref.split(':')[0])
+        if surah not in self.sources:
+            path = ROOT / f'source-vault/easy-hindi/surah-{surah:03}.json'
+            self.sources[surah] = {row['ref']: row for row in json.loads(path.read_text())}
+        return self.sources[surah][ref]
+
+    def result(self, ref):
+        if ref not in self.compiled:
+            row = enrich(refine(copy.deepcopy(self.source(ref))), self.canonical[ref])
+            check_row(row, self.canonical)
+            exported = expanded(row, self.canonical[ref])
+            check_row(exported, self.canonical)
+            self.compiled[ref] = (row, exported)
+        return self.compiled[ref]
+
+    def token(self, ref, position):
+        return next(token for clause in self.result(ref)[1]['clauses']
+                    for token in clause['arTokens'] if token['id'] == f'w{position}')
+
+    def link(self, ref, position):
+        return next(link for clause in self.result(ref)[0]['clauses']
+                    for link in clause['links'] if link[0] <= position <= link[1])
+
+    def linked_hindi(self, ref, position):
+        token = self.token(ref, position)
+        group = token.get('groupId', token['id'])
+        return ' '.join(target['text'].strip() for clause in self.result(ref)[1]['clauses']
+                        for target in clause['hiTokens'] if target['linkId'] == group)
+
+    def assert_word_or_phrase(self, ref, position, sense, partner):
+        """A particle may use its own sense or a real group containing its verb."""
+        token = self.token(ref, position)
+        first, last, gloss, _ = self.link(ref, position)
+        if first == last:
+            self.assertRegex(gloss, sense)
+            self.assertRegex(token['baseMeaning'], sense)
+        else:
+            self.assertLessEqual(first, partner)
+            self.assertGreaterEqual(last, partner)
+            self.assertEqual(token.get('meaningScope'), 'aligned_phrase')
+            self.assertEqual(token['contextMeaning'], token['groupMeaning'])
+            if token['baseMeaningScope'] == 'word':
+                self.assertRegex(token['baseMeaning'], sense)
+            else:
+                self.assertEqual(token['baseMeaningScope'], 'aligned_phrase')
+
+    def test_reported_vowel_collisions_have_correct_word_bases(self):
+        # Includes 4:7, whose bad lexical base was visible only in the export.
+        for ref, position, meaning in self.COLLISIONS:
+            with self.subTest(ref=ref, word=position):
+                token = self.token(ref, position)
+                self.assertRegex(token['baseMeaning'], meaning)
+                self.assertEqual(token['baseMeaningScope'], 'word')
+
+    def test_correct_lookalikes_and_unreviewed_forms_do_not_share_a_sense(self):
+        ordinary = (
+            ('لَمْ', 'नहीं'), ('لَّمْ', 'नहीं'), ('إِذَا', 'जब'),
+            ('قَبْلِ', 'पहले'), ('هُمْ', 'वे'), ('مِنْ', 'से या में से'),
+            ('مِّنْ', 'से या में से'), ('مَنْ', 'जो या कौन'),
+            ('مَّنْ', 'जो या कौन'), ('أَنَا۠', 'मैं'),
+            ('إِلَّا', 'सिवा|सिर्फ़'), ('قُلْ', 'कह दो'),
+        )
+        for arabic, meaning in ordinary:
+            with self.subTest(arabic=arabic):
+                self.assertIsNotNone(lexical(arabic))
+                self.assertRegex(lexical(arabic)[0], meaning)
+        for arabic in ('لم', 'هم', 'من', 'قبل', 'قِبَلَ', 'قَٰلَ', 'قُبُلٍ'):
+            with self.subTest(unknown_form=arabic):
+                self.assertIsNone(lexical(arabic))
+
+    def test_direction_sense_does_not_replace_ability_in_another_ayah(self):
+        self.assertRegex(self.token('2:177', 6)['baseMeaning'], 'की ओर')
+        # Identical vocalization, but the idiom in 27:37 is inability to resist.
+        self.assertNotRegex(self.token('27:37', 6)['baseMeaning'], 'की ओर|पहले')
+
+    def test_equivalent_unicode_mark_order_keeps_vowels_and_shadda_distinct(self):
+        # Arabic combining marks can be canonically reordered by an editor.
+        # NFC/NFD equivalence must not collapse the verb manna into relative man.
+        for form in ('مَنَّ', 'مَّنَّ', 'إِذًا', 'إِلًّا', 'أَنَّا'):
+            with self.subTest(form=form):
+                self.assertIsNotNone(lexical(form))
+                self.assertEqual(lexical(form), lexical(unicodedata.normalize('NFC', form)))
+                self.assertEqual(lexical(form), lexical(unicodedata.normalize('NFD', form)))
+        self.assertNotEqual(lexical('مَنَّ'), lexical('مَنْ'))
+        self.assertNotEqual(lexical('إِلًّا'), lexical('إِلَّا'))
+
+    def test_historical_reply_does_not_acquire_a_hypothetical_result_note(self):
+        # 26:20 answers a question about Moses' past action; its identical idhan
+        # form needs a reviewed local sense rather than the usual result note.
+        self.assertRegex(self.token('26:20', 3)['baseMeaning'], 'उस वक़्त|तब')
+        note = self.link('26:20', 3)[3]
+        self.assertRegex(note, 'मूसा.*उस समय|उस समय.*मूसा')
+        self.assertNotIn('शर्त का नतीजा', note)
+
+    def test_contextual_oath_nearness_and_condition_keep_ordinary_senses(self):
+        cases = (
+            ('6:23', 8, 'कसम', 'कसम'),
+            ('8:42', 4, 'नज़दीक|पास', 'किनार'),
+            ('8:73', 6, 'अगर न', 'शर्त'),
+            ('9:39', 1, 'अगर न', 'शर्त'),
+            ('9:40', 1, 'अगर न', 'शर्त'),
+        )
+        for ref, position, base, note in cases:
+            with self.subTest(ref=ref, word=position):
+                self.assertRegex(self.token(ref, position)['baseMeaning'], base)
+                self.assertRegex(self.link(ref, position)[3], note)
+        self.assertRegex(lexical('وَٱللَّهُ')[0], 'और अल्लाह')
+        self.assertEqual(lexical('ٱلدُّنْيَا')[0], 'दुनिया')
+        self.assertRegex(lexical('إِلَّا')[0], 'सिवा|सिर्फ़')
+
+    def test_divorce_and_repentance_notes_name_the_correct_actor(self):
+        first = self.link('2:230', 2)[3]
+        second = self.link('2:230', 13)[3]
+        self.assertNotEqual(first, second)
+        self.assertRegex(first, 'पहले|तीसरी|दो तलाक़')
+        self.assertRegex(second, 'दूसरे|नए')
+        self.assertNotIn('तीसरी', second)
+        for ref, position in (('9:15', 4), ('9:27', 2)):
+            with self.subTest(ref=ref):
+                note = self.link(ref, position)[3]
+                self.assertIn('अल्लाह', note)
+                self.assertRegex(note, 'क[़]?बूल')
+                self.assertNotIn('माफी माँगना', note)
+
+    def test_particles_do_not_claim_hindi_pronouns_or_whole_verbs(self):
+        cases = (
+            ('2:90', 5, 'कि', 6),
+            ('2:108', 15, 'तो|बेशक', 16),
+            ('2:137', 6, 'पर|में', 5),
+            ('2:235', 6, 'बात|बारे|उस', 5),
+            ('4:25', 10, 'तो|में से', 11),
+            ('6:157', 6, 'हम पर', 5),
+        )
+        for ref, position, sense, partner in cases:
+            with self.subTest(ref=ref, word=position):
+                self.assert_word_or_phrase(ref, position, sense, partner)
+
+    def test_verb_meaning_stays_on_the_verb_in_both_tap_directions(self):
+        cases = (
+            ('2:237', 24, 'छोड़ देना', 23, 'छोड़'),
+            ('3:80', 8, 'हुक्म देगा', 9, 'हुक्म'),
+            ('4:113', 16, 'नुकसान', 18, 'नुकसान'),
+            ('6:164', 25, 'खबर देगा', 26, 'खबर'),
+            ('7:62', 6, 'जानता हूँ', 9, 'जानता'),
+            ('7:89', 12, 'बचा लिया', 14, 'बचा'),
+        )
+        for ref, verb, sense, neighbor, displaced in cases:
+            with self.subTest(ref=ref, verb=verb):
+                self.assertRegex(self.link(ref, verb)[2], sense)
+                self.assertRegex(self.linked_hindi(ref, verb), sense)
+                if self.link(ref, verb)[:2] != self.link(ref, neighbor)[:2]:
+                    self.assertNotIn(displaced, self.link(ref, neighbor)[2])
+
+    def test_reward_is_not_taught_as_the_work_itself(self):
+        self.assert_word_or_phrase('3:185', 7, 'बदल|इनाम|प्रतिफल', 6)
+        self.assertNotEqual(self.token('3:185', 7)['baseMeaning'], 'तुम्हारे कामों का')
+
+    def test_existing_authored_context_notes_are_reachable_on_word_taps(self):
+        cases = (
+            ('2:253', 20, 'जिबरील|जिब्रील'),
+            ('2:253', 21, 'जिबरील|जिब्रील'),
+            ('6:82', 6, 'शिर्क|साझी'),
+            ('6:104', 13, 'रसूल'),
+            ('9:67', 11, 'खर्च न'),
+            ('9:67', 12, 'खर्च न'),
+        )
+        for ref, position, explanation in cases:
+            with self.subTest(ref=ref, word=position):
+                # The Android reader prefers this link note over clause.note.
+                self.assertRegex(self.link(ref, position)[3], explanation)
+                self.assertRegex(self.token(ref, position)['teacherNote'], explanation)
+
+    def test_hidden_summary_describes_a_worshipped_deity_not_a_worshipper(self):
+        row = self.result('7:138')[0]
+        for text in [row['teacherSummary']] + [c['note'] for c in row['clauses']]:
+            self.assertNotIn('पूजने वाला', text)
+            self.assertRegex(text, 'देवता|जिसकी.*पूजा')
+
+    def test_plural_grammar_is_preserved_in_reader_and_word_meaning(self):
+        row = self.result('6:110')[0]
+        self.assertIn('भटकते हुए', row['fullAyahEasy'])
+        self.assertNotIn('भटकता हुआ', row['fullAyahEasy'])
+        self.assertIn('भटकते हुए', self.link('6:110', 13)[2])
+
+    def test_fixed_source_notes_and_links_reach_both_shipped_formats(self):
+        # Hashes alone can bless two mutually stale or inconsistent outputs.
+        refs = {ref for ref, _, _ in self.COLLISIONS}
+        refs.update(self.ALIGNMENT_REFS)
+        refs.update(self.NOTE_REFS)
+        refs.add('6:110')
+        for ref in sorted(refs, key=lambda value: tuple(map(int, value.split(':')))):
+            surah, number = map(int, ref.split(':'))
+            if surah not in self.runtime:
+                self.runtime[surah] = json.loads(
+                    (ROOT / f'app/src/main/assets/easy-hindi/{surah:03}.json').read_text())['verses']
+                self.exports[surah] = {row['ref']: row for row in json.loads(
+                    (ROOT / f'data/easy-hindi/{surah:03}.json').read_text())}
+            row, expected_export = self.result(ref)
+            packed = self.runtime[surah][str(number)]
+            with self.subTest(ref=ref):
+                self.assertEqual(self.exports[surah][ref], expected_export)
+                self.assertEqual(packed['fullAyahEasy'], row['fullAyahEasy'])
+                self.assertEqual(len(packed['clauses']), len(row['clauses']))
+                for actual_clause, source_clause in zip(packed['clauses'], row['clauses']):
+                    self.assertEqual(actual_clause['hindi'], source_clause['hindi'])
+                    self.assertEqual([link[:4] for link in actual_clause['links']], source_clause['links'])
+                    for first, last, gloss, note, base in actual_clause['links']:
+                        if first == last:
+                            self.assertEqual(base, self.token(ref, first)['baseMeaning'])
+                            self.assertEqual(note, self.token(ref, first)['teacherNote'])
+
 
 if __name__ == '__main__':
     unittest.main()

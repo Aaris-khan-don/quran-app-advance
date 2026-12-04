@@ -1,0 +1,2730 @@
+{
+  "date": "2026-12-04",
+  "edition": "aaris_easy_hindi",
+  "version": "1.3.3",
+  "baselineCommit": "e2940a19a4b04b2dc343b2677f2713822379ef50",
+  "originalAuditRange": "1:1–9:92",
+  "originalAuditedAyahs": 1327,
+  "newFullSemanticAudit": false,
+  "reportedVisibleIssueAyahsResolved": 42,
+  "method": "Reproduce each reported defect in source and packed data; compare Arabic and Jalandhari; independently review changed meanings, shared lexical effects and Android note selection.",
+  "comparisonSources": [
+    "https://tanzil.net/",
+    "https://tanzil.net/trans/ur.jalandhry"
+  ],
+  "otherScholarsHindiUsed": false,
+  "changedRows": {
+    "source": {
+      "count": 35,
+      "firstTenParas": 34,
+      "refs": [
+        "2:90",
+        "2:108",
+        "2:137",
+        "2:177",
+        "2:230",
+        "2:235",
+        "2:237",
+        "2:253",
+        "3:80",
+        "3:185",
+        "4:25",
+        "4:55",
+        "4:113",
+        "6:23",
+        "6:60",
+        "6:82",
+        "6:104",
+        "6:108",
+        "6:110",
+        "6:157",
+        "6:164",
+        "7:62",
+        "7:80",
+        "7:89",
+        "7:138",
+        "8:42",
+        "8:55",
+        "8:73",
+        "9:15",
+        "9:19",
+        "9:27",
+        "9:39",
+        "9:40",
+        "9:67",
+        "26:20"
+      ]
+    },
+    "runtime": {
+      "count": 80,
+      "firstTenParas": 54,
+      "refs": [
+        "2:90",
+        "2:108",
+        "2:137",
+        "2:145",
+        "2:177",
+        "2:230",
+        "2:235",
+        "2:237",
+        "2:253",
+        "3:65",
+        "3:70",
+        "3:71",
+        "3:80",
+        "3:98",
+        "3:99",
+        "3:164",
+        "3:185",
+        "4:25",
+        "4:55",
+        "4:66",
+        "4:77",
+        "4:113",
+        "4:140",
+        "5:11",
+        "5:106",
+        "5:107",
+        "6:23",
+        "6:53",
+        "6:56",
+        "6:60",
+        "6:82",
+        "6:104",
+        "6:108",
+        "6:110",
+        "6:157",
+        "6:164",
+        "7:62",
+        "7:80",
+        "7:89",
+        "7:90",
+        "7:138",
+        "7:164",
+        "8:42",
+        "8:55",
+        "8:73",
+        "9:8",
+        "9:10",
+        "9:15",
+        "9:19",
+        "9:27",
+        "9:39",
+        "9:40",
+        "9:43",
+        "9:67",
+        "12:90",
+        "19:42",
+        "20:125",
+        "21:112",
+        "23:112",
+        "23:114",
+        "26:20",
+        "27:46",
+        "28:82",
+        "29:48",
+        "29:67",
+        "32:27",
+        "36:24",
+        "36:41",
+        "36:71",
+        "36:77",
+        "41:21",
+        "43:24",
+        "43:80",
+        "53:22",
+        "54:24",
+        "61:2",
+        "61:5",
+        "66:1",
+        "79:12",
+        "80:25"
+      ]
+    },
+    "export": {
+      "count": 82,
+      "firstTenParas": 55,
+      "refs": [
+        "2:90",
+        "2:108",
+        "2:137",
+        "2:145",
+        "2:177",
+        "2:230",
+        "2:235",
+        "2:237",
+        "2:253",
+        "3:65",
+        "3:70",
+        "3:71",
+        "3:80",
+        "3:98",
+        "3:99",
+        "3:164",
+        "3:185",
+        "4:7",
+        "4:25",
+        "4:55",
+        "4:66",
+        "4:77",
+        "4:113",
+        "4:140",
+        "5:11",
+        "5:106",
+        "5:107",
+        "6:23",
+        "6:53",
+        "6:56",
+        "6:60",
+        "6:82",
+        "6:104",
+        "6:108",
+        "6:110",
+        "6:157",
+        "6:164",
+        "7:62",
+        "7:80",
+        "7:89",
+        "7:90",
+        "7:138",
+        "7:164",
+        "8:42",
+        "8:55",
+        "8:73",
+        "9:8",
+        "9:10",
+        "9:15",
+        "9:19",
+        "9:27",
+        "9:39",
+        "9:40",
+        "9:43",
+        "9:67",
+        "12:90",
+        "19:42",
+        "20:125",
+        "21:112",
+        "23:112",
+        "23:114",
+        "26:20",
+        "27:37",
+        "27:46",
+        "28:82",
+        "29:48",
+        "29:67",
+        "32:27",
+        "36:24",
+        "36:41",
+        "36:71",
+        "36:77",
+        "41:21",
+        "43:24",
+        "43:80",
+        "53:22",
+        "54:24",
+        "61:2",
+        "61:5",
+        "66:1",
+        "79:12",
+        "80:25"
+      ]
+    }
+  },
+  "mainHindiChanges": [
+    {
+      "ref": "4:55",
+      "before": "फिर उनमें से कुछ ने उसे माना और उनमें से कुछ उससे मुँह मोड़ गए। और जलाने वाली आग के लिए जहन्नम काफी है।",
+      "after": "फिर उनमें से कुछ ने उसे माना और उनमें से कुछ उससे मुँह मोड़ गए। और भड़कती आग के रूप में जहन्नम ही काफ़ी है।"
+    },
+    {
+      "ref": "6:60",
+      "before": "और वही है जो रात में तुम्हारी रूह अपने कब्ज़े में लेता है और दिन में जो तुम करते हो, उसे जानता है। फिर दिन में तुम्हें जगाता है, ताकि तय की हुई उम्र पूरी हो। फिर उसी के पास तुम्हें लौटना है। फिर वह तुम्हें बताएगा कि क्या तुम करते रहे थे।",
+      "after": "और वही है जो रात में तुम्हारी रूह अपने कब्ज़े में लेता है और दिन में जो तुम करते हो, उसे जानता है। फिर दिन में तुम्हें जगाता है, ताकि तय की हुई उम्र पूरी हो। फिर उसी के पास तुम्हें लौटना है। फिर वह तुम्हें बताएगा कि तुम क्या करते रहे थे।"
+    },
+    {
+      "ref": "6:108",
+      "before": "और उन्हें गाली मत दो जिन्हें अल्लाह के सिवा वे पुकारते हैं, वरना वे जाने बिना हद लाँघकर अल्लाह को गाली देंगे। इसी तरह हर क़ौम के लिए उनके अपने काम हमने अच्छे दिखाए हैं। फिर अपने रब के पास उन्हें लौटना है। तो वह उन्हें बताएगा कि क्या वे करते रहे थे।",
+      "after": "और उन्हें गाली मत दो जिन्हें अल्लाह के सिवा वे पुकारते हैं, वरना वे जाने बिना हद लाँघकर अल्लाह को गाली देंगे। इसी तरह हर क़ौम के लिए उनके अपने काम हमने अच्छे दिखाए हैं। फिर अपने रब के पास उन्हें लौटना है। तो वह उन्हें बताएगा कि वे क्या करते रहे थे।"
+    },
+    {
+      "ref": "6:110",
+      "before": "और उनके दिलों और निगाहों को हम फेर देंगे, जैसे पहली बार इस पर वे ईमान नहीं लाए थे। और अपनी हदें तोड़ने की जिद में भटकता हुआ हम उन्हें छोड़ देंगे।",
+      "after": "और उनके दिलों और निगाहों को हम फेर देंगे, जैसे पहली बार इस पर वे ईमान नहीं लाए थे। और अपनी हदें तोड़ने की जिद में भटकते हुए हम उन्हें छोड़ देंगे।"
+    },
+    {
+      "ref": "7:80",
+      "before": "और लूत को भेजा। जब उन्होंने अपनी क़ौम से कहा, “क्या तुम ऐसा बेशर्मी का काम करते हो जो तुमसे पहले दुनिया में किसी ने नहीं किया?”",
+      "after": "और लूत को भेजा, जब उन्होंने अपनी क़ौम से कहा, “क्या तुम ऐसा बेशर्मी का काम करते हो जो तुमसे पहले दुनिया में किसी ने नहीं किया?”"
+    }
+  ],
+  "sharedLexicalEffects": [
+    {
+      "ref": "2:145",
+      "word": 30,
+      "arabic": "إِذًا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "2:177",
+      "word": 6,
+      "arabic": "قِبَلَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "पहले",
+      "newLexicalBase": null,
+      "actualExportBase": "की ओर",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ पूरब और पश्चिम की दिशा की ओर मुँह करने की बात है।"
+    },
+    {
+      "ref": "3:65",
+      "word": 3,
+      "arabic": "لِمَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "3:70",
+      "word": 3,
+      "arabic": "لِمَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "3:71",
+      "word": 3,
+      "arabic": "لِمَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "3:98",
+      "word": 4,
+      "arabic": "لِمَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "3:99",
+      "word": 4,
+      "arabic": "لِمَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "3:164",
+      "word": 2,
+      "arabic": "مَنَّ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "जो या कौन",
+      "newLexicalBase": "मेहरबानी की / एहसान किया",
+      "actualExportBase": "मेहरबानी की / एहसान किया",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी पर मेहरबानी या एहसान करने की क्रिया है।"
+    },
+    {
+      "ref": "4:7",
+      "word": 14,
+      "arabic": "قَلَّ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "कह दो",
+      "newLexicalBase": "थोड़ा हो",
+      "actualExportBase": "थोड़ा हो",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इन शब्दों को साथ समझो: माल थोड़ा हो।"
+    },
+    {
+      "ref": "4:66",
+      "word": 2,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+    },
+    {
+      "ref": "4:77",
+      "word": 29,
+      "arabic": "لِمَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "4:140",
+      "word": 24,
+      "arabic": "إِذًا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "5:11",
+      "word": 9,
+      "arabic": "هَمَّ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "वे",
+      "newLexicalBase": "इरादा किया",
+      "actualExportBase": "इरादा किया",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी काम का इरादा करने की क्रिया है।"
+    },
+    {
+      "ref": "5:106",
+      "word": 49,
+      "arabic": "إِذًا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "5:107",
+      "word": 24,
+      "arabic": "إِذًا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "6:53",
+      "word": 7,
+      "arabic": "مَنَّ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "जो या कौन",
+      "newLexicalBase": "मेहरबानी की / एहसान किया",
+      "actualExportBase": "मेहरबानी की / एहसान किया",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी पर मेहरबानी या एहसान करने की क्रिया है।"
+    },
+    {
+      "ref": "6:56",
+      "word": 17,
+      "arabic": "إِذًا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "7:90",
+      "word": 11,
+      "arabic": "إِذًا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "7:164",
+      "word": 5,
+      "arabic": "لِمَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "9:8",
+      "word": 8,
+      "arabic": "إِلًّا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "सिवा या सिर्फ़",
+      "newLexicalBase": "रिश्ता / नाता",
+      "actualExportBase": "रिश्ता / नाता",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ रिश्तेदारी या नाते का लिहाज़ रखने की बात है।"
+    },
+    {
+      "ref": "9:10",
+      "word": 5,
+      "arabic": "إِلًّا",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "सिवा या सिर्फ़",
+      "newLexicalBase": "रिश्ता / नाता",
+      "actualExportBase": "रिश्ता / नाता",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ रिश्तेदारी या नाते का लिहाज़ रखने की बात है।"
+    },
+    {
+      "ref": "9:43",
+      "word": 4,
+      "arabic": "لِمَ",
+      "inFirstTenParas": true,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "10:106",
+      "word": 14,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "11:31",
+      "word": 29,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "12:14",
+      "word": 8,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "12:79",
+      "word": 12,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "12:90",
+      "word": 11,
+      "arabic": "مَنَّ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जो या कौन",
+      "newLexicalBase": "मेहरबानी की / एहसान किया",
+      "actualExportBase": "मेहरबानी की / एहसान किया",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी पर मेहरबानी या एहसान करने की क्रिया है।"
+    },
+    {
+      "ref": "13:41",
+      "word": 3,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम या कि हमने",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ बहुवचन हम का रूप है। पूरे वाक्य में कि हम या कि हमने का अर्थ है।"
+    },
+    {
+      "ref": "15:8",
+      "word": 8,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "17:42",
+      "word": 8,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "17:75",
+      "word": 1,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "17:100",
+      "word": 8,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "18:14",
+      "word": 18,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "18:20",
+      "word": 12,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "18:57",
+      "word": 29,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "19:42",
+      "word": 5,
+      "arabic": "لِمَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "19:67",
+      "word": 4,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम या कि हमने",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ बहुवचन हम का रूप है। पूरे वाक्य में कि हम या कि हमने का अर्थ है।"
+    },
+    {
+      "ref": "20:125",
+      "word": 3,
+      "arabic": "لِمَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "21:44",
+      "word": 11,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम या कि हमने",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ बहुवचन हम का रूप है। पूरे वाक्य में कि हम या कि हमने का अर्थ है।"
+    },
+    {
+      "ref": "21:112",
+      "word": 1,
+      "arabic": "قَٰلَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "कह दो",
+      "newLexicalBase": null,
+      "actualExportBase": "रसूल ने कहा",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ इस शब्द का मतलब है: रसूल ने कहा।"
+    },
+    {
+      "ref": "23:34",
+      "word": 6,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "23:91",
+      "word": 11,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "23:112",
+      "word": 1,
+      "arabic": "قَٰلَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "कह दो",
+      "newLexicalBase": null,
+      "actualExportBase": "वह पूछेगा",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ इस शब्द का मतलब है: वह पूछेगा।"
+    },
+    {
+      "ref": "23:114",
+      "word": 1,
+      "arabic": "قَٰلَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "कह दो",
+      "newLexicalBase": null,
+      "actualExportBase": "वह कहेगा",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ इस शब्द का मतलब है: वह कहेगा।"
+    },
+    {
+      "ref": "26:20",
+      "word": 3,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "उस वक़्त / तब",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ मूसा उस समय की बात का जवाब दे रहे हैं जब उनसे वह काम हुआ था।"
+    },
+    {
+      "ref": "26:42",
+      "word": 4,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तब या उस हालत में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह शब्द पिछली बात का नतीजा जोड़ता है।"
+    },
+    {
+      "ref": "27:37",
+      "word": 6,
+      "arabic": "قِبَلَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "पहले",
+      "newLexicalBase": null,
+      "actualExportBase": "जिनका सामना वे नहीं कर सकेंगे",
+      "actualExportScope": "aligned_phrase",
+      "actualTeacherNote": "इन शब्दों को साथ समझो: जिनका सामना वे नहीं कर सकेंगे।"
+    },
+    {
+      "ref": "27:46",
+      "word": 3,
+      "arabic": "لِمَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "27:51",
+      "word": 6,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम या कि हमने",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ बहुवचन हम का रूप है। पूरे वाक्य में कि हम या कि हमने का अर्थ है।"
+    },
+    {
+      "ref": "27:86",
+      "word": 3,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम या कि हमने",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ बहुवचन हम का रूप है। पूरे वाक्य में कि हम या कि हमने का अर्थ है।"
+    },
+    {
+      "ref": "28:82",
+      "word": 18,
+      "arabic": "مَّنَّ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जो या कौन",
+      "newLexicalBase": "मेहरबानी की / एहसान किया",
+      "actualExportBase": "मेहरबानी की / एहसान किया",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी पर मेहरबानी या एहसान करने की क्रिया है।"
+    },
+    {
+      "ref": "29:48",
+      "word": 11,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "29:67",
+      "word": 3,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+    },
+    {
+      "ref": "32:27",
+      "word": 3,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+    },
+    {
+      "ref": "36:24",
+      "word": 2,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "36:41",
+      "word": 3,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+    },
+    {
+      "ref": "36:71",
+      "word": 3,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+    },
+    {
+      "ref": "36:77",
+      "word": 4,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+    },
+    {
+      "ref": "41:21",
+      "word": 3,
+      "arabic": "لِمَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "43:24",
+      "word": 1,
+      "arabic": "قَٰلَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "कह दो",
+      "newLexicalBase": null,
+      "actualExportBase": "उसने कहा",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यहाँ इस शब्द का मतलब है: उसने कहा।"
+    },
+    {
+      "ref": "43:80",
+      "word": 3,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+    },
+    {
+      "ref": "53:22",
+      "word": 2,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "54:24",
+      "word": 7,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "61:2",
+      "word": 4,
+      "arabic": "لِمَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "61:5",
+      "word": 6,
+      "arabic": "لِمَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "66:1",
+      "word": 3,
+      "arabic": "لِمَ",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "नहीं",
+      "newLexicalBase": "क्यों",
+      "actualExportBase": "क्यों",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह किसी बात का कारण पूछता है।"
+    },
+    {
+      "ref": "79:12",
+      "word": 3,
+      "arabic": "إِذًا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "जब",
+      "newLexicalBase": "तो / ऐसी स्थिति में",
+      "actualExportBase": "तो / ऐसी स्थिति में",
+      "actualExportScope": "word",
+      "actualTeacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+    },
+    {
+      "ref": "80:25",
+      "word": 1,
+      "arabic": "أَنَّا",
+      "inFirstTenParas": false,
+      "previousLexicalBase": "मैं",
+      "newLexicalBase": "कि हम",
+      "actualExportBase": "कि हम",
+      "actualExportScope": "word",
+      "actualTeacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+    }
+  ],
+  "reviewedFindings": [
+    {
+      "findingId": "HI03-R10-2-90",
+      "ref": "2:90",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "أَنْ को “वे” बताना गलत स्वतंत्र अर्थ है",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        5
+      ],
+      "afterTokens": [
+        {
+          "id": "w5",
+          "text": "أَن",
+          "baseMeaning": "कि",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "वे इनकार करते हैं",
+          "teacherNote": "यह शब्द आगे की बात को पिछले हिस्से से जोड़ता है। वे का भाव अगली क्रिया में है।",
+          "groupId": "g5_6",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "HI03-R15-2-108",
+      "ref": "2:108",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "فَقَدْ को सर्वनाम “वह” बताना गलत है",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        15
+      ],
+      "afterTokens": [
+        {
+          "id": "w15",
+          "text": "فَقَدْ",
+          "baseMeaning": "तो बेशक",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "वह भटक गया",
+          "teacherNote": "यह पिछले चुनाव का नतीजा बताता और उसके पक्का होने पर ज़ोर देता है। यह वह वाला सर्वनाम नहीं है।",
+          "groupId": "g15_16",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "HI03-R16-2-137",
+      "ref": "2:137",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "بِهِ को “हो” बताना गलत स्वतंत्र अर्थ है",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        4,
+        5,
+        6
+      ],
+      "afterTokens": [
+        {
+          "id": "w4",
+          "text": "مَآ",
+          "baseMeaning": "जो",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "जिस पर तुम ईमान लाए हो",
+          "teacherNote": "इन शब्दों को साथ समझो: जिस पर तुम ईमान लाए हो। आखिरी शब्द का अर्थ उस पर है; हो हिंदी की क्रिया का हिस्सा है।",
+          "groupId": "g4_6",
+          "meaningScope": "aligned_phrase"
+        },
+        {
+          "id": "w5",
+          "text": "ءَامَنتُم",
+          "baseMeaning": "तुम ईमान लाए हो",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "जिस पर तुम ईमान लाए हो",
+          "teacherNote": "इन शब्दों को साथ समझो: जिस पर तुम ईमान लाए हो। आखिरी शब्द का अर्थ उस पर है; हो हिंदी की क्रिया का हिस्सा है।",
+          "groupId": "g4_6",
+          "meaningScope": "aligned_phrase"
+        },
+        {
+          "id": "w6",
+          "text": "بِهِۦ",
+          "baseMeaning": "उस पर",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "जिस पर तुम ईमान लाए हो",
+          "teacherNote": "इस शब्द का अर्थ उस पर है। पूरे वाक्यांश में हिंदी का संबंध जिस पर बनता है।",
+          "groupId": "g4_6",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-IDHAN-2_145-w30",
+      "ref": "2:145",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "परिणाम बताने वाले शब्द को जब बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        30
+      ],
+      "afterTokens": [
+        {
+          "id": "w30",
+          "text": "إِذًا",
+          "baseMeaning": "तो / ऐसी स्थिति में",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "तो उस वक़्त",
+          "teacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-QIBAL-2_177-w6",
+      "ref": "2:177",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "दिशा के शब्द को पहले बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        6
+      ],
+      "afterTokens": [
+        {
+          "id": "w6",
+          "text": "قِبَلَ",
+          "baseMeaning": "की ओर",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "की ओर",
+          "teacherNote": "यहाँ पूरब और पश्चिम की दिशा की ओर मुँह करने की बात है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P2-010-2-230",
+      "ref": "2:230",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "तीसरी तलाक़ का नोट दूसरे पति पर भी लगा",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        13
+      ],
+      "afterTokens": [
+        {
+          "id": "w13",
+          "text": "طَلَّقَهَا",
+          "baseMeaning": "दूसरा पति उसे तलाक़ दे दे",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "दूसरा पति उसे तलाक़ दे दे",
+          "teacherNote": "यहाँ नए यानी दूसरे पति के तलाक़ देने की बात है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P2-011-2-235",
+      "ref": "2:235",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "बिहि को तुम सिखाया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        6
+      ],
+      "afterTokens": [
+        {
+          "id": "w6",
+          "text": "بِهِۦ",
+          "baseMeaning": "उसके बारे में",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "जो बात तुम इशारे में कहो, उसमें",
+          "teacherNote": "यह पहले बताई बात की ओर लौटता है। तुम का भाव इससे पहले की क्रिया में है।",
+          "groupId": "g4_6",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P2-012-2-237",
+      "ref": "2:237",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "हक़ छोड़ने की क्रिया दूसरे शब्द में चली गई",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        23,
+        24
+      ],
+      "afterTokens": [
+        {
+          "id": "w23",
+          "text": "وَأَن",
+          "baseMeaning": "और यह कि",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "और तुम्हारा अपना हक़ छोड़ देना",
+          "teacherNote": "दोनों शब्द मिलकर तुम्हारे हक़ छोड़ देने की बात जोड़ते हैं। हक़ छोड़ने की क्रिया दूसरे शब्द में है।",
+          "groupId": "g23_24",
+          "meaningScope": "aligned_phrase"
+        },
+        {
+          "id": "w24",
+          "text": "تَعْفُوٓا۟",
+          "baseMeaning": "तुम अपना हक़ छोड़ दो",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "और तुम्हारा अपना हक़ छोड़ देना",
+          "teacherNote": "दोनों शब्द मिलकर तुम्हारे हक़ छोड़ देने की बात जोड़ते हैं। हक़ छोड़ने की क्रिया दूसरे शब्द में है।",
+          "groupId": "g23_24",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-LIMA-3_65-w3",
+      "ref": "3:65",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्यों पूछने वाले शब्द को नहीं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        3
+      ],
+      "afterTokens": [
+        {
+          "id": "w3",
+          "text": "لِمَ",
+          "baseMeaning": "क्यों",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "क्यों",
+          "teacherNote": "यह किसी बात का कारण पूछता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-LIMA-3_70-w3",
+      "ref": "3:70",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्यों पूछने वाले शब्द को नहीं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        3
+      ],
+      "afterTokens": [
+        {
+          "id": "w3",
+          "text": "لِمَ",
+          "baseMeaning": "क्यों",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "क्यों",
+          "teacherNote": "यह किसी बात का कारण पूछता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-LIMA-3_71-w3",
+      "ref": "3:71",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्यों पूछने वाले शब्द को नहीं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        3
+      ],
+      "afterTokens": [
+        {
+          "id": "w3",
+          "text": "لِمَ",
+          "baseMeaning": "क्यों",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "क्यों",
+          "teacherNote": "यह किसी बात का कारण पूछता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "HI03-A3-LINK-COMMAND-3-80",
+      "ref": "3:80",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "“हुक्म देगा” गलत अरबी शब्द पर जुड़ा है",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        8,
+        9
+      ],
+      "afterTokens": [
+        {
+          "id": "w8",
+          "text": "أَيَأْمُرُكُم",
+          "baseMeaning": "क्या वह तुम्हें हुक्म देगा",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "क्या वह तुम्हें हुक्म देगा",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: क्या वह तुम्हें हुक्म देगा।"
+        },
+        {
+          "id": "w9",
+          "text": "بِٱلْكُفْرِ",
+          "baseMeaning": "इनकार का",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "इनकार का",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: इनकार का।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-LIMA-3_98-w4",
+      "ref": "3:98",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्यों पूछने वाले शब्द को नहीं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        4
+      ],
+      "afterTokens": [
+        {
+          "id": "w4",
+          "text": "لِمَ",
+          "baseMeaning": "क्यों",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "क्यों",
+          "teacherNote": "यह किसी बात का कारण पूछता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-LIMA-3_99-w4",
+      "ref": "3:99",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्यों पूछने वाले शब्द को नहीं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        4
+      ],
+      "afterTokens": [
+        {
+          "id": "w4",
+          "text": "لِمَ",
+          "baseMeaning": "क्यों",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "क्यों",
+          "teacherNote": "यह किसी बात का कारण पूछता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-MANNA-3_164-w2",
+      "ref": "3:164",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "एहसान करने की क्रिया को जो / कौन बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        2
+      ],
+      "afterTokens": [
+        {
+          "id": "w2",
+          "text": "مَنَّ",
+          "baseMeaning": "मेहरबानी की / एहसान किया",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "बड़ी मेहरबानी की",
+          "teacherNote": "यह किसी पर मेहरबानी या एहसान करने की क्रिया है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P4-003-3-185",
+      "ref": "3:185",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "अजूरकुम का अर्थ प्रतिफल है, काम नहीं",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        7
+      ],
+      "afterTokens": [
+        {
+          "id": "w7",
+          "text": "أُجُورَكُمْ",
+          "baseMeaning": "तुम्हारा बदला",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "तुम्हारे कामों का बदला",
+          "teacherNote": "यहाँ तुम्हारे कामों का बदला या इनाम कहा गया है। कामों का अकेला अर्थ इस शब्द का पूरा मतलब नहीं है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P5-002-4-25",
+      "ref": "4:25",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "फ़मिन का आम अर्थ विवाह की पूरी क्रिया बन गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        10
+      ],
+      "afterTokens": [
+        {
+          "id": "w10",
+          "text": "فَمِن",
+          "baseMeaning": "तो उनमें से",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "वह ईमान वाली उन गुलाम औरतों में से किसी से निकाह कर ले जो तुम लोगों के अधिकार में हैं",
+          "teacherNote": "इस शब्द में तो और में से का संबंध है। निकाह करने की बात पिछले हिस्से से समझी जाती है।",
+          "groupId": "g10_16",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-ANNA-4_66-w2",
+      "ref": "4:66",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "कि हम को मैं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        2
+      ],
+      "afterTokens": [
+        {
+          "id": "w2",
+          "text": "أَنَّا",
+          "baseMeaning": "कि हम",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "हमने",
+          "teacherNote": "इसमें कि के साथ हम भी जुड़ा है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-LIMA-4_77-w29",
+      "ref": "4:77",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्यों पूछने वाले शब्द को नहीं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        29
+      ],
+      "afterTokens": [
+        {
+          "id": "w29",
+          "text": "لِمَ",
+          "baseMeaning": "क्यों",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "क्यों",
+          "teacherNote": "यह किसी बात का कारण पूछता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P5-006-4-113",
+      "ref": "4:113",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "नुकसान का अर्थ गलत अरबी शब्द को दिया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        16,
+        18
+      ],
+      "afterTokens": [
+        {
+          "id": "w16",
+          "text": "يَضُرُّونَكَ",
+          "baseMeaning": "तुम्हारा नुकसान कर सकते",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "तुम्हारा नुकसान कर सकते",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: तुम्हारा नुकसान कर सकते।"
+        },
+        {
+          "id": "w18",
+          "text": "شَىْءٍ",
+          "baseMeaning": "कुछ या कोई चीज़",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "ज़रा भी",
+          "teacherNote": "नहीं के साथ मिलकर यह हिस्सा ज़रा भी नहीं का भाव देता है। नुकसान पहुँचाने का अर्थ इससे पहले की क्रिया में है।",
+          "groupId": "g17_18",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-IDHAN-4_140-w24",
+      "ref": "4:140",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "परिणाम बताने वाले शब्द को जब बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        24
+      ],
+      "afterTokens": [
+        {
+          "id": "w24",
+          "text": "إِذًا",
+          "baseMeaning": "तो / ऐसी स्थिति में",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "वरना",
+          "teacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-HAMMA-5_11-w9",
+      "ref": "5:11",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "इरादा करने की क्रिया को वे बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        9
+      ],
+      "afterTokens": [
+        {
+          "id": "w9",
+          "text": "هَمَّ",
+          "baseMeaning": "इरादा किया",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "इरादा किया था",
+          "teacherNote": "यह किसी काम का इरादा करने की क्रिया है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-IDHAN-5_106-w49",
+      "ref": "5:106",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "परिणाम बताने वाले शब्द को जब बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        49
+      ],
+      "afterTokens": [
+        {
+          "id": "w49",
+          "text": "إِذًا",
+          "baseMeaning": "तो / ऐसी स्थिति में",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "ऐसा किया तो",
+          "teacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-IDHAN-5_107-w24",
+      "ref": "5:107",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "परिणाम बताने वाले शब्द को जब बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        24
+      ],
+      "afterTokens": [
+        {
+          "id": "w24",
+          "text": "إِذًا",
+          "baseMeaning": "तो / ऐसी स्थिति में",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "ऐसा किया तो",
+          "teacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J07-06",
+      "ref": "6:23",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "कसम वाले वाव को जोड़ने वाला और बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        8
+      ],
+      "afterTokens": [
+        {
+          "id": "w8",
+          "text": "وَٱللَّهِ",
+          "baseMeaning": "अल्लाह की कसम",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अल्लाह की कसम",
+          "teacherNote": "यहाँ शुरू का वाव कसम बताता है। इस पूरे शब्द का मतलब अल्लाह की कसम है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-MANNA-6_53-w7",
+      "ref": "6:53",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "एहसान करने की क्रिया को जो / कौन बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        7
+      ],
+      "afterTokens": [
+        {
+          "id": "w7",
+          "text": "مَنَّ",
+          "baseMeaning": "मेहरबानी की / एहसान किया",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "एहसान किया",
+          "teacherNote": "यह किसी पर मेहरबानी या एहसान करने की क्रिया है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-IDHAN-6_56-w17",
+      "ref": "6:56",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "परिणाम बताने वाले शब्द को जब बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        17
+      ],
+      "afterTokens": [
+        {
+          "id": "w17",
+          "text": "إِذًا",
+          "baseMeaning": "तो / ऐसी स्थिति में",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "ऐसा करूँ तो",
+          "teacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P8-002-6-157",
+      "ref": "6:157",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "अलैना का आम अर्थ ही बन गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        4,
+        6
+      ],
+      "afterTokens": [
+        {
+          "id": "w4",
+          "text": "أَنَّآ",
+          "baseMeaning": "कि हम",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "हम पर ही उतरती",
+          "teacherNote": "इन शब्दों को साथ समझो: हम पर ही उतरती। आखिरी शब्द का अर्थ हम पर है; केवल ही उसका अर्थ नहीं है।",
+          "groupId": "g4_6",
+          "meaningScope": "aligned_phrase"
+        },
+        {
+          "id": "w6",
+          "text": "عَلَيْنَا",
+          "baseMeaning": "हम पर",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "हम पर ही उतरती",
+          "teacherNote": "यह बताता है कि किताब किस पर उतरती। यहाँ इसका अर्थ हम पर है।",
+          "groupId": "g4_6",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P8-006-6-164",
+      "ref": "6:164",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्रिया का मूल अर्थ पड़ोसी शब्द में चला गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        25,
+        26
+      ],
+      "afterTokens": [
+        {
+          "id": "w25",
+          "text": "فَيُنَبِّئُكُم",
+          "baseMeaning": "तो वह तुम्हें खबर देगा",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "तो वह तुम्हें खबर देगा",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: तो वह तुम्हें खबर देगा।"
+        },
+        {
+          "id": "w26",
+          "text": "بِمَا",
+          "baseMeaning": "उन बातों के बारे में",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "उन बातों की",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: उन बातों की।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P8-006-7-62",
+      "ref": "7:62",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्रिया का मूल अर्थ पड़ोसी शब्द में चला गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        6,
+        9
+      ],
+      "afterTokens": [
+        {
+          "id": "w6",
+          "text": "وَأَعْلَمُ",
+          "baseMeaning": "और मैं जानता हूँ",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "और मैं जानता हूँ",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: और मैं जानता हूँ।"
+        },
+        {
+          "id": "w9",
+          "text": "مَا",
+          "baseMeaning": "जो, क्या या नहीं",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "वह जो",
+          "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "HI03-A9-LINK-RESCUE-7-89",
+      "ref": "7:89",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "बचाने की क्रिया “उससे” वाले शब्द पर चली गई है",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        12,
+        14
+      ],
+      "afterTokens": [
+        {
+          "id": "w12",
+          "text": "نَجَّىٰنَا",
+          "baseMeaning": "हमें बचा लिया है",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "हमें बचा लिया है",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: हमें बचा लिया है।"
+        },
+        {
+          "id": "w14",
+          "text": "مِنْهَا",
+          "baseMeaning": "उससे",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "उससे",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: उससे।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-IDHAN-7_90-w11",
+      "ref": "7:90",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "परिणाम बताने वाले शब्द को जब बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        11
+      ],
+      "afterTokens": [
+        {
+          "id": "w11",
+          "text": "إِذًا",
+          "baseMeaning": "तो / ऐसी स्थिति में",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "तो",
+          "teacherNote": "यह पिछली बात या शर्त का नतीजा बताता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-LIMA-7_164-w5",
+      "ref": "7:164",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्यों पूछने वाले शब्द को नहीं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        5
+      ],
+      "afterTokens": [
+        {
+          "id": "w5",
+          "text": "لِمَ",
+          "baseMeaning": "क्यों",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "क्यों",
+          "teacherNote": "यह किसी बात का कारण पूछता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J10-01",
+      "ref": "8:42",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "नज़दीकी किनारे के विशेषण को दुनिया बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        4
+      ],
+      "afterTokens": [
+        {
+          "id": "w4",
+          "text": "ٱلدُّنْيَا",
+          "baseMeaning": "नज़दीक वाला",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "नज़दीक वाले",
+          "teacherNote": "यहाँ किनारे की दूरी बताई गई है: नज़दीक वाला किनारा। इस जगह दुनिया की ज़िंदगी की बात नहीं है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J10-10",
+      "ref": "8:73",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "अगर नहीं वाले इल्ला को अपवाद बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        6
+      ],
+      "afterTokens": [
+        {
+          "id": "w6",
+          "text": "إِلَّا",
+          "baseMeaning": "अगर नहीं",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अगर न",
+          "teacherNote": "यहाँ अगर नहीं की शर्त है। अगली बात इस काम के न होने का नतीजा बताती है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-ILLAN-9_8-w8",
+      "ref": "9:8",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "रिश्ते के शब्द को अपवाद समझ लिया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        8
+      ],
+      "afterTokens": [
+        {
+          "id": "w8",
+          "text": "إِلًّا",
+          "baseMeaning": "रिश्ता / नाता",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "रिश्ते का",
+          "teacherNote": "यहाँ रिश्तेदारी या नाते का लिहाज़ रखने की बात है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-ILLAN-9_10-w5",
+      "ref": "9:10",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "रिश्ते के शब्द को अपवाद समझ लिया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        5
+      ],
+      "afterTokens": [
+        {
+          "id": "w5",
+          "text": "إِلًّا",
+          "baseMeaning": "रिश्ता / नाता",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "रिश्ते का",
+          "teacherNote": "यहाँ रिश्तेदारी या नाते का लिहाज़ रखने की बात है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J10-11",
+      "ref": "9:15",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "अल्लाह की तौबा स्वीकारने की क्रिया पर मानव की तौबा का नोट",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        4
+      ],
+      "afterTokens": [
+        {
+          "id": "w4",
+          "text": "وَيَتُوبُ",
+          "baseMeaning": "और तौबा कबूल करता है",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "और तौबा कबूल करता है",
+          "teacherNote": "यहाँ अल्लाह बंदे की तौबा क़बूल करता है और उस पर मेहरबानी करता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J10-15",
+      "ref": "9:27",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "अल्लाह की तौबा स्वीकारने की क्रिया पर मानव की तौबा का नोट",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        2
+      ],
+      "afterTokens": [
+        {
+          "id": "w2",
+          "text": "يَتُوبُ",
+          "baseMeaning": "तौबा कबूल करता है",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "तौबा कबूल करता है",
+          "teacherNote": "यहाँ अल्लाह बंदे की तौबा क़बूल करता है और उस पर मेहरबानी करता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J10-16",
+      "ref": "9:39",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "अगर नहीं वाले इल्ला को अपवाद बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        1
+      ],
+      "afterTokens": [
+        {
+          "id": "w1",
+          "text": "إِلَّا",
+          "baseMeaning": "अगर नहीं",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अगर नहीं",
+          "teacherNote": "यहाँ अगर नहीं की शर्त है। अगली बात इस काम के न होने का नतीजा बताती है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J10-17",
+      "ref": "9:40",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "अगर नहीं वाले इल्ला को अपवाद बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        1
+      ],
+      "afterTokens": [
+        {
+          "id": "w1",
+          "text": "إِلَّا",
+          "baseMeaning": "अगर नहीं",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "अगर नहीं",
+          "teacherNote": "यहाँ अगर तुम रसूल की मदद न करो की शर्त है। आगे याद दिलाया गया है कि अल्लाह पहले भी उनकी मदद कर चुका है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-LIMA-9_43-w4",
+      "ref": "9:43",
+      "classification": "confirmed_word_note",
+      "reportedIssue": "क्यों पूछने वाले शब्द को नहीं बताया गया",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        4
+      ],
+      "afterTokens": [
+        {
+          "id": "w4",
+          "text": "لِمَ",
+          "baseMeaning": "क्यों",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "क्यों",
+          "teacherNote": "यह किसी बात का कारण पूछता है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "HI03-A3-LINK-MIN-2-253",
+      "ref": "2:253",
+      "classification": "teaching_precision",
+      "reportedIssue": "“उनके बाद” का अर्थ दो शब्दों में गलत तरह बँटा है",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        28,
+        29
+      ],
+      "afterTokens": [
+        {
+          "id": "w28",
+          "text": "مِنۢ",
+          "baseMeaning": "से या में से",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "उनके बाद आए",
+          "teacherNote": "यहाँ इन शब्दों से पहले बताए रसूलों के बाद आने वाले लोगों की बात है। दूसरे शब्द में उनके बाद का अर्थ है।",
+          "groupId": "g28_29",
+          "meaningScope": "aligned_phrase"
+        },
+        {
+          "id": "w29",
+          "text": "بَعْدِهِم",
+          "baseMeaning": "उनके बाद",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "editorial",
+          "contextMeaning": "उनके बाद आए",
+          "teacherNote": "यहाँ इन शब्दों से पहले बताए रसूलों के बाद आने वाले लोगों की बात है। दूसरे शब्द में उनके बाद का अर्थ है।",
+          "groupId": "g28_29",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "HI03-R03-2-37",
+      "ref": "2:37",
+      "classification": "main_language",
+      "reportedIssue": "“उसने” की जगह अल्लाह का नाम स्पष्ट करना",
+      "status": "kept_valid_optional_clarity",
+      "wordPositions": [],
+      "afterTokens": [],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P5-003-4-55",
+      "ref": "4:55",
+      "classification": "main_language",
+      "reportedIssue": "जहन्नम वाली पंक्ति का हिंदी संबंध अस्वाभाविक",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [],
+      "afterTokens": [],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-WORD-ORDER-6-60",
+      "ref": "6:60",
+      "classification": "main_language",
+      "reportedIssue": "अंतिम वाक्य का शब्दक्रम सहज करें",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [],
+      "afterTokens": [],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-WORD-ORDER-6-108",
+      "ref": "6:108",
+      "classification": "main_language",
+      "reportedIssue": "अंतिम वाक्य का शब्दक्रम सहज करें",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [],
+      "afterTokens": [],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J07-14",
+      "ref": "6:110",
+      "classification": "main_language",
+      "reportedIssue": "बहुवचन के साथ भटकते हुए होना चाहिए",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        13
+      ],
+      "afterTokens": [
+        {
+          "id": "w13",
+          "text": "يَعْمَهُونَ",
+          "baseMeaning": "भटकते हुए",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "भटकते हुए",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: भटकते हुए।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "P8-005-7-80",
+      "ref": "7:80",
+      "classification": "main_language",
+      "reportedIssue": "जब वाले वाक्य को पूर्ण करें",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [],
+      "afterTokens": [],
+      "afterSummary": null
+    },
+    {
+      "findingId": "HI03-A3-NOTE-RUH-2-253",
+      "ref": "2:253",
+      "classification": "context_clarity",
+      "reportedIssue": "लिखी हुई जिब्रील की व्याख्या शब्द दबाने पर नहीं दिखती",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        20,
+        21
+      ],
+      "afterTokens": [
+        {
+          "id": "w20",
+          "text": "بِرُوحِ",
+          "baseMeaning": "रूह से",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "रूह से",
+          "teacherNote": "यहाँ पाक रूह से मतलब फ़रिश्ते जिबरील से है। अल्लाह ने उनके ज़रिए ईसा की मदद की।"
+        },
+        {
+          "id": "w21",
+          "text": "ٱلْقُدُسِ",
+          "baseMeaning": "पाक",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "पाक",
+          "teacherNote": "यहाँ पाक रूह से मतलब फ़रिश्ते जिबरील से है। अल्लाह ने उनके ज़रिए ईसा की मदद की।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J07-10",
+      "ref": "6:82",
+      "classification": "context_clarity",
+      "reportedIssue": "ज़ुल्म के संदर्भ का लिखा स्पष्टीकरण छिपा है",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        6
+      ],
+      "afterTokens": [
+        {
+          "id": "w6",
+          "text": "بِظُلْمٍ",
+          "baseMeaning": "ज़ुल्म",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "ज़ुल्म",
+          "teacherNote": "इस बात में अल्लाह के साथ साझी बनाने का ज़ुल्म खास तौर पर सामने है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J07-15",
+      "ref": "6:104",
+      "classification": "context_clarity",
+      "reportedIssue": "मैं के वक्ता की लिखी पहचान नहीं खुलती",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        13
+      ],
+      "afterTokens": [
+        {
+          "id": "w13",
+          "text": "أَنَا۠",
+          "baseMeaning": "मैं",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "मैं",
+          "teacherNote": "यहाँ मैं कहने वाले रसूल हैं। यह रसूल का लोगों से कहना है; उनका हिसाब अल्लाह लेगा।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "INT-J10-20",
+      "ref": "9:67",
+      "classification": "context_clarity",
+      "reportedIssue": "हाथ बंद रखने का खर्च वाला नोट नहीं खुलता",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        11,
+        12
+      ],
+      "afterTokens": [
+        {
+          "id": "w11",
+          "text": "وَيَقْبِضُونَ",
+          "baseMeaning": "और बंद रखते हैं",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "और बंद रखते हैं",
+          "teacherNote": "यहाँ इसका मतलब अल्लाह की राह में खर्च न करना है।"
+        },
+        {
+          "id": "w12",
+          "text": "أَيْدِيَهُمْ",
+          "baseMeaning": "अपने हाथ",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "local_context",
+          "contextMeaning": "अपने हाथ",
+          "teacherNote": "यहाँ इसका मतलब अल्लाह की राह में खर्च न करना है।"
+        }
+      ],
+      "afterSummary": null
+    },
+    {
+      "findingId": "LEX-QALLA-4_7-w14",
+      "ref": "4:7",
+      "classification": "latent_metadata",
+      "reportedIssue": "थोड़ा होने की क्रिया को कह दो बताया गया — केवल एक्सपोर्ट",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [
+        14
+      ],
+      "afterTokens": [
+        {
+          "id": "w14",
+          "text": "قَلَّ",
+          "baseMeaning": "थोड़ा हो",
+          "baseMeaningScope": "word",
+          "baseMeaningSource": "lexicon",
+          "contextMeaning": "माल थोड़ा हो",
+          "teacherNote": "इन शब्दों को साथ समझो: माल थोड़ा हो।",
+          "groupId": "g13_15",
+          "meaningScope": "aligned_phrase"
+        }
+      ],
+      "afterSummary": "माँ-बाप और रिश्तेदारों के छोड़े माल में मर्दों और औरतों, दोनों के हिस्से हैं।"
+    },
+    {
+      "findingId": "HI03-A9-SUMMARY-ILAH-7-138",
+      "ref": "7:138",
+      "classification": "latent_metadata",
+      "reportedIssue": "सारांश में देवता की जगह “पूजने वाला” लिखा है",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [],
+      "afterTokens": [],
+      "afterSummary": "समुद्र पार करने के बाद उन्होंने दूसरों को मूर्तिपूजा करते देखकर अपने लिए भी वैसा ही देवता बनाने को कहा।"
+    },
+    {
+      "findingId": "INT-J10-06",
+      "ref": "8:55",
+      "classification": "latent_metadata",
+      "reportedIssue": "शिक्षक-सार में न मानने पर अड़े रहना स्पष्ट करें",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [],
+      "afterTokens": [],
+      "afterSummary": "सच का इनकार करके उसे न मानने पर अड़े रहने वालों की निंदा है।"
+    },
+    {
+      "findingId": "INT-SUMMARY-COMPARISON-9-19",
+      "ref": "9:19",
+      "classification": "latent_metadata",
+      "reportedIssue": "शिक्षक-सार में असमानता साफ़ रखें",
+      "status": "fixed_and_independently_verified",
+      "wordPositions": [],
+      "afterTokens": [],
+      "afterSummary": "केवल हाजियों की सेवा और मस्जिदे हराम को आबाद रखना, ईमान के साथ अल्लाह की राह में जूझने के बराबर नहीं है।"
+    }
+  ],
+  "additionalAlreadyTargetedRowFixes": [
+    "2:253 words 28–29 preserve their after meaning in a phrase group",
+    "9:67 words 13/15 distinguish human neglect from divine response"
+  ],
+  "validation": {
+    "regressionTests": 39,
+    "regressionTestsPassed": 39,
+    "authoredAyahsStructurallyChecked": 6229,
+    "completeRuntimePack": {
+      "clauses": 13018,
+      "groups": 72569,
+      "pendingClauses": 0,
+      "ayahs": 6236
+    },
+    "independentlyReviewedChangedSourceRows": 35,
+    "canonicalArabicChanged": false,
+    "referenceTranslationsChanged": false,
+    "deviceScreenTestPerformed": false,
+    "currentMainBaselineTests": 39,
+    "currentMainBaselineFailingSubcases": 58,
+    "coreBehavioralChecksPassed": 163,
+    "androidJavaCompilePassed": true,
+    "androidResourcesCompileAndLinkPassed": true,
+    "recoveredBaselineInitialNewTests": 12,
+    "recoveredBaselineFailingSubcases": 56,
+    "independentlyReviewedRecoveredRuntimeLinks": 797
+  },
+  "generatedAndSourceFiles": [
+    {
+      "path": "app/src/main/assets/easy-hindi/002.json",
+      "sha256": "18f07f8ed1643e4bedb84c551fc237bb7c740f7cf494660bd9ba71a26d3cc888",
+      "bytes": 1730544
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/003.json",
+      "sha256": "15be86c50da4d48eb98c7f3319110d4247f900b625f84b88fdcefd5f761b3c1d",
+      "bytes": 1062124
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/004.json",
+      "sha256": "98b8b56051364439b8a929537b29bc7b2fa803f4493fd7275af72e35a4efe8fb",
+      "bytes": 980703
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/005.json",
+      "sha256": "fd673c0b6defaf73ac1d1a80e3ccf2325c068970c1a41053742d521097bb9a61",
+      "bytes": 751076
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/006.json",
+      "sha256": "ec76acee44fcadd495239e7b86f972b8c148543c89bc9f3ff2783b9f8fc9cf83",
+      "bytes": 830417
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/007.json",
+      "sha256": "479244eb2aae3e83d56f8971a6bc640abb4b5142eec2717422f3dee80961e05e",
+      "bytes": 929426
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/008.json",
+      "sha256": "1ac605c5262203be7063e45c8159d5a982ebd588a34e61cfc7d445cda3b166d6",
+      "bytes": 350148
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/009.json",
+      "sha256": "971642767bdff42f64e83b0f40da954eb7565750562f42582512183d576b1df9",
+      "bytes": 715442
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/012.json",
+      "sha256": "816158526812fcca64ec30a06254d5de1b2bdf042041c4d421e6d55c88a84726",
+      "bytes": 491122
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/019.json",
+      "sha256": "ab8e91d4788e67add506518c2ee8edaf74260f203823ce442fb137f13390c738",
+      "bytes": 270545
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/020.json",
+      "sha256": "870761b044e904ca2374b43626974fd8a2da8f36cfc62fd8fba6e3048b699fcc",
+      "bytes": 375954
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/021.json",
+      "sha256": "50fd506c24cf440e1613b830074bb3ddc20a97230bcddbff362413fd37e7dfa5",
+      "bytes": 327938
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/023.json",
+      "sha256": "84c1106a02589cbb86b8dff72fac5f284604825d307edb988cbef711a91e81bf",
+      "bytes": 295552
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/026.json",
+      "sha256": "b523e8dc09976689bb0336d95da19b27786802cbd0d2fd97a5f000d25b5232cb",
+      "bytes": 387606
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/027.json",
+      "sha256": "9d5d68a87e5776dcca5dcb0ecce45d683c1e3d582c6f581c9a0ee928ca41646e",
+      "bytes": 334958
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/028.json",
+      "sha256": "3ae5d0b1a9b8e41856ba240c2b70ebd65dff8bba1f47829ebe6b27bbe4e67cd0",
+      "bytes": 405015
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/029.json",
+      "sha256": "a15d9bf4b8d741bdae170c7c414d01a97b2c5572312a8383e6a19f9f8517ee3d",
+      "bytes": 288284
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/032.json",
+      "sha256": "c5d0b512d0b54dd170be1703f2fdecb435f669a36a7bc0f2cd432643daa4b5e9",
+      "bytes": 101763
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/036.json",
+      "sha256": "4c0595ae23a1d541cc02bfb0129751a9225311e1234610352097aaff30ea460b",
+      "bytes": 198274
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/041.json",
+      "sha256": "9f92cecf6e9e9bf247051356a977fdd1427d28d6be1b1e3dcec38028ff35d0c8",
+      "bytes": 223694
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/043.json",
+      "sha256": "6357997617d52be3d9d95b2d216c69918a24779d738cd86316a0b757939a05be",
+      "bytes": 245677
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/053.json",
+      "sha256": "99e5301be066fff4feb7d02faba327c5ce9f4727b597081a27ed8473a60a7e75",
+      "bytes": 105521
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/054.json",
+      "sha256": "1b369c47f8b96cdcca10cbf2e5acb0452a025dc9c58f3a90294a416734bb918c",
+      "bytes": 104648
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/061.json",
+      "sha256": "e7bfc7dc51725295759d11a4f4a818c81fc6af1b5de9ee32a1fed86585afa354",
+      "bytes": 60316
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/066.json",
+      "sha256": "82c9d439f256c93916b5cbe76617057e710f9050c26c35c49185de948f3d72f8",
+      "bytes": 73846
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/079.json",
+      "sha256": "f16f456e0a6fdff2b1121ccc870f429f1e139d8061dd66b933a1efc5cf2906b8",
+      "bytes": 56700
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/080.json",
+      "sha256": "bebd1b53d0bbb0a9de2798bbf66c521e64647f37794276a46f2a166160bd679a",
+      "bytes": 42934
+    },
+    {
+      "path": "app/src/main/assets/easy-hindi/manifest.json",
+      "sha256": "e782643060edbc14ae0853741d4896be91b96bc44f900853615bc3049ca83f90",
+      "bytes": 27033
+    },
+    {
+      "path": "data/easy-hindi/002.json",
+      "sha256": "38e84163c1b1177812d9270cd540a8c8d9d83a29df49f391d47c044658b3a04c",
+      "bytes": 3041798
+    },
+    {
+      "path": "data/easy-hindi/003.json",
+      "sha256": "f2f0f5898dc9c134f9ccc5c2ab6b5334b224f72d99ce3f385230aedf80257328",
+      "bytes": 1766257
+    },
+    {
+      "path": "data/easy-hindi/004.json",
+      "sha256": "23adab3e09b090b0526f847285c531ad933dc9991784660abe92fceb651a0749",
+      "bytes": 1891946
+    },
+    {
+      "path": "data/easy-hindi/005.json",
+      "sha256": "362dfe63d28f70afe0abfa7c83010d1ab7ad680a7d4428378140e2120193ca92",
+      "bytes": 1392285
+    },
+    {
+      "path": "data/easy-hindi/006.json",
+      "sha256": "54bb0c917343e9e603fbaffe3925dc3470a996072868d6a62a5a7f977d8d8dbf",
+      "bytes": 1526893
+    },
+    {
+      "path": "data/easy-hindi/007.json",
+      "sha256": "49dc43798d41d9a11191cd4471fcc52dd44dcbbfb87f86f5a4e9a4e84ccfb886",
+      "bytes": 1680460
+    },
+    {
+      "path": "data/easy-hindi/008.json",
+      "sha256": "8494278dc915d695fb9f22a5b31ceda51ebf5d725be93c7a6a4ba30e0d92ce27",
+      "bytes": 625097
+    },
+    {
+      "path": "data/easy-hindi/009.json",
+      "sha256": "82d5e01b92e022ae32a4288e3c18e21742603520e92c912cab5fc6ca9158febf",
+      "bytes": 1321287
+    },
+    {
+      "path": "data/easy-hindi/012.json",
+      "sha256": "dcbb682a04781aec8dde8fadc4aa743b48459a4d4402a99151ddbaa10d1029b3",
+      "bytes": 928717
+    },
+    {
+      "path": "data/easy-hindi/019.json",
+      "sha256": "a25abb7368bc1fc4df035ff66bb5b38f02f814ed6583a233c4c98d050aa99fcc",
+      "bytes": 496675
+    },
+    {
+      "path": "data/easy-hindi/020.json",
+      "sha256": "1b709ba4b4a0168cb6e075ccdb297c8aefc3dea526c880af2040fd719da1fe1f",
+      "bytes": 715008
+    },
+    {
+      "path": "data/easy-hindi/021.json",
+      "sha256": "9acd3ba8f46646cb05647822e1fe3048b7246db0d3e1fa12c3b46294a79b4bbe",
+      "bytes": 620562
+    },
+    {
+      "path": "data/easy-hindi/023.json",
+      "sha256": "82039f83ab55bedf90b9cda81b9a86ecbe433ee003e69bf70af47fb59fdc6e1e",
+      "bytes": 549674
+    },
+    {
+      "path": "data/easy-hindi/026.json",
+      "sha256": "9f405b8bea0e8305ec9c5ed41da7b834a0948d05cc55a6070907aba136183bbe",
+      "bytes": 691020
+    },
+    {
+      "path": "data/easy-hindi/027.json",
+      "sha256": "d675bc856a988e5511b49299444681a26bc6f448346c827912913042a8354d23",
+      "bytes": 587866
+    },
+    {
+      "path": "data/easy-hindi/028.json",
+      "sha256": "637533c42bdc40ac4a3e0e18cd258f267281c49edcf86e3c05af67a688dc032a",
+      "bytes": 721259
+    },
+    {
+      "path": "data/easy-hindi/029.json",
+      "sha256": "17978efb9234226bdf9389fbc6fead8f0d879530e0c4f7fe8ee75ea47dddbcaf",
+      "bytes": 506609
+    },
+    {
+      "path": "data/easy-hindi/032.json",
+      "sha256": "7b82f6433afd28be90ffdc4c1a31cfe386a9a6859c1126aaeffb069c25a673b1",
+      "bytes": 186317
+    },
+    {
+      "path": "data/easy-hindi/036.json",
+      "sha256": "4d20fcf5c67e5601afa9003ea3df597e5381f047b849227f7cbaede94e152563",
+      "bytes": 364589
+    },
+    {
+      "path": "data/easy-hindi/041.json",
+      "sha256": "64562c8307ab7265342a6d1c6d8ae69529af83e820d377c8e8e8938caf0cc175",
+      "bytes": 409487
+    },
+    {
+      "path": "data/easy-hindi/043.json",
+      "sha256": "f3360d806df1c17be9cfed882a23dbb630f361279e5a483adcc2bcdbf01f601e",
+      "bytes": 430658
+    },
+    {
+      "path": "data/easy-hindi/053.json",
+      "sha256": "a3388ca8eab4ff1a333557623da263c438d10b9173027b44913f788423167517",
+      "bytes": 192486
+    },
+    {
+      "path": "data/easy-hindi/054.json",
+      "sha256": "addc06a7512a9978010efc72178aec1ecfe77776029708c7c963cbff23d2a995",
+      "bytes": 182917
+    },
+    {
+      "path": "data/easy-hindi/061.json",
+      "sha256": "b2d189c72d72f65b12ea63703e679a19518880b75afc165bbfb3c56ec99fdceb",
+      "bytes": 109698
+    },
+    {
+      "path": "data/easy-hindi/066.json",
+      "sha256": "be53935140b75743091b9087169650246bdb7026ca1c7459a5924534539ca19c",
+      "bytes": 127428
+    },
+    {
+      "path": "data/easy-hindi/079.json",
+      "sha256": "06d10e9d8414cc29caaf0fb0012ebec5f6b4876f98f0dd731b293323b0cc19d7",
+      "bytes": 98101
+    },
+    {
+      "path": "data/easy-hindi/080.json",
+      "sha256": "b0294e155785e8be972563526744e2127b049ca31bdf7b6ba25bf34088cd7cfa",
+      "bytes": 72465
+    },
+    {
+      "path": "data/easy-hindi/ATTRIBUTION.txt",
+      "sha256": "8080af78b3a8070c28292945460c0cccce8d3447f0829ca2786c1bc269271e5c",
+      "bytes": 1609
+    },
+    {
+      "path": "data/easy-hindi/manifest.json",
+      "sha256": "e782643060edbc14ae0853741d4896be91b96bc44f900853615bc3049ca83f90",
+      "bytes": 27033
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-002.json",
+      "sha256": "53d4a4d263e663f30c53b9a49e18e9ef92081f1339e8b329f6651d39fe318cf0",
+      "bytes": 1087166
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-003.json",
+      "sha256": "58e46ad9c5dacc46098f6019d9f634ce852bf606f4b4ce55ddef6ca0e75a789f",
+      "bytes": 619647
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-004.json",
+      "sha256": "ca472b35271dc3cef3b0716f4d3d1eb2aed878a2f8a510a5640353cf383186a7",
+      "bytes": 596830
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-006.json",
+      "sha256": "ebf21379900de1cce5ccc521b5835e96ed8b5f8563184b8cadfe9f3f56e15020",
+      "bytes": 491039
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-007.json",
+      "sha256": "58a607de5466e551e4695bbaaf9a91124877ebf4d69eb6fe2733bf44c64a1ded",
+      "bytes": 592249
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-008.json",
+      "sha256": "70cdae6346d9714dadbc857df3fb645a229262507dd972c5cbf2c90fe3f86a71",
+      "bytes": 218342
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-009.json",
+      "sha256": "e93004ff574e1b250dbfab0e9ff25c06d3739ea8144a147a54d1459bfbb2c005",
+      "bytes": 451806
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-026.json",
+      "sha256": "c7fe912eb9ace35499d1a49af91aa94a1fc4d7dc4703e0e7c8f1e05b57aa9b7e",
+      "bytes": 277972
+    }
+  ],
+  "recoveredWork": {
+    "commit": "f99c332de49538f95357a4a2b71020bb86af7476",
+    "baselineCommit": "6cf270063cb4db8a9c2ef00f73bb4b21c71be9a3",
+    "receiptSha256": "8dd66f530581589766434919bb6db8d9d77a09216ba98fa13115734adbf60df7",
+    "regressionTestsPassed": 37,
+    "originalChangedRows": {
+      "source": 35,
+      "runtime": 99,
+      "export": 101
+    }
+  },
+  "integration": {
+    "baseCommit": "e2940a19a4b04b2dc343b2677f2713822379ef50",
+    "preservedPullRequest": 81,
+    "overlappingRefs": [
+      "8:42",
+      "8:55",
+      "8:73",
+      "9:39",
+      "9:40",
+      "9:67",
+      "26:20"
+    ],
+    "resolutions": [
+      {
+        "field": "8:55.clauses",
+        "resolution": "Keep current punctuation and links; apply corrected negative summary note."
+      },
+      {
+        "field": "9:67.wordMeanings.12.teacherNote",
+        "currentMain": "अपने हाथ रोककर रखना यहाँ लोगों की मदद के लिए देने से कतराने की मिसाल है।",
+        "savedFix": "यहाँ इसका मतलब अल्लाह की राह में खर्च न करना है।",
+        "resolution": "Use independently reviewed, more specific contextual correction."
+      },
+      {
+        "field": "9:67.wordMeanings.15.teacherNote",
+        "currentMain": "यहाँ भुलाने का भाव उन्हें उनकी हालत पर छोड़ देना है।",
+        "savedFix": "अल्लाह का उन्हें भुलाना यहाँ उन्हें उनके अंजाम पर छोड़ देना है। उन्होंने उसके हुक्म को अनदेखा किया था। यह याददाश्त की कमी की बात नहीं है।",
+        "resolution": "Use independently reviewed, more specific contextual correction."
+      },
+      {
+        "field": "26:20.wordMeanings.3.baseMeaning",
+        "currentMain": "तब या उस हालत में",
+        "savedFix": "उस वक़्त / तब",
+        "resolution": "Use independently reviewed, more specific contextual correction."
+      },
+      {
+        "field": "26:20.wordMeanings.3.teacherNote",
+        "currentMain": "यह शब्द पिछली बात का नतीजा जोड़ता है।",
+        "savedFix": "यहाँ मूसा उस समय की बात का जवाब दे रहे हैं जब उनसे वह काम हुआ था।",
+        "resolution": "Use independently reviewed, more specific contextual correction."
+      }
+    ],
+    "priorMainTextCorrectionsPreserved": 389,
+    "note": "Source fields were merged; Android/runtime/export outputs were regenerated. Prior juz 10–20 changes remain intact except the documented more specific word-note resolutions."
+  }
+}
