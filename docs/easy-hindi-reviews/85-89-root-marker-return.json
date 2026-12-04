@@ -1,0 +1,64 @@
+{
+  "reviewer": "root",
+  "reviewType": "OWN_AUTHOR_PRE_ERROR_RETURN_TO_SOURCE_MARKER_FINDINGS",
+  "actualFullArabicFreshUrduHindiSummaryLinkAndNoteReadRefs": [
+    "85:9",
+    "86:11",
+    "89:6",
+    "89:15"
+  ],
+  "changedRefs": [
+    "85:9",
+    "86:11",
+    "89:6",
+    "89:15"
+  ],
+  "method": "Personally read four full source/Hindi/summary/link/note rows. Manually represent the relative/possessive phrase 85:9, rain-bearing phrase 86:11 and topic frame 89:15 as honest groups; keep the Hindi grammatical connector 89:6 as context rather than assigning it to Rabbuka. Full Hindi and summaries are unchanged, all notes preserved and actual runtime note enrichment checked. Independent full reading stages remain required.",
+  "mainHindiAndSummariesUnchanged": true,
+  "rows": [
+    {
+      "ref": "85:9",
+      "beforeRowSha256": "1008d652dba7378bba9f23a48178bc1bc35dbdc03d2775d6611f01604163189b",
+      "afterRowSha256": "48dec29aacd82bc521a277402f1cd1d4d2a0e9432ee20221136ae6963630c5fa"
+    },
+    {
+      "ref": "86:11",
+      "beforeRowSha256": "35d8f808d5cf7f5c4e18cbdd670bd752e0fb1d17452875ce2b0c838ff707b016",
+      "afterRowSha256": "9cf065f6885d194144205c6489b48801c7df6eeb9f08f416797e643f66a209a6"
+    },
+    {
+      "ref": "89:6",
+      "beforeRowSha256": "942422a2a71fb8851e75a1ede12f0fbfb8d44d609cc0f23707f71f1b6b24b9ad",
+      "afterRowSha256": "9193e69dc847762c41fc85f5ac44c96e4b0e35dc8590f7bd78bc69fe7ff0e5e7"
+    },
+    {
+      "ref": "89:15",
+      "beforeRowSha256": "75db20019b4b45b55f967285cec225e2e7d0cb48ea7887557a429b5cd75ff09c",
+      "afterRowSha256": "e712c33ffe1ea933c7ac7569d474e8ebd75239878b0359565aa5de7c4eb8a45f"
+    }
+  ],
+  "snapshots": [
+    {
+      "surah": 85,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-extra-marker-return-snapshots/085-before.json",
+      "beforeSha256": "c949401817b181126ae0a77af18163bfe70bf5142c87d645969ed233aea37e40",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-extra-marker-return-snapshots/085-after.json",
+      "afterSha256": "0c6a2ecbfc41f7dbb42d3ede1246a4cd69fadace1dc231f9524cfdef9d43433b"
+    },
+    {
+      "surah": 86,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-extra-marker-return-snapshots/086-before.json",
+      "beforeSha256": "4719a18603dda369296e4195bbcfbf2d824eb6798317a95e308be8afe7d48ef9",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-extra-marker-return-snapshots/086-after.json",
+      "afterSha256": "e63613988b9d5e45532b64422e8476f6f26748ea1eb55df3e9efb90a3851fe8f"
+    },
+    {
+      "surah": 89,
+      "before": "/workspace/scratch/14b9676e797c/completion-31-114/root-extra-marker-return-snapshots/089-before.json",
+      "beforeSha256": "850f7840262b5af2bf5822455b5103da36257044e3195e4193b9023f5716f078",
+      "after": "/workspace/scratch/14b9676e797c/completion-31-114/root-extra-marker-return-snapshots/089-after.json",
+      "afterSha256": "041f6256704b21295f0db1cc2fb3af708665bc9ee64a4cc5ab6dac7b951cabf8"
+    }
+  ],
+  "handedBackAtUtc": "2026-12-04T05:16:30.333847+00:00"
+}

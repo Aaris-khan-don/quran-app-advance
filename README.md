@@ -18,7 +18,7 @@ python3 tools/build_hadith.py --source build/generated/hadith-source
 
 Progress and known limitations: [docs/PROGRESS.md](docs/PROGRESS.md).
 Reader personalization, translations, recitation and research search: [docs/READER_PERSONALIZATION.md](docs/READER_PERSONALIZATION.md).
-The original Aaris easy Hindi edition covers all 3,469 ayahs in surahs 1–30,
+The original Aaris easy Hindi edition covers all 6,236 ayahs in all 114 surahs,
 with authored Arabic–Hindi word/phrase links and separate learning notes:
 [edition, sources and review records](docs/easy-hindi.md).
 Architecture coverage and remaining work: [docs/ARCHITECTURE_STATUS.md](docs/ARCHITECTURE_STATUS.md).

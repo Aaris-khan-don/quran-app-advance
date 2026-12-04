@@ -1,11 +1,16 @@
-# Easy Hindi for surahs 1–30
+# Easy Hindi for the complete Quran
 
-The Aaris Hindi edition contains the accepted seven Al-Fatihah ayahs and 3,462
-authored ayahs from Al-Baqarah through Ar-Rum. Version 1.2.0 preserves all 2,483
-ayahs through Ta-Ha and adds 986 ayahs in surahs 21–30. It is included in the APK and
-is the initial translation choice on a fresh installation. A saved translation
-choice on an existing installation is respected. For surahs 31–114 the app uses
-the installed Al-Omari edition and keeps its actual attribution.
+The Aaris Hindi edition contains all 6,236 ayahs across 114 surahs: the accepted
+seven Al-Fatihah ayahs and 6,229 authored ayahs from Al-Baqarah through An-Nas.
+Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes the
+remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
+untranslated remainder in this edition.
+
+The edition is included in the APK and is the initial translation choice on a
+fresh installation. A saved translation choice on an existing installation is
+respected. The source editions remain separately attributed and available. If a
+reading asset is invalid or a row cannot be read, any displayed source fallback
+keeps its own edition attribution.
 
 ## Reader behavior
 
@@ -34,10 +39,10 @@ behavior.
 
 | Location | Purpose |
 | --- | --- |
-| `source-vault/easy-hindi/surah-002.json` through `surah-030.json` | Editable original Hindi, source ranges, manually authored alignments, summaries, glossary notes, and documented interpretation choices. One ayah per line. |
-| `app/src/main/assets/easy-hindi/002.json` through `030.json` | Compact Android runtime files, generated from the editable data. |
+| `source-vault/easy-hindi/surah-002.json` through `surah-114.json` | Editable original Hindi, source ranges, manually authored alignments, summaries, glossary notes, and documented interpretation choices. One ayah per line. |
+| `app/src/main/assets/easy-hindi/002.json` through `114.json` | Compact Android runtime files, generated from the editable data. |
 | `app/src/main/assets/fatiha-hindi.json` | Existing accepted Al-Fatihah runtime asset, unchanged by this expansion. |
-| `data/easy-hindi/001.json` through `030.json` | Expanded JSON with canonical Arabic, Hindi tokens, link IDs, colors, base/context meanings, and teaching notes. |
+| `data/easy-hindi/001.json` through `114.json` | Expanded JSON with canonical Arabic, Hindi tokens, link IDs, colors, base/context meanings, and teaching notes. |
 | `data/easy-hindi/manifest.json` | Coverage, source/runtime SHA-256 values, edition identity, and review status. |
 | `docs/easy-hindi-reviews/` | Dated source, language, and integration review records. |
 
@@ -118,8 +123,8 @@ where the Arabic word normally translated as “Rab” refers to a person.
 
 The 21–30 extension preserves every accepted 1–20 editable, runtime and expanded
 ayah file. Ta-Ha 20:1–135 was independently reread as the continuity check for
-the requested 20–30 range. The new coverage ends at Ar-Rum 30:60; the next
-untranslated ayah in this independent edition is Luqman 31:1.
+the requested 20–30 range. That release ended at Ar-Rum 30:60; version 1.3.0
+continues from Luqman 31:1 through An-Nas 114:6.
 
 Three separate agents perform source comparison, Hindi editing, and independent
 error review. Source-based drafting was shared to keep the work moving; a
@@ -131,3 +136,49 @@ combined release. A fresh retrieval of the complete Jalandhari edition on
 That match does not imply the electronic Urdu has no omissions: recorded
 differences are resolved against the canonical Arabic without modifying the
 reference archive or attributing the new Hindi to Jalandhari.
+
+
+## Complete-Quran continuation: surahs 31–114
+
+The last extension adds 2,767 ayahs and 24,618 canonical body words, bringing the
+edition to 6,236 ayahs and 77,433 canonical body words. Prefatory Bismillah words
+outside an ayah body are not counted in those body-word totals. All accepted
+1–30 editable text, runtime ayah files and expanded ayah exports are preserved
+byte for byte; the original Arabic and archived translations are unchanged.
+
+Three agents handle source comparison, Hindi editing and independent error
+review. Source-informed drafting was distributed among the root, source reader
+and Hindi editor. The records keep own-author work distinct from independent
+reading: the source reader independently reads 2,006 other-author ayahs and
+separately checks returns on its own 761; the Hindi editor independently reads
+1,837 other-author ayahs and separately reads the returned 930 it drafted.
+The error reviewer independently reads all 2,767 new ayahs. A later meaningful
+change goes back to the affected reading stages; an unchanged-content status
+transfer is identified separately from an actual changed-row reread.
+
+The same-session complete Jalandhari retrieval on 2026-12-04 is reused for this
+continuation. Of the 2,767 new reference coordinates, 2,745 match the archive
+exactly and 22 differ only in punctuation; no lexical archive/retrieval change
+was found. Agreement between the two electronic copies does not establish that
+every phrase matches the Arabic. Specific omissions, added explanations and
+interpretation choices are documented in the review receipts and source notes.
+
+The `31-114-*.json` review records and the root authoring records identify the
+actual coordinates and intermediate hashes. The integration receipt verifies
+all final accepted row hashes against the frozen source files. This mechanical
+reconciliation is separate from the agents' actual source, language and meaning
+reading. Final manifests identify the exact editable and shipped bytes.
+
+Targeted runtime-note checks call the same enrichment code used by the builder.
+When an authored explanation was attached to an individual word that had become
+part of a phrase group, the explanation was placed on that actual group. Context
+notes attached only to unaligned Hindi additions were anchored to a meaningful
+nearby source gloss. The targeted receipts list the complete rows actually read
+and distinguish these repairs from a new full semantic review. Existing accepted
+1–30 notes and the shared note-enrichment rules were kept unchanged.
+
+The standard content builder, strict validation and Android coverage include all
+114 surahs. The release checks reject missing final ayahs, stale manifests,
+missing Arabic links, broken Hindi reconstruction and runtime/export mismatch.
+`easy-hindi-progress.json` and `easy-hindi-validation.json` record the exact
+coverage, completed release checks and remaining environment limits.

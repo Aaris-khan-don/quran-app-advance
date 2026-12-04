@@ -1,0 +1,635 @@
+{
+  "reviewer": "root",
+  "recordPhase": "PRE_PUBLICATION_EDITORIAL_AND_LOCAL_INTEGRATION",
+  "status": "COMPLETE_REVIEWED_CONTENT_VERIFIED_JVM_AND_ANDROID_PENDING_CI",
+  "completedAtUtc": "2026-12-04T06:17:13.660652+00:00",
+  "completedDateAsiaKolkata": "2026-12-04",
+  "requestedScope": "Complete Quran,1:1–114:6",
+  "newScope": "31:1–114:6",
+  "newAyahs": 2767,
+  "totalEditionAyahs": 6236,
+  "sourceWordsInExtension": 24618,
+  "publicationBaseCommit": "9b68c97d7c1e82cd9fbacb9581c7104f28756e7a",
+  "publicationBaseTree": "41f08cdd150bc0e59585a9b2199124571bd18fb8",
+  "upstreamIntegration": {
+    "baseCommit": "9b68c97d7c1e82cd9fbacb9581c7104f28756e7a",
+    "baseTree": "41f08cdd150bc0e59585a9b2199124571bd18fb8",
+    "localSyntheticBaseline": "7db4af705ad7266924bae34cb4352a31854f233a",
+    "preservedAyahs": 3469,
+    "newAyahs": 2767,
+    "newCanonicalBodyWords": 24618,
+    "totalCanonicalBodyWords": 77433,
+    "initialAcceptedBaselineCommit": "3742996b6f8d4f57c62a95cf6398e63d8ee3933a",
+    "concurrentMainIntegration": "concurrent-main/integration.json"
+  },
+  "concurrentMainIntegration": {
+    "originalBase": {
+      "baseCommit": "3742996b6f8d4f57c62a95cf6398e63d8ee3933a",
+      "baseTree": "dabcbbb0dc26c1850cd078470c47d6a118002d83",
+      "localSyntheticBaseline": "6794bf9ecd5227346890786a23f90647a9404fd8",
+      "preservedAyahs": 3469,
+      "newAyahs": 2767,
+      "newCanonicalBodyWords": 24618,
+      "totalCanonicalBodyWords": 77433
+    },
+    "previousMain": "a04c7d7108e9d92c07fedca5c25755261002050c",
+    "remoteMain": "9b68c97d7c1e82cd9fbacb9581c7104f28756e7a",
+    "remoteCompare": {
+      "base": "a04c7d7108e9d92c07fedca5c25755261002050c",
+      "head": "9b68c97d7c1e82cd9fbacb9581c7104f28756e7a",
+      "status": "ahead",
+      "aheadBy": 1,
+      "behindBy": 0,
+      "totalCommits": 1
+    },
+    "importedFiles": [
+      {
+        "path": "app/src/main/java/com/aaris/quran/MainActivity.java",
+        "gitBlobSha": "c5e8a4d8920751920a754fbe110bc2a4e7f5376d",
+        "sha256": "e99f9baaf52939c1b0dceac47db338f941b18fc5bc0c5b3774efa230c7094d95",
+        "bytes": 249218,
+        "mode": "100644"
+      },
+      {
+        "path": "tools/check.py",
+        "gitBlobSha": "411ce547acad9f75b664e0ae25675bfae989785b",
+        "sha256": "6f3ed5d8203964729580de189118e40f889539180ae71343945ebe50bb7b873f",
+        "bytes": 111683,
+        "mode": "100644"
+      },
+      {
+        "path": "app/src/main/java/com/aaris/quran/Glass.java",
+        "gitBlobSha": "3a000b01c69c256f9da3b1af13bb48d97c749b04",
+        "sha256": "2dad91cf6d110aa068495733f3244c4d434a7a4f8591a986dc15803cd9e11177",
+        "bytes": 35303,
+        "mode": "100644"
+      },
+      {
+        "path": "app/src/main/java/com/aaris/quran/QuranApp.java",
+        "gitBlobSha": "d2784e99976a7943aef13427ff5989254b66a8ba",
+        "sha256": "b03cd2752ee6ba8ca85d84e5662aeb1d2dfaf4c8e65aca8a4210030b35cde6f1",
+        "bytes": 10778,
+        "mode": "100644"
+      },
+      {
+        "path": "app/src/main/java/com/aaris/quran/RecitationService.java",
+        "gitBlobSha": "ad003546df0cd2cb1c98cbdff0493fe8dfc96a2c",
+        "sha256": "815e93fe016a51e753cd8004c5f219f9714b383655bc8c0ab2cce374920709d9",
+        "bytes": 12506,
+        "mode": "100644"
+      }
+    ],
+    "reconstructedRemoteTree": "41f08cdd150bc0e59585a9b2199124571bd18fb8",
+    "newLocalSyntheticBaseline": "7db4af705ad7266924bae34cb4352a31854f233a",
+    "localHistoryMustNotBePushed": true,
+    "previousIntegration": {
+      "originalBase": {
+        "baseCommit": "3742996b6f8d4f57c62a95cf6398e63d8ee3933a",
+        "baseTree": "dabcbbb0dc26c1850cd078470c47d6a118002d83",
+        "localSyntheticBaseline": "6794bf9ecd5227346890786a23f90647a9404fd8",
+        "preservedAyahs": 3469,
+        "newAyahs": 2767,
+        "newCanonicalBodyWords": 24618,
+        "totalCanonicalBodyWords": 77433
+      },
+      "remoteMain": "a04c7d7108e9d92c07fedca5c25755261002050c",
+      "remoteCompare": {
+        "status": "ahead",
+        "aheadBy": 1,
+        "behindBy": 0,
+        "totalCommits": 1
+      },
+      "importedFiles": [
+        {
+          "path": "app/src/main/java/com/aaris/quran/MainActivity.java",
+          "gitBlobSha": "ddb7830f9f1adc460616f6160f3a359ed5297150",
+          "sha256": "84dbf106382bd339f5d18429f25bb3a843c4c8e7f89d62b41c94ffbb3e412498",
+          "bytes": 248381
+        },
+        {
+          "path": "tools/check.py",
+          "gitBlobSha": "7f1659d4bda223a0b499f4c210e37b5d15e98dac",
+          "sha256": "0908823052143936e1d4ec4d45e3a16be3a997fb2cf580b692d9eedd398667e2",
+          "bytes": 111011
+        }
+      ],
+      "reconstructedRemoteTree": "231954ac223c37cb5dd2ad246e34e50603147c4f",
+      "newLocalSyntheticBaseline": "11522f56aa986d25a469f641dc9a95038d8c94fb",
+      "localHistoryMustNotBePushed": true
+    }
+  },
+  "method": "Integrate the three-agent editorial pipeline; verify actual read coordinates and final accepted row hashes against frozen source files; rebuild the complete offline pack; verify runtime/export/source integrity and protected original files. Mechanical checks do not substitute for source, language or meaning reading.",
+  "rootAuthoredScopes": [
+    "31:1–40:85",
+    "85:1–114:6"
+  ],
+  "rootAuthoredAyahs": 1076,
+  "rootOwnAuthorReturnedReadabilityAyahs": 612,
+  "rootTargetedOtherAuthorSourceReadAyahs": 21,
+  "rootSemanticReviewLimit": "The root personally authored 31–40 and 85–114 against canonical Arabic and freshly retrieved Urdu, checked recorded primary interpretation references, performed separately listed own-author readability/marker/source returns, and verified release integration. A targeted corrective assist separately read 21 other-authored rows in 67–83. This is not a new root word-by-word source audit of every final ayah. The three-agent records identify the actual independent and own-author passes.",
+  "finalHashSerializer": "sha256(json.dumps(row,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8'))",
+  "coverage": {
+    "rootAuthoredAyahs": 1076,
+    "independentSourceReadAyahs": 2006,
+    "ownSourceAuthoredAyahs": 761,
+    "languageAuthoredAyahs": 930,
+    "languageReadAyahs": 2767,
+    "independentLanguageReadAyahs": 1837,
+    "ownAuthorReturnedLanguageReadAyahs": 930,
+    "independentErrorReadAyahs": 2767,
+    "finalHashClosure": {
+      "source": 2006,
+      "sourceAuthorReturn": 761,
+      "language": 2767,
+      "error": 2767
+    }
+  },
+  "sourceFileSha256": {
+    "31": "7000e7bd17bd8b1c19ac617122fb7206684a9bfb4d5f0089f90cf21a0b80cee2",
+    "32": "c6ec3db4e9c37699b49fca86ba7a3c91584760d944d69e6e1a6b1dbce6b96801",
+    "33": "43fbeaa327d5e1d2c47081ca1e6f786c474ef59b4062f42cba301c184e4bc8dc",
+    "34": "00416072f694f4c43808999e486f445490ee474f043776fc5fd461d69ce22b75",
+    "35": "d501a1fba53863a5f46a5e40b439432cd9df0aac4eb4d2efb6bf48a71519efc1",
+    "36": "55327be55c6dcf3808034f62784c16a1addacba3e0c1e031d074ab387423390f",
+    "37": "ffe2e09397012fb37dee5ff100de041ec3f7569c83fb0b57519a27b1a16f015d",
+    "38": "55a64f8d93abb4c225d7fccc92dca773f56d6727616f5d3e79f4027fdb901b5f",
+    "39": "290fd11ec04eea2ecb70de45f7061216f297a88b7813e876a7e53a089280a64d",
+    "40": "726120eb5e1ed21b1b0c6a31649e6fd0f3f9d13f38a0962c11fc0fb688c3d9c0",
+    "41": "bfbafbe24dd2d1185d866c402bde014a3ac0e25480e586316e26335763e6c50b",
+    "42": "148ebfbf86286cc7054140b247b1a22f5ba7d3efde4089dd45c6a5fa18c4ec6d",
+    "43": "683c32aacc07293da437c0b78737a0a0ce79bc25e66eb37065d2f43521fb54b9",
+    "44": "688ec20e634212b01c729bceb2cf5e1e67fdec78fe6f482e2f3bb3ef34fa68de",
+    "45": "f31165e40800e12615ac89c2b6c29bfc79895076ebc0a847bd40c99c80c07577",
+    "46": "3466cfeef89194528258178a459678429008a9b73730eaf621a57266564428d9",
+    "47": "3d7fd459ca5b21c8b8ad2c9e0b4fb9d19f574983b5753dc3718d5ebd47b15486",
+    "48": "148d8ea6359eba8ace8db4219f473fc243680a22ff4be8ac8c849d7a009dca56",
+    "49": "cd1e481c65a1eeafdeac43f5460f51bd691c68e0cc2de2a85bdf78d50d1ae6f2",
+    "50": "e26098599b7598ccc0bda597453b3a7b6ec284bef90c9406be6ff99a99b598b3",
+    "51": "6cb60b1efb896956b691a5936c6308b92ced4c9ecc86b7d9a58b08c60bd2879c",
+    "52": "cd1239afc5cdb525960b00f1b0e4e21cca5807573fd88fafc7cd0627a1bcc731",
+    "53": "14b79b3c9c585ff997f6b6ea058ac7ca4baf8c9aeffc3358ebcaf28155707865",
+    "54": "b031b3e83441f12b4573db43907c639309d638293b4bce6b60dbaa2b9a000f9d",
+    "55": "5263e57cad5a9157c074296214d79cff95e52448e85e6d89c94e030415d199c8",
+    "56": "b424433b9be3c1e34b3e8cde5984b6c106f055aa4b0a00d928ed3fafd0906fb3",
+    "57": "7599421c6d4005050ff3e10e4d4b5f704fc360cd0caa4f0ef645aa9401e494bc",
+    "58": "65ac6d7e32c26b17d27f9378fa5de5ccd34f9137e0fa8242273bf407cdce10a8",
+    "59": "f02ae4b8c54a645f41326bec44c3323a3b9f127f88136d496ec0a3ce5ae0939d",
+    "60": "0534e537b08334c13ce37fae24ccce3d9d437b729ee0ed42c8eb7b77824739b8",
+    "61": "7c24a4acf9178b394776f95e1082f28dc4649d1b53c9f9a8874e7092f200f7b3",
+    "62": "dd792616978ae55ccd1c2672390ad2d01ddd96324ed6854b4aaca2eb21477e69",
+    "63": "afe68a374e1f07781ef814ca86e6cf66763ac83eb2c5b63a9829c1f2e34826fa",
+    "64": "17241fc419d4a7168a6bd1393e47854a22c163b4dede63113a3ff566f8d79219",
+    "65": "aea042079645cb9be386186830f1bcedd757700dda2281211b67e44c6186d5f3",
+    "66": "4fa54fd88263c6e5b66b7c7221e14faedd4c33a6a1baebf4720c80f6aa81894f",
+    "67": "6d721fad739ef0d1987ebba60544cfc585ea71ed8f02fa7340770d2d1a4d1279",
+    "68": "3e083b0906da8896a17f19de5989e88f7f0fcae775e4df0934a4634493607ba3",
+    "69": "c6dc38eae38fee858de7b7a62570cb6463527a1c56b09307c804f3d835d732c3",
+    "70": "38bd17d0ea4748cb8107032896cb9aa52d61d1396b6b199b694f38edcc5ca29d",
+    "71": "dba531a996749e7b4ceaddb76ce5e10f7bc543fbe23b824efdb1dc2e81dd0c40",
+    "72": "3bfaea440d068e43b7e142a10ce446602c1d9fe889e13c25a754174357c86b67",
+    "73": "76f4960a7a8e6ad3035cb9830bcf32411b180057fd336183ecea9ca4c0986936",
+    "74": "43320deca81555f265f7d7292c8b8ec0d09d818dc38c0f266aa14b41bd70572b",
+    "75": "593bc26b1482542059ac516f418c924e026f9fb1a81e041c27e29dc3bc4663d0",
+    "76": "b261e570d1b2b41bd5a2307ec5ca2c96629d71331da919ec7baca7f2cd92a0ba",
+    "77": "624d88e3a8b5c5bd5253310c460a3976b1d2e649a8a0908287a5949ea4e1ec52",
+    "78": "b5492acbbc160f7aaefdf04de0f7b6e6fc453c9b8bb5bb785ddbada625013ab0",
+    "79": "218412bf18498172d01dedd74c66dc1a0b41fc574da05b6573c7bdbd18938b3a",
+    "80": "116d451425e879546a3e55af06b83a1954595e6c93396cbc9514856e5448b039",
+    "81": "0e329980f4a384b2ef1f895f42ba91630f7c6ef579e43105f04b79f8af321b2d",
+    "82": "06b0afdff2c44b3a696441da19dfb709060cdf64497661c923ce7655abd233be",
+    "83": "573a33add95bfb3425eb075de9728089317dcd903bd041d6c7f15d2ac1c4cf81",
+    "84": "36c9b6b4b3fdcbcaaec3ff13ec7a050c2cf658737c60f8245905eba841dbb5f7",
+    "85": "eb347e3b028498c1da5a874fd03c06ecee0dc6d24ad48284625f04302ad5cfe9",
+    "86": "c30d2c10d07114fe07111b04c690ad8b3dfe73f3a413e9b13c03d5de27682d53",
+    "87": "ad08f4d12f3bfcbe2064bf06b0a009e39adecc9f60730c18f68c72fdd0412c66",
+    "88": "c31414b1c537e669e929a9e9f4413d8dc0587ce03c51e788bb8e1fd8b9f76826",
+    "89": "6ef3f821a07db009074f3e73d4d78cc541dafb96fd876b398c0b1d2cf9961d19",
+    "90": "1329729a7f260586bea5379b0cf177299cee4a833a3ee59218dfb399287ac5c7",
+    "91": "6f7bf7be364d001d6628edcb03c305c7dc3a3af1da115e30feae00768e9643ae",
+    "92": "5f42eddcfb7dd1738e03ba33f6961f32406edfebe92856ac9467b3346e31cc36",
+    "93": "0ddb46507c3095863e294cf61c9ea581312d5c6d7929d367b776064442e510fa",
+    "94": "47793b0bd4acc51465f71be4d4bff7a7b2ae9f8e9653bf6a172ce4f137ec246b",
+    "95": "38c11b8604937693a4a8fc97027011224550dde4066d0bd46aa7e79b9099d7d6",
+    "96": "c90daaf5794ad37392b158d2f510584c5cdb0cd565e655427c9722564e71218f",
+    "97": "da533a338fc639c8ac737aeb3359d88f16bc89820c0eaa7d89864085e79ccbde",
+    "98": "af1a4b08a1a4418037418d679563159c2ccb4ceee4a9842786dc6bc0c260e3c5",
+    "99": "55c8913edd9a49d12ad7d3466060fd1c27ca4283eed1c5b4a65486555ae986d3",
+    "100": "ab476bccb99704234d6a7b79398f028f654b7883d947693baf4b2f67554d56b3",
+    "101": "697f2968dd84ab18cc1c46eaf17417d4e1eb7bc746c92e94f5a732a782581f00",
+    "102": "e4f1ed6f094f08d328a7372dfca522becd0ce02a4aacf6e25cd5fea2e894d2cb",
+    "103": "9c79b2efecef42b7a8998e37ef96c223ecb39a9c18802e3e59a9efb96d1ddc82",
+    "104": "a4963d6841f137a5663d8bb5ff931e238de1fe332c3f30eb091a551f718b6704",
+    "105": "408ef0c1e3dcae113c8be4935d24b7964d6aa83c4dbd784f8ed315a57c8e049b",
+    "106": "017086bb6382ab358f733a16d03c3fbb23fde52408721227d557b3acc45f011d",
+    "107": "5c89793181cd1585f1058ddf30e021fc7ada36a10262d130f6609156ff6d02c1",
+    "108": "38522236fbef97ab2080329b6f34bc21b32baf5a381a86cd66a1cda810d07fe6",
+    "109": "22648700454848f997147ce3c4fb1ecefbbbd44e6f5de4d2e42300772041dc49",
+    "110": "92e7120b8e3de5fe186c170ba74ae64c93cd704ea4bffd7a90f47c3e6879cdba",
+    "111": "0c0c890572ac6b5a2a0f553ede53fdbe840ee8900213ce1f20f709b99a672d99",
+    "112": "1ba672a1baae0df1b9dbe30b2d100c5a590ed7b7964df687a3413da548d89852",
+    "113": "ff639ab35c8a1ebc3e256b5a6a910224a3bb86083fb8641935a8b806a3cf827a",
+    "114": "ba9e563b9ea25e370a50cf62c6c329a34ecf58ff2494a8b4c1d610134d0532b4"
+  },
+  "runtimeManifestSha256": "8b8d03b9d01188f119d9dea9cae7e12505505694ec8a82ac1581f961d57a242d",
+  "exports": [
+    {
+      "surah": 31,
+      "sha256": "30f1c06ecb91c30b35a1d45ddfdf3c921497e2e34b17242f8488dbe097b45472"
+    },
+    {
+      "surah": 32,
+      "sha256": "95f1b24af4292f096b73906fff14b8f908af80adc33cca32c0400d00c3762eac"
+    },
+    {
+      "surah": 33,
+      "sha256": "d14c2fef55a58f5bdc49cb079352ddfc22634f92af628a44b09d8e841ab1cf6f"
+    },
+    {
+      "surah": 34,
+      "sha256": "df87cc9554d3a99694598d8b421c918643221d9934d79167778d726f28b09d53"
+    },
+    {
+      "surah": 35,
+      "sha256": "8db9aee4ccdba12ac84b205cff16782e8bf6ed38050e516d677adf7402cee3fd"
+    },
+    {
+      "surah": 36,
+      "sha256": "13baf9b5a534dc4618e393fcea25f5d7a489ddea90b1f5363b058ad521a70db2"
+    },
+    {
+      "surah": 37,
+      "sha256": "2ddd00cac4c7f02cb8bf641f332c94c1aaecf8a0c7b889af648ae550a368811b"
+    },
+    {
+      "surah": 38,
+      "sha256": "4dfa027a2dcdd2894959b4d9e8dcda45089f1b5946d1b756252d5d2ae3fc9a89"
+    },
+    {
+      "surah": 39,
+      "sha256": "f59eb7281cc58e7262b44b4ce096397ff3d05b1eca6f6f1a22a985c2943107d9"
+    },
+    {
+      "surah": 40,
+      "sha256": "b0262a671456f69fae5c81c00afee4ddb1bb2cdef4bc1ef65797b451321e2537"
+    },
+    {
+      "surah": 41,
+      "sha256": "b59cfeda1f079e04ebdb86bb55202c9b1379e40e9a156acb08069550506ed9e9"
+    },
+    {
+      "surah": 42,
+      "sha256": "1fd23dd92bad083766aeef43543263534e1395831ee6104a683d94b149f1158d"
+    },
+    {
+      "surah": 43,
+      "sha256": "067d8aa9903a17522267179d98530c36069375527850a09f4957bd27d7f9103f"
+    },
+    {
+      "surah": 44,
+      "sha256": "f936a0e633a52f115c60bec04a45f77c7058d0e810c7185209366e44b6454171"
+    },
+    {
+      "surah": 45,
+      "sha256": "8f93d9e0dfb24c8f6d57afa05cdf0c5e8b303c25dce4cc448e9bb9228298fb19"
+    },
+    {
+      "surah": 46,
+      "sha256": "04f24c0474ca0253977074b757ae8693b5cdc634b1bab72e3a5c56987081485e"
+    },
+    {
+      "surah": 47,
+      "sha256": "9e47ab867192965fd5df36d5174d990471762680d49fbe77776af42b07500603"
+    },
+    {
+      "surah": 48,
+      "sha256": "71df669acfc676bccb37dd20ad828ea4980bcdf67075092b3251d74265ac69e6"
+    },
+    {
+      "surah": 49,
+      "sha256": "8a37c1ef37363e74ff4e27d1ca98ae4869444bd350dc0f1d5b5758a1acac3a24"
+    },
+    {
+      "surah": 50,
+      "sha256": "f14dd2a51c3cc29ec75b29d75bae0b7bb2934d724ccf9b12129ba57fdf2c95f3"
+    },
+    {
+      "surah": 51,
+      "sha256": "0a06dcb562bc407b78ee1fcb5216064f365b01923944ed4a5f2308ee07f3380e"
+    },
+    {
+      "surah": 52,
+      "sha256": "c44d023ff0698c6ce3478b61da79476ed9a9e11df26c3fb79c935dc8cb87c9db"
+    },
+    {
+      "surah": 53,
+      "sha256": "69010ddbbe29bbcf8559c58facddd7a3509d78c924460925928f7bd8e208437e"
+    },
+    {
+      "surah": 54,
+      "sha256": "d0443e3e5f3d1041e565d838789dd894cd96c00471698c0ebb440a7a4629bae2"
+    },
+    {
+      "surah": 55,
+      "sha256": "d85b0d3d801f0affa9b1cf23b86f4a4a8679f2dbc24aa9e8e9383022a48517e4"
+    },
+    {
+      "surah": 56,
+      "sha256": "6a9d5fd79ba68906a4fec4d6ff0b461a8b65da8f9001465589bf5c879e4fadd7"
+    },
+    {
+      "surah": 57,
+      "sha256": "7190847d324d52b4bf672017dfc5f1fda36fdf22e38514e264f9390485901a03"
+    },
+    {
+      "surah": 58,
+      "sha256": "72c6d93cbb81089616a4bda797e24ade7bcfad1da1e34ca634fca76fd294834c"
+    },
+    {
+      "surah": 59,
+      "sha256": "c78fb23bf809ee1968c87af797130e04d5f703d14f1291f646bb3f3b643aba4a"
+    },
+    {
+      "surah": 60,
+      "sha256": "ca4c4f059db72a5e1d63cacc40d868ac41617cbe10f29783bf4babd5bf045edb"
+    },
+    {
+      "surah": 61,
+      "sha256": "2a3c377ff6253de6dd7e1a8b2bb72879431032621dbd3cb3c3742b8b2eccfb17"
+    },
+    {
+      "surah": 62,
+      "sha256": "1260c4aba223ae2e19f7e431b7c72b581939a1f1d33c06838ab04a5edde74cac"
+    },
+    {
+      "surah": 63,
+      "sha256": "99610b8a6858ca2f53246a484b4d8bcd9bd9197fb8450310df13f6b0907f62bc"
+    },
+    {
+      "surah": 64,
+      "sha256": "86fcb0aa65535669aebf11f27351fc4cfc6a9b20f69b2e91aefd29663b0d75b6"
+    },
+    {
+      "surah": 65,
+      "sha256": "f02561e1d8f238e62e0ca963cb2cb1a500a5dd57a7112d8fad15c61cf0cb0555"
+    },
+    {
+      "surah": 66,
+      "sha256": "3843dca3a9bf9ffa1f145435376e9267c6cfe50fb4e4f396115a1c7314f0833a"
+    },
+    {
+      "surah": 67,
+      "sha256": "e2b3173c0fe028d96251c7b45787878f1a52ff66a644d6167ee84f189cdb5d0d"
+    },
+    {
+      "surah": 68,
+      "sha256": "0e21647a4a7bbdbe0be7a963d49b16c4f9d7d914aa802232ad71bacc71226427"
+    },
+    {
+      "surah": 69,
+      "sha256": "288bf8868b2722ce635f824b851656fb878cb5660cecfb7d8dfb7e8607c52239"
+    },
+    {
+      "surah": 70,
+      "sha256": "3185df5de4a76577dbd1752e176e70a62fd7fd521ffa86151acbcef4ed00c72a"
+    },
+    {
+      "surah": 71,
+      "sha256": "7eedbe9bd7e9ce2791e35bb44661231c5bed24e5af32f1ef2efd5e33bf58c9ef"
+    },
+    {
+      "surah": 72,
+      "sha256": "9c6db4a479750b84975c3ab6be74b77aa0f19ad59d0aab1bb987ea1d498e8efb"
+    },
+    {
+      "surah": 73,
+      "sha256": "b259cb7105b9606cecc5597023abe8a1a4276f9f1e7640a215680a0734d1d869"
+    },
+    {
+      "surah": 74,
+      "sha256": "b1e32b99be9fbf21c4a305edd3477372d919e28f8e282af94c84a1614ccb4a42"
+    },
+    {
+      "surah": 75,
+      "sha256": "ad508bd89abf602a0f3e1da4a2b4c9d033456c156be5ee59baf1832f9eb24949"
+    },
+    {
+      "surah": 76,
+      "sha256": "d03127c31ccf7b8c0b46875d5af5d1ead3fa2e98000cb4d6effe7e65429ab69c"
+    },
+    {
+      "surah": 77,
+      "sha256": "139d6c849da2283ff7bc3fc0bd0936cf4cdce22437267eb1ac95db3507146606"
+    },
+    {
+      "surah": 78,
+      "sha256": "f0ffc30ed0fc4d540ca9a21be48af97906c0f65ae59f369b793a4432ccc881ed"
+    },
+    {
+      "surah": 79,
+      "sha256": "f437ae86feb3d8b26032e92b6c0abcd7682daf823e94b619e0811d69a5d5c871"
+    },
+    {
+      "surah": 80,
+      "sha256": "f002375fd0138006f97cb3fe9a7637b365b3386a665b7a35708dba0584c338ea"
+    },
+    {
+      "surah": 81,
+      "sha256": "18bc07aab0f0e547bf7c4d88e9b706c63d7da1c275608475048af81e42e0a778"
+    },
+    {
+      "surah": 82,
+      "sha256": "b01fb9cb1fa8eca24b630552a202947d62af7ce4162a48517b30c4fc68d6ed09"
+    },
+    {
+      "surah": 83,
+      "sha256": "f55a6f0d6b98f17d69eb0a44cc9bd73eda0c338954724a84ae37bed70bd5a180"
+    },
+    {
+      "surah": 84,
+      "sha256": "3343ab55d9fe217ff3125059a05e817527117fca92e989dc20f9adc02ffd4208"
+    },
+    {
+      "surah": 85,
+      "sha256": "f37806983ff0a8db8314846f24069d60512e8c0273681280e90a0bb4f989390a"
+    },
+    {
+      "surah": 86,
+      "sha256": "b85b5444c38c7dbff8c5dde2c582d6963e513bd49f5e22f3dbe611e5fc18b1f2"
+    },
+    {
+      "surah": 87,
+      "sha256": "3ae65f366413b847847bbab3dc1595a17011637ad75130b1dda7f5c5ffed50d0"
+    },
+    {
+      "surah": 88,
+      "sha256": "35d84b46846e48d84436cd5eff56d5d7d267b0f59087f91aa5adb993a95a6b31"
+    },
+    {
+      "surah": 89,
+      "sha256": "7007e60509e059ae6003694f426d3ba760e31b34f927280451c4d673ebf76ba8"
+    },
+    {
+      "surah": 90,
+      "sha256": "9bac8e1aba3b10df46fccf90d28072e2894671e74181816018a66c2f8faf0cf3"
+    },
+    {
+      "surah": 91,
+      "sha256": "6c927577bc77eca2e77daae846af1d163a9db29ea07275809e2a045041483f43"
+    },
+    {
+      "surah": 92,
+      "sha256": "7395a320b5f37c5389b40af6a9289ec4d85e9cb76e140539153911fc30432eeb"
+    },
+    {
+      "surah": 93,
+      "sha256": "cc83ba2848290dd1c08f402a07ba38b71aa9923018e732285ceb16f9cfcb9142"
+    },
+    {
+      "surah": 94,
+      "sha256": "2607f939cab1ec7df58a0b22a137c79695d5e7c77c8af375b9c79df7c8f9095a"
+    },
+    {
+      "surah": 95,
+      "sha256": "85a5058d85e4bb619fa2179c9d3dd8c04d9025970e2f4ea76c92fa9b1d496864"
+    },
+    {
+      "surah": 96,
+      "sha256": "74ade8774f8c05053c170960fb221764371438eeb5be9cde44fe937432d99216"
+    },
+    {
+      "surah": 97,
+      "sha256": "0d18960d90b8d2d3e7abfb2193a523f7afdaef037251fc30d273df69d8d80ca1"
+    },
+    {
+      "surah": 98,
+      "sha256": "60c890d70d7348fdc00c907e03bd1a5537904d01a53ecc026871f44a20ffa145"
+    },
+    {
+      "surah": 99,
+      "sha256": "ba27235f8c255d2c66804acabe9917d49892394027a9815d5d5507582d091e4c"
+    },
+    {
+      "surah": 100,
+      "sha256": "635112e86d07d938f5a9419971fa6dbd4e7a7e6f92eb037de791f8333207fc78"
+    },
+    {
+      "surah": 101,
+      "sha256": "53491e99d1e7ec1b8858e118e531b7791d1b5be8a3547b4fe16d070634a8481c"
+    },
+    {
+      "surah": 102,
+      "sha256": "64b3005cd3b66c7eecaf06ba98438395d45964b56ac91acf1e6a313b46a28f02"
+    },
+    {
+      "surah": 103,
+      "sha256": "5619e615cabdfbfcedb80c709ada61c82e4377936b7cafe3003f76179a20a749"
+    },
+    {
+      "surah": 104,
+      "sha256": "965809965a2555a31b716f02a36bbb18284e13fafd66b4a5af53d25c4c6f0c1f"
+    },
+    {
+      "surah": 105,
+      "sha256": "3efbd73ec0e3b27f991da231fbadf50fdc6348f3b284f5a11d5a34e142060efc"
+    },
+    {
+      "surah": 106,
+      "sha256": "2cae65ae660b70e69e39b5f00e25f742e35f53f1d46d8f2c5a2b51dd8b9e5020"
+    },
+    {
+      "surah": 107,
+      "sha256": "f4f08be0c4e702197cff572c7ad098f743cfcf5d0f1b096e07730fa226eea624"
+    },
+    {
+      "surah": 108,
+      "sha256": "29916e69424ca250313e5b18fafbe239caea1d576069385ff09289429334638d"
+    },
+    {
+      "surah": 109,
+      "sha256": "db4b460a2ebba6be4239270a640ba4cdcaa659bd0ec4d1eafebf6a03abc6ece5"
+    },
+    {
+      "surah": 110,
+      "sha256": "fddb1be303d78d947740263912b1ff5db97f805628536e40bff3fafcaeeeba06"
+    },
+    {
+      "surah": 111,
+      "sha256": "35f9d3d762231e216d668d04f16696c8745369df117029d249ab84721f390aad"
+    },
+    {
+      "surah": 112,
+      "sha256": "72e42df0c32e73d0bd9c87380183fcf953e300aa48491ea1a21508f80a744726"
+    },
+    {
+      "surah": 113,
+      "sha256": "c1d50cb2f0c5ecbbe3712578fe94b35f5d88b9ef386a2bec860bbc320b6420c3"
+    },
+    {
+      "surah": 114,
+      "sha256": "9910f0a5f39d02f344f06c65a3876ffae1447e3d51176c4bea971e3c0bfc42c7"
+    }
+  ],
+  "reviewReceiptSha256": {
+    "31-114-source-retrieval.json": "033280ebf352d09df58688f4955dfc7a9efbefbcb10a19ccc6022b6e0e0eb7dc",
+    "31-114-source-authoring.json": "663347ba8a826315fe6d3eba560e619b55dcac80c0e58c8bb5a174efb68511a5",
+    "31-114-source-author-return.json": "5e8fcb1b4f1337c84c0d0b77465e2d44eebb7ed9c24acb7068a0e20dc49dc4f2",
+    "31-114-independent-source-review.json": "3a35a5b98809ef13f3e530f0aaa30c17f077a8703ad7dda47adbd633a102517a",
+    "31-114-source-targeted-final-repairs.json": "26c2c705f10c49914afbd6602c90de57aa77a9517715aa5e9e38f2c8c68a66f1",
+    "31-114-language-review.json": "595160ec3e1158d56fb1ac9e7a89d54922e3993477eb9303c4e975e28331965c",
+    "31-114-independent-review.json": "ecd207f1960c50da2f90494c02d6016dabe960ca4a9e168c2a8826a7e9445d26",
+    "31-40-root-authoring.json": "245d347844fd40348450d2f4d69017ba4f91999f1627a524a4b4b3f66370776f",
+    "85-89-root-authoring.json": "91369e01644f26bf3465a970d24060c24a5838f5635631317713da6447c24fb4",
+    "90-114-root-authoring.json": "70f1ab1d578ac05b3beab5701d0c12fcd64dff12bb0b2dc2669b10de5d524156",
+    "67-84-root-targeted-source-assist.json": "96279208a5f13c323bc1a5e4377d16e9bca3fa2bab80ec4cb554cbf24ae5f83a",
+    "85-89-root-marker-return.json": "d0b73b3b4021fefbea6807578120dc7c40d7b471cc5b955fa64c9e7c64590df7",
+    "90-114-root-note-visibility.json": "a9e251c0a8d74999ff1afb8f89b872bc4cc07d3a902cf6e256fe31fff0f0fc2b",
+    "90-114-root-marker-return.json": "a08b7f3f21a95c9b7ca3603a7dab1c6c53307ef10ee7044427b1061e14f4245a",
+    "90-114-root-source-return.json": "51a09ae19e1eb485d7378b24fb859d068f1c5bbfea9b1e1d092041558c9af830",
+    "31-40-root-return-readability.json": "a8b4f75207bad09c0408e5ab9f1086b61581231bbf901a6a53119aa53516ca9e",
+    "31-40-root-note-visibility.json": "d8009eeaa6e64604d8a634bd80ac4903c7bce0538966f413b2c71ce3a1173df1"
+  },
+  "preservation": {
+    "baseCommit": "9b68c97d7c1e82cd9fbacb9581c7104f28756e7a",
+    "baseTree": "41f08cdd150bc0e59585a9b2199124571bd18fb8",
+    "protectedFilesVerified": 181,
+    "acceptedFirstThirtyAyahs": 3469,
+    "sourceRuntimeAndExpandedAyahFilesUnchanged": true,
+    "originalArabicAndTranslationArchivesUnchanged": true
+  },
+  "localValidation": [
+    {
+      "name": "Review coverage, final review hashes and preservation",
+      "exitCode": 0,
+      "logSha256": "610562b84d01f90598645fb36db3381ba6d3d7a7bda50204d9bc165aa59f3c66"
+    },
+    {
+      "name": "Normal offline content build",
+      "exitCode": 0,
+      "logSha256": "2470f515c0188738b409577f22ed23df3edbd238e98ecec8fdcb0833f7d30573"
+    },
+    {
+      "name": "Strict authored Quran coordinates and Hindi links",
+      "exitCode": 0,
+      "logSha256": "1a86249f98710dcebf09ff02987b19eb0fe11f7dcf9a232782747e0e8baca1d9"
+    },
+    {
+      "name": "Alignment corruption and scope regression tests",
+      "exitCode": 0,
+      "logSha256": "6aaf1d50911b34503c26235e0bfd67158ab10c2a26f76689f784a69f9fc97011"
+    },
+    {
+      "name": "Shipped pack integrity, original source checks and JVM regressions",
+      "exitCode": 1,
+      "logSha256": "4aa72d37a11ee55806aed01bbf8592045c905110be7ce8a61e92da76647fd6bc"
+    },
+    {
+      "name": "Post-build final hashes, preservation and runtime/export equality",
+      "exitCode": 0,
+      "logSha256": "036820d9b691f16e88f28c15e0b97cccc75b47dc8f5a6e14b73735d74f6bb8ca"
+    }
+  ],
+  "localJavaLimitation": "The installed Java 21 runtime has compiler modules but no lib/ct.sym; javac --release 17 is unsupported. The existing gate was not weakened. The full JVM check runs on the repository CI JDK 17 installation.",
+  "androidValidation": "Local Android SDK unavailable. The existing repository workflow checks debug APK, release APK, lint and release AAB on the published head; consult its actual run result.",
+  "deviceOrEmulatorTestPerformed": false,
+  "humanScholarlyCertification": false
+}
