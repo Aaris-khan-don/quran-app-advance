@@ -1,0 +1,29 @@
+{
+  "source": "https://tanzil.net/trans/ur.jalandhry",
+  "retrievedBytes": 1450376,
+  "sha256": "c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a",
+  "freshAyahCount": 6236,
+  "targetAyahCount": 1473,
+  "mismatchRefs": [
+    "2:117",
+    "2:175"
+  ],
+  "reviewDate": "2026-12-04",
+  "archivedEditionSha256": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9",
+  "exactTargetMatches": 1471,
+  "terminalPunctuationOnlyDifferences": [
+    {
+      "ref": "2:117",
+      "freshSuffix": ".",
+      "archiveSuffix": ""
+    },
+    {
+      "ref": "2:175",
+      "freshSuffix": "!",
+      "archiveSuffix": ""
+    }
+  ],
+  "targetWordTextMatches": 1473,
+  "referenceArchiveModified": false,
+  "meaningLimit": "Text equality authenticates the comparison copy; it does not establish error-free Urdu. Actual digital omissions/duplications and interpretation differences are recorded in per-scope semantic audit ledgers."
+}

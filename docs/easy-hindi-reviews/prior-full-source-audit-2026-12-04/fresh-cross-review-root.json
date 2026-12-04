@@ -1,0 +1,279 @@
+{
+  "reviewer": "fresh_audit_008_010",
+  "reviewedAuthor": "root",
+  "status": "COMPLETE_NO_BLOCKING_FINDINGS",
+  "date": "2026-12-04",
+  "scope": [
+    "2:73",
+    "2:106",
+    "2:221",
+    "2:239",
+    "2:271"
+  ],
+  "method": "Independent full Arabic, full Jalandhari, git HEAD baseline main paragraph, current main paragraph, summaries and actual diff reading for all five changed rows. Full current alignment read for the three main-text changes. Authoring and cross-review were performed by separate agents.",
+  "baselineDescription": "Local synthetic git HEAD snapshot used as the immutable before-content baseline; this is not represented as a remote commit.",
+  "file": "source-vault/easy-hindi/surah-002.json",
+  "baselineFileSha256": "9ce3088ff54bd4d5fe6716e82ed7d2efdb0a89186cdf6cc4cce787f6dd7f0498",
+  "reviewedFileSha256": "9d6345ec7555d09b1f5bb1a7fe05627372095233794f7246ad724db00a187b30",
+  "rowHashMethod": "sha256 of UTF-8 JSON with ensure_ascii=False, sort_keys=True, separators=(comma,colon)",
+  "sourceFileSha256": {
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9"
+  },
+  "decisions": [
+    {
+      "ref": "2:73",
+      "decision": "ACCEPT_MEANING_CLARIFICATION",
+      "reason": "اضربوه is a strike command, and ببعضها supplies the instrument. The old लगाओ could suggest mere application or contact. मारो with के एक टुकड़े से preserves both the action and instrument; मारे गए इंसान identifies the already slain man, so this does not introduce a new killing. Urdu مقتول کو مارو supports the repair. The unchanged resurrection, signs and purpose clauses remain complete.",
+      "completeArabicActuallyRead": "فَقُلْنَا ٱضْرِبُوهُ بِبَعْضِهَا ۚ كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ وَيُرِيكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
+      "completeJalandhariActuallyRead": "تو ہم نے کہا کہ اس بیل کا کوئی سا ٹکڑا مقتول کو مارو۔ اس طرح خدا مردوں کو زندہ کرتا ہے اور تم کو اپنی (قدرت کی) نشانیاں دکھاتا ہے تاکہ تم سمجھو",
+      "baselineFullAyahEasyActuallyRead": "तो हमने कहा, “गाय का एक टुकड़ा उस मारे गए इंसान को लगाओ।” इसी तरह अल्लाह मुरदों को ज़िंदा करता है और तुम्हें अपनी निशानियाँ दिखाता है, ताकि तुम समझो।",
+      "currentFullAyahEasyActuallyRead": "तो हमने कहा, “गाय के एक टुकड़े से उस मारे गए इंसान को मारो।” इसी तरह अल्लाह मुरदों को ज़िंदा करता है और तुम्हें अपनी निशानियाँ दिखाता है, ताकि तुम समझो।",
+      "baselineSummary": "इस घटना से दोबारा ज़िंदा करने की ताक़त दिखाई गई।",
+      "currentSummary": "इस घटना से दोबारा ज़िंदा करने की ताक़त दिखाई गई।",
+      "changesIndependentlyCompared": [
+        {
+          "path": "clauses[0].clauseHindi",
+          "before": "तो हमने कहा, “गाय का एक टुकड़ा उस मारे गए इंसान को लगाओ।”",
+          "after": "तो हमने कहा, “गाय के एक टुकड़े से उस मारे गए इंसान को मारो।”"
+        },
+        {
+          "path": "clauses[0].hindi[1][1]",
+          "before": "गाय का एक टुकड़ा",
+          "after": "गाय के एक टुकड़े से"
+        },
+        {
+          "path": "clauses[0].hindi[2][1]",
+          "before": " उस मारे गए इंसान को लगाओ।”",
+          "after": " उस मारे गए इंसान को मारो।”"
+        },
+        {
+          "path": "clauses[0].links[1][2]",
+          "before": "उस मारे गए इंसान को लगाओ",
+          "after": "उस मारे गए इंसान को मारो"
+        },
+        {
+          "path": "clauses[0].links[2][2]",
+          "before": "गाय का एक टुकड़ा",
+          "after": "गाय के एक टुकड़े से"
+        },
+        {
+          "path": "clauses[0].note",
+          "before": "इस हिस्से को साथ पढ़ो: तो हमने कहा, “गाय का एक टुकड़ा उस मारे गए इंसान को लगाओ।”",
+          "after": "इस हिस्से को साथ पढ़ो: तो हमने कहा, “गाय के एक टुकड़े से उस मारे गए इंसान को मारो।”"
+        },
+        {
+          "path": "fullAyahEasy",
+          "before": "तो हमने कहा, “गाय का एक टुकड़ा उस मारे गए इंसान को लगाओ।” इसी तरह अल्लाह मुरदों को ज़िंदा करता है और तुम्हें अपनी निशानियाँ दिखाता है, ताकि तुम समझो।",
+          "after": "तो हमने कहा, “गाय के एक टुकड़े से उस मारे गए इंसान को मारो।” इसी तरह अल्लाह मुरदों को ज़िंदा करता है और तुम्हें अपनी निशानियाँ दिखाता है, ताकि तुम समझो।"
+        }
+      ],
+      "beforeRowSha256": "952fda08880d9027c62501a069412bb7cbff9de17acd7facbfaa2b4055b938e0",
+      "afterRowSha256": "cd0090a4f2aacfe3f09267b4b8c33745619dc60a30d4f869d00d373c5cdc5811",
+      "detailedAlignmentRead": true,
+      "alignmentFinding": "Every current clause, note, link and Hindi span was read. Changed glosses and spans preserve the corresponding canonical word positions and reconstruct the paragraph."
+    },
+    {
+      "ref": "2:106",
+      "decision": "ACCEPT_CAUSATIVE_CLARIFICATION",
+      "reason": "The received canonical form ننسها is causative, as Jalandhari فراموش کرا دیتے ہیں makes explicit. भुलवा देते हैं avoids the possible reading that Allah himself forgets. Both alternatives, the better-or-similar replacement and the final question remain complete. The old भुला देते हैं can be used causatively in some contexts, so this is clarity rather than a claim that every use of the old phrase is wrong.",
+      "completeArabicActuallyRead": "۞ مَا نَنسَخْ مِنْ ءَايَةٍ أَوْ نُنسِهَا نَأْتِ بِخَيْرٍ مِّنْهَآ أَوْ مِثْلِهَآ ۗ أَلَمْ تَعْلَمْ أَنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+      "completeJalandhariActuallyRead": "ہم جس آیت کو منسوخ کر دیتے یا اسے فراموش کرا دیتے ہیں تو اس سے بہتر یا ویسی ہی اور آیت بھیج دیتے ہیں۔ کیا تم نہیں جانتے کہ خدا ہر بات پر قادر ہے",
+      "baselineFullAyahEasyActuallyRead": "हम जिस आयत का हुक्म हटाते हैं या उसे भुला देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं। क्या तुम नहीं जानते कि अल्लाह हर चीज़ कर सकता है?",
+      "currentFullAyahEasyActuallyRead": "हम जिस आयत का हुक्म हटाते हैं या उसे भुलवा देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं। क्या तुम नहीं जानते कि अल्लाह हर चीज़ कर सकता है?",
+      "baselineSummary": "अल्लाह अपने हुक्म की जगह जो लाता है, वह बेहतर या उसके जैसा होता है।",
+      "currentSummary": "अल्लाह अपने हुक्म की जगह जो लाता है, वह बेहतर या उसके जैसा होता है।",
+      "changesIndependentlyCompared": [
+        {
+          "path": "clauses[0].clauseHindi",
+          "before": "हम जिस आयत का हुक्म हटाते हैं या उसे भुला देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं।",
+          "after": "हम जिस आयत का हुक्म हटाते हैं या उसे भुलवा देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं।"
+        },
+        {
+          "path": "clauses[0].hindi[5][1]",
+          "before": " उसे भुला देते हैं,",
+          "after": " उसे भुलवा देते हैं,"
+        },
+        {
+          "path": "clauses[0].links[4][2]",
+          "before": "उसे भुला देते हैं",
+          "after": "उसे भुलवा देते हैं"
+        },
+        {
+          "path": "clauses[0].note",
+          "before": "इस हिस्से को साथ पढ़ो: हम जिस आयत का हुक्म हटाते हैं या उसे भुला देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं।",
+          "after": "इस हिस्से को साथ पढ़ो: हम जिस आयत का हुक्म हटाते हैं या उसे भुलवा देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं।"
+        },
+        {
+          "path": "fullAyahEasy",
+          "before": "हम जिस आयत का हुक्म हटाते हैं या उसे भुला देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं। क्या तुम नहीं जानते कि अल्लाह हर चीज़ कर सकता है?",
+          "after": "हम जिस आयत का हुक्म हटाते हैं या उसे भुलवा देते हैं, उससे बेहतर या वैसी ही आयत लाते हैं। क्या तुम नहीं जानते कि अल्लाह हर चीज़ कर सकता है?"
+        }
+      ],
+      "beforeRowSha256": "ef51f5125989e81a02eb938d877c26472ddde2840a771dd81e5fe4e530964fec",
+      "afterRowSha256": "7febe70de263b4636541a470f0c029bcc88e197df3aa0e3fc788897cdc13b51e",
+      "detailedAlignmentRead": true,
+      "alignmentFinding": "Every current clause, note, link and Hindi span was read. Changed glosses and spans preserve the corresponding canonical word positions and reconstruct the paragraph."
+    },
+    {
+      "ref": "2:221",
+      "decision": "ACCEPT_PRECISION_CLARIFICATION",
+      "reason": "The repeated terms مشركات/مشركة/مشركين/مشرك denote associating partners with Allah. साझी ठहराने explicitly preserves that scope in all four occurrences. The old पूजने wording was an intelligible simplification, so this is not classified as a proven omitted-clause error. Both sex-specific prohibitions, both until-belief conditions, both believing-slave comparisons, both preference concessions, the calls to fire versus paradise and forgiveness, divine permission and the final learning clause are preserved.",
+      "completeArabicActuallyRead": "وَلَا تَنكِحُوا۟ ٱلْمُشْرِكَٰتِ حَتَّىٰ يُؤْمِنَّ ۚ وَلَأَمَةٌ مُّؤْمِنَةٌ خَيْرٌ مِّن مُّشْرِكَةٍ وَلَوْ أَعْجَبَتْكُمْ ۗ وَلَا تُنكِحُوا۟ ٱلْمُشْرِكِينَ حَتَّىٰ يُؤْمِنُوا۟ ۚ وَلَعَبْدٌ مُّؤْمِنٌ خَيْرٌ مِّن مُّشْرِكٍ وَلَوْ أَعْجَبَكُمْ ۗ أُو۟لَٰٓئِكَ يَدْعُونَ إِلَى ٱلنَّارِ ۖ وَٱللَّهُ يَدْعُوٓا۟ إِلَى ٱلْجَنَّةِ وَٱلْمَغْفِرَةِ بِإِذْنِهِۦ ۖ وَيُبَيِّنُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ",
+      "completeJalandhariActuallyRead": "اور (مومنو) مشرک عورتوں سے جب تک کہ ایمان نہ لائیں نکاح نہ کرنا۔ کیونکہ مشرک عورت خواہ تم کو کیسی ہی بھلی لگے اس سے مومن لونڈی بہتر ہے۔ اور (اسی طرح) مشرک مرد جب تک ایمان نہ لائیں مومن عورتوں کو ان کو زوجیت میں نہ دینا کیونکہ مشرک (مرد) سے خواہ وہ تم کو کیسا ہی بھلا لگے مومن غلام بہتر ہے۔ یہ (مشرک لوگوں کو) دوزخ کی طرف بلاتے ہیں۔ اور خدا اپنی مہربانی سے بہشت اور بخشش کی طرف بلاتا ہے۔ اور اپنے حکم لوگوں سے کھول کھول کر بیان کرتا ہے تاکہ نصیحت حاصل کریں",
+      "baselineFullAyahEasyActuallyRead": "और अल्लाह के साथ दूसरों को पूजने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ। और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को पूजने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो। और अपनी औरतों की शादी अल्लाह के साथ दूसरों को पूजने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ। और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को पूजने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो। वे आग की ओर बुलाते हैं, और अल्लाह अपनी इजाज़त से जन्नत और माफ़ी की ओर बुलाता है। और वह लोगों के लिए अपनी आयतें साफ़ करता है ताकि वे सीख लें।",
+      "currentFullAyahEasyActuallyRead": "और अल्लाह के साथ दूसरों को साझी ठहराने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ। और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को साझी ठहराने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो। और अपनी औरतों की शादी अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ। और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो। वे आग की ओर बुलाते हैं, और अल्लाह अपनी इजाज़त से जन्नत और माफ़ी की ओर बुलाता है। और वह लोगों के लिए अपनी आयतें साफ़ करता है ताकि वे सीख लें।",
+      "baselineSummary": "शादी के चुनाव में बाहरी पसंद के ऊपर ईमान को रखा गया है।",
+      "currentSummary": "शादी के चुनाव में बाहरी पसंद के ऊपर ईमान को रखा गया है।",
+      "changesIndependentlyCompared": [
+        {
+          "path": "clauses[0].clauseHindi",
+          "before": "और अल्लाह के साथ दूसरों को पूजने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ।",
+          "after": "और अल्लाह के साथ दूसरों को साझी ठहराने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ।"
+        },
+        {
+          "path": "clauses[0].hindi[1][1]",
+          "before": " अल्लाह के साथ दूसरों को पूजने वाली औरतों से",
+          "after": " अल्लाह के साथ दूसरों को साझी ठहराने वाली औरतों से"
+        },
+        {
+          "path": "clauses[0].links[2][2]",
+          "before": "अल्लाह के साथ दूसरों को पूजने वाली औरतों से",
+          "after": "अल्लाह के साथ दूसरों को साझी ठहराने वाली औरतों से"
+        },
+        {
+          "path": "clauses[0].note",
+          "before": "इस हिस्से को साथ पढ़ो: और अल्लाह के साथ दूसरों को पूजने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ।",
+          "after": "इस हिस्से को साथ पढ़ो: और अल्लाह के साथ दूसरों को साझी ठहराने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ।"
+        },
+        {
+          "path": "clauses[1].clauseHindi",
+          "before": "और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को पूजने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो।",
+          "after": "और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को साझी ठहराने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो।"
+        },
+        {
+          "path": "clauses[1].hindi[3][1]",
+          "before": " अल्लाह के साथ दूसरों को पूजने वाली औरत",
+          "after": " अल्लाह के साथ दूसरों को साझी ठहराने वाली औरत"
+        },
+        {
+          "path": "clauses[1].links[4][2]",
+          "before": "अल्लाह के साथ दूसरों को पूजने वाली औरत",
+          "after": "अल्लाह के साथ दूसरों को साझी ठहराने वाली औरत"
+        },
+        {
+          "path": "clauses[1].note",
+          "before": "इस हिस्से को साथ पढ़ो: और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को पूजने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो।",
+          "after": "इस हिस्से को साथ पढ़ो: और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को साझी ठहराने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो।"
+        },
+        {
+          "path": "clauses[2].clauseHindi",
+          "before": "और अपनी औरतों की शादी अल्लाह के साथ दूसरों को पूजने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ।",
+          "after": "और अपनी औरतों की शादी अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ।"
+        },
+        {
+          "path": "clauses[2].hindi[2][1]",
+          "before": " अल्लाह के साथ दूसरों को पूजने वाले मर्दों से",
+          "after": " अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्दों से"
+        },
+        {
+          "path": "clauses[2].links[2][2]",
+          "before": "अल्लाह के साथ दूसरों को पूजने वाले मर्दों से",
+          "after": "अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्दों से"
+        },
+        {
+          "path": "clauses[2].note",
+          "before": "इस हिस्से को साथ पढ़ो: और अपनी औरतों की शादी अल्लाह के साथ दूसरों को पूजने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ।",
+          "after": "इस हिस्से को साथ पढ़ो: और अपनी औरतों की शादी अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ।"
+        },
+        {
+          "path": "clauses[3].clauseHindi",
+          "before": "और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को पूजने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो।",
+          "after": "और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो।"
+        },
+        {
+          "path": "clauses[3].hindi[3][1]",
+          "before": " अल्लाह के साथ दूसरों को पूजने वाले मर्द",
+          "after": " अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्द"
+        },
+        {
+          "path": "clauses[3].links[4][2]",
+          "before": "अल्लाह के साथ दूसरों को पूजने वाले मर्द",
+          "after": "अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्द"
+        },
+        {
+          "path": "clauses[3].note",
+          "before": "इस हिस्से को साथ पढ़ो: और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को पूजने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो।",
+          "after": "इस हिस्से को साथ पढ़ो: और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो।"
+        },
+        {
+          "path": "fullAyahEasy",
+          "before": "और अल्लाह के साथ दूसरों को पूजने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ। और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को पूजने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो। और अपनी औरतों की शादी अल्लाह के साथ दूसरों को पूजने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ। और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को पूजने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो। वे आग की ओर बुलाते हैं, और अल्लाह अपनी इजाज़त से जन्नत और माफ़ी की ओर बुलाता है। और वह लोगों के लिए अपनी आयतें साफ़ करता है ताकि वे सीख लें।",
+          "after": "और अल्लाह के साथ दूसरों को साझी ठहराने वाली औरतों से तब तक शादी मत करो जब तक वे ईमान न लाएँ। और ईमान वाली ग़ुलाम औरत अल्लाह के साथ दूसरों को साझी ठहराने वाली औरत से बेहतर है, भले ही वह तुम्हें पसंद हो। और अपनी औरतों की शादी अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्दों से तब तक मत करो जब तक वे ईमान न लाएँ। और ईमान वाला ग़ुलाम अल्लाह के साथ दूसरों को साझी ठहराने वाले मर्द से बेहतर है, भले ही वह तुम्हें पसंद हो। वे आग की ओर बुलाते हैं, और अल्लाह अपनी इजाज़त से जन्नत और माफ़ी की ओर बुलाता है। और वह लोगों के लिए अपनी आयतें साफ़ करता है ताकि वे सीख लें।"
+        }
+      ],
+      "beforeRowSha256": "96d5f500989cc31506cd63de464e21074866cba0c899a658fa37cb5065b38a9c",
+      "afterRowSha256": "93e03542e0bd42881207a98b9d505d6f34443bc984341b819142b7129a3e7dda",
+      "detailedAlignmentRead": true,
+      "alignmentFinding": "Every current clause, note, link and Hindi span was read. Changed glosses and spans preserve the corresponding canonical word positions and reconstruct the paragraph."
+    },
+    {
+      "ref": "2:239",
+      "decision": "ACCEPT_SUMMARY_AMBIGUITY_REPAIR",
+      "reason": "The old नमाज़ की छूट could suggest being excused from prayer itself. The new summary states the permitted manner during fear: on foot or riding. This agrees with فرجالا أو ركبانا and Jalandhari, while keeping the return to the taught manner after safety. The main paragraph and its aligned clauses remain unchanged.",
+      "completeArabicActuallyRead": "فَإِنْ خِفْتُمْ فَرِجَالًا أَوْ رُكْبَانًا ۖ فَإِذَآ أَمِنتُمْ فَٱذْكُرُوا۟ ٱللَّهَ كَمَا عَلَّمَكُم مَّا لَمْ تَكُونُوا۟ تَعْلَمُونَ",
+      "completeJalandhariActuallyRead": "اگر تم خوف کی حالت میں ہو تو پیادے یا سوار (جس حال میں ہو نماز پڑھ لو) پھر جب امن (واطمینان) ہوجائے تو جس طریق سے خدا نے تم کو سکھایا ہے جو تم پہلے نہیں جانتے تھے خدا کو یاد کرو",
+      "baselineFullAyahEasyActuallyRead": "फिर अगर ख़तरे में हो, तो पैदल या सवारी पर ही नमाज़ पढ़ लो। फिर जब ख़तरे से सुरक्षित हो जाओ, तो अल्लाह को याद करो, जैसे उसने तुम्हें सिखाया है जो पहले तुम नहीं जानते थे।",
+      "currentFullAyahEasyActuallyRead": "फिर अगर ख़तरे में हो, तो पैदल या सवारी पर ही नमाज़ पढ़ लो। फिर जब ख़तरे से सुरक्षित हो जाओ, तो अल्लाह को याद करो, जैसे उसने तुम्हें सिखाया है जो पहले तुम नहीं जानते थे।",
+      "baselineSummary": "ख़तरे में नमाज़ की छूट है; अमन मिले तो सिखाया हुआ तरीक़ा अपनाओ।",
+      "currentSummary": "ख़तरे में पैदल चलते हुए या सवारी पर नमाज़ पढ़ने की छूट है; अमन मिले तो सिखाया हुआ तरीक़ा अपनाओ।",
+      "changesIndependentlyCompared": [
+        {
+          "path": "teacherSummary",
+          "before": "ख़तरे में नमाज़ की छूट है; अमन मिले तो सिखाया हुआ तरीक़ा अपनाओ।",
+          "after": "ख़तरे में पैदल चलते हुए या सवारी पर नमाज़ पढ़ने की छूट है; अमन मिले तो सिखाया हुआ तरीक़ा अपनाओ।"
+        }
+      ],
+      "beforeRowSha256": "1c185e5144797f6c677d9341ec3b53372720a2d3fd5f6ad8b7e5fbb8a11c857a",
+      "afterRowSha256": "df7c3241433ed377282d0e70dacf41ef5d43051743ba24ce52518a6be32de417",
+      "detailedAlignmentRead": false,
+      "alignmentFinding": "Summary-only change; clause texts and notes read. Full existing alignment was structurally checked, without claiming a new semantic reading of every unchanged word link."
+    },
+    {
+      "ref": "2:271",
+      "decision": "ACCEPT_SOURCE_BOUND_SUMMARY",
+      "reason": "The new summary preserves the good status of public charity, the preference for secretly giving it to the poor, and expiation of some sins. It agrees with the main paragraph and Arabic مِن سيئاتكم. The old sentence about dignity and intention was an interpretive application; this review does not label that application intrinsically false. The edit replaces it with a summary of the verse’s actual stated points. Main paragraph and alignment remain unchanged.",
+      "completeArabicActuallyRead": "إِن تُبْدُوا۟ ٱلصَّدَقَٰتِ فَنِعِمَّا هِىَ ۖ وَإِن تُخْفُوهَا وَتُؤْتُوهَا ٱلْفُقَرَآءَ فَهُوَ خَيْرٌ لَّكُمْ ۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمْ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
+      "completeJalandhariActuallyRead": "اگر تم خیرات ظاہر دو تو وہ بھی خوب ہے اور اگر پوشیدہ دو اور دو بھی اہل حاجت کو تو وہ خوب تر ہے اور (اس طرح کا دینا) تمہارے گناہوں کو بھی دور کردے گا۔ اور خدا کو تمہارے سب کاموں کی خبر ہے",
+      "baselineFullAyahEasyActuallyRead": "अगर सदक़े खुलकर दो, तो यह अच्छा है। और अगर उन्हें छिपाओ और ज़रूरतमंदों को दो, तो यह तुम्हारे लिए और बेहतर है। और वह तुम्हारी बुराइयों में से कुछ तुमसे मिटा देगा। और अल्लाह जो तुम करते हो, उसकी ख़बर रखता है।",
+      "currentFullAyahEasyActuallyRead": "अगर सदक़े खुलकर दो, तो यह अच्छा है। और अगर उन्हें छिपाओ और ज़रूरतमंदों को दो, तो यह तुम्हारे लिए और बेहतर है। और वह तुम्हारी बुराइयों में से कुछ तुमसे मिटा देगा। और अल्लाह जो तुम करते हो, उसकी ख़बर रखता है।",
+      "baselineSummary": "छिपकर मदद करना लेने वाले की इज़्ज़त और देने वाले की नीयत सँभालता है।",
+      "currentSummary": "खुलकर सदक़ा देना अच्छा है, लेकिन ज़रूरतमंद को छिपकर देना बेहतर है। अल्लाह इससे कुछ गुनाह मिटा देता है।",
+      "changesIndependentlyCompared": [
+        {
+          "path": "teacherSummary",
+          "before": "छिपकर मदद करना लेने वाले की इज़्ज़त और देने वाले की नीयत सँभालता है।",
+          "after": "खुलकर सदक़ा देना अच्छा है, लेकिन ज़रूरतमंद को छिपकर देना बेहतर है। अल्लाह इससे कुछ गुनाह मिटा देता है।"
+        }
+      ],
+      "beforeRowSha256": "45e02c2bd78367f8a15d5714ee3c6677024dc80c22e0585e67ef6d1e2d31bb2d",
+      "afterRowSha256": "84d43c23ed32b9f1843dc5951705e546b51294114ce74e5dfcffe2211190f3c7",
+      "detailedAlignmentRead": false,
+      "alignmentFinding": "Summary-only change; clause texts and notes read. Full existing alignment was structurally checked, without claiming a new semantic reading of every unchanged word link."
+    }
+  ],
+  "verification": {
+    "check": "STRUCTURE_ONLY_NOT_SCHOLARLY_APPROVAL",
+    "method": "Existing validator check_row on the five reviewed rows against canonical_words; no build or generation performed.",
+    "ayahs": 5,
+    "clauses": 16,
+    "groups": 100,
+    "pendingClauses": 0
+  },
+  "limitations": [
+    "This is an independent AI editorial cross-review, not a human scholarly certification.",
+    "Only the five named changed rows were independently reread here; full first-ten-surah coverage is documented in the separate authoring ledgers.",
+    "2:221 is accepted as a precision clarification and 2:271 as a more directly sourced summary, not falsely counted as proof that every former wording was semantically invalid."
+  ],
+  "sourceEditsByThisCrossReviewer": false
+}

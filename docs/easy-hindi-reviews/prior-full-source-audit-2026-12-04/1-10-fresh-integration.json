@@ -1,0 +1,383 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-04",
+  "editionVersion": "1.3.1",
+  "baseCommit": "f172ea7479956895045310f427595b9d2011db11",
+  "baseTree": "d0eb8d94230666fc529338ec4495b6d0d1a074c0",
+  "status": "PASS_LOCAL_INTEGRATION_GITHUB_CI_PENDING",
+  "method": "Fresh full Arabic, full Jalandhari Urdu and current Hindi verse/summary reading of every ayah in1–10, followed by independent AI cross-review of all actual changed rows and exact-byte integration checks. Structural validation is separately described and is not claimed as semantic reading.",
+  "readCoverage": [
+    {
+      "ledger": "1-10-fresh-audit-001-002.json",
+      "uniqueAssignedReadAyahs": 293
+    },
+    {
+      "ledger": "1-10-fresh-audit-003-004.json",
+      "uniqueAssignedReadAyahs": 376
+    },
+    {
+      "ledger": "1-10-fresh-audit-005-007.json",
+      "uniqueAssignedReadAyahs": 391
+    },
+    {
+      "ledger": "1-10-fresh-audit-007-root-assist.json",
+      "uniqueAssignedReadAyahs": 100
+    },
+    {
+      "ledger": "1-10-fresh-audit-008-010.json",
+      "uniqueAssignedReadAyahs": 313
+    }
+  ],
+  "uniqueReadAyahs": 1473,
+  "changedAyahs": 30,
+  "changedMainParagraphs": 19,
+  "summaryOrNoteOnlyAyahs": 11,
+  "unmodifiedAyahRowsInScope": 1443,
+  "perSurah": [
+    {
+      "surah": 1,
+      "ayahsRead": 7,
+      "changedRows": 0,
+      "changedMainParagraphs": 0
+    },
+    {
+      "surah": 2,
+      "ayahsRead": 286,
+      "changedRows": 5,
+      "changedMainParagraphs": 3
+    },
+    {
+      "surah": 3,
+      "ayahsRead": 200,
+      "changedRows": 4,
+      "changedMainParagraphs": 2
+    },
+    {
+      "surah": 4,
+      "ayahsRead": 176,
+      "changedRows": 3,
+      "changedMainParagraphs": 1
+    },
+    {
+      "surah": 5,
+      "ayahsRead": 120,
+      "changedRows": 2,
+      "changedMainParagraphs": 2
+    },
+    {
+      "surah": 6,
+      "ayahsRead": 165,
+      "changedRows": 4,
+      "changedMainParagraphs": 4
+    },
+    {
+      "surah": 7,
+      "ayahsRead": 206,
+      "changedRows": 5,
+      "changedMainParagraphs": 5
+    },
+    {
+      "surah": 8,
+      "ayahsRead": 75,
+      "changedRows": 1,
+      "changedMainParagraphs": 0
+    },
+    {
+      "surah": 9,
+      "ayahsRead": 129,
+      "changedRows": 5,
+      "changedMainParagraphs": 2
+    },
+    {
+      "surah": 10,
+      "ayahsRead": 109,
+      "changedRows": 1,
+      "changedMainParagraphs": 0
+    }
+  ],
+  "independentCrossReviews": [
+    "fresh-cross-review-root.json",
+    "1-10-fresh-cross-review-003-004-008-010.json",
+    "1-10-fresh-cross-review-005-007.json"
+  ],
+  "independentCrossReviewedChangedRows": 30,
+  "allReviewedRowAndFileHashesMatchFinalSource": true,
+  "changes": [
+    {
+      "ref": "2:73",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "952fda08880d9027c62501a069412bb7cbff9de17acd7facbfaa2b4055b938e0",
+      "afterRowSha256": "cd0090a4f2aacfe3f09267b4b8c33745619dc60a30d4f869d00d373c5cdc5811"
+    },
+    {
+      "ref": "2:106",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "ef51f5125989e81a02eb938d877c26472ddde2840a771dd81e5fe4e530964fec",
+      "afterRowSha256": "7febe70de263b4636541a470f0c029bcc88e197df3aa0e3fc788897cdc13b51e"
+    },
+    {
+      "ref": "2:221",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "96d5f500989cc31506cd63de464e21074866cba0c899a658fa37cb5065b38a9c",
+      "afterRowSha256": "93e03542e0bd42881207a98b9d505d6f34443bc984341b819142b7129a3e7dda"
+    },
+    {
+      "ref": "2:239",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "1c185e5144797f6c677d9341ec3b53372720a2d3fd5f6ad8b7e5fbb8a11c857a",
+      "afterRowSha256": "df7c3241433ed377282d0e70dacf41ef5d43051743ba24ce52518a6be32de417"
+    },
+    {
+      "ref": "2:271",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "45e02c2bd78367f8a15d5714ee3c6677024dc80c22e0585e67ef6d1e2d31bb2d",
+      "afterRowSha256": "84d43c23ed32b9f1843dc5951705e546b51294114ce74e5dfcffe2211190f3c7"
+    },
+    {
+      "ref": "3:15",
+      "mainParagraphChanged": true,
+      "summaryChanged": true,
+      "beforeRowSha256": "d83f837e024f2431f1533cd9e6f31c8adaf13285b60c94a02768c8661b096ff1",
+      "afterRowSha256": "f6ad8d54c787b79ef4c40ec68975efb27e832233cc2dff7f89e28d4682e61692"
+    },
+    {
+      "ref": "3:34",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "49da3869f02be710407b197fdf1d7cd6eb4644f5ba7052a39cdb35616f240d34",
+      "afterRowSha256": "854b367899522b6342ac8aac49720d71a4ecdf83be24e81820ce50bf97777952"
+    },
+    {
+      "ref": "3:48",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "0a4f1e5c05783c1df30fec81a1139078891ab5c6d12a41368d18c55c6f22bf78",
+      "afterRowSha256": "3ef072b5da5422288142889e70a6ae6c4ac2dd876e80eb021f3d5d7655563ba9"
+    },
+    {
+      "ref": "3:180",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "dbdefcc190ef18935928d1fb2924494744f28db71d7e02bb2ff0f4a972010e7f",
+      "afterRowSha256": "248e5a3175ecd321c68259fbcea397073bb6eb8e057f4b7a0eb80176c0a47568"
+    },
+    {
+      "ref": "4:74",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "4e9205eb490ecb8581bf761b2dfb25b3b2a4b5213349354fd24aa6adec6cceb6",
+      "afterRowSha256": "df7b9dadd26dfae4760f946e4e0e14122bfbedef2d03b2d05e0446aa0bb5cda1"
+    },
+    {
+      "ref": "4:94",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "f0a73188debbd6383dcc32eb178e2ffe568e108b870437a7822000bbd6891b08",
+      "afterRowSha256": "45f3e0a859268d056ecb944afb9e4a76685fb322bc5fab4fa1ed64999c677efb"
+    },
+    {
+      "ref": "4:168",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "e8c604655d02b65a9ccfff623a5c54abf138f333bdf3abd19cb6af86f7e1837f",
+      "afterRowSha256": "5678f5fb2b845ba55710a629f16d16e1f530a0a3153c25280068cc1af5a3b815"
+    },
+    {
+      "ref": "5:72",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "4e0eee72a3bf9178edcef16b58e6b5b7d2ba40a49cd2b7b389bdad603c1f3782",
+      "afterRowSha256": "1a1bb24c07c894b88e8616ac2397c311c02cf0a4cfbfda3fa9666cbce5ee8455"
+    },
+    {
+      "ref": "5:103",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "010f373c983445a601ea136509ab8cb4c768d2d74f5441d5da9182c7502695b7",
+      "afterRowSha256": "78bc429e2273862f3b90c4ececf708a6665500a2d348fbddb2809266a03ae7ca"
+    },
+    {
+      "ref": "6:9",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "7bdaed5992c94d5366f27d2c5fe8f1c77b944ec0ce5ece4c5b534a8c17918217",
+      "afterRowSha256": "3c8e9b724254e4ef95b6429bb84ccd3f36e2b68526c64c8660b641a2618b7ab3"
+    },
+    {
+      "ref": "6:14",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "355b96a504857d37ddce1d83d400a9b540f7b4ab8233db636de1071d4eb18126",
+      "afterRowSha256": "37b626f7764effbc0319db27756ae236661b2848e40627e3b78d497d706c2d17"
+    },
+    {
+      "ref": "6:112",
+      "mainParagraphChanged": true,
+      "summaryChanged": true,
+      "beforeRowSha256": "1d195bcce0b308fc876d0eb5e77309ad57a5123d9c989de407d1d8d539c3dcfe",
+      "afterRowSha256": "e36d402286920a5eff2b318f79a6bf1b0e096cf374326ab0bc16efc8b85f0172"
+    },
+    {
+      "ref": "6:134",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "7bdf0aaa8c318d82a9881c4cb0a588cfdca2e0ca19a210f27f1ec0ada95c85f2",
+      "afterRowSha256": "9782ebaddb88c95cb120ef1865d0c8013696a14c9523aece843af8c350ae3159"
+    },
+    {
+      "ref": "7:77",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "6187337f044502d8c3bf52359edec9fa4fa343a9e449a30a8073e3a1ff5e855a",
+      "afterRowSha256": "7d9f47ce4b219e9dabf0d4fc1cd06e737c46dcb4218311b7e7dc8ac53c8dbb6c"
+    },
+    {
+      "ref": "7:103",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "f039a9b58e614a0d22ebc41fb356fb0d61d8161bcbf0f84b5e11415277a80e92",
+      "afterRowSha256": "27c7d64ba2a188e0ea3dc3c23798839e974e99c7f5ca45f82c82840f0729d30d"
+    },
+    {
+      "ref": "7:111",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "cbcda463a97a2e0b1c7d1842cff1435f2b014d36fae84f726a8d98221f29b125",
+      "afterRowSha256": "e9b69a255985672cd21702cd69b6d4dfa1d2d587da2ba31808e7631d975fcfae"
+    },
+    {
+      "ref": "7:163",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "198b76b7573e9f2f456bb4e180c89a51cbea18128d30069daf639335d05d21c5",
+      "afterRowSha256": "941ba089196e3211f1c5434f0f8db7f741c428222d3cdced6df51a7b5407310e"
+    },
+    {
+      "ref": "7:206",
+      "mainParagraphChanged": true,
+      "summaryChanged": true,
+      "beforeRowSha256": "a944bb15a897423b1be38b86dd7742c9e57825705b50e4aef1c2a5c53dc05827",
+      "afterRowSha256": "2d6cda00e3314f798485460f2a839b88c32af93557ef38b02e457062ae724e60"
+    },
+    {
+      "ref": "8:69",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "ceff9d95d0b14dee987115a6fea37695d395feccf450832c635bea329513c13e",
+      "afterRowSha256": "94897f85d352fa93b740584f5426ea0faa08ac859b5719eb01e8920ea45470ac"
+    },
+    {
+      "ref": "9:12",
+      "mainParagraphChanged": true,
+      "summaryChanged": true,
+      "beforeRowSha256": "a36e2f4a6d74d78f933f0cd0751179558e6737c7572c5c92dd00ad1d9c9e350d",
+      "afterRowSha256": "053f422ff178721eb1afd3c0113f7bd79856e3a6695f6fc882d81be1d6206702"
+    },
+    {
+      "ref": "9:15",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "2ddb292993c283280af68f98f0d668a7c657568a75d57745e2f78826de7539e8",
+      "afterRowSha256": "0a691bb4fd63e5c8c874df3fa2a8a0d052f838096a3ccdd1bcf3fbda4b7ffbb5"
+    },
+    {
+      "ref": "9:53",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "62d1b6aafd4e8a69226338eee3193977343566d19d09384b95aff4b2e8cf85c6",
+      "afterRowSha256": "e4af93e01e5487028ed4189e78bb304860fa2e028e3306d8a767a3d90ceb1059"
+    },
+    {
+      "ref": "9:57",
+      "mainParagraphChanged": true,
+      "summaryChanged": false,
+      "beforeRowSha256": "7fdc5dccaa1e197baeae17c26a6ef86986094cffcc14619bb0ac322fda0c2739",
+      "afterRowSha256": "f91a6ab6813998e5ea7cbda384520f1a36fe9538995af3c35d2eab9ec73c0a90"
+    },
+    {
+      "ref": "9:127",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "15249c433d63f5becbea8a2419df5ede7c15021fa754d8ef31abd509b368d696",
+      "afterRowSha256": "56248fbb56dc81e4577beb71cd38b646fd31af0aff53932340bdc48b0eaa4d5c"
+    },
+    {
+      "ref": "10:6",
+      "mainParagraphChanged": false,
+      "summaryChanged": true,
+      "beforeRowSha256": "8308bd5573768ad68db826f3525a9b1de654c8a60134a51222e100762ad9950e",
+      "afterRowSha256": "607a036470a658460243432eb61bdf74cd9bdc17f51591eb7f81317da3981dc4"
+    }
+  ],
+  "freshSourceRetrieval": "docs/easy-hindi-reviews/1-10-fresh-source-retrieval.json",
+  "runtimeValidation": {
+    "clauses": 13018,
+    "groups": 72947,
+    "pendingClauses": 0,
+    "ayahs": 6236
+  },
+  "alignmentRegressionTests": 21,
+  "canonicalAyahs": 6236,
+  "canonicalBodyWords": 77433,
+  "protectedFiles": {
+    "count": 326,
+    "allByteIdenticalToBaseline": true,
+    "scope": "All editable/runtime/export surahs11–114, accepted Fatiha runtime/export, canonical Tanzil source and all archived translation files."
+  },
+  "sourceRuntimeExportChangedRefSetsEqual": true,
+  "artifactSha256": {
+    "source-vault/easy-hindi/surah-002.json": "9d6345ec7555d09b1f5bb1a7fe05627372095233794f7246ad724db00a187b30",
+    "source-vault/easy-hindi/surah-003.json": "49aa30a69a79fc115506cb6da309d48c0e2e4b2044e302bc064ac7fe9ac71521",
+    "source-vault/easy-hindi/surah-004.json": "a1ea159c9c28a7ac0e509af808bb9c320c03e57d10b9ae2dc7400cd74f7a331d",
+    "source-vault/easy-hindi/surah-005.json": "a4e01391aeeab85858cbbfcec81fed33e88d2dcbce6b3c0ffdd8923fbebb53a9",
+    "source-vault/easy-hindi/surah-006.json": "88c2a909ebbe02159814789f5202439fdc783c6ccafd7c1027125049a46c0433",
+    "source-vault/easy-hindi/surah-007.json": "2a0946b6ddec0c9056c6a161f995052471d81573b0415c2406f71edd88169d2b",
+    "source-vault/easy-hindi/surah-008.json": "05f9de245a193912ddd6657367d5b6fddf2b64b0af07bc531401eda08e564dc5",
+    "source-vault/easy-hindi/surah-009.json": "ea4fdbff451af44ff2d82708fd8f253a19d17dd88844bdcc37329108acb226ab",
+    "source-vault/easy-hindi/surah-010.json": "c43606195c3b62206f10e384ae5df61aedba38743cae2cdc83e431f23c96ab5c",
+    "app/src/main/assets/easy-hindi/002.json": "c873f80ed3d9b9195810761980bd59c1a3f599ea1f741619c78a9ba5054542cf",
+    "app/src/main/assets/easy-hindi/003.json": "22fdd9e30a2abc9148f3d6445c04273d945e5c0541a188c390143649b4514a96",
+    "app/src/main/assets/easy-hindi/004.json": "92e185d2c5baf32e74326ddc159c19a3d6216cfca2f0b53fcfd0f2a0d2f89c8d",
+    "app/src/main/assets/easy-hindi/005.json": "2475b83f68285ffc896b56cb0a3fe35315d81ea0ed5f1dbe885c040320a4a4a4",
+    "app/src/main/assets/easy-hindi/006.json": "f8c91e772155c05a840f545585ad685bd33609b9da8b41195ba762bb0710f32b",
+    "app/src/main/assets/easy-hindi/007.json": "5e7f9f6528fd67b128f271175e5860bc6d82f72162dee75cef3e2f7d9ac1eff4",
+    "app/src/main/assets/easy-hindi/008.json": "465d587c9f0236ce9eee1444021c5c1f250af0bc4de9a5f2ccab775cc46cd174",
+    "app/src/main/assets/easy-hindi/009.json": "d737ec200defe2f0b8bf2b11516260980471d4b3fe59154dbfb859c6e7953e9a",
+    "app/src/main/assets/easy-hindi/010.json": "f97df63745087cfa40c4fa090b42bb7deaf53add7fc6920d4d99638b71fe156f",
+    "data/easy-hindi/002.json": "4557a3bddb326f6021d69412b4dde4e4a0c596f075988f347d52b8feb889042f",
+    "data/easy-hindi/003.json": "15975d9ea71621deb2f37bce15af2db35a524b3f8e3664e3beeaa59122cd8a77",
+    "data/easy-hindi/004.json": "c32ea0700b80717d1352ee8b09ed9aec57e234daac980c6fd3d213e5ab7318b3",
+    "data/easy-hindi/005.json": "35504398b3e773912084e48d6bd8fe6926856ef291007b5fcf2ec904d42b5ae8",
+    "data/easy-hindi/006.json": "593197b5b6ade5d7f7ee22f4fb63149cb38dffd6c217d7aac7a1ccd03ee6caf8",
+    "data/easy-hindi/007.json": "a45410789f84cb99378f3098e77392183be98c7c8d52d1981877de0c31e15688",
+    "data/easy-hindi/008.json": "1921d854a6da8c6af0edd931bf6ea381109b1ee910629d7f7b415d88a57b6a26",
+    "data/easy-hindi/009.json": "2083273824a50987a4d5293f66a6bf55e9998f5dadf2f8447b99108e58780caf",
+    "data/easy-hindi/010.json": "dbd858f631fdec4cf0b00babfd10b80c7cb50767e4553608cc3ffde2b48b6c84",
+    "app/src/main/assets/easy-hindi/manifest.json": "f4563611648e22738a8a60c9f606c05118c35a53d96e0c3655968cf59c15341b",
+    "data/easy-hindi/manifest.json": "f4563611648e22738a8a60c9f606c05118c35a53d96e0c3655968cf59c15341b"
+  },
+  "reviewLedgerSha256": {
+    "1-10-fresh-audit-001-002.json": "71101c3ca6efb56ccdad0206b7e4b4f52b10fadabd1377b79033177be87af70f",
+    "1-10-fresh-audit-003-004.json": "a398b99f233e628794f6e801631415dc7894de4f831987752fc81ac9040d353a",
+    "1-10-fresh-audit-005-007.json": "3ec83b8802365fa26df1d2b197b755e9b8aff19a104d55c686f968d0ba981ffd",
+    "1-10-fresh-audit-007-root-assist.json": "c010457b1213ad721429e43a8550fcee50ce6797e3a674bbd38451c73e3696a6",
+    "1-10-fresh-audit-008-010.json": "9169c9a153898728a3159dc68647e6cb8d15ceb3e28853875c2d0dd21ee20ba7",
+    "fresh-cross-review-root.json": "4ec920f18e9c158b803cfa8d2e1fb1cf85ee9a19d5e101484722b35303ac9fe3",
+    "1-10-fresh-cross-review-003-004-008-010.json": "00b47852cac7bbe5e7d0f17ff36ee1bfc3c45bba142890d19205f030301b1170",
+    "1-10-fresh-cross-review-005-007.json": "936f639b13487a4c1aa39b176838623cfd0926fdae202f5fba5b6555d5bff3e4"
+  },
+  "limits": [
+    "Independent AI review, not human scholarly certification.",
+    "The fresh semantic reread covers1–10; this audit does not claim a fresh reread of11–114.",
+    "Unchanged individual lexical glosses were structurally validated; this is not a claim that every unchanged word-level dictionary note was independently reread.",
+    "JVM and Android packaging/lint outcomes must be read from the later exact-commit GitHub workflow. No device/emulator test was performed."
+  ],
+  "fullOfflineContentRebuildLocal": "PASS",
+  "immutableSourceTranslationRowsVerified": 31180,
+  "canonicalQuranAyahsVerified": 6236
+}

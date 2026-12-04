@@ -1,0 +1,1133 @@
+{
+  "schema": 1,
+  "status": "COMPLETE_SOURCE_COMPARISON_CROSS_REVIEW_AND_LOCAL_INTEGRATION",
+  "baselineCommit": "f172ea7479956895045310f427595b9d2011db11",
+  "scope": {
+    "surahs": [
+      5,
+      6,
+      7
+    ],
+    "expectedAyahs": 491,
+    "initialAssignedAyahs": 491,
+    "expectedDirectlyReadAyahsAfterReallocation": 391,
+    "directAssignment": [
+      "5:1–5:120",
+      "6:1–6:165",
+      "7:101–7:206"
+    ],
+    "parentDirectReadAssignment": "7:1–7:100 (parent took over before this reviewer began surah7)",
+    "actuallyDirectlyReadAssignedAyahs": 391,
+    "targetedAdditionalAyahs": [
+      "7:77"
+    ],
+    "directReadUniqueIncludingTargetedAdditionalAyahs": 392,
+    "combinedScopeCoverageExplanation": "This reviewer directly read all5:1–120,6:1–165,7:101–206 (391 assigned ayahs), plus independently assessed7:77. Parent directly read7:1–100 (100 ayahs). The combined scope is491 unique ayahs, not492, because7:77 overlaps. Parent coverage is recorded separately; this ledger does not claim this reviewer read7:1–100 in full."
+  },
+  "method": "Fresh direct reading of every current fullAyahEasy with full archived Fateh Muhammad Jalandhari Urdu and canonical Tanzil Arabic in bounded chunks; independent archived English/Hindi consulted for genuine ambiguity. This is an AI semantic audit, not scholarly certification.",
+  "inputSha256": {
+    "source-vault/easy-hindi/surah-005.json": "c28f5e0ca71167f964902f024774afeac6b9ba66a44563cee077c243c18b7d0e",
+    "source-vault/easy-hindi/surah-006.json": "43ca051fec84e97b7595ac66b63d2c45e994d319450dc34f5d780ef59649cccd",
+    "source-vault/easy-hindi/surah-007.json": "bdadb240fee3c6b9555abf2f7b3aab33e1a52f107ed5a1699bb4227eb02b0312"
+  },
+  "referenceSha256": {
+    "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9",
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/translations/english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439",
+    "source-vault/translations/hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a"
+  },
+  "readRanges": [
+    {
+      "surah": 5,
+      "startAyah": 1,
+      "endAyah": 10,
+      "refs": [
+        "5:1",
+        "5:2",
+        "5:3",
+        "5:4",
+        "5:5",
+        "5:6",
+        "5:7",
+        "5:8",
+        "5:9",
+        "5:10"
+      ],
+      "read": "Full current easy Hindi, full Jalandhari Urdu, full canonical Arabic directly read together; all participants, negations, restrictions and lists compared.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 5,
+      "startAyah": 11,
+      "endAyah": 20,
+      "refs": [
+        "5:11",
+        "5:12",
+        "5:13",
+        "5:14",
+        "5:15",
+        "5:16",
+        "5:17",
+        "5:18",
+        "5:19",
+        "5:20"
+      ],
+      "read": "Full current easy Hindi, full Jalandhari Urdu, full canonical Arabic directly read together; all participants, negations, restrictions and lists compared.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 5,
+      "startAyah": 21,
+      "endAyah": 35,
+      "refs": [
+        "5:21",
+        "5:22",
+        "5:23",
+        "5:24",
+        "5:25",
+        "5:26",
+        "5:27",
+        "5:28",
+        "5:29",
+        "5:30",
+        "5:31",
+        "5:32",
+        "5:33",
+        "5:34",
+        "5:35"
+      ],
+      "read": "Full current easy Hindi, full Jalandhari Urdu, full canonical Arabic directly read together; comparison included every participant, negation, condition, list, attribution and pronoun.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 5,
+      "startAyah": 36,
+      "endAyah": 45,
+      "refs": [
+        "5:36",
+        "5:37",
+        "5:38",
+        "5:39",
+        "5:40",
+        "5:41",
+        "5:42",
+        "5:43",
+        "5:44",
+        "5:45"
+      ],
+      "read": "Full current easy Hindi, full Jalandhari Urdu, full canonical Arabic directly read together; comparison included every participant, negation, condition, list, attribution and pronoun.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 5,
+      "startAyah": 46,
+      "endAyah": 60,
+      "refs": [
+        "5:46",
+        "5:47",
+        "5:48",
+        "5:49",
+        "5:50",
+        "5:51",
+        "5:52",
+        "5:53",
+        "5:54",
+        "5:55",
+        "5:56",
+        "5:57",
+        "5:58",
+        "5:59",
+        "5:60"
+      ],
+      "read": "Full current easy Hindi, full Jalandhari Urdu, full canonical Arabic directly read together; comparison included every participant, negation, condition, list, attribution and pronoun.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 5,
+      "startAyah": 61,
+      "endAyah": 75,
+      "refs": [
+        "5:61",
+        "5:62",
+        "5:63",
+        "5:64",
+        "5:65",
+        "5:66",
+        "5:67",
+        "5:68",
+        "5:69",
+        "5:70",
+        "5:71",
+        "5:72",
+        "5:73",
+        "5:74",
+        "5:75"
+      ],
+      "read": "Every full current easy Hindi verse, full Jalandhari Urdu and full canonical Arabic directly read together in bounded sequential output.",
+      "result": "Applied updates at 5:72; see per-fix classification and evidence."
+    },
+    {
+      "surah": 5,
+      "startAyah": 76,
+      "endAyah": 90,
+      "refs": [
+        "5:76",
+        "5:77",
+        "5:78",
+        "5:79",
+        "5:80",
+        "5:81",
+        "5:82",
+        "5:83",
+        "5:84",
+        "5:85",
+        "5:86",
+        "5:87",
+        "5:88",
+        "5:89",
+        "5:90"
+      ],
+      "read": "Every full current easy Hindi verse, full Jalandhari Urdu and full canonical Arabic directly read together in bounded sequential output.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 5,
+      "startAyah": 91,
+      "endAyah": 105,
+      "refs": [
+        "5:91",
+        "5:92",
+        "5:93",
+        "5:94",
+        "5:95",
+        "5:96",
+        "5:97",
+        "5:98",
+        "5:99",
+        "5:100",
+        "5:101",
+        "5:102",
+        "5:103",
+        "5:104",
+        "5:105"
+      ],
+      "read": "Every full current easy Hindi verse, full Jalandhari Urdu and full canonical Arabic directly read together in bounded sequential output.",
+      "result": "Applied updates at 5:103; see per-fix classification and evidence."
+    },
+    {
+      "surah": 5,
+      "startAyah": 106,
+      "endAyah": 120,
+      "refs": [
+        "5:106",
+        "5:107",
+        "5:108",
+        "5:109",
+        "5:110",
+        "5:111",
+        "5:112",
+        "5:113",
+        "5:114",
+        "5:115",
+        "5:116",
+        "5:117",
+        "5:118",
+        "5:119",
+        "5:120"
+      ],
+      "read": "All full current Hindi, full Jalandhari Urdu and canonical Arabic directly read together, including testament conditions, replacement witnesses, repeated permission qualifiers, and Jesus dialogue.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 6,
+      "startAyah": 1,
+      "endAyah": 20,
+      "refs": [
+        "6:1",
+        "6:2",
+        "6:3",
+        "6:4",
+        "6:5",
+        "6:6",
+        "6:7",
+        "6:8",
+        "6:9",
+        "6:10",
+        "6:11",
+        "6:12",
+        "6:13",
+        "6:14",
+        "6:15",
+        "6:16",
+        "6:17",
+        "6:18",
+        "6:19",
+        "6:20"
+      ],
+      "read": "Full current Hindi, full Arabic and full Jalandhari directly read in order. Full edited rows and independent English/Hindi for6:9,14 also read.",
+      "result": "Applied updates at 6:9, 6:14; see per-fix classification and evidence."
+    },
+    {
+      "surah": 6,
+      "startAyah": 21,
+      "endAyah": 40,
+      "refs": [
+        "6:21",
+        "6:22",
+        "6:23",
+        "6:24",
+        "6:25",
+        "6:26",
+        "6:27",
+        "6:28",
+        "6:29",
+        "6:30",
+        "6:31",
+        "6:32",
+        "6:33",
+        "6:34",
+        "6:35",
+        "6:36",
+        "6:37",
+        "6:38",
+        "6:39",
+        "6:40"
+      ],
+      "read": "Every full current Hindi verse directly read alongside full Jalandhari Urdu and canonical Arabic in sequential bounded output; participants, lists, negations, exceptions and conditions compared.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 6,
+      "startAyah": 41,
+      "endAyah": 60,
+      "refs": [
+        "6:41",
+        "6:42",
+        "6:43",
+        "6:44",
+        "6:45",
+        "6:46",
+        "6:47",
+        "6:48",
+        "6:49",
+        "6:50",
+        "6:51",
+        "6:52",
+        "6:53",
+        "6:54",
+        "6:55",
+        "6:56",
+        "6:57",
+        "6:58",
+        "6:59",
+        "6:60"
+      ],
+      "read": "Every full current Hindi verse directly read alongside full Jalandhari Urdu and canonical Arabic in sequential bounded output; participants, lists, negations, exceptions and conditions compared.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 6,
+      "startAyah": 61,
+      "endAyah": 80,
+      "refs": [
+        "6:61",
+        "6:62",
+        "6:63",
+        "6:64",
+        "6:65",
+        "6:66",
+        "6:67",
+        "6:68",
+        "6:69",
+        "6:70",
+        "6:71",
+        "6:72",
+        "6:73",
+        "6:74",
+        "6:75",
+        "6:76",
+        "6:77",
+        "6:78",
+        "6:79",
+        "6:80"
+      ],
+      "read": "Every full current Hindi verse directly read alongside full Jalandhari Urdu and canonical Arabic in sequential bounded output; participants, lists, negations, exceptions and conditions compared.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 6,
+      "startAyah": 81,
+      "endAyah": 100,
+      "refs": [
+        "6:81",
+        "6:82",
+        "6:83",
+        "6:84",
+        "6:85",
+        "6:86",
+        "6:87",
+        "6:88",
+        "6:89",
+        "6:90",
+        "6:91",
+        "6:92",
+        "6:93",
+        "6:94",
+        "6:95",
+        "6:96",
+        "6:97",
+        "6:98",
+        "6:99",
+        "6:100"
+      ],
+      "read": "Every full current Hindi verse directly read alongside full Jalandhari Urdu and canonical Arabic in sequential bounded output; participants, lists, negations, exceptions and conditions compared.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 6,
+      "startAyah": 101,
+      "endAyah": 120,
+      "refs": [
+        "6:101",
+        "6:102",
+        "6:103",
+        "6:104",
+        "6:105",
+        "6:106",
+        "6:107",
+        "6:108",
+        "6:109",
+        "6:110",
+        "6:111",
+        "6:112",
+        "6:113",
+        "6:114",
+        "6:115",
+        "6:116",
+        "6:117",
+        "6:118",
+        "6:119",
+        "6:120"
+      ],
+      "read": "Every full current Hindi verse directly read alongside full Jalandhari Urdu and canonical Arabic in sequential bounded output; participants, lists, negations, exceptions and conditions compared.",
+      "result": "Applied updates at 6:112; see per-fix classification and evidence."
+    },
+    {
+      "surah": 6,
+      "startAyah": 121,
+      "endAyah": 140,
+      "refs": [
+        "6:121",
+        "6:122",
+        "6:123",
+        "6:124",
+        "6:125",
+        "6:126",
+        "6:127",
+        "6:128",
+        "6:129",
+        "6:130",
+        "6:131",
+        "6:132",
+        "6:133",
+        "6:134",
+        "6:135",
+        "6:136",
+        "6:137",
+        "6:138",
+        "6:139",
+        "6:140"
+      ],
+      "read": "Every full current Hindi verse directly read with full Arabic and Jalandhari in bounded sequential output, including food exceptions, commandments, warning conditions and end-of-surah lists as present.",
+      "result": "Applied updates at 6:134; see per-fix classification and evidence."
+    },
+    {
+      "surah": 6,
+      "startAyah": 141,
+      "endAyah": 150,
+      "refs": [
+        "6:141",
+        "6:142",
+        "6:143",
+        "6:144",
+        "6:145",
+        "6:146",
+        "6:147",
+        "6:148",
+        "6:149",
+        "6:150"
+      ],
+      "read": "Every full current Hindi verse directly read with full Arabic and Jalandhari in bounded sequential output, including food exceptions, commandments, warning conditions and end-of-surah lists as present.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 6,
+      "startAyah": 151,
+      "endAyah": 165,
+      "refs": [
+        "6:151",
+        "6:152",
+        "6:153",
+        "6:154",
+        "6:155",
+        "6:156",
+        "6:157",
+        "6:158",
+        "6:159",
+        "6:160",
+        "6:161",
+        "6:162",
+        "6:163",
+        "6:164",
+        "6:165"
+      ],
+      "read": "Every full current Hindi verse directly read with full Arabic and Jalandhari in bounded sequential output, including food exceptions, commandments, warning conditions and end-of-surah lists as present.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 7,
+      "startAyah": 101,
+      "endAyah": 120,
+      "refs": [
+        "7:101",
+        "7:102",
+        "7:103",
+        "7:104",
+        "7:105",
+        "7:106",
+        "7:107",
+        "7:108",
+        "7:109",
+        "7:110",
+        "7:111",
+        "7:112",
+        "7:113",
+        "7:114",
+        "7:115",
+        "7:116",
+        "7:117",
+        "7:118",
+        "7:119",
+        "7:120"
+      ],
+      "read": "Every full current Hindi verse directly read with full Arabic and Jalandhari. Full source rows and archived independent translations also read for7:103,111.",
+      "result": "Applied updates at 7:103, 7:111; see per-fix classification and evidence."
+    },
+    {
+      "surah": 7,
+      "startAyah": 121,
+      "endAyah": 140,
+      "refs": [
+        "7:121",
+        "7:122",
+        "7:123",
+        "7:124",
+        "7:125",
+        "7:126",
+        "7:127",
+        "7:128",
+        "7:129",
+        "7:130",
+        "7:131",
+        "7:132",
+        "7:133",
+        "7:134",
+        "7:135",
+        "7:136",
+        "7:137",
+        "7:138",
+        "7:139",
+        "7:140"
+      ],
+      "read": "Every full current easy Hindi verse, full Jalandhari Urdu and full canonical Arabic directly read together in bounded sequential output. Participants, conditions, negations, complete lists and continuity assessed.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 7,
+      "startAyah": 141,
+      "endAyah": 155,
+      "refs": [
+        "7:141",
+        "7:142",
+        "7:143",
+        "7:144",
+        "7:145",
+        "7:146",
+        "7:147",
+        "7:148",
+        "7:149",
+        "7:150",
+        "7:151",
+        "7:152",
+        "7:153",
+        "7:154",
+        "7:155"
+      ],
+      "read": "Every full current easy Hindi verse, full Jalandhari Urdu and full canonical Arabic directly read together in bounded sequential output. Participants, conditions, negations, complete lists and continuity assessed.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 7,
+      "startAyah": 156,
+      "endAyah": 170,
+      "refs": [
+        "7:156",
+        "7:157",
+        "7:158",
+        "7:159",
+        "7:160",
+        "7:161",
+        "7:162",
+        "7:163",
+        "7:164",
+        "7:165",
+        "7:166",
+        "7:167",
+        "7:168",
+        "7:169",
+        "7:170"
+      ],
+      "read": "Every full current easy Hindi verse, full Jalandhari Urdu and full canonical Arabic directly read together in bounded sequential output. Participants, conditions, negations, complete lists and continuity assessed.",
+      "result": "Applied updates at 7:163; see per-fix classification and evidence."
+    },
+    {
+      "surah": 7,
+      "startAyah": 171,
+      "endAyah": 190,
+      "refs": [
+        "7:171",
+        "7:172",
+        "7:173",
+        "7:174",
+        "7:175",
+        "7:176",
+        "7:177",
+        "7:178",
+        "7:179",
+        "7:180",
+        "7:181",
+        "7:182",
+        "7:183",
+        "7:184",
+        "7:185",
+        "7:186",
+        "7:187",
+        "7:188",
+        "7:189",
+        "7:190"
+      ],
+      "read": "Every full current easy Hindi verse, full Jalandhari Urdu and full canonical Arabic directly read together in bounded sequential output. Participants, conditions, negations, complete lists and continuity assessed.",
+      "result": "No required semantic or clarity update applied in this range."
+    },
+    {
+      "surah": 7,
+      "startAyah": 191,
+      "endAyah": 206,
+      "refs": [
+        "7:191",
+        "7:192",
+        "7:193",
+        "7:194",
+        "7:195",
+        "7:196",
+        "7:197",
+        "7:198",
+        "7:199",
+        "7:200",
+        "7:201",
+        "7:202",
+        "7:203",
+        "7:204",
+        "7:205",
+        "7:206"
+      ],
+      "read": "Every full current easy Hindi verse, full Jalandhari Urdu and full canonical Arabic directly read together in bounded sequential output. Participants, conditions, negations, complete lists and continuity assessed.",
+      "result": "Applied updates at 7:206; see per-fix classification and evidence."
+    }
+  ],
+  "fixes": [
+    {
+      "ref": "5:72",
+      "category": "Term-scope clarification in broad prohibition; not a claim the original worship paraphrase was wholly false",
+      "before": "जिन लोगों ने कहा कि अल्लाह ही मरयम के बेटे मसीह हैं, उन्होंने बेशक सच का इनकार किया। जबकि मसीह ने कहा था, “ऐ बनी इसराईल! अल्लाह की इबादत करो, जो मेरा रब और तुम्हारा भी रब है। बेशक, जो अल्लाह के साथ किसी और को पूजता है, अल्लाह ने उसके लिए जन्नत हराम कर दी है। और उसका ठिकाना आग है और ज़ुल्म करने वालों का कोई मददगार नहीं।”",
+      "after": "जिन लोगों ने कहा कि अल्लाह ही मरयम के बेटे मसीह हैं, उन्होंने बेशक सच का इनकार किया। जबकि मसीह ने कहा था, “ऐ बनी इसराईल! अल्लाह की इबादत करो, जो मेरा रब और तुम्हारा भी रब है। बेशक, जो अल्लाह के साथ किसी को साझी ठहराता है, अल्लाह ने उसके लिए जन्नत हराम कर दी है। और उसका ठिकाना आग है और ज़ुल्म करने वालों का कोई मददगार नहीं।”",
+      "changedFields": [
+        "fullAyahEasy",
+        "clauses[2].clauseHindi",
+        "clauses[2].links[2][2]",
+        "clauses[2].hindi[3][1]"
+      ],
+      "reason": "يشرك بالله means associating a partner with Allah; only पूजता narrowed the predicate to a worship act. The existing summary already retained साझी meaning.",
+      "arabicSupport": "إِنَّهُ مَن يُشْرِكْ بِاللَّهِ",
+      "jalandhariSupport": "جو شخص خدا کے ساتھ شرک کرے گا",
+      "secondarySupport": {
+        "english_saheeh": "he who associates others with Allāh",
+        "hindi_omari": "जो भी अल्लाह के साथ साझी बनाए"
+      },
+      "preservation": "Unchanged word indices, clause boundaries, summary, notes and all other meanings; updated aligned Hindi wording consistently."
+    },
+    {
+      "ref": "5:103",
+      "category": "Correct a selected explanatory definition",
+      "before": "अल्लाह ने न दूध को बुतों के लिए रोककर छोड़ी गई ऊँटनी को, न बुतों के नाम खुली छोड़ी गई ऊँटनी को, न लगातार दो मादा बच्चे जनने पर छोड़ी गई ऊँटनी को और न बच्चे पैदा कराने का तय काम पूरा कर चुके नर ऊँट को किसी तरह भी ऐसे छोड़ने का हुक्म दिया है। लेकिन इनकार करने वाले अल्लाह पर झूठ गढ़ते हैं, और उनमें से ज़्यादातर लोग समझ से काम नहीं लेते।",
+      "after": "अल्लाह ने न दूध को बुतों के लिए रोककर छोड़ी गई ऊँटनी को, न बुतों के नाम खुली छोड़ी गई ऊँटनी को, न पहले दो बार मादा बच्चे जनने पर छोड़ी गई ऊँटनी को और न बच्चे पैदा कराने का तय काम पूरा कर चुके नर ऊँट को किसी तरह भी ऐसे छोड़ने का हुक्म दिया है। लेकिन इनकार करने वाले अल्लाह पर झूठ गढ़ते हैं, और उनमें से ज़्यादातर लोग समझ से काम नहीं लेते।",
+      "changedFields": [
+        "fullAyahEasy",
+        "corresponding clauseHindi, links and hindi",
+        "glossaryNotes key",
+        "editorialNotes first-birth clarification"
+      ],
+      "reason": "The existing selected Bukhari4623 interpretation defines wasila by its first and second births being female, not merely any two later consecutive female births. Added पहले and retained the source-selected reading without claiming all classical definitions agree.",
+      "arabicSupport": "وَلَا وَصِيلَةٍ; selected explanatory report: فِي أَوَّلِ نِتَاجِ ... ثُمَّ تُثَنِّي بَعْدُ بِأُنْثَى",
+      "jalandhariSupport": "نہ وصیلہ: Jalandhari retains the noun without defining it.",
+      "secondarySupport": {
+        "primaryReportUrl": "https://sunnah.com/bukhari:4623",
+        "freshRead": "Freshly opened and read the full Arabic and English relevant report; first and second births and attribution checked.",
+        "hindi_omari": "Gloss also specifies पहला तथा दूसरा बच्चा मादा."
+      },
+      "preservation": "All Arabic word coordinates and clause ranges preserved; all occurrences of edited phrase synchronized."
+    },
+    {
+      "ref": "6:9",
+      "category": "Interpretive clarity: explicit human appearance, already present in summary",
+      "before": "और अगर हम रसूल को फ़रिश्ता बनाते, तो उसे आदमी ही बनाते। और उन्हें उसी उलझन में डाल देते जिसमें वे अब पड़े हैं।",
+      "after": "और अगर हम रसूल को फ़रिश्ता बनाते, तो उसे आदमी के रूप में ही भेजते। और उन्हें उसी उलझन में डाल देते जिसमें वे अब पड़े हैं।",
+      "changedFields": [
+        "fullAyahEasy",
+        "clauses[0].clauseHindi",
+        "clauses[0].links words4–5 grouped",
+        "clauses[0].hindi for grouped span4–5"
+      ],
+      "reason": "Current literal आदमी ही बनाते could imply the angel is made into a human rather than sent in human form. Added रूप in accord with Jalandhari and both archived independent translations; source summary and note already describe human form.",
+      "arabicSupport": "وَلَوْ جَعَلْنَاهُ مَلَكًا لَجَعَلْنَاهُ رَجُلًا",
+      "jalandhariSupport": "اسے مرد کی صورت میں بھیجتے",
+      "secondarySupport": {
+        "english_saheeh": "made him [appear as] a man",
+        "hindi_omari": "आदमी (के रूप में)"
+      },
+      "preservation": "No change to the angel condition, final doubt/confusion clause, Arabic coverage, summary or note; words4–5 now form one contextual link.",
+      "alignmentReview": "Independent cross-review recommended grouping4–5 so لَجَعَلْنَاهُ is not individually taught as send. Accepted; the contextual phrase is linked to the full two-word span."
+    },
+    {
+      "ref": "6:14",
+      "category": "Term-scope clarification in broad prohibition; not a claim the original worship paraphrase was wholly false",
+      "before": "कह दो, “क्या अल्लाह के अलावा कोई सहारा मैं बनाऊँ? आसमानों और ज़मीन को वही बनाने वाला है। और वह सबको खिलाता है और खुद खिलाया नहीं जाता।” कह दो, “मुझे हुक्म मिला है कि उसके आगे झुकने वालों में सबसे पहला बनूँ।” और अल्लाह के साथ दूसरों को पूजने वालों में तुम हरगिज़ न होना।",
+      "after": "कह दो, “क्या अल्लाह के अलावा कोई सहारा मैं बनाऊँ? आसमानों और ज़मीन को वही बनाने वाला है। और वह सबको खिलाता है और खुद खिलाया नहीं जाता।” कह दो, “मुझे हुक्म मिला है कि उसके आगे झुकने वालों में सबसे पहला बनूँ।” और अल्लाह के साथ दूसरों को साझी ठहराने वालों में तुम हरगिज़ न होना।",
+      "changedFields": [
+        "fullAyahEasy",
+        "corresponding clauseHindi, link and hindi"
+      ],
+      "reason": "المشركين denotes those who associate partners; पूजा-only wording narrowed the category. Same broad-prohibition scope criterion as5:72; contextual idol-worship passages were assessed separately and retained.",
+      "arabicSupport": "وَلَا تَكُونَنَّ مِنَ الْمُشْرِكِينَ",
+      "jalandhariSupport": "مشرکوں میں نہ ہونا",
+      "secondarySupport": {
+        "english_saheeh": "polytheists",
+        "hindi_omari": "साझी बनाने वालों"
+      },
+      "preservation": "Coordinates, clause boundaries, summary and notes retained."
+    },
+    {
+      "ref": "6:112",
+      "category": "Actual participant/relationship error, explicit in previous summary",
+      "before": "और इसी तरह हर नबी के लिए इंसानों और जिन्नों के शैतानों को दुश्मन हमने बनाया। वे एक दूसरे को धोखा देने के लिए चमक-दमक वाली बातें सुझाते हैं। और अगर तुम्हारा रब चाहता, तो वे ऐसा न करते। इसलिए उन्हें और जो झूठ वे गढ़ते हैं, उसे छोड़ दो।",
+      "after": "और इसी तरह हर नबी के लिए इंसानों और जिन्नों के शैतानों को दुश्मन हमने बनाया। वे धोखा देने के लिए एक दूसरे को चमक-दमक वाली बातें सुझाते हैं। और अगर तुम्हारा रब चाहता, तो वे ऐसा न करते। इसलिए उन्हें और जो झूठ वे गढ़ते हैं, उसे छोड़ दो।",
+      "summaryBefore": "हर नबी के विरोध में इंसानों और जिनों के शैतान रहे हैं। वे सजाकर कही बातों से एक-दूसरे को धोखा देते हैं।",
+      "summaryAfter": "हर नबी के विरोध में इंसानों और जिनों के शैतान रहे हैं। वे धोखा देने के लिए एक-दूसरे को सजाकर कही गई बातें सुझाते हैं।",
+      "changedFields": [
+        "fullAyahEasy",
+        "teacherSummary",
+        "clauses[0].clauseHindi",
+        "clauses[0].hindi order"
+      ],
+      "reason": "The prior sentence attached one-another to deceiving, and its summary explicitly stated they deceive each other. Arabic makes one-another the recipients of suggestions/communication; deception is the purpose. Reordered purpose phrase and corrected summary.",
+      "arabicSupport": "يُوحِي بَعْضُهُمْ إِلَىٰ بَعْضٍ زُخْرُفَ الْقَوْلِ غُرُورًا",
+      "jalandhariSupport": "دھوکا دینے کے لیے ایک دوسرے کے دل میں ملمع کی باتیں ڈالتے رہتے تھے",
+      "secondarySupport": {
+        "english_saheeh": "inspiring to one another decorative speech in delusion",
+        "hindi_omari": "धोखा देने के लिए एक-दूसरे के मन में चिकनी-चुपड़ी बात डालते रहते हैं"
+      },
+      "preservation": "No new recipient of deception supplied; all source words, clause boundaries, notes and linked ranges retained."
+    },
+    {
+      "ref": "6:134",
+      "category": "Referent clarity, not a claim original pronoun had no contextual antecedent",
+      "before": "बेशक जिस बात का तुमसे वादा किया जा रहा है, वह ज़रूर आने वाली है। और तुम उसे बेबस नहीं कर सकते।",
+      "after": "बेशक जिस बात का तुमसे वादा किया जा रहा है, वह ज़रूर आने वाली है। और तुम अल्लाह को बेबस नहीं कर सकते।",
+      "changedFields": [
+        "fullAyahEasy",
+        "clauseHindi",
+        "word7 link/rendered Hindi"
+      ],
+      "reason": "Standalone ayah previously followed promised-event wording with उसे. Explicitly naming Allah prevents the object being read as the promised event rather than God. The summary already names Allah, as do all three compared translations.",
+      "arabicSupport": "وَمَا أَنْتُمْ بِمُعْجِزِينَ; implied object Allah",
+      "jalandhariSupport": "تم (خدا کو) مغلوب نہیں کر سکتے",
+      "secondarySupport": {
+        "english_saheeh": "will not cause failure [to Allāh]",
+        "hindi_omari": "तुम (अल्लाह को) विवश नहीं कर सकते"
+      },
+      "preservation": "Same linked Arabic word and clause; only pronoun replaced with its intended referent, no bracket inserted."
+    },
+    {
+      "ref": "7:77",
+      "category": "Unsupported anatomical specificity removed; parent-discovered and independently assessed",
+      "before": "फिर उन्होंने ऊँटनी की टाँगें काटकर उसे मार दिया और अपने रब के हुक्म से अकड़कर मुँह मोड़ा। और उन्होंने कहा, “ऐ सालेह! अगर तुम रसूलों में से हो, तो वह सज़ा हमारे पास ले आओ जिसकी हमें चेतावनी देते हो!”",
+      "after": "फिर उन्होंने ऊँटनी को मार डाला और अपने रब के हुक्म से अकड़कर मुँह मोड़ा। और उन्होंने कहा, “ऐ सालेह! अगर तुम रसूलों में से हो, तो वह सज़ा हमारे पास ले आओ जिसकी हमें चेतावनी देते हो!”",
+      "changedFields": [
+        "fullAyahEasy",
+        "clauses[0].clauseHindi",
+        "clauses[0].links words1,2",
+        "clauses[0].hindi words1,2"
+      ],
+      "reason": "The former wording describes cutting off the camel’s legs. عقر and Jalandhari’s کونچوں describe hamstringing/slaughter, not whole-leg amputation. Simple मार डाला preserves the killing without inventing anatomical procedure. Parent discovered this during full reading7:1–100; this reviewer independently read the entire row and all four sources before applying the agreed correction.",
+      "arabicSupport": "فَعَقَرُوا النَّاقَةَ",
+      "jalandhariSupport": "اونٹی (کی کونچوں) کو کاٹ ڈالا",
+      "secondarySupport": {
+        "english_saheeh": "hamstrung the she-camel",
+        "hindi_omari": "ऊँटनी की हत्या कर दी"
+      },
+      "preservation": "No new anatomy note; original summary and both notes already describe killing and remain valid. All clause boundaries and Arabic coordinates retained."
+    },
+    {
+      "ref": "7:103",
+      "category": "Idiom clarity: wrongful rejection, not literal harm to signs",
+      "before": "फिर उनके बाद हमने मूसा को अपनी निशानियों के साथ फ़िरऔन और उसके सरदारों के पास भेजा। उन्होंने उन निशानियों के साथ ज़ुल्म किया। तो देखो, बिगाड़ करने वालों का अंजाम कैसा हुआ!",
+      "after": "फिर उनके बाद हमने मूसा को अपनी निशानियों के साथ फ़िरऔन और उसके सरदारों के पास भेजा। उन्होंने उन निशानियों को नाहक ठुकरा दिया। तो देखो, बिगाड़ करने वालों का अंजाम कैसा हुआ!",
+      "changedFields": [
+        "fullAyahEasy",
+        "clauses[0].clauseHindi",
+        "links/hindi words10,11"
+      ],
+      "reason": "The literal निशानियों के साथ ज़ुल्म is hard to understand as rejection; clarified the idiom with नाहक ठुकरा दिया. Existing notes and summary already state rejection.",
+      "arabicSupport": "فَظَلَمُوا بِهَا",
+      "jalandhariSupport": "انہوں نے ان کے ساتھ کفر کیا",
+      "secondarySupport": {
+        "english_saheeh": "unjust toward them; footnote: rejected and opposed the signs",
+        "hindi_omari": "उन आयतों के साथ अन्याय किया"
+      },
+      "preservation": "Retains injustice and denial together; no new historical event or doctrinal claim."
+    },
+    {
+      "ref": "7:111",
+      "category": "Object/idiom clarification: postpone matter rather than detain people",
+      "before": "उन्होंने कहा, “उसे और उसके भाई को अभी रोक रखो, और शहरों में लोगों को जमा करने वाले भेज दो—",
+      "after": "उन्होंने कहा, “उसके और उसके भाई के मामले को अभी टाल दो, और शहरों में लोगों को जमा करने वाले भेज दो—",
+      "changedFields": [
+        "fullAyahEasy",
+        "clauses[0].clauseHindi",
+        "clauses[0].links",
+        "clauses[0].hindi"
+      ],
+      "reason": "रोक रखो can suggest detaining Moses and Aaron. أَرْجِهْ asks to defer the matter/action; Jalandhari, Saheeh and Omari explicitly give that reading. The existing summary already says फैसला टालकर.",
+      "arabicSupport": "أَرْجِهْ وَأَخَاهُ",
+      "jalandhariSupport": "موسیٰ اور اس کے بھائی کے معاملے کو ... رکھیے",
+      "secondarySupport": {
+        "english_saheeh": "Postpone [the matter of] him and his brother",
+        "hindi_omari": "इसके भाई के मामले को स्थगित कर दो"
+      },
+      "preservation": "Preserves person referents, temporary deferral, same clause boundaries and all next-clause gatherer instructions."
+    },
+    {
+      "ref": "7:163",
+      "category": "Temporal-condition clarity; literal observance wording could imply choice rather than a non-Sabbath day",
+      "before": "और उनसे उस बस्ती के बारे में पूछो जो समुद्र के किनारे थी। जब वे शनिवार के हुक्म में हद तोड़ते थे। जब उनके शनिवार के दिन उनकी मछलियाँ खुलकर सामने आती थीं, और जिस दिन वे शनिवार नहीं मनाते थे, नहीं आती थीं। उनके हुक्म तोड़ने के कारण हम उन्हें इसी तरह आज़माते थे।",
+      "after": "और उनसे उस बस्ती के बारे में पूछो जो समुद्र के किनारे थी। जब वे शनिवार के हुक्म में हद तोड़ते थे। जब उनके शनिवार के दिन उनकी मछलियाँ खुलकर सामने आती थीं, और जिस दिन शनिवार नहीं होता था, नहीं आती थीं। उनके हुक्म तोड़ने के कारण हम उन्हें इसी तरह आज़माते थे।",
+      "changedFields": [
+        "fullAyahEasy",
+        "clauses[1].clauseHindi",
+        "clauses[1].links words18–20 grouped",
+        "clauses[1].hindi for grouped span18–20"
+      ],
+      "reason": "The contrasting day is a day without Sabbath, not a Saturday they decide not to observe. Jalandhari explicitly says when it was not the Sabbath day. Grouped the Arabic phrase rather than teaching the verb يسبتون alone as a calendar noun. Parent approved this clarification before application.",
+      "arabicSupport": "وَيَوْمَ لَا يَسْبِتُونَ لَا تَأْتِيهِمْ",
+      "jalandhariSupport": "جب ہفتے کا دن نہ ہوتا تو نہ آتیں",
+      "secondarySupport": {
+        "english_saheeh": "the day they had no sabbath they did not come to them",
+        "hindi_omari": "जिस दिन उनका शनिवार न होता, वे उनके पास नहीं आती थीं"
+      },
+      "preservation": "All other fishing, test, and disobedience details retained; teacherSummary and notes unchanged; exact Arabic coverage retained by grouping18–20."
+    },
+    {
+      "ref": "7:206",
+      "category": "Idiom clarity, not a claim every reader would misunderstand the previous wording",
+      "before": "बेशक जो तुम्हारे रब के पास हैं, वे उसकी इबादत से घमंड नहीं करते। और वे उसकी पाकी बयान करते हैं और उसी को सजदा करते हैं।",
+      "after": "बेशक जो तुम्हारे रब के पास हैं, वे घमंड करके उसकी इबादत से मुँह नहीं मोड़ते। और वे उसकी पाकी बयान करते हैं और उसी को सजदा करते हैं।",
+      "summaryBefore": "रब के पास रहने वाले उसकी इबादत से घमंड नहीं करते; उसी को पाक कहते और सजदा करते हैं।",
+      "summaryAfter": "रब के पास रहने वाले घमंड करके उसकी इबादत से मुँह नहीं मोड़ते; उसी को पाक कहते और सजदा करते हैं।",
+      "changedFields": [
+        "fullAyahEasy",
+        "teacherSummary",
+        "clauses[0].clauseHindi",
+        "clauses[0].link word6 and hindi order",
+        "both repeated clause notes"
+      ],
+      "reason": "The literal इबादत से घमंड नहीं करते could be read as not becoming proud because of worship. Arabic لا يستكبرون عن عبادته means arrogance does not keep them from worship; the Hindi idiom घमंड करके ... मुँह नहीं मोड़ते makes the refusal relationship clear.",
+      "arabicSupport": "لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِ",
+      "jalandhariSupport": "اس کی عبادت سے گردن کشی نہیں کرتے",
+      "secondarySupport": {
+        "english_saheeh": "not prevented by arrogance from His worship",
+        "hindi_omari": "उसकी इबादत से अभिमान नहीं करते"
+      },
+      "preservation": "No new identification or location claim about those near the Lord; exclusivity of prostration and glorification preserved. Arabic coverage and original clause boundaries retained."
+    }
+  ],
+  "retainedNonerrorsAndInterpretiveDifferences": [
+    {
+      "ref": "5:4",
+      "decision": "Retained उस पर अल्लाह का नाम लो: Arabic عليه permits the concise source wording; Jalandhari’s hunting-animal dispatch timing is explanatory, not an omitted Arabic condition."
+    },
+    {
+      "ref": "5:6",
+      "decision": "Retained शारीरिक संबंध for لامستم النساء, matching Jalandhari هم بستر; no imposed change to the alternative juristic reading of touch."
+    },
+    {
+      "ref": "5:15",
+      "decision": "Retained बहुत-सी बातों को छोड़ भी देता है for ويعفو عن كثير. Jalandhari supplies قصور (faults) but Arabic leaves the object unstated; the present passing-over wording is defensible and does not add a categorical pardon."
+    },
+    {
+      "ref": "5:29",
+      "decision": "Retained मेरे क़त्ल का गुनाह as contextual rendering of بإثمي: the immediately preceding threat is murder and the Hindi does not suggest an innocent victim committed the murderer’s act."
+    },
+    {
+      "ref": "5:33",
+      "decision": "Retained opposite-side hand/foot wording; Arabic من خلاف supports this and it avoids reading Jalandhari’s एक-एक-side paraphrase as same-side limbs."
+    },
+    {
+      "ref": "5:41-42",
+      "decision": "Retained avid listening to lies and listening on others’ behalf. Jalandhari adds جاسوسی (spying) as explanatory context; current Hindi covers Arabic سماعون without importing the stronger gloss."
+    },
+    {
+      "ref": "5:48",
+      "decision": "Retained निगरानी करती है for مهيمنًا عليه, and community for أمة; Jalandhari’s شامل/शरीअत phrases are interpretive paraphrases, not required replacement wording."
+    },
+    {
+      "ref": "5:51,55,57",
+      "decision": "Retained सहारे/साथी for awliya/wali. This preserves support/allegiance meaning; no rewrite to ordinary casual friendship was imposed."
+    },
+    {
+      "ref": "5:69",
+      "decision": "Retained named group साबिई instead of automatically replacing with Jalandhari’s star-worshipper gloss; Arabic names the group."
+    },
+    {
+      "ref": "5:83-84",
+      "decision": "Opening/closing quotation spans adjacent verses intentionally; no missing semantic content."
+    },
+    {
+      "ref": "5:89",
+      "decision": "All three alternative expiations, lack-of-means condition and three days of fasting are present; no insertion of unexpressed consecutive-day requirement."
+    },
+    {
+      "ref": "5:103",
+      "decision": "Other rare-term descriptions retained because selected primary report supports them; explanatory terminology remains distinguished from literal Arabic names in the existing note, with other classical descriptions acknowledged."
+    },
+    {
+      "ref": "5:106-107",
+      "decision": "Retained general तुम्हारे अलावा दूसरे लोगों and closest rightful claimants; the Arabic wording is preserved without turning parenthetical juristic glosses into additional categorical rules."
+    },
+    {
+      "ref": "5:110",
+      "decision": "All repeated بإذني permission qualifications retained; सफेद दाग की बीमारी is descriptive and consistent with Jalandhari, avoiding an unsupported modern diagnosis."
+    },
+    {
+      "ref": "5:117",
+      "decision": "Retained दुनिया से उठा लिया for توفيتني, matching Jalandhari’s دنیا سے اٹھا لیا. No sectarian reinterpretation or forced death gloss added."
+    },
+    {
+      "ref": "6:2",
+      "decision": "Two appointed times retained without imposing additional parenthetical details on death and resurrection."
+    },
+    {
+      "ref": "6:3",
+      "decision": "Retained direct divine identity wording in heavens/earth; no unsupported doctrinal spatial explanation inserted."
+    },
+    {
+      "ref": "6:20",
+      "decision": "Retained رسول as pronoun antecedent, matching Jalandhari, without replacing it with another interpretive referent."
+    },
+    {
+      "ref": "5:82;6:22,64,78,79,80,88,106,107",
+      "decision": "Context-specific polytheist/idol-worship wording considered case by case after full verse reading and retained. No global replacement of पूजा with साझी was made; the original wording can convey the intended idol-worship context. An optional5:82 change was explicitly reversed."
+    },
+    {
+      "ref": "6:38,59,98",
+      "decision": "Retained unspecified book and places, matching Arabic without forcing Jalandhari’s parenthetical details or an extra modern interpretation."
+    },
+    {
+      "ref": "6:75",
+      "decision": "Retained बादशाहत for ملكوت despite Jalandhari عجائبات; Arabic sovereignty wording is sound."
+    },
+    {
+      "ref": "6:82",
+      "decision": "Retained plain ज़ुल्म in main ayah because Arabic says ظلم; no automatic insertion of Jalandhari’s parenthetical shirk gloss into main text."
+    },
+    {
+      "ref": "6:103",
+      "decision": "Retained cannot fully encompass rather than an absolute cannot see claim; Arabic إدراك supports the distinction and current wording does not introduce a sectarian denial."
+    },
+    {
+      "ref": "6:105",
+      "decision": "Archived Jalandhari says نہ کہیں (not say), but Arabic وليقولوا is positive. Current Hindi कहें agrees with canonical Arabic, English Saheeh and Hindi Omari and is retained. This disagreement is not silently normalized to Urdu."
+    },
+    {
+      "ref": "6:125",
+      "decision": "Retained गंदगी for رجس, with existing note explaining evil/punishment. Jalandhari and Omari choose punishment; Saheeh uses defilement. No unsupported physical-only meaning asserted."
+    },
+    {
+      "ref": "6:128",
+      "decision": "Retained gathering human followers as interpretation of استكثرتم من الإنس; Jalandhari emphasizes benefits, while subsequent mutual benefit speech is fully present in current Hindi."
+    },
+    {
+      "ref": "6:143-144",
+      "decision": "Confirmed eight individual male/female animals across four species, not eight mating pairs; current Hindi preserves the correct count and all species."
+    },
+    {
+      "ref": "6:146",
+      "decision": "Retained selected uncloven-hoof/claw gloss. Saheeh uses uncloven hoof; Omari footnote explains unsplit digits. All three fat exemptions retained, with no zoological claim added."
+    },
+    {
+      "ref": "6:157",
+      "decision": "Current turn-away wording for صدف is valid. Did not force Jalandhari’s causative turning-others-away paraphrase."
+    },
+    {
+      "ref": "6:162",
+      "decision": "Retained sacrifice for نسكي; valid specific rendering of religious rite, while Urdu uses broader worship."
+    },
+    {
+      "ref": "6:163",
+      "decision": "Retained literal first-of-Muslims speech; Saheeh explicitly supplies among-you as contextual scope. Existing summary highlights the messenger’s own submission; no claim of earliest human Muslim added."
+    },
+    {
+      "ref": "6:165",
+      "decision": "Retained successive generations for خلائف, without adding Allah’s-deputy wording from Jalandhari; current Arabic-supported rendering is valid."
+    },
+    {
+      "ref": "7:124",
+      "decision": "Opposite-side hand and foot wording retained; Arabic من خلاف and Jalandhari support it."
+    },
+    {
+      "ref": "7:127,141",
+      "decision": "Women wording retained for نساء rather than forcing the Urdu daughters paraphrase; the Hindi preserves the Arabic category."
+    },
+    {
+      "ref": "7:133",
+      "decision": "Selected lice gloss for قمل and flood for طوفان are source-supported; no forced replacement with another possible pest or calamity gloss."
+    },
+    {
+      "ref": "7:137",
+      "decision": "Broad high-structure wording for يعرشون retained; Jalandhari’s trellised-garden rendering was not inserted as if it were a required additional object."
+    },
+    {
+      "ref": "7:143",
+      "decision": "Manifestation to the mountain and the conditional exchange retained. No theological extension to an absolute claim about every time/place of seeing God was introduced."
+    },
+    {
+      "ref": "7:147",
+      "decision": "A minor Hindi agreement issue was noticed but meaning and both objects are intact; no stylistic rewrite applied in this semantic pass."
+    },
+    {
+      "ref": "7:150",
+      "decision": "Mother’s-son address and appeal about enemies and wrongdoers retained with speaker relationships intact."
+    },
+    {
+      "ref": "7:157-158",
+      "decision": "Unlettered described as not having learned reading/writing, a valid easy-Hindi rendering; no extra education claim added."
+    },
+    {
+      "ref": "7:160",
+      "decision": "Existing descriptive manna wording and quail retained, with twelve tribes/springs and the stated provision details intact."
+    },
+    {
+      "ref": "7:169",
+      "decision": "Current Hindi keeps the same people receiving gain again. Jalandhari inserts an explanatory parenthesis about critics acting similarly; canonical Arabic maintains the same grammatical referents, also supported by full English Saheeh and Hindi Omari. The Urdu parenthesis was not imported."
+    },
+    {
+      "ref": "7:173",
+      "decision": "Contextual ancestral idol-worship paraphrase retained after case-specific reading; no global replacement of all shirk wording."
+    },
+    {
+      "ref": "7:179",
+      "decision": "Heart, eye, ear, livestock comparison and further-straying clauses all retained without softening or adding explanations."
+    },
+    {
+      "ref": "7:189-190",
+      "decision": "Main verses and their summaries/notes leave the husband and wife unnamed, avoiding an extra unsupported identification of the offending couple with Adam/Hawwa. Full independent translations and their interpretive footnotes were compared; generic wording retained."
+    },
+    {
+      "ref": "7:202",
+      "decision": "Explicit devils/companions referents in current Hindi and summary/notes checked against full English Saheeh and Hindi Omari; the contextual paraphrase is supported and retained."
+    },
+    {
+      "ref": "7:204-205",
+      "decision": "Listening silently and remembering the Lord humbly, inwardly and without loudness all retained; no extra physical-bowing requirement inferred from the humility wording."
+    }
+  ],
+  "limitations": [
+    "This is an AI source-compared semantic review; it is not qualified human scholarly certification or a guarantee that no interpretive issue remains.",
+    "All391 assigned full ayahs were actually read with full Arabic and Jalandhari. Parent’s100-ayah contribution is reported separately; only7:77 from that parent range received a targeted independent review here.",
+    "All changed source rows, their summaries, notes and alignment were read. This review does not claim every unedited fine-grained word-link and note in all491 rows received its own separate lexical audit.",
+    "Independent English/Hindi translations were consulted for genuine ambiguities and the listed interpretive cases, not mechanically read for every verse.",
+    "Contextual and legitimate interpretive differences were preserved; no global theological or terminology rewrite was performed.",
+    "Source outputs were independently cross-reviewed and accepted with zero open findings. Integration, generated assets, full project validation and publication are owned by parent and are not claimed as completed in this ledger."
+  ],
+  "referenceFreshness": {
+    "reportedByParent": "Fresh official Tanzil Jalandhari text compared by parent; all surahs 5–7 text identical to archived Urdu used here.",
+    "freshFileSha256": "c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a"
+  },
+  "targetedAdditionalRead": [
+    {
+      "ref": "7:77",
+      "provenance": "Parent found unsupported whole-leg-amputation wording during complete7:1–100 reading. This reviewer then independently read full current Hindi/source row, full canonical Arabic, full Jalandhari and both archived independent translations. Parent and reviewer agreed the simple killing wording before application."
+    }
+  ],
+  "additionalSourceComparisonNotes": {
+    "5:103": "Existing rare-term definitions cite Bukhari4623. Full primary Arabic and English report was freshly viewed; first and second births both female is the relevant definition. Other classical definitions remain acknowledged in the existing source note.",
+    "6:105": "Full independent English and Hindi were read because of the Urdu negation difference; canonical Arabic controls the retained positive statement.",
+    "7:163,169,189,190,202,206": "Full archived independent English Saheeh and Hindi Omari were consulted alongside full Arabic/Jalandhari/current Hindi for these genuine interpretive or clarity questions."
+  },
+  "changeClassification": {
+    "totalChangedAyahs": 11,
+    "meaningOrUnsupportedSpecificityCorrections": [
+      "5:103",
+      "6:112",
+      "7:77"
+    ],
+    "fidelityOrClarityImprovements": [
+      "5:72",
+      "6:9",
+      "6:14",
+      "6:134",
+      "7:103",
+      "7:111",
+      "7:163",
+      "7:206"
+    ],
+    "explanation": "The11 changed ayahs are not all described as wrong translations. Three repair a specific inaccurate definition, participant relationship or unsupported detail. Eight clarify term scope, idiom, antecedent or temporal condition. Category judgments are explicit in the per-fix records and were accepted by independent cross-review."
+  },
+  "outputSha256": {
+    "source-vault/easy-hindi/surah-005.json": "a4e01391aeeab85858cbbfcec81fed33e88d2dcbce6b3c0ffdd8923fbebb53a9",
+    "source-vault/easy-hindi/surah-006.json": "88c2a909ebbe02159814789f5202439fdc783c6ccafd7c1027125049a46c0433",
+    "source-vault/easy-hindi/surah-007.json": "2a0946b6ddec0c9056c6a161f995052471d81573b0415c2406f71edd88169d2b"
+  },
+  "validation": {
+    "result": "PASS",
+    "kind": "Local targeted structural validation, not a substitute for semantic reading",
+    "checks": [
+      "Each of the3 input files matches its recorded baseline SHA256.",
+      "Files005–007 retain120/165/206 rows, sequential refs, and one compact JSON row per line.",
+      "Exactly11 source rows differ from the local baseline; each is present in this fixes ledger.",
+      "Each changed fullAyahEasy exactly equals its joined clauseHindi strings.",
+      "Each changed clause’s rendered Hindi fragments exactly reproduce clauseHindi.",
+      "Each changed clause retains continuous, non-overlapping complete Arabic link coverage within its original bounds.",
+      "Each rendered Hindi link reference is zero (editorial text) or a valid link start.",
+      "All391 directly assigned verse refs are explicitly listed once in readRanges; targeted7:77 is separately attributed."
+    ],
+    "notRunHere": "No global build, runtime asset regeneration, or remote action; root owns integration gates."
+  },
+  "independentCrossReview": {
+    "reviewer": "review_integration",
+    "ledger": "docs/easy-hindi-reviews/1-10-fresh-cross-review-005-007.json",
+    "ledgerSha256": "936f639b13487a4c1aa39b176838623cfd0926fdae202f5fba5b6555d5bff3e4",
+    "reportedResult": "All11 frozen changed rows accepted;11 rows,22 clauses,184 groups checked;0 open findings. Source hashes match freeze.",
+    "alignmentFeedbackApplied": "6:9 words4–5 grouped as a contextual phrase before freeze, then independently rechecked and accepted."
+  },
+  "integrationReport": "docs/easy-hindi-reviews/1-10-fresh-integration.json"
+}

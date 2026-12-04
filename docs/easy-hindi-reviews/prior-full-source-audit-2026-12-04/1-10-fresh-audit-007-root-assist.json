@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-04",
+  "reviewer": "root source-reading assist",
+  "status": "COMPLETE_SOURCE_COMPARISON_CROSS_REVIEW_AND_LOCAL_INTEGRATION",
+  "baseCommit": "f172ea7479956895045310f427595b9d2011db11",
+  "scope": {
+    "surah": 7,
+    "firstAyah": 1,
+    "lastAyah": 100,
+    "uniqueAyahs": 100
+  },
+  "actualReadBatches": [
+    [
+      1,
+      20
+    ],
+    [
+      21,
+      35
+    ],
+    [
+      36,
+      48
+    ],
+    [
+      49,
+      63
+    ],
+    [
+      64,
+      80
+    ],
+    [
+      81,
+      100
+    ]
+  ],
+  "method": "Read every full Arabic ayah, archived Jalandhari Urdu ayah, current Hindi paragraph, summary and authored clause notes in these six bounded batches. This supplements the other source reader covering5–6 and7:101–206. No global edits to007 were made by root; one proposed repair was supplied to its owner.",
+  "inputRowSha256": {
+    "7:1": "241b9d6ec4a6943aca6cdcb539d3e9ba776bafa8f1eaed40ed6c5824648288ec",
+    "7:2": "d336bc047a83b1535fc91811d8250615e54ec5d6ecaf23124e567036b3f568f2",
+    "7:3": "7b25362b4dc13101eb0a03584f13fd97b36428b3f30935e58df81b787e4ec1ec",
+    "7:4": "140fa77cb2229f67618355732ad12bf98d8c770dc8011a51c57102ec7fdacbcd",
+    "7:5": "5538262f8b2bf8e3e1b305d248bb5a0213cf76d128d35ba17ebe69c5503166a1",
+    "7:6": "e605505cbd91c482dc2da182a80cbd41b9a49884e78681c55c3fe4df0de2ae1b",
+    "7:7": "03810ebb04e9712f3a18778da20a65ba8df2b487d036cc0eb375ce3cc2d0669f",
+    "7:8": "448ab3bd97b60c92d209171de0acec67d73cfec66e6afcb7e4e9e8099a0bfff3",
+    "7:9": "6edded5a59246d01a5b66bf5d9453cfae7fbc437680e47b157a03ccc85295f2c",
+    "7:10": "1fd1b76b7ad36d6217dc80d40737be521d533947cad1b822ac2c091045898ed5",
+    "7:11": "0cd8716dc10f91a6b31ae1ceab809bd4f39587e8ddce4aa256f85ced573fda1e",
+    "7:12": "d46945decd747f886d74c09ab3b4dc393ecdf7de4882e495ab62edac0aa408ae",
+    "7:13": "8a4184fd8789baf297a2415a1ed9a79216089ab8634493c21c1eb269b0ffbe31",
+    "7:14": "e31403a32a9afd7d0bf781f2dc39bf3777638c4866280bf1e257a432a75d050c",
+    "7:15": "a7593afbf6a6b80517f2c12765cca43deb25631159a1501b19737f8af559485d",
+    "7:16": "41e15684ed753980c8d8d5147d31a612be4c71938ac533ab1255f35a66afea25",
+    "7:17": "caecce9ca1c81a7a98219dba0ed373b4e887beae6c4202bf020f196177bc5c16",
+    "7:18": "aadf9bd561f952b49886a240f77ada1dfc74f99b70478f6debec3103a0e81ac4",
+    "7:19": "6c80c260d51a8182adf136588824ee091a055da45a72927788c0053fdc97439b",
+    "7:20": "0aa0ed5fa872d14f3ae91219e87478ed13635d1811c3c7a041788c5f5e4c9686",
+    "7:21": "0abf81f755d764dfdc3e768bf33fdd6a9346b05690d4d013af8d5f12d7f6c308",
+    "7:22": "cd54afa7ec34a365eb6ab9b0840777092efcf39e85754a6504071b1c3b227ba8",
+    "7:23": "51814f55ad6465d93540fbec31e142762f29d0954f2e1b41532552e938524fcc",
+    "7:24": "affba060699ba73f6d3e61b1367fe4ddeb2e4d6542932b96399ffdbf8981adba",
+    "7:25": "debe390ac34b2aa177097fa08ca94a8cf1273879bd66e31303bc107c09feb97c",
+    "7:26": "c1f8e90ae2b5fa348aaeca08a59a3a456165008fd74e4e2f3fee9ad0da6edcf6",
+    "7:27": "e45666ae9b24f739f7d4409ccdbd62ac0dfe92db9f0b8019b41fdc297e812a95",
+    "7:28": "836e3deeac37c7050f4546796c8667f82737a7b03fe74efac89728172d55d051",
+    "7:29": "cf09a0fdeb3e8bcc607a7c7d0450a352669171cd0050dd7c0985c04664831b58",
+    "7:30": "c0219e68772b84a00148f6f1ef262522b8b09140324418fa8bbe080bc4b06ba7",
+    "7:31": "9134c5f0b57c41eaafbb4e28f6bc4cb5d7aafaaa39171f0cdd1352eb0820dee9",
+    "7:32": "c90f064a8af39d5881cf04fd8615fef5a4be5b32a9cf51d456ee5de22cc77547",
+    "7:33": "d942087ca6795c54e9331fd94986658b1b8798aa2ceab638fe4391a991cf0d35",
+    "7:34": "eeeeb85a26ddaf5dfbbd78b0abfa93c8aca03584ca8ac652986eda04a9fade55",
+    "7:35": "e2861c4c9fa00dcfb2c57613b617d741947370cde7b586f3b54bd4191fe910c6",
+    "7:36": "bbdae179ee5fa23a476273e6cb94fc4385dfc9b2471e7fc64e857e7b5e88a814",
+    "7:37": "f94ae6a91fc2ee17b33b8fd073bc18a6e64b37599f4a38b963a9275b6fb4f906",
+    "7:38": "63324bc777fc57807392141df7efe5f39cd925fae62aab0cc8a4c80f285cdc4a",
+    "7:39": "e7ae268ed0d6ef97607d5dee1bc8c9493f7a916b80a2cb0418567c1a4441b488",
+    "7:40": "68397ff9ca9b7b386054151bf0e4d0b03c223c037bebfa635ac5abf524b780d5",
+    "7:41": "967ad29da473c68c2b9cdce93434513725428837e2dd63e834448684e26865a1",
+    "7:42": "0d9d59cbb4d7e579aa42f27427a09ac5c0032461b0412d5e4ff254980d3680e2",
+    "7:43": "fc53d4c011c5252834933a19d772bec75f36ed4465cc738546bc070087c06cc6",
+    "7:44": "e29299c5c51d1f9595faaf8292ecf0f4c507efcf45cf1a01785c5f0f77d77661",
+    "7:45": "8993f2b1e28c2528245b0b23dbaebbd5803f714827839bb0ee4c8679ff9bfb1f",
+    "7:46": "c73bf1faf33dab2acc177c7fc7dd87751019b14c1cde2d8aa7d5940a4ab57125",
+    "7:47": "b42bb342610cbd5a4e38f5b29fbfc9325ba865259d51b24727cf66b8d468d5a8",
+    "7:48": "aeaa67f61b5eac5a4330bc83b1734e4569d58727234841bfc16debfd9ddb98e1",
+    "7:49": "dc344c8fd25893a425d5e58e407ceffe1c92e5aaceab43ed1568a607dcfff9e0",
+    "7:50": "31d533db0d4b2f43d6ed27d1cdb589c08e892ca715605ede0d8f3d5ea1ee4ef4",
+    "7:51": "944ad1018f15126c0fad06ee70b06d88c5e4db6863c961cc3176bc01e9aceb78",
+    "7:52": "f9bb58f799c9ec1d43482c466097e98d19f9b9b21f1d75b4d40a70506c1bebb3",
+    "7:53": "1535b9a24b5db7213bb4825a374a9c923a2730e37c875dd1c175f6949beac6ce",
+    "7:54": "37d67abb537ab553747eb978a32e1b80520f1e3314040e25e7608313bf4b6bc0",
+    "7:55": "ed74c34427b25f2b74025d39f61f1e4a107aba14df22766e9038749fa350ee0a",
+    "7:56": "ab6f861bfd755095a1d2d82652bfe2beb1784de29bc6e5bfa5f988d95fa6a2cf",
+    "7:57": "947012679f7a9e6c819803e471b1067bd3dda2d85fa096ff17485ebb69822361",
+    "7:58": "a653ab54b533b6f7060383aa1dcdbc999696d5e80913e352cfe8db9ccb9653c0",
+    "7:59": "7202a0abe133d6b55b3201e4dcc913aa2a30fa6b8945b00804fb496e0580d795",
+    "7:60": "111426cfb11d469c99b10bf679d1005483d2e0d27d7b757bddb58b5f9676af05",
+    "7:61": "b87e6b1459210c8bef7414d0751e7660ebd3b41eed20efb9aad83b94425b8ae8",
+    "7:62": "2ff2a3f813032ef786bf2cf47ca890f7eed9cc808aa97cec9113bcb5c6c45c1c",
+    "7:63": "e8e46df48a7769294e69726250b1d08f7f3167c508afa21e7e93032b8cad1341",
+    "7:64": "ec392e3a0ec434c4fc059516eed93ee185793fb9cdaca8f0c4b1672699d1471c",
+    "7:65": "0c66cd725dc695407d561d61c9dad578d98da8f1841b3692c52d0acb7f35f14d",
+    "7:66": "4e3c1f8cc8389ea085c8ec59ad910465342584a752513776cf407dcea747918a",
+    "7:67": "e49f8fbbf363a33a8182a41e95f82647b2011c62eaf749dd9bac4ec688b60b30",
+    "7:68": "0634fcfd900ddb9ecfaf438aa4ffb2f617a5b485c4b370a891cd44840f489e3c",
+    "7:69": "fa462eba44698ed8989caa0cbfef7078145b7f5d413151675c24a29f46bb9000",
+    "7:70": "672274593f9da91434731e7e2f9ffd1989d11293b57a2ffae4dc45c606b1c865",
+    "7:71": "d04e7fe49524286594735d2ad10bdcbaab8b53a155e2d7fc8d945aa0a2ea278a",
+    "7:72": "172facbb5b6443b08a56f0d53caa4afbafee5f5da1c1ec93684ab24dbaf5d311",
+    "7:73": "632ad7f435c88ba5cc32084f8a6165cde31884e4575731608ea39e7d7b430369",
+    "7:74": "dc9a15e84af6dbf720792eb5d6107fc5ffead9271e1234c5f1daa0a7bfaf683a",
+    "7:75": "5c1c5de6515cc3f783842ce4a751e208b2d40f174a0f5208c078347224026c2d",
+    "7:76": "a88837891de493be24b48e50041f605d5d971e900e9ccfe82090e8235d45619c",
+    "7:77": "6187337f044502d8c3bf52359edec9fa4fa343a9e449a30a8073e3a1ff5e855a",
+    "7:78": "527472f9a6f47cd3a58b1c60ad9ba28a74b8cf8bf1f85bfb455e8b9887e40819",
+    "7:79": "0000c4658bb943637f1862432779319e69aefad1fba9fd7d4c06280a05523f43",
+    "7:80": "da52216d1478c05978364c6a74384868406c293e383425e6f75534e2e9c9f576",
+    "7:81": "82483470719eb75bcc8ef80b9bcffe506499e13ffe848b402c9bdb4645278949",
+    "7:82": "d268223d2106ec5b4bdede5bff0969194ec8fda00cdefe176cc52fa14b77952a",
+    "7:83": "b98497109b819ea788e37ce26daa1ab029eadab28a54b0761e8f46f5d3d3a5f2",
+    "7:84": "c2b9d0e2fa97c14ee8a2568cab2f43ef682f4d5b56e7877e8a36e119cec453e5",
+    "7:85": "b1d3b90ef49dc5b2f8545f2c61d67779f5e0ea8e8839c587fd6f680ed3326fb6",
+    "7:86": "3da7cddf2d34ab59e111c6e4330ab431e3184507f30b4e8447c6a519dc6dae58",
+    "7:87": "fdbec73e71b5fd0148ca4e53077631d792bc64fdb9e3bd88e3bf817b3864b88c",
+    "7:88": "08f731f58a38ce93a38e094ee59d487b283a045c185dc6a285888fa531447969",
+    "7:89": "b2f8ae5407cfc7062721658e094febc0e63f1c8874e9747a4df6e47f8cdd8c34",
+    "7:90": "2a982403dbd10a93076c4d4046d4f5b5bfffdaaf7836b047d8bb1167d94bc267",
+    "7:91": "cab9e44f86a3f9a1845328acd24724e678f50b5decb05143fb65b76b8331a682",
+    "7:92": "491ceed555cac96eb68e55ed71522c0f1d1999970fb55fc7255f3a1f5f9f5b9f",
+    "7:93": "579e307d2ee15d6039be7a7348177c5d84d4b77f4adc9ff07a40cb99e9bb1b6d",
+    "7:94": "ba7490b35f2cbae7792efd2b3416804da1ac49b0f8d06830ab8fa8ca5dfc4b7f",
+    "7:95": "67cab9e678347afcb0a24946386cdbfa1d2df9b85f035f5aa9d7677b922258df",
+    "7:96": "906577a42e206aebb3fc2d6c8a59e95a5a7172b6fb608d12e2232cbc6a5606d6",
+    "7:97": "8a9056eb861ec2dc217784c085447c8c59792dc0fc6dd14d9abae24fcc62e20f",
+    "7:98": "27f80adba3efad047d41a6469db3fc3de46b8d91541a67642d2f29d44d7b2fc1",
+    "7:99": "4ed1f441fe5b060002212f34ddaa2b0884e0d05ff5a8b61d0be6f761eda98ce0",
+    "7:100": "259e12a86c4b7ac89bd667e1b5ab959e6413f0893e655ff0cf67de4bc5ba87f4"
+  },
+  "findings": [
+    {
+      "ref": "7:77",
+      "category": "unsupported_detail",
+      "before": "ऊँटनी की टाँगें काटकर उसे मार दिया",
+      "proposal": "ऊँटनी को मार डाला",
+      "reason": "The previous phrase implies severing whole legs. Arabic عقر and Urdu hamstring wording do not establish whole-leg amputation; plain slaying keeps the independently attested Hindi Omari rendering without teaching false anatomy.",
+      "status": "Accepted by source owner and independent cross-review; included in verified generated assets."
+    }
+  ],
+  "retainedInterpretations": [
+    {
+      "refs": [
+        "7:16"
+      ],
+      "decision": "Kept Arabic lead-astray wording in Iblis’s attributed claim instead of forcing the Urdu curse paraphrase."
+    },
+    {
+      "refs": [
+        "7:29",
+        "7:31"
+      ],
+      "decision": "Retained the attested place-of-worship reading of مسجد without forcing a single occasion-of-prayer paraphrase."
+    },
+    {
+      "refs": [
+        "7:49"
+      ],
+      "decision": "Retained unattributed quoted transitions rather than asserting a disputed speaker identity."
+    },
+    {
+      "refs": [
+        "7:51"
+      ],
+      "decision": "Existing explanatory note correctly treats divine forgetting as leaving them to their outcome; this is not the causative verb corrected at2:106."
+    },
+    {
+      "refs": [
+        "7:54"
+      ],
+      "decision": "Night-covering-day and divine istiwa choices are already explicitly documented; retained canonical/Omari/Junagarhi-supported wording."
+    },
+    {
+      "refs": [
+        "7:84"
+      ],
+      "decision": "Did not force the Urdu parenthetical stones into the Arabic main sentence rain."
+    },
+    {
+      "refs": [
+        "7:100"
+      ],
+      "decision": "Retained the conditional-clause phrasing supported by Jalandhari; other renderings coordinate the heart-sealing statement separately."
+    }
+  ],
+  "referenceTextObservations": [
+    {
+      "refs": [
+        "7:26",
+        "7:27",
+        "7:31",
+        "7:35"
+      ],
+      "observation": "The digital Urdu copies write نبی آدم in the vocative; Arabic بني آدم and current Hindi correctly address Adam’s children. No Hindi change."
+    },
+    {
+      "refs": [
+        "7:86"
+      ],
+      "observation": "Digital Urdu says ایمان نہیں لاتا with a negation; Arabic من آمن به refers to the believer. Current Hindi correctly retains ईमान लाए. No Hindi change."
+    },
+    {
+      "refs": [
+        "7:87"
+      ],
+      "observation": "Digital Urdu repeats the unbelieving-group sentence; Arabic and current Hindi have a single occurrence. No Hindi change."
+    }
+  ],
+  "limitations": [
+    "AI source comparison, not human scholarly certification.",
+    "Full semantic reading is only7:1–100 in this assist record; other ledgers cover the rest.",
+    "All individual Arabic/Hindi links were not separately reread here; changed links receive targeted semantic review and all links receive structural validation."
+  ],
+  "independentCrossReview": "docs/easy-hindi-reviews/1-10-fresh-cross-review-005-007.json",
+  "integrationReport": "docs/easy-hindi-reviews/1-10-fresh-integration.json"
+}
