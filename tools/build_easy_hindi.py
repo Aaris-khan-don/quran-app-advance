@@ -118,17 +118,17 @@ def main():
     canonical = canonical_words(ROOT)
     staged = []
     manifest = {
-        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.1',
+        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.2',
         'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': AYAH_COUNT,
         'newAyahCount': AUTHORED_AYAH_COUNT, 'surahRange': [SURAHS[0], SURAHS[-1]],
-        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_01_10_FOLLOWUP_SINGLE_AI_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
+        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
         'latestAudit': {
-            'date': '2026-12-04', 'juzRange': [1, 10],
-            'firstRef': '1:1', 'lastRef': '9:92', 'ayahCount': 1327,
-            'method': 'FULL_HINDI_REREAD_WITH_TARGETED_ARABIC_AND_JALANDHARI_COMPARISON',
-            'priorFullSourceAuditReused': True,
+            'date': '2026-12-04', 'juzRange': [10, 20],
+            'firstRef': '8:41', 'lastRef': '29:45', 'ayahCount': 2185,
+            'method': 'FULL_AYAH_BY_AYAH_TANZIL_ARABIC_AND_JALANDHARI_COMPARISON_WITH_TARGETED_WORD_REVIEW',
+            'comparisonSource': 'Tanzil ur.jalandhry',
             'independentReviewOfLatestChanges': False,
-            'report': 'docs/easy-hindi-reviews/juz-01-10-audit-2026-12-04.md'
+            'report': 'docs/easy-hindi-reviews/juz-10-20-audit-2026-12-04.md'
         },
         'arabicSource': 'https://tanzil.net/',
         'comparisonSources': ['Tanzil ur.jalandhry', 'QuranEnc hindi_omari', 'QuranEnc english_saheeh'],
@@ -190,7 +190,7 @@ def main():
               'Arabic spelling is preserved verbatim; only verse/word segmentation changes.\n'
               'Easy Hindi is an independent Aaris reading layer, not a Jalandhari edition.\n'
               'AI authored and source compared. The base edition was independently AI reviewed.\n'
-              'The latest juz 1-10 corrections were reviewed by one AI; no human scholarly certification is claimed.\n')
+              'Juz 10-20 were compared with canonical Arabic and Jalandhari Urdu before the reviewed corrections.\n')
     if attribution:
         notice += '\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK' + attribution[0]
     atomic_write(EXPORT/'ATTRIBUTION.txt', notice.encode('utf-8'))

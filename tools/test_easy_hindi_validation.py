@@ -163,6 +163,28 @@ class AlignmentReleaseGate(unittest.TestCase):
             self.assertNotIn('अल्लाह', note)
             self.assertNotEqual(base, 'सब जानने वाला')
 
+    def test_reviewed_popup_meanings_in_the_android_pack(self):
+        cases = [(11, 119, 13, 'जिन्न'), (12, 26, 13, 'फाड़ी गई'),
+                 (12, 27, 4, 'फाड़ी गई'), (12, 28, 4, 'फाड़ी गई'),
+                 (17, 7, 11, 'दूसरा या बाद वाला')]
+        assets = ROOT / 'app/src/main/assets/easy-hindi'
+        for surah, ayah, word, base in cases:
+            pack = json.loads((assets / f'{surah:03}.json').read_text())
+            row = pack['verses'][str(ayah)]
+            with self.subTest(surah=surah, ayah=ayah, word=word):
+                link = next(link for clause in row['clauses'] for link in clause['links']
+                            if link[0] <= word <= link[1])
+                self.assertEqual(link[4], base)
+
+    def test_reviewed_hindi_keeps_the_referent_and_the_object(self):
+        cases = [(20, 39, 'फिर संदूक को नदी में डाल दो'),
+                 (24, 43, 'ओलों के पहाड़ों से ओले उतारता है')]
+        assets = ROOT / 'app/src/main/assets/easy-hindi'
+        for surah, ayah, phrase in cases:
+            pack = json.loads((assets / f'{surah:03}.json').read_text())
+            with self.subTest(surah=surah, ayah=ayah):
+                self.assertIn(phrase, pack['verses'][str(ayah)]['fullAyahEasy'])
+
     def test_reviewed_god_name_links_do_not_absorb_human_subjects(self):
         # A paragraph can be correct while tapping Allah wrongly teaches वे/तुम.
         # This catches the actual data error found in the first ten juz.
