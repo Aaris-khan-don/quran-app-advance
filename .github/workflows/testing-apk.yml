@@ -1,0 +1,89 @@
+name: Build downloadable Quran testing APK
+
+on:
+  push:
+    branches:
+      - build/testing-quran-0.5.0-20261204-f172ea7
+  workflow_dispatch:
+
+concurrency:
+  group: testing-apk-${{ github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  testing-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      SOURCE_COMMIT: f172ea7479956895045310f427595b9d2011db11
+      APK_FILENAME: Aaris-Quran-0.5.0-testing.apk
+      RELEASE_TAG: testing-0.5.0-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+      - name: Confirm the tested source snapshot
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor "$SOURCE_COMMIT" HEAD
+          python3 - <<'PY'
+          import os, subprocess
+          permitted = {'app/build.gradle', 'app/src/debug/AndroidManifest.xml',
+                       'tools/verify_testing_apk.py', '.github/workflows/testing-apk.yml'}
+          changed = set(subprocess.check_output(
+              ['git', 'diff', '--name-only', os.environ['SOURCE_COMMIT'], 'HEAD'], text=True).splitlines())
+          if not changed or not changed <= permitted:
+              raise SystemExit('Unexpected changes outside testing packaging: ' + repr(changed))
+          print('Confirmed complete Quran source; only testing packaging differs.')
+          PY
+      - name: Build debug-signed testing APK
+        run: |
+          set -euo pipefail
+          ./gradlew --no-daemon --no-parallel --max-workers=1 --stacktrace :app:assembleDebug
+          mkdir -p testing-download
+          cp app/build/outputs/apk/debug/app-debug.apk "testing-download/$APK_FILENAME"
+      - name: Verify signing, install identity and full offline content
+        run: python3 tools/verify_testing_apk.py "testing-download/$APK_FILENAME"
+      - name: Keep verified testing artifacts
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: aaris-quran-testing-${{ github.run_id }}-${{ github.run_attempt }}
+          path: testing-download/*
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
+      - name: Publish direct-download testing prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          text = ('Testing APK of the complete offline Quran app.\n\n'
+                  '- 114 surahs / 6,236 easy Hindi ayahs.\n'
+                  '- App label: Aaris Quran Test.\n'
+                  '- Separate package: com.aaris.quran.testing; installs alongside the production app.\n'
+                  '- Android debug signing; no production keystore used.\n'
+                  '- Android 8.0 or newer.\n'
+                  '- Signature, package identity, all Hindi chapter hashes and bundled database hashes verified.\n'
+                  '- No device/emulator test was performed.\n\n'
+                  'Source commit: ' + os.environ['SOURCE_COMMIT'] + '\n'
+                  'Build commit: ' + os.environ['GITHUB_SHA'] + '\n')
+          Path('testing-release-notes.md').write_text(text)
+          PY
+          gh release create "$RELEASE_TAG" testing-download/* \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Aaris Quran 0.5.0 — Testing APK" \
+            --notes-file testing-release-notes.md --prerelease --latest=false

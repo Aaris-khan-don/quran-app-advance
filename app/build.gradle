@@ -59,6 +59,10 @@ android {
         ignoreAssetsPatterns.addAll(['*.tmp', '*.tmp.*'])
     }
     buildTypes {
+        debug {
+            applicationIdSuffix '.testing'
+            versionNameSuffix '-test'
+        }
         release {
             minifyEnabled false
             debuggable false
