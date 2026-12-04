@@ -7,6 +7,7 @@ import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.RippleDrawable;
 import android.content.res.ColorStateList;
 import android.animation.*;
+import android.os.SystemClock;
 import android.view.*;
 import android.view.animation.DecelerateInterpolator;
 import android.widget.*;
@@ -285,6 +286,88 @@ final class Glass {
         }
         @Override public void setAlpha(int value){opacity=Math.max(0,Math.min(255,value));invalidateSelf();}
         @Override public void setColorFilter(ColorFilter filter){p.setColorFilter(filter);invalidateSelf();}
+        @Override public int getOpacity(){return PixelFormat.TRANSLUCENT;}
+    }
+    enum PlaybackState {
+        IDLE(""), LOADING("Loading"), PLAYING("Playing"), PAUSED("Paused");
+
+        final String label;
+        PlaybackState(String label){this.label=label;}
+    }
+    static void playbackOutline(View view,PlaybackState state,boolean circle,boolean animate){
+        if(view==null)return;
+        Drawable foreground=view.getForeground();
+        if(state==PlaybackState.IDLE){
+            if(foreground instanceof PlaybackOutline)view.setForeground(null);
+            return;
+        }
+        PlaybackOutline outline;
+        if(foreground instanceof PlaybackOutline)outline=(PlaybackOutline)foreground;
+        else{
+            outline=new PlaybackOutline(view,circle,animate);
+            view.setForeground(outline);
+        }
+        outline.setState(state);
+    }
+    private static final class PlaybackOutline extends Drawable {
+        private final View owner;
+        private final boolean circle,animate;
+        private final Paint paint=new Paint(Paint.ANTI_ALIAS_FLAG);
+        private final Path outline=new Path(),segment=new Path();
+        private final PathMeasure measure=new PathMeasure();
+        private float length;
+        private int alpha=255;
+        private PlaybackState state=PlaybackState.IDLE;
+
+        PlaybackOutline(View owner,boolean circle,boolean animate){
+            this.owner=owner;this.circle=circle;this.animate=animate;
+            paint.setStyle(Paint.Style.STROKE);
+            paint.setStrokeCap(Paint.Cap.ROUND);
+            paint.setStrokeWidth(dp(owner.getContext(),circle?1.5f:2f));
+        }
+        void setState(PlaybackState state){
+            if(this.state==state)return;
+            this.state=state;
+            invalidateSelf();
+        }
+        @Override protected void onBoundsChange(Rect bounds){
+            outline.rewind();
+            float inset=dp(owner.getContext(),circle?5f:1.5f);
+            if(circle){
+                float radius=Math.min(bounds.width(),bounds.height())*.5f-inset;
+                if(radius>0f)outline.addCircle(bounds.exactCenterX(),bounds.exactCenterY(),radius,Path.Direction.CW);
+            }else if(bounds.width()>inset*2&&bounds.height()>inset*2){
+                float radius=Math.max(0f,dp(owner.getContext(),appearance.corners)-inset);
+                outline.addRoundRect(bounds.left+inset,bounds.top+inset,bounds.right-inset,bounds.bottom-inset,
+                    radius,radius,Path.Direction.CW);
+            }
+            measure.setPath(outline,true);
+            length=measure.getLength();
+        }
+        @Override public void draw(Canvas canvas){
+            if(length<=0f||state==PlaybackState.IDLE)return;
+            boolean loading=state==PlaybackState.LOADING;
+            boolean moving=animate&&state!=PlaybackState.PAUSED&&motionEnabled()
+                &&owner.isAttachedToWindow()&&owner.getWindowVisibility()==View.VISIBLE&&owner.isShown();
+            int color=loading?Appearance.readable(0xff925e29,appearance.effectiveSurface())
+                :state==PlaybackState.PAUSED?MUTED:GOLD;
+            paint.setColor(color);
+            paint.setAlpha((moving?54:state==PlaybackState.PAUSED?108:166)*alpha/255);
+            canvas.drawPath(outline,paint);
+            if(!moving)return;
+
+            long cycle=loading?2300L:4200L;
+            float start=length*(SystemClock.uptimeMillis()%cycle)/(float)cycle;
+            float end=start+length*(loading?.12f:.20f);
+            segment.rewind();
+            measure.getSegment(start,Math.min(end,length),segment,true);
+            if(end>length)measure.getSegment(0f,end-length,segment,true);
+            paint.setAlpha(alpha);
+            canvas.drawPath(segment,paint);
+            owner.postInvalidateOnAnimation();
+        }
+        @Override public void setAlpha(int alpha){this.alpha=alpha;invalidateSelf();}
+        @Override public void setColorFilter(ColorFilter filter){paint.setColorFilter(filter);invalidateSelf();}
         @Override public int getOpacity(){return PixelFormat.TRANSLUCENT;}
     }
     static final class Icon extends View {

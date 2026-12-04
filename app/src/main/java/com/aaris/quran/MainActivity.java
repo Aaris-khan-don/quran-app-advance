@@ -1456,7 +1456,7 @@ public final class MainActivity extends Activity {
         bar.addView(recitationBannerPrevious,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
 
         LinearLayout info=column(this);pad(info,10,4);info.setMinimumHeight(dp(this,48));info.setGravity(Gravity.CENTER_VERTICAL);info.setFocusable(true);info.setClickable(true);info.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));
-        recitationBannerEyebrow=text(this,"NOW PLAYING",9,MUTED);recitationBannerEyebrow.setLetterSpacing(.14f);info.addView(recitationBannerEyebrow);
+        recitationBannerEyebrow=text(this,"",10,MUTED);recitationBannerEyebrow.setLetterSpacing(.06f);info.addView(recitationBannerEyebrow);
         recitationBannerLabel=text(this,"",13,INK);recitationBannerLabel.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));
         recitationBannerLabel.setSingleLine(true);recitationBannerLabel.setEllipsize(TextUtils.TruncateAt.END);info.addView(recitationBannerLabel);
         recitationBannerInfo=info;info.setContentDescription("Open recitation controls");info.setTooltipText("Open recitation controls");
@@ -1478,29 +1478,34 @@ public final class MainActivity extends Activity {
         bar.addView(recitationBannerNext,new LinearLayout.LayoutParams(dp(this,48),dp(this,48)));
         bar.setVisibility(View.GONE);return bar;
     }
+    private Glass.PlaybackState recitationState(boolean active){
+        if(!active)return Glass.PlaybackState.IDLE;
+        if(app.recitationPaused)return Glass.PlaybackState.PAUSED;
+        return app.recitationBuffering?Glass.PlaybackState.LOADING:Glass.PlaybackState.PLAYING;
+    }
     private void refreshRecitation(){
         if(isDestroyed()||app==null)return;
         if(recitationBanner!=null){
             boolean active=app.recitationActive;
+            Glass.PlaybackState state=recitationState(active);
+            Glass.playbackOutline(recitationBanner,state,false,true);
             boolean wasVisible=recitationBanner.getVisibility()==View.VISIBLE;
             if(active){
                 if(!wasVisible){recitationBanner.setVisibility(View.VISIBLE);Glass.reveal(recitationBanner);}
-                boolean paused=app.recitationPaused;
-                String rawLabel=app.recitationLabel==null?"":app.recitationLabel;
-                boolean loading=!paused&&rawLabel.startsWith("Loading · ");
-                String bannerLabel=rawLabel;
-                if(paused&&bannerLabel.startsWith("Paused · "))bannerLabel=bannerLabel.substring("Paused · ".length());
-                else if(loading)bannerLabel=bannerLabel.substring("Loading · ".length());
-                if(recitationBannerEyebrow!=null)recitationBannerEyebrow.setText(paused?"PAUSED":loading?"LOADING":"NOW PLAYING");
-                if(recitationBannerLabel!=null)recitationBannerLabel.setText(bannerLabel);
-                if(recitationBannerInfo!=null){String infoDescription=(paused?"Paused. ":loading?"Loading. ":"Playing. ")+"Open recitation controls. "+bannerLabel;recitationBannerInfo.setContentDescription(infoDescription);recitationBannerInfo.setTooltipText(infoDescription);}
+                boolean paused=state==Glass.PlaybackState.PAUSED;
+                int surah=Math.max(1,Math.min(114,app.recitationSurah));
+                String address=surah+":"+app.recitationAyah;
+                String surahName=content==null?"Surah "+surah:content.surah(surah).name;
+                if(recitationBannerEyebrow!=null)recitationBannerEyebrow.setText(state.label.toUpperCase(Locale.ROOT)+" · "+address);
+                if(recitationBannerLabel!=null)recitationBannerLabel.setText(surahName);
+                if(recitationBannerInfo!=null){String infoDescription=state.label+". Open recitation controls. "+app.recitationLabel;recitationBannerInfo.setContentDescription(infoDescription);recitationBannerInfo.setTooltipText(infoDescription);}
                 if(recitationBannerToggle!=null&&recitationBannerToggle.getChildCount()>0&&recitationBannerToggle.getChildAt(0) instanceof Glass.Icon){
                     ((Glass.Icon)recitationBannerToggle.getChildAt(0)).setType(paused?"play":"pause");
                     String toggleDescription=paused?"Resume recitation":"Pause recitation";
                     recitationBannerToggle.setContentDescription(toggleDescription);recitationBannerToggle.setTooltipText(toggleDescription);
                     recitationBannerToggle.setSelected(!paused);
+                    if(Build.VERSION.SDK_INT>=30)recitationBannerToggle.setStateDescription(state.label);
                 }
-                int surah=Math.max(1,Math.min(114,app.recitationSurah));
                 int ayahCount=content==null?1:content.surah(surah).count;
                 boolean canPrevious=surah>1||app.recitationAyah>1;
                 boolean canNext=surah<114||app.recitationAyah<ayahCount;
@@ -1573,18 +1578,17 @@ public final class MainActivity extends Activity {
         if(dialog==null||transport==null||status==null||!dialog.isShowing()||app==null||content==null)return;
         boolean active=app.recitationActive;
         if(!active){
+            Glass.playbackOutline(recitationControlsToggle,Glass.PlaybackState.IDLE,true,true);
             status.setVisibility(View.GONE);transport.setVisibility(View.GONE);return;
         }
         boolean reveal=transport.getVisibility()!=View.VISIBLE;
         status.setVisibility(View.VISIBLE);transport.setVisibility(View.VISIBLE);
         int surah=Math.max(1,Math.min(114,app.recitationSurah));
         int ayah=Math.max(1,Math.min(content.surah(surah).count,app.recitationAyah));
-        boolean paused=app.recitationPaused;
-        String rawLabel=app.recitationLabel==null?"":app.recitationLabel;
-        boolean loading=!paused&&rawLabel.startsWith("Loading · ");
-        String state=paused?"Paused":loading?"Loading":"Playing";
-        String location=content.surah(surah).name+" · "+surah+":"+ayah;
-        status.setText(state+" · "+location);status.setContentDescription(state+". "+location);
+        Glass.PlaybackState state=recitationState(active);
+        boolean paused=state==Glass.PlaybackState.PAUSED;
+        String location=surah+":"+ayah+" · "+content.surah(surah).name;
+        status.setText(state.label+" · "+location);status.setContentDescription(state.label+". "+location);
         boolean canPrevious=surah>1||ayah>1,canNext=surah<114||ayah<content.surah(surah).count;
         if(recitationControlsPrevious!=null){
             String description=canPrevious?"Previous ayah":"Start of Quran";
@@ -1595,6 +1599,7 @@ public final class MainActivity extends Activity {
             Glass.Icon icon=(Glass.Icon)recitationControlsToggle.getChildAt(0);icon.setType(paused?"play":"pause");
             String description=paused?"Resume recitation":"Pause recitation";
             recitationControlsToggle.setContentDescription(description);recitationControlsToggle.setTooltipText(description);recitationControlsToggle.setSelected(!paused);
+            Glass.playbackOutline(recitationControlsToggle,state,true,true);
         }
         if(recitationControlsNext!=null){
             String description=canNext?"Next ayah":"End of Quran";
@@ -1615,7 +1620,14 @@ public final class MainActivity extends Activity {
             if(button==null||!button.isAttachedToWindow())continue;
             String id=entry.getKey();
             boolean current=id.equals(currentId);
-            boolean paused=current&&app.recitationPaused;
+            Glass.PlaybackState state=recitationState(current);
+            boolean paused=state==Glass.PlaybackState.PAUSED;
+            Glass.playbackOutline(button,state,true,false);
+            QuranText verse=readerVerses.get(id);
+            if(verse!=null&&verse.getParent() instanceof View){
+                Glass.playbackOutline((View)verse.getParent(),state,false,false);
+            }
+            if(Build.VERSION.SDK_INT>=30)button.setStateDescription(current?state.label:null);
             boolean offline=Boolean.TRUE.equals(button.getTag());
             View first=button.getChildCount()==0?null:button.getChildAt(0);
             if(first instanceof Glass.Icon){
@@ -1807,6 +1819,20 @@ public final class MainActivity extends Activity {
     private void audioControls(Ayah a){
         if(a==null)return;LinearLayout page=sheet("Recitation & audio");Dialog dialog=activeDialog;recitationControlsDialog=dialog;
         dialog.setOnDismissListener(d->{recitationListGeneration++;if(recitationControlsDialog==dialog){recitationControlsDialog=null;recitationControlsTransport=null;recitationControlsStatus=null;recitationControlsToggle=null;recitationControlsPrevious=null;recitationControlsNext=null;recitationControlsStop=null;}if(activeDialog==dialog){activeDialog=null;if(tab==1&&reading&&!isFinishing()&&!isDestroyed())show();}});
+        recitationControlsStatus=text(this,"",13,INK);
+        recitationControlsStatus.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        page.addView(recitationControlsStatus);
+        LinearLayout transport=row(this);pad(transport,0,6);
+        transport.setGravity(Gravity.CENTER);recitationControlsTransport=transport;
+        recitationControlsPrevious=iconButton("skip-previous","Previous ayah",()->{if(app.recitationActive)RecitationService.command(this,RecitationService.PREVIOUS,app.recitationSurah,app.recitationAyah);});
+        recitationControlsToggle=(FrameLayout)primaryIconButton("pause","Pause recitation",()->{if(app.recitationActive)RecitationService.command(this,RecitationService.PAUSE,app.recitationSurah,app.recitationAyah);});
+        recitationControlsNext=iconButton("skip-next","Next ayah",()->{if(app.recitationActive)RecitationService.command(this,RecitationService.NEXT,app.recitationSurah,app.recitationAyah);});
+        recitationControlsStop=iconButton("stop","Stop recitation",()->{if(app.recitationActive)stopService(new Intent(this,RecitationService.class));});
+        LinearLayout.LayoutParams previousSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));previousSize.setMarginEnd(dp(this,10));transport.addView(recitationControlsPrevious,previousSize);
+        transport.addView(recitationControlsToggle,new LinearLayout.LayoutParams(dp(this,56),dp(this,56)));
+        LinearLayout.LayoutParams nextSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));nextSize.setMarginStart(dp(this,10));transport.addView(recitationControlsNext,nextSize);
+        LinearLayout.LayoutParams stopSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));stopSize.setMarginStart(dp(this,8));transport.addView(recitationControlsStop,stopSize);
+        page.addView(transport);refreshRecitationControlsUi();
         android.content.SharedPreferences preferences=getSharedPreferences("recitation",0);
         String savedReciter=preferences.getString("reciter",RecitationDownloads.IDS[0]);
         String selected=RecitationDownloads.valid(savedReciter);
@@ -1821,17 +1847,6 @@ public final class MainActivity extends Activity {
         LinearLayout repeats=row(this);int[] repeatOptions={1,3,5};int selectedRepeat=preferences.getInt("repeat",1);
         for(int i=0;i<repeatOptions.length;i++){int n=repeatOptions[i];boolean current=selectedRepeat==n;TextView repeat=button("Repeat "+n+(current?" ✓":""),()->{preferences.edit().putInt("repeat",n).apply();audioControls(a);});repeat.setSelected(current);repeat.setContentDescription("Repeat "+n+(current?", selected":""));LinearLayout.LayoutParams repeatSize=new LinearLayout.LayoutParams(0,-2,1);if(i>0)repeatSize.setMarginStart(dp(this,6));repeats.addView(repeat,repeatSize);}page.addView(repeats);gap(page,12);
         page.addView(primary("Listen from "+a.surah+":"+a.number,()->{preferences.edit().putBoolean("chosen",true).apply();dialog.dismiss();playAyah(a);}));gap(page,8);
-        recitationControlsStatus=text(this,"",12,MUTED);page.addView(recitationControlsStatus);gap(page,6);
-        LinearLayout transport=row(this);transport.setGravity(Gravity.CENTER);recitationControlsTransport=transport;
-        recitationControlsPrevious=iconButton("skip-previous","Previous ayah",()->{if(app.recitationActive)RecitationService.command(this,RecitationService.PREVIOUS,app.recitationSurah,app.recitationAyah);});
-        recitationControlsToggle=(FrameLayout)primaryIconButton("pause","Pause recitation",()->{if(app.recitationActive)RecitationService.command(this,RecitationService.PAUSE,app.recitationSurah,app.recitationAyah);});
-        recitationControlsNext=iconButton("skip-next","Next ayah",()->{if(app.recitationActive)RecitationService.command(this,RecitationService.NEXT,app.recitationSurah,app.recitationAyah);});
-        recitationControlsStop=iconButton("stop","Stop recitation",()->{if(app.recitationActive)stopService(new Intent(this,RecitationService.class));});
-        LinearLayout.LayoutParams previousSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));previousSize.setMarginEnd(dp(this,10));transport.addView(recitationControlsPrevious,previousSize);
-        transport.addView(recitationControlsToggle,new LinearLayout.LayoutParams(dp(this,56),dp(this,56)));
-        LinearLayout.LayoutParams nextSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));nextSize.setMarginStart(dp(this,10));transport.addView(recitationControlsNext,nextSize);
-        LinearLayout.LayoutParams stopSize=new LinearLayout.LayoutParams(dp(this,52),dp(this,52));stopSize.setMarginStart(dp(this,8));transport.addView(recitationControlsStop,stopSize);
-        page.addView(transport);refreshRecitationControlsUi();
         gap(page,12);recitationDownloadStatus=text(this,app.recitationDownloads.progress,13,MUTED);page.addView(recitationDownloadStatus);
         recitationPauseButton=button("Pause reciter download",this::pauseRecitationDownload);page.addView(recitationPauseButton);
         int currentAyahCount=content.surah(a.surah).count;
