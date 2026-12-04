@@ -297,11 +297,7 @@ final class LinkedAyahTranslation extends LinearLayout {
         arabic.selectAligned(wordAt(passage.first).start, wordAt(passage.last).end,
                 wordAt(next.link.firstWord).start, wordAt(next.link.lastWord).end, clauseColor, wordColor);
         showGloss(next);
-        String learningNote = next.link.teacherNote.isEmpty() ? passage.clause.note : next.link.teacherNote;
-        if (next.link.firstWord == next.link.lastWord && !next.link.baseMeaning.equals(next.link.gloss)) {
-            learningNote = "आम अर्थ: " + next.link.baseMeaning + "\n" + learningNote;
-        }
-        note.setText(learningNote);
+        note.setText(next.link.learningNote(passage.clause.note));
         note.setVisibility(pinned ? VISIBLE : GONE);
         details.setVisibility(pinned ? VISIBLE : GONE);
         explanation.setVisibility(VISIBLE);

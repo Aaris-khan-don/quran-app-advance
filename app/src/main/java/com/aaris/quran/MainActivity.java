@@ -2262,10 +2262,34 @@ public final class MainActivity extends Activity {
     }
     private void wordDetails(ContentStore.Word word){
         learning.event(word.id,Recall.Kind.DEEP,word.ayahId);hidePeek();
-        LinearLayout page=sheet("Word meaning");page.addView(arabic(word.arabic,40));gap(page,10);
-        page.addView(text(this,word.gloss(language),22,INK));if(word.transliteration!=null)caption(page,word.transliteration);
-        gap(page,16);caption(page,"Source meaning for this word in this ayah. Other contexts may differ.");
-        gap(page,16);caption(page,"Quran "+word.ayahId.replace("Q:","")+" · Word "+word.position+"\nSource: Data Quran / Quran.com");
+        Ayah ayah=content.ayah(word.ayahId);
+        ReadingAlignment alignment=null;
+        ReadingAlignment.Link local=null;
+        if(EasyHindiStore.ID.equals(translationId)&&app.translations!=null
+                &&ayah!=null&&word.position>0&&word.id.contains(":W:")){
+            alignment=app.translations.easyHindi.surah(ayah.surah);
+            local=alignment.link(ayah.number,word.position);
+        }
+        String displayArabic=word.arabic;
+        if(local!=null&&local.firstWord!=local.lastWord){
+            StringBuilder phrase=new StringBuilder();
+            for(ContentStore.Word member:content.words(word.ayahId)){
+                if(member.id.contains(":W:")&&member.position>=local.firstWord&&member.position<=local.lastWord){
+                    if(phrase.length()>0)phrase.append(' ');
+                    phrase.append(member.arabic);
+                }
+            }
+            if(phrase.length()>0)displayArabic=phrase.toString();
+        }
+        LinearLayout page=sheet("Word meaning");page.addView(arabic(displayArabic,40));gap(page,10);
+        page.addView(text(this,local==null?word.gloss(language):local.gloss,22,INK));
+        if(word.transliteration!=null&&(local==null||local.firstWord==local.lastWord))caption(page,word.transliteration);
+        if(local!=null&&local.firstWord!=local.lastWord)caption(page,"यह पूरे अरबी वाक्यांश का अर्थ है।");
+        gap(page,16);caption(page,local==null
+                ?"Source meaning for this word in this ayah. Other contexts may differ."
+                :alignment.learningNote(ayah.number,local));
+        gap(page,16);caption(page,"Quran "+word.ayahId.replace("Q:","")+" · Word "+word.position
+                +(local==null?"\nSource: Data Quran / Quran.com":"\nSource: आसान हिंदी · Aaris"));
         if(word.hasGloss(language)) {
             gap(page,16);page.addView(button("Add word to Recall",()->enroll(word.id,word.ayahId)));
             int count=content.occurrences(word.surface);gap(page,16);page.addView(label("OTHER CONTEXTS"));caption(page,"Found in "+count+" places. Recall progress stays separate for each context.");

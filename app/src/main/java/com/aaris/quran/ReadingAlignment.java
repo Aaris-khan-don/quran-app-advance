@@ -33,6 +33,14 @@ final class ReadingAlignment {
             this.baseMeaning = baseMeaning;
             this.teacherNote = teacherNote;
         }
+
+        String learningNote(String clauseNote) {
+            String note = teacherNote.isEmpty() ? clauseNote : teacherNote;
+            if (firstWord == lastWord && !baseMeaning.equals(gloss)) {
+                note = "आम अर्थ: " + baseMeaning + "\n" + note;
+            }
+            return note;
+        }
     }
 
     static final class Segment {
@@ -80,6 +88,24 @@ final class ReadingAlignment {
 
     List<Clause> verse(int number) {
         return verses.getOrDefault(number, Collections.emptyList());
+    }
+
+    Link link(int number, int position) {
+        if (position < 1) return null;
+        for (Clause clause : verse(number)) {
+            for (Link link : clause.links) {
+                if (position >= link.firstWord && position <= link.lastWord) return link;
+            }
+        }
+        return null;
+    }
+
+    String learningNote(int number, Link selected) {
+        if (selected == null) return "";
+        for (Clause clause : verse(number)) {
+            if (clause.links.contains(selected)) return selected.learningNote(clause.note);
+        }
+        return "";
     }
 
     String text(int number) { return texts.get(number); }
