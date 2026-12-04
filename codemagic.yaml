@@ -4,15 +4,6 @@ workflows:
     max_build_duration: 120
     instance_type: mac_mini_m2
 
-    triggering:
-      events:
-        - push
-      branch_patterns:
-        - pattern: release/signed-quran-0.5.0-20261204-f172ea7
-          include: true
-          source: true
-      cancel_previous_builds: false
-
     environment:
       java: 17
       android_signing:
