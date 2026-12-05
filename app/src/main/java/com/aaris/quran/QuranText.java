@@ -49,7 +49,9 @@ final class QuranText extends ArabicText {
     QuranText(Context c,Typeface font,Ayah ayah,List<ContentStore.Word> words,float size,Listener listener) {
         super(c);highlight=new RoundedTextHighlight(c);wordListener=listener;source=ayah.arabic;touchSlop=ViewConfiguration.get(c).getScaledTouchSlop();setTypeface(font);setTextSize(size);
         useHindiWordTouches = (ayah.surah >= 1 && ayah.surah <= 20)
-                || ayah.surah == 31 || ayah.surah == 32;
+                || (ayah.surah == 29 && ayah.number >= 46)
+                || (ayah.surah >= 30 && ayah.surah <= 35)
+                || (ayah.surah == 36 && ayah.number <= 27);
         setTextDirection(View.TEXT_DIRECTION_RTL);setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         setGravity(Gravity.START);setIncludeFontPadding(true);setLineSpacing(Glass.dp(c,10),1.08f);
         setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE);setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);

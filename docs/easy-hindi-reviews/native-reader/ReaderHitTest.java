@@ -1694,11 +1694,11 @@ public class ReaderHitTest {
         }
     }
 
-    @Test public void surahLuqmanAndSajdahUsePreciseHindiWordTouchesOnlyInsideReviewedRange() throws Exception {
-        for (int[] ref : new int[][] {{30, 60, 0}, {31, 1, 1}, {31, 34, 1}, {32, 1, 1}, {32, 30, 1}, {33, 1, 0}}) {
+    @Test public void juzTwentyOneAndTwentyTwoUsePreciseHindiTouchesWithinTanzilBoundaries() throws Exception {
+        for (int[] ref : new int[][] {{29, 45, 0}, {29, 46, 1}, {31, 1, 1}, {32, 30, 1}, {33, 30, 1}, {33, 31, 1}, {36, 27, 1}, {36, 28, 0}}) {
             Ayah ayah = ayah(ref[0], ref[1]);
             QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, 510);
-            assertEquals("Focused Luqman/Sajdah touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
+            assertEquals("Juz 21/22 touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
         }
     }
 
@@ -1838,6 +1838,22 @@ public class ReaderHitTest {
         return count;
     }
 
+    @Test public void productionTapsForEveryJuzTwentyOneAndTwentyTwoWord() throws Exception {
+        for (int width : new int[] {360, 510}) {
+            verifyTraversal(29, 46, 33, 30, 178, 2582, 16, width);
+            verifyTraversal(33, 31, 36, 27, 169, 2638, 12, width);
+        }
+    }
+
+    @Test public void juzTwentyOneAndTwentyTwoSelectReviewedHindiWords() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(29, 46, 3, p("वालों से")), o(29, 46, 4, p("किताब")),
+                o(31, 14, 7, p("कमज़ोरी पर कमज़ोरी", "पर")), o(32, 7, 3, p("हर")), o(32, 7, 4, p("चीज़")),
+                o(33, 41, 5, p("अल्लाह को")), o(34, 16, 4, p("सैलाब")),
+                o(34, 16, 5, p("बाँध का")), o(35, 20, 2, p("अँधेरे")),
+                o(35, 21, 2, p("छाँव")), o(36, 15, 11, p("कुछ"))));
+    }
+
     @Test public void productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord() throws Exception {
         verifyTraversal(1, 1, 9, 92, 1327, 25527, 28, 510);
     }
@@ -1877,6 +1893,8 @@ public class ReaderHitTest {
         boolean fourteenthJuzOnly = firstSurah == 15 && firstAyah == 1 && lastSurah == 16 && lastAyah == 128;
         boolean fifteenOrSixteen = (firstSurah == 17 && firstAyah == 1 && lastSurah == 18 && lastAyah == 74)
                 || (firstSurah == 18 && firstAyah == 75 && lastSurah == 20 && lastAyah == 135);
+        boolean juz21or22 = (firstSurah == 29 && firstAyah == 46 && lastSurah == 33 && lastAyah == 30)
+                || (firstSurah == 33 && firstAyah == 31 && lastSurah == 36 && lastAyah == 27);
         int hindiTouches = 0;
         int ayahCount = 0, bodyCount = 0, openingCount = 0, localGroupNotes = 0;
         try (var source = Files.lines(REPO.resolve("source-vault/tanzil/quran-uthmani.txt"))) {
@@ -1898,7 +1916,7 @@ public class ReaderHitTest {
                         false, (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold), badFallback);
                 assertNotNull(ayah.id, linked);
                 if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly || sixthJuzOnly || seventhJuzOnly || eighthJuzOnly || ninthJuzOnly || tenthJuzOnly
-                        || eleventhJuzOnly || twelfthJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen) hindiTouches += verifyHindiTouches(linked, body, opening, words, width, thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen);
+                        || eleventhJuzOnly || twelfthJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz21or22) hindiTouches += verifyHindiTouches(linked, body, opening, words, width, thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz21or22);
                 TextView note = (TextView) privateField(linked, "note");
                 TextView gloss = (TextView) privateField(linked, "gloss");
                 RoundedTextHighlight geometry = new RoundedTextHighlight(context);
