@@ -1,12 +1,15 @@
-# Native reader verification for Juz 1–10 and 10–20
+# Native reader verification
 
 This harness exercises the production Android reader classes and the repository's
 actual packaged Hindi assets. It uses Robolectric's native text/graphics engine,
 API 35, real `MotionEvent` taps and the bundled `AmiriQuran.ttf` font. The complete
-traversals cover 1:1–9:92 (1,327 ayahs, 25,527 body words, 28 prefatory words)
-and 8:41–29:45 (2,185 ayahs, 28,532 body words, 80 prefatory words). The ranges
-overlap and should not be added as unique coverage. It is a repeatable native Android test, not a physical-device
-manual-tap claim.
+traversals cover the ranges below. Some ayahs appear in two traversals.
+
+| Juz | Ayahs | Ayah count | Body words | Opening words | Reader width |
+| --- | --- | ---: | ---: | ---: | --- |
+| 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
+| 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
+| 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
 
 ## What was checked
 
@@ -24,6 +27,12 @@ positions in the rendered Hindi text, using unique anchors for repeated words.
 Whitespace and punctuation are excluded from this character comparison. Cases
 include multiword verbs, shared prepositions and pronouns, negative exceptions,
 nominalized clauses, and the preserved original Hindi sentences.
+
+The Juz 20–30 traversal uses the packaged Android assets at two widths. It
+checks all 51 restored notes for individual Arabic words within shared phrases.
+Another 35 literal cases check the Hindi selection against the reviewed text,
+including complete predicates, shared Hindi words such as जिसके and corrections
+to the passage at 98:1.
 
 Six focused test methods cover:
 

@@ -164,7 +164,7 @@ public class ReaderHitTest {
         Path cached = Files.createTempFile("aaris-easy-hindi-", ".apk");
         try (ZipOutputStream out = new ZipOutputStream(Files.newOutputStream(cached))) {
             List<String> paths = new ArrayList<>(List.of("fatiha-hindi.json", "easy-hindi/manifest.json"));
-            for (int surah = 2; surah <= 29; surah++) paths.add(String.format("easy-hindi/%03d.json", surah));
+            for (int surah = 2; surah <= 114; surah++) paths.add(String.format("easy-hindi/%03d.json", surah));
             for (String rel : paths) {
                 out.putNextEntry(new ZipEntry("assets/" + rel));
                 Files.copy(assets.resolve(rel), out);
@@ -473,6 +473,46 @@ public class ReaderHitTest {
         ));
     }
 
+    @Test public void juzTwentyToThirtyKeepsCompleteHindiMeanings() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(27,56,13,p("ये तो")),
+                o(27,76,11,p("जिनमें")),
+                o(29,46,2,p("बहस करो")),
+                o(29,46,3,p("किताब वालों से")),
+                o(29,46,5,p("केवल")),
+                o(31,28,2,p("तुम सबको पैदा करना")),
+                o(31,28,4,p("तुम सबको"),p("दोबारा उठाना")),
+                o(32,20,20,p("जिसको")),
+                o(32,20,21,p("तुम झुठलाते थे")),
+                o(33,17,6,p("उससे तुम्हें","उससे")),
+                o(35,22,3,p("ज़िंदा")),
+                o(35,22,5,p("मुर्दे")),
+                o(40,56,10,p("कुछ नहीं")),
+                o(40,56,14,p("बड़ाई का घमंड है")),
+                o(41,37,19,p("अगर तुम","तुम"),p("इबादत करते हो")),
+                o(43,57,2,p("मिसाल दी गई")),
+                o(43,72,5,p("उन कामों की वजह से जो")),
+                o(43,72,7,p("तुम करते थे")),
+                o(46,3,3,p("आसमानों")),
+                o(46,3,7,p("ही बनाया है","ही")),
+                o(46,16,18,p("सच्चा वादा","वादा"),p("उनसे किया जाता था")),
+                o(52,14,6,p("जिसे तुम झुठलाते थे")),
+                o(58,22,25,p("जिनके दिलों")),
+                o(58,22,34,p("जिनके नीचे")),
+                o(62,8,18,p("तुम करते थे")),
+                o(65,7,15,p("बोझ डालता है")),
+                o(69,33,4,p("ईमान नहीं रखता था")),
+                o(74,45,2,p("और हम","हम"),p("बेबुनियाद बातों में"),p("साथ पड़ते थे","पड़ते थे")),
+                o(78,27,4,p("उम्मीद नहीं रखते थे")),
+                o(78,35,6,p("झूठ")),
+                o(98,1,9,p("वे अपना इनकार छोड़ने वाले नहीं थे")),
+                o(101,4,4,p("उड़ने वाले छोटे कीड़ों जैसे")),
+                o(104,5,4,p("चूर कर देने वाली आग")),
+                o(109,2,2,p("मैं इबादत नहीं करता")),
+                o(112,3,4,p("और न वह जन्मा"))
+        ));
+    }
+
     private record NoteOracle(int surah, int ayah, int word, String required, String forbidden) {}
 
     @Test public void reviewedBaseMeaningsAndOriginalNotesStayVisible() throws Exception {
@@ -484,7 +524,11 @@ public class ReaderHitTest {
                 new NoteOracle(18,32,10,"खजूर के पेड़ अंगूर के दोनों बाग़ों के चारों ओर लगाए गए थे",""),
                 new NoteOracle(19,71,2,"पिछली आयतों की जहन्नम",""),
                 new NoteOracle(26,64,2,"वहाँ","आम अर्थ: फिर"),
-                new NoteOracle(29,11,6,"ईमान का दिखावा करते हैं और दिल से ईमान नहीं रखते",""));
+                new NoteOracle(29,11,6,"ईमान का दिखावा करते हैं और दिल से ईमान नहीं रखते",""),
+                new NoteOracle(32,9,6,"रूह को अपनी कहने में उसे इज़्ज़त दी गई है",""),
+                new NoteOracle(33,4,13,"ज़िहार एक रिवाज था",""),
+                new NoteOracle(42,7,7,"यहाँ इससे मक्का मुराद है",""),
+                new NoteOracle(45,5,10,"आसमान से उतरने वाली रोज़ी से यहाँ बारिश मुराद है",""));
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
         Appearance theme = new Appearance();
@@ -691,15 +735,23 @@ public class ReaderHitTest {
     }
 
     @Test public void productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord() throws Exception {
-        verifyTraversal(1, 1, 9, 92, 1327, 25527, 28);
+        verifyTraversal(1, 1, 9, 92, 1327, 25527, 28, 510);
     }
 
     @Test public void productionTapAndLinkedSpansForEveryJuzTenToTwentyBodyAndOpeningWord() throws Exception {
-        verifyTraversal(8, 41, 29, 45, 2185, 28532, 80);
+        verifyTraversal(8, 41, 29, 45, 2185, 28532, 80, 510);
+    }
+
+    @Test public void productionTapAndLinkedSpansForEveryJuzTwentyToThirtyBodyAndOpeningWord() throws Exception {
+        verifyTraversal(27, 56, 114, 6, 3022, 28317, 348, 510);
+    }
+
+    @Test public void productionTapAndLinkedSpansForEveryJuzTwentyToThirtyWordAtNarrowWidth() throws Exception {
+        verifyTraversal(27, 56, 114, 6, 3022, 28317, 348, 360);
     }
 
     private void verifyTraversal(int firstSurah, int firstAyah, int lastSurah, int lastAyah,
-            int expectedAyahs, int expectedBody, int expectedOpening) throws Exception {
+            int expectedAyahs, int expectedBody, int expectedOpening, int width) throws Exception {
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
         assertTrue("Shipped manifest opens", store.available());
@@ -716,7 +768,7 @@ public class ReaderHitTest {
                 ayahCount++;
                 Ayah ayah = new Ayah(surah, number, parts[2], "", ayahCount - 1);
                 List<ContentStore.Word> words = words(ayah);
-                QuranText text = reader(ayah, words, (word, owner) -> fail("Unexpected source fallback " + word.id), 510);
+                QuranText text = reader(ayah, words, (word, owner) -> fail("Unexpected source fallback " + word.id), width);
                 Layout layout = text.getLayout();
                 List<ReadingAlignment.Clause> body = store.clauses(surah, number);
                 List<ReadingAlignment.Clause> opening = number == 1 && surah != 1 && surah != 9 ? store.clauses(1, 1) : List.of();
@@ -754,12 +806,17 @@ public class ReaderHitTest {
                     ReadingAlignment.WordMeaning specific = expected.wordMeanings.get(position);
                     if (specific != null) {
                         localGroupNotes++;
+                        String visibleNote = note.getText().toString();
                         assertTrue("Word-level lesson inside a phrase " + word.id,
-                                note.getText().toString().contains(specific.teacherNote));
+                                visibleNote.contains(specific.teacherNote));
+                        if (!specific.contextMeaning.equals(expectedLink.gloss)) {
+                            assertTrue("Word-level context inside a phrase " + word.id,
+                                    visibleNote.contains(specific.contextMeaning));
+                        }
                         if (!specific.baseMeaning.equals(expectedLink.gloss)
                                 && !specific.baseMeaning.equals(specific.contextMeaning)) {
                             assertTrue("Word-level base inside a phrase " + word.id,
-                                    note.getText().toString().contains(specific.baseMeaning));
+                                    visibleNote.contains(specific.baseMeaning));
                         }
                     }
                     linked.clearSelection();
@@ -769,9 +826,9 @@ public class ReaderHitTest {
         assertEquals(expectedAyahs, ayahCount);
         assertEquals(expectedBody, bodyCount);
         assertEquals(expectedOpening, openingCount);
-        assertTrue(localGroupNotes > 0);
-        System.out.printf("Native Android reader checked %,d ayahs, %,d exact Arabic body touch targets, %,d opening touch targets, and %d group member meanings%n",
-                ayahCount, bodyCount, openingCount, localGroupNotes);
+        assertTrue("Authored word notes within a shared phrase are present", localGroupNotes > 0);
+        System.out.printf("Native Android reader at %d px checked %,d ayahs, %,d exact Arabic body touch targets, %,d opening touch targets, and %d group member meanings%n",
+                width, ayahCount, bodyCount, openingCount, localGroupNotes);
     }
 
 }
