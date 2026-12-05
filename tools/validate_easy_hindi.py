@@ -29,8 +29,9 @@ SURAHS = tuple(COUNTS)
 AUTHORED_SURAHS = tuple(surah for surah in SURAHS if surah != 1)
 AYAH_COUNT = sum(COUNTS.values())
 AUTHORED_AYAH_COUNT = AYAH_COUNT - COUNTS[1]
-# Keep later juz on their current reader data while the first batch is audited.
-GROUPED_WORD_MEANINGS_END = (9, 92)
+# Retain authored per-word meanings and notes through the Juz 10–20 scope.
+# The Android reader already supports these members inside phrase groups.
+GROUPED_WORD_MEANINGS_END = (29, 45)
 BANNED = ('तथा','यद्यपि','तनिक','किंतु','परंतु','कदापि','अत्यंत','सचेत','निश्चय ही',
           'पश्चात','क्षमा','दयालु','संदेह','परोक्ष निंदा','संबंधी','अग्नि','गगन','ग्रंथ')
 HEAVY = re.compile(r'(?<![\w\u0900-\u097f])(?:'+'|'.join(map(re.escape,BANNED))+r')(?![\w\u0900-\u097f])')

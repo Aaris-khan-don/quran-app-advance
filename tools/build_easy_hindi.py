@@ -144,11 +144,21 @@ def main():
     canonical = canonical_words(ROOT)
     staged = []
     manifest = {
-        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.4',
+        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.5',
         'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': AYAH_COUNT,
         'newAyahCount': AUTHORED_AYAH_COUNT, 'surahRange': [SURAHS[0], SURAHS[-1]],
-        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_01_10_WORD_NOTE_FIXES_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_20_30_FULL_WORD_AND_NOTE_REVIEW_COMPLETED; LATEST_CHANGES_INDEPENDENTLY_AI_REVIEWED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
+        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_01_10_WORD_NOTE_FIXES_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_20_30_FULL_WORD_AND_NOTE_REVIEW_COMPLETED; JUZ_10_20_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; LATEST_CHANGES_SINGLE_AGENT_SOURCE_REVIEWED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
         'latestAudit': {
+            'date': '2026-12-05', 'juzRange': [10, 20],
+            'firstRef': '8:41', 'lastRef': '29:45', 'ayahCount': 2185,
+            'wordCount': 28532, 'openingWordCount': 80,
+            'method': 'SINGLE_AGENT_SEQUENTIAL_EVERY_AYAH_AND_WORD_ARABIC_JALANDHARI_REVIEW_WITH_NATIVE_ANDROID_TAP_VERIFICATION',
+            'comparisonSources': ['Tanzil Uthmani 1.1', 'Tanzil ur.jalandhry'],
+            'independentReviewOfLatestChanges': False,
+            'fullReauditThisPass': True,
+            'report': 'docs/easy-hindi-reviews/juz-10-20-tap-audit-2026-12-05/README.md'
+        },
+        'previousAudit': {
             'date': '2026-12-04', 'juzRange': [20, 30],
             'firstRef': '27:56', 'lastRef': '114:6', 'ayahCount': 3022,
             'wordCount': 28317,
@@ -157,8 +167,7 @@ def main():
             'independentReviewOfLatestChanges': True,
             'report': 'docs/easy-hindi-reviews/juz-20-30-audit-2026-12-04.md'
         },
-        'previousAudit': {'date': '2026-12-04', 'juzRange': [1, 10], 'firstRef': '1:1', 'lastRef': '9:92', 'ayahCount': 1327, 'method': 'REPRODUCED_REPORTED_WORD_NOTE_ERRORS_WITH_ARABIC_AND_JALANDHARI_COMPARISON', 'priorFullSourceAuditReused': True, 'integratedOnCommit': 'e2940a19a4b04b2dc343b2677f2713822379ef50', 'fullReauditThisPass': False, 'independentReviewOfLatestChanges': True, 'comparisonSources': ['Tanzil Uthmani 1.1', 'Tanzil ur.jalandhry'], 'reportedVisibleIssueAyahs': 42, 'sharedLexiconChangedWordPositions': 68, 'sharedLexiconAdditionalPositionsReviewed': 46, 'report': 'docs/easy-hindi-reviews/juz-01-10-word-notes-fix-2026-12-04.md'},
-        'earlierAudits': [{'date': '2026-12-04', 'juzRange': [10, 20], 'firstRef': '8:41', 'lastRef': '29:45', 'ayahCount': 2185, 'method': 'FULL_AYAH_BY_AYAH_TANZIL_ARABIC_AND_JALANDHARI_COMPARISON_WITH_TARGETED_WORD_REVIEW', 'comparisonSource': 'Tanzil ur.jalandhry', 'independentReviewOfLatestChanges': False, 'report': 'docs/easy-hindi-reviews/juz-10-20-audit-2026-12-04.md'}],
+        'earlierAudits': [{'date': '2026-12-04', 'juzRange': [1, 10], 'firstRef': '1:1', 'lastRef': '9:92', 'ayahCount': 1327, 'method': 'REPRODUCED_REPORTED_WORD_NOTE_ERRORS_WITH_ARABIC_AND_JALANDHARI_COMPARISON', 'priorFullSourceAuditReused': True, 'integratedOnCommit': 'e2940a19a4b04b2dc343b2677f2713822379ef50', 'fullReauditThisPass': False, 'independentReviewOfLatestChanges': True, 'comparisonSources': ['Tanzil Uthmani 1.1', 'Tanzil ur.jalandhry'], 'reportedVisibleIssueAyahs': 42, 'sharedLexiconChangedWordPositions': 68, 'sharedLexiconAdditionalPositionsReviewed': 46, 'report': 'docs/easy-hindi-reviews/juz-01-10-word-notes-fix-2026-12-04.md'}, {'date': '2026-12-04', 'juzRange': [10, 20], 'firstRef': '8:41', 'lastRef': '29:45', 'ayahCount': 2185, 'method': 'FULL_AYAH_BY_AYAH_TANZIL_ARABIC_AND_JALANDHARI_COMPARISON_WITH_TARGETED_WORD_REVIEW', 'comparisonSource': 'Tanzil ur.jalandhry', 'independentReviewOfLatestChanges': False, 'report': 'docs/easy-hindi-reviews/juz-10-20-audit-2026-12-04.md'}],
         'arabicSource': 'https://tanzil.net/',
         'comparisonSources': ['Tanzil ur.jalandhry', 'QuranEnc hindi_omari', 'QuranEnc english_saheeh'],
         'surahs': [],
@@ -213,7 +222,9 @@ def main():
               'Easy Hindi is an independent Aaris reading layer, not a Jalandhari edition.\n'
               'AI authored and source compared. The base edition was independently AI reviewed.\n'
               'Juz 20-30 were fully compared with canonical Arabic and Jalandhari Urdu, including word meanings and notes.\n'
-              'The corrections were independently AI reviewed; human scholarly review has not been performed.\n')
+              'Juz 10-20 were rechecked word by word by a single AI assistant against Arabic and Jalandhari Urdu.\n'
+              'The latest tap, meaning and note corrections have repeatable native Android verification.\n'
+              'Human scholarly review has not been performed.\n')
     if attribution:
         notice += '\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK' + attribution[0]
     atomic_write(EXPORT/'ATTRIBUTION.txt', notice.encode('utf-8'))
