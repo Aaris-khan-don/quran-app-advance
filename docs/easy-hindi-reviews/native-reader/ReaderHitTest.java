@@ -522,6 +522,11 @@ public class ReaderHitTest {
                 new NoteOracle(6,91,2,"उन्होंने अल्लाह की वैसी कद्र नहीं की",""),
                 new NoteOracle(12,23,17,"मालिक","आम अर्थ: मेरा रब"),
                 new NoteOracle(16,76,12,"बोझ","आम अर्थ: हर या सब"),
+                new NoteOracle(17,13,4,"पक्षी",""),
+                new NoteOracle(17,24,3,"पंख झुकाना माँ-बाप के सामने",""),
+                new NoteOracle(18,42,5,"दोनों हथेलियाँ",""),
+                new NoteOracle(19,26,4,"आँख ठंडी होने का मुहावरा",""),
+                new NoteOracle(20,94,2,"अपनी माँ का रिश्ता",""),
                 new NoteOracle(18,32,10,"खजूर के पेड़ अंगूर के दोनों बाग़ों के चारों ओर लगाए गए थे",""),
                 new NoteOracle(19,71,2,"पिछली आयतों की जहन्नम",""),
                 new NoteOracle(26,64,2,"वहाँ","आम अर्थ: फिर"),
@@ -1289,7 +1294,7 @@ public class ReaderHitTest {
 
     @Test public void juzFiveRoutingKeepsNeighboringRangesUnchanged() throws Exception {
         // Keep the earlier reviewed boundaries and the first unreviewed ayah on their intended routes.
-        for (int[] ref : new int[][] {{4, 23, 1}, {4, 24, 1}, {4, 147, 1}, {4, 148, 1}, {4, 176, 1}, {5, 1, 1}, {5, 81, 1}, {5, 82, 1}, {6, 110, 1}, {6, 111, 1}, {6, 165, 1}, {7, 1, 1}, {7, 87, 1}, {7, 88, 1}, {7, 206, 1}, {8, 1, 1}, {8, 40, 1}, {8, 41, 1}, {8, 75, 1}, {9, 1, 1}, {9, 92, 1}, {9, 93, 1}, {10, 1, 1}, {11, 5, 1}, {11, 6, 1}, {12, 52, 1}, {12, 53, 1}, {14, 52, 1}, {15, 1, 1}, {16, 128, 1}, {17, 1, 0}, {3, 92, 1}, {3, 93, 1}}) {
+        for (int[] ref : new int[][] {{4, 23, 1}, {4, 24, 1}, {4, 147, 1}, {4, 148, 1}, {4, 176, 1}, {5, 1, 1}, {5, 81, 1}, {5, 82, 1}, {6, 110, 1}, {6, 111, 1}, {6, 165, 1}, {7, 1, 1}, {7, 87, 1}, {7, 88, 1}, {7, 206, 1}, {8, 1, 1}, {8, 40, 1}, {8, 41, 1}, {8, 75, 1}, {9, 1, 1}, {9, 92, 1}, {9, 93, 1}, {10, 1, 1}, {11, 5, 1}, {11, 6, 1}, {12, 52, 1}, {12, 53, 1}, {14, 52, 1}, {15, 1, 1}, {16, 128, 1}, {17, 1, 1}, {18, 74, 1}, {18, 75, 1}, {20, 135, 1}, {21, 1, 0}, {3, 92, 1}, {3, 93, 1}}) {
             Ayah ayah = ayah(ref[0], ref[1]);
             QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, 510);
             assertEquals("Reviewed touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
@@ -1629,6 +1634,27 @@ public class ReaderHitTest {
         verifyTraversal(8, 41, 9, 92, 127, 2389, 0, 510);
     }
 
+    @Test public void productionTapsForEveryJuzFifteenAndSixteenWord() throws Exception {
+        for (int width : new int[] {360, 510}) {
+            verifyTraversal(17, 1, 18, 74, 185, 2684, 8, width);
+            verifyTraversal(18, 75, 20, 135, 269, 2747, 8, width);
+        }
+    }
+
+    @Test public void juzFifteenAndSixteenSelectPreciseHindiPhrases() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(17, 24, 3, p("पंख")), o(17, 24, 4, p("विनम्रता का")),
+                o(17, 24, 5, p("रहमत से", "से")), o(17, 24, 6, p("रहमत")),
+                o(17, 17, 4, p("पीढ़ियाँ")),
+                o(18, 18, 7, p("दाईं")), o(18, 18, 9, p("बाईं")),
+                o(17, 51, 13, p("पहली")), o(17, 51, 14, p("बार")),
+                o(18, 25, 4, p("तीन")), o(18, 25, 5, p("सौ")),
+                o(18, 76, 11, p("मेरी ओर से", "से")), o(18, 76, 12, p("मेरी ओर")),
+                o(19, 29, 8, p("पालने में", "में")), o(19, 29, 9, p("पालने")),
+                o(20, 54, 5, p("इसमें", "में")), o(20, 54, 6, p("इसमें", "इस")),
+                o(20, 94, 2, p("मेरी माँ के बेटे"))));
+    }
+
     @Test public void juzThirteenAndFourteenSelectPreciseHindiPhrases() throws Exception {
         verifyLiteralPhrases(List.of(
                 o(1, 1, 1, p("नाम से")), o(1, 1, 2, p("अल्लाह के")),
@@ -1849,6 +1875,8 @@ public class ReaderHitTest {
         boolean twelfthJuzOnly = firstSurah == 11 && firstAyah == 6 && lastSurah == 12 && lastAyah == 52;
         boolean thirteenthJuzOnly = firstSurah == 12 && firstAyah == 53 && lastSurah == 14 && lastAyah == 52;
         boolean fourteenthJuzOnly = firstSurah == 15 && firstAyah == 1 && lastSurah == 16 && lastAyah == 128;
+        boolean fifteenOrSixteen = (firstSurah == 17 && firstAyah == 1 && lastSurah == 18 && lastAyah == 74)
+                || (firstSurah == 18 && firstAyah == 75 && lastSurah == 20 && lastAyah == 135);
         int hindiTouches = 0;
         int ayahCount = 0, bodyCount = 0, openingCount = 0, localGroupNotes = 0;
         try (var source = Files.lines(REPO.resolve("source-vault/tanzil/quran-uthmani.txt"))) {
@@ -1870,7 +1898,7 @@ public class ReaderHitTest {
                         false, (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold), badFallback);
                 assertNotNull(ayah.id, linked);
                 if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly || sixthJuzOnly || seventhJuzOnly || eighthJuzOnly || ninthJuzOnly || tenthJuzOnly
-                        || eleventhJuzOnly || twelfthJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width, thirteenthJuzOnly || fourteenthJuzOnly);
+                        || eleventhJuzOnly || twelfthJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen) hindiTouches += verifyHindiTouches(linked, body, opening, words, width, thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen);
                 TextView note = (TextView) privateField(linked, "note");
                 TextView gloss = (TextView) privateField(linked, "gloss");
                 RoundedTextHighlight geometry = new RoundedTextHighlight(context);
