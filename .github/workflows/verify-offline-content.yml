@@ -79,13 +79,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Check API 35 reader taps and earlier Hindi selection regressions
+      - name: Run the API 35 reader test suite
         run: |
           set -euo pipefail
           work="$RUNNER_TEMP/native-reader"
           python3 docs/easy-hindi-reviews/native-reader/prepare.py --repo "$PWD" --workdir "$work"
           mvn -B --no-transfer-progress -f "$work/pom.xml" -Daaris.repo="$PWD" \
-            -Dtest='ReaderHitTest#productionTapsForEveryJuzElevenAndTwelveWord+juzElevenAndTwelveSelectPreciseHindiPhrases+juzFiveRoutingKeepsNeighboringRangesUnchanged+reviewedLiteralPhraseOraclesRetainEveryMeaningWord+reviewedJuzTenToTwentyPhrasesKeepCompleteMeanings+juzTenToTwentyFollowupKeepsCompletePredicatesAndSharedWords+reviewedBaseMeaningsAndOriginalNotesStayVisible' test
+            -Dtest=ReaderHitTest test
 
   verify:
     runs-on: ubuntu-latest
