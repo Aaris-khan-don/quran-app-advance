@@ -1,0 +1,63 @@
+{
+  "reviewer": "phrase_auditor",
+  "type": "explicit correction and review gate record",
+  "semanticCorrection": {
+    "ref": "11:70",
+    "position": 15,
+    "canonicalArabic": "أُرْسِلْنَآ",
+    "finding": "The supervisor initially misidentified this finite passive first-person plural verb as a nominal participle and rejected sharing हम. Both auditors re-read canonical Arabic; supervisor independently re-opened it, withdrew the mistaken objection and accepted full हम भेजे गए हैं. No production edit had been made on the mistaken identification."
+  },
+  "proposalSnapshotCorrection": {
+    "file": "proposed-affix-addenda-011-070-084.json",
+    "finding": "First version unintentionally used baseline clauses because imported patch() kept helper-module globals despite a local rows reassignment. Its proposed full-clause snapshots would have reverted earlier approved groups. Supervisor caught this before application; exact replay assertion would reject it. Lead applied only verified narrow edits. Reviewer fixed the binding and replaced the artifact with current approved after snapshots plus explicitly reconstructed narrow before snapshots; prior fixes remain intact.",
+    "productionDataChangedByReviewer": false,
+    "alreadyAppliedByLead": true
+  },
+  "confirmedAffixes": [
+    {
+      "ref": "11:70",
+      "positions": [
+        14,
+        15
+      ],
+      "fullHindi": "हम भेजे गए हैं"
+    },
+    {
+      "ref": "11:78",
+      "positions": [
+        1,
+        4
+      ],
+      "fullHindi": "और उनके पास आ पहुँचे"
+    },
+    {
+      "ref": "11:79",
+      "positions": [
+        10,
+        11
+      ],
+      "fullHindi": "तुम खूब जानते हो"
+    },
+    {
+      "ref": "11:82",
+      "positions": [
+        4,
+        7
+      ],
+      "fullHindi": "और हमने बरसाए"
+    },
+    {
+      "ref": "11:84",
+      "positions": [
+        18,
+        19,
+        21,
+        22
+      ],
+      "fullHindi": [
+        "मैं तुम्हें देखता हूँ",
+        "मुझे डर है"
+      ]
+    }
+  ]
+}

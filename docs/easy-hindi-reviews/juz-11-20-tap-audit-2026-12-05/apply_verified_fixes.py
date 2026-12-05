@@ -72,6 +72,13 @@ def main():
                 link[3:] = [note]
             for position, fields in decision.get('wordMeanings', {}).items():
                 row.setdefault('wordMeanings', {}).setdefault(position, {}).update(fields)
+            if edit := decision.get('rowNotes'):
+                if edit.get('teacherSummary'):
+                    assert row['teacherSummary'] == edit['before'], decision['ref']
+                    row['teacherSummary'] = edit['after']
+                for index in edit.get('clauses', []):
+                    assert row['clauses'][index]['note'] == edit['before'], decision['ref']
+                    row['clauses'][index]['note'] = edit['after']
         for before, after in zip(original, rows):
             assert before['fullAyahEasy'] == after['fullAyahEasy'], before['ref']
             assert [c['clauseHindi'] for c in before['clauses']] == [c['clauseHindi'] for c in after['clauses']], before['ref']

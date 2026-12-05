@@ -9,11 +9,11 @@
   },
   "reviews": {
     "phrase-review": {
-      "ayahs": 191,
-      "bodyWords": 3340,
+      "ayahs": 289,
+      "bodyWords": 4760,
       "duplicates": 0,
       "contiguousFromStart": true,
-      "lastRef": "11:45",
+      "lastRef": "12:20",
       "receipts": [
         "009-093-099.json",
         "009-100-109.json",
@@ -26,15 +26,20 @@
         "010-071-090.json",
         "010-091-109-and-011-001-005.json",
         "011-006-025.json",
-        "011-026-045.json"
+        "011-026-045.json",
+        "011-046-065.json",
+        "011-066-085.json",
+        "011-086-105.json",
+        "011-106-123.json",
+        "012-001-020.json"
       ]
     },
     "tap-review": {
-      "ayahs": 171,
-      "bodyWords": 2998,
+      "ayahs": 269,
+      "bodyWords": 4503,
       "duplicates": 0,
       "contiguousFromStart": true,
-      "lastRef": "11:25",
+      "lastRef": "11:123",
       "receipts": [
         "009-093-099.json",
         "009-100-109.json",
@@ -46,13 +51,18 @@
         "010-051-070.json",
         "010-071-090.json",
         "010-091-109-and-011-001-005.json",
-        "011-006-025.json"
+        "011-006-025.json",
+        "011-026-045.json",
+        "011-046-065.json",
+        "011-066-085.json",
+        "011-086-105.json",
+        "011-106-123.json"
       ]
     }
   },
   "mainMerged": false,
-  "leadApprovedDecisions": 162,
-  "changedAyahs": 105,
+  "leadApprovedDecisions": 314,
+  "changedAyahs": 195,
   "preservation": {
     "sourceAyahsCompared": 6229,
     "hindiSentencesChanged": 0,

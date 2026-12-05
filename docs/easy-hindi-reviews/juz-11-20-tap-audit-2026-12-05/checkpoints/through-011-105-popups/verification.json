@@ -1,0 +1,24 @@
+{
+  "status": "CHECKPOINT_PASS",
+  "scope": "9:93–11:105",
+  "literalTapCases": 756,
+  "authoredExactPopupCases": 49,
+  "originalNoteTapObligations": 1096,
+  "junitTests": 2,
+  "failures": 0,
+  "errors": 0,
+  "fullBatchComplete": false,
+  "physicalDeviceTest": false,
+  "verification": "Actual production Android reader under Robolectric API35 native graphics and MotionEvent taps. Popup checks assert actual visible Hindi label, not a generated expected mapping. Full-batch traversal and semantic review remain pending.",
+  "runtimeSha256": {
+    "app/src/main/assets/easy-hindi/009.json": "45ec4caad95ccde4eb97d83a7cc5b598f1e5ee865f6ae6bff4dce2eac65b98f4",
+    "app/src/main/assets/easy-hindi/010.json": "92165ca6f4b7fd085c901817e2a1dee5fe46187d9144aea45b8510f0751703a1",
+    "app/src/main/assets/easy-hindi/011.json": "64369f92c8c003367ed317eac0999424333c07b2f3840facef2f4b5671d409d4"
+  },
+  "fixtureSha256": {
+    "literal-oracles.json": "09f47f767634600c0e21b829a1a108bd887a016394f6edf0ea824445ba3490d4",
+    "original-note-oracles.json": "018cd776567ee067335346f732f5e5af3d5237ef8f9c4e5fbbca4869276a7b07"
+  },
+  "harnessSha256": "6a9ec6254c1a059cb31109bc520d808fd588478c11d62ce9be21fb689e49f072",
+  "logSha256": "985e6aa3d472d1456c09e1187fa7a93378539bc56c4ec30ee24ab70246103b97"
+}

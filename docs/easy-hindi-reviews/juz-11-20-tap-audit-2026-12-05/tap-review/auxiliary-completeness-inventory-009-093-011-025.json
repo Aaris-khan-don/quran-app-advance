@@ -1,0 +1,803 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "scope": "9:93–11:25",
+  "method": "All81 mechanically located candidates actually read in context.71 are real auxiliary forms and10 false matches are individually excluded. Every current neighboring predicate span was inspected; candidate discovery itself is not semantic review. Full-predicate criterion applied after overly broad grouping and incomplete-fragment risks were both observed.",
+  "candidateCount": 81,
+  "actualAuxiliaryCount": 71,
+  "confirmedAuxiliaryCompletionShares": 20,
+  "records": [
+    {
+      "index": 1,
+      "ref": "9:93",
+      "position": 10,
+      "arabic": "يَكُونُوا۟",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 2,
+      "ref": "9:94",
+      "position": 29,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 3,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 30,
+      "rationale": "Share तुम and रहे थे from29: complete तुम करते रहे थे.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 3,
+      "ref": "9:95",
+      "position": 17,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 2,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 18,
+      "rationale": "Share रहे from17; existing shared वे retained. Full doing predicate includes prior action-noun कामों.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 4,
+      "ref": "9:105",
+      "position": 15,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 16,
+      "rationale": "Share तुम and रहे थे from15: complete तुम करते रहे थे.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 5,
+      "ref": "9:113",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 6,
+      "ref": "9:113",
+      "position": 10,
+      "arabic": "كَانُوٓا۟",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 7,
+      "ref": "9:114",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 8,
+      "ref": "9:115",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 4,
+      "rationale": "Share है from2: finite ليضل is rendered भटकाने वाला है.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 9,
+      "ref": "9:119",
+      "position": 6,
+      "arabic": "وَكُونُوا۟",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 10,
+      "ref": "9:120",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 11,
+      "ref": "9:121",
+      "position": 17,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 18,
+      "rationale": "Share रहे from17; existing shared वे retained.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 12,
+      "ref": "9:122",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 13,
+      "ref": "10:2",
+      "position": 1,
+      "arabic": "أَكَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 14,
+      "ref": "10:4",
+      "position": 27,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 2,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 15,
+      "ref": "10:8",
+      "position": 5,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 0,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 16,
+      "ref": "10:12",
+      "position": 16,
+      "arabic": "كَأَن",
+      "clauseIndex": 1,
+      "decision": "not_auxiliary",
+      "rationale": "كأن comparison, not كان auxiliary"
+    },
+    {
+      "index": 17,
+      "ref": "10:12",
+      "position": 26,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 2,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 18,
+      "ref": "10:13",
+      "position": 2,
+      "arabic": "أَهْلَكْنَا",
+      "clauseIndex": 0,
+      "decision": "not_auxiliary",
+      "rationale": "أهلكنا destruction verb"
+    },
+    {
+      "index": 19,
+      "ref": "10:13",
+      "position": 12,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 0,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 13,
+      "rationale": "Share वे and थे from12: complete finite faith predicate वे ईमान लाने वाले थे; keep negation11 separate.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 20,
+      "ref": "10:15",
+      "position": 19,
+      "arabic": "يَكُونُ",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 21,
+      "ref": "10:18",
+      "position": 29,
+      "arabic": "يُشْرِكُونَ",
+      "clauseIndex": 2,
+      "decision": "not_auxiliary",
+      "rationale": "يشركون association verb"
+    },
+    {
+      "index": 22,
+      "ref": "10:19",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 23,
+      "ref": "10:22",
+      "position": 9,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 24,
+      "ref": "10:22",
+      "position": 25,
+      "arabic": "مَكَانٍ",
+      "clauseIndex": 2,
+      "decision": "not_auxiliary",
+      "rationale": "مكان place noun"
+    },
+    {
+      "index": 25,
+      "ref": "10:22",
+      "position": 39,
+      "arabic": "لَنَكُونَنَّ",
+      "clauseIndex": 3,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 26,
+      "ref": "10:23",
+      "position": 24,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 2,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 27,
+      "ref": "10:24",
+      "position": 35,
+      "arabic": "كَأَن",
+      "clauseIndex": 2,
+      "decision": "not_auxiliary",
+      "rationale": "كأن comparison"
+    },
+    {
+      "index": 28,
+      "ref": "10:27",
+      "position": 15,
+      "arabic": "كَأَنَّمَآ",
+      "clauseIndex": 2,
+      "decision": "not_auxiliary",
+      "rationale": "كأنما comparison"
+    },
+    {
+      "index": 29,
+      "ref": "10:28",
+      "position": 8,
+      "arabic": "مَكَانَكُمْ",
+      "clauseIndex": 0,
+      "decision": "not_auxiliary",
+      "rationale": "مكانكم place noun"
+    },
+    {
+      "index": 30,
+      "ref": "10:28",
+      "position": 16,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 18,
+      "rationale": "Share थे from16: full तुम इबादत करते थे, keeping नहीं at15.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 31,
+      "ref": "10:29",
+      "position": 7,
+      "arabic": "كُنَّا",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 32,
+      "ref": "10:30",
+      "position": 15,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 2,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 33,
+      "ref": "10:34",
+      "position": 17,
+      "arabic": "تُؤْفَكُونَ",
+      "clauseIndex": 1,
+      "decision": "not_auxiliary",
+      "rationale": "تؤفكون turning verb"
+    },
+    {
+      "index": 34,
+      "ref": "10:37",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 35,
+      "ref": "10:38",
+      "position": 15,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 36,
+      "ref": "10:39",
+      "position": 17,
+      "arabic": "كَانَ",
+      "clauseIndex": 2,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 37,
+      "ref": "10:42",
+      "position": 9,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 11,
+      "rationale": "Share वे and हों from9: full वे समझ से काम लेते हों, keeping न separate.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 38,
+      "ref": "10:43",
+      "position": 9,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 11,
+      "rationale": "Share वे and हों from9: full वे देखते हों, keeping न separate.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 39,
+      "ref": "10:45",
+      "position": 3,
+      "arabic": "كَأَن",
+      "clauseIndex": 0,
+      "decision": "not_auxiliary",
+      "rationale": "كأن comparison"
+    },
+    {
+      "index": 40,
+      "ref": "10:45",
+      "position": 19,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 41,
+      "ref": "10:48",
+      "position": 6,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 42,
+      "ref": "10:51",
+      "position": 9,
+      "arabic": "كُنتُم",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 11,
+      "rationale": "Share तुम and थे from9, without unrelated earlier पहले: तुम जल्दी मचाते थे.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 43,
+      "ref": "10:52",
+      "position": 12,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 0,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 44,
+      "ref": "10:61",
+      "position": 2,
+      "arabic": "تَكُونُ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 45,
+      "ref": "10:61",
+      "position": 15,
+      "arabic": "كُنَّا",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 46,
+      "ref": "10:63",
+      "position": 3,
+      "arabic": "وَكَانُوا۟",
+      "clauseIndex": 0,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 4,
+      "rationale": "Share रहे from3: complete अल्लाह से डरकर बुराई से बचते रहे.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 47,
+      "ref": "10:67",
+      "position": 6,
+      "arabic": "لِتَسْكُنُوا۟",
+      "clauseIndex": 0,
+      "decision": "not_auxiliary",
+      "rationale": "لتسكنوا settling/resting verb"
+    },
+    {
+      "index": 48,
+      "ref": "10:70",
+      "position": 12,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 49,
+      "ref": "10:71",
+      "position": 10,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 11,
+      "rationale": "Share है from10: complete भारी लगता है. Earlier optional-copula decision superseded.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 50,
+      "ref": "10:71",
+      "position": 25,
+      "arabic": "يَكُنْ",
+      "clauseIndex": 2,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 51,
+      "ref": "10:72",
+      "position": 14,
+      "arabic": "أَكُونَ",
+      "clauseIndex": 2,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 52,
+      "ref": "10:73",
+      "position": 15,
+      "arabic": "كَانَ",
+      "clauseIndex": 2,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 53,
+      "ref": "10:74",
+      "position": 11,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 12,
+      "rationale": "Share थे from11 and वे from14 with12; share same वे with11 too. Full finite faith predicate वे ईमान लाने वाले थे.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 54,
+      "ref": "10:75",
+      "position": 12,
+      "arabic": "وَكَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 55,
+      "ref": "10:78",
+      "position": 8,
+      "arabic": "وَتَكُونَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 56,
+      "ref": "10:84",
+      "position": 5,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 0,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 6,
+      "rationale": "Share तुम and हो from5: complete तुम ईमान लाए हो.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 57,
+      "ref": "10:84",
+      "position": 11,
+      "arabic": "كُنتُم",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 58,
+      "ref": "10:91",
+      "position": 5,
+      "arabic": "وَكُنتَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 59,
+      "ref": "10:92",
+      "position": 4,
+      "arabic": "لِتَكُونَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 60,
+      "ref": "10:93",
+      "position": 22,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 2,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 24,
+      "rationale": "Share थे from22: full वे अलग-अलग राय रखते थे.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 61,
+      "ref": "10:94",
+      "position": 2,
+      "arabic": "كُنتَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 62,
+      "ref": "10:94",
+      "position": 20,
+      "arabic": "تَكُونَنَّ",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 63,
+      "ref": "10:95",
+      "position": 2,
+      "arabic": "تَكُونَنَّ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 64,
+      "ref": "10:95",
+      "position": 8,
+      "arabic": "فَتَكُونَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 65,
+      "ref": "10:98",
+      "position": 2,
+      "arabic": "كَانَتْ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 66,
+      "ref": "10:99",
+      "position": 14,
+      "arabic": "يَكُونُوا۟",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 67,
+      "ref": "10:100",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 68,
+      "ref": "10:104",
+      "position": 5,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 69,
+      "ref": "10:104",
+      "position": 24,
+      "arabic": "أَكُونَ",
+      "clauseIndex": 2,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 70,
+      "ref": "10:105",
+      "position": 7,
+      "arabic": "تَكُونَنَّ",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 71,
+      "ref": "11:7",
+      "position": 9,
+      "arabic": "وَكَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 72,
+      "ref": "11:8",
+      "position": 20,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 2,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 22,
+      "rationale": "Share थे from20: full वे मज़ाक उड़ाते थे; retain independent referential21.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 73,
+      "ref": "11:13",
+      "position": 17,
+      "arabic": "كُنتُمْ",
+      "clauseIndex": 1,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 74,
+      "ref": "11:15",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 75,
+      "ref": "11:16",
+      "position": 15,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 16,
+      "rationale": "Share रहे from15: full वे करते रहे; keep relative14 separate.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 76,
+      "ref": "11:17",
+      "position": 2,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 77,
+      "ref": "11:20",
+      "position": 3,
+      "arabic": "يَكُونُوا۟",
+      "clauseIndex": 0,
+      "decision": "retain_complete_joint_predicate",
+      "rationale": "Existing smaller auxiliary plus lexical/modal predicate remains a full Hindi predicate. No partial lexical fragment introduced."
+    },
+    {
+      "index": 78,
+      "ref": "11:20",
+      "position": 8,
+      "arabic": "كَانَ",
+      "clauseIndex": 0,
+      "decision": "retain_independent_copula_or_nominal_predicate",
+      "rationale": "Read complete ayah and nearby actual selections: auxiliary is independently complete or expresses being/state/modality; remaining noun/adjective or membership/location expression is independently meaningful. No incomplete finite lexical predicate requires an extra ending."
+    },
+    {
+      "index": 79,
+      "ref": "11:20",
+      "position": 19,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 20,
+      "rationale": "Share थे from19: full past ability वे सकते थे (natural popup वे समर्थ थे).",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 80,
+      "ref": "11:20",
+      "position": 23,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 1,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 24,
+      "rationale": "Share थे from23: full वे देखते थे; keep negation22 separate.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    },
+    {
+      "index": 81,
+      "ref": "11:21",
+      "position": 8,
+      "arabic": "كَانُوا۟",
+      "clauseIndex": 0,
+      "decision": "confirmed_completion_share",
+      "targetPosition": 9,
+      "rationale": "Share थे from8: full वे गढ़ते थे.",
+      "status": "independently_confirmed_by_phrase_auditor_and_lead"
+    }
+  ],
+  "additionalNonKanaFindings": [
+    {
+      "ref": "10:12",
+      "position": 18,
+      "decision": "Share existing था from negative-past particle17 with calling verb18; preserve negative/never at17.",
+      "confirmedBy": "phrase_auditor and lead"
+    },
+    {
+      "ref": "9:94",
+      "position": 13,
+      "decision": "Share existing चुका है from completed-aspect12 with telling verb13; complete हमें बता चुका है.",
+      "confirmedBy": "lead finding independently confirmed by phrase_auditor and mapping literal inspection"
+    }
+  ],
+  "importantLimits": [
+    "No new Hindi sentence words are invented or removed.",
+    "No negative word is added to an affirmative lexical predicate; tense and subject only are shared.",
+    "Nouns such as सच्चे or करीबी रिश्तेदार are not forced into a verbal predicate by copying arbitrary copulas.",
+    "The separately reviewed full group inventory still governs legitimate nominalized and functional phrases."
+  ],
+  "supersededEarlierDecisions": [
+    "10:71 optional sharedहै was insufficient for full finite भारी लगता है; corrected.",
+    "Earlier finite-verb fixture expectations ending at करते or गढ़ते omitted existing Hindi auxiliaries; updated explicitly."
+  ]
+}

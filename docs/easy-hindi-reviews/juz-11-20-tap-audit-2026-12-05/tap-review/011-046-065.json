@@ -1,0 +1,89 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "scope": "11:46–11:65",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "reviewedRefs": [
+    "11:46",
+    "11:47",
+    "11:48",
+    "11:49",
+    "11:50",
+    "11:51",
+    "11:52",
+    "11:53",
+    "11:54",
+    "11:55",
+    "11:56",
+    "11:57",
+    "11:58",
+    "11:59",
+    "11:60",
+    "11:61",
+    "11:62",
+    "11:63",
+    "11:64",
+    "11:65"
+  ],
+  "wordCount": 344,
+  "method": "Actually read every original runtime Arabic token/highlight/gloss/base/resolved note with complete Arabic/Jalandhari Urdu/unchanged Hindi. All24 proposed clause repairs independently assessed. Re-read every new unique compiled note and grouped member note through65, plus current repaired source clauses for exact target boundaries. Native tap fixtures validate edits separately.",
+  "confirmedSourceProposals": "All24 source-auditor clause proposals confirmed subject to lead-approved refinements below.",
+  "additionalConfirmed": [
+    {
+      "ref": "11:51",
+      "finding": "Original mapping split written Hindi word उसके into उस and के. Whole उसके now belongsrelative10 and is sharedwith9;9 selects उसके ज़िम्मे है and10 selects उसके…जिसने."
+    },
+    {
+      "ref": "11:52",
+      "finding": "Keep literal baseआसमान and original correct sky explanation; append context that sky denotes the rain sent from it here, matching Jalandhari. Native oracle requires both original note and rain context."
+    },
+    {
+      "ref": "11:56",
+      "finding": "First-person trust verb2 shares existing मैंने from1, selecting full मैंने…भरोसा किया है."
+    },
+    {
+      "ref": "11:62",
+      "finding": "Replace source proposal heavy base निश्चय ही with बेशक and English predicate with plain Hindi; actual compiled notes checked."
+    },
+    {
+      "ref": "11:64",
+      "finding": "Replace English noun in new harm-compound note with plain Hindi शब्द; preserve full contextual explanation."
+    }
+  ],
+  "leadSemanticDecisions": [
+    "11:52 increase verb keeps actual recipient suffix through shared तुम्हारी; ताक़त stays separately owned.",
+    "11:63 increase verb keeps actual subject/recipient and inflected action; नुकसान stays separately owned. Do not add an adjacent content noun only to make discontinuous selected fragments read as a standalone sentence.",
+    "11:49 repeated Hindi जानती थी is the same knowing action, not part of the nation noun; full past predicate/subject sharing retained.",
+    "11:62 Hope construction reverses Hindi grammatical subject: share expressed थीं for full hope predicate while preserving explicit among-us→हमें and natural individual meanings.",
+    "11:64 reciprocal चरने/दो sharing preserves complete permission and grazing construction with literal bases; no forced one-word shortening.",
+    "11:64 नुकसान पहुँचाओ is a lexical Hindi harm compound corresponding to touch-with-harm; sharing existing नुकसान is semantically required there, unlike arbitrary increase-object sharing."
+  ],
+  "qualifiedRetentions": [
+    "11:48 nominalized accompanying-people10–11 retained.",
+    "11:50 implicit हमने…भेजा is a narrative bridge from previous sending clause; no fabricated Arabic owner.",
+    "11:55 genuine min-dunihi exception phrase retained.",
+    "11:58 smallest full faith nominalization6–7 retained while explicit companion8 is separate.",
+    "11:62 infinitive पूजा करने से retained."
+  ],
+  "noteChecks": [
+    "11:49 original ghaib note retained.",
+    "11:56 original forelock/control explanation retained and independently asserted at13.",
+    "11:46 purpose-warning,11:47 conditional-if-not,11:56 double-negative,11:62 changed subject/copy,11:64 permission/harm notes read in rebuilt production data and substantively checked."
+  ],
+  "noCertainDefectRefs": [
+    "11:55",
+    "11:59"
+  ],
+  "coverageCheckpoint": {
+    "actualSequentialAyahs": 211,
+    "actualSequentialBodyWords": 3684,
+    "through": "11:65",
+    "unreviewedRequestedRemainderBegins": "11:66"
+  },
+  "literalEvidence": "639 independently authored literal phrase cases through11:65; every literal anchor independently checked unique.",
+  "preservationEvidence": {
+    "perPositionOriginalNotes": 985,
+    "uniqueNotes": 102,
+    "scope": "9:93–11:65",
+    "runtimeVerdict": "Must run new full preservation gate after source rebuild; prior899 obligations through45 independently passed native tap checks."
+  }
+}

@@ -77,6 +77,7 @@ contains the independently reviewed second-batch literal phrase expectations:
 mvn -f "$AARIS_NATIVE_WORK/pom.xml" -B \
   -Daaris.repo="$AARIS_REPO" -Daaris.scope=11-20 \
   -Daaris.phraseFixtures="$AARIS_REPO/docs/easy-hindi-reviews/juz-11-20-tap-audit-2026-12-05/tap-review/phrase-oracles.json" \
+  -Daaris.noteFixtures="$AARIS_REPO/docs/easy-hindi-reviews/juz-11-20-tap-audit-2026-12-05/tap-review/preserved-note-oracles.json" \
   -Dtest=ReaderHitTest test
 ```
 
@@ -84,6 +85,27 @@ The second-batch fixture test is skipped in the default 1–10 invocation. Durin
 a second-batch run its fixture file is required; missing or empty expectations
 fail the test. The complete traversal verifies runtime consistency and note
 visibility; it does not establish semantic correctness by itself.
+
+An independently authored phrase case may additionally specify `glossEquals`.
+After the production Arabic tap, the same test checks that the meaning panel is
+visible and that the Hindi text after its Arabic/Hindi separator exactly matches
+that literal expectation. It reads the actual `TextView`, so a standalone
+`wordMeanings.contextMeaning` entry cannot conceal an incorrect displayed link
+gloss. For retained groups, the expected popup is the genuine combined phrase;
+individual member explanations can additionally use `noteContains`. These
+expectations are reviewed literals, not copied from generated runtime data.
+
+The separate `originalContextNotesRemainVisibleOnEveryCoveredTap` test requires
+the note fixture during a second-batch run. It performs a production Arabic tap
+for every original non-generic note obligation and checks that the note is
+visible immediately and still contains its reviewed text. A note originally
+covering several Arabic positions creates an obligation at each position. This
+guards against a group split preserving a useful note on only one of its former
+members. Default generated gloss descriptions are excluded because corrected
+meanings legitimately change those descriptions. Verified wrong source notes
+are listed explicitly in the fixture's exceptions, together with their
+replacement requirements. This preservation gate makes no semantic coverage or
+independent highlight-range claim.
 
 For an existing trusted cache, pass `--monitor-aar /path/monitor.aar` and
 `--idling-aar /path/idling.aar` to `prepare.py`; their hashes are still checked.
