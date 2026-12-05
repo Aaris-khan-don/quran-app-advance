@@ -1,0 +1,192 @@
+{
+  "reviewer": "phrase_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "13:33–13:43",
+  "reviewedRefs": [
+    "13:33",
+    "13:34",
+    "13:35",
+    "13:36",
+    "13:37",
+    "13:38",
+    "13:39",
+    "13:40",
+    "13:41",
+    "13:42",
+    "13:43"
+  ],
+  "method": "Actually read every canonical indexed Arabic token, full Jalandhari Urdu, immutable Hindi clauses and every source link/group/gloss/authored note. Then read all original runtime notes, suppressing only exact generic repeats of already-read glosses. Independently reviewed all10 root candidates and every retained word; tests do not count as semantic reading.",
+  "leadCandidatesFile": "../lead-proposals/proposed-013-033-043.json",
+  "leadCandidatesSha256": "780142328aab501fcff5571f34229738bc3d52b123e5930df7da5038d2a55715",
+  "reviewedReplacementFile": "reviewed-lead-013-033-043.json",
+  "reviewedReplacementSha256": "3e1de12dc7cc03427d6010a511b450b475112d46e0cffdd007a870b8887ac42b",
+  "reviewedReplacementCount": 8,
+  "withdrawnLeadDecisions": [
+    {
+      "ref": "13:42",
+      "clauseIndex": 0,
+      "reason": "Complete knowing predicate does not require attaching explanatory Hindi कि to count as correct; no actual source word was missing. Retain original owner0."
+    },
+    {
+      "ref": "13:42",
+      "clauseIndex": 1,
+      "reason": "Complete knowing predicate does not require attaching explanatory Hindi कि to count as correct; no actual source word was missing. Retain original owner0."
+    }
+  ],
+  "leadDecisions": [
+    {
+      "ref": "13:33",
+      "clauseIndex": 0,
+      "reason": "INDEPENDENTLY SOURCE-REVIEWED replacement of frozen root draft; lead final verification required. Overbroad2–8 makes pronoun, oversight predicate, every, person and deeds all select the same clause. Restore distinct full Hindi meanings, keeping genuine7–8 deed nominalization whole and existing unexpressed comparison explanation unlinked. The real bi relation also shares actual written पर with4, while genuine nominalized7–8 remains complete.",
+      "verdict": "independently source-reviewed; final lead verification required"
+    },
+    {
+      "ref": "13:33",
+      "clauseIndex": 2,
+      "reason": "INDEPENDENTLY SOURCE-REVIEWED replacement of frozen root draft; lead final verification required. Any-quantifier and complete guide description have different independently written meanings.",
+      "verdict": "independently source-reviewed; final lead verification required"
+    },
+    {
+      "ref": "13:34",
+      "clauseIndex": 0,
+      "reason": "INDEPENDENTLY SOURCE-REVIEWED replacement of frozen root draft; lead final verification required. Life and its worldly qualifier, and any-quantifier and protection description, are independently expressed in Hindi. Leave explanatory की सज़ा untouched rather than assigning it mechanically.",
+      "verdict": "independently source-reviewed; final lead verification required"
+    },
+    {
+      "ref": "13:35",
+      "clauseIndex": 0,
+      "reason": "INDEPENDENTLY SOURCE-REVIEWED replacement of frozen root draft; lead final verification required. Resumed उसका is paired with relative जिस, while the description noun retains complete हाल यह है.",
+      "verdict": "independently source-reviewed; final lead verification required"
+    },
+    {
+      "ref": "13:37",
+      "clauseIndex": 0,
+      "reason": "INDEPENDENTLY SOURCE-REVIEWED replacement of frozen root draft; lead final verification required. Written genitive का belongs to the full Arabic-language qualifier अरबी भाषा का rather than decree predicate.",
+      "verdict": "independently source-reviewed; final lead verification required"
+    },
+    {
+      "ref": "13:37",
+      "clauseIndex": 1,
+      "reason": "INDEPENDENTLY SOURCE-REVIEWED replacement of frozen root draft; lead final verification required. Four-word group incorrectly conflates relative, full arrival predicate and knowledge. Preserve genuine explanatory min+knowledge11–12 together; restore relative resumption and any/helper separation. Restore full following predicate6 with actual के पीछे; desire noun7 retains only its own full possessive noun phrase. This replaces the mapping auditor's earlier share-only suggestion, which left the following relation on the noun.",
+      "verdict": "independently source-reviewed; final lead verification required"
+    },
+    {
+      "ref": "13:40",
+      "clauseIndex": 0,
+      "reason": "INDEPENDENTLY SOURCE-REVIEWED replacement of frozen root draft; lead final verification required. Both coordinated first-person plural showing and taking verbs share the same already written हम, without borrowing उनसे.",
+      "verdict": "independently source-reviewed; final lead verification required"
+    },
+    {
+      "ref": "13:43",
+      "clauseIndex": 0,
+      "reason": "INDEPENDENTLY SOURCE-REVIEWED replacement of frozen root draft; lead final verification required. Single written बीच completes both coordinated between-me and between-you relations. Natural open-slot popup preserves the coordinated between relation without malformed मेरे बीच. Relative12 shares whole existing जिसके with the actual locative pronoun13.",
+      "verdict": "independently source-reviewed; final lead verification required"
+    }
+  ],
+  "additionalProposalsFile": "proposed-additions-013-033-043.json",
+  "additionalProposalsSha256": "aaa98b3fb95a8acd7876f79eb04e6598c0636864d47ed7019ba28ea1813f561c",
+  "additionalDecisions": [
+    {
+      "ref": "13:33",
+      "clauseIndex": 1,
+      "finding": "PROPOSED after complete source reading; lead approval required. Complete standalone affirmative knowing popup after natural negative-Hindi copula omission; fixed span and separate नहीं unchanged."
+    },
+    {
+      "ref": "13:36",
+      "clauseIndex": 0,
+      "finding": "PROPOSED after complete source reading; lead approval required. Explicit attached recipient in giving verb2 receives existing case-correct जिन्हें; do not import the separate book noun or a wrong-case subject."
+    },
+    {
+      "ref": "13:38",
+      "clauseIndex": 2,
+      "finding": "PROPOSED after complete source reading; lead approval required. Actual li relation of every-expression19 owns existing का; appointed-time noun20 must not absorb the distinct relation. Natural popup explains the Hindi genitive recast."
+    },
+    {
+      "ref": "13:39",
+      "clauseIndex": 0,
+      "finding": "PROPOSED after complete source reading; lead approval required. The same understood relative/willing expression governs coordinated wiping and confirming. Jalandhari explicitly repeats the second expression parenthetically; link only the existing repeated जो/चाहे, not an arbitrary explanatory object or new word."
+    },
+    {
+      "ref": "13:41",
+      "clauseIndex": 0,
+      "finding": "PROPOSED after complete source reading; lead approval required. After lead caught our insufficient auxiliary sharing, independently checked Arabic circumstantial syntax and Jalandhari/full Hindi. Preserve the entire progressive घटाते चले आ रहे हैं on6, with actual first-person subject and earth-object references;4 retains its full coming meaning and separate true base. Do not shorten the actual Hindi progressive to simple घटाते हैं. Original custom pronoun note3 remains unchanged."
+    }
+  ],
+  "applicationOrder": "Apply8 reviewed replacements INSTEAD OF raw10 lead candidates, then5 additions. Exact source snapshots checked against current494 source; no production writes by this auditor.",
+  "perAyahFindings": [
+    {
+      "ref": "13:33",
+      "finding": "All39 words and three clauses read. Replace broad2–8 clause-wide group with true person/pronoun, full oversight predicate, every, person noun and genuine deed nominalization7–8. Actual written पर is shared by अला and बिमा relation. Preserve explanatory omitted comparison0. Complete standalone knowing18 popup without inserting a copula in negative Hindi. Retain narrow23–24 speech classification because no independently certain partitive Hindi token is available. Nominalized disbelievers27–28 remain; any38 and complete guide39 separate."
+    },
+    {
+      "ref": "13:34",
+      "finding": "All14 words read. Split life/world and any/protector where Hindi constituents are independently complete. Keep explanatory की सज़ा0: no separate Arabic punishment word here, while surrounding Hindi already explains protection from Allah. Original punishment, hereafter, preposition and divine-name notes retained."
+    },
+    {
+      "ref": "13:35",
+      "finding": "All19 words read. Relative जिस resumes as उसका; description noun retains full हाल यह है. Original fear-of-Allah-and-avoiding-evil note remains visible on5 and15/16. Flowing canals, fruits, continuous provision/shade, outcomes and fire read without speculative changes or blanket adjective/auxiliary sharing."
+    },
+    {
+      "ref": "13:36",
+      "finding": "All25 words read. Giving2 has actual recipient suffix and shares same-case जिन्हें1 while retaining independent book noun. Existing first-person worship/subjunctive association predicates are already complete in Hindi; do not mechanically pull a distant मैं or move किसी को out of its contextual association phrase. Revelation, faction, partitive and restriction relations, inviting and final return all reviewed."
+    },
+    {
+      "ref": "13:37",
+      "finding": "All20 words read. Arabic-language qualifier receives its written का. Broad9–12 is split into relative9, complete came-to-you10 and genuine min/knowledge11–12, whose separate partitive word is not written. Relative resumption owns whole उसके; any17/helper18 separate. Following6 owns actual के पीछे with तुम/चलो; desire noun7 keeps full उनकी चाहतों. Mapping auditor independently agreed and withdrew initial share-only suggestion that left the following relation on the noun."
+    },
+    {
+      "ref": "13:38",
+      "finding": "All21 words read. Keep genuine prior-time4–5, negative modal10–11 and infinitive13–14; preserve original exception note16. All messengers/families/permission words checked. Actual li relation19 owns written का while20 retains तय समय; natural popup explains the genitive Hindi recast."
+    },
+    {
+      "ref": "13:39",
+      "finding": "All8 words read. Jalandhari explicitly supplies second relative/willing clause parenthetically; fixed Hindi repeats जो चाहे for coordinated confirming. Link those exact repeated words to same3/4 with honest ellipsis note and original multifunctional-relative note retained. Do not invent new text or arbitrary object references. Origin/book and possession phrases retained."
+    },
+    {
+      "ref": "13:40",
+      "finding": "All13 words read. Both first-person plural finite predicates3/8 share existing same-case हम6 without borrowing उनसे or unrelated promise content. Genuine conditional1–2 stays whole; partial quantity4 keeps its complete उसमें से कुछ expression; recipient, restriction, conveying and reckoning predicates remain."
+    },
+    {
+      "ref": "13:41",
+      "finding": "All16 words and original custom plural note3 read. Source and mapping initially shared only हैं with6, wrongly shortening the actual progressive to घटाते हैं. Supervisor caught this before application; source independently checked primary Arabic circumstantial syntax and Jalandhari/full Hindi. Corrected proposal shares entire existing चले आ रहे हैं with6 for full हम ज़मीन को घटाते चले आ रहे हैं, preserving4 full coming meaning, true separate bases, attached earth-object and original note3. All remaining judgment/negation/reversal/accounting words retained."
+    },
+    {
+      "ref": "13:42",
+      "finding": "All18 words and both clauses read. Withdraw both raw कि-only assignments: knowing predicates already have complete Hindi meanings; explanatory complement bridges remain0. Full plotted expression with its actual subject, genuine prior-time4–5, divine planning relation, totality, knowledge/object and future knowing/outcome all retained. No forced new pronoun distribution or nominal auxiliary expansion."
+    },
+    {
+      "ref": "13:43",
+      "finding": "All15 words read. Between-me10 shares actual बीच with coordinated between-you11; use honest open-slot popup मेरे और … के बीच, preserving exact Hindi. Relative12 shares whole जिसके with locative-pronoun13, which retains full जिसके पास. All messenger-denial, witness, divine-name relation and book/knowledge meanings and old notes read."
+    }
+  ],
+  "correctionsToAuditorSuggestions": [
+    "Mapping auditor13:37 initially proposed sharing only पीछे while retaining full relation on desire noun. Source independently identified true follow-behind construction; mapping re-read and agreed to6 owning के पीछे and7 retaining their-desires noun.",
+    "Root raw13:43 popup मेरे बीच is grammatically incomplete despite correct discontiguous spans; replaced with honest open-slot meaning, following independently verified12:100 principle.",
+    "Root two13:42 framing/complement-only changes are not counted as certain defects; source withheld them rather than treating every0 segment as an error.",
+    "Supervisor caught source+mapping13:41 loss of full progressive Hindi after sharing only हैं. Both earlier endorsement and exclusion claim withdrawn before production; full actual घटाते चले आ रहे हैं restored in exact proposal after independent grammar/source recheck."
+  ],
+  "validation": "Exact ordered replay, schema, every immutable fullAyahEasy/clauseHindi and all new Hindi note strings passed. Original substantive notes inspected and retained; no sampling or production edits.",
+  "progress": {
+    "actualSequentialAyahsReadFromScopeStart": 423,
+    "scopeAyahs": 2058,
+    "lastReviewedRef": "13:43",
+    "nextUnreadRef": "14:1",
+    "entireBatchComplete": false
+  },
+  "primaryArabicSources": [
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=13&verse=41",
+      "purpose": "Independently opened Arabic grammar: ننقصها is circumstantial to نأتي. Combined with actual Hindi/Jalandhari progressive, supports retaining whole Hindi predicate rather than a simple-present fragment."
+    }
+  ],
+  "laterCrossChecks": [
+    {
+      "ref": "13:34",
+      "position": 6,
+      "finding": "Final compiled reread caught omitted actual prefixed emphatic lam in popup. Source independently reopened canonical form, Jalandhari/currentHindi and primary morphology. Correct popup-only और यक़ीनन सज़ा, no invented emphasis span or shared ज़्यादा; old whole sentence remains exact.",
+      "file": "proposed-emphasis-popup-addendum-013-034.json",
+      "sha256": "b3bdca37865f7575cf431256bc1bf58d47d2a0cbb854320d6520aa093156ab3b",
+      "primaryUrl": "https://corpus.quran.com/wordmorphology.jsp?location=(13:34:6)"
+    }
+  ]
+}

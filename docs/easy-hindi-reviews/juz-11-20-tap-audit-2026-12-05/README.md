@@ -39,3 +39,5 @@ The two auditors work separately; the lead cross-checks every proposed correctio
 ## Completion gate
 
 Both auditors must finish every requested ayah and Arabic body word in order. All accepted changes must retain exact Hindi text and correct existing notes. Final corpus validation, meaningful native reader checks and GitHub Android packaging/lint checks must pass before the authorized merge to main.
+
+- `checkpoints/through-014-052-resumed/`: resumed isolated snapshot,571 explicit decisions/348 modified ayahs. Both reviewers close475 sequential ayahs/7,964 body words.1,533 exact native Hindi phrase cases,791 visible popup cases,1,967 original-note obligations and50 Hindi tests pass. All230 captured source/runtime inputs remained unchanged during the run. Actual corrected full relation at14:46 and original-note restorations14:5/26 included. Full requested batch remains in progress.

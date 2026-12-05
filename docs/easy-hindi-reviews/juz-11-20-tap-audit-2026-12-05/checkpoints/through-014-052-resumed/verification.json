@@ -1,0 +1,26 @@
+{
+  "status": "CHECKPOINT_PASS",
+  "scope": "9:93–14:52",
+  "sequentialReviewedAyahs": 475,
+  "sequentialReviewedBodyWords": 7964,
+  "literalTapCases": 1533,
+  "authoredExactPopupCases": 791,
+  "originalNoteTapObligations": 1967,
+  "junitTests": 2,
+  "failures": 0,
+  "errors": 0,
+  "hindiValidationTests": 50,
+  "fullBatchComplete": false,
+  "physicalDeviceTest": false,
+  "leadApprovedDecisionsAtRun": 571,
+  "groupedMeaningsScopeAtRun": "14:52",
+  "allSourceAndRuntimeHashesUnchangedDuringRun": true,
+  "fixtureSha256": {
+    "literal-oracles.json": "fa2ed6e32fa322ccc1df2f6e959bc4e39c597b6ddd7ac22ebdb49eb334315d41",
+    "original-note-oracles.json": "2ce8fd5d4c68f21d591f0cd0007673c2e8c549e2988187bee2cb52eead92e335"
+  },
+  "harnessSha256": "6a9ec6254c1a059cb31109bc520d808fd588478c11d62ce9be21fb689e49f072",
+  "logSha256": "70c35e1dc45180ee27eaa7af7e2be2aff60cb074813e1ab075864b72b3134068",
+  "approvedDecisionsSha256": "f64e8c465126e1e5d96493103c7ec6982f210c67655817424cc482aeeee06c0d",
+  "verification": "Actual production Android reader API35 native graphics and MotionEvent taps. Exact independent literal highlighting/popup cases and every original-note tap obligation in reviewed scope pass. This checkpoint does not complete semantic review or whole-batch word traversal. Every original Hindi sentence/clause and out-of-scope source row remains unchanged."
+}

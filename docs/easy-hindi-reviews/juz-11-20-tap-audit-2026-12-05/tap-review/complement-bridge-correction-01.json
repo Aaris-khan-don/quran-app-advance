@@ -1,0 +1,170 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "status": "Lead/source approved exact production correction applied at513; independently reread complete six Arabic/Urdu/Hindi contexts and actual rebuilt target outputs.",
+  "sourceDecisionFile": "../phrase-review/proposed-complement-overreach-correction-012-013.json",
+  "reason": "Earlier added ownership of a Hindi complement कि was not independently certain. Restore only each originally unlinked bridge while preserving complete real predicates, explicit Arabic connectors, all subject/object/auxiliary repairs, all Hindi text and every original correct note. This corrects earlier overreach rather than forcing a smaller or one-to-one meaning.",
+  "specialCase": "12:109 firstकि remains with16 because it expresses the existing fa relation. Only second कि returns to owner0. Its actual ये sharing and popup कि ये देख लेते remain.",
+  "oracleChanges": [
+    {
+      "ref": "12:35",
+      "position": 2,
+      "beforeOracle": null,
+      "afterOracle": {
+        "ref": "12:35",
+        "position": 2,
+        "pieces": [
+          {
+            "text": "यही ठीक लगा"
+          }
+        ],
+        "glossEquals": "यही ठीक लगा"
+      }
+    },
+    {
+      "ref": "12:66",
+      "position": 10,
+      "beforeOracle": {
+        "ref": "12:66",
+        "position": 10,
+        "pieces": [
+          {
+            "anchor": "न दो कि उसे",
+            "text": "कि"
+          },
+          {
+            "text": "मेरे पास ज़रूर वापस लाओगे"
+          }
+        ],
+        "glossEquals": "कि मेरे पास ज़रूर वापस लाओगे"
+      },
+      "afterOracle": {
+        "ref": "12:66",
+        "position": 10,
+        "pieces": [
+          {
+            "text": "मेरे पास ज़रूर वापस लाओगे"
+          }
+        ],
+        "glossEquals": "मेरे पास ज़रूर वापस लाओगे"
+      }
+    },
+    {
+      "ref": "12:73",
+      "position": 4,
+      "beforeOracle": {
+        "ref": "12:73",
+        "position": 4,
+        "pieces": [
+          {
+            "anchor": "तुम अच्छी",
+            "text": "तुम"
+          },
+          {
+            "text": "जानते हो कि"
+          }
+        ],
+        "glossEquals": "तुम जानते हो कि"
+      },
+      "afterOracle": {
+        "ref": "12:73",
+        "position": 4,
+        "pieces": [
+          {
+            "anchor": "तुम अच्छी",
+            "text": "तुम"
+          },
+          {
+            "text": "जानते हो"
+          }
+        ],
+        "glossEquals": "तुम जानते हो"
+      }
+    },
+    {
+      "ref": "12:89",
+      "position": 3,
+      "beforeOracle": {
+        "ref": "12:89",
+        "position": 3,
+        "pieces": [
+          {
+            "text": "तुम जानते हो कि"
+          }
+        ],
+        "glossEquals": "तुम जानते हो कि"
+      },
+      "afterOracle": {
+        "ref": "12:89",
+        "position": 3,
+        "pieces": [
+          {
+            "text": "तुम जानते हो"
+          }
+        ],
+        "glossEquals": "तुम जानते हो"
+      }
+    },
+    {
+      "ref": "12:109",
+      "position": 16,
+      "beforeOracle": {
+        "ref": "12:109",
+        "position": 16,
+        "pieces": [
+          {
+            "anchor": "क्या ये ज़मीन",
+            "text": "ये"
+          },
+          {
+            "text": "कि देख लेते कि"
+          }
+        ],
+        "glossEquals": "कि ये देख लेते"
+      },
+      "afterOracle": {
+        "ref": "12:109",
+        "position": 16,
+        "pieces": [
+          {
+            "anchor": "क्या ये ज़मीन",
+            "text": "ये"
+          },
+          {
+            "text": "कि देख लेते"
+          }
+        ],
+        "glossEquals": "कि ये देख लेते"
+      }
+    },
+    {
+      "ref": "13:8",
+      "position": 2,
+      "beforeOracle": {
+        "ref": "13:8",
+        "position": 2,
+        "pieces": [
+          {
+            "text": "जानता है कि"
+          }
+        ],
+        "glossEquals": "जानता है कि"
+      },
+      "afterOracle": {
+        "ref": "13:8",
+        "position": 2,
+        "pieces": [
+          {
+            "text": "जानता है"
+          }
+        ],
+        "glossEquals": "जानता है"
+      }
+    }
+  ],
+  "counts": {
+    "existingCasesChanged": 5,
+    "newLiteralCaseForPreviouslyUncoveredCorrection": 1
+  },
+  "noteObligationsRemoved": 0,
+  "coverageEffect": "No additional ayahs counted. This is a targeted correction to already reviewed cases, recorded candidly as an amendment to their earlier receipts."
+}
