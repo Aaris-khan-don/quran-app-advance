@@ -29,9 +29,6 @@ SURAHS = tuple(COUNTS)
 AUTHORED_SURAHS = tuple(surah for surah in SURAHS if surah != 1)
 AYAH_COUNT = sum(COUNTS.values())
 AUTHORED_AYAH_COUNT = AYAH_COUNT - COUNTS[1]
-# Retain authored per-word meanings and notes through the Juz 10–20 scope.
-# The Android reader already supports these members inside phrase groups.
-GROUPED_WORD_MEANINGS_END = (29, 45)
 BANNED = ('तथा','यद्यपि','तनिक','किंतु','परंतु','कदापि','अत्यंत','सचेत','निश्चय ही',
           'पश्चात','क्षमा','दयालु','संदेह','परोक्ष निंदा','संबंधी','अग्नि','गगन','ग्रंथ')
 HEAVY = re.compile(r'(?<![\w\u0900-\u097f])(?:'+'|'.join(map(re.escape,BANNED))+r')(?![\w\u0900-\u097f])')
@@ -281,8 +278,7 @@ def check_runtime_pack(root=ROOT):
             require(len(runtime_row['clauses'])==len(item['clauses']),ref,'runtime/export clause counts differ')
             for source,expanded_clause in zip(runtime_row['clauses'],item['clauses']):
                 expected_meanings={}
-                authored_meanings=(authored_rows[ref].get('wordMeanings',{})
-                                   if (surah,int(number))<=GROUPED_WORD_MEANINGS_END else {})
+                authored_meanings=authored_rows[ref].get('wordMeanings',{})
                 target_starts={None:0}
                 start_word=source['links'][0][0]
                 for link in source['links']:

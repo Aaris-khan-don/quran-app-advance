@@ -11,7 +11,7 @@ import hashlib
 import json
 import copy
 from pathlib import Path
-from validate_easy_hindi import (COUNTS, SURAHS, AUTHORED_SURAHS, AYAH_COUNT, GROUPED_WORD_MEANINGS_END,
+from validate_easy_hindi import (COUNTS, SURAHS, AUTHORED_SURAHS, AYAH_COUNT,
                                  AUTHORED_AYAH_COUNT, canonical_words, check_row, read_rows)
 from easy_hindi_notes import enrich, lexical
 from easy_hindi_clauses import refine
@@ -118,7 +118,7 @@ def fatiha_export(canonical):
     return encode(exported)
 
 
-def runtime_clause(clause, word_meanings, arabic, include_grouped_meanings):
+def runtime_clause(clause, word_meanings, arabic):
     compact = {key: clause[key] for key in ('hindi', 'note', 'connector')}
     compact['links'] = []
     grouped_meanings = {}
@@ -129,11 +129,10 @@ def runtime_clause(clause, word_meanings, arabic, include_grouped_meanings):
             base = custom.get('baseMeaning', known[0] if known else gloss)
         else:
             base = gloss
-            if include_grouped_meanings:
-                for position in range(first, last + 1):
-                    key = str(position)
-                    if key in word_meanings:
-                        grouped_meanings[key] = word_meanings[key]
+            for position in range(first, last + 1):
+                key = str(position)
+                if key in word_meanings:
+                    grouped_meanings[key] = word_meanings[key]
         compact['links'].append([first, last, gloss, note, base])
     if grouped_meanings:
         compact['wordMeanings'] = grouped_meanings
@@ -190,12 +189,11 @@ def main():
             stats = check_row(row, canonical)
             groups += stats['groups']
             number = row['ref'].split(':')[1]
-            include_grouped_meanings = (surah, int(number)) <= GROUPED_WORD_MEANINGS_END
             runtime['verses'][number] = {
                 'fullAyahEasy': row['fullAyahEasy'],
                 'teacherSummary': row['teacherSummary'],
                 'wordCount': len(canonical[row['ref']]),
-                'clauses': [runtime_clause(clause, row.get('wordMeanings', {}), canonical[row['ref']], include_grouped_meanings)
+                'clauses': [runtime_clause(clause, row.get('wordMeanings', {}), canonical[row['ref']])
                             for clause in row['clauses']]
             }
             item = expanded(row, canonical[row['ref']])
