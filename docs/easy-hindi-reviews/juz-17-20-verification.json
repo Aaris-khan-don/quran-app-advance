@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "reviewDateAsiaKolkata": "2026-12-06",
+  "recordedAtUtc": "2026-12-05T19:48:53.784147+00:00",
+  "baselineCommit": "b2173f1f9bd4ce2ad5ccb94d549533c5c9e9a625",
+  "integratedUpstreamCommit": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "environment": {
+    "runner": "Robolectric 4.16.1 native Android text and graphics",
+    "androidApi": 35,
+    "widthsPx": [
+      360,
+      510
+    ],
+    "hindiLayouts": [
+      "collapsed",
+      "expanded"
+    ],
+    "gestures": "Real MotionEvent down/up; independent cases also long-press through the Android looper",
+    "font": "Bundled AmiriQuran.ttf",
+    "fontSizeSp": 48,
+    "localJava": "21.0.13.1+2-1-deb13u1-Debian",
+    "ciJava": "Temurin 17",
+    "deviceScope": "Native Robolectric simulation, not a physical device or hardware emulator"
+  },
+  "native": {
+    "tests": 65,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 313.295,
+    "methods": [
+      {
+        "name": "productionTapsForEveryJuzElevenAndTwelveWord",
+        "seconds": 27.198,
+        "result": "PASS"
+      },
+      {
+        "name": "regressionTapsForJuzSeventeenThroughTwenty",
+        "seconds": 26.295,
+        "result": "PASS"
+      },
+      {
+        "name": "juzFourReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+        "seconds": 0.818,
+        "result": "PASS"
+      },
+      {
+        "name": "juzTwentyOneAndTwentyTwoSelectReviewedHindiWords",
+        "seconds": 0.779,
+        "result": "PASS"
+      },
+      {
+        "name": "juzFiveAdjacentHindiPartsAndHoldKeepExactTargets",
+        "seconds": 0.717,
+        "result": "PASS"
+      },
+      {
+        "name": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+        "seconds": 0.959,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzSixWord",
+        "seconds": 8.542,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapAndLinkedSpansForEveryJuzOneWordAtNarrowWidth",
+        "seconds": 3.758,
+        "result": "PASS"
+      },
+      {
+        "name": "surahSajdahKeepsNaturalIsmeinWithSeparateReverseTapTargets",
+        "seconds": 0.705,
+        "result": "PASS"
+      },
+      {
+        "name": "juzFiveRoutingKeepsNeighboringRangesUnchanged",
+        "seconds": 0.11,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzEightWord",
+        "seconds": 7.692,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedJuzSixLiteralTargetsKeepCompleteContext",
+        "seconds": 1.237,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzNineteenWord",
+        "seconds": 9.803,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzFifteenAndSixteenWord",
+        "seconds": 15.079,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapAndLinkedSpansForEveryJuzTwentyToThirtyWordAtNarrowWidth",
+        "seconds": 11.749,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedBaseMeaningsAndOriginalNotesStayVisible",
+        "seconds": 0.913,
+        "result": "PASS"
+      },
+      {
+        "name": "finalGlyphOfFirstFatihaWordSelectsTheWordAndWhitespaceDoesNot",
+        "seconds": 0.028,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapAndLinkedSpansForEveryJuzTenToTwentyBodyAndOpeningWord",
+        "seconds": 10.804,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapAndLinkedSpansForEveryJuzTwentyToThirtyBodyAndOpeningWord",
+        "seconds": 11.528,
+        "result": "PASS"
+      },
+      {
+        "name": "firstTenParasFollowupPhrasesHighlightOnlyTheirMeaning",
+        "seconds": 0.783,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzTenWord",
+        "seconds": 7.054,
+        "result": "PASS"
+      },
+      {
+        "name": "juzThreeAdjacentHindiPartsAndHoldKeepExactTargets",
+        "seconds": 0.784,
+        "result": "PASS"
+      },
+      {
+        "name": "juzTenToTwentyFollowupKeepsCompletePredicatesAndSharedWords",
+        "seconds": 0.898,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedJuzFourLiteralTargetsKeepCompleteContext",
+        "seconds": 0.999,
+        "result": "PASS"
+      },
+      {
+        "name": "juzSevenSelectsPreciseHindiPhrases",
+        "seconds": 0.827,
+        "result": "PASS"
+      },
+      {
+        "name": "juzTenSelectsPreciseHindiPhrases",
+        "seconds": 0.765,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzTwoWord",
+        "seconds": 8.799,
+        "result": "PASS"
+      },
+      {
+        "name": "juzElevenAndTwelveSelectPreciseHindiPhrases",
+        "seconds": 0.792,
+        "result": "PASS"
+      },
+      {
+        "name": "sharedExactFragmentsKeepArabicMeaningNotesAndHindiReverseTarget",
+        "seconds": 0.02,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzTwentyOneAndTwentyTwoWord",
+        "seconds": 14.091,
+        "result": "PASS"
+      },
+      {
+        "name": "juzTwentyOneAndTwentyTwoUsePreciseHindiTouchesWithinTanzilBoundaries",
+        "seconds": 0.047,
+        "result": "PASS"
+      },
+      {
+        "name": "juzSixShortHindiWordTapAndHoldKeepExactTargets",
+        "seconds": 0.704,
+        "result": "PASS"
+      },
+      {
+        "name": "juzNineSelectsPreciseHindiPhrases",
+        "seconds": 0.81,
+        "result": "PASS"
+      },
+      {
+        "name": "arabicMemberNotesSurviveHindiSelectionAndKeepTheGroupNote",
+        "seconds": 0.02,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapAndLinkedSpansForEveryJuzOneWord",
+        "seconds": 4.197,
+        "result": "PASS"
+      },
+      {
+        "name": "surahSajdahGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline",
+        "seconds": 0.761,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedJuzTenToTwentyPhrasesKeepCompleteMeanings",
+        "seconds": 1.167,
+        "result": "PASS"
+      },
+      {
+        "name": "openingBismillahAndAyahBodyKeepTheirExactIdentities",
+        "seconds": 0.025,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedJuzTwoPhrasesSelectTheirHindiWords",
+        "seconds": 0.842,
+        "result": "PASS"
+      },
+      {
+        "name": "surahLuqmanKeepsNaturalIsmeinWithSeparateReverseTapTargets",
+        "seconds": 0.746,
+        "result": "PASS"
+      },
+      {
+        "name": "juzSixReviewedBaseMeaningsAndNotesStayVisible",
+        "seconds": 0.76,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzFiveWord",
+        "seconds": 7.812,
+        "result": "PASS"
+      },
+      {
+        "name": "juzSeventeenToTwentyTouchScopePreservesReviewedNeighboringParas",
+        "seconds": 0.112,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzTwentyWord",
+        "seconds": 9.668,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzThirteenAndFourteenWord",
+        "seconds": 14.671,
+        "result": "PASS"
+      },
+      {
+        "name": "juzThreeReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+        "seconds": 0.759,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzThreeWord",
+        "seconds": 9.383,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzSevenWord",
+        "seconds": 7.869,
+        "result": "PASS"
+      },
+      {
+        "name": "surahLuqmanGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline",
+        "seconds": 0.7,
+        "result": "PASS"
+      },
+      {
+        "name": "malformedSharedOwnersAreRejectedByProductionParser",
+        "seconds": 0.018,
+        "result": "PASS"
+      },
+      {
+        "name": "juzThirteenAndFourteenSelectPreciseHindiPhrases",
+        "seconds": 0.886,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzNineWord",
+        "seconds": 7.3,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedJuzOneLiteralTargetsKeepCompleteContext",
+        "seconds": 1.014,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedLiteralPhraseOraclesRetainEveryMeaningWord",
+        "seconds": 1.124,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord",
+        "seconds": 9.542,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzFourWord",
+        "seconds": 8.034,
+        "result": "PASS"
+      },
+      {
+        "name": "juzFourHindiBoundaryTapsAndHoldKeepExactTargets",
+        "seconds": 0.721,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzSeventeenWord",
+        "seconds": 9.172,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedJuzFiveLiteralTargetsKeepCompleteContext",
+        "seconds": 1.062,
+        "result": "PASS"
+      },
+      {
+        "name": "juzSeventeenToTwentyIndependentMeaningsAndHindiHolds",
+        "seconds": 24.187,
+        "result": "PASS"
+      },
+      {
+        "name": "juzFifteenAndSixteenSelectPreciseHindiPhrases",
+        "seconds": 0.808,
+        "result": "PASS"
+      },
+      {
+        "name": "productionTapsForEveryJuzEighteenWord",
+        "seconds": 10.47,
+        "result": "PASS"
+      },
+      {
+        "name": "juzEightSelectsPreciseHindiPhrases",
+        "seconds": 0.854,
+        "result": "PASS"
+      },
+      {
+        "name": "reviewedJuzThreeLiteralTargetsKeepCompleteContext",
+        "seconds": 1.006,
+        "result": "PASS"
+      },
+      {
+        "name": "juzFiveReviewedMeaningsStayVisibleOnTheirExactWords",
+        "seconds": 0.954,
+        "result": "PASS"
+      }
+    ],
+    "focusedTraversals": {
+      "productionTapsForEveryJuzNineteenWord": [
+        {
+          "widthPx": 360,
+          "ayahs": 339,
+          "arabicBodyTargets": 2611,
+          "openingTargets": 8,
+          "hindiTargetsPerLayout": 5608,
+          "groupMemberMeanings": 31
+        },
+        {
+          "widthPx": 510,
+          "ayahs": 339,
+          "arabicBodyTargets": 2611,
+          "openingTargets": 8,
+          "hindiTargetsPerLayout": 5608,
+          "groupMemberMeanings": 31
+        }
+      ],
+      "productionTapsForEveryJuzTwentyWord": [
+        {
+          "widthPx": 360,
+          "ayahs": 171,
+          "arabicBodyTargets": 2554,
+          "openingTargets": 8,
+          "hindiTargetsPerLayout": 5328,
+          "groupMemberMeanings": 44
+        },
+        {
+          "widthPx": 510,
+          "ayahs": 171,
+          "arabicBodyTargets": 2554,
+          "openingTargets": 8,
+          "hindiTargetsPerLayout": 5328,
+          "groupMemberMeanings": 44
+        }
+      ],
+      "productionTapsForEveryJuzSeventeenWord": [
+        {
+          "widthPx": 360,
+          "ayahs": 190,
+          "arabicBodyTargets": 2443,
+          "openingTargets": 8,
+          "hindiTargetsPerLayout": 5081,
+          "groupMemberMeanings": 54
+        },
+        {
+          "widthPx": 510,
+          "ayahs": 190,
+          "arabicBodyTargets": 2443,
+          "openingTargets": 8,
+          "hindiTargetsPerLayout": 5081,
+          "groupMemberMeanings": 54
+        }
+      ],
+      "productionTapsForEveryJuzEighteenWord": [
+        {
+          "widthPx": 360,
+          "ayahs": 202,
+          "arabicBodyTargets": 2641,
+          "openingTargets": 12,
+          "hindiTargetsPerLayout": 5468,
+          "groupMemberMeanings": 30
+        },
+        {
+          "widthPx": 510,
+          "ayahs": 202,
+          "arabicBodyTargets": 2641,
+          "openingTargets": 12,
+          "hindiTargetsPerLayout": 5468,
+          "groupMemberMeanings": 30
+        }
+      ]
+    },
+    "authoredLiteralCases": 1464,
+    "authoredExplicitReverseFragments": 652,
+    "independentCaseLog": [
+      "Independent para 17–20 literals at 360 px: 1464 Arabic selections, 13512 Hindi tap/hold checks in both layouts",
+      "Independently specified Hindi-to-Arabic targets at 360 px: 2796 tap/hold checks in both layouts",
+      "Independent para 17–20 literals at 510 px: 1464 Arabic selections, 13512 Hindi tap/hold checks in both layouts",
+      "Independently specified Hindi-to-Arabic targets at 510 px: 2796 tap/hold checks in both layouts"
+    ],
+    "callbackProbe": "Every Hindi gesture must emit exactly one new callback with exact Word identity and tap/hold flag."
+  },
+  "python": {
+    "hindiValidation": {
+      "check": "STRUCTURE_ONLY_NOT_SCHOLARLY_APPROVAL",
+      "ayahs": 6229,
+      "expectedAyahs": 6229,
+      "missingAyahs": 0,
+      "clauses": 9359,
+      "groups": 75111,
+      "pendingClauses": 0,
+      "readyForStructuralRelease": true
+    },
+    "hindiTests": {
+      "tests": 57,
+      "failures": 0,
+      "errors": 0,
+      "result": "PASS"
+    },
+    "buildEasyHindi": "PASS: 6229 authored + 7 existing Fatiha ayahs"
+  },
+  "sourcePreservation": {
+    "canonicalArabicAndImportedTranslationsUnchanged": true,
+    "upstreamQuranTextExact": true,
+    "upstream29TailRowsExact": 24,
+    "upstreamSurahs30Through36Exact": true
+  },
+  "negativeControl": {
+    "purpose": "Negative control: baseline routing with corrected data must fail new complete para17 traversal",
+    "expectedFailure": true,
+    "test": "productionTapsForEveryJuzSeventeenWord",
+    "tests": 1,
+    "failures": 1,
+    "errors": 0,
+    "failureMessage": "Q:21:1:W:5 Hindi touch on में expected same:<com.aaris.quran.ContentStore$Word@16821391> was not:<com.aaris.quran.ContentStore$Word@10f0b2f5>",
+    "runSeconds": "6.226",
+    "width": 360,
+    "reference": "21:1",
+    "expectedArabicWord": 5,
+    "hindiFragment": "में",
+    "actualResult": "Different Arabic word selected",
+    "baselineCodeOverride": {
+      "baselineCommit": "b2173f1f9bd4ce2ad5ccb94d549533c5c9e9a625",
+      "overriddenSource": "app/src/main/java/com/aaris/quran/QuranText.java",
+      "actualSourceSha256": "97ddaccbe85eef97884e7452a2c56461e21ad518a63b032510a56c3a47197ab0",
+      "assets": "current corrected para17 assets",
+      "purpose": "Ensure new exhaustive native regression rejects the original word-selection route"
+    },
+    "testSourceSha256": "7431bccfa91b321a8ee1ecbd67452abefcd165bfd2761b3a1efd713df9cf77eb",
+    "dataSourceSha256": {
+      "source-vault/easy-hindi/surah-021.json": "5b6a335bab0aff986e88f82917e8d7408f991ac73d3d642061051cece77856b3",
+      "source-vault/easy-hindi/surah-022.json": "f842defed3f027f0d38a2487252aacd6233466f15fb636eb86551c498f73644c"
+    }
+  },
+  "gitHubGate": {
+    "workflow": ".github/workflows/verify-offline-content.yml",
+    "requiredOnPullRequestAndMergedMain": true,
+    "jobs": [
+      "reader-taps",
+      "verify"
+    ],
+    "buildTasks": [
+      ":app:assembleDebug",
+      ":app:assembleRelease",
+      ":core:lint",
+      ":app:lintDebug",
+      ":app:lintRelease",
+      ":app:bundleRelease"
+    ],
+    "resultLocation": "GitHub Actions run for the PR head and the final merged-main commit; reported with the PR and merge SHA."
+  },
+  "inputSha256": {
+    "app/src/main/java/com/aaris/quran/Appearance.java": "c3437d752753d1c0ba4d338e25b96bcf7dd7261bbb36067f0ea35ac8ae181c1a",
+    "app/src/main/java/com/aaris/quran/ArabicText.java": "265388a2763c6585e1fba09918a8fd8496ed94096e5c008722e9ccde34ed01e5",
+    "app/src/main/java/com/aaris/quran/ContentStore.java": "3a95466da08a0baf5027f8bfc90cceec64940dd8d792ba33e80fd5ffc6467fa0",
+    "app/src/main/java/com/aaris/quran/EasyHindiStore.java": "1ddcbd3c0fd0f43286a9ac5092111d0d89840fb79c77245d8b25682547314077",
+    "app/src/main/java/com/aaris/quran/Glass.java": "2dad91cf6d110aa068495733f3244c4d434a7a4f8591a986dc15803cd9e11177",
+    "app/src/main/java/com/aaris/quran/LinkedAyahTranslation.java": "fe38be16d24f79d0c6802878e394e6094c635e65f855bcbda3a1d38f83b35f99",
+    "app/src/main/java/com/aaris/quran/QuranText.java": "62dec3334aa5e84b8998bd4cf4fe9e06f37d47ab72be36e9c6973d9bfc7a28fd",
+    "app/src/main/java/com/aaris/quran/ReadingAlignment.java": "25c251d180be47ba6cf44df7d81fdc16e4f38c4e4e78d1b7e60aca0811507c9c",
+    "app/src/main/java/com/aaris/quran/RoundedTextHighlight.java": "834ca19a6e03e851da0d8e45a68841f4c8fc96ba4e37bc09db644ba556b1bee6",
+    "app/src/main/java/com/aaris/quran/TranslationStore.java": "37c9a932e1b8f82028e2a2359064fcddf0643b55b07e96f22aaedab74ad34847",
+    "core/src/main/java/com/aaris/quran/core/AmbientSession.java": "a4c6c6fcef1e7daecdec0a62b8f8518aec20f538f2eed79a099f859117790fe8",
+    "core/src/main/java/com/aaris/quran/core/Arabic.java": "cb6b0c257bb0da816e3d63a9a36a7edf3f18236ffe6c4eb42550442024f58759",
+    "core/src/main/java/com/aaris/quran/core/Ayah.java": "156a81db905d43d9bedc7df8beddacd313d67038ca918509c483c448ddb648a2",
+    "core/src/main/java/com/aaris/quran/core/AyahTransition.java": "369d2a4d419bdf88b27306845582a4d41ab6b8d4900a888a7f36d9f2616a84b7",
+    "core/src/main/java/com/aaris/quran/core/ExportStaging.java": "21fbc2185b9266025b2d602201e7f5f6cd9eed9b1f07e936395633aa398b82d4",
+    "core/src/main/java/com/aaris/quran/core/FragmentSearch.java": "4dc94709652f5c2133087646da8b24cf3b9a6b7d4da8fcb41d036301713ee82a",
+    "core/src/main/java/com/aaris/quran/core/HadithQuery.java": "7db4333e0d7f3bf1a2570c0a5f0f20537ecd9dc4e06ffafb01909cfda311fa15",
+    "core/src/main/java/com/aaris/quran/core/HadithRecallQuery.java": "c1491e842e27d9872a4f3ecc31d1020df707f342dd6c01f1903e4392931c4820",
+    "core/src/main/java/com/aaris/quran/core/HadithSearchPlan.java": "d52a47d9c7f2ffcfd6ed6cd71587ac3d9c4e96e362f2e6cebc729197f963a007",
+    "core/src/main/java/com/aaris/quran/core/LongQuery.java": "4d569f09d55dc54b63d4f565e11e91e586c0e9c5fa233ffd017dc05bff65483d",
+    "core/src/main/java/com/aaris/quran/core/MeaningSearch.java": "5dc564fbaf7cdc4bfc74aa08c97931c83f6ffdc87820e57bdebfff709fe5c83f",
+    "core/src/main/java/com/aaris/quran/core/ReadingPosition.java": "ed5a2101c631705e580878a323a0d5fb98ab1ed74c8efec669b97e5879978f77",
+    "core/src/main/java/com/aaris/quran/core/Recall.java": "02baa9b43c440d21868ec2efd9c98284ec75c567e62b481b3e804325f8d1d868",
+    "core/src/main/java/com/aaris/quran/core/RecallTarget.java": "3133ba18038e8acc36d89982841d87837d297a43ba362ac5acb4b41801c9ddd4",
+    "core/src/main/java/com/aaris/quran/core/RecitationAddress.java": "21afdfeeb8c9e16cecd777be93ad6acd05fc4c19fe6a59020600874963740093",
+    "core/src/main/java/com/aaris/quran/core/References.java": "d0b50524df71b50e41b6918ee74af85f398893f8a9a5f9e9771a9aae28980cd2",
+    "core/src/main/java/com/aaris/quran/core/SearchEngine.java": "4aa10a8cb2567c4525eac5964afd293a6263cf9ce9a1b725660fcbc1d2a5b6a8",
+    "core/src/main/java/com/aaris/quran/core/SourceText.java": "1a8839dcc8c7cd37ce49e8b9550dbff64acebcec0db4b2deddf497d1554d8b51",
+    "core/src/main/java/com/aaris/quran/core/TextMatch.java": "31b13fa601ad74feb4e307240421cd45e5b337a5b07349db00ed0fc02f555617",
+    "core/src/main/java/com/aaris/quran/core/UnifiedQuery.java": "23bb5444e13260d8888bc44ab20e6cc27c8a031ed89c7c954055ca4db9f1fc7a",
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/tanzil/quran-data.js": "aaf95d1dee4e7fa66f6d1fc6d08ecabdda334b424772ad128788bb06b6f6d66e",
+    "app/src/main/assets/fonts/AmiriQuran.ttf": "8fa95faaf7bd18b71789f6f57312003e30c5029218a035e5baf613a0222ab82d",
+    "app/src/main/assets/fatiha-hindi.json": "ab48be4060cb1cfa3418b30808b141e29782da67f1a6a89f8ce395b92c35366f",
+    "app/src/main/assets/easy-hindi/manifest.json": "a156f975920fe341fd3087906cdc848f4640c9fb86f38a98e80572e6ece6f22c",
+    "data/easy-hindi/manifest.json": "a156f975920fe341fd3087906cdc848f4640c9fb86f38a98e80572e6ece6f22c",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "a25bb1ef1e41ca02dced6f5f4c3a0c5fad03cad5c69a5d92d5aba7c77072604e",
+    "docs/easy-hindi-reviews/native-reader/prepare.py": "8629485b67240aab3c02683fa3b49d8a2204b485c66ed88eba2c057b75a661e0",
+    "docs/easy-hindi-reviews/native-reader/pom.xml": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b",
+    "docs/easy-hindi-reviews/juz-17-20-literal-cases.json": "9d1410e1bb574da55aef24d770aadfc876670744a5dad3e94cc3f3355de0f9f2",
+    "tools/build_easy_hindi.py": "54d7c0a1c55a544ce8bbf6da313a5fb2ffe6f3f7ab0b06ca7113fdf174485754",
+    "tools/test_easy_hindi_validation.py": "0267774158eaa69a8d01f56de48e20bc8f7912f621a0fb4551d7ef098ba0f1a0",
+    "source-vault/easy-hindi/surah-021.json": "69f9b2d5c3f052ab251bac7151e6f49a0640a4e3f836bbab22392171731496a4",
+    "app/src/main/assets/easy-hindi/021.json": "3a81833b443d179849faeef25418701bab45657d4022eca8adca00b0c2d58f0c",
+    "data/easy-hindi/021.json": "7d57b855f6861864548ec451ab678621c22f58cfa8a53c0dc8b6a0cf5f7edaab",
+    "source-vault/easy-hindi/surah-022.json": "f842defed3f027f0d38a2487252aacd6233466f15fb636eb86551c498f73644c",
+    "app/src/main/assets/easy-hindi/022.json": "4652c31285767786c05edc7e03d77e596ade57dc19d01b2253e8c25eccf0095f",
+    "data/easy-hindi/022.json": "53bd4edeb3a3ad8530ffa066f8e9daad9fab5ce3dc319e1ec5ad022e80c6b762",
+    "source-vault/easy-hindi/surah-023.json": "00d70cb0c51731764a0b6a4d14a40781ed82f42d76ba0181cda2c8a581e73543",
+    "app/src/main/assets/easy-hindi/023.json": "3b59fb75fd8fcf9e91ec0460fcc7e0b507aff4356fdab7845efb0f250b6726b7",
+    "data/easy-hindi/023.json": "223fc819577e525a6f82fd10fdfe0bb78b1d9db86a37fcdd0055ddac42c67fa2",
+    "source-vault/easy-hindi/surah-024.json": "70297fd1bbc9d1f91c3ebef3089988a8c578eae5d72aeaf6d8210c3ca2ce2e44",
+    "app/src/main/assets/easy-hindi/024.json": "6418146f4660c78d6d6df98915b0e5517c323acdf5f7835e4b73fb5beb43aa59",
+    "data/easy-hindi/024.json": "af845379115643dc089cfe668cb7e2735272a4be363de918604fa0d92aa0865d",
+    "source-vault/easy-hindi/surah-025.json": "ea8d5a3d57c400dd7bee625fc8dc6335a40f5bd91262fcb0d74247fb31be2207",
+    "app/src/main/assets/easy-hindi/025.json": "775f773beb029b87f8006d03e975c93c977b078ccdf42c5700813867f360dcd7",
+    "data/easy-hindi/025.json": "f117b019ed6e251740d6d3dfcef0f7bae21a46664cf28ef04c53d36dfc9d89d4",
+    "source-vault/easy-hindi/surah-026.json": "9920b6a3a7b908f64ac1e453076d6634249a7d7053fbc900233592ad13ca33d4",
+    "app/src/main/assets/easy-hindi/026.json": "524509095f6ace5372dc58b62881ecdb062f0f31bd706f6c8c1ba0e76e222e5b",
+    "data/easy-hindi/026.json": "c36339728633567352f184c75c4495095c5aad093ed50cc35cab7c589832c657",
+    "source-vault/easy-hindi/surah-027.json": "b2d6fa09b8fde9cb3b45f573d78fdbc012b65f2c9e792dcfc54969fefc463439",
+    "app/src/main/assets/easy-hindi/027.json": "6de6d6e9dac9b02742d3cce8150344267acf576b1dfc6c20ecc30d1ae8ba46aa",
+    "data/easy-hindi/027.json": "714959c10d3476d50ffd02b0767091e8c73007a966da9068d51893edac35e218",
+    "source-vault/easy-hindi/surah-028.json": "df53dd04e32d185dc3df4c9eb8adf9cd3efb03eb9354e438355edbc992eff17a",
+    "app/src/main/assets/easy-hindi/028.json": "8b211040923c315a3f6528b317fb0bb317d3a0bc2d52bc3ef37979e3f238ce4d",
+    "data/easy-hindi/028.json": "f7f6c4d6e8ced71434b2c438f3ecd5821efe81aaef219a9be9c6ff2003856627",
+    "source-vault/easy-hindi/surah-029.json": "aafd78ae640f08f07953e21a70cbbc60f56ab3e5eb643c318d22efb064e310dd",
+    "app/src/main/assets/easy-hindi/029.json": "86fdc111731badbad6ce3355203c74160175dc12efc9cc1b028432132740529d",
+    "data/easy-hindi/029.json": "933145d27ce94f36a082120f718a2c55a499e82f0316c84bf6e43b2cf08a2269"
+  },
+  "logSha256": {
+    "native-final.log": "5595645d99d0e8c8e578216d7496c6f7c71bcd9f8100dba4ced8b4d5a94d5496",
+    "build-easy-final.log": "02bb376c41fb20c53f99e7e20b8a81ec51b4699569a3dfc16b220e683948bab3",
+    "validate-easy-final.log": "290b4543ab852c55278285646549c4e106fdb5d8e8ef7e8b737681f5b6eb6c26",
+    "test-easy-final.log": "93f76c231feda32e445d1a3827df0da977cf8e5cc864f662b613a12768cc345a"
+  },
+  "nativeXmlSha256": "f51069b16210b35a86693febb61f045afeac2fded9acaef1b2663cf47d37e600"
+}

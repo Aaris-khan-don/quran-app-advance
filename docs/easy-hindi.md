@@ -6,6 +6,17 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.19 completes the focused **Juz 17–20** review, **21:1–29:45**:
+902 ayahs, 10,249 Arabic body words and 36 opening words. It improves 651 ayahs,
+including 131 complete Hindi sentences, and removes all 172 substantive
+unlinked Hindi fragments in this scope. The remaining 77 small phrase groups
+have individual base meanings, contextual meanings and notes for all 159 members.
+Independent semantic fixtures and API 35 taps cover 360 and 510 px, collapsed
+and expanded Hindi layouts, exact reverse targets and long presses. A fresh
+selection callback is required for every Hindi gesture, preventing a preselected
+word from hiding a failed tap. The upstream Juz 21–22 route and content remain
+preserved. [Complete review and verification](easy-hindi-reviews/juz-17-20-focused-audit.md).
+
 Version 1.3.18 reviews Juz 21 (29:46–33:30) and Juz 22 (33:31–36:27).
 The Hindi touch handler covers this entire range, including separate targets
 inside words such as **इससे**. At 29:46, **किताब** selects ٱلْكِتَٰبِ and
