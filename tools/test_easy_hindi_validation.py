@@ -342,10 +342,10 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertIn('केवल', pack['verses']['84']['fullAyahEasy'])
         self.assertIn('उन्होंने देखा', pack['verses']['23']['fullAyahEasy'])
 
-    def test_juz20_grouped_popups_keep_existing_teaching_explanations(self):
-        # A correct expanded word note can still disappear from the Android
-        # popup when its word is folded into a phrase. Exercise the shipped
-        # phrase note, which is what the reader actually displays.
+    def test_juz20_popups_keep_existing_teaching_explanations_after_group_splits(self):
+        # Keep the original valid explanation on EVERY former group member.
+        # Group boundaries may be corrected without hiding the old note on
+        # any of the original tap targets. The native test verifies rendering.
         pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/029.json').read_text())
         cases = [
             (3, 6, 11, ('अल्लाह पहले अनजान',)),
@@ -353,11 +353,29 @@ class AlignmentReleaseGate(unittest.TestCase):
             (20, 11, 13, ('मरने के बाद फिर ज़िंदा',)),
         ]
         for ayah, first, last, explanations in cases:
-            with self.subTest(ref=f'29:{ayah}'):
-                link = next(link for clause in pack['verses'][str(ayah)]['clauses']
-                            for link in clause['links'] if link[:2] == [first, last])
-                for explanation in explanations:
-                    self.assertIn(explanation, link[3])
+            for word in range(first, last + 1):
+                with self.subTest(ref=f'29:{ayah}', word=word):
+                    clause = next(c for c in pack['verses'][str(ayah)]['clauses']
+                                  if any(link[0] <= word <= link[1] for link in c['links']))
+                    link = next(link for link in clause['links'] if link[0] <= word <= link[1])
+                    member = clause.get('wordMeanings', {}).get(str(word), {})
+                    visible = link[3] + '\n' + member.get('teacherNote', '')
+                    for explanation in explanations:
+                        self.assertIn(explanation, visible)
+
+    def test_yusuf_master_meaning_reaches_packaged_group_member(self):
+        # Arabic/Jalandhari identify the household master in this context.
+        # Previously the source's correct member note stopped at 9:92 and
+        # never reached this Android popup.
+        pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/012.json').read_text())
+        clauses = pack['verses']['23']['clauses']
+        clause = next(c for c in clauses if any(a <= 17 <= b for a,b,*_ in c['links']))
+        member = clause['wordMeanings']['17']
+        self.assertEqual(member['baseMeaning'], 'मेरा मालिक')
+        self.assertEqual(member['contextMeaning'], 'मेरे मालिक ने')
+        self.assertIn('जिसके घर में यूसुफ़ रहते थे', member['teacherNote'])
+        group = next(link for link in clause['links'] if link[0] <= 17 <= link[1])
+        self.assertIn('जिसके घर में यूसुफ़ रहते थे', group[3])
 
     def test_reviewed_verb_subjects_survive_clause_and_export_compilation(self):
         # Both directions of a tap use the same group. A subject must stay on its

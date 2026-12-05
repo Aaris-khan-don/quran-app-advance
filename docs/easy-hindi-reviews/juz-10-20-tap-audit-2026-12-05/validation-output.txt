@@ -1,0 +1,26 @@
+...................................................
+----------------------------------------------------------------------
+Ran 51 tests in 1.202s
+
+OK
+
+PASS: isolated word clips and optional whole-ayah audio have separate boundaries; base content stays offline; audio/staging binaries stay out of the APK
+Core checks: 163 passed
+Reference, corpus routing, normalization and audio boundary regressions: PASS
+Reference SQL fixture: PASS; no local corpus available
+Whole-ayah audio coordinates: all 6,236 one-based addresses verified
+Full-corpus mixed quotation + unmatched negation: PASS
+Source-token mappings: 6,236 checked; consecutive ayah transitions: 6122
+Corpus checks: 6,236 coordinates; 15/15 retrieval cases; 20 absent queries; MRR@10 0.967; JVM p95 271.8 ms; total 4.7 s
+PASS: easy Hindi shipped hashes, canonical links and exports (6236 ayahs)
+Translation source identity: all 31,180 texts and footnotes match their archived coordinates
+Content hashes, 6,236 ayahs, 77,881 word ranges, startup manifest, exact isolated-word Surah audio boundary and no Hadith pack bundled: PASS
+
+Independent contextual note/base oracles checked: 6
+Native Android reader checked 2,185 ayahs, 28,532 exact Arabic body touch targets, 80 opening touch targets, and 16 group member meanings
+Independent literal phrase oracles checked: 74
+Independent literal phrase oracles checked: 86
+Native Android reader checked 1,327 ayahs, 25,527 exact Arabic body touch targets, 28 opening touch targets, and 30 group member meanings
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 32.15 s -- in com.aaris.quran.ReaderHitTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

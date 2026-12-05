@@ -1,10 +1,11 @@
-# Native reader verification for Juz 1–10
+# Native reader verification for Juz 1–10 and 10–20
 
 This harness exercises the production Android reader classes and the repository's
 actual packaged Hindi assets. It uses Robolectric's native text/graphics engine,
 API 35, real `MotionEvent` taps and the bundled `AmiriQuran.ttf` font. The complete
-scope is 1:1 through 9:92: 1,327 ayahs, 25,527 Arabic body words and 28 prefatory
-Bismillah words. It is a repeatable native Android test, not a physical-device
+traversals cover 1:1–9:92 (1,327 ayahs, 25,527 body words, 28 prefatory words)
+and 8:41–29:45 (2,185 ayahs, 28,532 body words, 80 prefatory words). The ranges
+overlap and should not be added as unique coverage. It is a repeatable native Android test, not a physical-device
 manual-tap claim.
 
 ## What was checked
@@ -16,7 +17,7 @@ visible. It also checks individual member meanings inside phrase groups. This
 traversal establishes runtime/data consistency; semantic correctness comes from
 the separate Arabic/Jalandhry reviews.
 
-The 86 literal phrase cases provide an independent check for reviewed repairs.
+The 160 literal phrase cases (86 retained earlier cases and 74 added for Juz 10–20) provide an independent check for reviewed repairs.
 Their expected Hindi strings were written after reading Arabic and Jalandhry,
 not generated from link arrays or glosses. They compare exact letter/mark/digit
 positions in the rendered Hindi text, using unique anchors for repeated words.
@@ -24,7 +25,7 @@ Whitespace and punctuation are excluded from this character comparison. Cases
 include multiword verbs, shared prepositions and pronouns, negative exceptions,
 nominalized clauses, and the preserved original Hindi sentences.
 
-Five additional focused test methods cover:
+Six focused test methods cover:
 
 - The final glyph of an RTL word and adjacent unowned whitespace.
 - Separate identities for opening Bismillah and numbered ayah words.
@@ -33,6 +34,9 @@ Five additional focused test methods cover:
 - Rejection of malformed shared-owner arrays by the production Java parser.
 - Individual member notes alongside valid group notes, exact-note deduplication,
   and switching from Hindi selection back to the same Arabic member.
+
+Six independent contextual examples also check master/burden/there meanings and
+original notes after group splits.
 
 The test uses a 510-pixel reader width and 48sp Arabic text for the complete
 traversal; the isolated glyph/opening identity tests also use 1100 pixels. These
@@ -79,14 +83,16 @@ certificate path is required by this harness.
 
 Surefire writes method-level results to
 `target/surefire-reports/TEST-com.aaris.quran.ReaderHitTest.xml` and the adjacent
-text report. A successful run prints the 86 literal cases and all scope counts.
+text report. A successful run prints the 86 and 74 literal cases, six note/base cases and all scope counts.
 Robolectric may mention that API 36 requires Java 21; this harness explicitly
 selects API 35 and does not request API 36.
 
 ## Recorded run
 
-`verification.json` records the final method results, exact tested file hashes,
-scope counts and dependency/archive hashes. The app Java, source data and runtime
-assets are compared again after the run so the receipt cannot silently refer to
-files changed while the tests were running. The root audit report separately
-records semantic reviews and source decisions.
+`verification.json` preserves the earlier Juz 1–10 run and its original hashes.
+The latest ten-method run is recorded separately in
+[`../juz-10-20-tap-audit-2026-12-05/native-verification.json`](../juz-10-20-tap-audit-2026-12-05/native-verification.json).
+It checks the production Java against preparation hashes, verifies the executed
+test source copy, records the final runtime/source hashes, and states the exact
+limits of the evidence. Runtime inputs were not edited during that final run.
+The accompanying audit report and reading receipts record the source comparison.

@@ -1,0 +1,204 @@
+{
+  "status": "PASS",
+  "date": "2026-12-05",
+  "baseCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scopes": [
+    {
+      "firstAyah": "8:41",
+      "lastAyah": "29:45",
+      "ayahs": 2185,
+      "arabicBodyTouchTargets": 28532,
+      "prefatoryTouchTargets": 80,
+      "groupMemberMeaningsChecked": 16
+    },
+    {
+      "firstAyah": "1:1",
+      "lastAyah": "9:92",
+      "ayahs": 1327,
+      "arabicBodyTouchTargets": 25527,
+      "prefatoryTouchTargets": 28,
+      "groupMemberMeaningsChecked": 30
+    }
+  ],
+  "literalPhraseCases": {
+    "retainedEarlierScope": 86,
+    "newJuz10To20": 74,
+    "total": 160
+  },
+  "independentContextualNoteCases": 6,
+  "suite": {
+    "tests": "10",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "32.145"
+  },
+  "testMethods": [
+    {
+      "name": "reviewedBaseMeaningsAndOriginalNotesStayVisible",
+      "time": "5.094"
+    },
+    {
+      "name": "finalGlyphOfFirstFatihaWordSelectsTheWordAndWhitespaceDoesNot",
+      "time": "0.05"
+    },
+    {
+      "name": "productionTapAndLinkedSpansForEveryJuzTenToTwentyBodyAndOpeningWord",
+      "time": "15.16"
+    },
+    {
+      "name": "sharedExactFragmentsKeepArabicMeaningNotesAndHindiReverseTarget",
+      "time": "0.029"
+    },
+    {
+      "name": "arabicMemberNotesSurviveHindiSelectionAndKeepTheGroupNote",
+      "time": "0.069"
+    },
+    {
+      "name": "reviewedJuzTenToTwentyPhrasesKeepCompleteMeanings",
+      "time": "1.204"
+    },
+    {
+      "name": "openingBismillahAndAyahBodyKeepTheirExactIdentities",
+      "time": "0.028"
+    },
+    {
+      "name": "malformedSharedOwnersAreRejectedByProductionParser",
+      "time": "0.027"
+    },
+    {
+      "name": "reviewedLiteralPhraseOraclesRetainEveryMeaningWord",
+      "time": "1.046"
+    },
+    {
+      "name": "productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord",
+      "time": "9.068"
+    }
+  ],
+  "toolchain": {
+    "java": "Temurin 17.0.17+10",
+    "maven": "3.9.12",
+    "robolectric": "4.16.1",
+    "androidApi": 35,
+    "graphics": "NATIVE",
+    "junit": "4.13.2",
+    "surefire": "3.5.4"
+  },
+  "execution": {
+    "arabicTextSp": 48,
+    "completeTraversalWidthPixels": 510,
+    "glyphAndOpeningFixtureWidthPixels": 1100,
+    "font": "AmiriQuran.ttf",
+    "physicalDeviceManualTapClaim": false,
+    "productionJavaMatchesPreparedHashes": true,
+    "testSourceMatchesExecutedCopy": true,
+    "runtimeInputsEditedDuringRun": false
+  },
+  "meaningOfEvidence": "Every-word real MotionEvent traversal proves exact target, painted Hindi and popup consistency with packaged data. Literal phrase and note oracles independently encode reviewed regressions. Semantic review is the separate single-assistant reading log, not an inference from traversal. These tests do not cover every physical device, font size or gesture.",
+  "repositoryFileSha256": {
+    "app/src/main/assets/easy-hindi/002.json": "4d23e661846095c8b371c91fd714d20388e71eede5e86bb00509a0d79cb54242",
+    "app/src/main/assets/easy-hindi/003.json": "76b860bce951ecb5416ac47263ada7ef0d92ca1bd165764562e55ec4b1f5b0f5",
+    "app/src/main/assets/easy-hindi/004.json": "c6e20daaeeb905cc4468ff07f74c554b7d568b0d526c8c8249a981f4cc18334f",
+    "app/src/main/assets/easy-hindi/005.json": "93093e1bfa70083691c28a16e7fe05d8986e30d7f6418663267857b4ce4ef549",
+    "app/src/main/assets/easy-hindi/006.json": "c7cd1198483a782e61415368774a31f078c1d82e3ef3f9d2350d6e93889b1ad7",
+    "app/src/main/assets/easy-hindi/007.json": "333bc5c3c1d3e48e2bc89b769ec3454f47c53fce778fdc16adbde571f5742d35",
+    "app/src/main/assets/easy-hindi/008.json": "7b06fd539b6541cc55a600b26338a7f1a346738b169199abd13987d1afbfc5a5",
+    "app/src/main/assets/easy-hindi/009.json": "ea9948299e5195a48635aaab6f978d2dc6bed41874dad211f1719bc9d19fdb63",
+    "app/src/main/assets/easy-hindi/010.json": "547123c483e75507128b060462d8ebd5cc67e75609d1f36aa7ce5a06b6124c4d",
+    "app/src/main/assets/easy-hindi/011.json": "52ae462c7273ae8eaeda16c7ef3d22f398b31b2d11cdd7291380c2b86298a0b6",
+    "app/src/main/assets/easy-hindi/012.json": "2858eeb1c9038b1ac888ab6e65b09613764e907f7123b60983047d5ae08f6914",
+    "app/src/main/assets/easy-hindi/013.json": "f1a58030c8cc0c7fd5c861fd2e13b747093b50b476e9893443adb7013b07f08d",
+    "app/src/main/assets/easy-hindi/014.json": "279779fb87034f1c8ef95e01238d379deb6b85ef0102ffa5e1e3c1267110f3ef",
+    "app/src/main/assets/easy-hindi/015.json": "4a15332ca9448239196429a34aea54d8a68cebaa40a6f413e151e61fed9a480c",
+    "app/src/main/assets/easy-hindi/016.json": "b2b80d09718b2a2a90127f5f229b3b45afd1572b06e59921fa08c0237b3346d8",
+    "app/src/main/assets/easy-hindi/017.json": "86103b2bbb72b640d301e7f8ee6b71abbd30065b5daa53b942cc4c7833afe897",
+    "app/src/main/assets/easy-hindi/018.json": "a257fc2cac4cc3d094fa868ab5cad48688c07d7789b90d0f4dc19efd0594bdc5",
+    "app/src/main/assets/easy-hindi/019.json": "9e36d2007c425a312bb5822dcc19ea92a907a6e3eb38be09daf979ce642aa5f4",
+    "app/src/main/assets/easy-hindi/020.json": "7f4486845bcabf69634babd96e0d6ba5cd0723ad97d284399c28ab0064863023",
+    "app/src/main/assets/easy-hindi/021.json": "7a3657f5092abcd3d72fd3198af6d8f73948696c3f1f6ec3e8873cc9e480b611",
+    "app/src/main/assets/easy-hindi/022.json": "ad75932ae7efe681930087d7bcd0c8ed689110e3aab0b0e1bf4f06013986cd4b",
+    "app/src/main/assets/easy-hindi/023.json": "0c57e1e25fa50e5f8b5197057cad495ceb5ef6ea643d12bceb20f738d2c6965f",
+    "app/src/main/assets/easy-hindi/024.json": "147ce2ef684eb87011fac314e11933ba42aecc4b23ba12dff7ae635b7ad60816",
+    "app/src/main/assets/easy-hindi/025.json": "3bba37fb9a554f4e625bc47ac600f8d194056043765e9d7bee3e2ed355ccb81a",
+    "app/src/main/assets/easy-hindi/026.json": "f565d50643a4d92709732d3bfb59d3af5a6fccc38b9a7927a5c6716656b5e171",
+    "app/src/main/assets/easy-hindi/027.json": "06a723f19cb54b951016697197bd5161aba36ef84f4bd46f56ffd60e4648555d",
+    "app/src/main/assets/easy-hindi/028.json": "475aacae03bee1461d3f0af0bc72aa74cc81205987228e74810c14282893bae7",
+    "app/src/main/assets/easy-hindi/029.json": "3a9c1916bb9020a88ce753641307aefbe768a02d71f8ee9f19c3bcccfcedebbd",
+    "app/src/main/assets/easy-hindi/manifest.json": "969a0b63496e8c270b041f87410c937049f384683c582eaa2c440c4d30ab938d",
+    "app/src/main/assets/fatiha-hindi.json": "3d6fd8b6a7a8aad3fe230f9e1fd5b9d51d2b7df4719ac1d7c43d8d50ea638239",
+    "app/src/main/assets/fonts/AmiriQuran.ttf": "8fa95faaf7bd18b71789f6f57312003e30c5029218a035e5baf613a0222ab82d",
+    "app/src/main/java/com/aaris/quran/Appearance.java": "c3437d752753d1c0ba4d338e25b96bcf7dd7261bbb36067f0ea35ac8ae181c1a",
+    "app/src/main/java/com/aaris/quran/ArabicText.java": "265388a2763c6585e1fba09918a8fd8496ed94096e5c008722e9ccde34ed01e5",
+    "app/src/main/java/com/aaris/quran/ContentStore.java": "3a95466da08a0baf5027f8bfc90cceec64940dd8d792ba33e80fd5ffc6467fa0",
+    "app/src/main/java/com/aaris/quran/EasyHindiStore.java": "1ddcbd3c0fd0f43286a9ac5092111d0d89840fb79c77245d8b25682547314077",
+    "app/src/main/java/com/aaris/quran/Glass.java": "2dad91cf6d110aa068495733f3244c4d434a7a4f8591a986dc15803cd9e11177",
+    "app/src/main/java/com/aaris/quran/LinkedAyahTranslation.java": "eef26ae98fcae73305f492551fa92369c154ee865f684a2adeca4688ec25de0d",
+    "app/src/main/java/com/aaris/quran/QuranText.java": "58c7bf973ba75bf3245606e7fa763d3fee9438768ceef7aae4f1fedeb379aab4",
+    "app/src/main/java/com/aaris/quran/ReadingAlignment.java": "25c251d180be47ba6cf44df7d81fdc16e4f38c4e4e78d1b7e60aca0811507c9c",
+    "app/src/main/java/com/aaris/quran/RoundedTextHighlight.java": "834ca19a6e03e851da0d8e45a68841f4c8fc96ba4e37bc09db644ba556b1bee6",
+    "app/src/main/java/com/aaris/quran/TranslationStore.java": "37c9a932e1b8f82028e2a2359064fcddf0643b55b07e96f22aaedab74ad34847",
+    "core/src/main/java/com/aaris/quran/core/AmbientSession.java": "a4c6c6fcef1e7daecdec0a62b8f8518aec20f538f2eed79a099f859117790fe8",
+    "core/src/main/java/com/aaris/quran/core/Arabic.java": "cb6b0c257bb0da816e3d63a9a36a7edf3f18236ffe6c4eb42550442024f58759",
+    "core/src/main/java/com/aaris/quran/core/Ayah.java": "156a81db905d43d9bedc7df8beddacd313d67038ca918509c483c448ddb648a2",
+    "core/src/main/java/com/aaris/quran/core/AyahTransition.java": "369d2a4d419bdf88b27306845582a4d41ab6b8d4900a888a7f36d9f2616a84b7",
+    "core/src/main/java/com/aaris/quran/core/ExportStaging.java": "21fbc2185b9266025b2d602201e7f5f6cd9eed9b1f07e936395633aa398b82d4",
+    "core/src/main/java/com/aaris/quran/core/FragmentSearch.java": "4dc94709652f5c2133087646da8b24cf3b9a6b7d4da8fcb41d036301713ee82a",
+    "core/src/main/java/com/aaris/quran/core/HadithQuery.java": "7db4333e0d7f3bf1a2570c0a5f0f20537ecd9dc4e06ffafb01909cfda311fa15",
+    "core/src/main/java/com/aaris/quran/core/HadithRecallQuery.java": "c1491e842e27d9872a4f3ecc31d1020df707f342dd6c01f1903e4392931c4820",
+    "core/src/main/java/com/aaris/quran/core/HadithSearchPlan.java": "d52a47d9c7f2ffcfd6ed6cd71587ac3d9c4e96e362f2e6cebc729197f963a007",
+    "core/src/main/java/com/aaris/quran/core/LongQuery.java": "4d569f09d55dc54b63d4f565e11e91e586c0e9c5fa233ffd017dc05bff65483d",
+    "core/src/main/java/com/aaris/quran/core/MeaningSearch.java": "5dc564fbaf7cdc4bfc74aa08c97931c83f6ffdc87820e57bdebfff709fe5c83f",
+    "core/src/main/java/com/aaris/quran/core/ReadingPosition.java": "ed5a2101c631705e580878a323a0d5fb98ab1ed74c8efec669b97e5879978f77",
+    "core/src/main/java/com/aaris/quran/core/Recall.java": "02baa9b43c440d21868ec2efd9c98284ec75c567e62b481b3e804325f8d1d868",
+    "core/src/main/java/com/aaris/quran/core/RecallTarget.java": "3133ba18038e8acc36d89982841d87837d297a43ba362ac5acb4b41801c9ddd4",
+    "core/src/main/java/com/aaris/quran/core/RecitationAddress.java": "21afdfeeb8c9e16cecd777be93ad6acd05fc4c19fe6a59020600874963740093",
+    "core/src/main/java/com/aaris/quran/core/References.java": "d0b50524df71b50e41b6918ee74af85f398893f8a9a5f9e9771a9aae28980cd2",
+    "core/src/main/java/com/aaris/quran/core/SearchEngine.java": "4aa10a8cb2567c4525eac5964afd293a6263cf9ce9a1b725660fcbc1d2a5b6a8",
+    "core/src/main/java/com/aaris/quran/core/SourceText.java": "1a8839dcc8c7cd37ce49e8b9550dbff64acebcec0db4b2deddf497d1554d8b51",
+    "core/src/main/java/com/aaris/quran/core/TextMatch.java": "31b13fa601ad74feb4e307240421cd45e5b337a5b07349db00ed0fc02f555617",
+    "core/src/main/java/com/aaris/quran/core/UnifiedQuery.java": "23bb5444e13260d8888bc44ab20e6cc27c8a031ed89c7c954055ca4db9f1fc7a",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "39a0c0e2468e499f73c9b63e0b3bc0a911ef5bcaa9439e3d1cfb2a9e33a94012",
+    "docs/easy-hindi-reviews/native-reader/pom.xml": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b",
+    "docs/easy-hindi-reviews/native-reader/prepare.py": "8629485b67240aab3c02683fa3b49d8a2204b485c66ed88eba2c057b75a661e0",
+    "source-vault/easy-hindi/surah-008.json": "4dc02d1158c5da2236ea1a35bbc02b94cceb44628420e922a6793cf87de3c1fe",
+    "source-vault/easy-hindi/surah-009.json": "97b8f2dec382c4c6f94a62c209b40e068b25b282075d1973438fb88af46c17e6",
+    "source-vault/easy-hindi/surah-010.json": "ecaacc02c23f57088949e6e6e9d0dda77ca830bd26bdba1acbe09ded895b1723",
+    "source-vault/easy-hindi/surah-011.json": "60f5d5f87290d994757f434ad5c69914dd3bbc977af800d7232ef0a3a5477a02",
+    "source-vault/easy-hindi/surah-012.json": "a484f417f2a53cd970332802a3e9f93f3fd92d3defe853c2e759c79ece248694",
+    "source-vault/easy-hindi/surah-013.json": "04fddac6562869f92f6abe10c4da27c39f990b0590c362a8facd087f92cd8a2c",
+    "source-vault/easy-hindi/surah-014.json": "9ae81c6b2ecd6c00db7193a29ebb35c97406bb21d98d66d8497a11e21a7f3085",
+    "source-vault/easy-hindi/surah-015.json": "b53f5283e379f5f0da6c749c214cfec271571ab8e2ed8e1833e5594d88b63b24",
+    "source-vault/easy-hindi/surah-016.json": "7d5bb87817a7566a8af011f8146966a53f9f70a130116d04378f9fe781513083",
+    "source-vault/easy-hindi/surah-017.json": "6f595354633753b9139253a1eb1cca1f109a1733596e88f35f2fe5c8b6684fd5",
+    "source-vault/easy-hindi/surah-018.json": "5318acae5ed36bbb45a70ee3004a03f21fa8fd647a9fcc475b0383998b15fec3",
+    "source-vault/easy-hindi/surah-019.json": "ada2ebe199a45bc40aa14757f821c68763ef5284ca04b6bb6f9e5ed7020612d3",
+    "source-vault/easy-hindi/surah-020.json": "8cafcd6e758f04d953fe50caebd94c5308f9dfb5d754355d34a3eb9ebba3d3c9",
+    "source-vault/easy-hindi/surah-021.json": "dd11a4cb41f956459952396765fbafe8ba262049fa25bf68271ec745526a29e1",
+    "source-vault/easy-hindi/surah-022.json": "51805b1a423bd91ab4f75204946b7ee4af04057cc3a8b18266d8df120c6c677a",
+    "source-vault/easy-hindi/surah-023.json": "919c8980b9398b32a6ea7c38f0b257f2cdd76c35a22f257950b5c6d03f7d666a",
+    "source-vault/easy-hindi/surah-024.json": "1cd02d6aac327045aaf17d4cb4f6c0cd07140094791d1d41dd2dd1832490b2f8",
+    "source-vault/easy-hindi/surah-025.json": "4a771ed0a1fb49bd1a86382622c872a3a5fbf28f10ceaea57c629fef6a666072",
+    "source-vault/easy-hindi/surah-026.json": "00998b9c67af7250daa40d1cb385088439fc0751458ff3ffea24cc61d7e075c7",
+    "source-vault/easy-hindi/surah-027.json": "cf1c3f5b73ac9fff0e12dfe35fa7b0d3b561b5d1c303d062b9dfa9bf71ee287d",
+    "source-vault/easy-hindi/surah-028.json": "533a7e959679fecba17aca81862a01211dab777c1a745d470bf504b5bc0dcab3",
+    "source-vault/easy-hindi/surah-029.json": "e7cc827bb6aa08f2f47fbf1746fe7dd8d6b36223d899a2a90ea0373f50845593",
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9",
+    "tools/build_easy_hindi.py": "1dcd80742d60a6ef801fc270ff94b25a66346ed7ee94f7dd4ba9b8843bad9d37",
+    "tools/easy_hindi_clauses.py": "fdd8ef7e3812155ba446f1e57423b6f5cd5cb33c1b08adf014a6d4b3bc5a9f00",
+    "tools/easy_hindi_notes.py": "6d73d6378be46a9b44a2505884dabc04827a073dc78f0afa7a1d085e894e13bf",
+    "tools/test_easy_hindi_validation.py": "abf8fd4dacb0ac82427a1de2fe8be3ab1dcef7f4cfb26347638089f4525cc9a4",
+    "tools/validate_easy_hindi.py": "ce6443da06fc09836f875452f6f76251422db6bc9766add33fb0bd9a3a2db58a"
+  },
+  "archiveSha256": {
+    "monitor": "56cb7496a06d9f2dca7d3ff76c50a8a30bd18e00a24a3b267d5a31437b278e67",
+    "idling": "5ff62326b49c308c1d060466ae3cf4aa0e3deaf9295f077a6886048dda3e9b14"
+  },
+  "otherChecks": {
+    "pythonAlignmentTests": 51,
+    "coreChecks": 163,
+    "completeQuranAyahs": 6236,
+    "archivedTranslationCoordinates": 31180,
+    "gitDiffWhitespace": "PASS"
+  }
+}

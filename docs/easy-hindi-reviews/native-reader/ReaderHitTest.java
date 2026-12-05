@@ -164,7 +164,7 @@ public class ReaderHitTest {
         Path cached = Files.createTempFile("aaris-easy-hindi-", ".apk");
         try (ZipOutputStream out = new ZipOutputStream(Files.newOutputStream(cached))) {
             List<String> paths = new ArrayList<>(List.of("fatiha-hindi.json", "easy-hindi/manifest.json"));
-            for (int surah = 2; surah <= 9; surah++) paths.add(String.format("easy-hindi/%03d.json", surah));
+            for (int surah = 2; surah <= 29; surah++) paths.add(String.format("easy-hindi/%03d.json", surah));
             for (String rel : paths) {
                 out.putNextEntry(new ZipEntry("assets/" + rel));
                 Files.copy(assets.resolve(rel), out);
@@ -332,6 +332,130 @@ public class ReaderHitTest {
                 o(9,92,11,p("कोई सवारी"),p("जिस पर", "जिस")),
                 o(9,92,13,p("जिस पर"))
         );
+        verifyLiteralPhrases(cases);
+    }
+
+    @Test public void reviewedJuzTenToTwentyPhrasesKeepCompleteMeanings() throws Exception {
+        // Literal expectations from the Arabic/Jalandhari reading, independent
+        // of the implementation's link IDs, exported glosses and span arrays.
+        verifyLiteralPhrases(List.of(
+                o(9,120,23,p("प्यास")),
+                o(9,120,25,p("थकान")),
+                o(9,120,27,p("भूख")),
+                o(11,5,4,p("अपने सीने")),
+                o(11,5,5,p("छिपने की कोशिश करते हैं")),
+                o(11,88,25,p("सुधार")),
+                o(11,92,3,p("क्या तुम मेरे परिवार का", "क्या"),p("मेरे परिवार का")),
+                o(11,92,5,p("क्या तुम मेरे परिवार का", "तुम")),
+                o(12,10,5,p("जान मत लो", "जान"),p("जान मत लो", "लो")),
+                o(12,18,12,p("अब सब्र से काम लेना ही बेहतर है")),
+                o(12,23,17,p("बेशक मेरे मालिक ने")),
+                o(12,37,8,p("उसका मतलब")),
+                o(14,26,6,p("उसे ज़मीन", "उसे"),p("जड़ समेत उखाड़ दिया गया")),
+                o(14,26,8,p("के ऊपर")),
+                o(16,61,20,p("वे उसे"),p("टाल सकते हैं")),
+                o(16,61,23,p("वे उसे"),p("पहले ला सकते हैं")),
+                o(16,76,12,p("बोझ है")),
+                o(17,28,8,p("इंतज़ार में")),
+                o(18,12,6,p("ज़्यादा ठीक बता सकता है")),
+                o(18,12,9,p("कितनी देर")),
+                o(19,6,8,p("ऐसा"),p("कि तू उससे राज़ी हो")),
+                o(19,82,6,p("विरोधी")),
+                o(20,72,3,p("हम तुम्हें"),p("से ऊपर नहीं रखेंगे", "ऊपर"),p("से ऊपर नहीं रखेंगे", "रखेंगे"),p("से ऊपर रखेंगे", "ऊपर रखेंगे")),
+                o(21,80,2,p("बनाने का हुनर")),
+                o(21,80,5,p("ताकि वह कवच"),p("तुम्हें बचाए")),
+                o(22,11,6,p("डगमगाते ईमान के साथ")),
+                o(22,11,7,p("डगमगाते ईमान के साथ")),
+                o(22,27,8,p("हर तरह के")),
+                o(22,27,9,p("दुबले ऊँटों")),
+                o(22,27,12,p("हर दूर-दराज़", "हर")),
+                o(23,44,15,p("बस क़िस्से")),
+                o(24,22,8,p("कुछ नहीं देंगे")),
+                o(24,61,34,p("अपने ताऊ-चाचाओं के")),
+                o(25,42,1,p("भटका ही देता", "ही")),
+                o(25,42,2,p("लगभग")),
+                o(25,55,14,p("खड़े लोगों का साथ देता")),
+                o(26,13,4,p("और मेरी", "और"),p("अटकती है")),
+                o(26,64,2,p("वहीं")),
+                o(26,84,3,p("ज़िक्र सच्चाई और भलाई से")),
+                o(26,84,4,p("ज़िक्र सच्चाई और भलाई से")),
+                o(27,15,10,p("हमें"),p("ऊँचा दर्जा दिया")),
+                o(27,15,11,p("बंदों से", "से")),
+                o(27,15,12,p("बहुत-से")),
+                o(27,38,4,p("तुममें से कौन")),
+                o(27,38,7,p("इससे पहले")),
+                o(28,10,8,p("तो वह उसका", "वह"),p("भेद"),p("खोल देतीं")),
+                o(28,10,9,p("उसका")),
+                o(28,10,14,p("उनका दिल")),
+                o(28,19,24,p("अपनी धौंस और ज़ुल्म चलाना")),
+                o(28,19,26,p("इस देश")),
+                o(28,73,11,p("उसके फ़ज़्ल"),p("रोज़ी")),
+                o(28,84,8,p("बुराई लेकर आएगा", "आएगा")),
+                o(28,84,11,p("बदला दिया जाएगा")),
+                o(29,3,7,p("अल्लाह")),
+                o(29,3,9,p("सच्चे")),
+                o(29,3,11,p("झूठे लोगों की")),
+                o(29,11,6,p("मुनाफ़िक़ों की")),
+                o(29,38,2,p("और समूद को भी")),
+                o(29,38,7,p("उनके उजड़े घरों")),
+                o(29,45,15,p("और अल्लाह को याद", "और"),p("याद करना")),
+                o(9,97,4,p("और ईमान के दिखावे में")),
+                o(9,97,7,p("हदें वे न जानें", "वे"),p("जानें")),
+                o(11,12,9,p("तुम्हारा दिल")),
+                o(11,12,10,p("उनकी इन बातों से")),
+                o(11,89,3,p("तुम्हें इस पर"),p("ले जाए")),
+                o(16,38,12,p("उसका")),
+                o(16,38,13,p("सच्चा")),
+                o(16,43,5,p("मर्दों को ही", "ही")),
+                o(16,43,6,p("मर्दों को")),
+                o(21,67,4,p("तुम इबादत करते हो")),
+                o(21,67,9,p("क्या तुम समझते", "तुम समझते")),
+                o(23,83,6,p("पहले भी")),
+                o(29,40,10,p("ऐसे थे जिन्हें तेज़ चीख़", "ऐसे थे जिन्हें")),
+                o(29,40,16,p("जिन्हें ज़मीन में", "जिन्हें"))
+        ));
+    }
+
+    private record NoteOracle(int surah, int ayah, int word, String required, String forbidden) {}
+
+    @Test public void reviewedBaseMeaningsAndOriginalNotesStayVisible() throws Exception {
+        List<NoteOracle> cases = List.of(
+                new NoteOracle(12,23,17,"मालिक","आम अर्थ: मेरा रब"),
+                new NoteOracle(16,76,12,"बोझ","आम अर्थ: हर या सब"),
+                new NoteOracle(18,32,10,"खजूर के पेड़ अंगूर के दोनों बाग़ों के चारों ओर लगाए गए थे",""),
+                new NoteOracle(19,71,2,"पिछली आयतों की जहन्नम",""),
+                new NoteOracle(26,64,2,"वहाँ","आम अर्थ: फिर"),
+                new NoteOracle(29,11,6,"ईमान का दिखावा करते हैं और दिल से ईमान नहीं रखते",""));
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        Appearance theme = new Appearance();
+        theme.reducedEffects = true;
+        for (NoteOracle oracle : cases) {
+            Ayah ayah = ayah(oracle.surah, oracle.ayah);
+            List<ContentStore.Word> words = words(ayah);
+            ContentStore.Word word = words.stream().filter(w -> w.position == oracle.word && w.id.contains(":W:")).findFirst().orElseThrow();
+            QuranText view = reader(ayah, words, (w, owner) -> fail("Unexpected fallback " + w.id), 510);
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, view, words,
+                    store.clauses(oracle.surah, oracle.ayah), List.of(), theme, false,
+                    (owner, w, fromArabic, hold) -> owner.select(w, fromArabic, hold),
+                    w -> fail("Unexpected details " + w.id));
+            Layout layout = view.getLayout();
+            int first = start(ayah, word), line = layout.getLineForOffset(first);
+            int last = Math.min(end(ayah, word), layout.getLineVisibleEnd(line));
+            RectF bounds = new RectF();
+            assertTrue(new RoundedTextHighlight(context).boundsForLine(layout, first, last, line, bounds));
+            assertTrue(word.id, tap(view, line, bounds.centerX()));
+            TextView note = (TextView) privateField(linked, "note");
+            assertEquals(word.id, android.view.View.VISIBLE, note.getVisibility());
+            String visible = note.getText().toString();
+            assertTrue(word.id + ": " + visible, visible.contains(oracle.required));
+            if (!oracle.forbidden.isEmpty()) assertFalse(word.id + ": " + visible, visible.contains(oracle.forbidden));
+            linked.clearSelection();
+        }
+        System.out.println("Independent contextual note/base oracles checked: " + cases.size());
+    }
+
+    private void verifyLiteralPhrases(List<PhraseOracle> cases) throws Exception {
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
         assertTrue(store.available());
@@ -508,6 +632,15 @@ public class ReaderHitTest {
     }
 
     @Test public void productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord() throws Exception {
+        verifyTraversal(1, 1, 9, 92, 1327, 25527, 28);
+    }
+
+    @Test public void productionTapAndLinkedSpansForEveryJuzTenToTwentyBodyAndOpeningWord() throws Exception {
+        verifyTraversal(8, 41, 29, 45, 2185, 28532, 80);
+    }
+
+    private void verifyTraversal(int firstSurah, int firstAyah, int lastSurah, int lastAyah,
+            int expectedAyahs, int expectedBody, int expectedOpening) throws Exception {
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
         assertTrue("Shipped manifest opens", store.available());
@@ -519,7 +652,8 @@ public class ReaderHitTest {
                 if (!line.matches("^\\d+\\|\\d+\\|.*")) continue;
                 String[] parts = line.split("\\|", 3);
                 int surah = Integer.parseInt(parts[0]), number = Integer.parseInt(parts[1]);
-                if (surah > 9 || surah == 9 && number > 92) break;
+                if (surah < firstSurah || surah == firstSurah && number < firstAyah) continue;
+                if (surah > lastSurah || surah == lastSurah && number > lastAyah) break;
                 ayahCount++;
                 Ayah ayah = new Ayah(surah, number, parts[2], "", ayahCount - 1);
                 List<ContentStore.Word> words = words(ayah);
@@ -573,9 +707,9 @@ public class ReaderHitTest {
                 }
             }
         }
-        assertEquals(1327, ayahCount);
-        assertEquals(25527, bodyCount);
-        assertEquals(28, openingCount);
+        assertEquals(expectedAyahs, ayahCount);
+        assertEquals(expectedBody, bodyCount);
+        assertEquals(expectedOpening, openingCount);
         assertTrue(localGroupNotes > 0);
         System.out.printf("Native Android reader checked %,d ayahs, %,d exact Arabic body touch targets, %,d opening touch targets, and %d group member meanings%n",
                 ayahCount, bodyCount, openingCount, localGroupNotes);
