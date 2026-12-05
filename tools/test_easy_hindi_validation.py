@@ -158,14 +158,31 @@ class AlignmentReleaseGate(unittest.TestCase):
 
     def test_compact_group_preserves_reviewed_member_note_and_shared_gloss(self):
         assets = ROOT / 'app/src/main/assets/easy-hindi'
-        row = json.loads((assets / '002.json').read_text())['verses']['108']
-        clause = next(clause for clause in row['clauses'] if '15' in clause.get('wordMeanings', {}))
-        target = next(link for link in clause['links'] if link[:2] == [15, 16])
-        self.assertEqual(target[2], 'वह भटक गया')
-        self.assertIn('भटकने का अर्थ अगली क्रिया में है', target[3])
-        self.assertEqual(clause['wordMeanings']['15']['baseMeaning'], 'तो बेशक')
-        self.assertIn('वह वाला सर्वनाम', clause['wordMeanings']['15']['teacherNote'])
-        self.assertNotIn('teacherNote', clause['wordMeanings']['16'])
+        row = json.loads((assets / '002.json').read_text())['verses']['66']
+        clause = next(clause for clause in row['clauses'] if '5' in clause.get('wordMeanings', {}))
+        target = next(link for link in clause['links'] if link[:2] == [3, 5])
+        self.assertEqual(target[2], 'उस समय के लोगों के लिए')
+        self.assertIn('अरबी मुहावरा', target[3])
+        member = clause['wordMeanings']['5']
+        self.assertEqual(member['baseMeaning'], 'उसके दोनों हाथ')
+        self.assertEqual(member['contextMeaning'], 'उसके सामने')
+        self.assertIn('दोनों हाथों के सामने', member['teacherNote'])
+        self.assertIn('आए हुए समय', clause['wordMeanings']['4']['teacherNote'])
+
+    def test_juz_one_phrase_members_keep_their_own_notes(self):
+        assets = ROOT / 'app/src/main/assets/easy-hindi'
+        verses = json.loads((assets / '002.json').read_text())['verses']
+        for number in range(1, 142):
+            for clause in verses[str(number)]['clauses']:
+                for first, last, phrase, note, _ in clause['links']:
+                    if first == last:
+                        continue
+                    with self.subTest(ayah=number, first=first, last=last):
+                        self.assertTrue(phrase.strip() and note.strip())
+                        for position in range(first, last + 1):
+                            member = clause['wordMeanings'][str(position)]
+                            for field in ('baseMeaning', 'contextMeaning', 'teacherNote'):
+                                self.assertTrue(member[field].strip(), (position, field))
 
     def test_juz_ten_has_word_meanings_and_no_unselectable_hindi_words(self):
         assets = ROOT / 'app/src/main/assets/easy-hindi'

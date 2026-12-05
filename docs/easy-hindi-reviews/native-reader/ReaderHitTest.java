@@ -290,8 +290,8 @@ public class ReaderHitTest {
                 o(8,72,35,p("उनकी मदद")),
                 o(9,23,6,p("अपने बापों"),p("भाइयों को", "को")),
                 o(9,23,7,p("अपने बापों", "अपने"),p("और भाइयों को")),
-                o(9,40,10,p("दो ही लोग")),
-                o(9,40,11,p("दो ही लोग")),
+                o(9,40,10,p("वे दो में से", "वे"),p("एक थे")),
+                o(9,40,11,p("दो में से")),
                 o(9,40,12,p("उस वक़्त")),
                 o(9,40,15,p("गुफ़ा")),
                 o(9,46,4,p("तो"),p("तैयारी करते")),
@@ -343,8 +343,9 @@ public class ReaderHitTest {
                 o(2,14,13,p("तुम्हारे साथ हैं")),
                 o(2,156,6,p("बेशक हम अल्लाह", "बेशक हम")),
                 o(2,188,10,p("इस इरादे से"),p("कि जानते-बूझते", "कि"),p("खा जाओ")),
-                o(4,142,15,p("दिखाते हैं और", "और"),p("बहुत थोड़ा ही", "ही")),
-                o(4,142,18,p("बहुत थोड़ा ही")),
+                o(4,142,15,p("दिखावा करते हैं और", "और"),p("बहुत थोड़ा ही", "ही")),
+                o(4,142,18,p("बहुत थोड़ा ही", "ही")),
+                o(4,142,19,p("बहुत थोड़ा ही", "बहुत थोड़ा")),
                 o(4,163,17,p("और उनकी औलाद के क़बीलों")),
                 o(6,90,5,p("तो उन्हीं की राह पर")),
                 o(6,91,2,p("जैसी कद्र", "कद्र"),p("उन्होंने वैसी", "उन्होंने"),p("नहीं की", "की")),
@@ -808,21 +809,21 @@ public class ReaderHitTest {
                 o(2,28,10,p("वह तुम्हें"),p("ज़िंदा करेगा")),
                 o(2,32,10,p("तू ही")),
                 o(2,33,15,p("आसमानों"),p("ज़मीन की", "की")),
-                o(2,33,21,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो")),
-                o(2,33,22,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो")),
-                o(2,37,9,p("वह ही")),
+                o(2,33,21,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो", "रहे हो")),
+                o(2,33,22,p("छिपाते रहे हो", "छिपाते")),
+                o(2,37,9,p("बेशक वही", "वही")),
                 o(2,40,12,p("और सिर्फ़ मुझसे")),
                 o(2,40,13,p("सिर्फ़ मुझसे डरो", "मुझसे डरो")),
                 o(2,41,18,p("सिर्फ़ मुझसे डरो", "मुझसे डरो")),
                 o(2,49,9,p("वे तुम्हें", "वे"),p("क़त्ल करते थे")),
                 o(2,49,11,p("वे तुम्हें", "वे"),p("और तुम्हारी औरतों", "और"),p("ज़िंदा छोड़ देते थे")),
                 o(2,50,5,p("जब हमने तुम्हारे", "हमने"),p("और तुम्हें बचा लिया")),
-                o(2,54,24,p("वह ही")),
+                o(2,54,24,p("बेशक वही", "वही")),
                 o(2,55,5,p("हम अल्लाह को", "हम"),p("मानेंगे")),
                 o(2,57,4,p("और हमने तुम पर", "हमने"),p("और तुम्हारे लिए", "और"),p("उतारीं")),
                 o(2,57,18,p("नुक़सान करते थे")),
                 o(2,58,18,p("तुम्हारी गलतियाँ")),
-                o(2,58,19,p("हम तुम्हारी", "हम"),p("और भलाई करने", "और"),p("और देंगे")),
+                o(2,58,19,p("हम तुम्हारी", "हम"),p("और भलाई करने", "और"),p("ज़्यादा देंगे")),
                 o(2,60,25,p("बिगाड़ फैलाते"),p("फिरो")),
                 o(2,60,28,p("बिगाड़ फैलाते")),
                 o(2,61,19,p("उसकी सब्ज़ियाँ", "उसकी"),p("ककड़ी")),
@@ -832,7 +833,8 @@ public class ReaderHitTest {
                 o(2,61,24,p("क्या तुम"),p("उस चीज़ के बदले", "के बदले"),p("लेना चाहते हो")),
                 o(2,61,48,p("इनकार करते"),p("मार डालते थे", "थे")),
                 o(2,61,51,p("और नबियों को", "और"),p("मार डालते थे")),
-                o(2,61,58,p("उनकी नाफ़रमानी", "उनकी"),p("और हद से बढ़ते रहने")),
+                o(2,61,58,p("उनकी नाफ़रमानी", "उनकी"),p("और हद से बढ़ते", "और"),p("बढ़ते रहने", "रहने")),
+                o(2,61,59,p("हद से बढ़ते रहने")),
                 o(2,62,16,p("उनका इनाम")),
                 o(2,63,4,p("जब हमने तुमसे", "हमने"),p("और तुम्हारे ऊपर", "और"),p("उठाया")),
                 o(2,64,10,p("अल्लाह की"),p("और रहमत")),
@@ -868,14 +870,14 @@ public class ReaderHitTest {
                 o(2,127,12,p("तू ही")),
                 o(2,128,15,p("तू ही")),
                 o(2,129,14,p("तू ही")),
-                o(2,132,12,p("इसलिए"),p("मरते दम तक"),p("रहना")),
-                o(2,132,13,p("इसलिए"),p("मरते दम तक"),p("रहना")),
-                o(2,132,14,p("इसलिए"),p("मरते दम तक"),p("रहना")),
+                o(2,132,12,p("इसलिए"),p("मुसलमान ही", "ही")),
+                o(2,132,13,p("मरते दम तक")),
+                o(2,132,14,p("मुसलमान ही", "ही")),
                 o(2,133,17,p("आपके ख़ुदा"),p("के ख़ुदा की इबादत", "की")),
                 o(2,134,15,p("वे जो करते थे", "वे"),p("करते थे")),
                 o(2,136,17,p("मूसा"),p("ईसा को", "को")),
-                o(2,137,4,p("जिस पर", "जिस")),
-                o(2,137,6,p("जिस पर")),
+                o(2,137,4,p("जिन पर", "जिन")),
+                o(2,137,6,p("जिन पर")),
                 o(2,139,14,p("सिर्फ़ उसी के लिए अपना दीन रखते हैं")),
                 o(2,141,15,p("वे जो करते थे", "वे"),p("करते थे"))
         ));
@@ -1015,6 +1017,84 @@ public class ReaderHitTest {
         linked.clearSelection();
     }
 
+    @Test public void quickHindiTapsSelectBothAdjacentTargets() throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        Appearance theme = new Appearance();
+        theme.reducedEffects = true;
+        Ayah ayah = ayah(3, 13);
+        List<ContentStore.Word> words = words(ayah);
+        String anchor = "बेशक इसमें देखने";
+        for (int width : new int[] {360, 510}) {
+            QuranText arabic = reader(ayah, words, (word, owner) -> fail("Unexpected fallback " + word.id), width);
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                    store.clauses(3, 13), List.of(), theme, false,
+                    (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
+                    word -> fail("Unexpected details " + word.id));
+            assertNotNull(linked);
+            TextView hindi = (TextView) privateField(linked, "translation");
+            linked.select(words.get(18), true, false);
+
+            touchHindiFragment(hindi, anchor, "इस", false, width);
+            assertSame(words.get(25), privateField(linked, "selectedWord"));
+            assertArabicUnderlinedWord(arabic, words.get(25).arabic);
+
+            org.robolectric.Shadows.shadowOf(android.os.Looper.getMainLooper())
+                    .idleFor(java.time.Duration.ofMillis(100));
+            touchHindiFragment(hindi, anchor, "में", false, width);
+            assertSame("A quick tap on में selects its own Arabic word", words.get(24),
+                    privateField(linked, "selectedWord"));
+            assertArabicUnderlinedWord(arabic, words.get(24).arabic);
+            assertHindiFragment(linked, hindi, anchor, "में");
+            linked.clearSelection();
+        }
+    }
+
+    @Test public void revisedFirstTenJuzPhrasesUseTheirExactOwners() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(1,1,3,p("जो बहुत मेहरबान")),
+                o(1,1,4,p("बेहद रहम करने वाला है")),
+                o(2,4,8,p("तुमसे पहले", "से")),
+                o(2,4,9,p("तुमसे पहले", "तुम"),p("तुमसे पहले", "पहले")),
+                o(2,8,3,p("कुछ लोग", "कुछ")),
+                o(2,10,11,p("क्योंकि वे", "वे"),p("झूठ बोलते थे", "थे")),
+                o(2,10,12,p("झूठ बोलते थे", "झूठ बोलते")),
+                o(2,21,8,p("तुमसे पहले के", "से")),
+                o(2,25,10,p("जिनके नीचे से", "से")),
+                o(2,27,5,p("के बाद तोड़ते", "के")),
+                o(2,36,11,p("एक-दूसरे के", "दूसरे के")),
+                o(2,42,7,p("और तुम जानते-बूझते", "तुम")),
+                o(2,48,2,p("उस दिन से डरो जब", "उस दिन से"),p("डरो जब", "जब")),
+                o(2,59,3,p("ज़ुल्म करने वालों ने", "ज़ुल्म करने")),
+                o(2,60,7,p("अपनी लाठी से")),
+                o(2,105,6,p("किताब वालों", "वालों")),
+                o(2,105,7,p("किताब वालों", "किताब")),
+                o(2,105,13,p("कोई भलाई", "कोई")),
+                o(2,108,17,p("सीधी राह से", "सीधी")),
+                o(2,108,18,p("सीधी राह से", "राह से")),
+                o(2,110,8,p("जो भी भलाई", "भी")),
+                o(2,110,9,p("जो भी भलाई", "भलाई")),
+                o(2,194,10,p("जवाब दो")),
+                o(2,213,19,p("जिन बातों पर", "पर")),
+                o(3,6,6,p("जैसा चाहता है", "जैसा"),p("वैसा रूप", "वैसा")),
+                o(3,102,9,p("मरते दम तक")),
+                o(3,102,10,p("मुसलमान ही", "ही")),
+                o(3,140,20,p("तुममें से गवाह चुने", "गवाह")),
+                o(4,59,23,p("और आख़िरी दिन पर", "और"),p("दिन पर")),
+                o(4,59,24,p("आख़िरी दिन पर", "आख़िरी")),
+                o(4,161,6,p("और इसलिए भी कि वे"),p("खाते थे")),
+                o(5,13,2,p("क्योंकि उन्होंने", "उन्होंने"),p("वादा तोड़ा", "तोड़ा")),
+                o(5,13,3,p("अपना वादा")),
+                o(6,70,28,p("हर तरह की कीमत", "कीमत")),
+                o(6,99,40,p("बेशक इनमें", "में")),
+                o(6,99,41,p("बेशक इनमें", "इन")),
+                o(7,48,2,p("मौजूद लोग")),
+                o(7,48,4,p("कुछ लोगों को")),
+                o(7,161,12,p("हमारे गुनाह माफ़ कर दे")),
+                o(8,35,3,p("उनकी इबादत"))
+        ));
+    }
+
     @Test public void reviewedJuzThreeLiteralTargetsKeepCompleteContext() throws Exception {
         // Two cross-reviewers wrote these literal expectations from Arabic and the
         // original Hindi prose, before checking the final mappings. Every changed
@@ -1033,7 +1113,7 @@ public class ReaderHitTest {
                 o(2,271,7,p("और अगर उन्हें छिपाओ","उन्हें छिपाओ")),
                 o(2,271,8,p("और अगर उन्हें छिपाओ","उन्हें"),p("और ज़रूरतमंदों को दो","और"),p("को दो","दो")),
                 o(2,272,14,p("और तुम सिर्फ़ अल्लाह की ख़ुशी पाने के लिए ख़र्च करते हो","और"),p("और तुम सिर्फ़ अल्लाह की ख़ुशी पाने के लिए ख़र्च करते हो","सिर्फ़")),
-                o(2,275,10,p("जिसे शैतान अपने छूने से पागल कर दे","जिसे"),p("जिसे शैतान अपने छूने से पागल कर दे","पागल कर दे")),
+                o(2,275,10,p("जिसे शैतान छूने से लड़खड़ा दे","जिसे"),p("लड़खड़ा दे")),
                 o(2,275,26,p("तो जिसके रब की ओर से सीख","तो जिसके")),
                 o(2,275,30,p("तो जिसके रब की ओर से सीख","जिसके रब")),
                 o(2,282,26,p("और जिस पर क़र्ज़ है, वह बोलकर लिखवाए","जिस पर")),
@@ -1629,8 +1709,9 @@ public class ReaderHitTest {
         verifyTraversal(8, 41, 9, 92, 127, 2389, 0, 510);
     }
 
-    private static int verifyHindiTouches(LinkedAyahTranslation linked, List<ReadingAlignment.Clause> body,
-            List<ReadingAlignment.Clause> opening, List<ContentStore.Word> words, int width) throws Exception {
+    private static int verifyHindiTouches(Ayah ayah, QuranText arabic, LinkedAyahTranslation linked,
+            List<ReadingAlignment.Clause> body, List<ReadingAlignment.Clause> opening,
+            List<ContentStore.Word> words, int width) throws Exception {
         TextView view = (TextView) privateField(linked, "translation");
         int widthSpec = MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY);
         int heightSpec = MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED);
@@ -1648,6 +1729,7 @@ public class ReaderHitTest {
                 if (segment.link == null) continue;
                 int prefix = !opening.isEmpty() && index >= opening.size() ? 4 : 0;
                 ContentStore.Word expected = words.get(prefix + segment.link.firstWord - 1);
+                ContentStore.Word last = words.get(prefix + segment.link.lastWord - 1);
                 Matcher tokens = hindiWord.matcher(segment.text);
                 while (tokens.find()) {
                     view.measure(widthSpec, heightSpec);
@@ -1671,7 +1753,10 @@ public class ReaderHitTest {
                         down.recycle();
                         up.recycle();
                     }
-                    assertSame(expected.id + " Hindi touch on " + tokens.group(), expected, privateField(linked, "selectedWord"));
+                    String label = expected.id + " Hindi touch on " + tokens.group();
+                    assertSame(label, expected, privateField(linked, "selectedWord"));
+                    assertEquals(label + " Arabic underline start", start(ayah, expected), privateField(arabic, "linkedStart"));
+                    assertEquals(label + " Arabic underline end", end(ayah, last), privateField(arabic, "linkedEnd"));
                     TextView gloss = (TextView) privateField(linked, "gloss");
                     assertTrue("Reverse Hindi tap exposes its owner's meaning " + expected.id,
                             gloss.getText().toString().endsWith("  ·  " + segment.link.gloss));
@@ -1743,7 +1828,10 @@ public class ReaderHitTest {
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, text, words, body, opening, theme,
                         false, (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold), badFallback);
                 assertNotNull(ayah.id, linked);
-                if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly || sixthJuzOnly || seventhJuzOnly || eighthJuzOnly || ninthJuzOnly || tenthJuzOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width);
+                if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly
+                        || sixthJuzOnly || seventhJuzOnly || eighthJuzOnly || ninthJuzOnly || tenthJuzOnly) {
+                    hindiTouches += verifyHindiTouches(ayah, text, linked, body, opening, words, width);
+                }
                 TextView note = (TextView) privateField(linked, "note");
                 TextView gloss = (TextView) privateField(linked, "gloss");
                 RoundedTextHighlight geometry = new RoundedTextHighlight(context);
@@ -1791,16 +1879,16 @@ public class ReaderHitTest {
                 }
             }
         }
-        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5359, hindiTouches);
-        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5504, hindiTouches);
-        if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5719, hindiTouches);
-        if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5530, hindiTouches);
-        if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5393, hindiTouches);
-        if (sixthJuzOnly) assertEquals("Linked Hindi words in the sixth juz", 5435, hindiTouches);
-        if (seventhJuzOnly) assertEquals("Linked Hindi words in the seventh juz", 6039, hindiTouches);
+        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5434, hindiTouches);
+        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5501, hindiTouches);
+        if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5723, hindiTouches);
+        if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5537, hindiTouches);
+        if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5394, hindiTouches);
+        if (sixthJuzOnly) assertEquals("Linked Hindi words in the sixth juz", 5438, hindiTouches);
+        if (seventhJuzOnly) assertEquals("Linked Hindi words in the seventh juz", 6050, hindiTouches);
         if (eighthJuzOnly) assertEquals("Linked Hindi words in the eighth juz", 5590, hindiTouches);
-        if (ninthJuzOnly) assertEquals("Linked Hindi words in the ninth juz", 5486, hindiTouches);
-        if (tenthJuzOnly) assertEquals("Linked Hindi words in the tenth juz", 5347, hindiTouches);
+        if (ninthJuzOnly) assertEquals("Linked Hindi words in the ninth juz", 5493, hindiTouches);
+        if (tenthJuzOnly) assertEquals("Linked Hindi words in the tenth juz", 5355, hindiTouches);
         assertEquals(expectedAyahs, ayahCount);
         assertEquals(expectedBody, bodyCount);
         assertEquals(expectedOpening, openingCount);

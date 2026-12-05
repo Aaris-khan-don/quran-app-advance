@@ -324,6 +324,8 @@ final class LinkedAyahTranslation extends LinearLayout {
                 selection.choose(LinkedAyahTranslation.this, target.passage.wordAt(target.link.firstWord), false, true);
             }
         });
+        // Rapid taps on adjacent spans each have their own selection.
+        gestures.setOnDoubleTapListener(null);
         translation.setOnTouchListener((view, event) -> {
             gestures.onTouchEvent(event);
             return true;
