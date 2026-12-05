@@ -564,7 +564,7 @@ public class ReaderHitTest {
         // Independently reviewed literal meanings. Do not derive these from runtime link arrays.
         List<MeaningCase> cases = List.of(
                 new MeaningCase(256, 21, "उसके लिए", "जो", "यह मज़बूत सहारे की ओर इशारा है।"),
-                new MeaningCase(286, 6, "उसकी ताक़त", "उसकी ताक़त से बढ़कर",
+                new MeaningCase(286, 6, "उसकी ताक़त", "उस इंसान की ताक़त",
                         "इस शब्द का संदर्भ में अर्थ है उस इंसान की ताक़त।"),
                 new MeaningCase(286, 40, "हमसे / हमें", "हमारी गलतियाँ", "عَنَّا में हमसे का भाव है।"),
                 new MeaningCase(282, 70, "दोनों में से एक", "दूसरी", "यहाँ याद दिलाने वाली गवाह"),
@@ -1182,7 +1182,7 @@ public class ReaderHitTest {
                 new MeaningCase(4,12,53,"जिसका माल विरासत में मिले","विरासत हो","मरने वाले का माल विरासत में मिले"),
                 new MeaningCase(4,16,9,"उन दोनों से","उनका","यह दोनों की ओर इशारा करता है"),
                 new MeaningCase(4,23,31,"तुम हो","तुमने ऐसा संबंध बनाया","होना का सहायक क्रियारूप"),
-                new MeaningCase(4,23,32,"तुमने प्रवेश किया","तुमने ऐसा संबंध बनाया","बीवी के साथ पति-पत्नी का संबंध"));
+                new MeaningCase(4,23,32,"तुमने प्रवेश किया","तुमने पति-पत्नी का संबंध बनाया","बीवी के साथ पति-पत्नी का संबंध"));
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
         assertTrue(store.available());
@@ -1213,7 +1213,7 @@ public class ReaderHitTest {
                     visible.lines().anyMatch(value -> value.equals("आम अर्थ: " + oracle.base)));
             assertTrue(word.id + " must explain the reviewed context; actual=" + visible, visible.contains(oracle.note));
             String gloss = ((TextView) privateField(linked, "gloss")).getText().toString();
-            assertTrue(word.id + " must retain its sentence meaning; actual=" + gloss, gloss.endsWith(oracle.phrase));
+            assertTrue(word.id + " must show its reviewed context/sentence meaning; actual=" + gloss, gloss.endsWith(oracle.phrase));
             linked.clearSelection();
         }
         System.out.println("Independent Para 4 base and context examples checked: " + cases.size());
@@ -1636,6 +1636,43 @@ public class ReaderHitTest {
         }
     }
 
+    @Test public void surahLuqmanUsesPreciseHindiWordTouchesOnlyInsideReviewedRange() throws Exception {
+        for (int[] ref : new int[][] {{30, 60, 0}, {31, 1, 1}, {31, 34, 1}, {32, 1, 0}}) {
+            Ayah ayah = ayah(ref[0], ref[1]);
+            QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, 510);
+            assertEquals("Focused Luqman touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
+        }
+    }
+
+    @Test public void surahLuqmanKeepsNaturalIsmeinWithSeparateReverseTapTargets() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(31, 31, 14, p("इसमें", "में")),
+                o(31, 31, 15, p("इसमें", "इस"))));
+    }
+
+    @Test public void surahLuqmanGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline() throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        Appearance theme = new Appearance();
+        theme.reducedEffects = true;
+        Ayah ayah = ayah(31, 6);
+        List<ContentStore.Word> words = words(ayah);
+        QuranText arabic = reader(ayah, words, (word, owner) -> fail("Unexpected fallback " + word.id), 510);
+        LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                store.clauses(31, 6), List.of(), theme, false,
+                (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
+                word -> fail("Unexpected details " + word.id));
+        assertNotNull(linked);
+        ContentStore.Word amusement = words.stream().filter(word -> word.position == 5).findFirst().orElseThrow();
+        assertTrue(linked.select(amusement, true, false));
+        TextView gloss = (TextView) privateField(linked, "gloss");
+        assertTrue(gloss.getText().toString().endsWith("बहलाने वाली"));
+        assertArabicUnderlinedWord(arabic, "لَهْوَ");
+        TextView note = (TextView) privateField(linked, "note");
+        assertTrue(note.getText().toString().contains("मन बहलाने वाली चीज़"));
+        assertTrue(note.getText().toString().contains("बहलाने वाली बातें"));
+    }
+
     @Test public void juzElevenAndTwelveSelectPreciseHindiPhrases() throws Exception {
         verifyLiteralPhrases(List.of(
                 o(9, 119, 2, p("वालो")), o(9, 119, 3, p("ईमान")),
@@ -1789,11 +1826,13 @@ public class ReaderHitTest {
                     assertTrue("Tap delivered " + word.id, tap(text, lineNo, bounds.centerX()));
                     assertSame("Selected exact Arabic ID " + word.id, word, privateField(linked, "selectedWord"));
                     assertEquals("Selected Hindi spans " + word.id, expectedFragments, selectedHindi(linked));
-                    assertTrue("Inline meaning " + word.id, gloss.getText().toString().endsWith(expectedLink.gloss));
+                    ReadingAlignment.WordMeaning specific = expected.wordMeanings.get(position);
+                    String expectedVisibleMeaning = specific == null || specific.contextMeaning.isEmpty()
+                            ? expectedLink.gloss : specific.contextMeaning;
+                    assertTrue("Inline meaning " + word.id, gloss.getText().toString().endsWith(expectedVisibleMeaning));
                     assertEquals("Note visible on tap " + word.id, TextView.VISIBLE, note.getVisibility());
                     String sharedNote = expectedLink.teacherNote.isEmpty() ? expected.note : expectedLink.teacherNote;
                     assertTrue("Local phrase or word lesson " + word.id, note.getText().toString().contains(sharedNote));
-                    ReadingAlignment.WordMeaning specific = expected.wordMeanings.get(position);
                     if (specific != null) {
                         localGroupNotes++;
                         String visibleNote = note.getText().toString();

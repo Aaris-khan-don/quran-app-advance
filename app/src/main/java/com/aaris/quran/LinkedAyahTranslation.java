@@ -221,9 +221,12 @@ final class LinkedAyahTranslation extends LinearLayout {
         text.setTextDirection(TEXT_DIRECTION_LTR);
         text.setGravity(Gravity.START);
     }
-    private void showGloss(Target target) {
+    private void showGloss(Target target, ContentStore.Word word, boolean fromArabic) {
+        ReadingAlignment.WordMeaning specific = fromArabic ? target.passage.clause.wordMeanings.get(word.position) : null;
+        int first = specific == null ? target.link.firstWord : word.position;
+        int last = specific == null ? target.link.lastWord : word.position;
         StringBuilder phrase = new StringBuilder();
-        for (int position = target.link.firstWord; position <= target.link.lastWord; position++) {
+        for (int position = first; position <= last; position++) {
             if (phrase.length() > 0) phrase.append(' ');
             phrase.append(target.passage.wordAt(position).arabic);
         }
@@ -231,7 +234,8 @@ final class LinkedAyahTranslation extends LinearLayout {
         int arabicEnd = text.length();
         text.setSpan(new ForegroundColorSpan(wordColor), 0, arabicEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         text.setSpan(new RelativeSizeSpan(1.22f), 0, arabicEnd, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-        text.append("  ·  ").append(target.link.gloss);
+        String meaning = specific == null || specific.contextMeaning.isEmpty() ? target.link.gloss : specific.contextMeaning;
+        text.append("  ·  ").append(meaning);
         gloss.setText(text);
     }
     private final class HindiSpan extends ClickableSpan {
@@ -361,15 +365,17 @@ final class LinkedAyahTranslation extends LinearLayout {
         if (next == null) return false;
         removeCallbacks(endSelection);
         Passage passage = next.passage;
-        ContentStore.Word first = passage.wordAt(next.link.firstWord);
-        ContentStore.Word last = passage.wordAt(next.link.lastWord);
+        ReadingAlignment.WordMeaning specific = fromArabic ? passage.clause.wordMeanings.get(word.position) : null;
+        ContentStore.Word first = specific == null ? passage.wordAt(next.link.firstWord) : word;
+        ContentStore.Word last = specific == null ? passage.wordAt(next.link.lastWord) : word;
+        String selectedMeaning = specific == null || specific.contextMeaning.isEmpty() ? next.link.gloss : specific.contextMeaning;
         boolean sameWord = selectedWord != null && selectedWord.id.equals(word.id) && selectedFromArabic == fromArabic;
         if (sameWord && !hold) {
             if (!fromArabic || arabic.isMeaningFlipped()) {
                 clearSelection();
                 return false;
             }
-            arabic.flipAlignedMeaning(first.start, last.end, next.link.gloss, clauseColor, wordColor);
+            arabic.flipAlignedMeaning(first.start, last.end, selectedMeaning, clauseColor, wordColor);
             if (!pinned) scheduleClear();
             return false;
         }
@@ -382,7 +388,7 @@ final class LinkedAyahTranslation extends LinearLayout {
         translation.invalidate();
         arabic.selectAligned(passage.wordAt(passage.first).start, passage.wordAt(passage.last).end,
                 first.start, last.end, clauseColor, wordColor);
-        showGloss(next);
+        showGloss(next, word, fromArabic);
         note.setText(learningNote(next, word, fromArabic));
         note.setVisibility(VISIBLE);
         details.setVisibility(pinned ? VISIBLE : GONE);
@@ -391,7 +397,7 @@ final class LinkedAyahTranslation extends LinearLayout {
             explanation.setAlpha(0f);
             explanation.animate().alpha(1f).setDuration(145).start();
         }
-        translation.announceForAccessibility(next.link.gloss);
+        translation.announceForAccessibility(selectedMeaning);
         if (!pinned) scheduleClear();
         return !sameWord || hold;
     }
