@@ -1,0 +1,2374 @@
+{
+  "sourceIsolation": {
+    "reviewer": "/root/review_para6_end",
+    "timestampUtc": "2026-12-05T10:45:13.003192+00:00",
+    "reviewType": "Read-only whole-source isolation and baseline identity proof; structural exact JSON row equality, not a new semantic reread",
+    "commits": {
+      "originalPara6": "d36aae34c3fc1db569f8d0a3a771bb96c6f7070b",
+      "newMainPara4": "be03e5016c0f2157ac2596124aa7330d54e8510e",
+      "initialBaseline": "95b67fef0f83d72e354d18587353e4b4fa6b6454"
+    },
+    "sourceInventory": {
+      "files": 113,
+      "first": "source-vault/easy-hindi/surah-002.json",
+      "last": "source-vault/easy-hindi/surah-114.json",
+      "scopeNote": "All 113 authored source surahs (6,229 ayahs). Al-Fatihah has no editable source-vault surah file and is outside this authored-source check."
+    },
+    "counts": {
+      "allAuthoredAyahs": 6229,
+      "para6AyahsExactlyMatchingOriginalPara6": 110,
+      "outsidePara6AyahsExactlyMatchingNewMainPara4": 6119,
+      "para6BeforeRowsExactlyEqualBetween95bAndBe03": 110,
+      "para6RowsChangedVersusNewMain": 28,
+      "failures": 0
+    },
+    "changedPara6Refs": [
+      "4:157",
+      "4:161",
+      "4:163",
+      "4:164",
+      "4:168",
+      "4:173",
+      "4:174",
+      "4:175",
+      "5:1",
+      "5:3",
+      "5:4",
+      "5:6",
+      "5:7",
+      "5:12",
+      "5:13",
+      "5:14",
+      "5:15",
+      "5:16",
+      "5:18",
+      "5:19",
+      "5:24",
+      "5:46",
+      "5:48",
+      "5:53",
+      "5:54",
+      "5:69",
+      "5:73",
+      "5:81"
+    ],
+    "aggregateHashes": {
+      "currentAllSourceRowsSha256": "0339bbd460f3d25046753ef21c79857581f11281ee63810fddf30b9da82af7e5",
+      "expectedAllSourceRowsSha256": "0339bbd460f3d25046753ef21c79857581f11281ee63810fddf30b9da82af7e5",
+      "currentPara6RowsSha256": "20bde0bfa13b7d0c52659444eb4444ef562ae8748d33378b04e883d8fa93b9be",
+      "currentOutsidePara6RowsSha256": "949239ecdfc9de940aa98eb0b30b90108b00c857688431a014bb24d26092cb59"
+    },
+    "conclusion": "PASS",
+    "failures": [],
+    "files": [
+      {
+        "file": "source-vault/easy-hindi/surah-002.json",
+        "ayahCount": 286,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 286,
+        "currentFileSha256": "259180318bfe6b9747c6b01e15e1e7a8aebff9df570fc0928f99ef5f66a2bc9e",
+        "originalPara6FileSha256": "259180318bfe6b9747c6b01e15e1e7a8aebff9df570fc0928f99ef5f66a2bc9e",
+        "newMainPara4FileSha256": "259180318bfe6b9747c6b01e15e1e7a8aebff9df570fc0928f99ef5f66a2bc9e",
+        "currentRowsSha256": "088a17c1a7569c2fb56747cae97a1911fb0a9d056830925ecac5d5f775b9b634",
+        "expectedCombinedRowsSha256": "088a17c1a7569c2fb56747cae97a1911fb0a9d056830925ecac5d5f775b9b634",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-003.json",
+        "ayahCount": 200,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 200,
+        "currentFileSha256": "7927d335ebb6291f5215295b3c0b2ba907db81fc65f1bf2adc9f5ef81d9998a0",
+        "originalPara6FileSha256": "357651d6a06184ba7aaa76c569b193005519a51de0ba9da9b8068cca9c02814c",
+        "newMainPara4FileSha256": "7927d335ebb6291f5215295b3c0b2ba907db81fc65f1bf2adc9f5ef81d9998a0",
+        "currentRowsSha256": "45137726571142aab832e18b1b47914aa92edc68ea0b9c2cd08354a1eba22d22",
+        "expectedCombinedRowsSha256": "45137726571142aab832e18b1b47914aa92edc68ea0b9c2cd08354a1eba22d22",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": false,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-004.json",
+        "ayahCount": 176,
+        "para6AyahCount": 29,
+        "outsidePara6AyahCount": 147,
+        "currentFileSha256": "460241b9c27f54e926ca10f3d398ee97892bb526536fc8c39d12a5e5291acacf",
+        "originalPara6FileSha256": "4ad1174672685675e35a04223a3b4e4849fe3bcf8345c540ab2bd5a3fd137574",
+        "newMainPara4FileSha256": "9f6fcb085ae25cf1e54146211f008e7195c6b4bf6b0543189e6072b7b75be0ba",
+        "currentRowsSha256": "5323b5eaad3199f331134a9eeddd652277b59c7beccb4df6172c3822e83bc781",
+        "expectedCombinedRowsSha256": "5323b5eaad3199f331134a9eeddd652277b59c7beccb4df6172c3822e83bc781",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": false,
+        "currentBytesEqualNewMainPara4": false
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-005.json",
+        "ayahCount": 120,
+        "para6AyahCount": 81,
+        "outsidePara6AyahCount": 39,
+        "currentFileSha256": "49108d6d8f37ed70aef13fcf5c90c29d9e02162eb1233eec0472e10153c98fe7",
+        "originalPara6FileSha256": "49108d6d8f37ed70aef13fcf5c90c29d9e02162eb1233eec0472e10153c98fe7",
+        "newMainPara4FileSha256": "9abfaf878e916ec790eb33301b15aab291f9506876aaf5da904d6fe67c72b563",
+        "currentRowsSha256": "d46a9251766f98ce50050e53f0ec5d8a317983e7cf34bce78bfb3386097d8daf",
+        "expectedCombinedRowsSha256": "d46a9251766f98ce50050e53f0ec5d8a317983e7cf34bce78bfb3386097d8daf",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": false
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-006.json",
+        "ayahCount": 165,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 165,
+        "currentFileSha256": "d5c3700f8e27268791b810a76e1d3b9eec7bdd922b95637ca9bba68a92ed3868",
+        "originalPara6FileSha256": "d5c3700f8e27268791b810a76e1d3b9eec7bdd922b95637ca9bba68a92ed3868",
+        "newMainPara4FileSha256": "d5c3700f8e27268791b810a76e1d3b9eec7bdd922b95637ca9bba68a92ed3868",
+        "currentRowsSha256": "fce5dc2ab962422d5da71671a80ae7bb2868a8cf33c8c24b9db46fe23fb3de2f",
+        "expectedCombinedRowsSha256": "fce5dc2ab962422d5da71671a80ae7bb2868a8cf33c8c24b9db46fe23fb3de2f",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-007.json",
+        "ayahCount": 206,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 206,
+        "currentFileSha256": "aaefa1a41f71cd3027cacd881fbca648129e6b0bdb720820235910677f9b5e7d",
+        "originalPara6FileSha256": "aaefa1a41f71cd3027cacd881fbca648129e6b0bdb720820235910677f9b5e7d",
+        "newMainPara4FileSha256": "aaefa1a41f71cd3027cacd881fbca648129e6b0bdb720820235910677f9b5e7d",
+        "currentRowsSha256": "de79dede549be7d1c54fc8e37b3fc2d92ce417a09160847de87eada9e92a5db9",
+        "expectedCombinedRowsSha256": "de79dede549be7d1c54fc8e37b3fc2d92ce417a09160847de87eada9e92a5db9",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-008.json",
+        "ayahCount": 75,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 75,
+        "currentFileSha256": "4dc02d1158c5da2236ea1a35bbc02b94cceb44628420e922a6793cf87de3c1fe",
+        "originalPara6FileSha256": "4dc02d1158c5da2236ea1a35bbc02b94cceb44628420e922a6793cf87de3c1fe",
+        "newMainPara4FileSha256": "4dc02d1158c5da2236ea1a35bbc02b94cceb44628420e922a6793cf87de3c1fe",
+        "currentRowsSha256": "c59387e40f92e81c8f06c90901cf8d9c387b39f588d60ffd787e39cca648ee0f",
+        "expectedCombinedRowsSha256": "c59387e40f92e81c8f06c90901cf8d9c387b39f588d60ffd787e39cca648ee0f",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-009.json",
+        "ayahCount": 129,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 129,
+        "currentFileSha256": "1d29944d0bf53a321c7383a4a9cbecd3defb5e0168ac848a77486905a88d1bd5",
+        "originalPara6FileSha256": "1d29944d0bf53a321c7383a4a9cbecd3defb5e0168ac848a77486905a88d1bd5",
+        "newMainPara4FileSha256": "1d29944d0bf53a321c7383a4a9cbecd3defb5e0168ac848a77486905a88d1bd5",
+        "currentRowsSha256": "84060b15fd530135ee7b35175b01affea58e0f5823448f6a99d17123019b4dff",
+        "expectedCombinedRowsSha256": "84060b15fd530135ee7b35175b01affea58e0f5823448f6a99d17123019b4dff",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-010.json",
+        "ayahCount": 109,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 109,
+        "currentFileSha256": "8451ee9c4b09f6e4dcee14f500370fc7accd51e28a7822ee4b086c6c3dad2349",
+        "originalPara6FileSha256": "8451ee9c4b09f6e4dcee14f500370fc7accd51e28a7822ee4b086c6c3dad2349",
+        "newMainPara4FileSha256": "8451ee9c4b09f6e4dcee14f500370fc7accd51e28a7822ee4b086c6c3dad2349",
+        "currentRowsSha256": "c2392f3228b5c24320150a09947d71e892077e272cebc78e85303c718a85f9d9",
+        "expectedCombinedRowsSha256": "c2392f3228b5c24320150a09947d71e892077e272cebc78e85303c718a85f9d9",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-011.json",
+        "ayahCount": 123,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 123,
+        "currentFileSha256": "e818146203a7125912600b658cab935f8c90f569c7ba4f1c85bf636b3e357e15",
+        "originalPara6FileSha256": "e818146203a7125912600b658cab935f8c90f569c7ba4f1c85bf636b3e357e15",
+        "newMainPara4FileSha256": "e818146203a7125912600b658cab935f8c90f569c7ba4f1c85bf636b3e357e15",
+        "currentRowsSha256": "2008fdd27cba5f11cf30a013f242f94bf87bc697b9e2e8d9e589dc9609bbe581",
+        "expectedCombinedRowsSha256": "2008fdd27cba5f11cf30a013f242f94bf87bc697b9e2e8d9e589dc9609bbe581",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-012.json",
+        "ayahCount": 111,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 111,
+        "currentFileSha256": "0f19e58057f4d59f5607fd1ca154ff1e26efb42f4f9164aa26de24cb4f031752",
+        "originalPara6FileSha256": "0f19e58057f4d59f5607fd1ca154ff1e26efb42f4f9164aa26de24cb4f031752",
+        "newMainPara4FileSha256": "0f19e58057f4d59f5607fd1ca154ff1e26efb42f4f9164aa26de24cb4f031752",
+        "currentRowsSha256": "1e9a7a54211ef44d652e4a3e8ddefced80420a1e6b6a31a6c9e0af16b73ec1d8",
+        "expectedCombinedRowsSha256": "1e9a7a54211ef44d652e4a3e8ddefced80420a1e6b6a31a6c9e0af16b73ec1d8",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-013.json",
+        "ayahCount": 43,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 43,
+        "currentFileSha256": "2b84624ee9ff6d71751c2b4830a77178773aa22916207fe5f2e50b342ffbb6a1",
+        "originalPara6FileSha256": "2b84624ee9ff6d71751c2b4830a77178773aa22916207fe5f2e50b342ffbb6a1",
+        "newMainPara4FileSha256": "2b84624ee9ff6d71751c2b4830a77178773aa22916207fe5f2e50b342ffbb6a1",
+        "currentRowsSha256": "91d169f6ff392c004eaebd1d80decd8d996287ccf54d80c123f6707525f1a527",
+        "expectedCombinedRowsSha256": "91d169f6ff392c004eaebd1d80decd8d996287ccf54d80c123f6707525f1a527",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-014.json",
+        "ayahCount": 52,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 52,
+        "currentFileSha256": "840c4f7dc7687778c60fb07e5daa4c39613cf66107579d9b48a6492c9a4d27c1",
+        "originalPara6FileSha256": "840c4f7dc7687778c60fb07e5daa4c39613cf66107579d9b48a6492c9a4d27c1",
+        "newMainPara4FileSha256": "840c4f7dc7687778c60fb07e5daa4c39613cf66107579d9b48a6492c9a4d27c1",
+        "currentRowsSha256": "a4b788344a2df529f3ece8b4eb0daa36a22a16215131d54d2a34d9d4696143cc",
+        "expectedCombinedRowsSha256": "a4b788344a2df529f3ece8b4eb0daa36a22a16215131d54d2a34d9d4696143cc",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-015.json",
+        "ayahCount": 99,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 99,
+        "currentFileSha256": "bfefefc0038a82899c7eee0fbd8fdc8a286164cd262c2adef2e20ba60c3dc571",
+        "originalPara6FileSha256": "bfefefc0038a82899c7eee0fbd8fdc8a286164cd262c2adef2e20ba60c3dc571",
+        "newMainPara4FileSha256": "bfefefc0038a82899c7eee0fbd8fdc8a286164cd262c2adef2e20ba60c3dc571",
+        "currentRowsSha256": "520fcf031580ba86996080a192c0578ddb7e08e12a6592058d3717b0575da698",
+        "expectedCombinedRowsSha256": "520fcf031580ba86996080a192c0578ddb7e08e12a6592058d3717b0575da698",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-016.json",
+        "ayahCount": 128,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 128,
+        "currentFileSha256": "b7e498060dd8640aafece2078ab758510a29e5dbd8073e1da5395983134049c0",
+        "originalPara6FileSha256": "b7e498060dd8640aafece2078ab758510a29e5dbd8073e1da5395983134049c0",
+        "newMainPara4FileSha256": "b7e498060dd8640aafece2078ab758510a29e5dbd8073e1da5395983134049c0",
+        "currentRowsSha256": "a7fcdd8c1290fc495a984715149330a1a0166641def88358d75b6cd540233f6f",
+        "expectedCombinedRowsSha256": "a7fcdd8c1290fc495a984715149330a1a0166641def88358d75b6cd540233f6f",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-017.json",
+        "ayahCount": 111,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 111,
+        "currentFileSha256": "6f595354633753b9139253a1eb1cca1f109a1733596e88f35f2fe5c8b6684fd5",
+        "originalPara6FileSha256": "6f595354633753b9139253a1eb1cca1f109a1733596e88f35f2fe5c8b6684fd5",
+        "newMainPara4FileSha256": "6f595354633753b9139253a1eb1cca1f109a1733596e88f35f2fe5c8b6684fd5",
+        "currentRowsSha256": "47c69f1a1ab2df153e9efd4fe48b5a9b52780ac98964da6469ae2434f636a724",
+        "expectedCombinedRowsSha256": "47c69f1a1ab2df153e9efd4fe48b5a9b52780ac98964da6469ae2434f636a724",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-018.json",
+        "ayahCount": 110,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 110,
+        "currentFileSha256": "5318acae5ed36bbb45a70ee3004a03f21fa8fd647a9fcc475b0383998b15fec3",
+        "originalPara6FileSha256": "5318acae5ed36bbb45a70ee3004a03f21fa8fd647a9fcc475b0383998b15fec3",
+        "newMainPara4FileSha256": "5318acae5ed36bbb45a70ee3004a03f21fa8fd647a9fcc475b0383998b15fec3",
+        "currentRowsSha256": "a989568ce9ffbba45cfd36eb0e291b30d5b826d4f8b34294f993d3ce635f3fd8",
+        "expectedCombinedRowsSha256": "a989568ce9ffbba45cfd36eb0e291b30d5b826d4f8b34294f993d3ce635f3fd8",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-019.json",
+        "ayahCount": 98,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 98,
+        "currentFileSha256": "ada2ebe199a45bc40aa14757f821c68763ef5284ca04b6bb6f9e5ed7020612d3",
+        "originalPara6FileSha256": "ada2ebe199a45bc40aa14757f821c68763ef5284ca04b6bb6f9e5ed7020612d3",
+        "newMainPara4FileSha256": "ada2ebe199a45bc40aa14757f821c68763ef5284ca04b6bb6f9e5ed7020612d3",
+        "currentRowsSha256": "38e1d0405b050f0942bd3ed20345be010aabace530c52bc6f97bc8cab290ba40",
+        "expectedCombinedRowsSha256": "38e1d0405b050f0942bd3ed20345be010aabace530c52bc6f97bc8cab290ba40",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-020.json",
+        "ayahCount": 135,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 135,
+        "currentFileSha256": "9bcee672e732dd100e3102eb84f29e4b2d3c99645f494dc43e8ac2bded2829e9",
+        "originalPara6FileSha256": "9bcee672e732dd100e3102eb84f29e4b2d3c99645f494dc43e8ac2bded2829e9",
+        "newMainPara4FileSha256": "9bcee672e732dd100e3102eb84f29e4b2d3c99645f494dc43e8ac2bded2829e9",
+        "currentRowsSha256": "610e2e0bf8e3ae977bbf76ba12f7d74ff3c7395a9df6af57ff2cbd296c3aa9c0",
+        "expectedCombinedRowsSha256": "610e2e0bf8e3ae977bbf76ba12f7d74ff3c7395a9df6af57ff2cbd296c3aa9c0",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-021.json",
+        "ayahCount": 112,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 112,
+        "currentFileSha256": "fbc61a3ad79912f5503c550435ef06adef1dd598a827ed9dd4ee6546e32a09bb",
+        "originalPara6FileSha256": "fbc61a3ad79912f5503c550435ef06adef1dd598a827ed9dd4ee6546e32a09bb",
+        "newMainPara4FileSha256": "fbc61a3ad79912f5503c550435ef06adef1dd598a827ed9dd4ee6546e32a09bb",
+        "currentRowsSha256": "1cc37dacbe182d450192345463f8780f963ea8242b64a00fa5d6a19b8996e53c",
+        "expectedCombinedRowsSha256": "1cc37dacbe182d450192345463f8780f963ea8242b64a00fa5d6a19b8996e53c",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-022.json",
+        "ayahCount": 78,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 78,
+        "currentFileSha256": "8b70270da770f74d9f40543c19cb05adea29f34d53e0a915cbd27176fa1f3496",
+        "originalPara6FileSha256": "8b70270da770f74d9f40543c19cb05adea29f34d53e0a915cbd27176fa1f3496",
+        "newMainPara4FileSha256": "8b70270da770f74d9f40543c19cb05adea29f34d53e0a915cbd27176fa1f3496",
+        "currentRowsSha256": "81d95f3f866c059eb03ec903d5b80fc3660ccd72d0a1e0bb5600df99c98426ce",
+        "expectedCombinedRowsSha256": "81d95f3f866c059eb03ec903d5b80fc3660ccd72d0a1e0bb5600df99c98426ce",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-023.json",
+        "ayahCount": 118,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 118,
+        "currentFileSha256": "e717167ca67191212d413c8413e525c83cc07c3e08361029f37003946bb1b5cc",
+        "originalPara6FileSha256": "e717167ca67191212d413c8413e525c83cc07c3e08361029f37003946bb1b5cc",
+        "newMainPara4FileSha256": "e717167ca67191212d413c8413e525c83cc07c3e08361029f37003946bb1b5cc",
+        "currentRowsSha256": "5f2ccf05c1b3a32ce2d7264f45e1f041858349eb98bea62ce7552e687b0ac543",
+        "expectedCombinedRowsSha256": "5f2ccf05c1b3a32ce2d7264f45e1f041858349eb98bea62ce7552e687b0ac543",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-024.json",
+        "ayahCount": 64,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 64,
+        "currentFileSha256": "d363f51911570903a8bddf17e21ff2e4fa214221df057c422c9e447b076bdaae",
+        "originalPara6FileSha256": "d363f51911570903a8bddf17e21ff2e4fa214221df057c422c9e447b076bdaae",
+        "newMainPara4FileSha256": "d363f51911570903a8bddf17e21ff2e4fa214221df057c422c9e447b076bdaae",
+        "currentRowsSha256": "4babad860202895317fe0a804b04d38e98b3128e24c085c84ba4a51a0d25014c",
+        "expectedCombinedRowsSha256": "4babad860202895317fe0a804b04d38e98b3128e24c085c84ba4a51a0d25014c",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-025.json",
+        "ayahCount": 77,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 77,
+        "currentFileSha256": "4a771ed0a1fb49bd1a86382622c872a3a5fbf28f10ceaea57c629fef6a666072",
+        "originalPara6FileSha256": "4a771ed0a1fb49bd1a86382622c872a3a5fbf28f10ceaea57c629fef6a666072",
+        "newMainPara4FileSha256": "4a771ed0a1fb49bd1a86382622c872a3a5fbf28f10ceaea57c629fef6a666072",
+        "currentRowsSha256": "7a3cf739ab19e778d32713843c165ada9a5ffb07793482e45e36fd8ec9bc1ac4",
+        "expectedCombinedRowsSha256": "7a3cf739ab19e778d32713843c165ada9a5ffb07793482e45e36fd8ec9bc1ac4",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-026.json",
+        "ayahCount": 227,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 227,
+        "currentFileSha256": "ff9ecc26c7a15975825eb71b0121b21166f4fb066f63b17c558320298fcffaee",
+        "originalPara6FileSha256": "ff9ecc26c7a15975825eb71b0121b21166f4fb066f63b17c558320298fcffaee",
+        "newMainPara4FileSha256": "ff9ecc26c7a15975825eb71b0121b21166f4fb066f63b17c558320298fcffaee",
+        "currentRowsSha256": "2f6c19dcb15104bbec3c10bc21d3a14280890361ce2820adb461af6798247975",
+        "expectedCombinedRowsSha256": "2f6c19dcb15104bbec3c10bc21d3a14280890361ce2820adb461af6798247975",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-027.json",
+        "ayahCount": 93,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 93,
+        "currentFileSha256": "f23a8267e528fa1fcb13526a07c9e8cf1298db023ee05b086da845231860ac57",
+        "originalPara6FileSha256": "f23a8267e528fa1fcb13526a07c9e8cf1298db023ee05b086da845231860ac57",
+        "newMainPara4FileSha256": "f23a8267e528fa1fcb13526a07c9e8cf1298db023ee05b086da845231860ac57",
+        "currentRowsSha256": "f617769fca8074b57f7658d0a200d747af6a251d582493a444e7a5287f7952e1",
+        "expectedCombinedRowsSha256": "f617769fca8074b57f7658d0a200d747af6a251d582493a444e7a5287f7952e1",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-028.json",
+        "ayahCount": 88,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 88,
+        "currentFileSha256": "2ee2181ff08342fae0ae3542f6b34382fddd9ca6f9610f86c9e9818cbb5fc3e9",
+        "originalPara6FileSha256": "2ee2181ff08342fae0ae3542f6b34382fddd9ca6f9610f86c9e9818cbb5fc3e9",
+        "newMainPara4FileSha256": "2ee2181ff08342fae0ae3542f6b34382fddd9ca6f9610f86c9e9818cbb5fc3e9",
+        "currentRowsSha256": "3f876f62a628194f4e3f5e2f920ff81be7a57916b1be656b9216f2737760e3e3",
+        "expectedCombinedRowsSha256": "3f876f62a628194f4e3f5e2f920ff81be7a57916b1be656b9216f2737760e3e3",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-029.json",
+        "ayahCount": 69,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 69,
+        "currentFileSha256": "101cfd768c15666ded5c70e3506170c9d265fbf4da35d41f3b833910e60bba40",
+        "originalPara6FileSha256": "101cfd768c15666ded5c70e3506170c9d265fbf4da35d41f3b833910e60bba40",
+        "newMainPara4FileSha256": "101cfd768c15666ded5c70e3506170c9d265fbf4da35d41f3b833910e60bba40",
+        "currentRowsSha256": "76d759a1023bd811a6a6badfcd05befc20cb97eee2f225d0068a9c760746b0a2",
+        "expectedCombinedRowsSha256": "76d759a1023bd811a6a6badfcd05befc20cb97eee2f225d0068a9c760746b0a2",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-030.json",
+        "ayahCount": 60,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 60,
+        "currentFileSha256": "bb75a1538cd1a24f4ca2a7367971d03d4bbbb306d9b3b8476c5d32360a1941ab",
+        "originalPara6FileSha256": "bb75a1538cd1a24f4ca2a7367971d03d4bbbb306d9b3b8476c5d32360a1941ab",
+        "newMainPara4FileSha256": "bb75a1538cd1a24f4ca2a7367971d03d4bbbb306d9b3b8476c5d32360a1941ab",
+        "currentRowsSha256": "47e047f36b1a23ad6ed65cbcbc560f7378078cab453be17ec714edc2640c5233",
+        "expectedCombinedRowsSha256": "47e047f36b1a23ad6ed65cbcbc560f7378078cab453be17ec714edc2640c5233",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-031.json",
+        "ayahCount": 34,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 34,
+        "currentFileSha256": "fd1d1ef044bb9811e01c5d8d89add5fbc976ac7d74519e64ddc2eeb0ad4840c1",
+        "originalPara6FileSha256": "fd1d1ef044bb9811e01c5d8d89add5fbc976ac7d74519e64ddc2eeb0ad4840c1",
+        "newMainPara4FileSha256": "fd1d1ef044bb9811e01c5d8d89add5fbc976ac7d74519e64ddc2eeb0ad4840c1",
+        "currentRowsSha256": "c6f615eca7474663da49295550316ca039002dac7cf23db07f6be16edb760f27",
+        "expectedCombinedRowsSha256": "c6f615eca7474663da49295550316ca039002dac7cf23db07f6be16edb760f27",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-032.json",
+        "ayahCount": 30,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 30,
+        "currentFileSha256": "ca8ba23b8bb03716f5d66fff50af0889ff890b97d050c634e79c4d37c0e2795a",
+        "originalPara6FileSha256": "ca8ba23b8bb03716f5d66fff50af0889ff890b97d050c634e79c4d37c0e2795a",
+        "newMainPara4FileSha256": "ca8ba23b8bb03716f5d66fff50af0889ff890b97d050c634e79c4d37c0e2795a",
+        "currentRowsSha256": "3e92f3096934b262597ba74b33bf1ab6ea8b46e21d45e5def07dc79529dd03ae",
+        "expectedCombinedRowsSha256": "3e92f3096934b262597ba74b33bf1ab6ea8b46e21d45e5def07dc79529dd03ae",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-033.json",
+        "ayahCount": 73,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 73,
+        "currentFileSha256": "2862f797dda9b80dbd235a1a1c4f9621712a5ae69c4878c4fb4c75fdf3b7025a",
+        "originalPara6FileSha256": "2862f797dda9b80dbd235a1a1c4f9621712a5ae69c4878c4fb4c75fdf3b7025a",
+        "newMainPara4FileSha256": "2862f797dda9b80dbd235a1a1c4f9621712a5ae69c4878c4fb4c75fdf3b7025a",
+        "currentRowsSha256": "bd9d8c4d57c2c248850098214175f911997762b236291ac4ab70ef09d9b5eea6",
+        "expectedCombinedRowsSha256": "bd9d8c4d57c2c248850098214175f911997762b236291ac4ab70ef09d9b5eea6",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-034.json",
+        "ayahCount": 54,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 54,
+        "currentFileSha256": "b52275b8cd8579e155b8ead9fe7f3acc0245be85fe72dabed303feb5e0d3630b",
+        "originalPara6FileSha256": "b52275b8cd8579e155b8ead9fe7f3acc0245be85fe72dabed303feb5e0d3630b",
+        "newMainPara4FileSha256": "b52275b8cd8579e155b8ead9fe7f3acc0245be85fe72dabed303feb5e0d3630b",
+        "currentRowsSha256": "677e8363c9d42d3049a5c7f267b6b9552c8026b453bcc495e125943c6ff6e507",
+        "expectedCombinedRowsSha256": "677e8363c9d42d3049a5c7f267b6b9552c8026b453bcc495e125943c6ff6e507",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-035.json",
+        "ayahCount": 45,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 45,
+        "currentFileSha256": "8e1251058784f08c673aa0a204ca86ea0ccd6205365b595003a772acc5493f3f",
+        "originalPara6FileSha256": "8e1251058784f08c673aa0a204ca86ea0ccd6205365b595003a772acc5493f3f",
+        "newMainPara4FileSha256": "8e1251058784f08c673aa0a204ca86ea0ccd6205365b595003a772acc5493f3f",
+        "currentRowsSha256": "06e6fbf31ea60148045863bd5e0af1af1710173c3e6f8cb0776b6cebae814e29",
+        "expectedCombinedRowsSha256": "06e6fbf31ea60148045863bd5e0af1af1710173c3e6f8cb0776b6cebae814e29",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-036.json",
+        "ayahCount": 83,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 83,
+        "currentFileSha256": "033ce8cf3748ebfb3558e9fafef1fbadbd69cd13cec79b7ff7378f254fba6be0",
+        "originalPara6FileSha256": "033ce8cf3748ebfb3558e9fafef1fbadbd69cd13cec79b7ff7378f254fba6be0",
+        "newMainPara4FileSha256": "033ce8cf3748ebfb3558e9fafef1fbadbd69cd13cec79b7ff7378f254fba6be0",
+        "currentRowsSha256": "56aece3c80f8cb1a903454c7c7fd791daa7689e16d4de7a4b98c74405c2a79d8",
+        "expectedCombinedRowsSha256": "56aece3c80f8cb1a903454c7c7fd791daa7689e16d4de7a4b98c74405c2a79d8",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-037.json",
+        "ayahCount": 182,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 182,
+        "currentFileSha256": "c97ea5e7d339d40496e4969d00f791a7c49f035ff929f41a8c4112c5fb9a34f6",
+        "originalPara6FileSha256": "c97ea5e7d339d40496e4969d00f791a7c49f035ff929f41a8c4112c5fb9a34f6",
+        "newMainPara4FileSha256": "c97ea5e7d339d40496e4969d00f791a7c49f035ff929f41a8c4112c5fb9a34f6",
+        "currentRowsSha256": "ff500edbfcc8da9a512d732ccd25d9f27442ace54a85458783ceabb3d3b472d1",
+        "expectedCombinedRowsSha256": "ff500edbfcc8da9a512d732ccd25d9f27442ace54a85458783ceabb3d3b472d1",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-038.json",
+        "ayahCount": 88,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 88,
+        "currentFileSha256": "84ecf9ff6e1feea64254bdee7eb559a2ef36c763639a12bb36c0e27636ef8456",
+        "originalPara6FileSha256": "84ecf9ff6e1feea64254bdee7eb559a2ef36c763639a12bb36c0e27636ef8456",
+        "newMainPara4FileSha256": "84ecf9ff6e1feea64254bdee7eb559a2ef36c763639a12bb36c0e27636ef8456",
+        "currentRowsSha256": "d7e569af2a2fe15177ac286b28ca00208320372ff0dc9356a9d064c2c42c2f91",
+        "expectedCombinedRowsSha256": "d7e569af2a2fe15177ac286b28ca00208320372ff0dc9356a9d064c2c42c2f91",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-039.json",
+        "ayahCount": 75,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 75,
+        "currentFileSha256": "aca21fc24de4d0b60e5e0b0baf682ecd8c01c6164894ea6cf4bf857f6a84b8f4",
+        "originalPara6FileSha256": "aca21fc24de4d0b60e5e0b0baf682ecd8c01c6164894ea6cf4bf857f6a84b8f4",
+        "newMainPara4FileSha256": "aca21fc24de4d0b60e5e0b0baf682ecd8c01c6164894ea6cf4bf857f6a84b8f4",
+        "currentRowsSha256": "12bbce857abbe1fd2024fde0f2af815cd71ffd423f7aff6beb4287661bb1b512",
+        "expectedCombinedRowsSha256": "12bbce857abbe1fd2024fde0f2af815cd71ffd423f7aff6beb4287661bb1b512",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-040.json",
+        "ayahCount": 85,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 85,
+        "currentFileSha256": "268781152f79c2edb680a80bf23785f1907e5c971ec288fec60967b622d882b2",
+        "originalPara6FileSha256": "268781152f79c2edb680a80bf23785f1907e5c971ec288fec60967b622d882b2",
+        "newMainPara4FileSha256": "268781152f79c2edb680a80bf23785f1907e5c971ec288fec60967b622d882b2",
+        "currentRowsSha256": "a1ebe82c8ea6b8c4099e408e7949924650f143d7c7c9bab5dacb2fef771225c6",
+        "expectedCombinedRowsSha256": "a1ebe82c8ea6b8c4099e408e7949924650f143d7c7c9bab5dacb2fef771225c6",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-041.json",
+        "ayahCount": 54,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 54,
+        "currentFileSha256": "835e362d927807d726034a2e85d79961a09216b8cf2ffb6db7b83ea8f80a4ff0",
+        "originalPara6FileSha256": "835e362d927807d726034a2e85d79961a09216b8cf2ffb6db7b83ea8f80a4ff0",
+        "newMainPara4FileSha256": "835e362d927807d726034a2e85d79961a09216b8cf2ffb6db7b83ea8f80a4ff0",
+        "currentRowsSha256": "b4ddbdd4e9567f9b4c8c896d8c81db8437a834248b3ac07329c23783f3be1468",
+        "expectedCombinedRowsSha256": "b4ddbdd4e9567f9b4c8c896d8c81db8437a834248b3ac07329c23783f3be1468",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-042.json",
+        "ayahCount": 53,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 53,
+        "currentFileSha256": "15dbc135a4bfd1b6d85fc256de4e415d0bb549ea1e0e79fe2491a51d316bdf45",
+        "originalPara6FileSha256": "15dbc135a4bfd1b6d85fc256de4e415d0bb549ea1e0e79fe2491a51d316bdf45",
+        "newMainPara4FileSha256": "15dbc135a4bfd1b6d85fc256de4e415d0bb549ea1e0e79fe2491a51d316bdf45",
+        "currentRowsSha256": "48621b29c5f8c6b728e2903b19b235dc2809d2304ccdb28ba12e99c4c86a85be",
+        "expectedCombinedRowsSha256": "48621b29c5f8c6b728e2903b19b235dc2809d2304ccdb28ba12e99c4c86a85be",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-043.json",
+        "ayahCount": 89,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 89,
+        "currentFileSha256": "45348f19077005782027b938c2b0a2178aaed4bd908d7ad60afc9cf44fdd4b82",
+        "originalPara6FileSha256": "45348f19077005782027b938c2b0a2178aaed4bd908d7ad60afc9cf44fdd4b82",
+        "newMainPara4FileSha256": "45348f19077005782027b938c2b0a2178aaed4bd908d7ad60afc9cf44fdd4b82",
+        "currentRowsSha256": "e62b46fcbd840d20ec71aa79fcd17d8e9df4c152e6500da34c9900218e03e513",
+        "expectedCombinedRowsSha256": "e62b46fcbd840d20ec71aa79fcd17d8e9df4c152e6500da34c9900218e03e513",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-044.json",
+        "ayahCount": 59,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 59,
+        "currentFileSha256": "be60537864e19262bcfbaaa7413953ca554fa8d13e5d3e7341232c7593f326af",
+        "originalPara6FileSha256": "be60537864e19262bcfbaaa7413953ca554fa8d13e5d3e7341232c7593f326af",
+        "newMainPara4FileSha256": "be60537864e19262bcfbaaa7413953ca554fa8d13e5d3e7341232c7593f326af",
+        "currentRowsSha256": "501f1bea4eea4497d9235e7e3ae34035387b75fd1732880e6f8662f925e05946",
+        "expectedCombinedRowsSha256": "501f1bea4eea4497d9235e7e3ae34035387b75fd1732880e6f8662f925e05946",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-045.json",
+        "ayahCount": 37,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 37,
+        "currentFileSha256": "b94de1224a8abb79551c67a26809c87a6d2e5c5c737fe505bea46ccae21beec8",
+        "originalPara6FileSha256": "b94de1224a8abb79551c67a26809c87a6d2e5c5c737fe505bea46ccae21beec8",
+        "newMainPara4FileSha256": "b94de1224a8abb79551c67a26809c87a6d2e5c5c737fe505bea46ccae21beec8",
+        "currentRowsSha256": "2c81edaf268a053c1462e19a7a33691d510bcbbbf278081892e847ee27efd72a",
+        "expectedCombinedRowsSha256": "2c81edaf268a053c1462e19a7a33691d510bcbbbf278081892e847ee27efd72a",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-046.json",
+        "ayahCount": 35,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 35,
+        "currentFileSha256": "478a8df4345cdf817c264745e83c5d7ec686d6647a2923930d77fdc88b8c27e2",
+        "originalPara6FileSha256": "478a8df4345cdf817c264745e83c5d7ec686d6647a2923930d77fdc88b8c27e2",
+        "newMainPara4FileSha256": "478a8df4345cdf817c264745e83c5d7ec686d6647a2923930d77fdc88b8c27e2",
+        "currentRowsSha256": "36e8db124d07478ea3b375c809d325e344b16fc85b45c006e8a42ff812aa122e",
+        "expectedCombinedRowsSha256": "36e8db124d07478ea3b375c809d325e344b16fc85b45c006e8a42ff812aa122e",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-047.json",
+        "ayahCount": 38,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 38,
+        "currentFileSha256": "4628c9d79ef6d524a0ba0c9d7453121dde4e8a3738bbee9e5d1ab88cc655f7c2",
+        "originalPara6FileSha256": "4628c9d79ef6d524a0ba0c9d7453121dde4e8a3738bbee9e5d1ab88cc655f7c2",
+        "newMainPara4FileSha256": "4628c9d79ef6d524a0ba0c9d7453121dde4e8a3738bbee9e5d1ab88cc655f7c2",
+        "currentRowsSha256": "7c0b701f9a11446d0e801b2b4f33773f3902a482198993eac414522a03c78f94",
+        "expectedCombinedRowsSha256": "7c0b701f9a11446d0e801b2b4f33773f3902a482198993eac414522a03c78f94",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-048.json",
+        "ayahCount": 29,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 29,
+        "currentFileSha256": "60d0a0db649a8034b02a9cc26ef74cd6515ffc9a5c507198a7ccb0d119fdf1b3",
+        "originalPara6FileSha256": "60d0a0db649a8034b02a9cc26ef74cd6515ffc9a5c507198a7ccb0d119fdf1b3",
+        "newMainPara4FileSha256": "60d0a0db649a8034b02a9cc26ef74cd6515ffc9a5c507198a7ccb0d119fdf1b3",
+        "currentRowsSha256": "c47d4813fc96f280cf1c2c3580472b2ff44baa1df17a96a9ae9700f609edaaf0",
+        "expectedCombinedRowsSha256": "c47d4813fc96f280cf1c2c3580472b2ff44baa1df17a96a9ae9700f609edaaf0",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-049.json",
+        "ayahCount": 18,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 18,
+        "currentFileSha256": "a8388c007c095173e344b1425cec1a18836010a2f19e3f4d808b02d54230b142",
+        "originalPara6FileSha256": "a8388c007c095173e344b1425cec1a18836010a2f19e3f4d808b02d54230b142",
+        "newMainPara4FileSha256": "a8388c007c095173e344b1425cec1a18836010a2f19e3f4d808b02d54230b142",
+        "currentRowsSha256": "526e98385ebdbd3a864851e60c24e38d51e637456848fea8b4cc99691dfb150b",
+        "expectedCombinedRowsSha256": "526e98385ebdbd3a864851e60c24e38d51e637456848fea8b4cc99691dfb150b",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-050.json",
+        "ayahCount": 45,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 45,
+        "currentFileSha256": "fc014fb0ae0df0769377543a5f63b5e853729ca71d558911781d91f6a84b9ff5",
+        "originalPara6FileSha256": "fc014fb0ae0df0769377543a5f63b5e853729ca71d558911781d91f6a84b9ff5",
+        "newMainPara4FileSha256": "fc014fb0ae0df0769377543a5f63b5e853729ca71d558911781d91f6a84b9ff5",
+        "currentRowsSha256": "71d667e5fe094bf84d9a4f1f5c2d0d3e75646bee72de4624f31047954d8ad6cd",
+        "expectedCombinedRowsSha256": "71d667e5fe094bf84d9a4f1f5c2d0d3e75646bee72de4624f31047954d8ad6cd",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-051.json",
+        "ayahCount": 60,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 60,
+        "currentFileSha256": "4993b5e6d2d3e27282a6f9b77c6d7a2b3f2bdb61dc08efa3e8f0fce64b680c61",
+        "originalPara6FileSha256": "4993b5e6d2d3e27282a6f9b77c6d7a2b3f2bdb61dc08efa3e8f0fce64b680c61",
+        "newMainPara4FileSha256": "4993b5e6d2d3e27282a6f9b77c6d7a2b3f2bdb61dc08efa3e8f0fce64b680c61",
+        "currentRowsSha256": "688ac666c344519c8a255886fff7eb1a4b6553e6279fa09bc60c0735e392a5c7",
+        "expectedCombinedRowsSha256": "688ac666c344519c8a255886fff7eb1a4b6553e6279fa09bc60c0735e392a5c7",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-052.json",
+        "ayahCount": 49,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 49,
+        "currentFileSha256": "f91cdc30dfe43546d7fefa738efef20507f81b76c108e456f4479a3e2b6d0538",
+        "originalPara6FileSha256": "f91cdc30dfe43546d7fefa738efef20507f81b76c108e456f4479a3e2b6d0538",
+        "newMainPara4FileSha256": "f91cdc30dfe43546d7fefa738efef20507f81b76c108e456f4479a3e2b6d0538",
+        "currentRowsSha256": "eabf2e89ae5bd62f3458158e9d81f9e65c4b436e9eec15f81708584c7f5cae41",
+        "expectedCombinedRowsSha256": "eabf2e89ae5bd62f3458158e9d81f9e65c4b436e9eec15f81708584c7f5cae41",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-053.json",
+        "ayahCount": 62,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 62,
+        "currentFileSha256": "8e8a345ccdcc2f0f9dd182e53c878c026af6670b1b653275927782dad88fb9b8",
+        "originalPara6FileSha256": "8e8a345ccdcc2f0f9dd182e53c878c026af6670b1b653275927782dad88fb9b8",
+        "newMainPara4FileSha256": "8e8a345ccdcc2f0f9dd182e53c878c026af6670b1b653275927782dad88fb9b8",
+        "currentRowsSha256": "eae49150eeeecd6ce4f475a32d9693f9b206fb5ef427c8646ef9fea82040bcea",
+        "expectedCombinedRowsSha256": "eae49150eeeecd6ce4f475a32d9693f9b206fb5ef427c8646ef9fea82040bcea",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-054.json",
+        "ayahCount": 55,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 55,
+        "currentFileSha256": "b031b3e83441f12b4573db43907c639309d638293b4bce6b60dbaa2b9a000f9d",
+        "originalPara6FileSha256": "b031b3e83441f12b4573db43907c639309d638293b4bce6b60dbaa2b9a000f9d",
+        "newMainPara4FileSha256": "b031b3e83441f12b4573db43907c639309d638293b4bce6b60dbaa2b9a000f9d",
+        "currentRowsSha256": "8dd820d9ca683d4331b8c8b35385108098783b4fc5eb4cd9c4eece70a1a71f5a",
+        "expectedCombinedRowsSha256": "8dd820d9ca683d4331b8c8b35385108098783b4fc5eb4cd9c4eece70a1a71f5a",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-055.json",
+        "ayahCount": 78,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 78,
+        "currentFileSha256": "5263e57cad5a9157c074296214d79cff95e52448e85e6d89c94e030415d199c8",
+        "originalPara6FileSha256": "5263e57cad5a9157c074296214d79cff95e52448e85e6d89c94e030415d199c8",
+        "newMainPara4FileSha256": "5263e57cad5a9157c074296214d79cff95e52448e85e6d89c94e030415d199c8",
+        "currentRowsSha256": "e0b3b81882ad25dadd91cd30dde6c12d00cabb2a2acc57462f04b53ea7b47ff3",
+        "expectedCombinedRowsSha256": "e0b3b81882ad25dadd91cd30dde6c12d00cabb2a2acc57462f04b53ea7b47ff3",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-056.json",
+        "ayahCount": 96,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 96,
+        "currentFileSha256": "3a53c49183d666e1ea6bf9a5c5f8ba0e81b5737ecb4254f6273ebd682258c09c",
+        "originalPara6FileSha256": "3a53c49183d666e1ea6bf9a5c5f8ba0e81b5737ecb4254f6273ebd682258c09c",
+        "newMainPara4FileSha256": "3a53c49183d666e1ea6bf9a5c5f8ba0e81b5737ecb4254f6273ebd682258c09c",
+        "currentRowsSha256": "f13f824fef9169c175d2e3efee7ddefb3a09bcefdfac022ae558d731b2738f46",
+        "expectedCombinedRowsSha256": "f13f824fef9169c175d2e3efee7ddefb3a09bcefdfac022ae558d731b2738f46",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-057.json",
+        "ayahCount": 29,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 29,
+        "currentFileSha256": "20f12648a3e8556d71970720c2c81342de3cab6e5c7d3e72b428884ecb8ac3b9",
+        "originalPara6FileSha256": "20f12648a3e8556d71970720c2c81342de3cab6e5c7d3e72b428884ecb8ac3b9",
+        "newMainPara4FileSha256": "20f12648a3e8556d71970720c2c81342de3cab6e5c7d3e72b428884ecb8ac3b9",
+        "currentRowsSha256": "582fc6119566968a6e7b042cbca588857e56416403636251a60e375df75927c3",
+        "expectedCombinedRowsSha256": "582fc6119566968a6e7b042cbca588857e56416403636251a60e375df75927c3",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-058.json",
+        "ayahCount": 22,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 22,
+        "currentFileSha256": "8cd2ec908da7490f47be5c80da334393a6efe78b4f9ecd03aed6e851e5e08d25",
+        "originalPara6FileSha256": "8cd2ec908da7490f47be5c80da334393a6efe78b4f9ecd03aed6e851e5e08d25",
+        "newMainPara4FileSha256": "8cd2ec908da7490f47be5c80da334393a6efe78b4f9ecd03aed6e851e5e08d25",
+        "currentRowsSha256": "fac3721a06275ef0896eed508ac7238de0ea73f9bfef5b70eddf9f15b50a5251",
+        "expectedCombinedRowsSha256": "fac3721a06275ef0896eed508ac7238de0ea73f9bfef5b70eddf9f15b50a5251",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-059.json",
+        "ayahCount": 24,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 24,
+        "currentFileSha256": "2265e533757c4856e0e97ae4c6739c4f5df1c5ecf6c65010e7081cdf495d8cab",
+        "originalPara6FileSha256": "2265e533757c4856e0e97ae4c6739c4f5df1c5ecf6c65010e7081cdf495d8cab",
+        "newMainPara4FileSha256": "2265e533757c4856e0e97ae4c6739c4f5df1c5ecf6c65010e7081cdf495d8cab",
+        "currentRowsSha256": "01b5c161395a190f6527cc51d54595811a2b87d9d40f65001d28d53c7116d6d3",
+        "expectedCombinedRowsSha256": "01b5c161395a190f6527cc51d54595811a2b87d9d40f65001d28d53c7116d6d3",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-060.json",
+        "ayahCount": 13,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 13,
+        "currentFileSha256": "9cfa07ad1d1e070d52aefc94a169075e553dd096ebbef163206f091a97b5ac17",
+        "originalPara6FileSha256": "9cfa07ad1d1e070d52aefc94a169075e553dd096ebbef163206f091a97b5ac17",
+        "newMainPara4FileSha256": "9cfa07ad1d1e070d52aefc94a169075e553dd096ebbef163206f091a97b5ac17",
+        "currentRowsSha256": "f1d293025770b36b4b75b44508c814337981cc75963760b4153e5c07398eb63a",
+        "expectedCombinedRowsSha256": "f1d293025770b36b4b75b44508c814337981cc75963760b4153e5c07398eb63a",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-061.json",
+        "ayahCount": 14,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 14,
+        "currentFileSha256": "93a25b01861977f0a0fa966c0b3c484bd2190833b7fc35560f8b209c6b4347d2",
+        "originalPara6FileSha256": "93a25b01861977f0a0fa966c0b3c484bd2190833b7fc35560f8b209c6b4347d2",
+        "newMainPara4FileSha256": "93a25b01861977f0a0fa966c0b3c484bd2190833b7fc35560f8b209c6b4347d2",
+        "currentRowsSha256": "03e244c4c1c1a5231752479d0c17e0b60df3627e4b3c123c4ce9f9c0922b2ab5",
+        "expectedCombinedRowsSha256": "03e244c4c1c1a5231752479d0c17e0b60df3627e4b3c123c4ce9f9c0922b2ab5",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-062.json",
+        "ayahCount": 11,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 11,
+        "currentFileSha256": "8ff8f547db7607787b45eb860fbc32bfa267c867a09c92a52383b70f3e5917d4",
+        "originalPara6FileSha256": "8ff8f547db7607787b45eb860fbc32bfa267c867a09c92a52383b70f3e5917d4",
+        "newMainPara4FileSha256": "8ff8f547db7607787b45eb860fbc32bfa267c867a09c92a52383b70f3e5917d4",
+        "currentRowsSha256": "f26e1e7de1c79323ad7b1c14914bff71581a6602b426af038abcd784ff92f70d",
+        "expectedCombinedRowsSha256": "f26e1e7de1c79323ad7b1c14914bff71581a6602b426af038abcd784ff92f70d",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-063.json",
+        "ayahCount": 11,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 11,
+        "currentFileSha256": "727e505f9c5889aad8c56cada1aa8b0177da41632ac3369840a91aecd0930798",
+        "originalPara6FileSha256": "727e505f9c5889aad8c56cada1aa8b0177da41632ac3369840a91aecd0930798",
+        "newMainPara4FileSha256": "727e505f9c5889aad8c56cada1aa8b0177da41632ac3369840a91aecd0930798",
+        "currentRowsSha256": "f62458dad5c54a6637eb2d86c7251525145750c7abab2e50220c0718e4cb51b3",
+        "expectedCombinedRowsSha256": "f62458dad5c54a6637eb2d86c7251525145750c7abab2e50220c0718e4cb51b3",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-064.json",
+        "ayahCount": 18,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 18,
+        "currentFileSha256": "7107a2ad666d5c411bb6876958b225cf4a897fb711f15d48343feefb2f2ce625",
+        "originalPara6FileSha256": "7107a2ad666d5c411bb6876958b225cf4a897fb711f15d48343feefb2f2ce625",
+        "newMainPara4FileSha256": "7107a2ad666d5c411bb6876958b225cf4a897fb711f15d48343feefb2f2ce625",
+        "currentRowsSha256": "91b72f0b724c412dc1d76a9c33c5e0fdff969f65086f8d50ec08b9276daa3e6d",
+        "expectedCombinedRowsSha256": "91b72f0b724c412dc1d76a9c33c5e0fdff969f65086f8d50ec08b9276daa3e6d",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-065.json",
+        "ayahCount": 12,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 12,
+        "currentFileSha256": "682801a7d81425d6b0c5db23fc9d61fecd6c91011c600db646721237c1434300",
+        "originalPara6FileSha256": "682801a7d81425d6b0c5db23fc9d61fecd6c91011c600db646721237c1434300",
+        "newMainPara4FileSha256": "682801a7d81425d6b0c5db23fc9d61fecd6c91011c600db646721237c1434300",
+        "currentRowsSha256": "fc9d2dabff80932c922796d285564816762122901e9f7d0563afecc4de633e70",
+        "expectedCombinedRowsSha256": "fc9d2dabff80932c922796d285564816762122901e9f7d0563afecc4de633e70",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-066.json",
+        "ayahCount": 12,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 12,
+        "currentFileSha256": "e5f4309feb514b4e94f615e81099e7be2dabfbdae2ffdf34f81574aaeaa92ab1",
+        "originalPara6FileSha256": "e5f4309feb514b4e94f615e81099e7be2dabfbdae2ffdf34f81574aaeaa92ab1",
+        "newMainPara4FileSha256": "e5f4309feb514b4e94f615e81099e7be2dabfbdae2ffdf34f81574aaeaa92ab1",
+        "currentRowsSha256": "ba524b100f971824559b3446d660d959a826b31291e09214c83a1b126f9a4422",
+        "expectedCombinedRowsSha256": "ba524b100f971824559b3446d660d959a826b31291e09214c83a1b126f9a4422",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-067.json",
+        "ayahCount": 30,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 30,
+        "currentFileSha256": "20d7c206fd7061a1a1427a997d7365582a82c1ac05c231244ce5e2c94fbbbfb8",
+        "originalPara6FileSha256": "20d7c206fd7061a1a1427a997d7365582a82c1ac05c231244ce5e2c94fbbbfb8",
+        "newMainPara4FileSha256": "20d7c206fd7061a1a1427a997d7365582a82c1ac05c231244ce5e2c94fbbbfb8",
+        "currentRowsSha256": "50fd197ae1f8efcba1f2e8e45f61193cc797387c1d77a1eb022550f696e4f32e",
+        "expectedCombinedRowsSha256": "50fd197ae1f8efcba1f2e8e45f61193cc797387c1d77a1eb022550f696e4f32e",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-068.json",
+        "ayahCount": 52,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 52,
+        "currentFileSha256": "bb3a5759e7694b162b23cc7081276086817400864fa29b65ea48281eaa510871",
+        "originalPara6FileSha256": "bb3a5759e7694b162b23cc7081276086817400864fa29b65ea48281eaa510871",
+        "newMainPara4FileSha256": "bb3a5759e7694b162b23cc7081276086817400864fa29b65ea48281eaa510871",
+        "currentRowsSha256": "38f5a013224d9c637c8e385f247a14e4efa3f653c92718fe399e9dd7b8be8a46",
+        "expectedCombinedRowsSha256": "38f5a013224d9c637c8e385f247a14e4efa3f653c92718fe399e9dd7b8be8a46",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-069.json",
+        "ayahCount": 52,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 52,
+        "currentFileSha256": "052b2c586bbca0a918912c5b47b307f175c8220aba2fa78c8975e0736d904fb2",
+        "originalPara6FileSha256": "052b2c586bbca0a918912c5b47b307f175c8220aba2fa78c8975e0736d904fb2",
+        "newMainPara4FileSha256": "052b2c586bbca0a918912c5b47b307f175c8220aba2fa78c8975e0736d904fb2",
+        "currentRowsSha256": "b6f6cb20dcf0559f7856db5d2bf898c9b593525311622326aeb58e9a7c682b1d",
+        "expectedCombinedRowsSha256": "b6f6cb20dcf0559f7856db5d2bf898c9b593525311622326aeb58e9a7c682b1d",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-070.json",
+        "ayahCount": 44,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 44,
+        "currentFileSha256": "45b8e5e7dd165f3bfce5bbc309f1f5f4be205183e74a5d147fa76b1843f600b7",
+        "originalPara6FileSha256": "45b8e5e7dd165f3bfce5bbc309f1f5f4be205183e74a5d147fa76b1843f600b7",
+        "newMainPara4FileSha256": "45b8e5e7dd165f3bfce5bbc309f1f5f4be205183e74a5d147fa76b1843f600b7",
+        "currentRowsSha256": "71dbcf60d42ba86dec5ac010430b86d8b2f6f3d20728a2df206f61d2d9ece7c6",
+        "expectedCombinedRowsSha256": "71dbcf60d42ba86dec5ac010430b86d8b2f6f3d20728a2df206f61d2d9ece7c6",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-071.json",
+        "ayahCount": 28,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 28,
+        "currentFileSha256": "c85ae4c22bfa4971edf1fe6b2fc6dc248596f463a6789b71849c9c3d9122f7dc",
+        "originalPara6FileSha256": "c85ae4c22bfa4971edf1fe6b2fc6dc248596f463a6789b71849c9c3d9122f7dc",
+        "newMainPara4FileSha256": "c85ae4c22bfa4971edf1fe6b2fc6dc248596f463a6789b71849c9c3d9122f7dc",
+        "currentRowsSha256": "d80cfdf5531ab70f703a43a97468c8059fdce9c00782372dc632089550de25c0",
+        "expectedCombinedRowsSha256": "d80cfdf5531ab70f703a43a97468c8059fdce9c00782372dc632089550de25c0",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-072.json",
+        "ayahCount": 28,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 28,
+        "currentFileSha256": "eac88813d9003e1e3344dc7548dd7fde512cda9df50e80a9a1bb4bad027ff28f",
+        "originalPara6FileSha256": "eac88813d9003e1e3344dc7548dd7fde512cda9df50e80a9a1bb4bad027ff28f",
+        "newMainPara4FileSha256": "eac88813d9003e1e3344dc7548dd7fde512cda9df50e80a9a1bb4bad027ff28f",
+        "currentRowsSha256": "7d69f7eaf6198c860670fe7a0b4f3a53dd009d3427abbcff9fc7d59399655f08",
+        "expectedCombinedRowsSha256": "7d69f7eaf6198c860670fe7a0b4f3a53dd009d3427abbcff9fc7d59399655f08",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-073.json",
+        "ayahCount": 20,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 20,
+        "currentFileSha256": "2baa0861767969aaa5b9de2f97aed3aede22e0d4a8be00ab308f26eabbf8747f",
+        "originalPara6FileSha256": "2baa0861767969aaa5b9de2f97aed3aede22e0d4a8be00ab308f26eabbf8747f",
+        "newMainPara4FileSha256": "2baa0861767969aaa5b9de2f97aed3aede22e0d4a8be00ab308f26eabbf8747f",
+        "currentRowsSha256": "53f18532fa87131711f7103e494ea75c148b337a29dc2f0d41b63e71f343b033",
+        "expectedCombinedRowsSha256": "53f18532fa87131711f7103e494ea75c148b337a29dc2f0d41b63e71f343b033",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-074.json",
+        "ayahCount": 56,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 56,
+        "currentFileSha256": "c87fb425e49d13bc121f8d0d6d8e9191c296b0e9cf746146eb9db766c5a3f26e",
+        "originalPara6FileSha256": "c87fb425e49d13bc121f8d0d6d8e9191c296b0e9cf746146eb9db766c5a3f26e",
+        "newMainPara4FileSha256": "c87fb425e49d13bc121f8d0d6d8e9191c296b0e9cf746146eb9db766c5a3f26e",
+        "currentRowsSha256": "8126496b8c612658765daa6e69e14d0966593fe824dedd24706591d0e88c0de3",
+        "expectedCombinedRowsSha256": "8126496b8c612658765daa6e69e14d0966593fe824dedd24706591d0e88c0de3",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-075.json",
+        "ayahCount": 40,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 40,
+        "currentFileSha256": "593bc26b1482542059ac516f418c924e026f9fb1a81e041c27e29dc3bc4663d0",
+        "originalPara6FileSha256": "593bc26b1482542059ac516f418c924e026f9fb1a81e041c27e29dc3bc4663d0",
+        "newMainPara4FileSha256": "593bc26b1482542059ac516f418c924e026f9fb1a81e041c27e29dc3bc4663d0",
+        "currentRowsSha256": "f8c9a624133a44da28033677ada2d081cdc5af33e65a77dfd52ba75372b6ff0b",
+        "expectedCombinedRowsSha256": "f8c9a624133a44da28033677ada2d081cdc5af33e65a77dfd52ba75372b6ff0b",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-076.json",
+        "ayahCount": 31,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 31,
+        "currentFileSha256": "b330533a2ed022a968c0e0d82c4ced03d5258d82a04943e496ad702e93a09888",
+        "originalPara6FileSha256": "b330533a2ed022a968c0e0d82c4ced03d5258d82a04943e496ad702e93a09888",
+        "newMainPara4FileSha256": "b330533a2ed022a968c0e0d82c4ced03d5258d82a04943e496ad702e93a09888",
+        "currentRowsSha256": "41d4d7a7ef0cae40da158d77da6eebf51de1aefd062bc48faf85e42805a45bb7",
+        "expectedCombinedRowsSha256": "41d4d7a7ef0cae40da158d77da6eebf51de1aefd062bc48faf85e42805a45bb7",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-077.json",
+        "ayahCount": 50,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 50,
+        "currentFileSha256": "ab0cf74548fc66441fa9708a13b45951d1afb3e7d2be93e9bfcbaf99ec277af6",
+        "originalPara6FileSha256": "ab0cf74548fc66441fa9708a13b45951d1afb3e7d2be93e9bfcbaf99ec277af6",
+        "newMainPara4FileSha256": "ab0cf74548fc66441fa9708a13b45951d1afb3e7d2be93e9bfcbaf99ec277af6",
+        "currentRowsSha256": "e1bf926b022dc1bf0912f5789a46a922a5248ecd10e2bd900ef452480eb31eeb",
+        "expectedCombinedRowsSha256": "e1bf926b022dc1bf0912f5789a46a922a5248ecd10e2bd900ef452480eb31eeb",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-078.json",
+        "ayahCount": 40,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 40,
+        "currentFileSha256": "fe9b8492bb2a0fc17fb97b02fd5930f3b35cd1ce5cc2a59f4503bb8a9e5949bb",
+        "originalPara6FileSha256": "fe9b8492bb2a0fc17fb97b02fd5930f3b35cd1ce5cc2a59f4503bb8a9e5949bb",
+        "newMainPara4FileSha256": "fe9b8492bb2a0fc17fb97b02fd5930f3b35cd1ce5cc2a59f4503bb8a9e5949bb",
+        "currentRowsSha256": "b09c22807df5301f32ca52677874169bedf2a53604b15f5d2894c6a6ed44eacf",
+        "expectedCombinedRowsSha256": "b09c22807df5301f32ca52677874169bedf2a53604b15f5d2894c6a6ed44eacf",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-079.json",
+        "ayahCount": 46,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 46,
+        "currentFileSha256": "218412bf18498172d01dedd74c66dc1a0b41fc574da05b6573c7bdbd18938b3a",
+        "originalPara6FileSha256": "218412bf18498172d01dedd74c66dc1a0b41fc574da05b6573c7bdbd18938b3a",
+        "newMainPara4FileSha256": "218412bf18498172d01dedd74c66dc1a0b41fc574da05b6573c7bdbd18938b3a",
+        "currentRowsSha256": "a26996b9d0e1e846d5985cb6afbbf87ee49ff26d8e497375c48da12ba58f965f",
+        "expectedCombinedRowsSha256": "a26996b9d0e1e846d5985cb6afbbf87ee49ff26d8e497375c48da12ba58f965f",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-080.json",
+        "ayahCount": 42,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 42,
+        "currentFileSha256": "116d451425e879546a3e55af06b83a1954595e6c93396cbc9514856e5448b039",
+        "originalPara6FileSha256": "116d451425e879546a3e55af06b83a1954595e6c93396cbc9514856e5448b039",
+        "newMainPara4FileSha256": "116d451425e879546a3e55af06b83a1954595e6c93396cbc9514856e5448b039",
+        "currentRowsSha256": "063f0e862ad496e9ff0f1a74e8a831a3131ecdd52fc27c356f0770ed107dca21",
+        "expectedCombinedRowsSha256": "063f0e862ad496e9ff0f1a74e8a831a3131ecdd52fc27c356f0770ed107dca21",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-081.json",
+        "ayahCount": 29,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 29,
+        "currentFileSha256": "2ffab6b04fb1c8f447dbaf0c4d209d762a9c568497ae1c45bf6c2549f417334a",
+        "originalPara6FileSha256": "2ffab6b04fb1c8f447dbaf0c4d209d762a9c568497ae1c45bf6c2549f417334a",
+        "newMainPara4FileSha256": "2ffab6b04fb1c8f447dbaf0c4d209d762a9c568497ae1c45bf6c2549f417334a",
+        "currentRowsSha256": "19b8f23b806e3a00c0e23502ed8cf0a5023b47b568c156369a0856a300023b80",
+        "expectedCombinedRowsSha256": "19b8f23b806e3a00c0e23502ed8cf0a5023b47b568c156369a0856a300023b80",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-082.json",
+        "ayahCount": 19,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 19,
+        "currentFileSha256": "06b0afdff2c44b3a696441da19dfb709060cdf64497661c923ce7655abd233be",
+        "originalPara6FileSha256": "06b0afdff2c44b3a696441da19dfb709060cdf64497661c923ce7655abd233be",
+        "newMainPara4FileSha256": "06b0afdff2c44b3a696441da19dfb709060cdf64497661c923ce7655abd233be",
+        "currentRowsSha256": "7f51b3a21fad560b3b64b4260f5af7cc8d80a13caaba0832ae004f538dc1b285",
+        "expectedCombinedRowsSha256": "7f51b3a21fad560b3b64b4260f5af7cc8d80a13caaba0832ae004f538dc1b285",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-083.json",
+        "ayahCount": 36,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 36,
+        "currentFileSha256": "e89717144e81e3fca8b94e015a674e5878e9b7995c5ccbd709228629ecbb4010",
+        "originalPara6FileSha256": "e89717144e81e3fca8b94e015a674e5878e9b7995c5ccbd709228629ecbb4010",
+        "newMainPara4FileSha256": "e89717144e81e3fca8b94e015a674e5878e9b7995c5ccbd709228629ecbb4010",
+        "currentRowsSha256": "4f7e4a2193dc20b2e32b0060f0811ce4576bf3e8d6ceef4fe5b4f47dc6d72499",
+        "expectedCombinedRowsSha256": "4f7e4a2193dc20b2e32b0060f0811ce4576bf3e8d6ceef4fe5b4f47dc6d72499",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-084.json",
+        "ayahCount": 25,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 25,
+        "currentFileSha256": "735545c3e703467a29f50a15b2ac710ada5407bd0861a16ce58b5cf5a93edd44",
+        "originalPara6FileSha256": "735545c3e703467a29f50a15b2ac710ada5407bd0861a16ce58b5cf5a93edd44",
+        "newMainPara4FileSha256": "735545c3e703467a29f50a15b2ac710ada5407bd0861a16ce58b5cf5a93edd44",
+        "currentRowsSha256": "1b0584115b890baa77f8e79a5830b4c143b474ad3f51e2ee203b749466bdbc49",
+        "expectedCombinedRowsSha256": "1b0584115b890baa77f8e79a5830b4c143b474ad3f51e2ee203b749466bdbc49",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-085.json",
+        "ayahCount": 22,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 22,
+        "currentFileSha256": "eb347e3b028498c1da5a874fd03c06ecee0dc6d24ad48284625f04302ad5cfe9",
+        "originalPara6FileSha256": "eb347e3b028498c1da5a874fd03c06ecee0dc6d24ad48284625f04302ad5cfe9",
+        "newMainPara4FileSha256": "eb347e3b028498c1da5a874fd03c06ecee0dc6d24ad48284625f04302ad5cfe9",
+        "currentRowsSha256": "f46c047dde8ad2bf7f032b5f5151349395de8152ea880da2e438ab15a29613df",
+        "expectedCombinedRowsSha256": "f46c047dde8ad2bf7f032b5f5151349395de8152ea880da2e438ab15a29613df",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-086.json",
+        "ayahCount": 17,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 17,
+        "currentFileSha256": "056818ff088939b3ae1c26685cbd4cd659c598a12436a0d0f4c7329c180ca663",
+        "originalPara6FileSha256": "056818ff088939b3ae1c26685cbd4cd659c598a12436a0d0f4c7329c180ca663",
+        "newMainPara4FileSha256": "056818ff088939b3ae1c26685cbd4cd659c598a12436a0d0f4c7329c180ca663",
+        "currentRowsSha256": "6a484f75d442e07e06cef50b4a1b42984d6aff186612cb90a6691d91c5b2fe46",
+        "expectedCombinedRowsSha256": "6a484f75d442e07e06cef50b4a1b42984d6aff186612cb90a6691d91c5b2fe46",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-087.json",
+        "ayahCount": 19,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 19,
+        "currentFileSha256": "ad08f4d12f3bfcbe2064bf06b0a009e39adecc9f60730c18f68c72fdd0412c66",
+        "originalPara6FileSha256": "ad08f4d12f3bfcbe2064bf06b0a009e39adecc9f60730c18f68c72fdd0412c66",
+        "newMainPara4FileSha256": "ad08f4d12f3bfcbe2064bf06b0a009e39adecc9f60730c18f68c72fdd0412c66",
+        "currentRowsSha256": "11c2d168c107519d8282b4df7a88ecd307c9ca62519f4562a3bac147adb72cbb",
+        "expectedCombinedRowsSha256": "11c2d168c107519d8282b4df7a88ecd307c9ca62519f4562a3bac147adb72cbb",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-088.json",
+        "ayahCount": 26,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 26,
+        "currentFileSha256": "d143561eb5edd311219d3d9763c2181ef46355f6aa44cb6660045ecfb8569426",
+        "originalPara6FileSha256": "d143561eb5edd311219d3d9763c2181ef46355f6aa44cb6660045ecfb8569426",
+        "newMainPara4FileSha256": "d143561eb5edd311219d3d9763c2181ef46355f6aa44cb6660045ecfb8569426",
+        "currentRowsSha256": "3a69537ccc4c7722f5c9d650eccfe2046be651865324427ea636b19b67fe9399",
+        "expectedCombinedRowsSha256": "3a69537ccc4c7722f5c9d650eccfe2046be651865324427ea636b19b67fe9399",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-089.json",
+        "ayahCount": 30,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 30,
+        "currentFileSha256": "14761fbb03aa9cd0877e1c5ad9b693ce4692708f5bb87b22df4faf375e6c0672",
+        "originalPara6FileSha256": "14761fbb03aa9cd0877e1c5ad9b693ce4692708f5bb87b22df4faf375e6c0672",
+        "newMainPara4FileSha256": "14761fbb03aa9cd0877e1c5ad9b693ce4692708f5bb87b22df4faf375e6c0672",
+        "currentRowsSha256": "123dc7d02c4f54810f9e98fcd2a05ae4eb2046b6fe786958a4e86fbd8e239a97",
+        "expectedCombinedRowsSha256": "123dc7d02c4f54810f9e98fcd2a05ae4eb2046b6fe786958a4e86fbd8e239a97",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-090.json",
+        "ayahCount": 20,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 20,
+        "currentFileSha256": "f48cde73dcde5df43eaba82a5baa9f421b70c0999edbda768ba02b8cf353fc88",
+        "originalPara6FileSha256": "f48cde73dcde5df43eaba82a5baa9f421b70c0999edbda768ba02b8cf353fc88",
+        "newMainPara4FileSha256": "f48cde73dcde5df43eaba82a5baa9f421b70c0999edbda768ba02b8cf353fc88",
+        "currentRowsSha256": "585423239c359e5c6e5604a8111ebf2ce33fe823eb84bf01e2941bd48f2c4dd4",
+        "expectedCombinedRowsSha256": "585423239c359e5c6e5604a8111ebf2ce33fe823eb84bf01e2941bd48f2c4dd4",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-091.json",
+        "ayahCount": 15,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 15,
+        "currentFileSha256": "6f7bf7be364d001d6628edcb03c305c7dc3a3af1da115e30feae00768e9643ae",
+        "originalPara6FileSha256": "6f7bf7be364d001d6628edcb03c305c7dc3a3af1da115e30feae00768e9643ae",
+        "newMainPara4FileSha256": "6f7bf7be364d001d6628edcb03c305c7dc3a3af1da115e30feae00768e9643ae",
+        "currentRowsSha256": "a743f556a5f60ddeaf1b26db1078bfa72d4e5e130c3d68e8e5295dfd9c808ee4",
+        "expectedCombinedRowsSha256": "a743f556a5f60ddeaf1b26db1078bfa72d4e5e130c3d68e8e5295dfd9c808ee4",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-092.json",
+        "ayahCount": 21,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 21,
+        "currentFileSha256": "5f42eddcfb7dd1738e03ba33f6961f32406edfebe92856ac9467b3346e31cc36",
+        "originalPara6FileSha256": "5f42eddcfb7dd1738e03ba33f6961f32406edfebe92856ac9467b3346e31cc36",
+        "newMainPara4FileSha256": "5f42eddcfb7dd1738e03ba33f6961f32406edfebe92856ac9467b3346e31cc36",
+        "currentRowsSha256": "5ab36657c8e697ec8c82ceb17fa8565064f340ef970eaa9f7435b913e61f7428",
+        "expectedCombinedRowsSha256": "5ab36657c8e697ec8c82ceb17fa8565064f340ef970eaa9f7435b913e61f7428",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-093.json",
+        "ayahCount": 11,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 11,
+        "currentFileSha256": "0ddb46507c3095863e294cf61c9ea581312d5c6d7929d367b776064442e510fa",
+        "originalPara6FileSha256": "0ddb46507c3095863e294cf61c9ea581312d5c6d7929d367b776064442e510fa",
+        "newMainPara4FileSha256": "0ddb46507c3095863e294cf61c9ea581312d5c6d7929d367b776064442e510fa",
+        "currentRowsSha256": "f601c63a374d7814a0063e114851e526c48b2d9d2f9590009fc968a8ec446ebd",
+        "expectedCombinedRowsSha256": "f601c63a374d7814a0063e114851e526c48b2d9d2f9590009fc968a8ec446ebd",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-094.json",
+        "ayahCount": 8,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 8,
+        "currentFileSha256": "47793b0bd4acc51465f71be4d4bff7a7b2ae9f8e9653bf6a172ce4f137ec246b",
+        "originalPara6FileSha256": "47793b0bd4acc51465f71be4d4bff7a7b2ae9f8e9653bf6a172ce4f137ec246b",
+        "newMainPara4FileSha256": "47793b0bd4acc51465f71be4d4bff7a7b2ae9f8e9653bf6a172ce4f137ec246b",
+        "currentRowsSha256": "67c14bcb1d4e6fb3e0099e2019bbac02e0d9daefc4ed313105f6aa54cb070644",
+        "expectedCombinedRowsSha256": "67c14bcb1d4e6fb3e0099e2019bbac02e0d9daefc4ed313105f6aa54cb070644",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-095.json",
+        "ayahCount": 8,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 8,
+        "currentFileSha256": "38c11b8604937693a4a8fc97027011224550dde4066d0bd46aa7e79b9099d7d6",
+        "originalPara6FileSha256": "38c11b8604937693a4a8fc97027011224550dde4066d0bd46aa7e79b9099d7d6",
+        "newMainPara4FileSha256": "38c11b8604937693a4a8fc97027011224550dde4066d0bd46aa7e79b9099d7d6",
+        "currentRowsSha256": "51a8486616888c5bd5e3fbedd6c157fc4d651198c038254e12e01c1bd9311f94",
+        "expectedCombinedRowsSha256": "51a8486616888c5bd5e3fbedd6c157fc4d651198c038254e12e01c1bd9311f94",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-096.json",
+        "ayahCount": 19,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 19,
+        "currentFileSha256": "c90daaf5794ad37392b158d2f510584c5cdb0cd565e655427c9722564e71218f",
+        "originalPara6FileSha256": "c90daaf5794ad37392b158d2f510584c5cdb0cd565e655427c9722564e71218f",
+        "newMainPara4FileSha256": "c90daaf5794ad37392b158d2f510584c5cdb0cd565e655427c9722564e71218f",
+        "currentRowsSha256": "7d3c33ccb27186b1d9f36d4217539ec1680206a12ac77a671902250f5a122686",
+        "expectedCombinedRowsSha256": "7d3c33ccb27186b1d9f36d4217539ec1680206a12ac77a671902250f5a122686",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-097.json",
+        "ayahCount": 5,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 5,
+        "currentFileSha256": "da533a338fc639c8ac737aeb3359d88f16bc89820c0eaa7d89864085e79ccbde",
+        "originalPara6FileSha256": "da533a338fc639c8ac737aeb3359d88f16bc89820c0eaa7d89864085e79ccbde",
+        "newMainPara4FileSha256": "da533a338fc639c8ac737aeb3359d88f16bc89820c0eaa7d89864085e79ccbde",
+        "currentRowsSha256": "9a84f913d705b215c0f9d9d9c723b8b988dbbd57d83f8594ab2020f0d75ef2b2",
+        "expectedCombinedRowsSha256": "9a84f913d705b215c0f9d9d9c723b8b988dbbd57d83f8594ab2020f0d75ef2b2",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-098.json",
+        "ayahCount": 8,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 8,
+        "currentFileSha256": "31a78c5207a52926524a066d879ec50b3785a59cf8f1ed339f78d62652c4f8e1",
+        "originalPara6FileSha256": "31a78c5207a52926524a066d879ec50b3785a59cf8f1ed339f78d62652c4f8e1",
+        "newMainPara4FileSha256": "31a78c5207a52926524a066d879ec50b3785a59cf8f1ed339f78d62652c4f8e1",
+        "currentRowsSha256": "63092931358809f3a8cf07556bfdc93120fb3b729b37f9154030d23b714834c7",
+        "expectedCombinedRowsSha256": "63092931358809f3a8cf07556bfdc93120fb3b729b37f9154030d23b714834c7",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-099.json",
+        "ayahCount": 8,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 8,
+        "currentFileSha256": "55c8913edd9a49d12ad7d3466060fd1c27ca4283eed1c5b4a65486555ae986d3",
+        "originalPara6FileSha256": "55c8913edd9a49d12ad7d3466060fd1c27ca4283eed1c5b4a65486555ae986d3",
+        "newMainPara4FileSha256": "55c8913edd9a49d12ad7d3466060fd1c27ca4283eed1c5b4a65486555ae986d3",
+        "currentRowsSha256": "0b1da223d5e80ab74ac2603826b27558c450fa1ff2f7b7ae0fad6048cfad0877",
+        "expectedCombinedRowsSha256": "0b1da223d5e80ab74ac2603826b27558c450fa1ff2f7b7ae0fad6048cfad0877",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-100.json",
+        "ayahCount": 11,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 11,
+        "currentFileSha256": "ab476bccb99704234d6a7b79398f028f654b7883d947693baf4b2f67554d56b3",
+        "originalPara6FileSha256": "ab476bccb99704234d6a7b79398f028f654b7883d947693baf4b2f67554d56b3",
+        "newMainPara4FileSha256": "ab476bccb99704234d6a7b79398f028f654b7883d947693baf4b2f67554d56b3",
+        "currentRowsSha256": "f2033efea381409217a1226a715d23f2f6f89ea0433f194e25659cba9a0a86fd",
+        "expectedCombinedRowsSha256": "f2033efea381409217a1226a715d23f2f6f89ea0433f194e25659cba9a0a86fd",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-101.json",
+        "ayahCount": 11,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 11,
+        "currentFileSha256": "9fe629b2f977591465e0f97e021e7b4ce9df4b87123f45cfd569f3a336d82369",
+        "originalPara6FileSha256": "9fe629b2f977591465e0f97e021e7b4ce9df4b87123f45cfd569f3a336d82369",
+        "newMainPara4FileSha256": "9fe629b2f977591465e0f97e021e7b4ce9df4b87123f45cfd569f3a336d82369",
+        "currentRowsSha256": "22b8beaf008827782007dd386d8160c1b3273c8dde498f1ec646bf410af2e2fe",
+        "expectedCombinedRowsSha256": "22b8beaf008827782007dd386d8160c1b3273c8dde498f1ec646bf410af2e2fe",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-102.json",
+        "ayahCount": 8,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 8,
+        "currentFileSha256": "e4f1ed6f094f08d328a7372dfca522becd0ce02a4aacf6e25cd5fea2e894d2cb",
+        "originalPara6FileSha256": "e4f1ed6f094f08d328a7372dfca522becd0ce02a4aacf6e25cd5fea2e894d2cb",
+        "newMainPara4FileSha256": "e4f1ed6f094f08d328a7372dfca522becd0ce02a4aacf6e25cd5fea2e894d2cb",
+        "currentRowsSha256": "ee8cf19ea7b70563ac69f7b94c50182d113a1e00eb1a462cb3e9c7901f5ce3fa",
+        "expectedCombinedRowsSha256": "ee8cf19ea7b70563ac69f7b94c50182d113a1e00eb1a462cb3e9c7901f5ce3fa",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-103.json",
+        "ayahCount": 3,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 3,
+        "currentFileSha256": "9c79b2efecef42b7a8998e37ef96c223ecb39a9c18802e3e59a9efb96d1ddc82",
+        "originalPara6FileSha256": "9c79b2efecef42b7a8998e37ef96c223ecb39a9c18802e3e59a9efb96d1ddc82",
+        "newMainPara4FileSha256": "9c79b2efecef42b7a8998e37ef96c223ecb39a9c18802e3e59a9efb96d1ddc82",
+        "currentRowsSha256": "b25f72643c64823e0c25b471e518ffee4a8cbe569c906f9e2f2761b1260cb879",
+        "expectedCombinedRowsSha256": "b25f72643c64823e0c25b471e518ffee4a8cbe569c906f9e2f2761b1260cb879",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-104.json",
+        "ayahCount": 9,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 9,
+        "currentFileSha256": "24f11f989cf167c77fa4ea7506a135c31b630bf50b49e1f79d35a8f68ef29520",
+        "originalPara6FileSha256": "24f11f989cf167c77fa4ea7506a135c31b630bf50b49e1f79d35a8f68ef29520",
+        "newMainPara4FileSha256": "24f11f989cf167c77fa4ea7506a135c31b630bf50b49e1f79d35a8f68ef29520",
+        "currentRowsSha256": "813f64b51a753eb1a35d53a1f837218926d8c645ad787eb016580d28e4d11298",
+        "expectedCombinedRowsSha256": "813f64b51a753eb1a35d53a1f837218926d8c645ad787eb016580d28e4d11298",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-105.json",
+        "ayahCount": 5,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 5,
+        "currentFileSha256": "408ef0c1e3dcae113c8be4935d24b7964d6aa83c4dbd784f8ed315a57c8e049b",
+        "originalPara6FileSha256": "408ef0c1e3dcae113c8be4935d24b7964d6aa83c4dbd784f8ed315a57c8e049b",
+        "newMainPara4FileSha256": "408ef0c1e3dcae113c8be4935d24b7964d6aa83c4dbd784f8ed315a57c8e049b",
+        "currentRowsSha256": "53d564f892c8ebc973c4880da85bbbe82f70d8223bb669121ffeb6ef2d323095",
+        "expectedCombinedRowsSha256": "53d564f892c8ebc973c4880da85bbbe82f70d8223bb669121ffeb6ef2d323095",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-106.json",
+        "ayahCount": 4,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 4,
+        "currentFileSha256": "017086bb6382ab358f733a16d03c3fbb23fde52408721227d557b3acc45f011d",
+        "originalPara6FileSha256": "017086bb6382ab358f733a16d03c3fbb23fde52408721227d557b3acc45f011d",
+        "newMainPara4FileSha256": "017086bb6382ab358f733a16d03c3fbb23fde52408721227d557b3acc45f011d",
+        "currentRowsSha256": "eb56e57d623b13832431f6ec288426168b00d0eb7bcb9b6cb1f660b3db80ae5a",
+        "expectedCombinedRowsSha256": "eb56e57d623b13832431f6ec288426168b00d0eb7bcb9b6cb1f660b3db80ae5a",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-107.json",
+        "ayahCount": 7,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 7,
+        "currentFileSha256": "5c89793181cd1585f1058ddf30e021fc7ada36a10262d130f6609156ff6d02c1",
+        "originalPara6FileSha256": "5c89793181cd1585f1058ddf30e021fc7ada36a10262d130f6609156ff6d02c1",
+        "newMainPara4FileSha256": "5c89793181cd1585f1058ddf30e021fc7ada36a10262d130f6609156ff6d02c1",
+        "currentRowsSha256": "82a5194c82f411f99073903fa63423ab466f45a937d23e0b417f19f5b870d713",
+        "expectedCombinedRowsSha256": "82a5194c82f411f99073903fa63423ab466f45a937d23e0b417f19f5b870d713",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-108.json",
+        "ayahCount": 3,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 3,
+        "currentFileSha256": "38522236fbef97ab2080329b6f34bc21b32baf5a381a86cd66a1cda810d07fe6",
+        "originalPara6FileSha256": "38522236fbef97ab2080329b6f34bc21b32baf5a381a86cd66a1cda810d07fe6",
+        "newMainPara4FileSha256": "38522236fbef97ab2080329b6f34bc21b32baf5a381a86cd66a1cda810d07fe6",
+        "currentRowsSha256": "3fc3f7d40dca3f594f63b548698995fc6dcf0ce57f01172cdade5ecce27b641d",
+        "expectedCombinedRowsSha256": "3fc3f7d40dca3f594f63b548698995fc6dcf0ce57f01172cdade5ecce27b641d",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-109.json",
+        "ayahCount": 6,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 6,
+        "currentFileSha256": "5cd591da0604d787321f5a2372c6aa8576889c018641e827d0f730a62c868218",
+        "originalPara6FileSha256": "5cd591da0604d787321f5a2372c6aa8576889c018641e827d0f730a62c868218",
+        "newMainPara4FileSha256": "5cd591da0604d787321f5a2372c6aa8576889c018641e827d0f730a62c868218",
+        "currentRowsSha256": "f358c4f94ec4965808a1ab3f4303c94aa4947802921fca1ef2fd6f7fcd339bd4",
+        "expectedCombinedRowsSha256": "f358c4f94ec4965808a1ab3f4303c94aa4947802921fca1ef2fd6f7fcd339bd4",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-110.json",
+        "ayahCount": 3,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 3,
+        "currentFileSha256": "92e7120b8e3de5fe186c170ba74ae64c93cd704ea4bffd7a90f47c3e6879cdba",
+        "originalPara6FileSha256": "92e7120b8e3de5fe186c170ba74ae64c93cd704ea4bffd7a90f47c3e6879cdba",
+        "newMainPara4FileSha256": "92e7120b8e3de5fe186c170ba74ae64c93cd704ea4bffd7a90f47c3e6879cdba",
+        "currentRowsSha256": "6159be9268e838d05d1bddfe8cf30bb18c0cbeb6514c481afcfcc13892bf4e8f",
+        "expectedCombinedRowsSha256": "6159be9268e838d05d1bddfe8cf30bb18c0cbeb6514c481afcfcc13892bf4e8f",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-111.json",
+        "ayahCount": 5,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 5,
+        "currentFileSha256": "0c0c890572ac6b5a2a0f553ede53fdbe840ee8900213ce1f20f709b99a672d99",
+        "originalPara6FileSha256": "0c0c890572ac6b5a2a0f553ede53fdbe840ee8900213ce1f20f709b99a672d99",
+        "newMainPara4FileSha256": "0c0c890572ac6b5a2a0f553ede53fdbe840ee8900213ce1f20f709b99a672d99",
+        "currentRowsSha256": "71ec0db8fafee637518829f7f4bdb15d52feec46f0844eac3a8cd3e184417710",
+        "expectedCombinedRowsSha256": "71ec0db8fafee637518829f7f4bdb15d52feec46f0844eac3a8cd3e184417710",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-112.json",
+        "ayahCount": 4,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 4,
+        "currentFileSha256": "727a64cbad19d09b6bd423b92356930831499bd5136403c21b43c8d82d4db87c",
+        "originalPara6FileSha256": "727a64cbad19d09b6bd423b92356930831499bd5136403c21b43c8d82d4db87c",
+        "newMainPara4FileSha256": "727a64cbad19d09b6bd423b92356930831499bd5136403c21b43c8d82d4db87c",
+        "currentRowsSha256": "d8528ede6b32742415251c60f627b1ccb81470f96aeea494cd3403d1ab9d4f78",
+        "expectedCombinedRowsSha256": "d8528ede6b32742415251c60f627b1ccb81470f96aeea494cd3403d1ab9d4f78",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-113.json",
+        "ayahCount": 5,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 5,
+        "currentFileSha256": "ff639ab35c8a1ebc3e256b5a6a910224a3bb86083fb8641935a8b806a3cf827a",
+        "originalPara6FileSha256": "ff639ab35c8a1ebc3e256b5a6a910224a3bb86083fb8641935a8b806a3cf827a",
+        "newMainPara4FileSha256": "ff639ab35c8a1ebc3e256b5a6a910224a3bb86083fb8641935a8b806a3cf827a",
+        "currentRowsSha256": "6ffff5c2a95355ee677c3ac439c588963a8467ee7b5cbe4ebd4c39444a380442",
+        "expectedCombinedRowsSha256": "6ffff5c2a95355ee677c3ac439c588963a8467ee7b5cbe4ebd4c39444a380442",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      },
+      {
+        "file": "source-vault/easy-hindi/surah-114.json",
+        "ayahCount": 6,
+        "para6AyahCount": 0,
+        "outsidePara6AyahCount": 6,
+        "currentFileSha256": "1d44d12825da0113ce19b44bad9daa37b3b06ea5402fdc1b0599215f2137d09b",
+        "originalPara6FileSha256": "1d44d12825da0113ce19b44bad9daa37b3b06ea5402fdc1b0599215f2137d09b",
+        "newMainPara4FileSha256": "1d44d12825da0113ce19b44bad9daa37b3b06ea5402fdc1b0599215f2137d09b",
+        "currentRowsSha256": "eeba8c171d8eb97030b5a8b4b11289897e25ac4ae9d28dcd0ba5c2d45f9f7e5d",
+        "expectedCombinedRowsSha256": "eeba8c171d8eb97030b5a8b4b11289897e25ac4ae9d28dcd0ba5c2d45f9f7e5d",
+        "matchesExpectedCombinedRows": true,
+        "currentBytesEqualOriginalPara6": true,
+        "currentBytesEqualNewMainPara4": true
+      }
+    ],
+    "para6BaselineIdentity": [
+      {
+        "ref": "4:148",
+        "initial95bRowSha256": "c80db5a3d68000a565f360e9686f1704f7f3518097baa40775bc9d9140e179c6",
+        "newMainBe03RowSha256": "c80db5a3d68000a565f360e9686f1704f7f3518097baa40775bc9d9140e179c6",
+        "equal": true
+      },
+      {
+        "ref": "4:149",
+        "initial95bRowSha256": "8f4cf91baec2b47a35f5f000ffc7879d7d75f4f87dd018583bd40f6bac851f4f",
+        "newMainBe03RowSha256": "8f4cf91baec2b47a35f5f000ffc7879d7d75f4f87dd018583bd40f6bac851f4f",
+        "equal": true
+      },
+      {
+        "ref": "4:150",
+        "initial95bRowSha256": "8f16456ad79d3f4252f2a7eb7de1036f42ee610f1532ff84981c52353b7bf614",
+        "newMainBe03RowSha256": "8f16456ad79d3f4252f2a7eb7de1036f42ee610f1532ff84981c52353b7bf614",
+        "equal": true
+      },
+      {
+        "ref": "4:151",
+        "initial95bRowSha256": "1c245f586e69a9d38df1ec796c8f3978e156741fdb55d0b9eb28ff903b955fe3",
+        "newMainBe03RowSha256": "1c245f586e69a9d38df1ec796c8f3978e156741fdb55d0b9eb28ff903b955fe3",
+        "equal": true
+      },
+      {
+        "ref": "4:152",
+        "initial95bRowSha256": "ae102abc9d9f29fb7e85fa16ac1d172ed7a04d7aca16fc704cb0506708857f74",
+        "newMainBe03RowSha256": "ae102abc9d9f29fb7e85fa16ac1d172ed7a04d7aca16fc704cb0506708857f74",
+        "equal": true
+      },
+      {
+        "ref": "4:153",
+        "initial95bRowSha256": "33a0e545de9ebde960e7f16710014bcbf1cd825959301a6d54ac65c6166c11ce",
+        "newMainBe03RowSha256": "33a0e545de9ebde960e7f16710014bcbf1cd825959301a6d54ac65c6166c11ce",
+        "equal": true
+      },
+      {
+        "ref": "4:154",
+        "initial95bRowSha256": "b567e761670fedf727d095d43fcb33ae67a1bd4a81ddff11dcc3ae589399b466",
+        "newMainBe03RowSha256": "b567e761670fedf727d095d43fcb33ae67a1bd4a81ddff11dcc3ae589399b466",
+        "equal": true
+      },
+      {
+        "ref": "4:155",
+        "initial95bRowSha256": "49935c8234be45e7af59691c0bf609b54c78bc8dba811f9dba9688a5e42358ac",
+        "newMainBe03RowSha256": "49935c8234be45e7af59691c0bf609b54c78bc8dba811f9dba9688a5e42358ac",
+        "equal": true
+      },
+      {
+        "ref": "4:156",
+        "initial95bRowSha256": "f82b012116bf94149fe9d0e314efbccc1b37431745f46e0f7b0336a2539136be",
+        "newMainBe03RowSha256": "f82b012116bf94149fe9d0e314efbccc1b37431745f46e0f7b0336a2539136be",
+        "equal": true
+      },
+      {
+        "ref": "4:157",
+        "initial95bRowSha256": "79d7486aa43f9e75bc7dedb753dc65b396740f68ccdfe0715e88511cc0248eb0",
+        "newMainBe03RowSha256": "79d7486aa43f9e75bc7dedb753dc65b396740f68ccdfe0715e88511cc0248eb0",
+        "equal": true
+      },
+      {
+        "ref": "4:158",
+        "initial95bRowSha256": "24c0d1f780fd9effe34122e0cb7ceb196aeb8bbf9a5ac98b26268cf1ac3f32b9",
+        "newMainBe03RowSha256": "24c0d1f780fd9effe34122e0cb7ceb196aeb8bbf9a5ac98b26268cf1ac3f32b9",
+        "equal": true
+      },
+      {
+        "ref": "4:159",
+        "initial95bRowSha256": "80b4d13c169577b35968b976d4e17ca61968605f43a4f46651e7501d2df95612",
+        "newMainBe03RowSha256": "80b4d13c169577b35968b976d4e17ca61968605f43a4f46651e7501d2df95612",
+        "equal": true
+      },
+      {
+        "ref": "4:160",
+        "initial95bRowSha256": "37c917a70f19faf009cdb19198866546b2e5cc72d284276dda6f0ced9730e526",
+        "newMainBe03RowSha256": "37c917a70f19faf009cdb19198866546b2e5cc72d284276dda6f0ced9730e526",
+        "equal": true
+      },
+      {
+        "ref": "4:161",
+        "initial95bRowSha256": "580c67d467bed6b8bdd82971bb28169819e983cbed3896b54ebd8617ae9baacb",
+        "newMainBe03RowSha256": "580c67d467bed6b8bdd82971bb28169819e983cbed3896b54ebd8617ae9baacb",
+        "equal": true
+      },
+      {
+        "ref": "4:162",
+        "initial95bRowSha256": "3cfae5e3661a060605c21d2f19aa393b9702c69cc115bc94d310b3bfb6eacf6e",
+        "newMainBe03RowSha256": "3cfae5e3661a060605c21d2f19aa393b9702c69cc115bc94d310b3bfb6eacf6e",
+        "equal": true
+      },
+      {
+        "ref": "4:163",
+        "initial95bRowSha256": "b31c4b59c8c08e93f92794b0ce8cd60b89c19e991ed559e634d7c9b42f46ade4",
+        "newMainBe03RowSha256": "b31c4b59c8c08e93f92794b0ce8cd60b89c19e991ed559e634d7c9b42f46ade4",
+        "equal": true
+      },
+      {
+        "ref": "4:164",
+        "initial95bRowSha256": "80afa754173f30d2ecb08c55f3767ef80826f6c97e711b8429a42cc598dbf8cd",
+        "newMainBe03RowSha256": "80afa754173f30d2ecb08c55f3767ef80826f6c97e711b8429a42cc598dbf8cd",
+        "equal": true
+      },
+      {
+        "ref": "4:165",
+        "initial95bRowSha256": "a0931c76f0756549408e1fe5ae2599e224a23cbced9ec7140a397c78b79c3464",
+        "newMainBe03RowSha256": "a0931c76f0756549408e1fe5ae2599e224a23cbced9ec7140a397c78b79c3464",
+        "equal": true
+      },
+      {
+        "ref": "4:166",
+        "initial95bRowSha256": "93a608233663a30c577ca587c505736b963eb950b9101b86c9a57ad22d215ac0",
+        "newMainBe03RowSha256": "93a608233663a30c577ca587c505736b963eb950b9101b86c9a57ad22d215ac0",
+        "equal": true
+      },
+      {
+        "ref": "4:167",
+        "initial95bRowSha256": "ccab149ef4bbe9d8991afd18c0ebc28edc242d2d490757e8eac1ce64d1137134",
+        "newMainBe03RowSha256": "ccab149ef4bbe9d8991afd18c0ebc28edc242d2d490757e8eac1ce64d1137134",
+        "equal": true
+      },
+      {
+        "ref": "4:168",
+        "initial95bRowSha256": "5678f5fb2b845ba55710a629f16d16e1f530a0a3153c25280068cc1af5a3b815",
+        "newMainBe03RowSha256": "5678f5fb2b845ba55710a629f16d16e1f530a0a3153c25280068cc1af5a3b815",
+        "equal": true
+      },
+      {
+        "ref": "4:169",
+        "initial95bRowSha256": "1b9c1c36bcb24f6f0dd3471d1599e75f4263584bccaaa113d23b9e6d06945b01",
+        "newMainBe03RowSha256": "1b9c1c36bcb24f6f0dd3471d1599e75f4263584bccaaa113d23b9e6d06945b01",
+        "equal": true
+      },
+      {
+        "ref": "4:170",
+        "initial95bRowSha256": "b2c318fae6a78bf04ddd8b3905f3ed10e8ed8d66fee40d3fb80404010af0c3f3",
+        "newMainBe03RowSha256": "b2c318fae6a78bf04ddd8b3905f3ed10e8ed8d66fee40d3fb80404010af0c3f3",
+        "equal": true
+      },
+      {
+        "ref": "4:171",
+        "initial95bRowSha256": "41e041b19084e70e10c1b06e35370c84df3f920072643750b3f148ad2193c95b",
+        "newMainBe03RowSha256": "41e041b19084e70e10c1b06e35370c84df3f920072643750b3f148ad2193c95b",
+        "equal": true
+      },
+      {
+        "ref": "4:172",
+        "initial95bRowSha256": "edf85404bec528b9ba2b014d63b579bfe737ed1acb1980b5d7e26a63aebb0291",
+        "newMainBe03RowSha256": "edf85404bec528b9ba2b014d63b579bfe737ed1acb1980b5d7e26a63aebb0291",
+        "equal": true
+      },
+      {
+        "ref": "4:173",
+        "initial95bRowSha256": "527637bee111128abb0f053b6f5217ce573165453fb5afa7643aa10c166dee3e",
+        "newMainBe03RowSha256": "527637bee111128abb0f053b6f5217ce573165453fb5afa7643aa10c166dee3e",
+        "equal": true
+      },
+      {
+        "ref": "4:174",
+        "initial95bRowSha256": "b78c519933c2fdf9b8ef7408e61168c8cad9dc0dcae783dc564de4a3ee1ab905",
+        "newMainBe03RowSha256": "b78c519933c2fdf9b8ef7408e61168c8cad9dc0dcae783dc564de4a3ee1ab905",
+        "equal": true
+      },
+      {
+        "ref": "4:175",
+        "initial95bRowSha256": "a311042174eb3667aa46447c2a9a900c959be649de4005b1e74e4c0c7523c0ed",
+        "newMainBe03RowSha256": "a311042174eb3667aa46447c2a9a900c959be649de4005b1e74e4c0c7523c0ed",
+        "equal": true
+      },
+      {
+        "ref": "4:176",
+        "initial95bRowSha256": "18117f70de5daefc5beff2c07350c485f1b988783c7e5ec2a3ab0547fcf1db14",
+        "newMainBe03RowSha256": "18117f70de5daefc5beff2c07350c485f1b988783c7e5ec2a3ab0547fcf1db14",
+        "equal": true
+      },
+      {
+        "ref": "5:1",
+        "initial95bRowSha256": "62ae68cdea97d3d6f2bbd389c1aef0fbd83c38f0c863a87f77a54941ffa32d62",
+        "newMainBe03RowSha256": "62ae68cdea97d3d6f2bbd389c1aef0fbd83c38f0c863a87f77a54941ffa32d62",
+        "equal": true
+      },
+      {
+        "ref": "5:2",
+        "initial95bRowSha256": "c19a0bbe38da810d577e678053a4c3432a4e3d7fc20cf28187f8dd0044d2085c",
+        "newMainBe03RowSha256": "c19a0bbe38da810d577e678053a4c3432a4e3d7fc20cf28187f8dd0044d2085c",
+        "equal": true
+      },
+      {
+        "ref": "5:3",
+        "initial95bRowSha256": "f49308c9c00d8152ea8ce7a02bd29a8c881c182ab39544e4b2f7239d43f80257",
+        "newMainBe03RowSha256": "f49308c9c00d8152ea8ce7a02bd29a8c881c182ab39544e4b2f7239d43f80257",
+        "equal": true
+      },
+      {
+        "ref": "5:4",
+        "initial95bRowSha256": "d1fb1870a9d24c9275f3a8c6a57711a72b1b3a4e91f00d8cca6c4b2af7b6edbe",
+        "newMainBe03RowSha256": "d1fb1870a9d24c9275f3a8c6a57711a72b1b3a4e91f00d8cca6c4b2af7b6edbe",
+        "equal": true
+      },
+      {
+        "ref": "5:5",
+        "initial95bRowSha256": "9a46bdee49495aed0e8bd19fbcad48f030b7054ef5ecc5189411bbc9ff6f1e8f",
+        "newMainBe03RowSha256": "9a46bdee49495aed0e8bd19fbcad48f030b7054ef5ecc5189411bbc9ff6f1e8f",
+        "equal": true
+      },
+      {
+        "ref": "5:6",
+        "initial95bRowSha256": "a7239dafa0404965724914aa1e116e5883c039f8758f0cc4903d501a735e012f",
+        "newMainBe03RowSha256": "a7239dafa0404965724914aa1e116e5883c039f8758f0cc4903d501a735e012f",
+        "equal": true
+      },
+      {
+        "ref": "5:7",
+        "initial95bRowSha256": "9eeb958b8e2676b8202dcd39a939f13ace9eca4bd9de0c6a4fd81514d663fbe1",
+        "newMainBe03RowSha256": "9eeb958b8e2676b8202dcd39a939f13ace9eca4bd9de0c6a4fd81514d663fbe1",
+        "equal": true
+      },
+      {
+        "ref": "5:8",
+        "initial95bRowSha256": "299d3cd1ea83d4d44e978d48bd6b10bb4a7e031d314d8353e18cb12465a36d8b",
+        "newMainBe03RowSha256": "299d3cd1ea83d4d44e978d48bd6b10bb4a7e031d314d8353e18cb12465a36d8b",
+        "equal": true
+      },
+      {
+        "ref": "5:9",
+        "initial95bRowSha256": "0846b79850ba88b9a7ad869a100b64f94c73014fcd45b2e0dff62cb8d7408eb0",
+        "newMainBe03RowSha256": "0846b79850ba88b9a7ad869a100b64f94c73014fcd45b2e0dff62cb8d7408eb0",
+        "equal": true
+      },
+      {
+        "ref": "5:10",
+        "initial95bRowSha256": "adf94e5ddb6f32f04970f842f50a1867efe85444a76b0da581ad4546512e28a5",
+        "newMainBe03RowSha256": "adf94e5ddb6f32f04970f842f50a1867efe85444a76b0da581ad4546512e28a5",
+        "equal": true
+      },
+      {
+        "ref": "5:11",
+        "initial95bRowSha256": "4e72034d16fe5a0e1695b9b3ff92b0cfb2b0e9b2bcc1e54cb412a6a3514f3156",
+        "newMainBe03RowSha256": "4e72034d16fe5a0e1695b9b3ff92b0cfb2b0e9b2bcc1e54cb412a6a3514f3156",
+        "equal": true
+      },
+      {
+        "ref": "5:12",
+        "initial95bRowSha256": "4f68a93f1b3182f22da7741ee54030efc0d2584e6b617078fade429c58c7c970",
+        "newMainBe03RowSha256": "4f68a93f1b3182f22da7741ee54030efc0d2584e6b617078fade429c58c7c970",
+        "equal": true
+      },
+      {
+        "ref": "5:13",
+        "initial95bRowSha256": "f47956c8b8c8aaa7fa2f3682fe31a4b4297d3752a0118483db85e9c2b2c794be",
+        "newMainBe03RowSha256": "f47956c8b8c8aaa7fa2f3682fe31a4b4297d3752a0118483db85e9c2b2c794be",
+        "equal": true
+      },
+      {
+        "ref": "5:14",
+        "initial95bRowSha256": "792deb0fba9a7fb940a9a2818cda73703e11314f96c7d088aa30922cf76d6e23",
+        "newMainBe03RowSha256": "792deb0fba9a7fb940a9a2818cda73703e11314f96c7d088aa30922cf76d6e23",
+        "equal": true
+      },
+      {
+        "ref": "5:15",
+        "initial95bRowSha256": "2d1460bd909bcfe51d73168ce0ad60be026f8a7ed5c32fdbafd8fb6f3c5613f0",
+        "newMainBe03RowSha256": "2d1460bd909bcfe51d73168ce0ad60be026f8a7ed5c32fdbafd8fb6f3c5613f0",
+        "equal": true
+      },
+      {
+        "ref": "5:16",
+        "initial95bRowSha256": "390bbf8ec8f6d44a0ea0ed7226442aae97ac24fa9031d55998445196e06fe682",
+        "newMainBe03RowSha256": "390bbf8ec8f6d44a0ea0ed7226442aae97ac24fa9031d55998445196e06fe682",
+        "equal": true
+      },
+      {
+        "ref": "5:17",
+        "initial95bRowSha256": "8c90004381b4d0986f50c95856c8e4d18dccdcee555d1ebf2bc68dfc5d3e2384",
+        "newMainBe03RowSha256": "8c90004381b4d0986f50c95856c8e4d18dccdcee555d1ebf2bc68dfc5d3e2384",
+        "equal": true
+      },
+      {
+        "ref": "5:18",
+        "initial95bRowSha256": "4980f7d6f02d4b48cf7bfc20fcf85a0f2c96e1d967466306d2dc1107343faecf",
+        "newMainBe03RowSha256": "4980f7d6f02d4b48cf7bfc20fcf85a0f2c96e1d967466306d2dc1107343faecf",
+        "equal": true
+      },
+      {
+        "ref": "5:19",
+        "initial95bRowSha256": "9425deebffbf1eda7c6df1782984254bc7ed3b4e9b8dc4e48e6f761d9a0c478c",
+        "newMainBe03RowSha256": "9425deebffbf1eda7c6df1782984254bc7ed3b4e9b8dc4e48e6f761d9a0c478c",
+        "equal": true
+      },
+      {
+        "ref": "5:20",
+        "initial95bRowSha256": "050ef7873c882878f7cccb68dbfcbb2576eed6a3e0f7112c33741ac3081bf82d",
+        "newMainBe03RowSha256": "050ef7873c882878f7cccb68dbfcbb2576eed6a3e0f7112c33741ac3081bf82d",
+        "equal": true
+      },
+      {
+        "ref": "5:21",
+        "initial95bRowSha256": "21d2a3eee5150e75e36c9a73fcbb824c446a4000c92c7718039de26d5292b771",
+        "newMainBe03RowSha256": "21d2a3eee5150e75e36c9a73fcbb824c446a4000c92c7718039de26d5292b771",
+        "equal": true
+      },
+      {
+        "ref": "5:22",
+        "initial95bRowSha256": "d8a3854d68c045bbe9f29bdd1b5beb57ef003d8b0b5f145c7b805a59f3ac6080",
+        "newMainBe03RowSha256": "d8a3854d68c045bbe9f29bdd1b5beb57ef003d8b0b5f145c7b805a59f3ac6080",
+        "equal": true
+      },
+      {
+        "ref": "5:23",
+        "initial95bRowSha256": "dcb0a6c151c9abfad72794d3ad6b9a640589290af4519749aeb8fe9723e0564c",
+        "newMainBe03RowSha256": "dcb0a6c151c9abfad72794d3ad6b9a640589290af4519749aeb8fe9723e0564c",
+        "equal": true
+      },
+      {
+        "ref": "5:24",
+        "initial95bRowSha256": "e48976b6f0626f2dd5465e4349264f8bf2b21f8798f86f89e4d3cfb3338537a1",
+        "newMainBe03RowSha256": "e48976b6f0626f2dd5465e4349264f8bf2b21f8798f86f89e4d3cfb3338537a1",
+        "equal": true
+      },
+      {
+        "ref": "5:25",
+        "initial95bRowSha256": "f61bc8b7c7ac75c006178918b5c2d4bf5e7cc650847ea6a1f302a267aa77bc47",
+        "newMainBe03RowSha256": "f61bc8b7c7ac75c006178918b5c2d4bf5e7cc650847ea6a1f302a267aa77bc47",
+        "equal": true
+      },
+      {
+        "ref": "5:26",
+        "initial95bRowSha256": "cb7293b0983cc1079e10e698cc7f55123ffdbb4c373cceac94bbb2b16887b8b7",
+        "newMainBe03RowSha256": "cb7293b0983cc1079e10e698cc7f55123ffdbb4c373cceac94bbb2b16887b8b7",
+        "equal": true
+      },
+      {
+        "ref": "5:27",
+        "initial95bRowSha256": "a234607e4e202fc4ccbc77730b80216c168a9c96a734ffbafb655ed086df0d31",
+        "newMainBe03RowSha256": "a234607e4e202fc4ccbc77730b80216c168a9c96a734ffbafb655ed086df0d31",
+        "equal": true
+      },
+      {
+        "ref": "5:28",
+        "initial95bRowSha256": "8006978c8b2ef40eafca160785a92f2f161cc7397b930323f3381ad334f9aebd",
+        "newMainBe03RowSha256": "8006978c8b2ef40eafca160785a92f2f161cc7397b930323f3381ad334f9aebd",
+        "equal": true
+      },
+      {
+        "ref": "5:29",
+        "initial95bRowSha256": "bb0134c44755269682020876573a089c58bd415bd4e3edd0ff25109de9f4cfed",
+        "newMainBe03RowSha256": "bb0134c44755269682020876573a089c58bd415bd4e3edd0ff25109de9f4cfed",
+        "equal": true
+      },
+      {
+        "ref": "5:30",
+        "initial95bRowSha256": "fe6120280a78fb13b0e9e297e892fd175e23fc4df0a8530f014de31327fff1b7",
+        "newMainBe03RowSha256": "fe6120280a78fb13b0e9e297e892fd175e23fc4df0a8530f014de31327fff1b7",
+        "equal": true
+      },
+      {
+        "ref": "5:31",
+        "initial95bRowSha256": "61f3bcebf01dd5baad01f99bfd4d0c7f83b7315ea52d2e690a36dd0a10284cd2",
+        "newMainBe03RowSha256": "61f3bcebf01dd5baad01f99bfd4d0c7f83b7315ea52d2e690a36dd0a10284cd2",
+        "equal": true
+      },
+      {
+        "ref": "5:32",
+        "initial95bRowSha256": "82a582b87720d0a75982db50f74fa3757f46868c3a2b674679df702fbc754094",
+        "newMainBe03RowSha256": "82a582b87720d0a75982db50f74fa3757f46868c3a2b674679df702fbc754094",
+        "equal": true
+      },
+      {
+        "ref": "5:33",
+        "initial95bRowSha256": "a5b99599031f41a4c828a1e25d122ae82cb1ee46c402c05bc459703b2aab0bc6",
+        "newMainBe03RowSha256": "a5b99599031f41a4c828a1e25d122ae82cb1ee46c402c05bc459703b2aab0bc6",
+        "equal": true
+      },
+      {
+        "ref": "5:34",
+        "initial95bRowSha256": "01b879f9555420a9acbe775ff0f465b0cb5f788abbe7cb1a1f30c2b4c27808cd",
+        "newMainBe03RowSha256": "01b879f9555420a9acbe775ff0f465b0cb5f788abbe7cb1a1f30c2b4c27808cd",
+        "equal": true
+      },
+      {
+        "ref": "5:35",
+        "initial95bRowSha256": "d6d2e609ab019fc3b72559583f4e59f1e3bb6dbdd2db2e6f17648048ae885fd3",
+        "newMainBe03RowSha256": "d6d2e609ab019fc3b72559583f4e59f1e3bb6dbdd2db2e6f17648048ae885fd3",
+        "equal": true
+      },
+      {
+        "ref": "5:36",
+        "initial95bRowSha256": "7e3bb29d7e019b416a7bbe2394de1186cc2f8f2c54c991d5e6a1f1bc4a2ce6ca",
+        "newMainBe03RowSha256": "7e3bb29d7e019b416a7bbe2394de1186cc2f8f2c54c991d5e6a1f1bc4a2ce6ca",
+        "equal": true
+      },
+      {
+        "ref": "5:37",
+        "initial95bRowSha256": "44f06faa787a3a349576fe900c358554003fbe5f5618856d7c7775e6fd5f2905",
+        "newMainBe03RowSha256": "44f06faa787a3a349576fe900c358554003fbe5f5618856d7c7775e6fd5f2905",
+        "equal": true
+      },
+      {
+        "ref": "5:38",
+        "initial95bRowSha256": "d0b48af66dfe46e7d704bafe0fd77d4d7a9047f9a142ec602640671bd8403157",
+        "newMainBe03RowSha256": "d0b48af66dfe46e7d704bafe0fd77d4d7a9047f9a142ec602640671bd8403157",
+        "equal": true
+      },
+      {
+        "ref": "5:39",
+        "initial95bRowSha256": "b792032feba85ae681a3042050231c6b4d6451ee6bf3860a5b4b0c51ff14ad7e",
+        "newMainBe03RowSha256": "b792032feba85ae681a3042050231c6b4d6451ee6bf3860a5b4b0c51ff14ad7e",
+        "equal": true
+      },
+      {
+        "ref": "5:40",
+        "initial95bRowSha256": "5a978c755684aeb645bcaa658d0ec80a79fd2d4ce0ca3040e470388971742e53",
+        "newMainBe03RowSha256": "5a978c755684aeb645bcaa658d0ec80a79fd2d4ce0ca3040e470388971742e53",
+        "equal": true
+      },
+      {
+        "ref": "5:41",
+        "initial95bRowSha256": "a90bac1f20d3a0d12bb12ccb0158368811f9b993e9e7dfdbb11667190aa21893",
+        "newMainBe03RowSha256": "a90bac1f20d3a0d12bb12ccb0158368811f9b993e9e7dfdbb11667190aa21893",
+        "equal": true
+      },
+      {
+        "ref": "5:42",
+        "initial95bRowSha256": "1db62348a79a833d5b15ef6bbbcb953f172520b5299ebf5d9140b56dc6685fc4",
+        "newMainBe03RowSha256": "1db62348a79a833d5b15ef6bbbcb953f172520b5299ebf5d9140b56dc6685fc4",
+        "equal": true
+      },
+      {
+        "ref": "5:43",
+        "initial95bRowSha256": "7759022458e58036c16f897b82deca247005e396d269614653631c1ee243af67",
+        "newMainBe03RowSha256": "7759022458e58036c16f897b82deca247005e396d269614653631c1ee243af67",
+        "equal": true
+      },
+      {
+        "ref": "5:44",
+        "initial95bRowSha256": "870e4fd32b41da5b1cf859562b1559ff8380f791b23ee7a7826f6d8464eb5db0",
+        "newMainBe03RowSha256": "870e4fd32b41da5b1cf859562b1559ff8380f791b23ee7a7826f6d8464eb5db0",
+        "equal": true
+      },
+      {
+        "ref": "5:45",
+        "initial95bRowSha256": "ed0f2cf8fd71f309e5245adf2299574db8fd22c85474ffd627efa044d50b3954",
+        "newMainBe03RowSha256": "ed0f2cf8fd71f309e5245adf2299574db8fd22c85474ffd627efa044d50b3954",
+        "equal": true
+      },
+      {
+        "ref": "5:46",
+        "initial95bRowSha256": "5347e1d35d2e35b411801d74796bd9310df7c79ee824cdf56b58b24329f0857d",
+        "newMainBe03RowSha256": "5347e1d35d2e35b411801d74796bd9310df7c79ee824cdf56b58b24329f0857d",
+        "equal": true
+      },
+      {
+        "ref": "5:47",
+        "initial95bRowSha256": "e467b7cfe332361aa2318c1d46689893d35df8331ec8f1666f4fe13f975ffc7e",
+        "newMainBe03RowSha256": "e467b7cfe332361aa2318c1d46689893d35df8331ec8f1666f4fe13f975ffc7e",
+        "equal": true
+      },
+      {
+        "ref": "5:48",
+        "initial95bRowSha256": "6ac8168e1e025739d4ddafae10afaed855bcb2b537d838dad6bcede31a92b12b",
+        "newMainBe03RowSha256": "6ac8168e1e025739d4ddafae10afaed855bcb2b537d838dad6bcede31a92b12b",
+        "equal": true
+      },
+      {
+        "ref": "5:49",
+        "initial95bRowSha256": "2ffbd8e12d52f8b778f1e6d6f38371e914767129b0cd49b152619364170f1aff",
+        "newMainBe03RowSha256": "2ffbd8e12d52f8b778f1e6d6f38371e914767129b0cd49b152619364170f1aff",
+        "equal": true
+      },
+      {
+        "ref": "5:50",
+        "initial95bRowSha256": "d8aa097d9b86da0ed730e194c5746d3007a2fd6d9658a9f15235739bcb279e6b",
+        "newMainBe03RowSha256": "d8aa097d9b86da0ed730e194c5746d3007a2fd6d9658a9f15235739bcb279e6b",
+        "equal": true
+      },
+      {
+        "ref": "5:51",
+        "initial95bRowSha256": "5e6bf85ebe4cefbe2fbddd4b2fa0fe92167077c10e921632cd7f7cbd14a04bfc",
+        "newMainBe03RowSha256": "5e6bf85ebe4cefbe2fbddd4b2fa0fe92167077c10e921632cd7f7cbd14a04bfc",
+        "equal": true
+      },
+      {
+        "ref": "5:52",
+        "initial95bRowSha256": "b1127cdb88749e3a26b7ee640f91cf299e1e3b366c4b5c3df33278a7c48ea190",
+        "newMainBe03RowSha256": "b1127cdb88749e3a26b7ee640f91cf299e1e3b366c4b5c3df33278a7c48ea190",
+        "equal": true
+      },
+      {
+        "ref": "5:53",
+        "initial95bRowSha256": "6fa9bebd90241ea23f0e8c835144ede1d94815884a4165aca1515c1a87602717",
+        "newMainBe03RowSha256": "6fa9bebd90241ea23f0e8c835144ede1d94815884a4165aca1515c1a87602717",
+        "equal": true
+      },
+      {
+        "ref": "5:54",
+        "initial95bRowSha256": "2293a22f643af67ddbe4d25740d68c984db623b220edb188c839112b279f6064",
+        "newMainBe03RowSha256": "2293a22f643af67ddbe4d25740d68c984db623b220edb188c839112b279f6064",
+        "equal": true
+      },
+      {
+        "ref": "5:55",
+        "initial95bRowSha256": "af2af1fae7cecc338e93e0478c084d041e888443473eac46ce75ab0f19e2b39b",
+        "newMainBe03RowSha256": "af2af1fae7cecc338e93e0478c084d041e888443473eac46ce75ab0f19e2b39b",
+        "equal": true
+      },
+      {
+        "ref": "5:56",
+        "initial95bRowSha256": "abb484f5ca7182498c43b6c6759623e50bfb0f203d3f995f2f40c6afb9dd0563",
+        "newMainBe03RowSha256": "abb484f5ca7182498c43b6c6759623e50bfb0f203d3f995f2f40c6afb9dd0563",
+        "equal": true
+      },
+      {
+        "ref": "5:57",
+        "initial95bRowSha256": "b6826f2941d21f7bff9e5d0298a53fc87afbb6111190ed913215fb92df737ca7",
+        "newMainBe03RowSha256": "b6826f2941d21f7bff9e5d0298a53fc87afbb6111190ed913215fb92df737ca7",
+        "equal": true
+      },
+      {
+        "ref": "5:58",
+        "initial95bRowSha256": "6526243d73b2833f1e85a2a7a42dbd6effda8cbb61cbb439a67ec2a0b4ae9d72",
+        "newMainBe03RowSha256": "6526243d73b2833f1e85a2a7a42dbd6effda8cbb61cbb439a67ec2a0b4ae9d72",
+        "equal": true
+      },
+      {
+        "ref": "5:59",
+        "initial95bRowSha256": "df27a5b13a15d60e463f2a63e026c531952a1670d978d33e37b850156006cfcf",
+        "newMainBe03RowSha256": "df27a5b13a15d60e463f2a63e026c531952a1670d978d33e37b850156006cfcf",
+        "equal": true
+      },
+      {
+        "ref": "5:60",
+        "initial95bRowSha256": "2e7a06030ecf7a08ebce507a109b21740850d7ab03248bcb72ee10180dd85dc5",
+        "newMainBe03RowSha256": "2e7a06030ecf7a08ebce507a109b21740850d7ab03248bcb72ee10180dd85dc5",
+        "equal": true
+      },
+      {
+        "ref": "5:61",
+        "initial95bRowSha256": "aa2acd938e52593fbe1af0d6f375819ecb3b1eee39b55d7d6274096a8bc5568e",
+        "newMainBe03RowSha256": "aa2acd938e52593fbe1af0d6f375819ecb3b1eee39b55d7d6274096a8bc5568e",
+        "equal": true
+      },
+      {
+        "ref": "5:62",
+        "initial95bRowSha256": "56cc068731c084dc34525234bd82561ba04993cb83bf948513074658229c3306",
+        "newMainBe03RowSha256": "56cc068731c084dc34525234bd82561ba04993cb83bf948513074658229c3306",
+        "equal": true
+      },
+      {
+        "ref": "5:63",
+        "initial95bRowSha256": "b2410b96b873a70ff2c0e277a9570767b8c20c41655dcccd14dc793e09189c89",
+        "newMainBe03RowSha256": "b2410b96b873a70ff2c0e277a9570767b8c20c41655dcccd14dc793e09189c89",
+        "equal": true
+      },
+      {
+        "ref": "5:64",
+        "initial95bRowSha256": "eb6b1a04a2bc5219f456b9d20046f1555c214d8eb3580e02b7b4c18d6962b607",
+        "newMainBe03RowSha256": "eb6b1a04a2bc5219f456b9d20046f1555c214d8eb3580e02b7b4c18d6962b607",
+        "equal": true
+      },
+      {
+        "ref": "5:65",
+        "initial95bRowSha256": "b4cac48ed68a198735aa3ec8d9e0c64f5e24d55df3fb432f33bd5d4bdf1d4529",
+        "newMainBe03RowSha256": "b4cac48ed68a198735aa3ec8d9e0c64f5e24d55df3fb432f33bd5d4bdf1d4529",
+        "equal": true
+      },
+      {
+        "ref": "5:66",
+        "initial95bRowSha256": "c9653ac9493a0314c382e30f30b0f460714084e79a1e57bc1c9d6859d2375261",
+        "newMainBe03RowSha256": "c9653ac9493a0314c382e30f30b0f460714084e79a1e57bc1c9d6859d2375261",
+        "equal": true
+      },
+      {
+        "ref": "5:67",
+        "initial95bRowSha256": "13b14b017aecc764f08fa1c540ccc7e527c8ba3448b6b15fda88ee3dcfa06a2d",
+        "newMainBe03RowSha256": "13b14b017aecc764f08fa1c540ccc7e527c8ba3448b6b15fda88ee3dcfa06a2d",
+        "equal": true
+      },
+      {
+        "ref": "5:68",
+        "initial95bRowSha256": "dbbf8a4e7a6b225466944dce70806f34a9b47d568a2bf6373f0136cf38848253",
+        "newMainBe03RowSha256": "dbbf8a4e7a6b225466944dce70806f34a9b47d568a2bf6373f0136cf38848253",
+        "equal": true
+      },
+      {
+        "ref": "5:69",
+        "initial95bRowSha256": "299cb61ae74819f7b764f58262c33b820dce8a172f2d9d4baafd636f1c1976f5",
+        "newMainBe03RowSha256": "299cb61ae74819f7b764f58262c33b820dce8a172f2d9d4baafd636f1c1976f5",
+        "equal": true
+      },
+      {
+        "ref": "5:70",
+        "initial95bRowSha256": "4755e11412dd81b12a88d7b4170bdbb7b66ba0b63cbc765454543b7ea3b88401",
+        "newMainBe03RowSha256": "4755e11412dd81b12a88d7b4170bdbb7b66ba0b63cbc765454543b7ea3b88401",
+        "equal": true
+      },
+      {
+        "ref": "5:71",
+        "initial95bRowSha256": "07edaed4d75e22977c15be18598627b7d1dbffd067a4927c07add9ea3c9e155b",
+        "newMainBe03RowSha256": "07edaed4d75e22977c15be18598627b7d1dbffd067a4927c07add9ea3c9e155b",
+        "equal": true
+      },
+      {
+        "ref": "5:72",
+        "initial95bRowSha256": "990a990995f30c61648bf034d054cf2689b5dd45a02346cc60500cd99ef91f6e",
+        "newMainBe03RowSha256": "990a990995f30c61648bf034d054cf2689b5dd45a02346cc60500cd99ef91f6e",
+        "equal": true
+      },
+      {
+        "ref": "5:73",
+        "initial95bRowSha256": "392dbfd2addc736168c914723722b9e60cfc78185bb3ad197920bee9f1526068",
+        "newMainBe03RowSha256": "392dbfd2addc736168c914723722b9e60cfc78185bb3ad197920bee9f1526068",
+        "equal": true
+      },
+      {
+        "ref": "5:74",
+        "initial95bRowSha256": "2145a44a4150cca695ef1f400ed35d79380b5b1e3b7aa3439e785c6d6d818d51",
+        "newMainBe03RowSha256": "2145a44a4150cca695ef1f400ed35d79380b5b1e3b7aa3439e785c6d6d818d51",
+        "equal": true
+      },
+      {
+        "ref": "5:75",
+        "initial95bRowSha256": "bad7449d14cae213b66b34e0a815b2f4e9221a27648458c46245855f461d3ab1",
+        "newMainBe03RowSha256": "bad7449d14cae213b66b34e0a815b2f4e9221a27648458c46245855f461d3ab1",
+        "equal": true
+      },
+      {
+        "ref": "5:76",
+        "initial95bRowSha256": "c75062c795d40c48080aff21c6f9f746a45f9a54c39658f4c947ad666c20ea22",
+        "newMainBe03RowSha256": "c75062c795d40c48080aff21c6f9f746a45f9a54c39658f4c947ad666c20ea22",
+        "equal": true
+      },
+      {
+        "ref": "5:77",
+        "initial95bRowSha256": "41b0e0346ccb03eb95e468f11b6cc4abf4b6f131b3df273c6d90c5f669fb65bd",
+        "newMainBe03RowSha256": "41b0e0346ccb03eb95e468f11b6cc4abf4b6f131b3df273c6d90c5f669fb65bd",
+        "equal": true
+      },
+      {
+        "ref": "5:78",
+        "initial95bRowSha256": "277284a2704de117a8eca4396d68f483f92bb744f5a80980fc08a14879bc8156",
+        "newMainBe03RowSha256": "277284a2704de117a8eca4396d68f483f92bb744f5a80980fc08a14879bc8156",
+        "equal": true
+      },
+      {
+        "ref": "5:79",
+        "initial95bRowSha256": "96c2a146bb8400dc0f0dc84451aeb79f1a7d40f676d8fa4784e10fbd16806118",
+        "newMainBe03RowSha256": "96c2a146bb8400dc0f0dc84451aeb79f1a7d40f676d8fa4784e10fbd16806118",
+        "equal": true
+      },
+      {
+        "ref": "5:80",
+        "initial95bRowSha256": "a4528a8d8adc7e0f0aaea8391d954ab25e5e12bc55555d4513d3154130c77679",
+        "newMainBe03RowSha256": "a4528a8d8adc7e0f0aaea8391d954ab25e5e12bc55555d4513d3154130c77679",
+        "equal": true
+      },
+      {
+        "ref": "5:81",
+        "initial95bRowSha256": "fab6d3d83ef741e1d2a0c7820a6e4f9efb62f284d9e54316aa17bc98b9195a1e",
+        "newMainBe03RowSha256": "fab6d3d83ef741e1d2a0c7820a6e4f9efb62f284d9e54316aa17bc98b9195a1e",
+        "equal": true
+      }
+    ],
+    "trackedFilesModifiedByReviewer": false,
+    "fullScratchReportSha256": "9b9fc58a07a39c5a9eece73e3d1172a89f6a4e36241992da5038dd6055579cc7",
+    "rowReceiptNote": "The compact committed report retains all 113 per-file hashes and all 110 baseline comparisons. The scope verifier reproduces row comparisons directly from pinned commits; full per-row scratch report hash identifies the original review."
+  },
+  "codeReview": {
+    "reviewer": "review_para6_start",
+    "kind": "read-only integration review",
+    "heads": {
+      "HEAD": "d36aae34c3fc1db569f8d0a3a771bb96c6f7070b",
+      "MERGE_HEAD": "be03e5016c0f2157ac2596124aa7330d54e8510e"
+    },
+    "files": {
+      "app/src/main/java/com/aaris/quran/QuranText.java": {
+        "HEAD": "8457de809b1d27749098bdc56c93b0deed1a445393e6e3f2136187af0a4a83b1",
+        "MERGE_HEAD": "fb4e74a7c9da13a180748d9fd0630c8d64f88b2122b5759fa644a20267181183",
+        "resolved": "048e5d07abacb5b775b482e687e890f9ab4cf18a94c12afe87e2bceec323f06f"
+      },
+      "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": {
+        "HEAD": "86a7ed23b920bb25dfa0f059e333cc348a1e6f0a68e211944d0aac65f9041cf5",
+        "MERGE_HEAD": "090072ea09981b0225342087bcf8981ecac8b11af30c4731cc730e5db855c1ca",
+        "resolved": "3cdddc71ceb9c2ec52608e62c6a790cebf4fb190d0e4360cb6f961e22bdd610c"
+      }
+    },
+    "routing": {
+      "exactExpression": "ayah.surah == 1 || ayah.surah == 2 || ayah.surah == 3 || (ayah.surah == 4 && (ayah.number <= 23 || ayah.number >= 148)) || (ayah.surah == 5 && ayah.number <= 81)",
+      "canonicalAyahsChecked": 6236,
+      "para4Included": 131,
+      "para6Included": 110,
+      "para5Excluded": 124,
+      "enabledCanonicalAyahs": 626,
+      "scope": "Surahs1–3;4:1–23;4:148–176;5:1–81",
+      "finding": "Correct union of both heads; no Para5 expansion"
+    },
+    "testMethods": {
+      "resolvedCount": 32,
+      "expectedUnionCount": 32,
+      "preservation": {
+        "HEAD": {
+          "methodCount": 28,
+          "missing": [],
+          "changedBodies": []
+        },
+        "MERGE_HEAD": {
+          "methodCount": 28,
+          "missing": [],
+          "changedBodies": []
+        }
+      },
+      "allMethodsRetainedVerbatim": true
+    },
+    "sharedHelperReview": [
+      {
+        "helper": "verifyHindiTouches",
+        "finding": "The resolution retains MERGE_HEAD exact selected.id equality unchanged. This differs from HEAD object-identity assertSame; it still rejects a null selection or any wrong Arabic word ID. No upstream assertion was modified in resolving the merge.",
+        "qualification": "This is deliberately recorded rather than claiming all shared-helper bytes are identical to both heads."
+      },
+      {
+        "helper": "verifyTraversal",
+        "finding": "Both fourthJuzOnly and sixthJuzOnly branches are present in Hindi traversal. The existing upstream skip of localGroupNotes>0 is limited to Para4; Para6 and all other previous ranges retain the gate."
+      }
+    ],
+    "conflictMarkersInReviewedFiles": false,
+    "runtimeTesting": "Not run by this reviewer; para6_native is responsible for merged native tests.",
+    "decision": "Accept code integration; no missing methods, no edited test-method assertions, correct runtime scope. Inherited stable-ID helper comparison disclosed above."
+  }
+}

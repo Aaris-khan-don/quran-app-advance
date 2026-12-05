@@ -143,11 +143,21 @@ def main():
     canonical = canonical_words(ROOT)
     staged = []
     manifest = {
-        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.9',
+        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.10',
         'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': AYAH_COUNT,
         'newAyahCount': AUTHORED_AYAH_COUNT, 'surahRange': [SURAHS[0], SURAHS[-1]],
-        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_01_10_WORD_NOTE_FIXES_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_20_30_FULL_WORD_AND_NOTE_REVIEW_COMPLETED; JUZ_10_20_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_01_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_03_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_04_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_05_PARALLEL_SOURCE_REVIEW_COMPLETED; LATEST_CHANGES_INDEPENDENT_AI_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
+        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_01_10_WORD_NOTE_FIXES_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_20_30_FULL_WORD_AND_NOTE_REVIEW_COMPLETED; JUZ_10_20_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_01_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_03_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_04_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_05_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_06_PARALLEL_SOURCE_REVIEW_COMPLETED; LATEST_CHANGES_INDEPENDENT_AI_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
         'latestAudit': {
+            'date': '2026-12-05', 'juzRange': [6, 6],
+            'firstRef': '4:148', 'lastRef': '5:81', 'ayahCount': 110,
+            'wordCount': 2503, 'openingWordCount': 4,
+            'method': 'PARALLEL_SOURCE_REVIEW_AND_INTEGRATION_WITH_NATIVE_ANDROID_TAP_VERIFICATION',
+            'comparisonSources': ['Tanzil Uthmani 1.1', 'Tanzil ur.jalandhry', 'QuranEnc hindi_omari', 'QuranEnc english_saheeh', 'Quranic Arabic Corpus: targeted morphology checks'],
+            'independentReviewOfLatestChanges': True,
+            'fullReauditThisPass': True,
+            'report': 'docs/easy-hindi-reviews/juz-06-focused-audit-2026-12-05/README.md'
+        },
+        'priorFocusedJuzFiveAudit': {
             'date': '2026-12-05', 'juzRange': [5, 5],
             'firstRef': '4:24', 'lastRef': '4:147', 'ayahCount': 124,
             'wordCount': 2579, 'openingWordCount': 0,

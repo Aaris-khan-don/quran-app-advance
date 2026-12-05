@@ -11,11 +11,22 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | 3 (focused audit) | 2:253–3:92 | 126 | 2,622 | 4 | 360 and 510 px |
 | 4 (focused audit) | 3:93–4:23 | 131 | 2,506 | 4 | 360 and 510 px |
 | 5 (focused audit) | 4:24–4:147 | 124 | 2,579 | 0 | 360 and 510 px |
+| 6 (focused audit) | 4:148–5:81 | 110 | 2,503 | 4 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
 
 ## What was checked
+
+The [focused Para 6 audit](../juz-06-focused-audit-2026-12-05/README.md)
+checks every Arabic word and 5,435 linked Hindi tokens at both widths. Its
+four-method run includes 118 independent literal selections, six exact base/note
+examples, and the 4:148 short **को** touch/hold regression with painted Arabic
+underlines, neighboring whitespace and collapsed/expanded layouts. The original
+route selects **बात** instead; the original content independently fails the new
+4:157 shared-subject expectation. Final method results and input hashes are in
+the focused report's `verification.json`. After integrating the Para 4 changes,
+the final five-method run also repeats its Hindi boundary tap/hold regression.
 
 The [focused Para 5 audit](../juz-05-focused-audit-2026-12-05/README.md)
 checks every Arabic word and 5,393 linked Hindi tokens at both widths. Its
@@ -37,7 +48,8 @@ run checked both complete scopes at both widths. All **10 methods** passed,
 including 198 independent literal selections, 82 word/base/context examples,
 both focused tap/hold regressions, the combined routing boundaries, and the
 retained 3:13 adjacent-part regression. The merged route preserves Para 4 and
-extends through 4:147; 4:148 retains its previous route. The
+extends through 4:147 in that historical run; the subsequent Para 6 integration
+extends this routing through 5:81. The
 [Para 5 verification record](../juz-05-focused-audit-2026-12-05/verification.json)
 keeps the original audit evidence and records the integration inputs separately.
 
@@ -154,3 +166,7 @@ The focused Juz 1 eight-method run is recorded in
 including the 89 literal expectations, both full-scope widths, exact input
 hashes, and the original-data negative control. Historical records above are
 preserved rather than overwritten.
+
+## Para 5/6 integration (edition 1.3.10)
+
+Both original audit reports and their pinned verification receipts are retained as historical snapshots. The merged runtime enables the reviewed route across all of An-Nisa and through Al-Maida 5:81; the native test boundary at 5:82 still checks that the next para remains on its previous route. Para 5 and Para 6 traversal and contextual assertions are kept together. The original per-para verification scripts compare against their historical baselines and must be run at their recorded audit commits, not at this later combined edition. No new native test result is claimed by the integration itself.

@@ -1,0 +1,1720 @@
+{
+  "summary": {
+    "baselineCommit": "95b67fef0f83d72e354d18587353e4b4fa6b6454",
+    "date": "2026-12-05",
+    "juz": 6,
+    "firstRef": "4:148",
+    "lastRef": "5:81",
+    "ayahs": 110,
+    "bodyWords": 2503,
+    "openingWords": 4,
+    "changedAyahs": 28,
+    "changedWordSelections": 45,
+    "changedWordMeaningOrNoteRecords": 46,
+    "literalCases": 118,
+    "noteCases": 6,
+    "changedMainTextRefs": [
+      "5:1"
+    ],
+    "changedSummaryRefs": [],
+    "reviewMethod": "Two complete segment reviews, integrating review, and independent cross-review of every changed row. Main-text comparison by the integrator covered all 110 ayahs.",
+    "sources": [
+      "source-vault/tanzil/quran-uthmani.txt",
+      "source-vault/translations/english_saheeh.json",
+      "source-vault/translations/urdu_jalandhari.json",
+      "source-vault/translations/hindi_omari.json"
+    ],
+    "receiptHashEncoding": "UTF-8 JSON; sorted keys; compact separators; no trailing newline",
+    "receiptLimit": "Hashes identify the reviewed bytes; they do not prove semantic correctness.",
+    "linkedHindiTokensPerWidth": 5435,
+    "additionalChangedPassageComparison": {
+      "source": "source-vault/translations/hindi_omari.json",
+      "refs": [
+        "4:157",
+        "4:161",
+        "4:163",
+        "4:164",
+        "4:168",
+        "4:173",
+        "4:174",
+        "4:175",
+        "5:1",
+        "5:3",
+        "5:4",
+        "5:6",
+        "5:7",
+        "5:12",
+        "5:13",
+        "5:14",
+        "5:15",
+        "5:16",
+        "5:18",
+        "5:19",
+        "5:24",
+        "5:46",
+        "5:48",
+        "5:53",
+        "5:54",
+        "5:69",
+        "5:73",
+        "5:81"
+      ],
+      "reviewer": "integrating reviewer",
+      "result": "All 28 corrected passages compared; existing documented interpretation choices retained."
+    },
+    "integrationBaseCommit": "be03e5016c0f2157ac2596124aa7330d54e8510e",
+    "integrationNote": "All 110 Para 6 baseline rows agree between the initial review and integration baseline; final reviewed rows are unchanged. Outside-scope content is protected against the integration baseline, retaining Para 4 corrections."
+  },
+  "ayahs": [
+    {
+      "ref": "4:148",
+      "bodyWords": 14,
+      "baselineSourceSha256": "c80db5a3d68000a565f360e9686f1704f7f3518097baa40775bc9d9140e179c6",
+      "sourceSha256": "c80db5a3d68000a565f360e9686f1704f7f3518097baa40775bc9d9140e179c6",
+      "runtimeSha256": "769ed4e0d0d2e6644aed9581340f47710337c7c982628026d34c9ccd87af8360",
+      "expandedSha256": "ea6fa7c9dc97de78dd74a05c9567200c47ff3d9c7222ed285fea3a5516a4ff39",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:149",
+      "bodyWords": 14,
+      "baselineSourceSha256": "8f4cf91baec2b47a35f5f000ffc7879d7d75f4f87dd018583bd40f6bac851f4f",
+      "sourceSha256": "8f4cf91baec2b47a35f5f000ffc7879d7d75f4f87dd018583bd40f6bac851f4f",
+      "runtimeSha256": "0b8b7c3a4a916c90837f798dd074f22504518113a22fcf5bf3d59aa7c85a1a50",
+      "expandedSha256": "4143c2942db586dbb4c0cab0a26c07d1b6b0d32f44db0124d6ef670c26d96cbd",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:150",
+      "bodyWords": 22,
+      "baselineSourceSha256": "8f16456ad79d3f4252f2a7eb7de1036f42ee610f1532ff84981c52353b7bf614",
+      "sourceSha256": "8f16456ad79d3f4252f2a7eb7de1036f42ee610f1532ff84981c52353b7bf614",
+      "runtimeSha256": "646480590039350f24374c606129464c50db9566300e137c389c41c78a30ba8e",
+      "expandedSha256": "d1cb3aa790c3b33e9d99ee8e3c8560a59d0f96e77efbdb99fdc58a0763f2352c",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:151",
+      "bodyWords": 8,
+      "baselineSourceSha256": "1c245f586e69a9d38df1ec796c8f3978e156741fdb55d0b9eb28ff903b955fe3",
+      "sourceSha256": "1c245f586e69a9d38df1ec796c8f3978e156741fdb55d0b9eb28ff903b955fe3",
+      "runtimeSha256": "d2deda2ef843a40b3b72b88272baba8236d155a343c3732fb12daec3d90e7b08",
+      "expandedSha256": "67dcd732221496e119fd46911ec17eae32c2ba6e9bf821280899f705054458e2",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:152",
+      "bodyWords": 17,
+      "baselineSourceSha256": "ae102abc9d9f29fb7e85fa16ac1d172ed7a04d7aca16fc704cb0506708857f74",
+      "sourceSha256": "ae102abc9d9f29fb7e85fa16ac1d172ed7a04d7aca16fc704cb0506708857f74",
+      "runtimeSha256": "088514af33c3d56faaf79663d388d34352ef57595bb3563783525deed421e448",
+      "expandedSha256": "20c426453956f28999dc194815ef0ba21286cb3ac911565b4ad95b32bc695186",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:153",
+      "bodyWords": 37,
+      "baselineSourceSha256": "33a0e545de9ebde960e7f16710014bcbf1cd825959301a6d54ac65c6166c11ce",
+      "sourceSha256": "33a0e545de9ebde960e7f16710014bcbf1cd825959301a6d54ac65c6166c11ce",
+      "runtimeSha256": "bb58be311a9b0472a3d41f5c8e83e6d156c1ed8bfde57870027f297a20c485fc",
+      "expandedSha256": "56362c60167ba301d45bbf26fdc48aea7bc01183953d730889a621d4717b8952",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:154",
+      "bodyWords": 19,
+      "baselineSourceSha256": "b567e761670fedf727d095d43fcb33ae67a1bd4a81ddff11dcc3ae589399b466",
+      "sourceSha256": "b567e761670fedf727d095d43fcb33ae67a1bd4a81ddff11dcc3ae589399b466",
+      "runtimeSha256": "3730f25ef6a23253068bb93a462fbded5af89fe8409bb299ea7028389c56331c",
+      "expandedSha256": "d5a2cae6bcb1f5ee15b140704b0a868be97613dc11812ddfc225a96ebf03042d",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:155",
+      "bodyWords": 22,
+      "baselineSourceSha256": "49935c8234be45e7af59691c0bf609b54c78bc8dba811f9dba9688a5e42358ac",
+      "sourceSha256": "49935c8234be45e7af59691c0bf609b54c78bc8dba811f9dba9688a5e42358ac",
+      "runtimeSha256": "ac8d9964d03da7a8dca812d59d41e2c85b70299d39f3709f15483df9457356e6",
+      "expandedSha256": "4f53001b52ce21a5d9d5a75553c1a7773796537d71990cbb67da082bf251bd4b",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:156",
+      "bodyWords": 6,
+      "baselineSourceSha256": "f82b012116bf94149fe9d0e314efbccc1b37431745f46e0f7b0336a2539136be",
+      "sourceSha256": "f82b012116bf94149fe9d0e314efbccc1b37431745f46e0f7b0336a2539136be",
+      "runtimeSha256": "232d88a2bb2841d1f4245eed855fb8d1a301f0693521d069909f72db44b942a6",
+      "expandedSha256": "d2c7b0bdbc9cdae657c00b91d5bea233220a00d08531155b2e2d8162d9bc5880",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:157",
+      "bodyWords": 34,
+      "baselineSourceSha256": "79d7486aa43f9e75bc7dedb753dc65b396740f68ccdfe0715e88511cc0248eb0",
+      "sourceSha256": "9157ff093805eb73ac818ef4a616b3365599ae1be758801048de540e5165f81f",
+      "runtimeSha256": "bf49bf2d1cc38330f92816d1125f1f8a0c15ff96be36df998ca2f3cea400703b",
+      "expandedSha256": "9ad3dd1e49296217f02de6563a3f700e339106e07b89f72ac093a549c31d3191",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:158",
+      "bodyWords": 8,
+      "baselineSourceSha256": "24c0d1f780fd9effe34122e0cb7ceb196aeb8bbf9a5ac98b26268cf1ac3f32b9",
+      "sourceSha256": "24c0d1f780fd9effe34122e0cb7ceb196aeb8bbf9a5ac98b26268cf1ac3f32b9",
+      "runtimeSha256": "8456a37e0cf6b7129ab8ec6ecb28c8ff1422c0c9968d5a690fe0d410bf3d4fbc",
+      "expandedSha256": "de4b9114736cd120f56ac6ae912efe5463d1e54fd7601dfac06750cc8203a04b",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:159",
+      "bodyWords": 14,
+      "baselineSourceSha256": "80b4d13c169577b35968b976d4e17ca61968605f43a4f46651e7501d2df95612",
+      "sourceSha256": "80b4d13c169577b35968b976d4e17ca61968605f43a4f46651e7501d2df95612",
+      "runtimeSha256": "5c21789d9c76d785b08ed076c00a085c9ffe18026471df06574031b02e5e0e90",
+      "expandedSha256": "b5c818bd4da976702e1fc086e833e5a18ff4464e87d2e1a1367bdc042acfc689",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:160",
+      "bodyWords": 14,
+      "baselineSourceSha256": "37c917a70f19faf009cdb19198866546b2e5cc72d284276dda6f0ced9730e526",
+      "sourceSha256": "37c917a70f19faf009cdb19198866546b2e5cc72d284276dda6f0ced9730e526",
+      "runtimeSha256": "f20da2d515414b37df744b5c42f53bcf5772621ece86e22c8da05cc3f4ded7c7",
+      "expandedSha256": "afd2a612aefb63644e62eb4321d5646e16907ad3391a545dc9a72563e963f78b",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:161",
+      "bodyWords": 14,
+      "baselineSourceSha256": "580c67d467bed6b8bdd82971bb28169819e983cbed3896b54ebd8617ae9baacb",
+      "sourceSha256": "cb63909a7fddd05f96d24d7d1a95e502c2b81819deb8852f3427c2ae25c8a607",
+      "runtimeSha256": "944a616f92e98af4464fb692abd25bf4ec5550c7dca470c3e1668c2dc772b2d3",
+      "expandedSha256": "0936cdfada6a77b886f29337f29670ab2101c155294f4d84129837befc7e15d3",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:162",
+      "bodyWords": 26,
+      "baselineSourceSha256": "3cfae5e3661a060605c21d2f19aa393b9702c69cc115bc94d310b3bfb6eacf6e",
+      "sourceSha256": "3cfae5e3661a060605c21d2f19aa393b9702c69cc115bc94d310b3bfb6eacf6e",
+      "runtimeSha256": "71a80fafcca484794b8aec68270d8953ba2e0097ea828ab1e87239c754ca6435",
+      "expandedSha256": "c63e77e530bae67abcb64d9cb369411cd203cfc5df9385b45525f41e457738bf",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:163",
+      "bodyWords": 25,
+      "baselineSourceSha256": "b31c4b59c8c08e93f92794b0ce8cd60b89c19e991ed559e634d7c9b42f46ade4",
+      "sourceSha256": "254f9b9a6f45ce95154cec6f717ca914b5c5db5c25e0666d4523adf1756b5cfc",
+      "runtimeSha256": "fe834721b0b44a80daed32b185f6f280d4a51f1458eeaf49e16d858cbaa09813",
+      "expandedSha256": "5ec85d02eb31c8093a2571595e65dc7df77af39032c36c0dc7425995d9b13d60",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:164",
+      "bodyWords": 14,
+      "baselineSourceSha256": "80afa754173f30d2ecb08c55f3767ef80826f6c97e711b8429a42cc598dbf8cd",
+      "sourceSha256": "3dd755c565be9c6bb5b04faa18fbd709c8b421aaef4f0ad545da15766b0be9ff",
+      "runtimeSha256": "477e01a81813352f2cdd88439253e22ae3a7aefa0c35780b4653fa5f086df32e",
+      "expandedSha256": "df00a4c4e0e3fcf1dec12fdcfc7a154482fe2f35ebc73590f143e64775ca8a41",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:165",
+      "bodyWords": 15,
+      "baselineSourceSha256": "a0931c76f0756549408e1fe5ae2599e224a23cbced9ec7140a397c78b79c3464",
+      "sourceSha256": "a0931c76f0756549408e1fe5ae2599e224a23cbced9ec7140a397c78b79c3464",
+      "runtimeSha256": "e5d7798c3ee84bb3cad0b91d53c8e65efd31de85f7a33afd6f03e0afe5ee3923",
+      "expandedSha256": "fe10ce77032be2b809741bc8ac6f9ab693c95522833b1e0951bc39cb3b50e050",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:166",
+      "bodyWords": 13,
+      "baselineSourceSha256": "93a608233663a30c577ca587c505736b963eb950b9101b86c9a57ad22d215ac0",
+      "sourceSha256": "93a608233663a30c577ca587c505736b963eb950b9101b86c9a57ad22d215ac0",
+      "runtimeSha256": "bce84cb6a0ab8deac061a807eeb6fbe6ac3701eb43a89ca2c1619500aea98559",
+      "expandedSha256": "8ec9de879649c7dd12aa32e24723f24166f1b2c89d63cdb102277227494f092a",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:167",
+      "bodyWords": 11,
+      "baselineSourceSha256": "ccab149ef4bbe9d8991afd18c0ebc28edc242d2d490757e8eac1ce64d1137134",
+      "sourceSha256": "ccab149ef4bbe9d8991afd18c0ebc28edc242d2d490757e8eac1ce64d1137134",
+      "runtimeSha256": "5c1cc51e99825a7a018a574b449d77ae9e1fac38ca6d1275bed9aae6a00c2f06",
+      "expandedSha256": "aefe60adbab64e03619cd16c633c208da9b363df965d254b7f06abba656a9fb5",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:168",
+      "bodyWords": 12,
+      "baselineSourceSha256": "5678f5fb2b845ba55710a629f16d16e1f530a0a3153c25280068cc1af5a3b815",
+      "sourceSha256": "cf97e946a2437193ceb293ed43686f02bf6f1ed62c72547a8d2913de1a2481a5",
+      "runtimeSha256": "64d0d3b76c899e6f8e521c19fd091402000100a675ece1bd7405acce2286b29e",
+      "expandedSha256": "bde913a363c30d1962d404d0afe29c158be16c0a1519cbfbcdbee4c3a4de5e70",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:169",
+      "bodyWords": 11,
+      "baselineSourceSha256": "1b9c1c36bcb24f6f0dd3471d1599e75f4263584bccaaa113d23b9e6d06945b01",
+      "sourceSha256": "1b9c1c36bcb24f6f0dd3471d1599e75f4263584bccaaa113d23b9e6d06945b01",
+      "runtimeSha256": "9a4805e142894dcd93e83ef86bee62432c9c911c27eb97e475ef7d4ec1cff2f1",
+      "expandedSha256": "7072c8a2944660e90290f5489c46d3f47e6531eeb2cbfcfbfb50b7edeef2fd0f",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:170",
+      "bodyWords": 23,
+      "baselineSourceSha256": "b2c318fae6a78bf04ddd8b3905f3ed10e8ed8d66fee40d3fb80404010af0c3f3",
+      "sourceSha256": "b2c318fae6a78bf04ddd8b3905f3ed10e8ed8d66fee40d3fb80404010af0c3f3",
+      "runtimeSha256": "4a6f3b7cfbd23770afb933a7e3d651c2cc7d8a5ed6a1654d83345c43ad0fb189",
+      "expandedSha256": "f5c455be1169d3643fff5f55f39b9db17a9f75da680560127ecfd1efa1e141af",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:171",
+      "bodyWords": 53,
+      "baselineSourceSha256": "41e041b19084e70e10c1b06e35370c84df3f920072643750b3f148ad2193c95b",
+      "sourceSha256": "41e041b19084e70e10c1b06e35370c84df3f920072643750b3f148ad2193c95b",
+      "runtimeSha256": "2db6e0e29f281b613d539f9361625a002f84334d22e3ee227321a73e5d18d681",
+      "expandedSha256": "27a494d8788e049dd2751ba7c8700c522ae0db53e53ee2c44ed10aa842f47d02",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:172",
+      "bodyWords": 18,
+      "baselineSourceSha256": "edf85404bec528b9ba2b014d63b579bfe737ed1acb1980b5d7e26a63aebb0291",
+      "sourceSha256": "edf85404bec528b9ba2b014d63b579bfe737ed1acb1980b5d7e26a63aebb0291",
+      "runtimeSha256": "1ceaa0e29bfe85e86406a770c37b0b7f1bafc250c9bc989edc723645955573c8",
+      "expandedSha256": "b555697c6506050d9f723da04a679a641054edd30fd80b29192a31af912e6fcf",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:173",
+      "bodyWords": 26,
+      "baselineSourceSha256": "527637bee111128abb0f053b6f5217ce573165453fb5afa7643aa10c166dee3e",
+      "sourceSha256": "11f7e87aa84c0e01c9cefc37c2cf9f480f6d344816f8a53a32a00cc8b32aaa96",
+      "runtimeSha256": "33332c4be0704b6f9651723df5d0cb5982f9a1cdc09bc6a8cea973f005f02787",
+      "expandedSha256": "693af8eb6c4c88d55e4e91f75407712ec6fcad3e4355a609a408f67edd1c327f",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:174",
+      "bodyWords": 11,
+      "baselineSourceSha256": "b78c519933c2fdf9b8ef7408e61168c8cad9dc0dcae783dc564de4a3ee1ab905",
+      "sourceSha256": "b478de70c2efb28663879e9b1b467383a3bca869ed47edef3a6592de298ebc32",
+      "runtimeSha256": "3e15231620cc2ae898a2f7d0cb29af93b39d37d521bd52d050a647e84e96e148",
+      "expandedSha256": "1fec2c84857c31b825f5a2ea2a4131cecb7cf4863cc56da5826058154dcbc94b",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:175",
+      "bodyWords": 15,
+      "baselineSourceSha256": "a311042174eb3667aa46447c2a9a900c959be649de4005b1e74e4c0c7523c0ed",
+      "sourceSha256": "c5f3fac5df9b2dc3c781929d10a9bccc299c3aebf3ca2307ab047245b3150399",
+      "runtimeSha256": "d182c55df7ad409992c27e96f32b97def9b7f096cdb50898660dfd321c367872",
+      "expandedSha256": "a05ea0f0aa826cc495dcaff3c4ce39d67f25b794b6b8556207f85306fa35f78b",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "4:176",
+      "bodyWords": 50,
+      "baselineSourceSha256": "18117f70de5daefc5beff2c07350c485f1b988783c7e5ec2a3ab0547fcf1db14",
+      "sourceSha256": "18117f70de5daefc5beff2c07350c485f1b988783c7e5ec2a3ab0547fcf1db14",
+      "runtimeSha256": "c85dd6810feca2b7565d93ce1d815fe1d9442d75a3e1d8214a5e971c289a0c8e",
+      "expandedSha256": "48a961eb96cacb1120fe630aa140c6745ee1603df2f99292d7ae0e3fd78a66a4",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:1",
+      "bodyWords": 23,
+      "baselineSourceSha256": "62ae68cdea97d3d6f2bbd389c1aef0fbd83c38f0c863a87f77a54941ffa32d62",
+      "sourceSha256": "9b5dfae7e4f915562211104f9e7d06682b9da7305f7ee8ce7c136f25517a9197",
+      "runtimeSha256": "47968097723b142161015fb2894bce7cb2800318b9c0d018374572c1a312340d",
+      "expandedSha256": "1946cd9b3fa668c2e5feb965a98a379fc5b28bc8119da81b022fc53f3240af62",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:2",
+      "bodyWords": 52,
+      "baselineSourceSha256": "c19a0bbe38da810d577e678053a4c3432a4e3d7fc20cf28187f8dd0044d2085c",
+      "sourceSha256": "c19a0bbe38da810d577e678053a4c3432a4e3d7fc20cf28187f8dd0044d2085c",
+      "runtimeSha256": "1b314a3ca1fefb9059a1fef7c8623d8677efb6750d15bed3f2496cb22ce00894",
+      "expandedSha256": "f99648675a49539c1e421a83999e49b840645f3c5020d2fd20034031ece35c57",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:3",
+      "bodyWords": 61,
+      "baselineSourceSha256": "f49308c9c00d8152ea8ce7a02bd29a8c881c182ab39544e4b2f7239d43f80257",
+      "sourceSha256": "ef95a9411cd1c75c1771ef79bd556f20b5add16e538385f2f70be3089b5b9859",
+      "runtimeSha256": "3d402788211646dd4de79bd4f350e7c8ac059b964a07f004b2c904bf4ff35058",
+      "expandedSha256": "978980fc19fb23a0fd3f01ec77e15036bc70f92b572618cb188b59d31752c785",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:4",
+      "bodyWords": 31,
+      "baselineSourceSha256": "d1fb1870a9d24c9275f3a8c6a57711a72b1b3a4e91f00d8cca6c4b2af7b6edbe",
+      "sourceSha256": "47139e9de80c0809f73764ec2a85dd66a13a0dc6de505702bd49c2a014561c34",
+      "runtimeSha256": "59521eabe33fc723996e5761ffe0cc53c3f9f2be58dd2ff516391db905a30939",
+      "expandedSha256": "1fc16a78a6a9ab8648b3ec11edda0dd6e4bebc470342d24ea9253902be23018c",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:5",
+      "bodyWords": 43,
+      "baselineSourceSha256": "9a46bdee49495aed0e8bd19fbcad48f030b7054ef5ecc5189411bbc9ff6f1e8f",
+      "sourceSha256": "9a46bdee49495aed0e8bd19fbcad48f030b7054ef5ecc5189411bbc9ff6f1e8f",
+      "runtimeSha256": "8e1ffb83cda50ba2cf920072e2cff23b7ad5623a66f4357dc546318e2028cb73",
+      "expandedSha256": "b3cf70588dd3204197f9df92865acb08cebf220d256bf1bbd3279d21337b46eb",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:6",
+      "bodyWords": 61,
+      "baselineSourceSha256": "a7239dafa0404965724914aa1e116e5883c039f8758f0cc4903d501a735e012f",
+      "sourceSha256": "a8443e77ae79010f217d24daf85bc373c679e84abf40508eda715fe2e0692ceb",
+      "runtimeSha256": "310225a4de1ff12f655b55c242e1792a985af872bd7465a1293b682bfa2501d9",
+      "expandedSha256": "2c1a2401ca211e106fc0ad082aad0e2590f12a3a48a8a0da710f98a6191a3ba0",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:7",
+      "bodyWords": 19,
+      "baselineSourceSha256": "9eeb958b8e2676b8202dcd39a939f13ace9eca4bd9de0c6a4fd81514d663fbe1",
+      "sourceSha256": "7b2ae225c69c3935125a5ad5869dcb08defa932f2052cd23114dd6eea314f52a",
+      "runtimeSha256": "cb8763392190be7ae1582f31f35cb8d003e2ff245f0ad7208768afcd45ce7a87",
+      "expandedSha256": "6ed337c74a52e43044e9e148ca84b76bf4a6141788389a9ce2c6f5503c8ed577",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:8",
+      "bodyWords": 26,
+      "baselineSourceSha256": "299d3cd1ea83d4d44e978d48bd6b10bb4a7e031d314d8353e18cb12465a36d8b",
+      "sourceSha256": "299d3cd1ea83d4d44e978d48bd6b10bb4a7e031d314d8353e18cb12465a36d8b",
+      "runtimeSha256": "5db2e890eb1451cf183497c9da85241d519a0e3528392f30ac913f04429c2d29",
+      "expandedSha256": "edd730fc288c4c4e7594b0b33608d90cd075e832e349f3667b0ea913ddcc50fa",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:9",
+      "bodyWords": 10,
+      "baselineSourceSha256": "0846b79850ba88b9a7ad869a100b64f94c73014fcd45b2e0dff62cb8d7408eb0",
+      "sourceSha256": "0846b79850ba88b9a7ad869a100b64f94c73014fcd45b2e0dff62cb8d7408eb0",
+      "runtimeSha256": "b842f702b25349fd8acd692eca3268e4cdd84d760be0f3154d1d8a0794174a28",
+      "expandedSha256": "b6acc41f1aa5cca232d9599ed921fa6202fe01463e661c250b0eda3354ccb3fb",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:10",
+      "bodyWords": 7,
+      "baselineSourceSha256": "adf94e5ddb6f32f04970f842f50a1867efe85444a76b0da581ad4546512e28a5",
+      "sourceSha256": "adf94e5ddb6f32f04970f842f50a1867efe85444a76b0da581ad4546512e28a5",
+      "runtimeSha256": "3831dcc107dd5185e58876c4113dcde5ea91ca9213f09cf76e8624c93ce1ef57",
+      "expandedSha256": "d2a8a38d2d51fd34a473830639ccc025685ea9aa12038d0e93094a74cc571c8d",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:11",
+      "bodyWords": 23,
+      "baselineSourceSha256": "4e72034d16fe5a0e1695b9b3ff92b0cfb2b0e9b2bcc1e54cb412a6a3514f3156",
+      "sourceSha256": "4e72034d16fe5a0e1695b9b3ff92b0cfb2b0e9b2bcc1e54cb412a6a3514f3156",
+      "runtimeSha256": "3eb916ddd26e4f563d94fa53093cad5e65cff486259726970d9a3dede1ffcde1",
+      "expandedSha256": "0f40e67007cd307a690f1e8044adffa8cfc87e01203a67cb78547997465a0463",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:12",
+      "bodyWords": 45,
+      "baselineSourceSha256": "4f68a93f1b3182f22da7741ee54030efc0d2584e6b617078fade429c58c7c970",
+      "sourceSha256": "23e64d36a3c943912472744444a63d5a2c878b0c9a3ab5da7933cfe895505024",
+      "runtimeSha256": "e1378c1f3acf89158242756e41ffff7df354594fa682cdde473a8445f410597e",
+      "expandedSha256": "7586b915d42f4004bf31f14116b3d723d3b694c21aa371d2702dadc9b6e7519b",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:13",
+      "bodyWords": 32,
+      "baselineSourceSha256": "f47956c8b8c8aaa7fa2f3682fe31a4b4297d3752a0118483db85e9c2b2c794be",
+      "sourceSha256": "292f8e57ed935c6646165476ac09b1e3d6c812fd9cd2a01024943facf7d28cf0",
+      "runtimeSha256": "e4e6e8581406a2301e905611b4a74588890666fd011900133064019d76c3f719",
+      "expandedSha256": "987c6fe5e4c8a1139d9e28401d9edb5aae5b876df490fd2eeccd69c5986adb9a",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:14",
+      "bodyWords": 25,
+      "baselineSourceSha256": "792deb0fba9a7fb940a9a2818cda73703e11314f96c7d088aa30922cf76d6e23",
+      "sourceSha256": "6a5acdc0a4e60f5b48311a0f7df35055672552496a14a848c2dd16dba385df65",
+      "runtimeSha256": "30d043ee71313933aaaaec4ca1db87c97ddf7ada545e89a182698021ce85892e",
+      "expandedSha256": "948292cf418afe63c0c6be447007a590b55634d331575fd16780959ea127b6e5",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:15",
+      "bodyWords": 23,
+      "baselineSourceSha256": "2d1460bd909bcfe51d73168ce0ad60be026f8a7ed5c32fdbafd8fb6f3c5613f0",
+      "sourceSha256": "763363a018c054da9961d04c780636f47fc8c5a9c8998a507fff6d43f0b21f52",
+      "runtimeSha256": "7a1dfc5b2d958e0daa4b7ed31fb336ef06aafa27998a176e486d5baa2d10caa7",
+      "expandedSha256": "2025b2112aef2dc499d163d9952a43080d7bd63420ba468d66fdc75df9495eb4",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:16",
+      "bodyWords": 18,
+      "baselineSourceSha256": "390bbf8ec8f6d44a0ea0ed7226442aae97ac24fa9031d55998445196e06fe682",
+      "sourceSha256": "b1c78e8e36b0fa954f7fd7ab65374c57a54bd079912269c0dff6106e5ac9693c",
+      "runtimeSha256": "94424ce6f79343b48f01ac566618d6f0c211fdaf74d7dbc30c271594c3ad718e",
+      "expandedSha256": "6046f195b3d5272973848beafcb94dadb54e4f82c6204889b63a0827a0e0ef83",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:17",
+      "bodyWords": 42,
+      "baselineSourceSha256": "8c90004381b4d0986f50c95856c8e4d18dccdcee555d1ebf2bc68dfc5d3e2384",
+      "sourceSha256": "8c90004381b4d0986f50c95856c8e4d18dccdcee555d1ebf2bc68dfc5d3e2384",
+      "runtimeSha256": "00df8aa01e8529d8dcb2b5042b5d6a26d182812c226204a10e4a2e9e78bdaabd",
+      "expandedSha256": "001bf574e3e93eb1b30a6e916e9da34ea83f5833b44a13864dbfa58ec4f32acf",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:18",
+      "bodyWords": 30,
+      "baselineSourceSha256": "4980f7d6f02d4b48cf7bfc20fcf85a0f2c96e1d967466306d2dc1107343faecf",
+      "sourceSha256": "841a855d5737eb201e897fc95d9870f3cdf5cdbfc71e9c19a009aa6b90a02ef1",
+      "runtimeSha256": "7c3b725a51fe705a4f40ef553a9c9228d04f19ac49be7f3e04b493810b94616a",
+      "expandedSha256": "651e6b7d89adea36da6a22ecbebf98e2652cf305beaf70fb7be673fc0f41a0be",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:19",
+      "bodyWords": 28,
+      "baselineSourceSha256": "9425deebffbf1eda7c6df1782984254bc7ed3b4e9b8dc4e48e6f761d9a0c478c",
+      "sourceSha256": "2b5011162c793b81bfb652d5f9b23bb94eb177c5eef39143aa103c308f12c194",
+      "runtimeSha256": "5b6560ccddf405be25f4b598813e12ae44229a483aa916b4dbe824bb063932b0",
+      "expandedSha256": "3612b220b752554c957f6b74503e22ff704b9417a9c4e2c4c0d8f92963d93b54",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:20",
+      "bodyWords": 22,
+      "baselineSourceSha256": "050ef7873c882878f7cccb68dbfcbb2576eed6a3e0f7112c33741ac3081bf82d",
+      "sourceSha256": "050ef7873c882878f7cccb68dbfcbb2576eed6a3e0f7112c33741ac3081bf82d",
+      "runtimeSha256": "7bc61ee9e8b0173a68189f480ea2ba761ee202a674f0d45d39318a8925205e38",
+      "expandedSha256": "329044db054957fd62f06d152d4e0df3bb259cade6c5b079224ad1389b812fd6",
+      "fullSegmentReview": {
+        "reviewer": "start-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:21",
+      "bodyWords": 14,
+      "baselineSourceSha256": "21d2a3eee5150e75e36c9a73fcbb824c446a4000c92c7718039de26d5292b771",
+      "sourceSha256": "21d2a3eee5150e75e36c9a73fcbb824c446a4000c92c7718039de26d5292b771",
+      "runtimeSha256": "f2a8ba581ec4434b9886701ead9d33aabe0fa52896cb481fc705edd8ce36282e",
+      "expandedSha256": "0ca49e813b89b193d7be0df622fd24351ee1ee3728b15b0a7c778b38ac3bd24e",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:22",
+      "bodyWords": 17,
+      "baselineSourceSha256": "d8a3854d68c045bbe9f29bdd1b5beb57ef003d8b0b5f145c7b805a59f3ac6080",
+      "sourceSha256": "d8a3854d68c045bbe9f29bdd1b5beb57ef003d8b0b5f145c7b805a59f3ac6080",
+      "runtimeSha256": "0f5a91c94bec2b528d529f8c4bac6613c413cad27e00c51c4501570bfdee3e04",
+      "expandedSha256": "71a7a5f450324ffb2cdf5cc12739b14b1cf87c2c194f05e2ea38f07e877e5665",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:23",
+      "bodyWords": 21,
+      "baselineSourceSha256": "dcb0a6c151c9abfad72794d3ad6b9a640589290af4519749aeb8fe9723e0564c",
+      "sourceSha256": "dcb0a6c151c9abfad72794d3ad6b9a640589290af4519749aeb8fe9723e0564c",
+      "runtimeSha256": "f877067f36a131606f07fc132b04c9c9aa862ca6dee3ae8be9b89e224b10105e",
+      "expandedSha256": "2158ab7278a92d24f96443b45ca912ca7b8d9b9ad39588cf0738209da22a7576",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:24",
+      "bodyWords": 16,
+      "baselineSourceSha256": "e48976b6f0626f2dd5465e4349264f8bf2b21f8798f86f89e4d3cfb3338537a1",
+      "sourceSha256": "fa062a6e0eaab8ca22c1e28566f927c867f2965a2f7420e06b3abf9682f1c602",
+      "runtimeSha256": "9300071abab4af7e92408fd47d1f361a2e21b8109c024b102964978dd3e012f8",
+      "expandedSha256": "5fadfecef6eb720bf34fcd35ae6338a8eaba9abd43e83ecd587604676aa0807e",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:25",
+      "bodyWords": 13,
+      "baselineSourceSha256": "f61bc8b7c7ac75c006178918b5c2d4bf5e7cc650847ea6a1f302a267aa77bc47",
+      "sourceSha256": "f61bc8b7c7ac75c006178918b5c2d4bf5e7cc650847ea6a1f302a267aa77bc47",
+      "runtimeSha256": "27f8a91f51597dee88347269c2f3faa563114f2f21c7ca0f9a39b569c49827bd",
+      "expandedSha256": "0fcedde78a278c8177cfcf4e4c5a0f4b261b084208c30cc292e2456534d3821a",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:26",
+      "bodyWords": 14,
+      "baselineSourceSha256": "cb7293b0983cc1079e10e698cc7f55123ffdbb4c373cceac94bbb2b16887b8b7",
+      "sourceSha256": "cb7293b0983cc1079e10e698cc7f55123ffdbb4c373cceac94bbb2b16887b8b7",
+      "runtimeSha256": "52c6fd94068d8370cedbef1e1f945fc1a42d943ceed4d0b0eb94d9af6192ec87",
+      "expandedSha256": "0038c30f35bf1ec6aad908244bff2f662c3e7df5b374821bd5ce38e234edf919",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:27",
+      "bodyWords": 24,
+      "baselineSourceSha256": "a234607e4e202fc4ccbc77730b80216c168a9c96a734ffbafb655ed086df0d31",
+      "sourceSha256": "a234607e4e202fc4ccbc77730b80216c168a9c96a734ffbafb655ed086df0d31",
+      "runtimeSha256": "17c68f265b1761858e54078b2aee6d7f2d19415c05b4d89a39e0010064cfc06f",
+      "expandedSha256": "3138aa11427361cf0c845e4c5f7c69925a813dc88c668926716301f257eb89e8",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:28",
+      "bodyWords": 16,
+      "baselineSourceSha256": "8006978c8b2ef40eafca160785a92f2f161cc7397b930323f3381ad334f9aebd",
+      "sourceSha256": "8006978c8b2ef40eafca160785a92f2f161cc7397b930323f3381ad334f9aebd",
+      "runtimeSha256": "65a7891260c6d9cad881c7faf043f0093380e72ee4b2cbba3f8a797d387f4d42",
+      "expandedSha256": "cda5b49cb56aaa109ee68e0edac41b658e6a7a737257282223df698c810f0835",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:29",
+      "bodyWords": 13,
+      "baselineSourceSha256": "bb0134c44755269682020876573a089c58bd415bd4e3edd0ff25109de9f4cfed",
+      "sourceSha256": "bb0134c44755269682020876573a089c58bd415bd4e3edd0ff25109de9f4cfed",
+      "runtimeSha256": "2549ebed561cc633eee2f0c7ca13015ff8408912515466b79d357a163d02ec56",
+      "expandedSha256": "2fd67f4e0203849a93689cc155b2313270f06797465f6d6fe6167ec8f46cb5cc",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:30",
+      "bodyWords": 9,
+      "baselineSourceSha256": "fe6120280a78fb13b0e9e297e892fd175e23fc4df0a8530f014de31327fff1b7",
+      "sourceSha256": "fe6120280a78fb13b0e9e297e892fd175e23fc4df0a8530f014de31327fff1b7",
+      "runtimeSha256": "f89ce00c241388f4f162a78fb9de9f0b4018034507296c649528f77e7f6a4bfc",
+      "expandedSha256": "6765bab2e0796cc789732cd8516cff35fdd390851c08eb2778619a12deae06f6",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:31",
+      "bodyWords": 25,
+      "baselineSourceSha256": "61f3bcebf01dd5baad01f99bfd4d0c7f83b7315ea52d2e690a36dd0a10284cd2",
+      "sourceSha256": "61f3bcebf01dd5baad01f99bfd4d0c7f83b7315ea52d2e690a36dd0a10284cd2",
+      "runtimeSha256": "6d3d4db86a936f15e900eb1da197003ec5cd87750277913db396532ffe8a50fd",
+      "expandedSha256": "b62cdd5a8bed4cb0546ba834f58953f6f154276e13b13c36ec21d5b179aa4b78",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:32",
+      "bodyWords": 40,
+      "baselineSourceSha256": "82a582b87720d0a75982db50f74fa3757f46868c3a2b674679df702fbc754094",
+      "sourceSha256": "82a582b87720d0a75982db50f74fa3757f46868c3a2b674679df702fbc754094",
+      "runtimeSha256": "cedf7602f7e25b080b909721659c0c9684c3b3afa4a7193a9fd04f487ebe00cd",
+      "expandedSha256": "2be9ead5ebadb1ba71c0f55519d7482b7b733673ec2df75202c4c6128423dbc2",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:33",
+      "bodyWords": 34,
+      "baselineSourceSha256": "a5b99599031f41a4c828a1e25d122ae82cb1ee46c402c05bc459703b2aab0bc6",
+      "sourceSha256": "a5b99599031f41a4c828a1e25d122ae82cb1ee46c402c05bc459703b2aab0bc6",
+      "runtimeSha256": "25a095df2fdb49b7c59d02cffa35a0f4d3284be9bbbd5a41a258330d05cb0df0",
+      "expandedSha256": "0d044013049e1c299936a3a9ad6e799e5feb2b2660c378859f1673b85ef20f47",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:34",
+      "bodyWords": 13,
+      "baselineSourceSha256": "01b879f9555420a9acbe775ff0f465b0cb5f788abbe7cb1a1f30c2b4c27808cd",
+      "sourceSha256": "01b879f9555420a9acbe775ff0f465b0cb5f788abbe7cb1a1f30c2b4c27808cd",
+      "runtimeSha256": "1663216d539d99ad47dc90634a1cfb7a2723b50d3e48b8ddcc383870a199d71c",
+      "expandedSha256": "709f55985e5dda33bba07f1fdbd73a883ba03f6faf16ce88e1d1079d3266de4d",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:35",
+      "bodyWords": 13,
+      "baselineSourceSha256": "d6d2e609ab019fc3b72559583f4e59f1e3bb6dbdd2db2e6f17648048ae885fd3",
+      "sourceSha256": "d6d2e609ab019fc3b72559583f4e59f1e3bb6dbdd2db2e6f17648048ae885fd3",
+      "runtimeSha256": "b061c4fccaddf1824be7681cbf71c1d1386e203e3e40d1cdfa1602cfbaee7d00",
+      "expandedSha256": "0237607a05ac5e739a8fa33a0cc358e9f078c36f9a4c81356d6233469846ecaf",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:36",
+      "bodyWords": 24,
+      "baselineSourceSha256": "7e3bb29d7e019b416a7bbe2394de1186cc2f8f2c54c991d5e6a1f1bc4a2ce6ca",
+      "sourceSha256": "7e3bb29d7e019b416a7bbe2394de1186cc2f8f2c54c991d5e6a1f1bc4a2ce6ca",
+      "runtimeSha256": "ae18cdf2b89701c5e07f941708f05b06014f2202590b423f7ed75757e68af69c",
+      "expandedSha256": "37eb210ca532d2e68f6bd1b859cec8547ba67681aeb952878857ec421c3af4d4",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:37",
+      "bodyWords": 12,
+      "baselineSourceSha256": "44f06faa787a3a349576fe900c358554003fbe5f5618856d7c7775e6fd5f2905",
+      "sourceSha256": "44f06faa787a3a349576fe900c358554003fbe5f5618856d7c7775e6fd5f2905",
+      "runtimeSha256": "2f26869031745bfac92bd827221ed6ea65d20d611683004397bacf116675169a",
+      "expandedSha256": "26a31216de3260d3acac734a18c9cdf7cc94cd7ecb67b12c690047be7089b9e3",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:38",
+      "bodyWords": 13,
+      "baselineSourceSha256": "d0b48af66dfe46e7d704bafe0fd77d4d7a9047f9a142ec602640671bd8403157",
+      "sourceSha256": "d0b48af66dfe46e7d704bafe0fd77d4d7a9047f9a142ec602640671bd8403157",
+      "runtimeSha256": "fc1ccef7638f6947eec3229f60b3e87ab253fb8e179fdf8b6c3cf34e78657a9e",
+      "expandedSha256": "4f7ed171e6c4d286396e5262b1e81a7b73d9c1b4609e0eb91bb12dc7cc718e40",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:39",
+      "bodyWords": 14,
+      "baselineSourceSha256": "b792032feba85ae681a3042050231c6b4d6451ee6bf3860a5b4b0c51ff14ad7e",
+      "sourceSha256": "b792032feba85ae681a3042050231c6b4d6451ee6bf3860a5b4b0c51ff14ad7e",
+      "runtimeSha256": "14cea7e4f6163d23a5e80d9d36100c44fa24ea798e0651421687629022ec8d62",
+      "expandedSha256": "5ef3fb5416b1ae96d70e38864f8f97db7d545cf9dd5f5873af138266142b325a",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:40",
+      "bodyWords": 19,
+      "baselineSourceSha256": "5a978c755684aeb645bcaa658d0ec80a79fd2d4ce0ca3040e470388971742e53",
+      "sourceSha256": "5a978c755684aeb645bcaa658d0ec80a79fd2d4ce0ca3040e470388971742e53",
+      "runtimeSha256": "3106cabd4e546811027129e6478080df388872f419390617b425e3e02bad3137",
+      "expandedSha256": "769e4533696aae588a3c92085d6192274296a85897636c8007830155ccd25bb0",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:41",
+      "bodyWords": 67,
+      "baselineSourceSha256": "a90bac1f20d3a0d12bb12ccb0158368811f9b993e9e7dfdbb11667190aa21893",
+      "sourceSha256": "a90bac1f20d3a0d12bb12ccb0158368811f9b993e9e7dfdbb11667190aa21893",
+      "runtimeSha256": "31b721c8f4b4e8d454913d1493405af6d7831369bb19efc08c7b0693d157b2e2",
+      "expandedSha256": "ec0ecf9bbf78cdfb70313dc426a1640f945005d9e75210a6eb4b8712633a5e51",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:42",
+      "bodyWords": 26,
+      "baselineSourceSha256": "1db62348a79a833d5b15ef6bbbcb953f172520b5299ebf5d9140b56dc6685fc4",
+      "sourceSha256": "1db62348a79a833d5b15ef6bbbcb953f172520b5299ebf5d9140b56dc6685fc4",
+      "runtimeSha256": "d5297179702a3f71df108ca9821e00bfa51212f28a82a7e764fb66c9b24df58a",
+      "expandedSha256": "d39e5b6e68d9982fd2a648ce6abc6bd4f9ed8627914ccfa5bfc0da64fe39faa2",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:43",
+      "bodyWords": 15,
+      "baselineSourceSha256": "7759022458e58036c16f897b82deca247005e396d269614653631c1ee243af67",
+      "sourceSha256": "7759022458e58036c16f897b82deca247005e396d269614653631c1ee243af67",
+      "runtimeSha256": "f9a621b74b881276066eb27364552459eed2c4357a8a5d5ebee24329b5524387",
+      "expandedSha256": "2422151f92b3cdb292d21f92aa822ea2b6e0c03be48ffa084e92b9d15daa7350",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:44",
+      "bodyWords": 41,
+      "baselineSourceSha256": "870e4fd32b41da5b1cf859562b1559ff8380f791b23ee7a7826f6d8464eb5db0",
+      "sourceSha256": "870e4fd32b41da5b1cf859562b1559ff8380f791b23ee7a7826f6d8464eb5db0",
+      "runtimeSha256": "cce2326c2ca1a66ddfd11de83f4df0b0737bfc3cd34a2d8cbebce5e5245fc4dc",
+      "expandedSha256": "9898613326c88b6bb2d4cf581ead388c127116b8c2b352c122668655b51507dc",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:45",
+      "bodyWords": 31,
+      "baselineSourceSha256": "ed0f2cf8fd71f309e5245adf2299574db8fd22c85474ffd627efa044d50b3954",
+      "sourceSha256": "ed0f2cf8fd71f309e5245adf2299574db8fd22c85474ffd627efa044d50b3954",
+      "runtimeSha256": "cb8b7ce420eec5d7df678fc6b586adb7c68db9fda6be5a6ec72c0069c693e456",
+      "expandedSha256": "c45235788778100bfa5c0d247268167899c41765fbd0f828319a95dcc2d95b2d",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:46",
+      "bodyWords": 26,
+      "baselineSourceSha256": "5347e1d35d2e35b411801d74796bd9310df7c79ee824cdf56b58b24329f0857d",
+      "sourceSha256": "4e2738197f756024ffd7479896ad7e67efa7cff8532f307a41f3c7c383f28387",
+      "runtimeSha256": "b48c0074ba14e8ce6184f07569c14e9e61a99d65d696100cd5381b89c213a744",
+      "expandedSha256": "556077a0687fddaf0e0389bcc50997a5a87f1d45e95c608e5f17b30bfe1ab485",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:47",
+      "bodyWords": 16,
+      "baselineSourceSha256": "e467b7cfe332361aa2318c1d46689893d35df8331ec8f1666f4fe13f975ffc7e",
+      "sourceSha256": "e467b7cfe332361aa2318c1d46689893d35df8331ec8f1666f4fe13f975ffc7e",
+      "runtimeSha256": "46dffd2f04131485d3967a65d64ca88e882dbfbe2d130d9e9176f37df7fce36d",
+      "expandedSha256": "563e3b7b8418704a158b981ce506c2307c2336d9dc74eeaf8409a3913e241ad1",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:48",
+      "bodyWords": 51,
+      "baselineSourceSha256": "6ac8168e1e025739d4ddafae10afaed855bcb2b537d838dad6bcede31a92b12b",
+      "sourceSha256": "1e314fc1d4d9a369e8119f1e04db9d07e0c2b4de87c037ca345137e5d9385c2d",
+      "runtimeSha256": "2e3fa96ca25345ccb2cc4d3ced08c326f001984771fba9c5464f76189209fcea",
+      "expandedSha256": "7b6439ad67a4d135bd70c3502c92c0c014209ef9f49d36ac63d6f40476125943",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:49",
+      "bodyWords": 33,
+      "baselineSourceSha256": "2ffbd8e12d52f8b778f1e6d6f38371e914767129b0cd49b152619364170f1aff",
+      "sourceSha256": "2ffbd8e12d52f8b778f1e6d6f38371e914767129b0cd49b152619364170f1aff",
+      "runtimeSha256": "da15b4a2b1fc7cc82ce88cbe11d55875e3c85885c4f5f96b4ff8863e8a8d508b",
+      "expandedSha256": "ca9373aad2b9b106c1838e98f8ec739bab0398df37b6aa94330551b06d5e4c8d",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:50",
+      "bodyWords": 10,
+      "baselineSourceSha256": "d8aa097d9b86da0ed730e194c5746d3007a2fd6d9658a9f15235739bcb279e6b",
+      "sourceSha256": "d8aa097d9b86da0ed730e194c5746d3007a2fd6d9658a9f15235739bcb279e6b",
+      "runtimeSha256": "c31e505efaf861ab1f1261ba68a452788bfb3f59379ee7f43e818f8575702cd6",
+      "expandedSha256": "b2bdf5c866693b4ad7f43884f2b684eb29f56ead0a7e67db055625a287fedf45",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:51",
+      "bodyWords": 22,
+      "baselineSourceSha256": "5e6bf85ebe4cefbe2fbddd4b2fa0fe92167077c10e921632cd7f7cbd14a04bfc",
+      "sourceSha256": "5e6bf85ebe4cefbe2fbddd4b2fa0fe92167077c10e921632cd7f7cbd14a04bfc",
+      "runtimeSha256": "cab08374ab48eeddb2ff45f9345e346e0743334f566e8be1151cc9b99b8f0566",
+      "expandedSha256": "af6e8f3822f33c94e139e8fa6872790b877b569cecd9fe8571725b2b2bd94e4a",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:52",
+      "bodyWords": 28,
+      "baselineSourceSha256": "b1127cdb88749e3a26b7ee640f91cf299e1e3b366c4b5c3df33278a7c48ea190",
+      "sourceSha256": "b1127cdb88749e3a26b7ee640f91cf299e1e3b366c4b5c3df33278a7c48ea190",
+      "runtimeSha256": "4ab7721ec2084048400274e012deb380a8b224058de2f040f3e58e68a5249b1b",
+      "expandedSha256": "dd6483650a3650de30ac195ad0c9e8f8d9088805e6ee0a89c402c6826a9d2e26",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:53",
+      "bodyWords": 15,
+      "baselineSourceSha256": "6fa9bebd90241ea23f0e8c835144ede1d94815884a4165aca1515c1a87602717",
+      "sourceSha256": "070cdd75c0094950afde3ce9ec4b40657eec158c968e2ee52cbe16bf302cbd4a",
+      "runtimeSha256": "216d8376f61cabd2835afb6e52ad7608778762088e4ca2f76d43fb671a4a7b15",
+      "expandedSha256": "9237d267d13ea67ce4ff8e7a71a46b1074db372ae1bf2e329eb375af08b39b58",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:54",
+      "bodyWords": 37,
+      "baselineSourceSha256": "2293a22f643af67ddbe4d25740d68c984db623b220edb188c839112b279f6064",
+      "sourceSha256": "61444d1adeb0d4a2d76577067c2a1b8aec551d59b2a586ff375ddd0a7769425e",
+      "runtimeSha256": "0b177e52115a1a555d001008a11cbe55f9d472bbc3f60226152c984c6d1a40f0",
+      "expandedSha256": "8f3b5baf54398c96501f791acaf987e73b68f3143f0952bc1eca257e11c50265",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:55",
+      "bodyWords": 13,
+      "baselineSourceSha256": "af2af1fae7cecc338e93e0478c084d041e888443473eac46ce75ab0f19e2b39b",
+      "sourceSha256": "af2af1fae7cecc338e93e0478c084d041e888443473eac46ce75ab0f19e2b39b",
+      "runtimeSha256": "a45b41004b2424d62a1c4013809937f600e93de6bdbe725ab697f7a10f52fb08",
+      "expandedSha256": "32796773795d52b37d45350cbb43bd98f68d5f8fbb1bd283230f5a079dc17aba",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:56",
+      "bodyWords": 11,
+      "baselineSourceSha256": "abb484f5ca7182498c43b6c6759623e50bfb0f203d3f995f2f40c6afb9dd0563",
+      "sourceSha256": "abb484f5ca7182498c43b6c6759623e50bfb0f203d3f995f2f40c6afb9dd0563",
+      "runtimeSha256": "bc328de4e729c84919570bba1db040fe5239e58ac65eefbe65a57e4a10fcdb1d",
+      "expandedSha256": "92bc6b98bdaa737e124e9b0bd428be75e9668d3bca8d9713d7831098be983271",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:57",
+      "bodyWords": 23,
+      "baselineSourceSha256": "b6826f2941d21f7bff9e5d0298a53fc87afbb6111190ed913215fb92df737ca7",
+      "sourceSha256": "b6826f2941d21f7bff9e5d0298a53fc87afbb6111190ed913215fb92df737ca7",
+      "runtimeSha256": "13238cb45c1537a67dece74ec92ecb5678abea1e0c2c404c2c79acd07de38844",
+      "expandedSha256": "d1ce8f9d368e1d61d058ccf80b169d383975d17c8f019f6e2220386533dd712c",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:58",
+      "bodyWords": 12,
+      "baselineSourceSha256": "6526243d73b2833f1e85a2a7a42dbd6effda8cbb61cbb439a67ec2a0b4ae9d72",
+      "sourceSha256": "6526243d73b2833f1e85a2a7a42dbd6effda8cbb61cbb439a67ec2a0b4ae9d72",
+      "runtimeSha256": "364d0fa20b14450544e2c27b9b4d7acdb52238acf39dd0f90cb53b97a5ef21ff",
+      "expandedSha256": "edd00da69c73e303c1a325acb5a6bf2619dddacee7130bff2682e1cc84317663",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:59",
+      "bodyWords": 20,
+      "baselineSourceSha256": "df27a5b13a15d60e463f2a63e026c531952a1670d978d33e37b850156006cfcf",
+      "sourceSha256": "df27a5b13a15d60e463f2a63e026c531952a1670d978d33e37b850156006cfcf",
+      "runtimeSha256": "20bccaf63399dd4276b4d3ad0b66d5741594eedea86a2c7ef9d2324a2cfd8e51",
+      "expandedSha256": "aab854372fe6788c57003222f708178c836c3fa61f905f56ff7c456871d1fd86",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:60",
+      "bodyWords": 27,
+      "baselineSourceSha256": "2e7a06030ecf7a08ebce507a109b21740850d7ab03248bcb72ee10180dd85dc5",
+      "sourceSha256": "2e7a06030ecf7a08ebce507a109b21740850d7ab03248bcb72ee10180dd85dc5",
+      "runtimeSha256": "9002a6660514ff2c6e92db93637d1a7cd59344930a3f07810c6af39fdffcd3b9",
+      "expandedSha256": "dbb81135ccd34692c1c018d58886407504ec0d83cb1fb8e9f8c4292d18123ca8",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:61",
+      "bodyWords": 16,
+      "baselineSourceSha256": "aa2acd938e52593fbe1af0d6f375819ecb3b1eee39b55d7d6274096a8bc5568e",
+      "sourceSha256": "aa2acd938e52593fbe1af0d6f375819ecb3b1eee39b55d7d6274096a8bc5568e",
+      "runtimeSha256": "a0e97f271574b12a6803ee00ac4ace0484be0aae933b67d0c7de9c3996c7333b",
+      "expandedSha256": "788bdc89cdfb904515776aa98fb0eb145da2f4964a26769acbae841ce70df852",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:62",
+      "bodyWords": 13,
+      "baselineSourceSha256": "56cc068731c084dc34525234bd82561ba04993cb83bf948513074658229c3306",
+      "sourceSha256": "56cc068731c084dc34525234bd82561ba04993cb83bf948513074658229c3306",
+      "runtimeSha256": "ed69c386376ca3392a082a20d4c3a50e7d0488cd5cf36c31e8749c613b7bca19",
+      "expandedSha256": "21c112ecfb9741ca870cf4dae21b2d949576c5e1c167ca107cb7a7edee88dcb6",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:63",
+      "bodyWords": 13,
+      "baselineSourceSha256": "b2410b96b873a70ff2c0e277a9570767b8c20c41655dcccd14dc793e09189c89",
+      "sourceSha256": "b2410b96b873a70ff2c0e277a9570767b8c20c41655dcccd14dc793e09189c89",
+      "runtimeSha256": "7ad30d8ae82e524e5deccf4abe537a82f50bf729bffee57e2e73eaff3a309355",
+      "expandedSha256": "b59b98653f93fff55989a8ccebd9403c5632c4b282d9cd82190c6c5dfae2fb68",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:64",
+      "bodyWords": 47,
+      "baselineSourceSha256": "eb6b1a04a2bc5219f456b9d20046f1555c214d8eb3580e02b7b4c18d6962b607",
+      "sourceSha256": "eb6b1a04a2bc5219f456b9d20046f1555c214d8eb3580e02b7b4c18d6962b607",
+      "runtimeSha256": "2f33dc58faf1a932f997f939db0dff330237e4beb5de4e4cd6bde886d892c5a1",
+      "expandedSha256": "4b0dbf0cdb960c15cbcefe4c07b33c4db4531cbcd4d057a21c9c8daedfe978c9",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:65",
+      "bodyWords": 12,
+      "baselineSourceSha256": "b4cac48ed68a198735aa3ec8d9e0c64f5e24d55df3fb432f33bd5d4bdf1d4529",
+      "sourceSha256": "b4cac48ed68a198735aa3ec8d9e0c64f5e24d55df3fb432f33bd5d4bdf1d4529",
+      "runtimeSha256": "fbb6d40046744ddccf9ad7e5f09d3b3df10ab238f403827e93bd7c5f48f26a49",
+      "expandedSha256": "a4897c88f855e9f6d65c1e2b5b15e290fa7232a840e0fb31ca67d5cef02499ec",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:66",
+      "bodyWords": 24,
+      "baselineSourceSha256": "c9653ac9493a0314c382e30f30b0f460714084e79a1e57bc1c9d6859d2375261",
+      "sourceSha256": "c9653ac9493a0314c382e30f30b0f460714084e79a1e57bc1c9d6859d2375261",
+      "runtimeSha256": "50f5637f039ae8a3c33fa342391d232c121a09dd16268b8706156272a1dec6c8",
+      "expandedSha256": "60354f4f1f5a90cd640024f1cea189cf8286c96808c28355c82e2832f087ccee",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:67",
+      "bodyWords": 24,
+      "baselineSourceSha256": "13b14b017aecc764f08fa1c540ccc7e527c8ba3448b6b15fda88ee3dcfa06a2d",
+      "sourceSha256": "13b14b017aecc764f08fa1c540ccc7e527c8ba3448b6b15fda88ee3dcfa06a2d",
+      "runtimeSha256": "2c559d627487b3135a2fe72e8a6562a246c6e1c66772fb4681cf8036a64686fc",
+      "expandedSha256": "7d21acedd0a2427be27932f35f7a39f40444c8fd9a2fea81575ab5404e28e741",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:68",
+      "bodyWords": 30,
+      "baselineSourceSha256": "dbbf8a4e7a6b225466944dce70806f34a9b47d568a2bf6373f0136cf38848253",
+      "sourceSha256": "dbbf8a4e7a6b225466944dce70806f34a9b47d568a2bf6373f0136cf38848253",
+      "runtimeSha256": "20fd4b7730eaa2502246d86e81f39e99381b36c5b99fbaeb623e3f17413505c8",
+      "expandedSha256": "ab33ab8b5d6649bd384f429b70d5fcd03864243d8f2763761ef608c73a9cde10",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:69",
+      "bodyWords": 20,
+      "baselineSourceSha256": "299cb61ae74819f7b764f58262c33b820dce8a172f2d9d4baafd636f1c1976f5",
+      "sourceSha256": "9a13535c6d7222446495cb49c91bf2e483983bc463575b6b2d5fd7b937dc7ea9",
+      "runtimeSha256": "4f0cfbb47dd19f4c20c26d0a3cf97bc99b4efa5b9f38d14f87a37950fd1540ec",
+      "expandedSha256": "8fb837e416554b85e989aee28ca11b9c742c3c583a8e1b6c719130fefa71b527",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:70",
+      "bodyWords": 19,
+      "baselineSourceSha256": "4755e11412dd81b12a88d7b4170bdbb7b66ba0b63cbc765454543b7ea3b88401",
+      "sourceSha256": "4755e11412dd81b12a88d7b4170bdbb7b66ba0b63cbc765454543b7ea3b88401",
+      "runtimeSha256": "320558fa17b0cfae856fb258e0baf9e9f9a06703c09cc228daad3067d1327203",
+      "expandedSha256": "fa88f2c1d9414288cd9d3cf5d0792bfca22ebf4ed346225c291f924eeabf838f",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:71",
+      "bodyWords": 19,
+      "baselineSourceSha256": "07edaed4d75e22977c15be18598627b7d1dbffd067a4927c07add9ea3c9e155b",
+      "sourceSha256": "07edaed4d75e22977c15be18598627b7d1dbffd067a4927c07add9ea3c9e155b",
+      "runtimeSha256": "26d55a1eabcdddb97f00f4a81bd39f3ff54cc58e9a0033f4f411b1df27ee8900",
+      "expandedSha256": "963cd87f1a39cd338972902f98f6e8113bb447c05c543b1a71aa1897ea80fef3",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:72",
+      "bodyWords": 33,
+      "baselineSourceSha256": "990a990995f30c61648bf034d054cf2689b5dd45a02346cc60500cd99ef91f6e",
+      "sourceSha256": "990a990995f30c61648bf034d054cf2689b5dd45a02346cc60500cd99ef91f6e",
+      "runtimeSha256": "74ad2f0e8ad8da1556b52c87ed8ac2e802707bee71dee1960a0830d059f54b0a",
+      "expandedSha256": "5916a4af3bf7241f4f3f35798824fc6aeadf229f091adfe4e3250105cb785b25",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:73",
+      "bodyWords": 25,
+      "baselineSourceSha256": "392dbfd2addc736168c914723722b9e60cfc78185bb3ad197920bee9f1526068",
+      "sourceSha256": "2102508ea7e3e1aefa90d3e298566313bfd92d6ecfda18ae195d1317c8618217",
+      "runtimeSha256": "b43a18f28bc4f83aebc67b384ea03ff8126a509c39955072ef050ac989da8fb7",
+      "expandedSha256": "9f30b7a1a610ab047afa960c4347154101cd82458305d1bcbf479a10dd65aeda",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:74",
+      "bodyWords": 8,
+      "baselineSourceSha256": "2145a44a4150cca695ef1f400ed35d79380b5b1e3b7aa3439e785c6d6d818d51",
+      "sourceSha256": "2145a44a4150cca695ef1f400ed35d79380b5b1e3b7aa3439e785c6d6d818d51",
+      "runtimeSha256": "1c6adbbeaa56f6ecc416a34bb33a62dfa5feb9692a3d164e40b67ade49e29814",
+      "expandedSha256": "dc137977ff1ca37a42ac0fc7acccf3d84a0f9436f26c97f062f171ea9a4b7fef",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:75",
+      "bodyWords": 25,
+      "baselineSourceSha256": "bad7449d14cae213b66b34e0a815b2f4e9221a27648458c46245855f461d3ab1",
+      "sourceSha256": "bad7449d14cae213b66b34e0a815b2f4e9221a27648458c46245855f461d3ab1",
+      "runtimeSha256": "29020dfc20d1695bd942208389bfc20544336e9b964325aa233435a38af3eae3",
+      "expandedSha256": "59e29e48f9e606a3772428f26686e4645b895d1d99ce8d53555f76e2db5eb515",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:76",
+      "bodyWords": 16,
+      "baselineSourceSha256": "c75062c795d40c48080aff21c6f9f746a45f9a54c39658f4c947ad666c20ea22",
+      "sourceSha256": "c75062c795d40c48080aff21c6f9f746a45f9a54c39658f4c947ad666c20ea22",
+      "runtimeSha256": "e4f13aa5f531e3bd2a97edbe770c0501df325ed4013d63535b0e3d0b5becf122",
+      "expandedSha256": "e9e5d5fae351e7054faa45b29897ffe64b327a49d49cb1b05ef10e87f774afa1",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:77",
+      "bodyWords": 23,
+      "baselineSourceSha256": "41b0e0346ccb03eb95e468f11b6cc4abf4b6f131b3df273c6d90c5f669fb65bd",
+      "sourceSha256": "41b0e0346ccb03eb95e468f11b6cc4abf4b6f131b3df273c6d90c5f669fb65bd",
+      "runtimeSha256": "e25ac4c10f02c4a87e12e3e8b9abce3b92bafecc6cee9cbeafa76495a3726794",
+      "expandedSha256": "126ff7e76948f56e0a06fc5e5271d2849a3f4d15ed830bf18afa4605a6f61ccb",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:78",
+      "bodyWords": 17,
+      "baselineSourceSha256": "277284a2704de117a8eca4396d68f483f92bb744f5a80980fc08a14879bc8156",
+      "sourceSha256": "277284a2704de117a8eca4396d68f483f92bb744f5a80980fc08a14879bc8156",
+      "runtimeSha256": "a50229577d1b28e40161c97ec628b939ea5aa968500a78d7cf603d9fce91eff8",
+      "expandedSha256": "e07bca749e7888109cbf6dea29f961ba7299c4eb413100f49fa7f4df96393b62",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:79",
+      "bodyWords": 10,
+      "baselineSourceSha256": "96c2a146bb8400dc0f0dc84451aeb79f1a7d40f676d8fa4784e10fbd16806118",
+      "sourceSha256": "96c2a146bb8400dc0f0dc84451aeb79f1a7d40f676d8fa4784e10fbd16806118",
+      "runtimeSha256": "4da6e9ccb6095761bfe9a494c8bf4cabd5baa5a32af54406ec3b314cee560e4f",
+      "expandedSha256": "48ed4574029864d4c7eed17084df8f92a361950639a3dc5ef81b1c4230e7fbe8",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:80",
+      "bodyWords": 19,
+      "baselineSourceSha256": "a4528a8d8adc7e0f0aaea8391d954ab25e5e12bc55555d4513d3154130c77679",
+      "sourceSha256": "a4528a8d8adc7e0f0aaea8391d954ab25e5e12bc55555d4513d3154130c77679",
+      "runtimeSha256": "0f9a3619fbbb8a4dec0c3c34064bdc21a7038a0b8bdfd927aa5593d285db3f29",
+      "expandedSha256": "82f34ffabc2f4674c71d2de6fd946f14e6ef9e981f03366033c97d88f0ddb07d",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": false,
+      "integratingMainTextReview": true
+    },
+    {
+      "ref": "5:81",
+      "bodyWords": 15,
+      "baselineSourceSha256": "fab6d3d83ef741e1d2a0c7820a6e4f9efb62f284d9e54316aa17bc98b9195a1e",
+      "sourceSha256": "1240c7b3ccf8b1c89008db30aee192ed663f1d17aa798a3abe1c0c3014510545",
+      "runtimeSha256": "d175149d7a4700b1c8e7b987bb6a9b3d2d1a1632469d19c1291a4cde113dd8e3",
+      "expandedSha256": "ad951df444daf5c6ba99b984ab2933eb4a9a6d286bfb9ed39e658a4e119c3826",
+      "fullSegmentReview": {
+        "reviewer": "end-reviewer",
+        "mainHindiAndSummaryRead": true,
+        "allArabicWordsMeaningsNotesAndSelectionsRead": true
+      },
+      "changedRowIndependentlyReviewed": true,
+      "integratingMainTextReview": true
+    }
+  ]
+}

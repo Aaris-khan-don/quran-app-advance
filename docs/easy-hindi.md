@@ -6,6 +6,15 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.10 completes the focused **Para 6** review of **4:148–5:81**:
+110 ayahs, 2,503 numbered Arabic words and four opening words. It fixes the
+short Hindi word touch defect and improves 45 selections across 28 ayahs,
+with 46 word-meaning/note records refined. Only 5:1 changes the main sentence,
+clarifying the recitation sense as **पढ़कर सुनाया जाएगा**. Independent reviews,
+118 literal selection cases and native touch tests support the corrections.
+The integrated edition retains the Para 5 and earlier improvements.
+[Para 6 review, corrections and native verification](easy-hindi-reviews/juz-06-focused-audit-2026-12-05/README.md).
+
 Version 1.3.9 completes the focused **Para/Juz 5** review of **An-Nisa 4:24–147**,
 124 ayahs and 2,579 Arabic words. It corrects 40 ayahs' word-level meanings, notes
 and selections while preserving all main Hindi sentences. Native verification
