@@ -369,6 +369,42 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertTrue(any(segment[0] == 14 and segment[1].startswith('में')
                             for clause in verse['clauses'] for segment in clause['hindi']))
 
+    def test_sajdah_phrase_members_all_have_individual_meanings(self):
+        pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/032.json').read_text())
+        groups = members = 0
+        for verse in pack['verses'].values():
+            for clause in verse['clauses']:
+                meanings = clause.get('wordMeanings', {})
+                for first, last, *_ in clause['links']:
+                    if first == last:
+                        continue
+                    groups += 1
+                    for position in range(first, last + 1):
+                        members += 1
+                        member = meanings.get(str(position))
+                        self.assertIsNotNone(member, f'missing 32 phrase member {position}')
+                        self.assertTrue(member['baseMeaning'].strip())
+                        self.assertTrue(member['contextMeaning'].strip())
+                        self.assertTrue(member['teacherNote'].strip())
+        self.assertEqual(groups, 14)
+        self.assertEqual(members, 33)
+
+        verse = pack['verses']['26']
+        self.assertIn('बेशक इसमें ', verse['fullAyahEasy'])
+        self.assertNotIn('बेशक इस में ', verse['fullAyahEasy'])
+        joined = ''.join(segment[1] for clause in verse['clauses'] for segment in clause['hindi'])
+        self.assertIn('बेशक इसमें ', joined)
+        self.assertTrue(any(segment[0] == 15 and segment[1] == 'इस'
+                            for clause in verse['clauses'] for segment in clause['hindi']))
+        self.assertTrue(any(segment[0] == 14 and segment[1].startswith('में')
+                            for clause in verse['clauses'] for segment in clause['hindi']))
+
+        ma = next(clause['wordMeanings']['13'] for clause in pack['verses']['9']['clauses']
+                  if '13' in clause.get('wordMeanings', {}))
+        self.assertEqual(ma['baseMeaning'], 'ज़ोर देने वाला कण')
+        self.assertEqual(ma['contextMeaning'], 'कम पर ज़ोर')
+        self.assertIn('कितना कम', ma['teacherNote'])
+
     def test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word(self):
         rows = json.loads((ROOT/'data/easy-hindi/071.json').read_text())
         token = next(t for c in rows[3]['clauses'] for t in c['arTokens'] if t['id']=='w3')
@@ -737,7 +773,6 @@ class LearningMeaningRegression(unittest.TestCase):
                         if first == last:
                             self.assertEqual(base, self.token(ref, first)['baseMeaning'])
                             self.assertEqual(note, self.token(ref, first)['teacherNote'])
-
 
     def test_surah13_phrase_members_and_hindi_taps_are_complete(self):
         pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/013.json').read_text())
