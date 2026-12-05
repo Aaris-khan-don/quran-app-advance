@@ -1810,6 +1810,7 @@ public class ReaderHitTest {
         boolean tenthJuzOnly = firstSurah == 8 && firstAyah == 41 && lastSurah == 9 && lastAyah == 92;
         boolean eleventhJuzOnly = firstSurah == 9 && firstAyah == 93 && lastSurah == 11 && lastAyah == 5;
         boolean twelfthJuzOnly = firstSurah == 11 && firstAyah == 6 && lastSurah == 12 && lastAyah == 52;
+        boolean surahThirteenOnly = firstSurah == 13 && firstAyah == 1 && lastSurah == 13 && lastAyah == 43;
         int hindiTouches = 0;
         int ayahCount = 0, bodyCount = 0, openingCount = 0, localGroupNotes = 0;
         try (var source = Files.lines(REPO.resolve("source-vault/tanzil/quran-uthmani.txt"))) {
@@ -1831,7 +1832,7 @@ public class ReaderHitTest {
                         false, (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold), badFallback);
                 assertNotNull(ayah.id, linked);
                 if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly || sixthJuzOnly || seventhJuzOnly || eighthJuzOnly || ninthJuzOnly || tenthJuzOnly
-                        || eleventhJuzOnly || twelfthJuzOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width);
+                        || eleventhJuzOnly || twelfthJuzOnly || surahThirteenOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width);
                 TextView note = (TextView) privateField(linked, "note");
                 TextView gloss = (TextView) privateField(linked, "gloss");
                 RoundedTextHighlight geometry = new RoundedTextHighlight(context);
@@ -1893,12 +1894,56 @@ public class ReaderHitTest {
         if (tenthJuzOnly) assertEquals("Linked Hindi words in the tenth juz", 5347, hindiTouches);
         if (eleventhJuzOnly) assertEquals("Linked Hindi words in the eleventh juz", 5846, hindiTouches);
         if (twelfthJuzOnly) assertEquals("Linked Hindi words in the twelfth juz", 5849, hindiTouches);
+        if (surahThirteenOnly) assertEquals("Linked Hindi words in Surah 13", 1845, hindiTouches);
         assertEquals(expectedAyahs, ayahCount);
         assertEquals(expectedBody, bodyCount);
         assertEquals(expectedOpening, openingCount);
         if (!fourthJuzOnly) assertTrue("Authored word notes within a shared phrase are present", localGroupNotes > 0);
         System.out.printf("Native Android reader at %d px checked %,d ayahs, %,d exact Arabic body touch targets, %,d opening touch targets, %,d Hindi touch targets, and %d group member meanings%n",
                 width, ayahCount, bodyCount, openingCount, hindiTouches, localGroupNotes);
+    }
+
+    @Test public void surahArRadUsesPreciseHindiWordTouchesOnlyInsideReviewedRange() throws Exception {
+        for (int[] ref : new int[][] {{12, 52, 1}, {12, 53, 0}, {13, 1, 1}, {13, 43, 1}, {14, 1, 0}}) {
+            Ayah ayah = ayah(ref[0], ref[1]);
+            QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, 510);
+            assertEquals("Focused Ar-Rad touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
+        }
+    }
+
+    @Test public void surahArRadKeepsNightAndDayTapDirectionsExact() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(13, 3, 17, p("रात को")),
+                o(13, 3, 18, p("दिन पर")),
+                o(13, 10, 1, p("सब बराबर हैं"))));
+    }
+
+    @Test public void surahArRadGroupedArabicMemberShowsOnlyItsOwnMeaning() throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        Appearance theme = new Appearance();
+        theme.reducedEffects = true;
+        Ayah ayah = ayah(13, 3);
+        List<ContentStore.Word> words = words(ayah);
+        QuranText arabic = reader(ayah, words, (word, owner) -> fail("Unexpected fallback " + word.id), 510);
+        LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                store.clauses(13, 3), List.of(), theme, false,
+                (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
+                word -> fail("Unexpected details " + word.id));
+        assertNotNull(linked);
+        ContentStore.Word pairs = words.stream().filter(word -> word.position == 14).findFirst().orElseThrow();
+        assertTrue(linked.select(pairs, true, false));
+        TextView gloss = (TextView) privateField(linked, "gloss");
+        assertTrue(gloss.getText().toString().endsWith("क़िस्मों के जोड़े"));
+        assertArabicUnderlinedWord(arabic, "زَوْجَيْنِ");
+        TextView note = (TextView) privateField(linked, "note");
+        assertTrue(note.getText().toString().contains("जोड़ा / जोड़ी"));
+        assertTrue(note.getText().toString().contains("दो-दो क़िस्में"));
+    }
+
+    @Test public void productionTapsForEverySurahArRadWord() throws Exception {
+        verifyTraversal(13, 1, 13, 43, 43, 854, 4, 360);
+        verifyTraversal(13, 1, 13, 43, 43, 854, 4, 510);
     }
 
 }
