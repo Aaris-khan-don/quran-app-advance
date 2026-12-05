@@ -8,11 +8,19 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | Juz | Ayahs | Ayah count | Body words | Opening words | Reader width |
 | --- | --- | ---: | ---: | ---: | --- |
 | 1 (focused audit) | 1:1–2:141 | 148 | 2,522 | 4 | 360 and 510 px |
+| 3 (focused audit) | 2:253–3:92 | 126 | 2,622 | 4 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
 
 ## What was checked
+
+The [focused Para 3 audit](../juz-03-focused-audit-2026-12-05/README.md)
+checks every Arabic word and 5,719 linked Hindi tokens at both widths. Its
+four-method run adds 66 independent literal selections, five word-base examples,
+and the adjacent Hindi `इसमें` touch/hold regression in collapsed and expanded
+layouts. The original route and original semantic data each fail their relevant
+negative control; final inputs pass.
 
 The full traversal taps each rendered Arabic word, verifies its exact word ID,
 compares the actual painted Hindi selection with the decoded owners, checks the
