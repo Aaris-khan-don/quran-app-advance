@@ -335,6 +335,23 @@ public class ReaderHitTest {
         verifyLiteralPhrases(cases);
     }
 
+    @Test public void firstTenParasFollowupPhrasesHighlightOnlyTheirMeaning() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(1,2,1,p("सारी तारीफ़")),
+                o(2,14,12,p("बेशक हम")),
+                o(2,14,13,p("तुम्हारे साथ हैं")),
+                o(2,156,6,p("बेशक हम अल्लाह", "बेशक हम")),
+                o(2,188,10,p("इस इरादे से"),p("कि जानते-बूझते", "कि"),p("खा जाओ")),
+                o(4,142,15,p("दिखाते हैं और", "और"),p("बहुत थोड़ा ही", "ही")),
+                o(4,142,18,p("बहुत थोड़ा ही")),
+                o(4,163,17,p("और उनकी औलाद के क़बीलों")),
+                o(6,90,5,p("तो उन्हीं की राह पर")),
+                o(6,91,2,p("जैसी कद्र", "कद्र"),p("उन्होंने वैसी", "उन्होंने"),p("नहीं की", "की")),
+                o(7,34,8,p("वे उसे"),p("टाल"),p("नहीं सकते", "सकते")),
+                o(7,34,11,p("वे उसे"),p("पहले ला सकते हैं"))
+        ));
+    }
+
     @Test public void reviewedJuzTenToTwentyPhrasesKeepCompleteMeanings() throws Exception {
         // Literal expectations from the Arabic/Jalandhari reading, independent
         // of the implementation's link IDs, exported glosses and span arrays.
@@ -420,6 +437,8 @@ public class ReaderHitTest {
 
     @Test public void reviewedBaseMeaningsAndOriginalNotesStayVisible() throws Exception {
         List<NoteOracle> cases = List.of(
+                new NoteOracle(4,163,17,"याक़ूब की औलाद के क़बीलों",""),
+                new NoteOracle(6,91,2,"उन्होंने अल्लाह की वैसी कद्र नहीं की",""),
                 new NoteOracle(12,23,17,"मालिक","आम अर्थ: मेरा रब"),
                 new NoteOracle(16,76,12,"बोझ","आम अर्थ: हर या सब"),
                 new NoteOracle(18,32,10,"खजूर के पेड़ अंगूर के दोनों बाग़ों के चारों ओर लगाए गए थे",""),
