@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the focused Para 5 audit against its pinned merged-main baseline.
+"""Verify Para 5 while preserving the subsequently merged Para 4 main baseline.
 
 Read-only: compares source, shipped assets and expanded exports without fetching,
 rebuilding or writing files. Literal cases are independently authored review
@@ -16,7 +16,9 @@ import subprocess
 import sys
 import unicodedata
 
-BASE = '95b67fef0f83d72e354d18587353e4b4fa6b6454'
+ORIGINAL_BASE = '95b67fef0f83d72e354d18587353e4b4fa6b6454'
+BASE = 'be03e5016c0f2157ac2596124aa7330d54e8510e'
+APPROVED_PARA_FIVE = '23b0aa16b9a9991658a3d40597e0f26ce4912368'
 AUDIT = 'docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05'
 SOURCE = 'source-vault/easy-hindi'
 RUNTIME = 'app/src/main/assets/easy-hindi'
@@ -98,11 +100,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repo', type=Path, help='Checkout root; normally inferred from this committed script')
     parser.add_argument('--literal-cases', type=Path, help='Override the adjacent literal-cases.json for preparation only')
+    parser.add_argument('--content-only', action='store_true',
+                        help='Preparation only: verify merged content before native integration evidence is recorded; reports PASS_CONTENT_ONLY')
     args = parser.parse_args()
     here = Path(__file__).resolve()
     repo = args.repo.resolve() if args.repo else here.parents[3]
     require((repo / '.git').exists(), f'Not a Git checkout: {repo}; pass --repo')
-    require(git(repo, 'rev-parse', f'{BASE}^{{commit}}').decode().strip() == BASE, 'Pinned baseline commit is unavailable locally')
+    for label, commit in (('preservation baseline', BASE), ('original review baseline', ORIGINAL_BASE),
+                          ('approved Para 5 content', APPROVED_PARA_FIVE)):
+        require(git(repo, 'rev-parse', f'{commit}^{{commit}}').decode().strip() == commit,
+                f'Pinned {label} commit is unavailable locally')
 
     # Every non-target source/runtime/export file must retain exactly its base bytes.
     protected_roots = (SOURCE, RUNTIME, EXPORT)
@@ -144,6 +151,8 @@ def main():
             filename = f'surah-{surah:03d}.json' if layer == 'source' else f'{surah:03d}.json'
             path = f'{directory}/{filename}'
             before = row_index(json.loads(base_bytes(repo, path)), surah, layer == 'runtime')
+            approved = row_index(json.loads(git(repo, 'show', f'{APPROVED_PARA_FIVE}:{path}')),
+                                 surah, layer == 'runtime')
             after = row_index(json.loads((repo / path).read_bytes()), surah, layer == 'runtime')
             expected_refs = [ref for ref in canonical if ref.startswith(f'{surah}:')]
             require(list(before) == list(after) == expected_refs, f'{layer} {surah}: coordinate array/order changed')
@@ -152,6 +161,8 @@ def main():
                     require(row[key] == before[ref][key], f'{layer} {ref}: original {key} changed')
                 if ref not in SCOPE_SET:
                     require(row == before[ref], f'{layer} {ref}: out-of-scope ayah changed')
+                else:
+                    require(row == approved[ref], f'{layer} {ref}: approved Para 5 content changed during integration')
                 if row != before[ref]:
                     changed[layer].append(ref)
                 if layer == 'expanded':
@@ -245,9 +256,46 @@ def main():
                        'wordCount': 2579, 'openingWordCount': 0, 'report': AUDIT + '/README.md'}.items():
         require(audit.get(key) == value, f'Manifest audit {key} differs from the focused scope')
     require(manifest['ayahCount'] == 6236, 'Manifest total ayah count changed')
+    main_manifest = json.loads(base_bytes(repo, f'{RUNTIME}/manifest.json'))
+    require(manifest['version'] == '1.3.9', 'Integrated edition must be 1.3.9')
+    require(manifest.get('priorFocusedJuzFourAudit') == main_manifest['latestAudit'],
+            'The merged Para 4 audit metadata was not retained exactly')
+    for key, value in main_manifest.items():
+        if key not in ('version', 'latestAudit', 'reviewStatus', 'surahs'):
+            require(manifest.get(key) == value, f'Existing main manifest history/identity changed: {key}')
+    require(set(main_manifest['reviewStatus'].split('; ')) <= set(manifest['reviewStatus'].split('; ')),
+            'A prior main review-status record was removed')
+
+    recorded_inputs_checked = 0
+    if not args.content_only:
+        evidence = json.loads((repo / AUDIT / 'verification.json').read_text())
+        integration = evidence['integration']
+        historical = json.loads(git(repo, 'show', f'{APPROVED_PARA_FIVE}:{AUDIT}/verification.json'))
+        for key, value in historical.items():
+            require(evidence.get(key) == value, f'Historical pre-integration verification evidence was rewritten: {key}')
+        require(evidence['baselineCommit'] == ORIGINAL_BASE, 'Historical review baseline was rewritten')
+        require(integration['preservationBaselineCommit'] == BASE, 'Integration preservation baseline differs')
+        require(integration['approvedParaFiveCommit'] == APPROVED_PARA_FIVE, 'Integration approved-content commit differs')
+        recorded_inputs = integration['currentInputSha256']
+        require(isinstance(recorded_inputs, dict) and recorded_inputs, 'Current integration input hashes are missing')
+        for path, expected in recorded_inputs.items():
+            require((repo / path).is_file(), f'Recorded current integration input is missing: {path}')
+            require(sha256((repo / path).read_bytes()) == expected, f'Current integration input hash differs: {path}')
+            recorded_inputs_checked += 1
+        native = integration['nativeVerification']
+        require(native['inputsUnchangedAcrossRun'] is True, 'Integrated native inputs changed during the run')
+        require(native['finalRun']['counts'] == {'tests': 10, 'failures': 0, 'errors': 0, 'skipped': 0},
+                'The recorded integrated Para 4/5 and legacy-boundary native suite did not pass all 10 methods')
+        for field in ('runtimeInputsBeforeRun', 'preparedProductionInputs'):
+            for path, expected in native[field].items():
+                require(recorded_inputs.get(path) == expected, f'Current hashes omit/disagree with native {field}: {path}')
+        require(recorded_inputs['docs/easy-hindi-reviews/native-reader/ReaderHitTest.java']
+                == native['compiledTestSourceSha256'], 'Recorded native test source differs from the compiled copy')
 
     summary = {
-        'result': 'PASS', 'baseCommit': BASE, 'ayahs': 124, 'bodyWords': 2579, 'openingWords': 0,
+        'result': 'PASS_CONTENT_ONLY' if args.content_only else 'PASS', 'baseCommit': BASE,
+        'originalReviewBaselineCommit': ORIGINAL_BASE, 'approvedParaFiveCommit': APPROVED_PARA_FIVE,
+        'ayahs': 124, 'bodyWords': 2579, 'openingWords': 0,
         'changedAyahsByLayer': {key: len(refs) for key, refs in changed.items()},
         'changedAyahRefs': changed['source'], 'meaningfulChangedWordSelections': len(material),
         'addedMeaningCharacterMemberships': added_chars, 'removedMeaningCharacterMemberships': removed_chars,
@@ -259,6 +307,9 @@ def main():
         'outOfScopeAyahsPreserved': 6236 - len(SCOPE), 'otherProtectedFilesByteIdentical': unchanged_files,
         'originalHindiSentencesAndSummariesPreserved': True, 'canonicalArabicPreserved': True,
         'manifestRuntimeAndSourceHashesChecked': len(manifest['surahs']),
+        'approvedParaFiveRowsPreservedPerLayer': len(SCOPE),
+        'mergedParaFourAuditHistoryPreserved': True,
+        'recordedIntegrationInputsChecked': recorded_inputs_checked,
     }
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 

@@ -6,7 +6,7 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
-Version 1.3.8 completes the focused **Para/Juz 5** review of **An-Nisa 4:24–147**,
+Version 1.3.9 completes the focused **Para/Juz 5** review of **An-Nisa 4:24–147**,
 124 ayahs and 2,579 Arabic words. It corrects 40 ayahs' word-level meanings, notes
 and selections while preserving all main Hindi sentences. Native verification
 covers every Arabic and reverse-Hindi target at 360 and 510 px, with 113
@@ -42,6 +42,13 @@ fresh installation. A saved translation choice on an existing installation is
 respected. The source editions remain separately attributed and available. If a
 reading asset is invalid or a row cannot be read, any displayed source fallback
 keeps its own edition attribution.
+
+Version 1.3.8 completes the focused **Para 4** review of **3:93–4:23**:
+131 ayahs, 2,506 numbered Arabic words and four opening words. It fixes Hindi
+word touch routing in this range and improves 41 selections across 32 ayahs,
+with word meanings and notes checked against Arabic and stored translations.
+All full Hindi sentences and all out-of-scope ayahs remain unchanged.
+[Para 4 review, corrections and native verification](easy-hindi-reviews/juz-04-focused-audit-2026-12-05/README.md).
 
 ## Reader behavior
 

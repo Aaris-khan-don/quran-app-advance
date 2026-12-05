@@ -1,0 +1,126 @@
+{
+  "reviewer": "para4_imran_second independent cross-review",
+  "scope": "All 8 Nisa correction rows and all 32 literal expectations; not a second full 4:1–23 audit.",
+  "status": "accepted_no_unresolved_issue",
+  "changedAyahsReviewed": [
+    "4:4",
+    "4:5",
+    "4:12",
+    "4:13",
+    "4:14",
+    "4:16",
+    "4:18",
+    "4:23"
+  ],
+  "literalCasesReviewed": [
+    "4:4:11",
+    "4:4:13",
+    "4:5:2",
+    "4:5:3",
+    "4:12:53",
+    "4:13:6",
+    "4:14:3",
+    "4:18:13",
+    "4:23:4",
+    "4:23:5",
+    "4:23:6",
+    "4:23:7",
+    "4:23:28",
+    "4:23:31",
+    "4:23:32",
+    "4:4:6",
+    "4:5:1",
+    "4:11:15",
+    "4:11:20",
+    "4:12:54",
+    "4:12:58",
+    "4:12:60",
+    "4:12:67",
+    "4:12:73",
+    "4:16:9",
+    "4:23:3",
+    "4:23:26",
+    "4:23:30",
+    "4:23:33",
+    "4:23:34",
+    "4:23:38",
+    "4:23:45"
+  ],
+  "method": "Read original canonical Arabic, original/proposed source rows, full Hindi sentences, stored English Saheeh with relevant footnotes, and Hindi Omari for all changed ayahs. Read and adjudicated each literal case independently before checking it against generated candidate character spans.",
+  "decisions": [
+    {
+      "refs": [
+        "4:4:11",
+        "4:4:13"
+      ],
+      "decision": "Accept own willing consent and shared adverbial से. Nabsan is accusative self/soul in a willingness expression; showing only अपनी was incomplete. Existing full sentence and requirement of free consent remain unchanged."
+    },
+    {
+      "refs": [
+        "4:5:2",
+        "4:5:3"
+      ],
+      "decision": "Accept verb हवाले करो and recipient नासमझ लोगों के; original transfer word was incorrectly part of the recipient selection."
+    },
+    {
+      "refs": [
+        "4:12:53",
+        "4:12:58",
+        "4:12:60"
+      ],
+      "decision": "Accept विरासत हो as passive verbal context; retain maternal-sibling note from existing clause/editorial decision and stored Saheeh footnote167. No new fraction or kinship ruling introduced; original source-edition discrepancies remain explicitly documented."
+    },
+    {
+      "refs": [
+        "4:13:6",
+        "4:14:3"
+      ],
+      "decision": "Accept sharing की with both coordinated objects in idiomatic Hindi बात मानना."
+    },
+    {
+      "refs": [
+        "4:16:9"
+      ],
+      "decision": "Accept literal dual base उन दोनों से while keeping idiomatic Hindi उनका."
+    },
+    {
+      "refs": [
+        "4:18:13"
+      ],
+      "decision": "Accept shared first-person मैंने belonging to explicit first-person suffix of tubtu and preceding innī."
+    },
+    {
+      "refs": [
+        "4:23:4",
+        "4:23:5",
+        "4:23:6",
+        "4:23:7",
+        "4:23:28"
+      ],
+      "decision": "Accept common possessive तुम्हारी and relative-pronoun जिनके with साथ; all are present in corresponding attached pronouns."
+    },
+    {
+      "refs": [
+        "4:23:31",
+        "4:23:32"
+      ],
+      "decision": "Accept true auxiliary/perfect-verb phrase group. Group31–32 does not swallow separate negation word30 or object/preposition33. Member31 retains literal auxiliary explanation, member32 has literal entry and contextual consummation explanation. Both native tap targets must retain their own word ID, to be checked by parent harness."
+    }
+  ],
+  "primaryChecks": [
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:4:11)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:23:31)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:23:32)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:12:53)"
+  ],
+  "mechanicalChecks": {
+    "unchangedFullProseAndSummaries": true,
+    "sourceAndGeneratedValidation": "pass",
+    "expectedCharacterSetsPassed": 32
+  },
+  "fileHashes": {
+    "/tmp/para4-nisa-proposed-rows.json": "e6ab562728dffb882292507330ac2a16b749ba76f8d2254d249c04a891d0aa03",
+    "/tmp/para4-nisa-literal-cases.json": "8184de679dabefb001c1a2dbe3e84f8135c75bc58a22ebfce7e234e6d1ebb5b7"
+  },
+  "limit": "AI semantic cross-review and in-memory data checks; no physical-phone run and no standalone legal/religious ruling."
+}

@@ -1,7 +1,14 @@
 # Para 5: complete meaning and word-tap audit
 
-Reviewed on 2026-12-05 against merged `main` at
-`95b67fef0f83d72e354d18587353e4b4fa6b6454`.
+Initially reviewed on 2026-12-05 against merged `main` at
+`95b67fef0f83d72e354d18587353e4b4fa6b6454`. The approved Para 5 content was
+published at `23b0aa16b9a9991658a3d40597e0f26ce4912368`.
+
+Para 4 was then merged into `main` through PR #95. The current integration
+preserves that newer main baseline,
+`be03e5016c0f2157ac2596124aa7330d54e8510e`, while retaining every approved
+Para 5 source, runtime and expanded row exactly. Historical review and negative
+test evidence remains separate from the new integration evidence.
 
 The scope is **only Para/Juz 5: An-Nisa 4:24–147**.
 
@@ -24,10 +31,11 @@ count of distinct errors.
 All 124 full Hindi sentences and teacher summaries remain unchanged, as do the
 authored clause sentences, source clause ranges, existing explicit notes and
 interpretation choices. The review found no sufficiently supported defect
-requiring a main-sentence rewrite. All **6,112 ayahs outside Para 5** keep their
-previous source, runtime and expanded data. Canonical Arabic and archived
-comparison translations remain unchanged. Edition metadata is 1.3.8 and retains
-the earlier focused Para 3 and Para 1 audit records.
+requiring a main-sentence rewrite. All **6,112 ayahs outside Para 5** retain their
+source, runtime and expanded data from the newer main baseline `be03e501…`,
+including the merged Para 4 corrections. Canonical Arabic and archived
+comparison translations remain unchanged. Edition metadata is **1.3.9** and
+retains the earlier focused Para 4, Para 3 and Para 1 audit records.
 
 ## Reproduced touch defect
 
@@ -36,10 +44,14 @@ At **360 px**, tapping **से** inside **जिससे** in **4:24** selecte
 `Q:4:24:W:24` (**بِهِۦ / से**). The independently anchored negative regression
 fails with that exact identity mismatch, with no setup errors.
 
-The existing geometric Hindi touch handler had been enabled through Para 3.
-The production change enables it additionally for **4:24–147 only**. It changes
-no parsing, layout, Arabic text or other ayah's routing. Adjacent-range controls
-check 4:23, 4:24, 4:147, 4:148, 3:92 and 3:93 against the baseline behavior.
+At the original review baseline, the existing geometric Hindi touch handler
+had been enabled through Para 3. The initial correction additionally enabled
+**4:24–147**. After integrating Para 4, the combined gate covers surahs 1–3 and
+An-Nisa through 4:147. Relative to the newer main baseline, only **4:24–147**
+gains the handler; the already merged Para 4 routing remains enabled. No parser,
+layout or Arabic text changes are involved. Updated adjacent-range controls
+retain the enabled state at 3:92, 3:93 and 4:23, check Para 5 at 4:24 and 4:147,
+and keep 4:148 outside the handler.
 
 The same regression passes with the change at **360 and 510 px**, in collapsed
 and expanded layouts. It checks the separate identities and exact painted
@@ -115,18 +127,24 @@ Morphology checks include Quranic Arabic Corpus
 [4:142:13](https://corpus.quran.com/wordmorphology.jsp?location=(4:142:13)) and
 [4:146:7](https://corpus.quran.com/wordmorphology.jsp?location=(4:146:7)).
 The [reading log](reading-log.json) contains complete coverage, final row hashes,
-source hashes and all targeted links.
+source hashes and all targeted links. Its source-file hashes, the correction
+record and the original cross-review describe the initial Para 5 review. Those
+historical records are unchanged. Whole-surah source/runtime/export files now
+also contain the merged Para 4 changes, so their current hashes are recorded
+separately under `integration` in [verification.json](verification.json).
 
 The established interpretation choices at 4:24, 4:34, 4:43, 4:46, 4:85 and 4:127
 are preserved with their existing explanations. Retained independent controls
 also check context-specific meanings: **गवाह** at 4:41, **शहीद** at 4:69,
 **मौजूद** at 4:72, **निकलो** at 4:94, and **क़दर करने वाला** at 4:147.
 
-## Native verification
+## Original focused verification
 
-The final run uses production Android reader classes, packaged assets and the
-bundled AmiriQuran font, Robolectric 4.16.1 native graphics, API 35, 48sp Arabic,
-and actual `MotionEvent` touches.
+The original five-method run at `23b0aa16…` used production Android reader
+classes, packaged assets and the bundled AmiriQuran font, Robolectric 4.16.1
+native graphics, API 35, 48sp Arabic, and actual `MotionEvent` touches. The table
+below records that historical run; current merged-input results are recorded
+in the following integration section.
 
 | Check | Result |
 | --- | --- |
@@ -158,6 +176,43 @@ assets fails at **4:29:17**, where only **लो** is highlighted instead of
 routing and final data pass their corresponding expectations. Negative controls
 stop at the first failed case and do not count all original defects.
 
+## Integration with the merged Para 4
+
+The integration verifier pins the newer main baseline `be03e501…` for all
+out-of-scope preservation checks. It also independently pins the approved
+Para 5 commit `23b0aa16…` and requires every one of the 124 Para 5 rows in each
+of the source, runtime and expanded layers to remain identical to that commit.
+It checks all historical audit metadata, including the exact Para 4 record
+copied from the newer main's latest audit.
+
+The merged pack builds successfully, structural validation reports no missing
+ayahs or pending clauses, and all 51 validator regressions pass. A separate
+reviewer compared all three content layers: the 124 Para 5 rows retain the
+approved content, and the other 6,112 ayahs retain the newer main content.
+The fresh combined native suite passed **10 methods with 0 failures, 0 errors
+and 0 skipped** on the merged inputs. Its results and current input hashes are
+recorded separately under `integration` in [verification.json](verification.json).
+
+| Current merged-input check | Result |
+| --- | --- |
+| Complete Para 4 traversal at both 360 and 510 px | 131 ayahs; 2,506 Arabic body words; 4 opening words; 5,530 linked Hindi tokens per width passed |
+| Complete Para 5 traversal at both 360 and 510 px | 124 ayahs; 2,579 Arabic body words; 5,393 linked Hindi tokens per width passed |
+| Independent literal expectations | **198 passed**: 85 Para 4 and 113 Para 5 |
+| Independent visible meaning/note expectations | **82 passed**: 11 Para 4 and 71 Para 5 |
+| Adjacent pieces, whitespace, held touches and range boundaries | Para 4 and Para 5 controls passed; the legacy 3:13 touch/hold regression also passed |
+| Native input identity | All 128 captured asset/test/fixture inputs and 30 prepared production source inputs remained unchanged during the run |
+
+The recorded compiled test-source hash matches the committed merged helper,
+and the prepared production hashes include the final combined `QuranText.java`
+gate. The scope verifier checks those current hashes again when it runs.
+
+The top-level verification fields preserve the original run and negative
+controls exactly as published at `23b0aa16…`. The default verifier checks that
+those historical fields have not been rewritten, then checks the separate
+current integration inputs and successful combined native run. Its optional
+`--content-only` preparation mode reports `PASS_CONTENT_ONLY` and does not
+claim native evidence has been recorded.
+
 ## Reproduction and evidence
 
 - [Reading coverage and source identities](reading-log.json)
@@ -177,20 +232,24 @@ python3 tools/test_easy_hindi_validation.py
 python3 docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/verify.py
 ```
 
-Prepare a fresh harness using the native-reader instructions, then run:
+Prepare a fresh harness using the native-reader instructions, then run the
+combined Para 4/5 suite and the retained Para 3 boundary regression:
 
 ```bash
 mvn -f "$AARIS_NATIVE_WORK/pom.xml" -B \
   -Daaris.repo="$AARIS_REPO" \
-  '-Dtest=ReaderHitTest#productionTapsForEveryJuzFiveWord+juzFiveAdjacentHindiPartsAndHoldKeepExactTargets+juzFiveRoutingKeepsNeighboringRangesUnchanged+reviewedJuzFiveLiteralTargetsKeepCompleteContext+juzFiveReviewedMeaningsStayVisibleOnTheirExactWords' \
+  '-Dtest=ReaderHitTest#productionTapsForEveryJuzFourWord+juzFourHindiBoundaryTapsAndHoldKeepExactTargets+reviewedJuzFourLiteralTargetsKeepCompleteContext+juzFourReviewedBaseMeaningsStayVisibleOnTheirExactWords+productionTapsForEveryJuzFiveWord+juzFiveAdjacentHindiPartsAndHoldKeepExactTargets+juzFiveRoutingKeepsNeighboringRangesUnchanged+reviewedJuzFiveLiteralTargetsKeepCompleteContext+juzFiveReviewedMeaningsStayVisibleOnTheirExactWords+juzThreeAdjacentHindiPartsAndHoldKeepExactTargets' \
   test
 ```
 
-For the semantic negative, use those same compiled classes and copy the reviewed
-fixture files into a data checkout of the pinned baseline, then point `aaris.repo`
-at it and run `reviewedJuzFiveLiteralTargetsKeepCompleteContext`. For the routing
-negative, compile the baseline `QuranText.java` and run the independently anchored
-`juzFiveAdjacentHindiPartsAndHoldKeepExactTargets` method.
+To reproduce the historical negative evidence with its original inputs, use the
+harness and fixtures from `23b0aa16…`. For the semantic negative, point those
+compiled classes at a data checkout of the original baseline `95b67fe…`, with
+the reviewed fixtures copied into it, and run
+`reviewedJuzFiveLiteralTargetsKeepCompleteContext`. For the routing negative,
+compile the original baseline's `QuranText.java` and run the independently
+anchored `juzFiveAdjacentHindiPartsAndHoldKeepExactTargets` method. These
+historical negative records do not claim a new run on the combined inputs.
 
 These are AI source reviews and automated native software tests, not human
 scholarly certification or a physical-phone session. Observed full-scope widths
