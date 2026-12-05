@@ -1,0 +1,84 @@
+{
+  "status": "IN_PROGRESS",
+  "baseCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": {
+    "first": "9:93",
+    "last": "29:45",
+    "ayahs": 2058,
+    "bodyWords": 26143
+  },
+  "reviews": {
+    "phrase-review": {
+      "ayahs": 395,
+      "bodyWords": 6567,
+      "duplicates": 0,
+      "contiguousFromStart": true,
+      "lastRef": "13:15",
+      "receipts": [
+        "009-093-099.json",
+        "009-100-109.json",
+        "009-110-119.json",
+        "009-120-129.json",
+        "010-001-012.json",
+        "010-013-030.json",
+        "010-031-050.json",
+        "010-051-070.json",
+        "010-071-090.json",
+        "010-091-109-and-011-001-005.json",
+        "011-006-025.json",
+        "011-026-045.json",
+        "011-046-065.json",
+        "011-066-085.json",
+        "011-086-105.json",
+        "011-106-123.json",
+        "012-001-020.json",
+        "012-021-040.json",
+        "012-041-065.json",
+        "012-066-087.json",
+        "012-088-111.json",
+        "013-001-015.json"
+      ]
+    },
+    "tap-review": {
+      "ayahs": 395,
+      "bodyWords": 6567,
+      "duplicates": 0,
+      "contiguousFromStart": true,
+      "lastRef": "13:15",
+      "receipts": [
+        "009-093-099.json",
+        "009-100-109.json",
+        "009-110-119.json",
+        "009-120-129.json",
+        "010-001-012.json",
+        "010-013-030.json",
+        "010-031-050.json",
+        "010-051-070.json",
+        "010-071-090.json",
+        "010-091-109-and-011-001-005.json",
+        "011-006-025.json",
+        "011-026-045.json",
+        "011-046-065.json",
+        "011-066-085.json",
+        "011-086-105.json",
+        "011-106-123.json",
+        "012-001-020.json",
+        "012-021-040.json",
+        "012-041-065.json",
+        "012-066-087.json",
+        "012-088-111.json",
+        "013-001-015.json"
+      ]
+    }
+  },
+  "mainMerged": false,
+  "leadApprovedDecisions": 468,
+  "changedAyahs": 286,
+  "preservation": {
+    "sourceAyahsCompared": 6229,
+    "hindiSentencesChanged": 0,
+    "hindiClausesChanged": 0,
+    "outOfScopeSourceRowsChanged": 0
+  },
+  "verification": "Coverage and source preservation only; completion requires all semantic receipts, final native validation, and successful CI."
+}

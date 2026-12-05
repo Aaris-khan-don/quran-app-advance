@@ -1,0 +1,44 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "9:100–9:109",
+  "reviewedRefs": [
+    "9:100",
+    "9:101",
+    "9:102",
+    "9:103",
+    "9:104",
+    "9:105",
+    "9:106",
+    "9:107",
+    "9:108",
+    "9:109"
+  ],
+  "wordCount": 198,
+  "method": "Each Arabic token, exact actual runtime owner fragments, inline phrase gloss, standalone base meaning and rendered note were read sequentially from current compact runtime data. Compared original Arabic, Jalandhari Urdu and independent phrase-review/009-100-109.json. This is review of these ten verses only. Native MotionEvent traversal is recorded separately.",
+  "confirmedProposals": [
+    "9:101 partitive some at1/5/6/9",
+    "9:102 subject relative at2/3",
+    "9:105 shared noun at11/12",
+    "9:105 what/doing at14/16",
+    "9:107 full disbelief phrase at5",
+    "9:107 shared purpose at4/5/6 and full outpost phrase at9"
+  ],
+  "noteChecks": {
+    "9:103:4": "Correct custom donation explanation remains visible.",
+    "9:108:8;9:109:5": "Correct taqwa explanation remains visible.",
+    "9:102/104/106 repentance notes": "Generic glossary description of human repentance read in acceptance context. It does not claim Allah repents; no definite false-note classification."
+  },
+  "decisions": [
+    "Confirmed all six independent phrase proposals.",
+    "Retain exactly the unmodified two-sentence Hindi phrasing in9:107; ownership changes recover the full existing phrases."
+  ],
+  "noCertainDefectRefs": [
+    "9:100",
+    "9:103",
+    "9:104",
+    "9:106",
+    "9:108",
+    "9:109"
+  ]
+}

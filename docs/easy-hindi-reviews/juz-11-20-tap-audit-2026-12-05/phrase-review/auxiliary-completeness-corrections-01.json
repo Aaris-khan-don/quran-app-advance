@@ -1,0 +1,134 @@
+{
+  "reviewer": "phrase_auditor",
+  "type": "explicit correction of earlier incomplete auxiliary proposals",
+  "reason": "Parent and mapping auditor correctly challenged truncation of natural Hindi predicates. Separate Arabic auxiliaries may retain their own span, but the lexical verb must share the necessary Hindi subject/auxiliary ending. This is not a one-to-one mapping exercise.",
+  "confirmedCorrections": [
+    {
+      "ref": "9:95",
+      "positions": [
+        17,
+        18
+      ],
+      "expected": "Share रहे from17 with18 so18 selects वे कामों…करते रहे, with a natural popup such as वे काम करते रहे."
+    },
+    {
+      "ref": "10:13",
+      "positions": [
+        12,
+        13
+      ],
+      "expected": "Share वे and थे from12 with13 so13 selects वे ईमान लाने वाले थे."
+    },
+    {
+      "ref": "10:28",
+      "positions": [
+        16,
+        18
+      ],
+      "expected": "Share थे from16 with18, preserving already shared तुम, giving तुम इबादत करते थे."
+    },
+    {
+      "ref": "11:8",
+      "positions": [
+        20,
+        22
+      ],
+      "expected": "Share थे from20 with22: वे मज़ाक उड़ाते थे."
+    },
+    {
+      "ref": "11:16",
+      "positions": [
+        15,
+        16
+      ],
+      "expected": "Share रहे from15 with16: वे करते रहे."
+    },
+    {
+      "ref": "11:20",
+      "positions": [
+        19,
+        20,
+        23,
+        24
+      ],
+      "expected": "Share first थे19 with modal20 and last थे23 with lexical seeing24: past capability, and वे देखते थे. Preserve separate hearing noun; popup for20 may explain समर्थ थे / कर सकते थे."
+    },
+    {
+      "ref": "11:21",
+      "positions": [
+        8,
+        9
+      ],
+      "expected": "Share थे from8 with9: वे गढ़ते थे."
+    },
+    {
+      "ref": "11:17",
+      "positions": [
+        7,
+        8,
+        14,
+        15
+      ],
+      "expected": "Move second हो from8 to7 for और उसके साथ…हो; share थी15 with14 for राह दिखाने वाली थी."
+    }
+  ],
+  "retrospectiveScope": "Actually re-read all newly split كان/يكون groups in accepted source through11:25, plus explicitly identified9:95 and10:28. A broader check of all repaired verb ownership is continuing; this file does not claim that broader gate is already complete.",
+  "sourceReevaluation": "Earlier receipts remain historical initial findings; these explicit corrections supersede their shortened verb recommendations.",
+  "independentFullRowConfirmation": {
+    "refs": [
+      "9:94",
+      "9:95",
+      "9:105",
+      "9:115",
+      "9:121",
+      "10:12",
+      "10:28",
+      "10:42",
+      "10:43",
+      "10:51",
+      "10:63",
+      "10:71",
+      "10:74",
+      "10:84",
+      "10:93"
+    ],
+    "method": "All fifteen rows re-read in full original Arabic, Jalandhari Urdu and exact Hindi after the mapping auditor proposed auxiliary sharing; each proposal independently confirmed.",
+    "additionalRequiredSharing": {
+      "9:94": "word30 shares तुम and रहे थे from29; word13 shares चुका है from12 so full हमें बता चुका है",
+      "9:105": "word16 shares तुम and रहे थे from15",
+      "9:115": "word4 shares है from2 so full भटकाने वाला है",
+      "9:121": "word18 shares रहे from17",
+      "10:12": "word18 shares था from17, without negative नहीं",
+      "10:42": "word11 shares वे and हों from9",
+      "10:43": "word11 shares वे and हों from9",
+      "10:51": "word11 shares तुम and थे from9",
+      "10:63": "word4 shares रहे from3",
+      "10:71": "word11 shares है from10",
+      "10:74": "word12 shares थे from11; existing वे from14 shared with11/12",
+      "10:84": "word6 shares तुम and हो from5",
+      "10:93": "word24 shares थे from22"
+    }
+  },
+  "broaderFocusedPass": {
+    "scope": "All current changed token highlights/glosses versus baseline from9:93 through11:25, plus every clause containing detected قد/لم-family particles, actually read. Full candidate rows independently re-read where a defect emerged.",
+    "newConfirmedDefect": {
+      "ref": "10:21",
+      "positions": [
+        21,
+        22
+      ],
+      "finding": "تمكرون selects तुम चलते हो, losing plotting; share the written चालें from21 so full content verb is तुम चालें चलते हो.",
+      "status": "Sent to lead for independent verification."
+    },
+    "modalCaseForLead": {
+      "ref": "9:117",
+      "positions": [
+        16,
+        17
+      ],
+      "finding": "يزيغ selects only डगमगाने while كاد owns ही वाले थे. Propose share वाले थे with17, keep ही16, preserving imminent rather than completed deviation.",
+      "status": "Lead assessment requested; do not silently label approved."
+    },
+    "limitation": "Focused completeness pass does not change original sequential coverage; remaining ayahs beyond11:45 are still unread."
+  }
+}

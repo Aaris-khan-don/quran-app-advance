@@ -1,0 +1,29 @@
+{
+  "status": "CHECKPOINT_PASS",
+  "scope": "9:93–11:45",
+  "literalTapCases": 549,
+  "originalNoteTapObligations": 899,
+  "junitTests": 2,
+  "failures": 0,
+  "errors": 0,
+  "fullBatchComplete": false,
+  "physicalDeviceTest": false,
+  "verification": "Actual production Android reader under Robolectric API35 native graphics, with MotionEvent taps; no physical phone claim. Separate source and mapping semantic reviews remain necessary.",
+  "repairedMissingNotes": [
+    "10:2:17",
+    "10:2:18",
+    "10:49:8",
+    "11:6:6",
+    "11:27:15"
+  ],
+  "runtimeSha256": {
+    "app/src/main/assets/easy-hindi/009.json": "45ec4caad95ccde4eb97d83a7cc5b598f1e5ee865f6ae6bff4dce2eac65b98f4",
+    "app/src/main/assets/easy-hindi/010.json": "92165ca6f4b7fd085c901817e2a1dee5fe46187d9144aea45b8510f0751703a1",
+    "app/src/main/assets/easy-hindi/011.json": "2b8c0f691bb552e1a27eda8a8a38de18f9f2ec94143024245a256c2a0e5ec222"
+  },
+  "fixtureSha256": {
+    "literal-oracles.json": "39c7b9d9dc3cd88688bae82eb0c2c78ee2731810f04500d08629ba9e1d092f26",
+    "original-note-oracles.json": "c2c07e1f1351705d9bdd77aa4717d6fa51f81dd7f8ee8eecf402458a58a04d58"
+  },
+  "logSha256": "8701eedf265b8ae6948589c5d5dacefdfc2c0620c01ada4e42e6a451987b9edf"
+}

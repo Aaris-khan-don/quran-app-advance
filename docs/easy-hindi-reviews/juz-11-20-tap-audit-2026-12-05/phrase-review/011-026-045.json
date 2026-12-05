@@ -1,0 +1,275 @@
+{
+  "reviewer": "phrase_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "11:26–11:45",
+  "reviewedRefs": [
+    "11:26",
+    "11:27",
+    "11:28",
+    "11:29",
+    "11:30",
+    "11:31",
+    "11:32",
+    "11:33",
+    "11:34",
+    "11:35",
+    "11:36",
+    "11:37",
+    "11:38",
+    "11:39",
+    "11:40",
+    "11:41",
+    "11:42",
+    "11:43",
+    "11:44",
+    "11:45"
+  ],
+  "method": "Every Arabic body token, complete Fateh Muhammad Jalandhari Urdu and fixed Hindi, every source owner/group/gloss and all distinct authored notes actually read sequentially. No Hindi or source data edited by this reviewer.",
+  "proposals": [
+    {
+      "ref": "11:27",
+      "positions": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "expected": "Split relative3=जिन्होंने and4=इनकार किया था. Split7–9:8=हमें तुम…दिखाई देते हो (verb ending moved from10);9=बस…ही, shared7 for negative-except restriction;10=इंसान. Give7 correct negative base and restriction note.",
+      "reason": "Relative, seeing verb, human noun and negative-except restriction currently share incorrect broad owners."
+    },
+    {
+      "ref": "11:27",
+      "positions": [
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        25,
+        26
+      ],
+      "expected": "Split12=भी plus shared सिर्फ़15;13=हमें यह…दिखाई देता है कि. Split16–18:16=लोग,17 shares लोग16,18=हममें सबसे नीची हैसियत वाले. Split21=और…नहीं and22=हमें…दिखती. Split25=कोई,26=बढ़त. Retain19–20 idiomatic बिना सोचे-समझे.",
+      "reason": "Several content heads are separately expressed in the fixed Hindi; retain genuine initial-opinion idiom instead of fabricating literal pieces."
+    },
+    {
+      "ref": "11:28",
+      "positions": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "expected": "Split12–13:12=से,13=अपने पास. Move समझ from15 to14, sharing the existing में with14 so14 selects मगर वह…समझ में…न आई हो;15 retains तुम्हारी…में with natural popup तुम्हें.",
+      "reason": "Preposition and location are separable; समझ में न आना expresses the obscuring predicate, not merely the addressee pronoun."
+    },
+    {
+      "ref": "11:29",
+      "positions": [
+        6,
+        7,
+        8,
+        11,
+        13,
+        14,
+        15
+      ],
+      "expected": "Split6–8:7=मेरा इनाम,6=तो plus shared सिर्फ़8,8=सिर्फ़ with negative-except note. Split14–15:14=जो लोग…उन्हें (उन्हें moved from13),15=ईमान लाए हैं. Move हूँ from11 to13 so complete13=निकालने वाला हूँ;11=और…नहीं.",
+      "reason": "Reward noun, relative resumption and faithful predicate are recoverable. Complete multiword निकालने वाला हूँ must remain on its content predicate."
+    },
+    {
+      "ref": "11:30",
+      "positions": [
+        8,
+        9
+      ],
+      "expected": "Move तुम from8 to9, preserving9=तुम सोचते and8=फिर क्या…नहीं.",
+      "reason": "Subject belongs to second-person remembering verb, not question/negative particle."
+    },
+    {
+      "ref": "11:31",
+      "positions": [
+        11,
+        12,
+        24,
+        25
+      ],
+      "expected": "Move कि from11 कहता हूँ कि to12 मैं so12=कि मैं; retain11=कहता हूँ. Move उसे from24 उसे बेहतर जानता है to25 alongside जो.",
+      "reason": "Explicit إني introduces the content clause; relative ما owns its resumed object."
+    },
+    {
+      "ref": "11:32",
+      "positions": [
+        5,
+        6,
+        11,
+        12,
+        13
+      ],
+      "expected": "Move कर ली from6 बहस कर ली to5 और बहुत;6 keeps बहस. Share earlier हमसे from3–4 with6 if representing جدالنا context. Move हो from12–13 सच्चे हो to11 तुम; retain12–13 classification सच्चे.",
+      "reason": "Intensifying verb أكثرت owns doing much; جدالنا is the disputation noun. Conditional copula كنت owns हो. Keep full predicate for5 via shared बहस if needed: और बहुत बहस कर ली."
+    },
+    {
+      "ref": "11:33",
+      "positions": [
+        10
+      ],
+      "expected": "Link currently unowned उसे to10 so the full predicate includes its expressed object: उसे बेबस…कर सकते.",
+      "reason": "The powerless-making predicate has an explicit Hindi object that currently never highlights."
+    },
+    {
+      "ref": "11:34",
+      "positions": [
+        3,
+        9,
+        10,
+        12
+      ],
+      "expected": "Move initial तो from3 तो मेरी सीख to conditional9. Split9–10:9=और अगर…तो;10 shares existing चाहे with12, with precise copula note;12 retains its full willing verb. Retain genuine infinitival6–7 and13–14 phrases.",
+      "reason": "Conditional result belongs with if/then; being/willing construction does not justify making كان mean अगर."
+    },
+    {
+      "ref": "11:35",
+      "positions": [
+        10,
+        11,
+        12
+      ],
+      "expected": "Split11–12:11=जो…उनका (उनका moved from10);12=गुनाह तुम करते हो, with गुनाह primarily12 and optionally shared11 to preserve relative noun.10 retains ज़िम्मेदार नहीं हूँ.",
+      "reason": "Relative relation is distinct from committing wrong, whose full Hindi verbal phrase must remain intact."
+    },
+    {
+      "ref": "11:36",
+      "positions": [
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "expected": "Move उनके from9 to relative10. Split13–14:13=मत,14=दुखी…हो,15 receives उस पर from13. Split15–17:15=जो…उस पर;16=वे…रहे हैं;17=कर with both वे and रहे हैं shared from16, making17 full वे कर रहे हैं.",
+      "reason": "Broad groups mix negative command with prepositional reference and relative with ongoing action. Shared auxiliary is mandatory; never leave कर alone as the full verb tap."
+    },
+    {
+      "ref": "11:38",
+      "positions": [
+        16,
+        19
+      ],
+      "expected": "Share written मज़ाक from16 with19, retaining19 तुम…उड़ाते हो, to select full तुम मज़ाक उड़ाते हो.",
+      "reason": "The repeated mocking verb has elided its Hindi noun, currently producing generic flying/raising wording on tap."
+    },
+    {
+      "ref": "11:40",
+      "positions": [
+        15,
+        16,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "expected": "Move उनके15 to relative16. Split20–21 so20=और…वालों को भी,21=ईमान लाने plus shared वालों for the complete nominalized faith phrase. Split22–26:22=और plus shared ही25,23=ईमान लाए थे,24=उनके साथ,25=ही,26=थोड़े…लोग. Negative-except note explains affirmative restriction.",
+      "reason": "Five-word group currently makes faith, company, quantity and exception all select the whole clause; each content head has an exact Hindi span."
+    },
+    {
+      "ref": "11:42",
+      "positions": [
+        10,
+        11,
+        12,
+        16,
+        17
+      ],
+      "expected": "Move था from11–12 to10; retain11–12 अलग (functional locative compression). Split16–17:16=और…मत,17=रह.",
+      "reason": "Copular tense and imperative are currently assigned to the location/negative group."
+    },
+    {
+      "ref": "11:43",
+      "positions": [
+        9,
+        10,
+        15,
+        16,
+        17
+      ],
+      "expected": "Split9–10:9=कोई…नहीं,10=बच…सकता. Split15–17:15=सिवा,16=उसके जिस पर,17=वह रहम करे. Preserve Jalandhari-supported rendering of عاصم and explain active saving/base versus contextual survival if a member note is required.",
+      "reason": "Negative, saving predicate, relative exception and mercy verb are separate meaningful constituents, not one giant phrase."
+    },
+    {
+      "ref": "11:44",
+      "positions": [
+        15,
+        16
+      ],
+      "expected": "Move पर from15 पर फटकार हो to16 लोगों, giving16 लोगों पर and15 फटकार हो.",
+      "reason": "Recipient relation is supplied by prefixed lam in للقوم, not the curse/distance noun."
+    }
+  ],
+  "noCertainDefectRefs": [
+    "11:26",
+    "11:37",
+    "11:39",
+    "11:41",
+    "11:45"
+  ],
+  "qualifiedRetentions": [
+    {
+      "ref": "11:26",
+      "finding": "The generic object किसी की under the worship predicate is not a separate Arabic lexical noun. Moving it mechanically to لا is not necessary to preserve the full worship phrase; retain unless lead establishes a consistent negative-scope reason."
+    },
+    {
+      "ref": "11:31",
+      "finding": "Group17–18 तزدري أعينكم is a metonymic predicate: fixed Hindi uses तुम नीचा समझते हो for your eyes despise. Retaining the smallest full metonymic phrase is reasonable; do not pretend आँखें explicitly appears in Hindi."
+    },
+    {
+      "ref": "11:32",
+      "finding": "Completion particle قد in3–4 has no separate explicit Hindi completion word; retain complete तुमने हमसे बहस की.12–13 من الصادقين is classified in Hindi simply as सच्चे; no fabricated में fragment."
+    },
+    {
+      "ref": "11:34",
+      "finding": "أن+verb groups6–7 and13–14 express nominal infinitives through Hindi ना ending. Retain complete भलाई की बात समझाना and तुम्हें गुमराह करना."
+    },
+    {
+      "ref": "11:37",
+      "finding": "Relative+past verb8–9 is naturally nominalized as ज़ुल्म करने वालों. It may remain a minimal full nominalized phrase; splitting must at least share वालों and retain the complete content predicate."
+    },
+    {
+      "ref": "11:40",
+      "finding": "दो जीव यानी एक जोड़ा agrees with the explicit Jalandhari explanation; do not rewrite fixed Hindi. Note about earlier excluded family members remains necessary."
+    },
+    {
+      "ref": "11:43",
+      "finding": "Jalandhari explicitly includes both no saver and no one can survive. Thus fixed Hindi बच सकता is supported; do not silently replace ayah text or insist on active-only Hindi."
+    }
+  ],
+  "notesReview": "No factual error in the authored notes was confirmed in these twenty ayahs. Keep 11:44 word13 note identifying Judi, source-specific Nuh story context and full natural verbal predicates.",
+  "nextUnreadRef": "11:46",
+  "supervisorAndMappingAddendum": [
+    {
+      "ref": "11:40",
+      "decision": "WITHDRAW proposed20–21 split. Parent correctly identified full nominalized phrase like11:37; retain original whole faith group. Other separate15/16 and22–26 corrections remain."
+    },
+    {
+      "ref": "11:27",
+      "decision": "Share लोग16 with18 as well as17, giving content noun full हममें सबसे नीची हैसियत वाले लोग."
+    },
+    {
+      "ref": "11:26",
+      "decision": "RECONSIDER initial qualified retention. Negative-any scope2 receives किसी की;3 keeps complete इबादत करो. This is semantic negative scope, not forced one-to-one shortening."
+    },
+    {
+      "ref": "11:36",
+      "decision": "Existing unowned अब कोई links to future-negative5; retain full negative scope and entire affirmative faith verb."
+    }
+  ]
+}

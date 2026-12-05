@@ -1,4 +1,4 @@
-# Native reader verification for Juz 1–10
+# Native reader verification
 
 This harness exercises the production Android reader classes and the repository's
 actual packaged Hindi assets. It uses Robolectric's native text/graphics engine,
@@ -64,6 +64,48 @@ property is required; the Java test has no machine-specific default path. The
 setup copies the current production Java into the temporary test directory and
 records its hashes. Run preparation again after changing production Java.
 Runtime Hindi assets, Arabic text and the font are read from `aaris.repo`.
+
+### Juz 11–20
+
+The default invocation above still traverses Juz 1–10. To traverse the second
+batch, pass `-Daaris.scope=11-20`. This selects exactly 9:93–29:45: 2,058 ayahs,
+26,143 Arabic body words and 80 prefatory Bismillah words. The original 86
+literal checks and focused reader checks remain enabled. A separate fixture file
+contains the independently reviewed second-batch literal phrase expectations:
+
+```bash
+mvn -f "$AARIS_NATIVE_WORK/pom.xml" -B \
+  -Daaris.repo="$AARIS_REPO" -Daaris.scope=11-20 \
+  -Daaris.phraseFixtures="$AARIS_REPO/docs/easy-hindi-reviews/juz-11-20-tap-audit-2026-12-05/tap-review/phrase-oracles.json" \
+  -Daaris.noteFixtures="$AARIS_REPO/docs/easy-hindi-reviews/juz-11-20-tap-audit-2026-12-05/tap-review/preserved-note-oracles.json" \
+  -Dtest=ReaderHitTest test
+```
+
+The second-batch fixture test is skipped in the default 1–10 invocation. During
+a second-batch run its fixture file is required; missing or empty expectations
+fail the test. The complete traversal verifies runtime consistency and note
+visibility; it does not establish semantic correctness by itself.
+
+An independently authored phrase case may additionally specify `glossEquals`.
+After the production Arabic tap, the same test checks that the meaning panel is
+visible and that the Hindi text after its Arabic/Hindi separator exactly matches
+that literal expectation. It reads the actual `TextView`, so a standalone
+`wordMeanings.contextMeaning` entry cannot conceal an incorrect displayed link
+gloss. For retained groups, the expected popup is the genuine combined phrase;
+individual member explanations can additionally use `noteContains`. These
+expectations are reviewed literals, not copied from generated runtime data.
+
+The separate `originalContextNotesRemainVisibleOnEveryCoveredTap` test requires
+the note fixture during a second-batch run. It performs a production Arabic tap
+for every original non-generic note obligation and checks that the note is
+visible immediately and still contains its reviewed text. A note originally
+covering several Arabic positions creates an obligation at each position. This
+guards against a group split preserving a useful note on only one of its former
+members. Default generated gloss descriptions are excluded because corrected
+meanings legitimately change those descriptions. Verified wrong source notes
+are listed explicitly in the fixture's exceptions, together with their
+replacement requirements. This preservation gate makes no semantic coverage or
+independent highlight-range claim.
 
 For an existing trusted cache, pass `--monitor-aar /path/monitor.aar` and
 `--idling-aar /path/idling.aar` to `prepare.py`; their hashes are still checked.

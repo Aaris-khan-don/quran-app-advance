@@ -1,0 +1,78 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "scope": "11:26–11:45",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "reviewedRefs": [
+    "11:26",
+    "11:27",
+    "11:28",
+    "11:29",
+    "11:30",
+    "11:31",
+    "11:32",
+    "11:33",
+    "11:34",
+    "11:35",
+    "11:36",
+    "11:37",
+    "11:38",
+    "11:39",
+    "11:40",
+    "11:41",
+    "11:42",
+    "11:43",
+    "11:44",
+    "11:45"
+  ],
+  "wordCount": 342,
+  "method": "Actually read all Arabic positions, full Jalandhari Urdu and unchanged Hindi, every original runtime selected phrase, gloss/base and resolved note. Independently evaluated approved source patches and current source spans for affected clauses. Native production-tap oracle checks are separate verification.",
+  "confirmedProposals": "All16 proposals in phrase-review/011-026-045.json independently assessed, with preserved true nominalized11:40group20–21 and full predicate refinements below.",
+  "leadAndSourceConfirmedAdditions": [
+    {
+      "ref": "11:26",
+      "decision": "After initial qualified retention, all reviewers agreed negative-any scope:2 किसी की…न,3 complete इबादत…करो. Earlier tentative retention superseded explicitly."
+    },
+    {
+      "ref": "11:27",
+      "decision": "Share people noun लोग from16 with18 to complete हममें सबसे नीची हैसियत वाले लोग; relative/pronoun16/17 keep their own reference."
+    },
+    {
+      "ref": "11:32",
+      "decision": "Shared बहस is mandatory for full5 और बहुत बहस कर ली;6 receives shared हमसे for جدालنا."
+    },
+    {
+      "ref": "11:36",
+      "decision": "Existing unowned अब कोई belongs future-negative5, giving अब कोई…नहीं; positive faith verb remains complete ईमान लाएगा."
+    },
+    {
+      "ref": "11:40",
+      "decision": "18 عليه needs shared जिनके from16 to select full जिनके बारे में. Independently confirmed by source auditor; exact literal included."
+    }
+  ],
+  "qualifiedRetentions": [
+    "11:31 group17–18 is metonymic eyes-despise → तुम नीचा समझते हो; no आँखें appears in fixed Hindi.",
+    "11:32 completion3–4 and classification12–13 retain smallest complete natural phrases; copula हो now belongs11.",
+    "11:34 infinitive6–7 and13–14 groups retain पूरा भलाई की बात समझाना and तुम्हें गुमराह करना.",
+    "11:37 nominalized wrongdoing phrase8–9 retained.",
+    "11:40 true nominalized faith phrase20–21 retained whole, consistent with11:37, rather than split merely for granularity.",
+    "11:43 contextual बच सकता follows Jalandhari explicit saver/survivor explanation; no sentence rewrite."
+  ],
+  "noteChecks": [
+    "11:34 auxiliary10 note read from actual rebuilt runtime: distinguishes होना with इच्छावाचकचाहे from conditional अगर supplied by إن. Independent literal fixture asserts that note.",
+    "11:44 Judi-identification note remains correct.",
+    "No definitely false original source note confirmed in these20 ayahs."
+  ],
+  "noCertainDefectRefs": [
+    "11:37",
+    "11:39",
+    "11:41",
+    "11:45"
+  ],
+  "coverageCheckpoint": {
+    "actualSequentialAyahs": 191,
+    "actualSequentialBodyWords": 3340,
+    "through": "11:45",
+    "unreviewedRequestedRemainderBegins": "11:46"
+  },
+  "literalEvidence": "phrase-oracles.json now549 independent cases;363-case Juz11 subset frozen separately as juz11-phrase-oracles-checkpoint.json."
+}

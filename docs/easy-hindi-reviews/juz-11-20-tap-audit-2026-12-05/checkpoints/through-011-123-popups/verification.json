@@ -1,0 +1,29 @@
+{
+  "status": "CHECKPOINT_PASS",
+  "scope": "9:93–11:123",
+  "literalTapCases": 821,
+  "authoredExactPopupCases": 79,
+  "originalNoteTapObligations": 1146,
+  "junitTests": 2,
+  "failures": 0,
+  "errors": 0,
+  "fullBatchComplete": false,
+  "physicalDeviceTest": false,
+  "leadApprovedDecisionsAtRun": 314,
+  "groupedMeaningsScopeAtRun": "12:20",
+  "pythonValidationTests": 50,
+  "verification": "Actual production Android reader under Robolectric API35 native graphics and MotionEvent taps. Independent literal Hindi highlights, actual visible popup labels and original note reachability. Native cases currently cover through11:123; source-reviewed code extends12:20, whose new native expectations remain pending. Full-batch review and full-word traversal remain open.",
+  "runtimeSha256": {
+    "app/src/main/assets/easy-hindi/009.json": "45ec4caad95ccde4eb97d83a7cc5b598f1e5ee865f6ae6bff4dce2eac65b98f4",
+    "app/src/main/assets/easy-hindi/010.json": "92165ca6f4b7fd085c901817e2a1dee5fe46187d9144aea45b8510f0751703a1",
+    "app/src/main/assets/easy-hindi/011.json": "785437dc1bc74182e5303fcd1c5bdeebfe02c9d3825fdb9971ed93cbb8b1d73c",
+    "app/src/main/assets/easy-hindi/012.json": "6b4c0ddecdc8a2283cf5f3cf1c7a9591f261cab2ea763f25a60a89d2f1ef0c46"
+  },
+  "fixtureSha256": {
+    "literal-oracles.json": "c7e6ab8359159d4cc789e9aafb1e7e16921abfc9a691e6170d4a29c88a4824a1",
+    "original-note-oracles.json": "ec11f50b1b073189e70c19d06a91284a15e4d3af5347b8cae5f6386a2096c570"
+  },
+  "harnessSha256": "6a9ec6254c1a059cb31109bc520d808fd588478c11d62ce9be21fb689e49f072",
+  "logSha256": "2e85bbfd61f65e1ab4de59d9524e26fd51f8f861011f76c76ae2a3b07d424adf",
+  "approvedDecisionsSha256": "52cde7e0c0ba3ac5caca4031768848f5ee2f1e430a8d155a8cf9edf3e6b3ddb7"
+}

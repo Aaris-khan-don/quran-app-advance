@@ -1,0 +1,52 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "10:31–10:50",
+  "reviewedRefs": [
+    "10:31",
+    "10:32",
+    "10:33",
+    "10:34",
+    "10:35",
+    "10:36",
+    "10:37",
+    "10:38",
+    "10:39",
+    "10:40",
+    "10:41",
+    "10:42",
+    "10:43",
+    "10:44",
+    "10:45",
+    "10:46",
+    "10:47",
+    "10:48",
+    "10:49",
+    "10:50"
+  ],
+  "wordCount": 315,
+  "method": "Every Arabic position, current runtime selected fragments, inline/base meaning, resolved notes and complete Jalandhari Urdu/Hindi inspected sequentially. Long identical group outputs were read with every member identity; semantic approval never derived from loops.",
+  "confirmedProposals": "All15 concrete proposals in phrase-review/010-031-050.json; broad10:35 comparison and10:49 control/harm/benefit require precise decomposition.",
+  "additionalConfirmedFinding": {
+    "ref": "10:49",
+    "positions": [
+      18,
+      19,
+      22
+    ],
+    "current": "فلا18 owns तो वे न; the two inflected verbs lose their already written plural subject.",
+    "expected": "Move वे primary19 and share22.18 retains तो…न;19वे…पीछे रह सकते हैं;22वे…आगे बढ़ सकते हैं."
+  },
+  "notes": "Correct10:39w9 explanation of full realization read; preserve.10:31 Urdu omits explicit reciprocal living/dead clause; existing Hindi correctly retains canonical Arabic, so no sentence edit.",
+  "noCertainDefectRefs": [
+    "10:33",
+    "10:37",
+    "10:38",
+    "10:40",
+    "10:42",
+    "10:43",
+    "10:44",
+    "10:48",
+    "10:50"
+  ]
+}

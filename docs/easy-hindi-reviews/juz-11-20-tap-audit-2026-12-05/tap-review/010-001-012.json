@@ -1,0 +1,30 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "10:1–10:12",
+  "reviewedRefs": [
+    "10:1",
+    "10:2",
+    "10:3",
+    "10:4",
+    "10:5",
+    "10:6",
+    "10:7",
+    "10:8",
+    "10:9",
+    "10:10",
+    "10:11",
+    "10:12"
+  ],
+  "wordCount": 220,
+  "method": "Every Arabic token, exact current runtime selected Hindi fragments, runtime phrase/base meaning and every resolved note read sequentially with full Jalandhari Urdu and unchanged Hindi. Repeated exact note templates displayed by lossless legend. This is not coverage inferred from structural validation.",
+  "independentPhraseReceipt": "phrase-review/010-001-012.json",
+  "confirmedProposals": "All concrete ownership proposals in the cited independent phrase receipt confirmed.",
+  "notes": "No additional false note confirmed; preserve correct current arsh note and contextual idiom explanations.",
+  "decisions": [
+    "10:6 resumed उसमें belongs to relative6(وما); do not add arbitrary extra ownership to governing preposition.",
+    "10:4 तुम सबको is an acceptable complete contextual plural quantifier; no forced split solely for suffix correspondence.",
+    "10:2 قدم صدق is legitimate idiom सच्चा दर्जा; preserve group and correct note.",
+    "10:8 action noun in بما contextual rendering accepted; no unnecessary split."
+  ]
+}

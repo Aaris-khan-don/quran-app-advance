@@ -1,0 +1,21 @@
+{
+  "status": "LITERAL_CHECKPOINT_PASS",
+  "fullRequestedBatchComplete": false,
+  "reviewedScope": {
+    "firstRef": "9:93",
+    "lastRef": "11:5",
+    "ayahs": 151,
+    "bodyWords": 2657
+  },
+  "independentLiteralAssertions": 363,
+  "failures": 0,
+  "errors": 0,
+  "supersedes": "The earlier352-case literal snapshot; predicate-completeness corrections are explicitly documented in both auditors addenda.",
+  "validationScope": "Literal native reader behavior for this verified prefix, not completion of all requested ayahs. Original-note preservation and final full-scope gates remain pending.",
+  "fixtureSha256": "f7b123a4b3f4b59c623f076f0d8fcc72e7dff537d6f31229b190eaa2f4f2c6e4",
+  "runtimeSha256": {
+    "app/src/main/assets/easy-hindi/009.json": "45ec4caad95ccde4eb97d83a7cc5b598f1e5ee865f6ae6bff4dce2eac65b98f4",
+    "app/src/main/assets/easy-hindi/010.json": "baf65aaec6e56698b25461dbd4b51dbe68f8de88fb55950a8acb945daca57253",
+    "app/src/main/assets/easy-hindi/011.json": "7a558527d5a059abc18fa090d263aa1aa596bba3bcbd96f0e44fde2823b3368d"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "66ea82cad48befb604f93f1d6594e40ca29fd9c0",
+  "runId": 47472618665,
+  "jobId": 145524555563,
+  "attempt1": "failure",
+  "failedStep": "Bootstrap pinned host search test dependencies",
+  "observedError": "HTTP Error429: Too Many Requests",
+  "verificationAndAndroidSteps": "skipped",
+  "action": "Failed-job retry completed successfully without code or workflow changes.",
+  "retryJobId": 145526079407,
+  "retryConclusion": "success",
+  "verifiedGate": "Offline evidence plus Android debug/release packaging and lint passed for published66ea82c; newer468 local state not covered by this CI run."
+}

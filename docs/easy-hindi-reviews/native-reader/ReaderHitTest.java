@@ -13,6 +13,7 @@ import android.text.Spanned;
 import android.text.TextPaint;
 import android.text.style.ClickableSpan;
 import android.view.MotionEvent;
+import android.view.View;
 import android.widget.TextView;
 import java.io.IOException;
 import java.lang.reflect.Field;
@@ -32,6 +33,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import org.junit.Test;
 import org.json.JSONObject;
+import org.json.JSONArray;
 import org.json.JSONException;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
@@ -45,6 +47,13 @@ import com.aaris.quran.core.Ayah;
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 public class ReaderHitTest {
     private static final Path REPO = repositoryPath();
+    private static final String SCOPE = System.getProperty("aaris.scope", "1-10");
+    private static boolean isSecondBatch() {
+        if (!SCOPE.equals("1-10") && !SCOPE.equals("11-20")) {
+            throw new IllegalArgumentException("aaris.scope must be 1-10 or 11-20");
+        }
+        return SCOPE.equals("11-20");
+    }
     private static Path repositoryPath() {
         String value = System.getProperty("aaris.repo");
         if (value == null || value.isBlank()) throw new IllegalStateException("Set -Daaris.repo to the absolute repository checkout path");
@@ -164,7 +173,9 @@ public class ReaderHitTest {
         Path cached = Files.createTempFile("aaris-easy-hindi-", ".apk");
         try (ZipOutputStream out = new ZipOutputStream(Files.newOutputStream(cached))) {
             List<String> paths = new ArrayList<>(List.of("fatiha-hindi.json", "easy-hindi/manifest.json"));
-            for (int surah = 2; surah <= 9; surah++) paths.add(String.format("easy-hindi/%03d.json", surah));
+            for (int surah = 2; surah <= (isSecondBatch() ? 29 : 9); surah++) {
+                paths.add(String.format("easy-hindi/%03d.json", surah));
+            }
             for (String rel : paths) {
                 out.putNextEntry(new ZipEntry("assets/" + rel));
                 Files.copy(assets.resolve(rel), out);
@@ -211,11 +222,12 @@ public class ReaderHitTest {
     }
 
     private record ExpectedPiece(String anchor, String text) {}
-    private record PhraseOracle(int surah, int ayah, int position, List<ExpectedPiece> pieces) {}
+    private record PhraseOracle(int surah, int ayah, int position, List<ExpectedPiece> pieces,
+                                List<String> notes, String glossEquals) {}
     private static ExpectedPiece p(String text) { return new ExpectedPiece(text, text); }
     private static ExpectedPiece p(String anchor, String text) { return new ExpectedPiece(anchor, text); }
     private static PhraseOracle o(int surah, int ayah, int word, ExpectedPiece... pieces) {
-        return new PhraseOracle(surah, ayah, word, List.of(pieces));
+        return new PhraseOracle(surah, ayah, word, List.of(pieces), List.of(), null);
     }
     private static void addMeaningCharacters(Set<Integer> result, String text, int start, int end) {
         for (int i = start; i < end; i++) {
@@ -332,6 +344,75 @@ public class ReaderHitTest {
                 o(9,92,11,p("कोई सवारी"),p("जिस पर", "जिस")),
                 o(9,92,13,p("जिस पर"))
         );
+        checkLiteralCases(cases);
+        System.out.println("Independent literal phrase oracles checked: " + cases.size());
+    }
+
+    @Test public void reviewedSecondBatchLiteralPhraseOracles() throws Exception {
+        org.junit.Assume.assumeTrue("Second-batch fixtures are used with -Daaris.scope=11-20", isSecondBatch());
+        String fixturePath = System.getProperty("aaris.phraseFixtures");
+        assertNotNull("Set -Daaris.phraseFixtures to independently reviewed literal expectations", fixturePath);
+        JSONObject fixtures = new JSONObject(Files.readString(Path.of(fixturePath)));
+        assertEquals("11-20", fixtures.getString("scope"));
+        JSONArray records = fixtures.getJSONArray("cases");
+        assertTrue("At least one reviewed fixture is required", records.length() > 0);
+        List<PhraseOracle> cases = new ArrayList<>();
+        for (int i = 0; i < records.length(); i++) {
+            JSONObject record = records.getJSONObject(i);
+            String[] ref = record.getString("ref").split(":");
+            int surah = Integer.parseInt(ref[0]), ayah = Integer.parseInt(ref[1]);
+            assertTrue("Literal fixture outside reviewed batch", surah > 9 || surah == 9 && ayah >= 93);
+            assertTrue("Literal fixture outside reviewed batch", surah < 29 || surah == 29 && ayah <= 45);
+            List<ExpectedPiece> pieces = new ArrayList<>();
+            JSONArray entries = record.getJSONArray("pieces");
+            assertTrue("Literal fixture must specify an independent Hindi phrase", entries.length() > 0);
+            for (int j = 0; j < entries.length(); j++) {
+                JSONObject entry = entries.getJSONObject(j);
+                pieces.add(p(entry.optString("anchor", entry.getString("text")), entry.getString("text")));
+            }
+            List<String> notes = new ArrayList<>();
+            JSONArray expectedNotes = record.optJSONArray("noteContains");
+            if (expectedNotes != null) {
+                for (int j = 0; j < expectedNotes.length(); j++) notes.add(expectedNotes.getString(j));
+            }
+            String expectedGloss = record.has("glossEquals") ? record.getString("glossEquals") : null;
+            if (expectedGloss != null) assertFalse("An authored popup expectation cannot be blank", expectedGloss.isBlank());
+            cases.add(new PhraseOracle(surah, ayah, record.getInt("position"), pieces, notes, expectedGloss));
+        }
+        checkLiteralCases(cases);
+        System.out.println("Independent juz 11-20 literal phrase oracles checked: " + cases.size());
+        System.out.println("Independent literal Hindi popup expectations checked: "
+                + cases.stream().filter(oracle -> oracle.glossEquals != null).count());
+    }
+
+    @Test public void originalContextNotesRemainVisibleOnEveryCoveredTap() throws Exception {
+        org.junit.Assume.assumeTrue("Second-batch preservation fixtures are used with -Daaris.scope=11-20", isSecondBatch());
+        String fixturePath = System.getProperty("aaris.noteFixtures");
+        assertNotNull("Set -Daaris.noteFixtures to reviewed original-note preservation obligations", fixturePath);
+        JSONObject fixtures = new JSONObject(Files.readString(Path.of(fixturePath)));
+        assertEquals("11-20", fixtures.getString("scope"));
+        JSONArray records = fixtures.getJSONArray("cases");
+        assertTrue("At least one reviewed note-preservation fixture is required", records.length() > 0);
+        List<PhraseOracle> cases = new ArrayList<>();
+        for (int i = 0; i < records.length(); i++) {
+            JSONObject record = records.getJSONObject(i);
+            String[] ref = record.getString("ref").split(":");
+            int surah = Integer.parseInt(ref[0]), ayah = Integer.parseInt(ref[1]);
+            assertTrue("Note fixture outside reviewed batch", surah > 9 || surah == 9 && ayah >= 93);
+            assertTrue("Note fixture outside reviewed batch", surah < 29 || surah == 29 && ayah <= 45);
+            JSONArray entries = record.getJSONArray("noteContains");
+            assertTrue("A preservation fixture must specify its original note", entries.length() > 0);
+            List<String> notes = new ArrayList<>();
+            for (int j = 0; j < entries.length(); j++) notes.add(entries.getString(j));
+            // This gate checks first-tap visibility and original text at every
+            // originally covered position. It makes no independent span claim.
+            cases.add(new PhraseOracle(surah, ayah, record.getInt("position"), null, notes, null));
+        }
+        checkLiteralCases(cases);
+        System.out.println("Original contextual-note preservation tap cases checked: " + cases.size());
+    }
+
+    private static void checkLiteralCases(List<PhraseOracle> cases) throws Exception {
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
         assertTrue(store.available());
@@ -353,22 +434,43 @@ public class ReaderHitTest {
             RectF bounds = new RectF();
             assertTrue(new RoundedTextHighlight(context).boundsForLine(layout, first, last, line, bounds));
             assertTrue(word.id, tap(view, line, bounds.centerX()));
-            String hindi = ((TextView) privateField(linked, "translation")).getText().toString();
-            Set<Integer> expected = new HashSet<>();
-            for (ExpectedPiece piece : oracle.pieces) {
-                int anchor = hindi.indexOf(piece.anchor);
-                assertTrue("Missing independent oracle anchor " + word.id + ": " + piece.anchor, anchor >= 0);
-                assertEquals("Ambiguous independent oracle anchor " + word.id + ": " + piece.anchor, -1,
-                        hindi.indexOf(piece.anchor, anchor + piece.anchor.length()));
-                int within = piece.anchor.indexOf(piece.text);
-                assertTrue(within >= 0);
-                addMeaningCharacters(expected, hindi, anchor + within, anchor + within + piece.text.length());
+            if (oracle.pieces != null) {
+                String hindi = ((TextView) privateField(linked, "translation")).getText().toString();
+                Set<Integer> expected = new HashSet<>();
+                for (ExpectedPiece piece : oracle.pieces) {
+                    int anchor = hindi.indexOf(piece.anchor);
+                    assertTrue("Missing independent oracle anchor " + word.id + ": " + piece.anchor, anchor >= 0);
+                    assertEquals("Ambiguous independent oracle anchor " + word.id + ": " + piece.anchor, -1,
+                            hindi.indexOf(piece.anchor, anchor + piece.anchor.length()));
+                    int within = piece.anchor.indexOf(piece.text);
+                    assertTrue(within >= 0);
+                    addMeaningCharacters(expected, hindi, anchor + within, anchor + within + piece.text.length());
+                }
+                assertEquals("Exact independently reviewed Hindi characters " + word.id + "; actual=" + selectedHindi(linked),
+                        expected, selectedHindiCharacters(linked));
             }
-            assertEquals("Exact independently reviewed Hindi characters " + word.id + "; actual=" + selectedHindi(linked),
-                    expected, selectedHindiCharacters(linked));
+            if (oracle.glossEquals != null) {
+                View explanation = (View) privateField(linked, "explanation");
+                TextView gloss = (TextView) privateField(linked, "gloss");
+                assertEquals("Reviewed meaning panel visible on first tap " + word.id,
+                        View.VISIBLE, explanation.getVisibility());
+                assertEquals("Reviewed meaning visible on first tap " + word.id,
+                        View.VISIBLE, gloss.getVisibility());
+                String displayed = gloss.getText().toString();
+                String separator = "  ·  ";
+                int marker = displayed.indexOf(separator);
+                assertTrue("Actual popup separator present " + word.id, marker >= 0);
+                assertEquals("Exact independently reviewed Hindi popup " + word.id,
+                        oracle.glossEquals, displayed.substring(marker + separator.length()));
+            }
+            TextView note = (TextView) privateField(linked, "note");
+            for (String expectedNote : oracle.notes) {
+                assertEquals("Reviewed note visible on first tap " + word.id, TextView.VISIBLE, note.getVisibility());
+                assertTrue("Preserved independently reviewed note " + word.id + ": " + expectedNote,
+                        note.getText().toString().contains(expectedNote));
+            }
             linked.clearSelection();
         }
-        System.out.println("Independent literal phrase oracles checked: " + cases.size());
     }
 
     private static ReadingAlignment.Clause sharedPrepositionFixture() throws Exception {
@@ -507,7 +609,7 @@ public class ReaderHitTest {
         linked.clearSelection();
     }
 
-    @Test public void productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord() throws Exception {
+    @Test public void productionTapAndLinkedSpansForEveryScopedBodyAndOpeningWord() throws Exception {
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
         assertTrue("Shipped manifest opens", store.available());
@@ -519,7 +621,10 @@ public class ReaderHitTest {
                 if (!line.matches("^\\d+\\|\\d+\\|.*")) continue;
                 String[] parts = line.split("\\|", 3);
                 int surah = Integer.parseInt(parts[0]), number = Integer.parseInt(parts[1]);
-                if (surah > 9 || surah == 9 && number > 92) break;
+                if (isSecondBatch()) {
+                    if (surah < 9 || surah == 9 && number < 93) continue;
+                    if (surah > 29 || surah == 29 && number > 45) break;
+                } else if (surah > 9 || surah == 9 && number > 92) break;
                 ayahCount++;
                 Ayah ayah = new Ayah(surah, number, parts[2], "", ayahCount - 1);
                 List<ContentStore.Word> words = words(ayah);
@@ -573,10 +678,10 @@ public class ReaderHitTest {
                 }
             }
         }
-        assertEquals(1327, ayahCount);
-        assertEquals(25527, bodyCount);
-        assertEquals(28, openingCount);
-        assertTrue(localGroupNotes > 0);
+        assertEquals(isSecondBatch() ? 2058 : 1327, ayahCount);
+        assertEquals(isSecondBatch() ? 26143 : 25527, bodyCount);
+        assertEquals(isSecondBatch() ? 80 : 28, openingCount);
+        assertTrue("Reviewed group-member meanings must reach the runtime", localGroupNotes > 0);
         System.out.printf("Native Android reader checked %,d ayahs, %,d exact Arabic body touch targets, %,d opening touch targets, and %d group member meanings%n",
                 ayahCount, bodyCount, openingCount, localGroupNotes);
     }

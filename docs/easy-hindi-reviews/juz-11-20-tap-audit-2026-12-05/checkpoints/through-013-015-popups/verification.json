@@ -1,0 +1,31 @@
+{
+  "status": "CHECKPOINT_PASS",
+  "scope": "9:93–13:15",
+  "literalTapCases": 1238,
+  "authoredExactPopupCases": 496,
+  "originalNoteTapObligations": 1628,
+  "junitTests": 2,
+  "failures": 0,
+  "errors": 0,
+  "fullBatchComplete": false,
+  "physicalDeviceTest": false,
+  "leadApprovedDecisionsAtRun": 468,
+  "groupedMeaningsScopeAtRun": "13:15",
+  "verification": "Production Android reader, API35 native graphics and actual MotionEvent taps. Independent literal full-phrase and visible popup expectations plus all original-note obligations in reviewed coverage. Correct min relation13:3 and genuine creation-state13:5 preserved, actual question/emphasis sharing checked. Full-batch semantic review and every-word traversal remain pending.",
+  "runtimeSha256": {
+    "app/src/main/assets/easy-hindi/009.json": "45ec4caad95ccde4eb97d83a7cc5b598f1e5ee865f6ae6bff4dce2eac65b98f4",
+    "app/src/main/assets/easy-hindi/010.json": "92165ca6f4b7fd085c901817e2a1dee5fe46187d9144aea45b8510f0751703a1",
+    "app/src/main/assets/easy-hindi/011.json": "785437dc1bc74182e5303fcd1c5bdeebfe02c9d3825fdb9971ed93cbb8b1d73c",
+    "app/src/main/assets/easy-hindi/012.json": "05de1d508f8b1eaeb84a9d7f3c3f3e03bd063d0d17f444e07e10e67a0fa068b4",
+    "app/src/main/assets/easy-hindi/013.json": "ee88cf6159ba28ce3a133e1f62f77731546b1a2a68b317df1ae5f9d80fbc69f3"
+  },
+  "fixtureSha256": {
+    "literal-oracles.json": "8d5c2ffff29ad22c349c19fd86bd15550f9d55aed3599aa519b4ed4fd98fcfb6",
+    "original-note-oracles.json": "130a4bba1b71b7f54970347e6ed54cf4c333ac99e916d2973bedd4de58c082c2"
+  },
+  "harnessSha256": "6a9ec6254c1a059cb31109bc520d808fd588478c11d62ce9be21fb689e49f072",
+  "logSha256": "d2a24109bdcab72f3926dd9dd98df07f79feae5e8e63b7b30cafc4e01dd323e0",
+  "approvedDecisionsSha256": "f2e0bce3d13aa997104865eb73c1e19e1dee46f975db9dad0b0174941246e87f",
+  "hindiValidationTests": 50,
+  "hindiValidationTestsResult": "PASS on468 state"
+}

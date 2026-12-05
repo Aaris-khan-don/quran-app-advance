@@ -1,0 +1,29 @@
+{
+  "fixture": "preserved-note-oracles.json",
+  "obligationCount": 985,
+  "missingTapCount": 1,
+  "method": "All obligations compared with exact production learningNote resolution; native tap test independently verifies first-tap visibility.",
+  "runtimeFileSha256": {
+    "009.json": "45ec4caad95ccde4eb97d83a7cc5b598f1e5ee865f6ae6bff4dce2eac65b98f4",
+    "010.json": "92165ca6f4b7fd085c901817e2a1dee5fe46187d9144aea45b8510f0751703a1",
+    "011.json": "e8b83f2cb6752eca640613346a515bf996673a0984b710cf9369efafba4e07d7"
+  },
+  "missing": [
+    {
+      "ref": "11:56",
+      "position": 10,
+      "noteContains": [
+        "यह अपवाद बताता है। नहीं के साथ मिलकर हिंदी में सिर्फ़ या ही भी बनता है।"
+      ],
+      "missingNotes": [
+        "यह अपवाद बताता है। नहीं के साथ मिलकर हिंदी में सिर्फ़ या ही भी बनता है।"
+      ],
+      "actualResolvedNote": "आम अर्थ: सिवाय\nما…إلا यहाँ हर जीव के अल्लाह के क़ाबू में होने को कहता है। हिंदी इसे दोहरे नकार में कहती है: ऐसा कोई जीव नहीं जिसके माथे के बाल उसने न पकड़ रखे हों। इसलिए जिसके…न इसी अपवाद रचना का हिस्सा है; إلا का अलग अर्थ न नहीं है।",
+      "actualLinkRange": [
+        10,
+        10
+      ],
+      "actualGloss": "हर जीव उसके क़ाबू में है"
+    }
+  ]
+}

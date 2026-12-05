@@ -1,0 +1,94 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "scope": "11:66–11:85",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "reviewedRefs": [
+    "11:66",
+    "11:67",
+    "11:68",
+    "11:69",
+    "11:70",
+    "11:71",
+    "11:72",
+    "11:73",
+    "11:74",
+    "11:75",
+    "11:76",
+    "11:77",
+    "11:78",
+    "11:79",
+    "11:80",
+    "11:81",
+    "11:82",
+    "11:83",
+    "11:84",
+    "11:85"
+  ],
+  "wordCount": 288,
+  "method": "Every indexed Arabic token, full Jalandhari Urdu, unchanged Hindi, selected runtime fragments, gloss/base and note components actually read sequentially. All fourteen source proposals independently assessed; six additional affix completions and emphatic-group refinement independently identified and source/lead confirmed. Rebuilt runtime79 and complete exact applied affix snapshots read after edits. Native literal tests remain separate evidence.",
+  "confirmedSourceProposals": "All fourteen source decisions confirmed, including whole helplessness idiom77 and complete corruption predicate85.",
+  "additionalConfirmed": [
+    {
+      "ref": "11:70",
+      "positions": [
+        15
+      ],
+      "finding": "Finite first-person passive أُرْسِلْنَا shares existing हम from14, preserving full हम भेजे गए हैं. Lead initially misidentified canonical form as a nominal participle; both auditors corrected it from the exact indexed Arabic, and lead withdrew that objection."
+    },
+    {
+      "ref": "11:78",
+      "positions": [
+        1
+      ],
+      "finding": "The recipient suffix in وَجَاءَهُ shares existing उनके पास from4, completing और उनके पास आ पहुँचे."
+    },
+    {
+      "ref": "11:79",
+      "positions": [
+        2,
+        3,
+        11
+      ],
+      "finding": "Separate contextual emphasis अच्छी तरह from full तुम जानते हो कि. Existing repeated तुम from10 is shared with second-person verb11 for तुम खूब जानते हो. Explicit emphasis note avoids falsely defining لقد literally as अच्छी तरह."
+    },
+    {
+      "ref": "11:82",
+      "positions": [
+        7
+      ],
+      "finding": "First-person plural rain verb shares existing हमने from4; full और हमने बरसाए."
+    },
+    {
+      "ref": "11:84",
+      "positions": [
+        19,
+        22
+      ],
+      "finding": "First-person verbs share existing मैं18 / मुझे21; full मैं तुम्हें देखता हूँ and मुझे डर है."
+    }
+  ],
+  "qualifiedRetentions": [
+    "66 nominalized faith6–7 and67 nominalized oppression2–3 retained; explicit companion/source nouns separately expressed.",
+    "67 गिरे पड़े and75 patient/tender-hearted descriptions are complete adjective phrases. No blanket subject or copula copying into nominal predicates.",
+    "69 minimal delay-before-action11–12 retained with truthful member notes; infinitival connector has no separate written Hindi कि.",
+    "71 time relation6–7 retained while proper name8 separated.",
+    "76 completion plus coming6–7 retains आ चुका है; it differs from79 where emphatic अच्छी तरह and a complete knowing predicate are independently expressed.",
+    "77 idiomatic helplessness7/9 remains whole and shared; pronoun8 has full उन्हें लेकर. Original whole-idiom note remains visible on all three taps and is independently asserted.",
+    "80 wish2–3 retains काश.83 village referent follows Jalandhari.",
+    "69 ownership of supplied indefinite एक was not changed merely for editorial uniformity."
+  ],
+  "noteChecks": "Original daughters explanations78/79 preserved; new77/79/85 contextual explanations read. Fixed-baseline note inventory adds58 per-tap obligations; all1043 obligations through85 match compiled learningNote resolution.",
+  "coverageCheckpoint": {
+    "actualSequentialAyahs": 231,
+    "actualSequentialBodyWords": 3972,
+    "through": "11:85",
+    "unreviewedRequestedRemainderBegins": "11:86"
+  },
+  "literalEvidence": "689 independently authored cases through11:85, including50 from this batch. Literal anchor uniqueness checked; this does not claim native test execution.",
+  "preservationEvidence": {
+    "perPositionOriginalNotes": 1043,
+    "uniqueNotes": 104,
+    "compiledMissing": 0,
+    "evidence": "restored-original-notes-through-011-085.json"
+  }
+}

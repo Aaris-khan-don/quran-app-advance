@@ -1,0 +1,47 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "9:110–9:119",
+  "reviewedRefs": [
+    "9:110",
+    "9:111",
+    "9:112",
+    "9:113",
+    "9:114",
+    "9:115",
+    "9:116",
+    "9:117",
+    "9:118",
+    "9:119"
+  ],
+  "wordCount": 211,
+  "method": "Read every Arabic token with runtime selected fragments, actual inline gloss and base meaning, every resolved note via a lossless legend, complete Jalandhari Urdu and fixed Hindi. Independently confirmed phrase-review/009-110-119.json. This receipt does not claim native tap execution.",
+  "confirmedProposals": [
+    "9:110 omitted हुई/का कारण at3–6",
+    "9:110 negative belongs to until construction9–10, not affirmative11",
+    "9:113 benefactive shared postposition at3–5",
+    "9:113 verb subject at10–12",
+    "9:115 negative belongs to until construction9, not affirmative10",
+    "9:118 relative versus deferred-case content at3/4",
+    "9:118 concessive relationship versus spaciousness at10/11"
+  ],
+  "notes": "All resolved note contents read. Retain existing fasting reading of السائحون9:112 and glossary/context notes. No additional false note confirmed.",
+  "qualifiedDistinctions": [
+    {
+      "ref": "9:117",
+      "positions": [
+        13,
+        14,
+        15
+      ],
+      "status": "Original Hindi जबकि is contextual concessive while Arabic مِن بعد ما has explicit temporal relation. Keep Hindi; leave popup-note refinement for lead verification."
+    }
+  ],
+  "noCertainDefectRefs": [
+    "9:111",
+    "9:112",
+    "9:114",
+    "9:116",
+    "9:119"
+  ]
+}
