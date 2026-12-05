@@ -143,11 +143,20 @@ def main():
     canonical = canonical_words(ROOT)
     staged = []
     manifest = {
-        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.12',
+        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.13',
         'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': AYAH_COUNT,
         'newAyahCount': AUTHORED_AYAH_COUNT, 'surahRange': [SURAHS[0], SURAHS[-1]],
         'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_01_10_WORD_NOTE_FIXES_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_20_30_FULL_WORD_AND_NOTE_REVIEW_COMPLETED; JUZ_10_20_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_01_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_03_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_04_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_05_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_06_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_07_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_08_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
         'latestAudit': {
+            'date': '2026-12-05', 'juzRange': [11, 12],
+            'firstRef': '9:93', 'lastRef': '12:52', 'ayahCount': 321,
+            'wordCount': 5350, 'openingWordCount': 12,
+            'method': 'SINGLE_AGENT_VERSE_AND_WORD_ALIGNMENT_REVIEW',
+            'comparisonSources': ['Tanzil Uthmani 1.1', 'QuranEnc hindi_omari and english_saheeh for selected passages'],
+            'independentReviewOfLatestChanges': False,
+            'report': 'docs/easy-hindi-reviews/juz-11-12-focused-audit.md'
+        },
+        'priorFocusedJuzEightAudit': {
             'date': '2026-12-05', 'juzRange': [8, 8],
             'firstRef': '6:111', 'lastRef': '7:87', 'ayahCount': 142,
             'wordCount': 2566, 'openingWordCount': 4,
