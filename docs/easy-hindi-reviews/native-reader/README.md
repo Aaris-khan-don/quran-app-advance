@@ -7,6 +7,7 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 
 | Juz | Ayahs | Ayah count | Body words | Opening words | Reader width |
 | --- | --- | ---: | ---: | ---: | --- |
+| 1 (focused audit) | 1:1–2:141 | 148 | 2,522 | 4 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
@@ -17,8 +18,8 @@ The full traversal taps each rendered Arabic word, verifies its exact word ID,
 compares the actual painted Hindi selection with the decoded owners, checks the
 inline phrase meaning, and verifies that the correct contextual note remains
 visible. It also checks individual member meanings inside phrase groups. This
-traversal establishes runtime/data consistency; semantic correctness comes from
-the separate Arabic/Jalandhry reviews.
+traversal establishes runtime/data consistency; the separate audit reports
+record their semantic reviews and the sources used for each pass.
 
 The 160 literal phrase cases (86 retained earlier cases and 74 added for Juz 10–20) provide an independent check for reviewed repairs.
 Their expected Hindi strings were written after reading Arabic and Jalandhry,
@@ -33,6 +34,14 @@ checks all 51 restored notes for individual Arabic words within shared phrases.
 Another 35 literal cases check the Hindi selection against the reviewed text,
 including complete predicates, shared Hindi words such as जिसके and corrections
 to the passage at 98:1.
+
+The focused Juz 1 run adds a complete 148-ayah traversal at both 360 and 510
+pixels and 89 literal examples. These expectations come from reading the Arabic
+and existing Aaris Hindi, including contextual notes, and cover every changed
+selection in that pass. The new literal method fails on the pre-fix assets at
+2:13 word 11 and passes on the corrected assets. Its eight-method run and
+reproduction command are recorded in the
+[focused Juz 1 report](../juz-01-focused-audit-2026-12-05/README.md).
 
 Six focused test methods cover:
 
@@ -99,9 +108,15 @@ selects API 35 and does not request API 36.
 ## Recorded run
 
 `verification.json` preserves the earlier Juz 1–10 run and its original hashes.
-The latest ten-method run is recorded separately in
+The ten-method Juz 10–20 run is recorded separately in
 [`../juz-10-20-tap-audit-2026-12-05/native-verification.json`](../juz-10-20-tap-audit-2026-12-05/native-verification.json).
 It checks the production Java against preparation hashes, verifies the executed
 test source copy, records the final runtime/source hashes, and states the exact
 limits of the evidence. Runtime inputs were not edited during that final run.
 The accompanying audit report and reading receipts record the source comparison.
+
+The focused Juz 1 eight-method run is recorded in
+[`../juz-01-focused-audit-2026-12-05/verification.json`](../juz-01-focused-audit-2026-12-05/verification.json),
+including the 89 literal expectations, both full-scope widths, exact input
+hashes, and the original-data negative control. Historical records above are
+preserved rather than overwritten.
