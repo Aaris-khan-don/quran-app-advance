@@ -382,19 +382,17 @@ class AlignmentReleaseGate(unittest.TestCase):
                     for explanation in explanations:
                         self.assertIn(explanation, visible)
 
-    def test_yusuf_master_meaning_reaches_packaged_group_member(self):
-        # Arabic/Jalandhari identify the household master in this context.
-        # Previously the source's correct member note stopped at 9:92 and
-        # never reached this Android popup.
+    def test_yusuf_master_meaning_and_emphasis_have_separate_packaged_targets(self):
         pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/012.json').read_text())
         clauses = pack['verses']['23']['clauses']
         clause = next(c for c in clauses if any(a <= 17 <= b for a,b,*_ in c['links']))
-        member = clause['wordMeanings']['17']
-        self.assertEqual(member['baseMeaning'], 'मेरा मालिक')
-        self.assertEqual(member['contextMeaning'], 'मेरे मालिक ने')
-        self.assertIn('जिसके घर में यूसुफ़ रहते थे', member['teacherNote'])
-        group = next(link for link in clause['links'] if link[0] <= 17 <= link[1])
-        self.assertIn('जिसके घर में यूसुफ़ रहते थे', group[3])
+        links = {link[0]: link for link in clause['links']}
+        self.assertEqual(links[17][:3], [17, 17, 'मेरे मालिक ने'])
+        self.assertEqual(links[17][4], 'मेरा मालिक')
+        self.assertIn('जिसके घर में यूसुफ़ रहते थे', links[17][3])
+        self.assertEqual(links[16][:3], [16, 16, 'बेशक'])
+        for owner, expected in [(16, 'बेशक'), (17, 'मेरे मालिक ने')]:
+            self.assertEqual(''.join(s[1] for s in clause['hindi'] if s[0] == owner).strip(), expected)
 
     def test_reviewed_verb_subjects_survive_clause_and_export_compilation(self):
         # Both directions of a tap use the same group. A subject must stay on its

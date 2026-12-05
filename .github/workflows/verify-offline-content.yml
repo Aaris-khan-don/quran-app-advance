@@ -16,6 +16,7 @@ on:
       - 'source-vault/translations/**'
       - 'source-vault/easy-hindi/**'
       - 'app/src/main/assets/easy-hindi/**'
+      - 'docs/easy-hindi-reviews/native-reader/**'
       - 'app/src/main/assets/fatiha-hindi.json'
       - 'data/easy-hindi/**'
       - 'source-vault/hadith/hadeethenc/**'
@@ -41,6 +42,7 @@ on:
       - 'source-vault/translations/**'
       - 'source-vault/easy-hindi/**'
       - 'app/src/main/assets/easy-hindi/**'
+      - 'docs/easy-hindi-reviews/native-reader/**'
       - 'app/src/main/assets/fatiha-hindi.json'
       - 'data/easy-hindi/**'
       - 'source-vault/hadith/hadeethenc/**'
@@ -68,6 +70,23 @@ permissions:
   contents: read
 
 jobs:
+  reader-taps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Run the API 35 reader test suite
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/native-reader"
+          python3 docs/easy-hindi-reviews/native-reader/prepare.py --repo "$PWD" --workdir "$work"
+          mvn -B --no-transfer-progress -f "$work/pom.xml" -Daaris.repo="$PWD" \
+            -Dtest=ReaderHitTest test
+
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 35
