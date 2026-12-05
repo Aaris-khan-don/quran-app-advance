@@ -1,0 +1,48 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "10:13–10:30",
+  "reviewedRefs": [
+    "10:13",
+    "10:14",
+    "10:15",
+    "10:16",
+    "10:17",
+    "10:18",
+    "10:19",
+    "10:20",
+    "10:21",
+    "10:22",
+    "10:23",
+    "10:24",
+    "10:25",
+    "10:26",
+    "10:27",
+    "10:28",
+    "10:29",
+    "10:30"
+  ],
+  "wordCount": 389,
+  "method": "Every Arabic token, exact current runtime selected Hindi fragments, inline and base meanings and all resolved notes read with complete Jalandhari Urdu and fixed Hindi; repeated exact notes shown via lossless legend. No structural-loop semantic approval.",
+  "confirmedProposals": "All twelve concrete proposals from phrase-review/010-013-030.json, with refinements below.",
+  "refinements": [
+    "10:19 combine adjacent15–16 فيما فيه as genuine repeated relative/preposition group selecting जिन बातों में; move वे to17. Agreed independently with lead.",
+    "10:19 clause0 split1and/no…except sharedही,2थे,3सारे लोग,4ही,5समूह,6एक; true lexical base/note distinguishes negation from affirmative Hindi result.",
+    "10:13 split11–13:11मगर…नहीं;12वे…थे;13ईमान लाने वाले. Source auditor independently agrees; supersedes earlier no-certain-defect entry.",
+    "10:28 share existing तुम primary16 with18 to preserve the inflected worship verb subject."
+  ],
+  "noteChecks": {
+    "10:18:20": "Existing rhetorical-question note read and correct; must remain visible.",
+    "10:25:4": "Existing house-of-peace Paradise note read and correct in context; preserve."
+  },
+  "noCertainDefectRefs": [
+    "10:15",
+    "10:17",
+    "10:20",
+    "10:22",
+    "10:24",
+    "10:25",
+    "10:26",
+    "10:27"
+  ]
+}

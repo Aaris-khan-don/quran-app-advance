@@ -1,0 +1,81 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "11:6–11:25",
+  "reviewedRefs": [
+    "11:6",
+    "11:7",
+    "11:8",
+    "11:9",
+    "11:10",
+    "11:11",
+    "11:12",
+    "11:13",
+    "11:14",
+    "11:15",
+    "11:16",
+    "11:17",
+    "11:18",
+    "11:19",
+    "11:20",
+    "11:21",
+    "11:22",
+    "11:23",
+    "11:24",
+    "11:25"
+  ],
+  "wordCount": 341,
+  "method": "All canonical Arabic tokens, complete Urdu and unchanged Hindi, every current runtime fragment, link gloss/base and resolved note actually read.11:6–15 read again after lead rebuild;11:16–25 read from rebuilt runtime and subsequent source auxiliary repairs checked separately. Native MotionEvent verification remains separate.",
+  "confirmedSourceProposals": "The25 proposals in phrase-review/011-006-025.json were independently reviewed. Clear content splits and relative/case ownership confirmed. Auxiliary completion corrections below supersede incomplete lexical outputs in the initial source proposal.",
+  "additionalConfirmed": [
+    {
+      "ref": "11:17",
+      "positions": [
+        7,
+        8
+      ],
+      "decision": "Move second हो from witness noun8 to finite following/with predicate7;7 needs और उसके साथ…हो;8 retains एक गवाह भी."
+    },
+    {
+      "ref": "11:17",
+      "positions": [
+        14,
+        15
+      ],
+      "decision": "Share final थी with guiding predicate14 so its complete Hindi is राह दिखाने वाली थी; preserve15 mercy phrase."
+    }
+  ],
+  "auxiliaryCorrections": [
+    "11:8w22 shares थे from20, retaining independent referential21.",
+    "11:16w16 shares रहे from15, retaining independent relative14.",
+    "11:20w20 shares थे from19 andw24 shares थे from23; their common subject वे remains shared.",
+    "11:21w9 shares थे from8."
+  ],
+  "leadRefinementsConfirmed": [
+    "11:6 double-negative no-creature-whose-provision-not:6 owns जिसकी…न with explicit scope note;9 shares जिसकी for possessive provision;7 retains के ज़िम्मे…हो. No false lexical claim إلا means न.",
+    "11:9 coordinated despair predicate10 shares existing हो जाता है from11.",
+    "11:14 restriction ही belongs5, not knowledge7;5 also owns introducerकि.",
+    "11:15 relative1 separated from legitimate2–3 complete desire predicate with true individual auxiliary/verb notes.",
+    "11:22 explicit repeated subject6 shares ये लोग while retaining emphaticही; genuine لا جرم certainty idiom retained.",
+    "11:24 matching blind/deaf and seeing/hearing predicates share their written copulas."
+  ],
+  "noteChecks": [
+    "11:17 original Jalandhari-specific Moses-book/precedes-Quran note inspected and remains reachable at both original positions10/11.",
+    "All source-specific and glossary notes read; no definitely false original non-generic note identified in this batch.",
+    "11:7 no-except and11:6 double-negative notes correctly explain transformed Hindi scope."
+  ],
+  "noCertainDefectRefs": [
+    "11:18",
+    "11:23",
+    "11:25"
+  ],
+  "bridges": [
+    "11:25 उन्होंने कहा is a natural report-introduction bridge; Arabic has no separate قال here, so no fabricated owner.",
+    "11:17 rhetorical comparison continuation is interpretive Hindi bridge; original sentence preserved."
+  ],
+  "coverageCheckpoint": {
+    "actualSequentialAyahs": 171,
+    "through": "11:25",
+    "unreviewedRequestedRemainderBegins": "11:26"
+  }
+}

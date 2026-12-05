@@ -1,0 +1,77 @@
+{
+  "reviewer": "phrase_auditor",
+  "type": "explicit correction of earlier incomplete auxiliary proposals",
+  "reason": "Parent and mapping auditor correctly challenged truncation of natural Hindi predicates. Separate Arabic auxiliaries may retain their own span, but the lexical verb must share the necessary Hindi subject/auxiliary ending. This is not a one-to-one mapping exercise.",
+  "confirmedCorrections": [
+    {
+      "ref": "9:95",
+      "positions": [
+        17,
+        18
+      ],
+      "expected": "Share रहे from17 with18 so18 selects वे कामों…करते रहे, with a natural popup such as वे काम करते रहे."
+    },
+    {
+      "ref": "10:13",
+      "positions": [
+        12,
+        13
+      ],
+      "expected": "Share वे and थे from12 with13 so13 selects वे ईमान लाने वाले थे."
+    },
+    {
+      "ref": "10:28",
+      "positions": [
+        16,
+        18
+      ],
+      "expected": "Share थे from16 with18, preserving already shared तुम, giving तुम इबादत करते थे."
+    },
+    {
+      "ref": "11:8",
+      "positions": [
+        20,
+        22
+      ],
+      "expected": "Share थे from20 with22: वे मज़ाक उड़ाते थे."
+    },
+    {
+      "ref": "11:16",
+      "positions": [
+        15,
+        16
+      ],
+      "expected": "Share रहे from15 with16: वे करते रहे."
+    },
+    {
+      "ref": "11:20",
+      "positions": [
+        19,
+        20,
+        23,
+        24
+      ],
+      "expected": "Share first थे19 with modal20 and last थे23 with lexical seeing24: past capability, and वे देखते थे. Preserve separate hearing noun; popup for20 may explain समर्थ थे / कर सकते थे."
+    },
+    {
+      "ref": "11:21",
+      "positions": [
+        8,
+        9
+      ],
+      "expected": "Share थे from8 with9: वे गढ़ते थे."
+    },
+    {
+      "ref": "11:17",
+      "positions": [
+        7,
+        8,
+        14,
+        15
+      ],
+      "expected": "Move second हो from8 to7 for और उसके साथ…हो; share थी15 with14 for राह दिखाने वाली थी."
+    }
+  ],
+  "retrospectiveScope": "Actually re-read all newly split كان/يكون groups in accepted source through11:25, plus explicitly identified9:95 and10:28. A broader check of all repaired verb ownership is continuing; this file does not claim that broader gate is already complete.",
+  "sourceReevaluation": "Earlier receipts remain historical initial findings; these explicit corrections supersede their shortened verb recommendations."
+}

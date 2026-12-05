@@ -1,0 +1,28 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "9:120–9:129",
+  "reviewedRefs": [
+    "9:120",
+    "9:121",
+    "9:122",
+    "9:123",
+    "9:124",
+    "9:125",
+    "9:126",
+    "9:127",
+    "9:128",
+    "9:129"
+  ],
+  "wordCount": 204,
+  "method": "Every Arabic token, exact current runtime selected Hindi fragments, runtime phrase/base meaning and every resolved note read sequentially with full Jalandhari Urdu and unchanged Hindi. Repeated exact note templates displayed by lossless legend. This is not coverage inferred from structural validation.",
+  "independentPhraseReceipt": "phrase-review/009-120-129.json",
+  "confirmedProposals": "All concrete ownership proposals in the cited independent phrase receipt confirmed.",
+  "notes": "No additional false note confirmed; preserve correct current arsh note and contextual idiom explanations.",
+  "decisions": [
+    "9:120 excessive20-token group verified independently; replace with semantically separable constituents, retain genuine adjacent negative+noun/verb groups and explain universal no…except construction.",
+    "Share existing हर ऐसी बात with20–21 reason/negative group to preserve its global quantification. Individual grouped-member popup meanings must distinguish negative function words from their content partners.",
+    "9:122 warning/people/time/return/target constituents are independently separable from original fixed Hindi.",
+    "9:120 initial huge duplicated output truncated several repeated lines; reread full source grouping and all52 Arabic positions separately before marking verse reviewed."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "BASELINE_DEFECT_REPRODUCED",
+  "baseCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "test": "ReaderHitTest.reviewedSecondBatchLiteralPhraseOracles",
+  "platform": "Robolectric native graphics API35, JDK17.0.17+10",
+  "testedRuntime": "unchanged main packaged assets before rebuilding source fixes",
+  "firstFailure": "Q:9:93:W:8 highlighted only उन्होंने; independent expected pieces are उन्होंने and पसंद किया",
+  "tests": 1,
+  "failures": 1,
+  "errors": 0,
+  "role": "Reproduction of baseline defect, not final verification"
+}

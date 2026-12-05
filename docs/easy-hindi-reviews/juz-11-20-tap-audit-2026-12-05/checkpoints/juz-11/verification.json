@@ -1,0 +1,37 @@
+{
+  "status": "PROVISIONAL_CHECKPOINT_SUBSEQUENT_REVIEW_OPEN",
+  "fullRequestedBatchComplete": false,
+  "baseCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "reviewedScope": {
+    "juz": 11,
+    "firstRef": "9:93",
+    "lastRef": "11:5",
+    "ayahs": 151,
+    "arabicBodyWords": 2657
+  },
+  "nativeLiteralAssertions": {
+    "cases": 352,
+    "method": "reviewedSecondBatchLiteralPhraseOracles",
+    "failures": 0,
+    "errors": 0,
+    "fixtureSha256": "59a61239b7275cc098c9853ef0c3c2b78412337de524d3f9430a0b05164c8cee"
+  },
+  "runtime": "Robolectric API35 native graphics; production QuranText/ReadingAlignment/LinkedAyahTranslation; actual MotionEvent; AmiriQuran.ttf",
+  "limitations": [
+    "This checkpoint is not completion of Juz11–20.",
+    "Exhaustive final scope traversal and final CI remain pending.",
+    "No physical-device manual tap coverage claimed.",
+    "Later supervisor review requires checking all newly split auxiliary constructions for complete Hindi predicates; the frozen352-case result is historical and not final semantic acceptance."
+  ],
+  "inputSha256": {
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "432ba0cd7978d9808d5ea2562197a356b35249e0e8a2a81081d9dde9b913648d",
+    "tools/validate_easy_hindi.py": "e8d068c18b05fcdbd06f44d05d76393eed26beeab06f92d4feb34fce2c742310",
+    "tools/build_easy_hindi.py": "c9089c3fefc08e2b38923e1cabf341f409e9528b1ace35bc4f3b2cc2150db106",
+    "source-vault/easy-hindi/surah-009.json": "fb0bdc6cf4c7b22c014f68d663f973202d192e35e6e48469363d340a8b6606a0",
+    "source-vault/easy-hindi/surah-010.json": "f2adb1ec98a1bfd13045960f343415f405dbc2422fb3e3426992b0613b5f4014",
+    "source-vault/easy-hindi/surah-011.json": "8ac24f141dcb6ae08f101edf23d1a8e5e51a52479bc3906209282f7865c26b3d",
+    "app/src/main/assets/easy-hindi/009.json": "ec07fdf4ffd54519d8a715fb59c010cd008c1eb477a7d1a7079cf5d52be573a2",
+    "app/src/main/assets/easy-hindi/010.json": "df5f7a84c582d03e59374b6055f905e2a4a67cfee0f956d76e7def031ec282e0",
+    "app/src/main/assets/easy-hindi/011.json": "c8cdcaefd82cb316157dfaf8276cea51b56381f8a7f37d823264f5ce41e7fa34"
+  }
+}

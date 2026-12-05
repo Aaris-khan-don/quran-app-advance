@@ -1,0 +1,78 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "10:91–11:5",
+  "reviewedRefs": [
+    "10:91",
+    "10:92",
+    "10:93",
+    "10:94",
+    "10:95",
+    "10:96",
+    "10:97",
+    "10:98",
+    "10:99",
+    "10:100",
+    "10:101",
+    "10:102",
+    "10:103",
+    "10:104",
+    "10:105",
+    "10:106",
+    "10:107",
+    "10:108",
+    "10:109",
+    "11:1",
+    "11:2",
+    "11:3",
+    "11:4",
+    "11:5"
+  ],
+  "wordCount": 361,
+  "method": "Actually read all canonical Arabic positions, exact current runtime selected Hindi fragments, runtime gloss/base meanings, and resolved notes, alongside complete Jalandhari Urdu and unchanged Hindi. Native MotionEvent checks are separate validation, not a substitute for source review.",
+  "confirmedProposals": "All21 concrete proposals in phrase-review/010-091-109-and-011-001-005.json independently confirmed.",
+  "additionalConfirmed": [
+    {
+      "ref": "10:99",
+      "position": 4,
+      "finding": "Initial result तो was unowned; attach it to لآمن alongside ईमान ले आते. The source auditor independently agreed."
+    },
+    {
+      "ref": "11:5",
+      "positions": [
+        18,
+        19
+      ],
+      "finding": "Final group18–19 independently confirmed and lead-applied:19 दिलों;18 के भीतर की बातें भी. Exact literals cover both."
+    }
+  ],
+  "decisions": [
+    "10:93 तभी can remain primary10, shared12; identical intended selection to inverse-primary proposal.",
+    "10:93 فيه23 shares complete जिन बातों में with21 rather than teaching वे or forcing a bare preposition. वे moves22 and is shared24.",
+    "10:105 reported-command bridge refers back to preceding ayah; no fabricated per-word owner for unexpressed introductory words.",
+    "11:5 relative plus nominalized hidden/open predicate groups12–13 and14–15 can retain complete phrases, with shared हर बात and उनकी.",
+    "11:1 bridge यह refers to book; remove it from divine adjective9 without changing sentence.",
+    "10:83 final lead decision: resumed वह only16, not shared17. Corresponding literal assertion updated deliberately."
+  ],
+  "noteChecks": [
+    "11:2w5 correct messenger-versus-Allah first-person note preserved and independently asserted in runtime oracle.",
+    "No definitely false source note identified in this batch."
+  ],
+  "noCertainDefectRefs": [
+    "10:91",
+    "10:92",
+    "10:95",
+    "10:96",
+    "10:101",
+    "10:102",
+    "10:105",
+    "11:3",
+    "11:4"
+  ],
+  "coverageCheckpoint": {
+    "actualSequentialAyahs": 151,
+    "actualSequentialBodyWords": 2657,
+    "through": "11:5",
+    "unreviewedRequestedRemainderBegins": "11:6"
+  }
+}

@@ -1,4 +1,4 @@
-# Native reader verification for Juz 1–10
+# Native reader verification
 
 This harness exercises the production Android reader classes and the repository's
 actual packaged Hindi assets. It uses Robolectric's native text/graphics engine,
@@ -64,6 +64,26 @@ property is required; the Java test has no machine-specific default path. The
 setup copies the current production Java into the temporary test directory and
 records its hashes. Run preparation again after changing production Java.
 Runtime Hindi assets, Arabic text and the font are read from `aaris.repo`.
+
+### Juz 11–20
+
+The default invocation above still traverses Juz 1–10. To traverse the second
+batch, pass `-Daaris.scope=11-20`. This selects exactly 9:93–29:45: 2,058 ayahs,
+26,143 Arabic body words and 80 prefatory Bismillah words. The original 86
+literal checks and focused reader checks remain enabled. A separate fixture file
+contains the independently reviewed second-batch literal phrase expectations:
+
+```bash
+mvn -f "$AARIS_NATIVE_WORK/pom.xml" -B \
+  -Daaris.repo="$AARIS_REPO" -Daaris.scope=11-20 \
+  -Daaris.phraseFixtures="$AARIS_REPO/docs/easy-hindi-reviews/juz-11-20-tap-audit-2026-12-05/tap-review/phrase-oracles.json" \
+  -Dtest=ReaderHitTest test
+```
+
+The second-batch fixture test is skipped in the default 1–10 invocation. During
+a second-batch run its fixture file is required; missing or empty expectations
+fail the test. The complete traversal verifies runtime consistency and note
+visibility; it does not establish semantic correctness by itself.
 
 For an existing trusted cache, pass `--monitor-aar /path/monitor.aar` and
 `--idling-aar /path/idling.aar` to `prepare.py`; their hashes are still checked.

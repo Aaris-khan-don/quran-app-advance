@@ -1,0 +1,54 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "10:71–10:90",
+  "reviewedRefs": [
+    "10:71",
+    "10:72",
+    "10:73",
+    "10:74",
+    "10:75",
+    "10:76",
+    "10:77",
+    "10:78",
+    "10:79",
+    "10:80",
+    "10:81",
+    "10:82",
+    "10:83",
+    "10:84",
+    "10:85",
+    "10:86",
+    "10:87",
+    "10:88",
+    "10:89",
+    "10:90"
+  ],
+  "wordCount": 311,
+  "method": "All canonical Arabic positions, current exact runtime owner fragments, inline/base meanings and resolved notes read sequentially with complete Jalandhari Urdu and unchanged Hindi.",
+  "confirmedProposals": "All13 concrete proposals in phrase-review/010-071-090.json independently confirmed.",
+  "decisions": [
+    "10:71 heavy predicate split लगता to11 while copular है remains10 acceptable; optional shared copula not required.",
+    "10:83 Urdu explicitly describes Pharaoh as arrogant and domineering, validating restoration of authored दबदबा था in17 full predicate.",
+    "10:88 plural subject वे should be primary25 shared27 for nested seeing condition; न belongs until-construction26.",
+    "10:70 source auditor independently confirmed missed subject ownership; move उनके to12–13 and finalके to11, yielding के बदले. Earlier no-defect source receipt superseded."
+  ],
+  "noteChecks": [
+    "10:83w12 plural lexical base versus contextual Pharaoh court explanation retained.",
+    "10:85w8 trial note correctly follows Jalandhari; preserved.",
+    "10:87 qibla/prayer-place note follows Jalandhari; preserved."
+  ],
+  "noCertainDefectRefs": [
+    "10:73",
+    "10:75",
+    "10:76",
+    "10:77",
+    "10:79",
+    "10:82",
+    "10:84",
+    "10:85",
+    "10:86",
+    "10:87",
+    "10:89"
+  ]
+}

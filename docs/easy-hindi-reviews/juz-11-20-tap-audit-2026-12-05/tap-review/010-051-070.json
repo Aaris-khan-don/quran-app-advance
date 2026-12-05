@@ -1,0 +1,52 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "10:51–10:70",
+  "reviewedRefs": [
+    "10:51",
+    "10:52",
+    "10:53",
+    "10:54",
+    "10:55",
+    "10:56",
+    "10:57",
+    "10:58",
+    "10:59",
+    "10:60",
+    "10:61",
+    "10:62",
+    "10:63",
+    "10:64",
+    "10:65",
+    "10:66",
+    "10:67",
+    "10:68",
+    "10:69",
+    "10:70"
+  ],
+  "wordCount": 308,
+  "method": "All Arabic positions, exact current runtime owner fragments, inline/base meanings, and resolved notes read sequentially with complete Jalandhari Urdu and fixed Hindi. Independently examined proposed complex arrays for10:61/66.",
+  "confirmedProposals": "All12 concrete proposals in phrase-review/010-051-070.json.",
+  "technicalCaution": "Standalone custom wordMeanings.contextMeaning is not runtime popup context; link[2] must carry intended contextual gloss when formerly grouped tokens become standalone. In10:61 set5/10 actual gloss to intended contextual phrase, not only और with a hidden custom override.",
+  "additionalCandidate": {
+    "ref": "10:70",
+    "positions": [
+      11,
+      12,
+      13
+    ],
+    "finding": "उनके currently belongs to بما11 although it realizes plural subject in كانوا يكفرون12–13. Proposed move to group12, preserving written के बदले connective. Awaiting independent phrase confirmation."
+  },
+  "notes": "Correct10:57 heart-disease-as-guidance note and10:62 close-servants-identification note read; preserve.10:61/66 universal/only semantics require shared logic notes and true lexical bases.",
+  "noCertainDefectRefs": [
+    "10:53",
+    "10:55",
+    "10:57",
+    "10:60",
+    "10:62",
+    "10:63",
+    "10:64",
+    "10:65",
+    "10:69"
+  ]
+}

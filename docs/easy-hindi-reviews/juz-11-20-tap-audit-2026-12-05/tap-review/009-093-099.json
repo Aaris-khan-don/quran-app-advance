@@ -1,0 +1,41 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "scope": "9:93–9:99",
+  "reviewedRefs": [
+    "9:93",
+    "9:94",
+    "9:95",
+    "9:96",
+    "9:97",
+    "9:98",
+    "9:99"
+  ],
+  "wordCount": 140,
+  "method": "Each Arabic token, exact actual runtime owner fragments, inline phrase gloss, standalone base meaning and rendered note were read sequentially from current compact runtime data. Compared original Arabic, Jalandhari Urdu and independent phrase-review/009-093-099.json. This is review of these seven verses only. Native MotionEvent traversal is recorded separately.",
+  "confirmedProposals": [
+    "9:93 relative/circumstantial ownership at4/6/7",
+    "9:93 choosing versus staying at8–10",
+    "9:94 partitive/news ownership at15–16",
+    "9:94 shared noun for unseen at25–26",
+    "9:94 what/doing at28/30",
+    "9:95 relative/tense/earning at16–18",
+    "9:97 negative/subject/resumptive object at6/7/9",
+    "9:99 shared preposition at5–7",
+    "9:99 means/closeness/prayers at8/11/14"
+  ],
+  "noteChecks": {
+    "9:95:9": "Verified existing correct custom contextual note visible; preserve text.",
+    "9:97:1": "Verified existing correct custom contextual note visible; preserve text.",
+    "otherWords": "Read actual resolved notes for all140 positions; no additional false-note defect beyond wrong link gloss affecting generated template notes."
+  },
+  "decisions": [
+    "Keep9:93 group8–9; split actual रहना पसंद किया ownership without changing Hindi text.",
+    "In9:95 वे can be primary17 and shared18 so both verbal forms retain their subject.",
+    "Do not change existing Hindi sentences to match broader Urdu phrasing when Arabic supports current Hindi."
+  ],
+  "noCertainDefectRefs": [
+    "9:96",
+    "9:98"
+  ]
+}
