@@ -74,8 +74,7 @@ Added native Android reader tests that:
 - verify the Surah 13 single-tap gate boundaries;
 - verify exact reverse-tap targets for 13:3 “रात को” and “दिन पर” and 13:10 “सब बराबर हैं”;
 - verify a grouped Arabic member shows only its own meaning/underline;
-- traverse all 43 ayahs / 854 Arabic body words plus the 4-word opening Bismillah at both 360 px
-  and 510 px widths.
+- traverse all 43 ayahs / 854 Arabic body words, the 4-word opening Bismillah, and all 1,845 linked Hindi word touch targets at both 360 px and 510 px widths.
 
 ## Counts after review
 - Ayahs: 43
