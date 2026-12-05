@@ -30,6 +30,10 @@ This work starts from main commit `9d4d14ec4e645fd2a61eac58c441443a153f8c07`, af
 
 - `checkpoints/through-012-087-popups/`: 1,087 exact phrase, 345 visible popup and 1,459 original-note checks pass on the 410-decision code state through 12:87. Both auditors have closed 356 ayahs / 5,908 words; source review extends through 12:111, whose proposals are not included in this tested checkpoint. Full batch remains in progress.
 
+- `checkpoints/through-012-111-popups/`: 1,172 exact phrase, 430 visible popup and 1,556 original-note checks pass on the 440-decision code state through 12:111. Both auditors have closed 380 ayahs / 6,280 words. Surah 13 source review has begun; full batch remains in progress.
+
+- `checkpoints/through-013-015-popups/`: 1,238 exact phrase, 496 visible popup and 1,628 original-note checks pass on the 468-decision code state through 13:15. Both auditors have closed 395 ayahs / 6,567 words. This remains partial coverage of the requested batch.
+
 The two auditors work separately; the lead cross-checks every proposed correction. Addenda explicitly record subsequently discovered omissions. Native traversal checks the real reader behavior; semantic judgments require the source reviews and independent phrase expectations as well.
 
 ## Completion gate
