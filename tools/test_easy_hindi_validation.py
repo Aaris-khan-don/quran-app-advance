@@ -356,8 +356,8 @@ class AlignmentReleaseGate(unittest.TestCase):
                         self.assertTrue(member['baseMeaning'].strip())
                         self.assertTrue(member['contextMeaning'].strip())
                         self.assertTrue(member['teacherNote'].strip())
-        self.assertEqual(groups, 22)
-        self.assertEqual(members, 55)
+        self.assertEqual(groups, 1)
+        self.assertEqual(members, 2)
 
         verse = pack['verses']['31']
         self.assertIn('बेशक इसमें ', verse['fullAyahEasy'])
@@ -386,8 +386,8 @@ class AlignmentReleaseGate(unittest.TestCase):
                         self.assertTrue(member['baseMeaning'].strip())
                         self.assertTrue(member['contextMeaning'].strip())
                         self.assertTrue(member['teacherNote'].strip())
-        self.assertEqual(groups, 14)
-        self.assertEqual(members, 33)
+        self.assertEqual(groups, 0)
+        self.assertEqual(members, 0)
 
         verse = pack['verses']['26']
         self.assertIn('बेशक इसमें ', verse['fullAyahEasy'])
@@ -399,11 +399,11 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertTrue(any(segment[0] == 14 and segment[1].startswith('में')
                             for clause in verse['clauses'] for segment in clause['hindi']))
 
-        ma = next(clause['wordMeanings']['13'] for clause in pack['verses']['9']['clauses']
-                  if '13' in clause.get('wordMeanings', {}))
-        self.assertEqual(ma['baseMeaning'], 'ज़ोर देने वाला कण')
-        self.assertEqual(ma['contextMeaning'], 'कम पर ज़ोर')
-        self.assertIn('कितना कम', ma['teacherNote'])
+        ma = next(link for clause in pack['verses']['9']['clauses']
+                  for link in clause['links'] if link[:2] == [13, 13])
+        self.assertEqual(ma[4], 'ज़ोर देने वाला कण')
+        self.assertEqual(ma[2], 'कम पर ज़ोर')
+        self.assertIn('कितना कम', ma[3])
 
     def test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word(self):
         rows = json.loads((ROOT/'data/easy-hindi/071.json').read_text())

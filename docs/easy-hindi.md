@@ -6,6 +6,14 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.18 reviews Juz 21 (29:46–33:30) and Juz 22 (33:31–36:27).
+The Hindi touch handler covers this entire range, including separate targets
+inside words such as **इससे**. At 29:46, **किताब** selects ٱلْكِتَٰبِ and
+**वालों से** selects أَهْلَ. At 34:16, **बाँध का** and **सैलाब** each select
+their own Arabic word. Local notes explain figurative expressions including
+the coolness of the eyes (32:17) and the right hand (33:50).
+The API 35 reader regression test traverses both directions at 360 and 510 px.
+
 Version 1.3.10 completes the focused **Para 6** review of **4:148–5:81**:
 110 ayahs, 2,503 numbered Arabic words and four opening words. It fixes the
 short Hindi word touch defect and improves 45 selections across 28 ayahs,
