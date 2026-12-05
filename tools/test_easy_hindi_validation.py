@@ -339,6 +339,36 @@ class AlignmentReleaseGate(unittest.TestCase):
                     if l[0] == l[1] == 1)
         self.assertIn('दुआ में', link[3])
 
+    def test_luqman_phrase_members_all_have_individual_meanings(self):
+        pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/031.json').read_text())
+        groups = members = 0
+        for verse in pack['verses'].values():
+            for clause in verse['clauses']:
+                meanings = clause.get('wordMeanings', {})
+                for first, last, *_ in clause['links']:
+                    if first == last:
+                        continue
+                    groups += 1
+                    for position in range(first, last + 1):
+                        members += 1
+                        member = meanings.get(str(position))
+                        self.assertIsNotNone(member, f'missing 31 phrase member {position}')
+                        self.assertTrue(member['baseMeaning'].strip())
+                        self.assertTrue(member['contextMeaning'].strip())
+                        self.assertTrue(member['teacherNote'].strip())
+        self.assertEqual(groups, 22)
+        self.assertEqual(members, 55)
+
+        verse = pack['verses']['31']
+        self.assertIn('बेशक इसमें ', verse['fullAyahEasy'])
+        self.assertNotIn('बेशक इस में ', verse['fullAyahEasy'])
+        joined = ''.join(segment[1] for clause in verse['clauses'] for segment in clause['hindi'])
+        self.assertIn('बेशक इसमें ', joined)
+        self.assertTrue(any(segment[0] == 15 and segment[1] == 'इस'
+                            for clause in verse['clauses'] for segment in clause['hindi']))
+        self.assertTrue(any(segment[0] == 14 and segment[1].startswith('में')
+                            for clause in verse['clauses'] for segment in clause['hindi']))
+
     def test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word(self):
         rows = json.loads((ROOT/'data/easy-hindi/071.json').read_text())
         token = next(t for c in rows[3]['clauses'] for t in c['arTokens'] if t['id']=='w3')
