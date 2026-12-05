@@ -9,11 +9,19 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | --- | --- | ---: | ---: | ---: | --- |
 | 1 (focused audit) | 1:1–2:141 | 148 | 2,522 | 4 | 360 and 510 px |
 | 3 (focused audit) | 2:253–3:92 | 126 | 2,622 | 4 | 360 and 510 px |
+| 5 (focused audit) | 4:24–4:147 | 124 | 2,579 | 0 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
 
 ## What was checked
+
+The [focused Para 5 audit](../juz-05-focused-audit-2026-12-05/README.md)
+checks every Arabic word and 5,393 linked Hindi tokens at both widths. Its
+five-method run adds 113 independent literal selections, 71 visible meaning/note
+cases, neighboring-range routing controls, and the adjacent **जिससे** tap/hold
+regression in collapsed and expanded layouts. The original route fails at
+4:24; original semantic assets fail at 4:29. Final inputs pass both expectations.
 
 The [focused Para 3 audit](../juz-03-focused-audit-2026-12-05/README.md)
 checks every Arabic word and 5,719 linked Hindi tokens at both widths. Its

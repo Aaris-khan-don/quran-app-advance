@@ -1,0 +1,1206 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "baselineCommit": "95b67fef0f83d72e354d18587353e4b4fa6b6454",
+  "scope": {
+    "juz": 5,
+    "firstRef": "4:24",
+    "lastRef": "4:147",
+    "ayahCount": 124,
+    "bodyWords": 2579,
+    "openingWords": 0
+  },
+  "reviewMethod": "Two AI reviewers sequentially read their full assigned segment: canonical Arabic, every authored Hindi sentence and summary, clauses, every compiled word base/context/note, phrase groups, and primary/shared Hindi ownership. Each segment was compared completely against stored Hindi Omari and English Saheeh. Each set of corrections then received independent review by the other reviewer.",
+  "integratingReview": "The integrating reviewer read all 124 Arabic/main Hindi/summary/Saheeh passages, adjudicated every proposed change, corrected the standalone 4:127:18 wording before both cross-reviews approved, and verified proposed rows equal final source rows.",
+  "segments": [
+    {
+      "reviewer": "review_nisa_first",
+      "firstRef": "4:24",
+      "lastRef": "4:85",
+      "ayahs": 62,
+      "bodyWords": 1278
+    },
+    {
+      "reviewer": "review_nisa_second",
+      "firstRef": "4:86",
+      "lastRef": "4:147",
+      "ayahs": 62,
+      "bodyWords": 1301
+    }
+  ],
+  "comparisonSourceHashes": {
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/tanzil/quran-data.js": "aaf95d1dee4e7fa66f6d1fc6d08ecabdda334b424772ad128788bb06b6f6d66e",
+    "source-vault/translations/hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a",
+    "source-vault/translations/english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439",
+    "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9"
+  },
+  "additionalStoredSourceChecks": {
+    "source": "source-vault/translations/urdu_jalandhari.json",
+    "references": [
+      "4:24",
+      "4:28",
+      "4:29",
+      "4:34",
+      "4:38",
+      "4:43",
+      "4:46",
+      "4:47",
+      "4:60",
+      "4:63",
+      "4:64",
+      "4:69",
+      "4:73",
+      "4:77",
+      "4:85"
+    ],
+    "purpose": "Targeted corroboration of idioms, grammatical roles and retained interpretation differences; Saheeh footnotes at 4:43, 4:46 and 4:85 also read."
+  },
+  "targetedPrimaryMorphologyUrls": [
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:104:18)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:119:19)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:122:18)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:128:13)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:142:13)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:146:7)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:147:10)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:47:22)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:60:28)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:64:1)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:69:14)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:72:17)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:85:2)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:86:2)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:90:7)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:92:38)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(4:94:5)"
+  ],
+  "validInterpretationsRetained": [
+    "4:24 marriage and mahr wording",
+    "4:34 traditional strike rendering with existing restriction note",
+    "4:43 passage through prayer place and sexual-contact interpretation with existing editorial alternatives",
+    "4:46 little-belief interpretation and existing alternative note",
+    "4:85 muqit rendered as fully powerful, consistent with stored Jalandhari and the capability included in the stored Saheeh footnote.",
+    "4:127 retains the chosen desire-to-marry reading, while repairing the object/subject explanation only."
+  ],
+  "rowHashEncoding": "SHA-256 of UTF-8 JSON with ensure_ascii=false, separators=(comma,colon), original field order; source rows remain in that format.",
+  "rows": [
+    {
+      "ref": "4:24",
+      "bodyWords": 42,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "88bb3a9bf73380de176948104927acb9d2b498560474ecddafd8df0cedfcb3a6",
+      "finalRowSha256": "88bb3a9bf73380de176948104927acb9d2b498560474ecddafd8df0cedfcb3a6",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:25",
+      "bodyWords": 58,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "cb41ed522e25cb20155604d03f623823492541a3ef5bb7f0229625ff068d9b39",
+      "finalRowSha256": "cb41ed522e25cb20155604d03f623823492541a3ef5bb7f0229625ff068d9b39",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:26",
+      "bodyWords": 14,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "4a0c80bf5710b797beaf47c51810968ee6629158e6214c26caf7f83f98ec974f",
+      "finalRowSha256": "4a0c80bf5710b797beaf47c51810968ee6629158e6214c26caf7f83f98ec974f",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:27",
+      "bodyWords": 13,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "38161a0bef5ef5547b6d633e6bffec8bb9016c1368bcf5440e4e0f78a7eed277",
+      "finalRowSha256": "38161a0bef5ef5547b6d633e6bffec8bb9016c1368bcf5440e4e0f78a7eed277",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:28",
+      "bodyWords": 8,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "22509d60c95ba508083ab03b7f596b8058cbf8cb42590a2bb91a2c99adf54751",
+      "finalRowSha256": "b8337ce343ee0e32602190e6cdbd29cbe972b41d7bc0f1ccfa44f0a6da26a787",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:29",
+      "bodyWords": 23,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "be630833ae9fc7ed0ef8c806f829864bdaf45b983c7a721f26d2c43d5167962e",
+      "finalRowSha256": "9898b46222408651a0559229fb8a30f92cf8805e5fb7924cb686f8b12cf7ae86",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:30",
+      "bodyWords": 13,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "1ea79db4cdea0a1b0759704a6cc78226707df47fdb84c476ed0e62a126ffcfdb",
+      "finalRowSha256": "2f3f99156b70d5798dab318bc589915423848923c208f86d82da6becaec81e04",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:31",
+      "bodyWords": 12,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "2633e08cd092ae141e79f284c599bfa21090d51a42b1f6c6e8b1d6cd29d742fa",
+      "finalRowSha256": "2633e08cd092ae141e79f284c599bfa21090d51a42b1f6c6e8b1d6cd29d742fa",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:32",
+      "bodyWords": 27,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "0277c247e477bf7faf78047383565142bf74262757987810c87c0b80ad8a5ebd",
+      "finalRowSha256": "0277c247e477bf7faf78047383565142bf74262757987810c87c0b80ad8a5ebd",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:33",
+      "bodyWords": 19,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "df51a2c0fceb486663b5afa7ca7b79094607838d32af33582f39780f5229c5d5",
+      "finalRowSha256": "df51a2c0fceb486663b5afa7ca7b79094607838d32af33582f39780f5229c5d5",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:34",
+      "bodyWords": 40,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "5b9c5b7c2c3662f308e9ccdfa1f83b284872df46322c265eb056ad2ecb4ccf20",
+      "finalRowSha256": "5b9c5b7c2c3662f308e9ccdfa1f83b284872df46322c265eb056ad2ecb4ccf20",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:35",
+      "bodyWords": 22,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "d3f662c2a306ac450e3f93897a444d46918ff4badbb5bc8621fb7cfe9caff8f1",
+      "finalRowSha256": "d3f662c2a306ac450e3f93897a444d46918ff4badbb5bc8621fb7cfe9caff8f1",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:36",
+      "bodyWords": 32,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "66f5531cd3850cd73f475842add4c2e4f6fc5419841dc00a2fdfd30b9e6000aa",
+      "finalRowSha256": "66f5531cd3850cd73f475842add4c2e4f6fc5419841dc00a2fdfd30b9e6000aa",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:37",
+      "bodyWords": 15,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "f064934fe2d7b89cb89fc4d3ec48c284193cc637c41868c81f2657340ab842b4",
+      "finalRowSha256": "f064934fe2d7b89cb89fc4d3ec48c284193cc637c41868c81f2657340ab842b4",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:38",
+      "bodyWords": 18,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "1b4a9efc3cc09f1171e23128b2a596c97a79bd26df98f6bb3c9f947d66a6d805",
+      "finalRowSha256": "ee7d7f3dcdc892c63531729ad3d998ae09351919a6ba9637a2d643e94e16923a",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:39",
+      "bodyWords": 15,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "2832f4b3a00778262714ecff1746010ae718e3c23aba56af1f6b0be23fd7a875",
+      "finalRowSha256": "0f9e7b79b98993645b761e63df323bb3b84db7e8f2b3732c3bdb4b4557557420",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:40",
+      "bodyWords": 15,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "60a0674fd887e9db28a7ef6ecac0dc65a6d0af148a602988be1a73e6404a284c",
+      "finalRowSha256": "60a0674fd887e9db28a7ef6ecac0dc65a6d0af148a602988be1a73e6404a284c",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:41",
+      "bodyWords": 12,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "0ca5ab322ab70e9c1e578de1ed53792428a8da9a3a517babaf91ce06dab53c2f",
+      "finalRowSha256": "0ca5ab322ab70e9c1e578de1ed53792428a8da9a3a517babaf91ce06dab53c2f",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:42",
+      "bodyWords": 14,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "38080c4e71fce02e0e0e8981f4397a854724634106a501a2e012b580907f183e",
+      "finalRowSha256": "38080c4e71fce02e0e0e8981f4397a854724634106a501a2e012b580907f183e",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:43",
+      "bodyWords": 48,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "4f868fd55757016e9549ca56830121e780fa07bf336a79f5c6f6c985e50351ad",
+      "finalRowSha256": "89778d493753c2bd0db721173d9f2796de67f3e08fc1995968e191ed814e354e",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:44",
+      "bodyWords": 14,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "c2c50b40b0bb078fda2f24fa01cd1e82f35e4ecce064726910354ae29a9e0130",
+      "finalRowSha256": "c2c50b40b0bb078fda2f24fa01cd1e82f35e4ecce064726910354ae29a9e0130",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:45",
+      "bodyWords": 9,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "8e5b5581b47231828c39e8c248e6a78e87387488186189f10c3827cb1c82ee5b",
+      "finalRowSha256": "8e5b5581b47231828c39e8c248e6a78e87387488186189f10c3827cb1c82ee5b",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:46",
+      "bodyWords": 38,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "73f6dae106eb601053e18c2385def1b4a3450600f0f3b06a2dc45136211eab72",
+      "finalRowSha256": "058e4511378e988fd076b5ec5268517cc704d4f998e8008ae51aa0d848c26197",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:47",
+      "bodyWords": 28,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "afc18f7744a90cd5dea4ab3405610fa6002b4ed55b86b659b548c8207ab534d7",
+      "finalRowSha256": "ab8f073385c7e8b480e42fec55a6ae2a8f3d29ccf3256d04a76e8684dd1691e2",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:48",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "9fca0ed74af81b753cbdc0f84bf7f277675c33db8705a47c0b68f3a3c3a66c4f",
+      "finalRowSha256": "9fca0ed74af81b753cbdc0f84bf7f277675c33db8705a47c0b68f3a3c3a66c4f",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:49",
+      "bodyWords": 14,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "0c25c6886d139e9f7855706107f0f234c480386702c678577644770089f7f8af",
+      "finalRowSha256": "0c25c6886d139e9f7855706107f0f234c480386702c678577644770089f7f8af",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:50",
+      "bodyWords": 10,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "12baa6a9134d9203b471817b15ce1fff702b6330d6c98529ad3e6a299e336b51",
+      "finalRowSha256": "12baa6a9134d9203b471817b15ce1fff702b6330d6c98529ad3e6a299e336b51",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:51",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "fd55d472f2d7da61b2d248c1f76b0940b8ced6844dafd3c96d71c32853fcf555",
+      "finalRowSha256": "f5a005f0d6c72e20b1ed7802dc7a9a4ed7b4527bc049bfdb0b4f5d92852afe8e",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:52",
+      "bodyWords": 11,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "65bf6a02dc640d365929395d5fc6d99d68f0fccd3c051f4dd7647d91eb1a31ef",
+      "finalRowSha256": "0ff326661f0185b0fcd70dd006bc8c1b0689c95f46be28def6f0aba52c63b605",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:53",
+      "bodyWords": 10,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "ae511a9a178b1ff41188080d5d2a41e813074a64d07c3215e1669359872de3bd",
+      "finalRowSha256": "ae511a9a178b1ff41188080d5d2a41e813074a64d07c3215e1669359872de3bd",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:54",
+      "bodyWords": 18,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "00e3422ecef7382826516c15eeafc8d969910a1d19d0f73d95297de33514ee7c",
+      "finalRowSha256": "ed2f2aa73a197dfe48181de273b86f0c2f57954e5672c4d8a7ce86f4324300b6",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:55",
+      "bodyWords": 11,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "cfff5e7c8973cb70b0bcf27ece1f124928ec190c25d5df454d892ed873566b82",
+      "finalRowSha256": "cfff5e7c8973cb70b0bcf27ece1f124928ec190c25d5df454d892ed873566b82",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:56",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "03ed0df09e7519c18f24efc1999663b361108895138a2c903e9c17868acc6b80",
+      "finalRowSha256": "03ed0df09e7519c18f24efc1999663b361108895138a2c903e9c17868acc6b80",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:57",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "aa22d2086cf2c72f33f8c7ee52e4c5071b56b048d7c5da8f18e8ebeaa7186397",
+      "finalRowSha256": "aa22d2086cf2c72f33f8c7ee52e4c5071b56b048d7c5da8f18e8ebeaa7186397",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:58",
+      "bodyWords": 25,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "fb9293bcc2511f00ec8f9f9348667069581d3101135032cd88c562a1a84f35f5",
+      "finalRowSha256": "fb9293bcc2511f00ec8f9f9348667069581d3101135032cd88c562a1a84f35f5",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:59",
+      "bodyWords": 28,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "c76b65ddcc9258265ce3e1c5c239d8c0506068ce7cbd2b5cd2b1d900dedb518a",
+      "finalRowSha256": "5e536d57e7696ce14de5fbe494c6868df0c10c5f4a5de76c3f8e84a1ce754012",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:60",
+      "bodyWords": 30,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "c1466750200b6699d5edac96a689b7f966159c3e0e7da2a7bdea36b6471a60e9",
+      "finalRowSha256": "705ee9042bd92733b85283f0ae2aa141b3272258ce7fd9e2fa3589b60767f88d",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:61",
+      "bodyWords": 15,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "5e06a65f4a18f6c21beaf4c141f555accd1e05a78ec87c0ff79223c23d2d61c2",
+      "finalRowSha256": "5e06a65f4a18f6c21beaf4c141f555accd1e05a78ec87c0ff79223c23d2d61c2",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:62",
+      "bodyWords": 16,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "ffa0ff306e4b69db5749c65ab60f86a97c1601b03343902360bec433394caf88",
+      "finalRowSha256": "ffa0ff306e4b69db5749c65ab60f86a97c1601b03343902360bec433394caf88",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:63",
+      "bodyWords": 16,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "8ab9b80a54b0e14311b7634898e2045fb79575dadfb7bf17e907ebf3c77b99a3",
+      "finalRowSha256": "a233e4b6a00e048e1296d2c88510cc18b1c493e10636d45a06a7efe58137dd3b",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:64",
+      "bodyWords": 23,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "9f1e8b902dd6a6fca9480176bebd79f5135968993e6b68b298e3175eda47ec6f",
+      "finalRowSha256": "8575a7c4c78fc54aef1055a9ec5a370937d6ef80e436c1596de8a4c74299a236",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:65",
+      "bodyWords": 19,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "25c2885cbd12f5fc75c1ae00c0d25f44e1a013527e3983d52da51f1c53eda74e",
+      "finalRowSha256": "25c2885cbd12f5fc75c1ae00c0d25f44e1a013527e3983d52da51f1c53eda74e",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:66",
+      "bodyWords": 27,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "18ec5f5f632bbfc39ef908d31e2243adb437f9115815370ce56c1602429cf3be",
+      "finalRowSha256": "03c7fa8ab7d3884d34171fe506e492762bfc096b98112b1396d14dfa23f03ffc",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:67",
+      "bodyWords": 6,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "b35d471f802092091f177e3be48c09ca8be3ea6a0bf213e376491bc1047555e0",
+      "finalRowSha256": "b35d471f802092091f177e3be48c09ca8be3ea6a0bf213e376491bc1047555e0",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:68",
+      "bodyWords": 3,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "a42062c5a5996117d37e7f146f0a48f93e8dbd2a045d8c732edb4336c34b6396",
+      "finalRowSha256": "a42062c5a5996117d37e7f146f0a48f93e8dbd2a045d8c732edb4336c34b6396",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:69",
+      "bodyWords": 18,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "99eea9dbe0cf99c6d1d62def21fe66a50f0449e0f037f92e9d79a165b8f3a168",
+      "finalRowSha256": "e4698aeb2b17e7a6e1e01233c5a7b1416eea47f6c6d4b7a0d84d3d6ff9ff31a6",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:70",
+      "bodyWords": 7,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "fb7ca0bd1f144d3d176598203afc7b65ea8dec5d4b113b06cf5786fd16cbfc6e",
+      "finalRowSha256": "fb7ca0bd1f144d3d176598203afc7b65ea8dec5d4b113b06cf5786fd16cbfc6e",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:71",
+      "bodyWords": 10,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "6eedcb2a3dac65d33f0c3af9baac46c221db92e89de07c76ce62004701dd2be4",
+      "finalRowSha256": "6eedcb2a3dac65d33f0c3af9baac46c221db92e89de07c76ce62004701dd2be4",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:72",
+      "bodyWords": 17,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "bafc0acea5ec657ae89296c6bca016a1859486a49e180c031cdd1dc41becf884",
+      "finalRowSha256": "c0d09a881ceaaf5c134254fe45ec53b5455cd305f836390a3364cd47b0342c47",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:73",
+      "bodyWords": 18,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "4e2f2cc0076a86902f3aa2544de9223dba6fada689a8a28ef47554957dcaea67",
+      "finalRowSha256": "2d67980dbe3f5491b6af9d624ac87aaf519dd710cab9b0587165012c01f08a00",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:74",
+      "bodyWords": 21,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "582e8214888b0029adf96bbc11992666e05ff42eaa208b1b025e190935baea8d",
+      "finalRowSha256": "582e8214888b0029adf96bbc11992666e05ff42eaa208b1b025e190935baea8d",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:75",
+      "bodyWords": 31,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "de1dc55e66d8dc5bb90e891a75a49510024a6a611c15987a8fb9734c4b4a93b1",
+      "finalRowSha256": "de1dc55e66d8dc5bb90e891a75a49510024a6a611c15987a8fb9734c4b4a93b1",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:76",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "a12ec9735abe5713d9b5013605dd40c48b92ff2bdcec525a7742ef13d3f9f423",
+      "finalRowSha256": "a12ec9735abe5713d9b5013605dd40c48b92ff2bdcec525a7742ef13d3f9f423",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:77",
+      "bodyWords": 48,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "9978cbcdfc43451f280807749813eac3966649953e15407aba2e234260adfc4a",
+      "finalRowSha256": "511b75a1c9b1b5b163510923e86ceb12e656c1a4bc9ecd8f57781cdf7f1aa3f8",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:78",
+      "bodyWords": 36,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "62c585d663b817e9ed7e80dd763d56116684a5a045aa3a466c743a577eec95c3",
+      "finalRowSha256": "99d637bbef09fae93e7972ef0b5d06ca25ab6696e8729af0d0d135396e7d10c6",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:79",
+      "bodyWords": 18,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "78e346d95235671b82df7e46cb1ac0a717d887a6406e7eadeaa1ffd8bf67064c",
+      "finalRowSha256": "78e346d95235671b82df7e46cb1ac0a717d887a6406e7eadeaa1ffd8bf67064c",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:80",
+      "bodyWords": 12,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "d2955fc4dd9e3942238baa2aadd6ead1c5383e255d5ce2182590960cccebcb77",
+      "finalRowSha256": "d2955fc4dd9e3942238baa2aadd6ead1c5383e255d5ce2182590960cccebcb77",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:81",
+      "bodyWords": 24,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "445490dec5d7923c23fa443f952a26ad11035a97cb6e443fc1e0247ff3758155",
+      "finalRowSha256": "445490dec5d7923c23fa443f952a26ad11035a97cb6e443fc1e0247ff3758155",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:82",
+      "bodyWords": 13,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "13b8c3635c64a430ac7551826d9ce5b576a0547ccdd5eed785d3e61ca9574f90",
+      "finalRowSha256": "13b8c3635c64a430ac7551826d9ce5b576a0547ccdd5eed785d3e61ca9574f90",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:83",
+      "bodyWords": 30,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "e08e2fa5b385af9a6a74737bef4ac39fb26aa78314f9db5ab87bda7dbc414a41",
+      "finalRowSha256": "e08e2fa5b385af9a6a74737bef4ac39fb26aa78314f9db5ab87bda7dbc414a41",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:84",
+      "bodyWords": 22,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "25330a2a3948c1e43ab4dfe05d11429946aa8d90b30a2bcdc5d191abd2e7085f",
+      "finalRowSha256": "25330a2a3948c1e43ab4dfe05d11429946aa8d90b30a2bcdc5d191abd2e7085f",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:85",
+      "bodyWords": 22,
+      "fullReviewBy": "review_nisa_first",
+      "baselineRowSha256": "1a8c5eefd81285a08807ee5b74ec3f9d9846b8bafe85064b3f78220bda67256d",
+      "finalRowSha256": "2501b782efedcb06e31ab5592474661603569807bc515703f32588942a76aff5",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_second"
+    },
+    {
+      "ref": "4:86",
+      "bodyWords": 15,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "535619deebd9b35431b92bf174a99ca04f983db0398f92a37d62909562ed12a9",
+      "finalRowSha256": "ec8ca0e9a8f91092d3f21deaf4ccd1de9d0ff9093960e7802b16f17186fe105b",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:87",
+      "bodyWords": 17,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "07b86e55f50b5b3cb189dfd6e989bf0420059bb49c37c6ffe539ceb3fd33c31d",
+      "finalRowSha256": "07b86e55f50b5b3cb189dfd6e989bf0420059bb49c37c6ffe539ceb3fd33c31d",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:88",
+      "bodyWords": 22,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "3b40071cbba27001533ec86a67a4d95e0e771eadc2967c3c5bf08a0fff898fce",
+      "finalRowSha256": "3b40071cbba27001533ec86a67a4d95e0e771eadc2967c3c5bf08a0fff898fce",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:89",
+      "bodyWords": 28,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "3cf01fd6fe10a823d11c852c3fc75568c96f4ab51d06416c66ee896352dd2e35",
+      "finalRowSha256": "082d8ad8ec672ab86bc607d8eeddd8a494b1489c6ea0e802a0be66058788d9fa",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:90",
+      "bodyWords": 36,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "60c3537ca3a4c5dc9b896a75c2c97c70578b1e8ead44dd56367ac8b32a16182b",
+      "finalRowSha256": "e5d4062e08e529fd6f4e7224c3ebfc48801f68508b7015f65d83d0f59154460f",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:91",
+      "bodyWords": 32,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "5b78548100a48c906d3aded51d536cd6044e24204e39d82e9bc08152e2a3e198",
+      "finalRowSha256": "d71747ad061a5f0ccd37c8269a8c3e070ea48c5abe80db097342fef0bceeef74",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:92",
+      "bodyWords": 60,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "b19ad110ab857e0a81378d08df7393cc0e5759ce454a737197dc7cc397fee273",
+      "finalRowSha256": "31ceffc0eedd4d794c6073a2f7203b164dafc34f7214cdc155e5af2d098b5679",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:93",
+      "bodyWords": 16,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "80824017fd656896925d188583383c906a82f1a2efc582da85bafc7f2e924de4",
+      "finalRowSha256": "80824017fd656896925d188583383c906a82f1a2efc582da85bafc7f2e924de4",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:94",
+      "bodyWords": 39,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "4be0044c901f59de6f8ce6abc5eefa7db20f89c5b1cffe3333960126aad0e5f6",
+      "finalRowSha256": "4be0044c901f59de6f8ce6abc5eefa7db20f89c5b1cffe3333960126aad0e5f6",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:95",
+      "bodyWords": 33,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "8de1104b69ea24666a91b278871f538b2600ae1a63e135b9aef0e50017326d2f",
+      "finalRowSha256": "d6e17eaea7b4d9972fbcb8ba832059395c796793ac379abcfd5691b8eecec844",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:96",
+      "bodyWords": 8,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "ce5c909359ccf1e35b58b3402541bb2cf513ac463427244f8c5a28e47f5b8541",
+      "finalRowSha256": "ce5c909359ccf1e35b58b3402541bb2cf513ac463427244f8c5a28e47f5b8541",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:97",
+      "bodyWords": 27,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "98a94cd8f84ab3f2de808e1df87b899bd2fc54a4d40c3ce0492c4a85bb0d3dfb",
+      "finalRowSha256": "98a94cd8f84ab3f2de808e1df87b899bd2fc54a4d40c3ce0492c4a85bb0d3dfb",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:98",
+      "bodyWords": 12,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "baa9926f9e6036d60140af0c2dc23f672c43bc29002f1d9316b039406b4caeba",
+      "finalRowSha256": "baa9926f9e6036d60140af0c2dc23f672c43bc29002f1d9316b039406b4caeba",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:99",
+      "bodyWords": 10,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "5215246cd7524ecd094b02491095e46c668b4e50a4c02b1eb6e9fda1755e2c2d",
+      "finalRowSha256": "5215246cd7524ecd094b02491095e46c668b4e50a4c02b1eb6e9fda1755e2c2d",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:100",
+      "bodyWords": 31,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "cdbe1b7196c85c27582a04c0277ee9a84454c420056031101417dec63582e64a",
+      "finalRowSha256": "cdbe1b7196c85c27582a04c0277ee9a84454c420056031101417dec63582e64a",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:101",
+      "bodyWords": 23,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "5a9d1bf248caaa1768299ee46dea2477cb80ef821f023ce27f895011940e4cfe",
+      "finalRowSha256": "5a9d1bf248caaa1768299ee46dea2477cb80ef821f023ce27f895011940e4cfe",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:102",
+      "bodyWords": 62,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "82babf328aad5450bfe867b67660fa9d15f10247844a1a803654c9ef6aafd00c",
+      "finalRowSha256": "1dc69970fba7af512c292301d2cee5aefa9ef423e915ac39003da1bf040ac76b",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:103",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "1f87fed9dab6793be7ba8a6ea37b51a276df0bddb1b640d2c202befd8b6724a5",
+      "finalRowSha256": "1f87fed9dab6793be7ba8a6ea37b51a276df0bddb1b640d2c202befd8b6724a5",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:104",
+      "bodyWords": 22,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "52554e95fb8f9a3f258625e7f382d2f303795fcb8fc9e52c3ff9c7047b0f9a37",
+      "finalRowSha256": "67cdbc0b376e315a78eeed3180eff0202b046c3ab8b8180a35bb39feac7f7c8e",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:105",
+      "bodyWords": 15,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "124c2e1fbaa070a5ef226ff046a10a7420e30398e667af0ef4ed8dc62a6770e1",
+      "finalRowSha256": "40b5917ac6b5480337d7ce00bff657eb16a1b6272e5fdcf497902bad3cbaad99",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:106",
+      "bodyWords": 7,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "eeb52032149c5dd25a6f0c9464fe5e768efd7377128acd896d8f2c4ab6f4ed12",
+      "finalRowSha256": "eeb52032149c5dd25a6f0c9464fe5e768efd7377128acd896d8f2c4ab6f4ed12",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:107",
+      "bodyWords": 14,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "043f4ec4e40e6692d56e3013c5c2d80b9eeab2cacafb5063a02c3a774741ed83",
+      "finalRowSha256": "043f4ec4e40e6692d56e3013c5c2d80b9eeab2cacafb5063a02c3a774741ed83",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:108",
+      "bodyWords": 21,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "c226e15fa29f7ff7ad79945f1ac57d72217a9e07dc114396db554f31a85daaf9",
+      "finalRowSha256": "c226e15fa29f7ff7ad79945f1ac57d72217a9e07dc114396db554f31a85daaf9",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:109",
+      "bodyWords": 18,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "2fbab329b79814bce75ccffb7ff1f6d8a98fd5d895885b6efbb47ea8cd7ff1d0",
+      "finalRowSha256": "2fbab329b79814bce75ccffb7ff1f6d8a98fd5d895885b6efbb47ea8cd7ff1d0",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:110",
+      "bodyWords": 13,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "e6ab6982fdfdf9e5faa03facd8c0a68f55b60a3df0f573965efa9d4c8a29b8f0",
+      "finalRowSha256": "e6ab6982fdfdf9e5faa03facd8c0a68f55b60a3df0f573965efa9d4c8a29b8f0",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:111",
+      "bodyWords": 11,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "d180b68df72bb31e592118777ec573fd26be4540ae7cdf69f933e7deb8176687",
+      "finalRowSha256": "d180b68df72bb31e592118777ec573fd26be4540ae7cdf69f933e7deb8176687",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:112",
+      "bodyWords": 14,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "dd4e8035d6966d017bef902cddb2600a9af48070940dd45031f1cb7e2a001e78",
+      "finalRowSha256": "dd4e8035d6966d017bef902cddb2600a9af48070940dd45031f1cb7e2a001e78",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:113",
+      "bodyWords": 33,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "d299dfaaaf9571ed4b9893dcf829f73502599e3d86a9ab1a49ec9d1c77f47c23",
+      "finalRowSha256": "d299dfaaaf9571ed4b9893dcf829f73502599e3d86a9ab1a49ec9d1c77f47c23",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:114",
+      "bodyWords": 26,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "997cb930a37880906c34e209a8f1425652f155161388beb5a2f323d644e9680e",
+      "finalRowSha256": "997cb930a37880906c34e209a8f1425652f155161388beb5a2f323d644e9680e",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:115",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "06722540470250d590271d2de0114971949ecda53a2bc3615d1edef5877a0bfa",
+      "finalRowSha256": "06722540470250d590271d2de0114971949ecda53a2bc3615d1edef5877a0bfa",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:116",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "36952a039501161dd281f732aeff2b847503813597a3581162e1038d94ad68eb",
+      "finalRowSha256": "36952a039501161dd281f732aeff2b847503813597a3581162e1038d94ad68eb",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:117",
+      "bodyWords": 11,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "0c8dc123b25e8c436bb5508004f850a36949cd8c6f92ba448cae3d94c7fcbc7a",
+      "finalRowSha256": "0c8dc123b25e8c436bb5508004f850a36949cd8c6f92ba448cae3d94c7fcbc7a",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:118",
+      "bodyWords": 8,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "d0d25cbe0bd10ef137d3a9636d967bb07695264b392ce80909c61ad099603477",
+      "finalRowSha256": "d0d25cbe0bd10ef137d3a9636d967bb07695264b392ce80909c61ad099603477",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:119",
+      "bodyWords": 21,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "c857c859f32bbb925875d1f3a5f12849e89905744002f7efe46a6d6270a68d27",
+      "finalRowSha256": "d26322a8d33b87546a782d118edbb7845367e5608b291ebfe7e1b51e1eb0efc3",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:120",
+      "bodyWords": 7,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "4cf27ec5b560ffd7d25e8234c18dded9881dde50c28b90fe7f155f1dbbf49809",
+      "finalRowSha256": "4cf27ec5b560ffd7d25e8234c18dded9881dde50c28b90fe7f155f1dbbf49809",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:121",
+      "bodyWords": 7,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "25952fac5bdb2e545935a12a07d696ebe8e30e2f22b84493feb3cd8987e07fe5",
+      "finalRowSha256": "25952fac5bdb2e545935a12a07d696ebe8e30e2f22b84493feb3cd8987e07fe5",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:122",
+      "bodyWords": 21,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "4aa4d21eda4f6d02ae118e2d047ee9fc5e4656898ca0ccd47c9e2540ff0b4fa3",
+      "finalRowSha256": "3478527b838a1880eb71fbe98f64ed6f4b6ef720d594837a0d01b1a9441fa620",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:123",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "c895f823357f67f27dc12a4054704c2306dc46136cfdcb0274ea3af62045adaa",
+      "finalRowSha256": "c895f823357f67f27dc12a4054704c2306dc46136cfdcb0274ea3af62045adaa",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:124",
+      "bodyWords": 16,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "b971ce94515f6e2140a3a2e730b0169ecd88e306dd060604aa77cbe322cd967d",
+      "finalRowSha256": "b971ce94515f6e2140a3a2e730b0169ecd88e306dd060604aa77cbe322cd967d",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:125",
+      "bodyWords": 17,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "c1455e4f334214a844a42516da3b4710c208eaf8a78bb952586b525a711f963e",
+      "finalRowSha256": "c1455e4f334214a844a42516da3b4710c208eaf8a78bb952586b525a711f963e",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:126",
+      "bodyWords": 12,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "b58813ca7b4525287daa4396838b7ceb61edea65e02157ad9feb3488350edf5a",
+      "finalRowSha256": "b58813ca7b4525287daa4396838b7ceb61edea65e02157ad9feb3488350edf5a",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:127",
+      "bodyWords": 40,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "c4e7c49c3ae24915202b6d8bd730881106d8e42c7d90e25b2fe6662ce5b9a03d",
+      "finalRowSha256": "fbd1b580dae9a72499698c9d44774258c9f6f2be8015dcaa83701659dfa8ca8b",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:128",
+      "bodyWords": 29,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "a3f554ce61aec6913bf5691b538870693bb3b89faad9d13131e58ffea6f07311",
+      "finalRowSha256": "b35ea5d18efcaca18d9cfc7522345e9b0ff7fd0d7c014b377c60bf67ff72e638",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:129",
+      "bodyWords": 22,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "ce25c20a4709051d2258af7df355c4c8f330cfb157f79d1afe905597e7731980",
+      "finalRowSha256": "ce25c20a4709051d2258af7df355c4c8f330cfb157f79d1afe905597e7731980",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:130",
+      "bodyWords": 11,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "325f95aeb76b9efc3b8c6a7877f2ff9617cee6fb02454a6c2d44929a7ade5543",
+      "finalRowSha256": "325f95aeb76b9efc3b8c6a7877f2ff9617cee6fb02454a6c2d44929a7ade5543",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:131",
+      "bodyWords": 32,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "c0ca2aff6f27a600dbab4dba38063827e0ea864001458927de228a63f6cd2bd9",
+      "finalRowSha256": "c0ca2aff6f27a600dbab4dba38063827e0ea864001458927de228a63f6cd2bd9",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:132",
+      "bodyWords": 10,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "f77419ec77393d6ee7bb7300396036c5cb08fe3adec7756bd5fc59f0afde22cb",
+      "finalRowSha256": "f77419ec77393d6ee7bb7300396036c5cb08fe3adec7756bd5fc59f0afde22cb",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:133",
+      "bodyWords": 12,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "0f374580975c61a1b6e8a4ccf878fc5afb386613d1581c874cbd542628ade6d5",
+      "finalRowSha256": "0f374580975c61a1b6e8a4ccf878fc5afb386613d1581c874cbd542628ade6d5",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:134",
+      "bodyWords": 14,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "9cf6c4555a75ab98f806e6d4b74a1c977cdc775ff574b3bbf188c41c5e4daa6f",
+      "finalRowSha256": "9cf6c4555a75ab98f806e6d4b74a1c977cdc775ff574b3bbf188c41c5e4daa6f",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:135",
+      "bodyWords": 37,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "5f555acca59ef1f38043743f85e6d263647b19cf424ff3ca5a9642ccf3e56656",
+      "finalRowSha256": "ae9bd67d69ae4a6b4e47f84f358f4d347f219be2053a405fd5246117d2a5781b",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:136",
+      "bodyWords": 28,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "76d4f8606205f4e8cb35945d232d7a813202e7948eda3ac5ab782b5ea91c3aa5",
+      "finalRowSha256": "76d4f8606205f4e8cb35945d232d7a813202e7948eda3ac5ab782b5ea91c3aa5",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:137",
+      "bodyWords": 20,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "6e4b577aa4f9d164dcbf9fb8281ea088f49da0ab86c345c8789fdb810de79e0e",
+      "finalRowSha256": "a49986705630df520e24f35da5b774ac9e284e9ecd7356790929d4e53190ce08",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:138",
+      "bodyWords": 6,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "d62b823c4be541534f1c5f2ca038e86f3e811155db61cdab3723ce2584d2df0d",
+      "finalRowSha256": "d62b823c4be541534f1c5f2ca038e86f3e811155db61cdab3723ce2584d2df0d",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:139",
+      "bodyWords": 14,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "89fd6783f630d4a645ef9e58aac0e3b23f6082a614c23be5bc7172f51fc8c31c",
+      "finalRowSha256": "89fd6783f630d4a645ef9e58aac0e3b23f6082a614c23be5bc7172f51fc8c31c",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:140",
+      "bodyWords": 33,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "ec1ed32d20e758ded96bf8988d222330fe94a99297ec05f356bdeeca5377e67a",
+      "finalRowSha256": "ec1ed32d20e758ded96bf8988d222330fe94a99297ec05f356bdeeca5377e67a",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:141",
+      "bodyWords": 36,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "cb1d485e2a85c4724a4311f8299d1a5149527268ad79a1502161b0e771212117",
+      "finalRowSha256": "47ee1f2e3188579557c5f107fbcb59e535c98b2192fbfaa66accae4f78f897e3",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:142",
+      "bodyWords": 19,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "f2d79b2d9a03b96ced3cb10253d66157199987dfad05de0c51aa106dfa8857fc",
+      "finalRowSha256": "7ac75afb0e682e84e98cd945745d90744395a5e550b72caf8fb02f2346ee5e03",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:143",
+      "bodyWords": 16,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "8a4a301cda5e92ef521161f2d9bcd234877eeb2ada797b514ac83515deb23158",
+      "finalRowSha256": "8a4a301cda5e92ef521161f2d9bcd234877eeb2ada797b514ac83515deb23158",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:144",
+      "bodyWords": 17,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "29ec7381ee6421dd9448cf4fa1bc99636f1ddc278245323e9d1d40827bf22c41",
+      "finalRowSha256": "29ec7381ee6421dd9448cf4fa1bc99636f1ddc278245323e9d1d40827bf22c41",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:145",
+      "bodyWords": 11,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "9fed5dfa887a5f1bc706dc1e0025ba80d293807df0ea67dbe9a7dac8004e14bf",
+      "finalRowSha256": "9fed5dfa887a5f1bc706dc1e0025ba80d293807df0ea67dbe9a7dac8004e14bf",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    },
+    {
+      "ref": "4:146",
+      "bodyWords": 18,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "37b6c485a6ca619a839cf4daba30cea6477df2f7aba6f9f503399f81eef5f3f3",
+      "finalRowSha256": "044bcc0b5f7694d8ef21ae4c4dc587368639476fbc69cda0cfe6aedbecaadc55",
+      "changed": true,
+      "correctionsCrossReviewedBy": "review_nisa_first"
+    },
+    {
+      "ref": "4:147",
+      "bodyWords": 11,
+      "fullReviewBy": "review_nisa_second",
+      "baselineRowSha256": "bef2d5eec1613f1d68c7d25b6180051313561d7fe368be6bbb8e6cfccb6d23c1",
+      "finalRowSha256": "bef2d5eec1613f1d68c7d25b6180051313561d7fe368be6bbb8e6cfccb6d23c1",
+      "changed": false,
+      "correctionsCrossReviewedBy": null
+    }
+  ],
+  "limits": "AI source review, not human scholarly certification. Character hashes establish identity and coverage, not theological infallibility."
+}
