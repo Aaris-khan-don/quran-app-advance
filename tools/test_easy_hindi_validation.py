@@ -167,6 +167,25 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertIn('वह वाला सर्वनाम', clause['wordMeanings']['15']['teacherNote'])
         self.assertNotIn('teacherNote', clause['wordMeanings']['16'])
 
+    def test_juz_ten_has_word_meanings_and_no_unselectable_hindi_words(self):
+        assets = ROOT / 'app/src/main/assets/easy-hindi'
+        for surah, first, last in ((8, 41, 75), (9, 1, 92)):
+            verses = json.loads((assets / f'{surah:03d}.json').read_text())['verses']
+            for number in range(first, last + 1):
+                with self.subTest(ref=f'{surah}:{number}'):
+                    for clause in verses[str(number)]['clauses']:
+                        for owner, fragment, *_ in clause['hindi']:
+                            if any(ch.isalpha() or ch.isdigit() for ch in fragment):
+                                self.assertGreater(owner, 0, fragment)
+                        for start, end, gloss, lesson, base in clause['links']:
+                            self.assertTrue(base.strip())
+                            if start < end:
+                                self.assertTrue(lesson.strip())
+                                for pos in range(start, end + 1):
+                                    member = clause['wordMeanings'][str(pos)]
+                                    self.assertTrue(member['baseMeaning'].strip())
+                                    self.assertTrue(member['contextMeaning'].strip())
+
     def test_fatiha_notes_attach_to_the_selected_word(self):
         verses = json.loads((ROOT / 'app/src/main/assets/fatiha-hindi.json').read_text())['verses']
         for clauses in verses.values():

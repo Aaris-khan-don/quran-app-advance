@@ -15,9 +15,15 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | 7 (focused audit) | 5:82–6:110 | 149 | 2,774 | 4 | 360 and 510 px |
 | 8 (focused audit) | 6:111–7:87 | 142 | 2,566 | 4 | 360 and 510 px |
 | 9 (focused audit) | 7:88–8:40 | 159 | 2,487 | 4 | 360 and 510 px |
+| 10 (focused audit) | 8:41–9:92 | 127 | 2,389 | 0 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
+
+Para 10 covers 5,347 Hindi tap targets at each width. The earlier route selected
+a neighboring Arabic word when tapping **कि** in 8:41 at 360 px. Separate
+literal expectations check examples including **हर मौके पर** (8:56) and
+**पहली बार** (9:83). No opening Bismillah is added before 9:1.
 
 Para 9 includes the four opening words before 8:1. At each width the focused
 test also taps 5,486 Hindi words. At 360 px the previous reader selected a
