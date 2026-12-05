@@ -736,6 +736,7 @@ public class ReaderHitTest {
 
     @Test public void firstJuzWordTouchesInBothScripts() throws Exception {
         verifyTraversal(1, 1, 2, 141, 148, 2522, 4, 510);
+        verifyTraversal(1, 1, 2, 141, 148, 2522, 4, 360);
     }
 
     private static int verifyHindiTouches(LinkedAyahTranslation linked, List<ReadingAlignment.Clause> body,
@@ -765,7 +766,9 @@ public class ReaderHitTest {
                     int start = segmentStart + tokens.start();
                     int line = layout.getLineForOffset(start);
                     int end = Math.min(segmentStart + tokens.end(), layout.getLineVisibleEnd(line));
-                    float x = (layout.getPrimaryHorizontal(start) + layout.getPrimaryHorizontal(end)) / 2f
+                    // A soft wrap gives its end caret to the next line. Tap the visible Hindi word on this line.
+                    float right = layout.getLineForOffset(end) == line ? layout.getPrimaryHorizontal(end) : layout.getLineRight(line);
+                    float x = (layout.getPrimaryHorizontal(start) + right) / 2f
                             + view.getTotalPaddingLeft();
                     float y = (layout.getLineTop(line) + layout.getLineBottom(line)) / 2f + view.getTotalPaddingTop();
                     long time = SystemClock.uptimeMillis();
