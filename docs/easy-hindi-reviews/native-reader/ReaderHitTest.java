@@ -838,6 +838,57 @@ public class ReaderHitTest {
         verifyTraversal(1, 1, 2, 141, 148, 2522, 4, 360);
     }
 
+    private static int verifyHindiTouches(LinkedAyahTranslation linked, List<ReadingAlignment.Clause> body,
+            List<ReadingAlignment.Clause> opening, List<ContentStore.Word> words, int width) throws Exception {
+        TextView view = (TextView) privateField(linked, "translation");
+        int widthSpec = MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY);
+        int heightSpec = MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED);
+        List<ReadingAlignment.Clause> clauses = new ArrayList<>(opening);
+        clauses.addAll(body);
+        int offset = 0, count = 0;
+        Pattern hindiWord = Pattern.compile("[\\p{L}\\p{M}\\p{N}]+");
+        for (int index = 0; index < clauses.size(); index++) {
+            boolean afterOpening = !opening.isEmpty() && index == opening.size();
+            if (index > 0) offset += afterOpening ? 2 : 1;
+            for (ReadingAlignment.Segment segment : clauses.get(index).hindi) {
+                int segmentStart = offset;
+                offset += segment.text.length();
+                assertEquals(segment.text, view.getText().subSequence(segmentStart, offset).toString());
+                if (segment.link == null) continue;
+                int prefix = !opening.isEmpty() && index >= opening.size() ? 4 : 0;
+                ContentStore.Word expected = words.get(prefix + segment.link.firstWord - 1);
+                Matcher tokens = hindiWord.matcher(segment.text);
+                while (tokens.find()) {
+                    view.measure(widthSpec, heightSpec);
+                    view.layout(0, 0, view.getMeasuredWidth(), view.getMeasuredHeight());
+                    Layout layout = view.getLayout();
+                    int start = segmentStart + tokens.start();
+                    int line = layout.getLineForOffset(start);
+                    int end = Math.min(segmentStart + tokens.end(), layout.getLineVisibleEnd(line));
+                    // A soft wrap gives its end caret to the next line. Tap the visible Hindi word on this line.
+                    float right = layout.getLineForOffset(end) == line ? layout.getPrimaryHorizontal(end) : layout.getLineRight(line);
+                    float x = (layout.getPrimaryHorizontal(start) + right) / 2f
+                            + view.getTotalPaddingLeft();
+                    float y = (layout.getLineTop(line) + layout.getLineBottom(line)) / 2f + view.getTotalPaddingTop();
+                    long time = SystemClock.uptimeMillis();
+                    MotionEvent down = MotionEvent.obtain(time, time, MotionEvent.ACTION_DOWN, x, y, 0);
+                    MotionEvent up = MotionEvent.obtain(time, time + 35, MotionEvent.ACTION_UP, x, y, 0);
+                    try {
+                        view.dispatchTouchEvent(down);
+                        view.dispatchTouchEvent(up);
+                    } finally {
+                        down.recycle();
+                        up.recycle();
+                    }
+                    assertSame(expected.id + " Hindi touch on " + tokens.group(), expected, privateField(linked, "selectedWord"));
+                    linked.clearSelection();
+                    count++;
+                }
+            }
+        }
+        return count;
+    }
+
     @Test public void productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord() throws Exception {
         verifyTraversal(1, 1, 9, 92, 1327, 25527, 28, 510);
     }
@@ -861,6 +912,8 @@ public class ReaderHitTest {
         assertTrue("Shipped manifest opens", store.available());
         Appearance theme = new Appearance();
         theme.reducedEffects = true;
+        boolean firstJuzOnly = firstSurah == 1 && firstAyah == 1 && lastSurah == 2 && lastAyah == 141;
+        int hindiTouches = 0;
         int ayahCount = 0, bodyCount = 0, openingCount = 0, localGroupNotes = 0;
         try (var source = Files.lines(REPO.resolve("source-vault/tanzil/quran-uthmani.txt"))) {
             for (String line : (Iterable<String>) source::iterator) {
@@ -880,6 +933,7 @@ public class ReaderHitTest {
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, text, words, body, opening, theme,
                         false, (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold), badFallback);
                 assertNotNull(ayah.id, linked);
+                if (firstJuzOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width);
                 TextView note = (TextView) privateField(linked, "note");
                 TextView gloss = (TextView) privateField(linked, "gloss");
                 RoundedTextHighlight geometry = new RoundedTextHighlight(context);
@@ -927,6 +981,7 @@ public class ReaderHitTest {
                 }
             }
         }
+        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5359, hindiTouches);
         assertEquals(expectedAyahs, ayahCount);
         assertEquals(expectedBody, bodyCount);
         assertEquals(expectedOpening, openingCount);

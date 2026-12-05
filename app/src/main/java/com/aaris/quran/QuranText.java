@@ -31,6 +31,7 @@ final class QuranText extends ArabicText {
     private int flipBackground;
     private final Runnable closeFlip = this::closeMeaningFlip;
     private final String source;
+    final boolean firstJuz;
     private final int touchSlop;
     private WordSpan pressedSpan;
     private float downX,downY;
@@ -47,6 +48,7 @@ final class QuranText extends ArabicText {
     @SuppressLint("WrongConstant") // SDK 35 annotates this API with LineBreaker constants that are unavailable below API 29.
     QuranText(Context c,Typeface font,Ayah ayah,List<ContentStore.Word> words,float size,Listener listener) {
         super(c);highlight=new RoundedTextHighlight(c);wordListener=listener;source=ayah.arabic;touchSlop=ViewConfiguration.get(c).getScaledTouchSlop();setTypeface(font);setTextSize(size);
+        firstJuz = ayah.surah == 1 || (ayah.surah == 2 && ayah.number <= 141);
         setTextDirection(View.TEXT_DIRECTION_RTL);setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         setGravity(Gravity.START);setIncludeFontPadding(true);setLineSpacing(Glass.dp(c,10),1.08f);
         setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE);setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);

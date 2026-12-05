@@ -4,6 +4,7 @@ import android.animation.ValueAnimator;
 import android.content.Context;
 import android.graphics.Canvas;
 import android.graphics.Color;
+import android.graphics.RectF;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.text.BidiFormatter;
@@ -150,7 +151,8 @@ final class LinkedAyahTranslation extends LinearLayout {
             }
         }
         renderTranslation(false);
-        installHindiHold(context);
+        if (arabic.firstJuz) installHindiWordTouches(context);
+        else installHindiHold(context);
         addView(translation, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 
         explanation = new LinearLayout(context);
@@ -279,6 +281,53 @@ final class LinkedAyahTranslation extends LinearLayout {
             }
         }
         translation.setText(hindi, TextView.BufferType.SPANNABLE);
+    }
+
+    private HindiSpan hindiSpanAt(MotionEvent event, RectF bounds) {
+        Layout layout = translation.getLayout();
+        if (layout == null || !(translation.getText() instanceof Spanned)) return null;
+        Spanned text = (Spanned) translation.getText();
+        float x = event.getX() - translation.getTotalPaddingLeft() + translation.getScrollX();
+        float y = event.getY() - translation.getTotalPaddingTop() + translation.getScrollY();
+        if (y < 0 || y >= layout.getHeight()) return null;
+        int line = layout.getLineForVertical((int) y);
+        int start = layout.getLineStart(line), end = layout.getLineVisibleEnd(line);
+        for (HindiSpan span : text.getSpans(start, end, HindiSpan.class)) {
+            int from = Math.max(start, text.getSpanStart(span));
+            int to = Math.min(end, text.getSpanEnd(span));
+            while (from < to && Character.isWhitespace(text.charAt(from))) from++;
+            while (from < to && Character.isWhitespace(text.charAt(to - 1))) to--;
+            if (from < to && highlight.boundsForLine(layout, from, to, line, bounds)
+                    && bounds.contains(x, y)) return span;
+        }
+        return null;
+    }
+
+    @android.annotation.SuppressLint("ClickableViewAccessibility")
+    private void installHindiWordTouches(Context context) {
+        GestureDetector gestures = new GestureDetector(context, new GestureDetector.SimpleOnGestureListener() {
+            private final RectF bounds = new RectF();
+            private HindiSpan pressed;
+
+            @Override public boolean onDown(MotionEvent event) {
+                pressed = hindiSpanAt(event, bounds);
+                return true;
+            }
+            @Override public boolean onSingleTapUp(MotionEvent event) {
+                if (pressed != null && pressed == hindiSpanAt(event, bounds)) pressed.onClick(translation);
+                return true;
+            }
+            @Override public void onLongPress(MotionEvent event) {
+                if (pressed == null || pressed != hindiSpanAt(event, bounds)) return;
+                translation.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS);
+                Target target = pressed.target;
+                selection.choose(LinkedAyahTranslation.this, target.passage.wordAt(target.link.firstWord), false, true);
+            }
+        });
+        translation.setOnTouchListener((view, event) -> {
+            gestures.onTouchEvent(event);
+            return true;
+        });
     }
 
     @android.annotation.SuppressLint("ClickableViewAccessibility")
