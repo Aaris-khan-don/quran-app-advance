@@ -838,6 +838,33 @@ public class ReaderHitTest {
         verifyTraversal(1, 1, 2, 141, 148, 2522, 4, 360);
     }
 
+    @Test public void reviewedJuzTwoPhrasesSelectTheirHindiWords() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(2,151,6,p("भेजा, जो", "जो"),p("पढ़कर सुनाता है")),
+                o(2,163,4,p("कोई"),p("नहीं")),
+                o(2,185,6,p("क़ुरआन"),p("यह लोगों", "यह")),
+                o(2,187,33,p("जब तक"),p("न लगे", "न")),
+                o(2,195,6,p("ख़ुद को"),p("डालो")),
+                o(2,196,7,p("रोक दिए जाओ तो", "तो"),p("जो आसानी से मिल सके", "जो"),p("पेश करो")),
+                o(2,210,16,p("लौटाए जाते हैं")),
+                o(2,217,47,p("बेकार हो जाते हैं")),
+                o(2,218,6,p("छोड़ा और", "और"),p("संघर्ष किया")),
+                o(2,222,20,p("तुम्हें हुक्म दिया है")),
+                o(2,233,11,p("और बच्चे के पिता", "और"),p("पिता पर", "पर"),p("इंतज़ाम करने की ज़िम्मेदारी है")),
+                o(2,234,5,p("पत्नियाँ छोड़", "पत्नियाँ"),p("वे पत्नियाँ")),
+                o(2,237,11,p("तो आधा दो")),
+                o(2,239,3,p("तो पैदल"),p("नमाज़ पढ़ लो")),
+                o(2,239,5,p("सवारी पर ही नमाज़ पढ़ लो")),
+                o(2,250,3,p("जालूत"),p("के सामने")),
+                o(2,252,4,p("जो हम"),p("पढ़कर सुनाते हैं"))
+        ));
+    }
+
+    @Test public void productionTapsForEveryJuzTwoWord() throws Exception {
+        verifyTraversal(2, 142, 2, 252, 111, 2579, 0, 510);
+        verifyTraversal(2, 142, 2, 252, 111, 2579, 0, 360);
+    }
+
     private static int verifyHindiTouches(LinkedAyahTranslation linked, List<ReadingAlignment.Clause> body,
             List<ReadingAlignment.Clause> opening, List<ContentStore.Word> words, int width) throws Exception {
         TextView view = (TextView) privateField(linked, "translation");
@@ -913,6 +940,7 @@ public class ReaderHitTest {
         Appearance theme = new Appearance();
         theme.reducedEffects = true;
         boolean firstJuzOnly = firstSurah == 1 && firstAyah == 1 && lastSurah == 2 && lastAyah == 141;
+        boolean secondJuzOnly = firstSurah == 2 && firstAyah == 142 && lastSurah == 2 && lastAyah == 252;
         int hindiTouches = 0;
         int ayahCount = 0, bodyCount = 0, openingCount = 0, localGroupNotes = 0;
         try (var source = Files.lines(REPO.resolve("source-vault/tanzil/quran-uthmani.txt"))) {
@@ -933,7 +961,7 @@ public class ReaderHitTest {
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, text, words, body, opening, theme,
                         false, (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold), badFallback);
                 assertNotNull(ayah.id, linked);
-                if (firstJuzOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width);
+                if (firstJuzOnly || secondJuzOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width);
                 TextView note = (TextView) privateField(linked, "note");
                 TextView gloss = (TextView) privateField(linked, "gloss");
                 RoundedTextHighlight geometry = new RoundedTextHighlight(context);
@@ -982,6 +1010,7 @@ public class ReaderHitTest {
             }
         }
         if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5359, hindiTouches);
+        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5504, hindiTouches);
         assertEquals(expectedAyahs, ayahCount);
         assertEquals(expectedBody, bodyCount);
         assertEquals(expectedOpening, openingCount);
