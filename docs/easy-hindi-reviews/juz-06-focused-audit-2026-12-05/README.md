@@ -2,6 +2,9 @@
 
 Reviewed on 2026-12-05 against merged `main` at
 `95b67fef0f83d72e354d18587353e4b4fa6b6454`.
+The final branch also integrates the subsequently merged Para 4 work at
+`be03e5016c0f2157ac2596124aa7330d54e8510e`. Para 6's before-rows are identical
+at both baselines; its reviewed after-rows are unchanged by that integration.
 
 The scope is **Para/Juz 6 only: An-Nisa 4:148–176 and Al-Ma'idah 5:1–81**.
 The complete range contains **110 ayahs and 2,503 numbered Arabic words**.
@@ -21,11 +24,13 @@ Only **5:1** changes the main Hindi sentence: `बताया जाएगा` 
 The corresponding clause, short meaning and explanatory note agree with that
 reading. All teacher summaries are preserved. The other 109 main Hindi
 sentences in this para, canonical Arabic, archived reference editions and
-**all 6,126 out-of-scope ayahs** keep their existing content.
+**all 6,126 out-of-scope ayahs** keep the content of the integrated main baseline,
+including its Para 4 corrections.
 
 The reader uses the existing geometry-based Hindi touch handler for this para.
 The code change adds only 4:148–176 and 5:1–81 to the previously enabled ranges.
-Edition metadata is 1.3.8 and preserves the earlier focused Para 3 audit.
+Edition metadata is 1.3.9 and preserves the earlier focused Para 4 and Para 3
+audits. The integration retains all 32 native test methods from both branches.
 
 ### Reproduced touch-routing defect
 
@@ -114,13 +119,16 @@ and actual `MotionEvent` touches. Arabic text is 48sp.
 | Independent Hindi-letter expectations | 118, including all 45 changed selections and retained controls |
 | Independent base/context/note cases | 6 |
 | Short Hindi word regression | Tap, hold, whitespace and collapsed/expanded layouts at both widths |
+| Integration regression | Retained Para 4 Hindi boundary tap/hold case rerun with the merged handler |
 | Hindi build and structural validation | Complete pack; no missing ayahs or pending clauses |
 | Existing validation regression suite | 51 tests |
 | Scope protection | 6,126 outside ayahs and 357 other protected files unchanged |
 
-The final native suite passed **4 methods, with 0 failures, errors or skipped
+The final native suite passed **5 methods, with 0 failures, errors or skipped
 tests**. Its runtime inputs and executed test source were unchanged during the
-run; the audit verifier checks all 169 recorded input hashes against this tree.
+run; the audit verifier checks all 170 recorded final input hashes against this tree.
+The original four-method run and its 169 input hashes are preserved separately
+in `verification.json` as `preIntegrationNative`.
 
 The additional whole-project `tools/check.py` run passed the content identity
 checks, including all 31,180 archived translation texts and footnotes, then
@@ -156,14 +164,16 @@ Prepare a fresh temporary harness using the
 ```bash
 mvn -f "$AARIS_NATIVE_WORK/pom.xml" -B \
   -Daaris.repo="$AARIS_REPO" \
-  '-Dtest=ReaderHitTest#productionTapsForEveryJuzSixWord+juzSixShortHindiWordTapAndHoldKeepExactTargets+reviewedJuzSixLiteralTargetsKeepCompleteContext+juzSixReviewedBaseMeaningsAndNotesStayVisible' \
+  '-Dtest=ReaderHitTest#productionTapsForEveryJuzSixWord+juzSixShortHindiWordTapAndHoldKeepExactTargets+reviewedJuzSixLiteralTargetsKeepCompleteContext+juzSixReviewedBaseMeaningsAndNotesStayVisible+juzFourHindiBoundaryTapsAndHoldKeepExactTargets' \
   test
 ```
 
 The audit verifier checks literal character selections, complete Arabic word
 coverage, source/runtime/export agreement, exact final row receipts, manifest
-hashes and out-of-scope preservation. It compares against the pinned baseline
-without fetching or rewriting files. [Reading coverage](reading-log.json),
+hashes and out-of-scope preservation. It compares against the pinned integration
+baseline and proves Para 6's baseline rows agree with the initial review, without
+fetching or rewriting files. [Integration review](integration-review.json),
+[reading coverage](reading-log.json),
 [literal cases](literal-cases.json), and [base/note cases](note-cases.json)
 are included beside it.
 

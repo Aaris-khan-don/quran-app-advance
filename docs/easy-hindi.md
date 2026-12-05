@@ -36,6 +36,22 @@ respected. The source editions remain separately attributed and available. If a
 reading asset is invalid or a row cannot be read, any displayed source fallback
 keeps its own edition attribution.
 
+Version 1.3.9 completes the focused **Para 6** review of **4:148–5:81**:
+110 ayahs, 2,503 numbered Arabic words and four opening words. It fixes the
+short Hindi word touch defect and improves 45 selections across 28 ayahs,
+with 46 word-meaning/note records refined. Only 5:1 changes the main sentence,
+clarifying the recitation sense as **पढ़कर सुनाया जाएगा**. Independent reviews,
+118 literal selection cases and native touch tests support the corrections.
+The integrated edition retains the Para 4 improvements below.
+[Para 6 review, corrections and native verification](easy-hindi-reviews/juz-06-focused-audit-2026-12-05/README.md).
+
+Version 1.3.8 completes the focused **Para 4** review of **3:93–4:23**:
+131 ayahs, 2,506 numbered Arabic words and four opening words. It fixes Hindi
+word touch routing in this range and improves 41 selections across 32 ayahs,
+with word meanings and notes checked against Arabic and stored translations.
+All full Hindi sentences and all out-of-scope ayahs remain unchanged.
+[Para 4 review, corrections and native verification](easy-hindi-reviews/juz-04-focused-audit-2026-12-05/README.md).
+
 ## Reader behavior
 
 The normal reader shows a continuous Hindi paragraph. Tapping an Arabic word or

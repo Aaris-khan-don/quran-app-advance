@@ -14,7 +14,8 @@ from pathlib import Path
 import subprocess
 import sys
 
-BASE = '95b67fef0f83d72e354d18587353e4b4fa6b6454'
+REVIEW_BASE = '95b67fef0f83d72e354d18587353e4b4fa6b6454'
+BASE = 'be03e5016c0f2157ac2596124aa7330d54e8510e'
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 SCOPE = tuple([f'4:{n}' for n in range(148, 177)] + [f'5:{n}' for n in range(1, 82)])
@@ -44,8 +45,8 @@ def row_sha(row):
     return sha(json.dumps(row, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode())
 
 
-def old_bytes(path):
-    return git('show', f'{BASE}:{path}')
+def old_bytes(path, commit=BASE):
+    return git('show', f'{commit}:{path}')
 
 
 def changed_selections(before, after):
@@ -64,6 +65,9 @@ def main():
     require(git('rev-parse', f'{BASE}^{{commit}}').decode().strip() == BASE,
             'Pinned baseline commit is not available')
     verification = json.loads((HERE / 'verification.json').read_text())
+    require(verification['baselineCommit'] == REVIEW_BASE
+            and verification['integrationBaseCommit'] == BASE,
+            'Semantic review and integration baselines differ from the pinned commits')
     cases = json.loads((HERE / 'literal-cases.json').read_text())
     receipt = json.loads((HERE / 'reading-log.json').read_text())
     corrections = json.loads((HERE / 'corrections.json').read_text())
@@ -99,12 +103,17 @@ def main():
             path = f'{directory}/{filename}'
             old = decoder.row_index(json.loads(old_bytes(path)), surah, layer == 'runtime')
             new = decoder.row_index(json.loads((ROOT / path).read_bytes()), surah, layer == 'runtime')
+            initial = decoder.row_index(json.loads(old_bytes(path, REVIEW_BASE)), surah,
+                                        layer == 'runtime')
             require(list(old) == list(new), f'{path}: coordinates or order changed')
             for ref, row in new.items():
                 if ref not in SCOPE:
                     require(row == old[ref], f'Out-of-scope ayah changed: {layer} {ref}')
-                elif row != old[ref]:
-                    changed[layer].append(ref)
+                else:
+                    require(old[ref] == initial[ref],
+                            f'Para 6 baseline changed during integration: {layer} {ref}')
+                    if row != old[ref]:
+                        changed[layer].append(ref)
             current[layer].update(new)
             previous[layer].update(old)
 
@@ -170,15 +179,20 @@ def main():
                           'report': str(HERE.relative_to(ROOT)) + '/README.md'}.items():
         require(manifest['latestAudit'].get(key) == expected, f'Wrong latest audit {key}')
     require(manifest['ayahCount'] == 6236, 'Complete Quran count changed')
+    require(manifest['version'] == '1.3.9'
+            and manifest['priorFocusedJuzFourAudit']['juzRange'] == [4, 4]
+            and manifest['priorFocusedJuzThreeAudit']['juzRange'] == [3, 3],
+            'Integrated edition must retain earlier focused audit metadata')
     native = verification['native']
     require(verification['nativeFinalStatus'] == 'PASS' and native['inputsStableAcrossFinalRun']
             and native['preparedInputsAndExecutedTestMatchWorkingTree'], 'Native run was not stable and complete')
     run = native['finalNativeRun']
-    require((run['tests'], run['failures'], run['errors'], run['skipped']) == (4, 0, 0, 0),
+    require((run['tests'], run['failures'], run['errors'], run['skipped']) == (5, 0, 0, 0),
             'Final native test outcome differs')
     require({m['name'] for m in run['methods']} == {
         'productionTapsForEveryJuzSixWord', 'juzSixShortHindiWordTapAndHoldKeepExactTargets',
-        'reviewedJuzSixLiteralTargetsKeepCompleteContext', 'juzSixReviewedBaseMeaningsAndNotesStayVisible'},
+        'reviewedJuzSixLiteralTargetsKeepCompleteContext', 'juzSixReviewedBaseMeaningsAndNotesStayVisible',
+        'juzFourHindiBoundaryTapsAndHoldKeepExactTargets'},
         'Final native methods differ')
     for path, expected in native['finalInputSha256'].items():
         require(sha((ROOT / path).read_bytes()) == expected, f'Native input changed after final run: {path}')
@@ -186,7 +200,8 @@ def main():
         require(sha((ROOT / path).read_bytes()) == expected, f'Prepared production source differs: {path}')
     require(sha((HERE.parent / 'native-reader/ReaderHitTest.java').read_bytes())
             == run['executedTestSourceSha256'], 'Executed native test differs from the committed test')
-    print(json.dumps({'result': 'PASS', 'baseCommit': BASE, 'ayahs': 110, 'bodyWords': 2503,
+    print(json.dumps({'result': 'PASS', 'baseCommit': BASE, 'initialReviewBaseCommit': REVIEW_BASE,
+                      'ayahs': 110, 'bodyWords': 2503,
                       'openingWords': 4, 'changedAyahsByLayer': {k: len(v) for k, v in changed.items()},
                       'changedWordSelections': len(changed_targets), 'literalCases': len(cases),
                       'changedMainTextRefs': prose_changes, 'changedSummaryRefs': summary_changes,
