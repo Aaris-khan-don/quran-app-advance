@@ -1,0 +1,28 @@
+{
+  "status": "CHECKPOINT_PASS",
+  "scope": "9:93–12:20",
+  "literalTapCases": 864,
+  "authoredExactPopupCases": 122,
+  "originalNoteTapObligations": 1202,
+  "junitTests": 2,
+  "failures": 0,
+  "errors": 0,
+  "fullBatchComplete": false,
+  "physicalDeviceTest": false,
+  "leadApprovedDecisionsAtRun": 348,
+  "groupedMeaningsScopeAtRun": "12:40",
+  "verification": "Actual production Android reader with API35 native graphics and MotionEvent taps. Independent literal spans, visible popup text and original-note reachability. A subsequently identified12:10 omitted-object popup addendum remains pending; these are targeted regression checks, not a claim of final batch acceptance.",
+  "runtimeSha256": {
+    "app/src/main/assets/easy-hindi/009.json": "45ec4caad95ccde4eb97d83a7cc5b598f1e5ee865f6ae6bff4dce2eac65b98f4",
+    "app/src/main/assets/easy-hindi/010.json": "92165ca6f4b7fd085c901817e2a1dee5fe46187d9144aea45b8510f0751703a1",
+    "app/src/main/assets/easy-hindi/011.json": "785437dc1bc74182e5303fcd1c5bdeebfe02c9d3825fdb9971ed93cbb8b1d73c",
+    "app/src/main/assets/easy-hindi/012.json": "0b6a1aca13886b926f8323ee81d4b8c569a66dd2f4fc7b4aeaba8b5306346458"
+  },
+  "fixtureSha256": {
+    "literal-oracles.json": "ec9e68010475bf91cd850e36063643ce8fd1054cf3eda0a38af86884151cfa53",
+    "original-note-oracles.json": "426afe3dd600f61ed6b833c69532ef0c89dbdfeb1610d0cad75b3f1b77fd72f6"
+  },
+  "harnessSha256": "6a9ec6254c1a059cb31109bc520d808fd588478c11d62ce9be21fb689e49f072",
+  "logSha256": "b41f26acf9077067d91aa3381598732404e7d620cffe44990c82f72d1817a281",
+  "approvedDecisionsSha256": "325f2df4d2330dbedafef759be3df1351018bfdd4a97e0899bb5dcac61206219"
+}

@@ -22,6 +22,14 @@ This work starts from main commit `9d4d14ec4e645fd2a61eac58c441443a153f8c07`, af
 
 - `checkpoints/through-011-123-popups/`: 821 exact Hindi phrase cases, 79 visible popup expectations and 1,146 original-note tap obligations pass through the end of Hud. The tested code has 314 explicit decisions in 195 ayahs, with source review through 12:20; the next mapping/native checkpoint is still in progress. All 50 Hindi validation tests pass. This is not full-batch acceptance.
 
+- `checkpoints/through-012-020-popups/`: 864 exact phrase, 122 visible popup and 1,202 original-note checks pass on the 348-decision code state. Subsequent narrow contextual-popup addenda remain open; source review extends 12:40 and this checkpoint does not represent final batch acceptance.
+
+- `checkpoints/through-012-040-popups/`: 958 exact phrase, 216 visible popup and 1,286 original-note checks pass on the 353-decision code state through 12:40. Both auditors have closed309 sequential ayahs; the requested full batch remains in progress.
+
+- `checkpoints/through-012-065-popups/`: 1,017 exact phrase, 275 visible popup and 1,363 original-note checks pass on the 378-decision code state through 12:65. Both auditors have closed 334 sequential ayahs / 5,525 body words. The full requested batch remains in progress.
+
+- `checkpoints/through-012-087-popups/`: 1,087 exact phrase, 345 visible popup and 1,459 original-note checks pass on the 410-decision code state through 12:87. Both auditors have closed 356 ayahs / 5,908 words; source review extends through 12:111, whose proposals are not included in this tested checkpoint. Full batch remains in progress.
+
 The two auditors work separately; the lead cross-checks every proposed correction. Addenda explicitly record subsequently discovered omissions. Native traversal checks the real reader behavior; semantic judgments require the source reviews and independent phrase expectations as well.
 
 ## Completion gate

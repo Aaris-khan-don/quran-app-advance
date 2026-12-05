@@ -30,7 +30,7 @@ AUTHORED_SURAHS = tuple(surah for surah in SURAHS if surah != 1)
 AYAH_COUNT = sum(COUNTS.values())
 AUTHORED_AYAH_COUNT = AYAH_COUNT - COUNTS[1]
 # Keep later ayahs on their current reader data until their member notes are reviewed.
-GROUPED_WORD_MEANINGS_END = (12, 20)
+GROUPED_WORD_MEANINGS_END = (12, 87)
 BANNED = ('तथा','यद्यपि','तनिक','किंतु','परंतु','कदापि','अत्यंत','सचेत','निश्चय ही',
           'पश्चात','क्षमा','दयालु','संदेह','परोक्ष निंदा','संबंधी','अग्नि','गगन','ग्रंथ')
 HEAVY = re.compile(r'(?<![\w\u0900-\u097f])(?:'+'|'.join(map(re.escape,BANNED))+r')(?![\w\u0900-\u097f])')

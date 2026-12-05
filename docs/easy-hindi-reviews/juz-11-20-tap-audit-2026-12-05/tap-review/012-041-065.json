@@ -1,0 +1,107 @@
+{
+  "reviewer": "tap_mapping_auditor",
+  "scope": "12:41–12:65",
+  "sourceCommit": "9d4d14ec4e645fd2a61eac58c441443a153f8c07",
+  "reviewedRefs": [
+    "12:41",
+    "12:42",
+    "12:43",
+    "12:44",
+    "12:45",
+    "12:46",
+    "12:47",
+    "12:48",
+    "12:49",
+    "12:50",
+    "12:51",
+    "12:52",
+    "12:53",
+    "12:54",
+    "12:55",
+    "12:56",
+    "12:57",
+    "12:58",
+    "12:59",
+    "12:60",
+    "12:61",
+    "12:62",
+    "12:63",
+    "12:64",
+    "12:65"
+  ],
+  "wordCount": 380,
+  "method": "Every Arabic token, full Jalandhari Urdu, unchanged Hindi and actual original runtime highlight/gloss/base/note read sequentially. Independently compared all17 lead and8 source clause decisions. After rebuild, reread all25 complete runtime rows and all individual/group notes. Literal selected text and popup expectations independently authored from this reading; original-note inventory is a separate preservation invariant.",
+  "acceptedFindings": [
+    "41 passive decision no longer owns resumed उसका; relative17 keeps जिस/उसका, and explicit locative pronoun18 shares full जिस बात के बारे में.",
+    "43 finite dream seeing includes actual first-person subject, supplied dream clarification and both written repetitions of देखता हूँ. Conditional auxiliary and complete interpreting predicate share appropriate existing person and copula.",
+    "45 first-person informing verb shares मैं.46 repeated about-relation is reachable on the same preposition; returning and knowing finite verbs share corresponding actual subjects.",
+    "47 harvest verb keeps complete contextual तुम अनाज काटो; relative जो moves from eating verb to मिमा. Exception note preserves the original explanation and honestly identifies निकालना as Hindi clarification, not a separate Arabic verb.",
+    "48 broken broad groups separated into severe years, complete consumption metaphor, relative food object, storing, recipient, exception, quantity and protection. Previously missing खप जाएगा restored. Exception outcome बस बचेगा has an explicit contextual note; no Hindi text rewritten.",
+    "50/51 question and affair noun separately expressed.51 praise formula split into purity and Allah name while full-formula note stays visible on both. Indefinite कोई and बुराई noun separate, first-person confession shares only मैंने rather than emphatic ही.",
+    "52 first-person betrayal includes actual same मैंने and its own object, keeping negation separate.53 exception and relative/resumed person split; truthful note preserves understanding of supplied explanatory outcome इससे बच जाता है without assigning it as an invented lexical meaning.",
+    "55 true appointment-over construction retained as a complete group, actual popup naturalized to मुझे ज़िम्मेदारी दे दीजिए, and both member bases/notes explain why isolated की is not a standalone meaning.",
+    "56 respectful residing subject and first-person granting subject correctly shared.57 finite taqwa retains full अल्लाह से डरकर बुराई से बचते रहे, with past auxiliary still reachable separately.",
+    "59 previously unlinked same-father explanatory clause restored to genuine origin+father relation, while brother and your relation separate. Finite complete-measure verb receives its actual first-person मैं.",
+    "60 future negative availability includes existing मिलेगा while grain noun remains separate.",
+    "62 finite recognition, return-home and later return share their corresponding same-person वे; the two explicit pronoun occurrences are individually anchored in tests.",
+    "64 past first-person trust receives natural actual popup मैंने तुम पर भरोसा किया था and an explicit omitted-subject note. Exact written Hindi stays unchanged; wrong-case present मैं is not copied.",
+    "65 finding shares correct ergative उन्होंने; protecting and increasing share actual हम. Additional-quantity popup naturally reads और हम ज़्यादा लाएँगे while both literal और spans remain exact."
+  ],
+  "reviewCorrections": [
+    {
+      "ref": "12:64",
+      "finding": "I initially suggested sharing existing मैं3 into past security/trust verb7. Source auditor correctly challenged the Hindi case: this past transitive construction requires मैंने. I explicitly withdrew the proposed sharing before application; parent agreed. Final popup-only correction and note preserve the original full span without wrong-case borrowing."
+    },
+    {
+      "refs": [
+        "12:51",
+        "12:62"
+      ],
+      "finding": "I initially suggested moving supplied consequent तब/तो or unowned conjunction bridge merely for correlative consistency. Source and lead could not establish a definite defect under the certainty threshold. I withdrew those reallocations; exact existing bridge ownership retained and literal cases protect it."
+    },
+    {
+      "ref": "12:55",
+      "finding": "Retained genuine appointment phrase rather than force a preposition-only Hindi fragment. Only natural popup and explicit member explanation changed; full action highlight preserved."
+    }
+  ],
+  "qualifiedRetentions": [
+    "41 initial أما أحدكما minimal topic construction retained;42 human-master versus divine-rab explanations and all prison-duration details read and retained.",
+    "44 unspoken demonstrative emphasis and nominal knowledge phrase retained; no new Hindi copula inserted.",
+    "47 निकालना and53 इससे बच जाता है remain honest supplied Hindi explanations, explicitly distinguished from a single Arabic word meaning.",
+    "49 rain-relief and juice-pressing contextual meanings retained.54/55 complete nominal dignity/trust/knowledge descriptions do not receive automatic subject/coplanar additions.",
+    "59 origin+father explanatory phrase remains genuinely grouped; not flattened into artificial one-word correspondences.",
+    "61/63 guarding/doing nominal predicates remain complete as written; no automatic pronoun copies solely because a neighboring subject exists."
+  ],
+  "noCertainDefectRefs": [
+    "12:42",
+    "12:44",
+    "12:49",
+    "12:54",
+    "12:58",
+    "12:61",
+    "12:63"
+  ],
+  "noteChecks": "All77 additional original non-generic per-position notes actually inspected, including human-master explanations at41/42/50, divine-rab distinction50, grain-ear meanings43/46, grain-allocation meanings60/63 and original exception notes47/64. Zero missing after current rebuild among1363 obligations.",
+  "coverageCheckpoint": {
+    "actualSequentialAyahs": 334,
+    "actualSequentialBodyWords": 5525,
+    "through": "12:65",
+    "nextReceiptScopeBegins": "12:66"
+  },
+  "literalEvidence": {
+    "newPhraseCases": 59,
+    "newVisiblePopupLiterals": 59,
+    "combinedPhraseCases": 1017,
+    "combinedPopupLiterals": 275,
+    "expandedTextPieces": 1572,
+    "invalidAnchors": 0
+  },
+  "preservationEvidence": {
+    "newPerPositionOriginalNotes": 77,
+    "combinedPerPositionOriginalNotes": 1363,
+    "uniqueNotes": 128,
+    "compiledMissing": 0,
+    "evidence": "restored-original-notes-through-012-065.json"
+  },
+  "nativeStatusAtReceipt": "Lead reported prior958 phrase/216 popup/1286 note native gate passed through12:40. New1017/275/1363 fixture snapshot awaits parent execution at378 decisions. No physical-device claim."
+}
