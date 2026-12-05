@@ -36,6 +36,13 @@ respected. The source editions remain separately attributed and available. If a
 reading asset is invalid or a row cannot be read, any displayed source fallback
 keeps its own edition attribution.
 
+Version 1.3.8 completes the focused **Para 4** review of **3:93–4:23**:
+131 ayahs, 2,506 numbered Arabic words and four opening words. It fixes Hindi
+word touch routing in this range and improves 41 selections across 32 ayahs,
+with word meanings and notes checked against Arabic and stored translations.
+All full Hindi sentences and all out-of-scope ayahs remain unchanged.
+[Para 4 review, corrections and native verification](easy-hindi-reviews/juz-04-focused-audit-2026-12-05/README.md).
+
 ## Reader behavior
 
 The normal reader shows a continuous Hindi paragraph. Tapping an Arabic word or

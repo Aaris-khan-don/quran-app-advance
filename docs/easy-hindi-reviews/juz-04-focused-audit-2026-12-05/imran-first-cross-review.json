@@ -1,0 +1,100 @@
+{
+  "reviewer": "para4_nisa",
+  "reviewedProposal": "para4_imran_first",
+  "baselineCommit": "95b67fef0f83d72e354d18587353e4b4fa6b6454",
+  "verdict": "ACCEPT_ALL_PROPOSED_ROWS",
+  "reviewedChangedRows": [
+    "3:97",
+    "3:101",
+    "3:105",
+    "3:106",
+    "3:107",
+    "3:112",
+    "3:118",
+    "3:125",
+    "3:134"
+  ],
+  "changedRowCount": 9,
+  "literalCasesReviewed": 26,
+  "issues": [],
+  "method": "Independently read each changed full Arabic/Hindi row, summary, complete before/after changed clause links and Hindi spans, base overrides and new notes; compare stored Saheeh and Hindi Omari; inspect 26 authored literal cases and six retained-control ayahs. Read stored Jalandhari at3:140 and targeted primary Corpus morphology.",
+  "focusedFindings": [
+    {
+      "ref": "3:97",
+      "verdict": "accepted",
+      "reason": "Hajj noun13 selects हज करे. The explicit house14 owns उस घर and its Hindi correlative उसका. Ilayhi17 carries both direction and pronoun, so sharing existing उस घर plus तक is accurate. All shares stay in the original clause."
+    },
+    {
+      "ref": "3:101",
+      "verdict": "accepted",
+      "reason": "Wa-antum is circumstantial while plus second-person pronoun. In the preserved Hindi passive sentence the one तुम्हें realizes the person together with alaykum. Shared selection is justified; base remains जबकि तुम and note explains Hindi case."
+    },
+    {
+      "ref": "3:125",
+      "verdict": "accepted",
+      "reason": "The instrumental preposition is the bi prefix on five11. Removing से from min+angels13–14 and assigning it to11 correctly separates the numeral-preposition from the partitive/category group. Complete sentence unchanged."
+    },
+    {
+      "ref": "3:105;3:106;3:107;3:112",
+      "verdict": "accepted",
+      "reason": "Reviewed shared emphatic/pronominal/possessive Hindi fragments restore source pronouns while deterministic primary Hindi owner and negation remain intact."
+    },
+    {
+      "ref": "3:118;3:134",
+      "verdict": "accepted",
+      "reason": "Mouth/speech and restraining/swallowing-anger literal-versus-idiom notes are accurate and do not rewrite accepted Hindi."
+    },
+    {
+      "ref": "3:140",
+      "verdict": "retained",
+      "reason": "Existing witness interpretation is explicitly documented and matches stored Jalandhari گواہ; differences from Omari/Saheeh battle-context martyr rendering are recorded, not silently changed."
+    }
+  ],
+  "sourceChecks": [
+    "source-vault/tanzil/quran-uthmani.txt",
+    "source-vault/translations/english_saheeh.json",
+    "source-vault/translations/hindi_omari.json",
+    "source-vault/translations/urdu_jalandhari.json:3:140",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(3:97:17)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(3:101:3)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(3:125:11)"
+  ],
+  "mechanicalChecks": {
+    "proseAndSummariesUnchanged": true,
+    "literalAnchorsUnique": true,
+    "literalSignificantCharacterSelectionsMatch": [
+      "3:97:13",
+      "3:97:14",
+      "3:97:17",
+      "3:101:3",
+      "3:101:5",
+      "3:105:11",
+      "3:105:12",
+      "3:106:7",
+      "3:106:9",
+      "3:107:2",
+      "3:107:4",
+      "3:112:22",
+      "3:112:23",
+      "3:125:11",
+      "3:125:13",
+      "3:125:14",
+      "3:118:19",
+      "3:134:6",
+      "3:115:5",
+      "3:115:6",
+      "3:126:2",
+      "3:140:20",
+      "3:142:7",
+      "3:143:7",
+      "3:145:15",
+      "3:145:21"
+    ]
+  },
+  "inputHashes": {
+    "para4-imran-first-proposed-rows.json": "af048d404d675b56d64182e3ea8da77fb37a5adbabf58c8dd1e67f473227450a",
+    "para4-imran-first-review.json": "ccc1ee343ff47a94c1860ae49e7346928378a29b2305873d4830eb53a15ab18c",
+    "para4-imran-first-literal-cases.json": "78dad71987640470ed2de6c2457eea58e6748155fcfad50e0b217c29492b5dab"
+  },
+  "limits": "AI independent source review and static expectations, not a human scholarly certificate or physical-phone test. No repository or proposal edits."
+}

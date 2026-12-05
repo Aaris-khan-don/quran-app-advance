@@ -1,0 +1,178 @@
+{
+  "reviewer": "para4_imran_first",
+  "baselineCommit": "95b67fef0f83d72e354d18587353e4b4fa6b6454",
+  "scope": {
+    "firstRef": "3:93",
+    "lastRef": "3:146",
+    "ayahs": 54,
+    "numberedArabicWords": 846,
+    "openingWords": 0
+  },
+  "method": "Read every ayah main Hindi/teacher summary, every Arabic word with base/context/note and exact selected Hindi, including repeated notes deduplicated in reading view. All 54 ayahs compared with archived English Saheeh and Hindi Omari. Targeted primary grammar source reads followed.",
+  "coverage": [
+    "3:93",
+    "3:94",
+    "3:95",
+    "3:96",
+    "3:97",
+    "3:98",
+    "3:99",
+    "3:100",
+    "3:101",
+    "3:102",
+    "3:103",
+    "3:104",
+    "3:105",
+    "3:106",
+    "3:107",
+    "3:108",
+    "3:109",
+    "3:110",
+    "3:111",
+    "3:112",
+    "3:113",
+    "3:114",
+    "3:115",
+    "3:116",
+    "3:117",
+    "3:118",
+    "3:119",
+    "3:120",
+    "3:121",
+    "3:122",
+    "3:123",
+    "3:124",
+    "3:125",
+    "3:126",
+    "3:127",
+    "3:128",
+    "3:129",
+    "3:130",
+    "3:131",
+    "3:132",
+    "3:133",
+    "3:134",
+    "3:135",
+    "3:136",
+    "3:137",
+    "3:138",
+    "3:139",
+    "3:140",
+    "3:141",
+    "3:142",
+    "3:143",
+    "3:144",
+    "3:145",
+    "3:146"
+  ],
+  "sourceFiles": [
+    "source-vault/tanzil/quran-uthmani.txt",
+    "source-vault/translations/english_saheeh.json",
+    "source-vault/translations/hindi_omari.json",
+    "source-vault/translations/urdu_jalandhari.json (3:140 targeted)"
+  ],
+  "findings": [
+    {
+      "ref": "3:97",
+      "words": [
+        13,
+        14,
+        17
+      ],
+      "kind": "highlight-and-base",
+      "reason": "House reference was bundled into pilgrimage while the attached pronoun in ilayhi selected only तक. Keep noun/reference on house and share its explicit realization with to-it.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(3:97:17)"
+    },
+    {
+      "ref": "3:101",
+      "words": [
+        3
+      ],
+      "kind": "highlight-and-base",
+      "reason": "The explicit second-person pronoun in wa-antum was missing from both local base and highlight; share the existing Hindi recipient without changing the passive sentence.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(3:101:3)"
+    },
+    {
+      "ref": "3:105",
+      "words": [
+        12
+      ],
+      "kind": "highlight-and-base",
+      "reason": "Complete for-them by sharing explicit उन्हीं, keeping its primary demonstrative owner.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(3:105:12)"
+    },
+    {
+      "ref": "3:106",
+      "words": [
+        9
+      ],
+      "kind": "highlight-and-base",
+      "reason": "Possessive suffix hum was absent from the selected faces; share the existing relative-possessive जिनके.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(3:106:9)"
+    },
+    {
+      "ref": "3:107",
+      "words": [
+        4
+      ],
+      "kind": "highlight-and-base",
+      "reason": "Possessive suffix hum was absent from the selected faces; share the existing relative-possessive जिनके.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(3:107:4)"
+    },
+    {
+      "ref": "3:112",
+      "words": [
+        22
+      ],
+      "kind": "highlight-and-base",
+      "reason": "Restore explicit hum in because-they through the existing shared वे; retain kana ownership and habitual tense.",
+      "source": "source-vault/tanzil/quran-uthmani.txt; source-vault/translations/english_saheeh.json"
+    },
+    {
+      "ref": "3:125",
+      "words": [
+        11,
+        13,
+        14
+      ],
+      "kind": "highlight-and-base",
+      "reason": "Instrumental से belongs to the bi prefix on five; it was owned exclusively by the min+angels group. Keep valid min+angels group for फ़रिश्तों and route से to word11.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(3:125:11)"
+    },
+    {
+      "ref": "3:118",
+      "words": [
+        19
+      ],
+      "kind": "base-note-clarification",
+      "reason": "Distinguish literal their mouths from valid contextual their speech; previous local-context base repeated बातों.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(3:118:19)"
+    },
+    {
+      "ref": "3:134",
+      "words": [
+        6
+      ],
+      "kind": "base-note-clarification",
+      "reason": "Distinguish restraining from the valid Hindi anger-swallowing idiom; preserve complete contextual selection.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(3:134:6)"
+    }
+  ],
+  "changedAyahs": 9,
+  "independentLiteralCases": 26,
+  "fullHindiAndTeacherSummariesUnchanged": true,
+  "notes": [
+    "3:140 witnesses/martyrs difference is already explicitly documented as a Jalandhari interpretation; confirmed archived Jalandhari says گواہ; preserved.",
+    "3:101 هُدِيَ is correctly passive; no semantic need to reassign the relative-correlative उसे.",
+    "Do not blanket-share every verb subject or break accepted negative-exception phrase groups.",
+    "Base-note clarifications at 3:118:19 and 3:134:6 preserve valid idiomatic full Hindi and all selection characters."
+  ],
+  "validation": "All proposed source rows and in-memory expanded rows pass check_row. Literal anchors unique; no repository edits performed.",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-003.json": "357651d6a06184ba7aaa76c569b193005519a51de0ba9da9b8068cca9c02814c",
+    "data/easy-hindi/003.json": "423b1ccf46e929501065b9f1b427d85815a3a28e50dc27257c9709430de83daf",
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/translations/english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439",
+    "source-vault/translations/hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a"
+  }
+}

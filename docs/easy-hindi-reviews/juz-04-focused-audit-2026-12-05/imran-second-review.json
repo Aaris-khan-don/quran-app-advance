@@ -1,0 +1,411 @@
+{
+  "scope": {
+    "firstRef": "3:147",
+    "lastRef": "3:200",
+    "ayahCount": 54,
+    "bodyWords": 1058,
+    "uniqueGeneratedWordNotesRead": 645
+  },
+  "method": "Read all Arabic/generated word meanings/notes/selected Hindi fragments, full Hindi prose/summaries and every source clause note; full stored Omari/Saheeh comparisons; targeted primary morphology checks.",
+  "findings": [
+    {
+      "ref": "3:147",
+      "words": [
+        10,
+        9
+      ],
+      "reason": "The suffix nā in dhunūbanā includes our; share the written हमारे instead of omitting its possessive. Explain lanā as to/for us, not a standalone possessive."
+    },
+    {
+      "ref": "3:193",
+      "words": [
+        14,
+        13
+      ],
+      "reason": "The suffix nā in dhunūbanā includes our; share the written हमारे instead of omitting its possessive. Explain lanā as to/for us, not a standalone possessive."
+    },
+    {
+      "ref": "3:151",
+      "words": [
+        8
+      ],
+      "reason": "Ashrakū means associated partners; the existing local-context base उन्होंने पूजा omits association. Retain the complete Hindi sentence and contextual reading, add the precise base and explanation."
+    },
+    {
+      "ref": "3:159",
+      "words": [
+        1
+      ],
+      "reason": "The base तो से was an unhelpful concatenation. Explain the connective and causal preposition, preserving the two existing highlighted fragments."
+    },
+    {
+      "ref": "3:164",
+      "words": [
+        16
+      ],
+      "reason": "Wa-yuʿallimuhum contains the object them; share the immediately preceding written उन्हें rather than showing only और सिखाता है."
+    },
+    {
+      "ref": "3:171",
+      "words": [
+        2
+      ],
+      "reason": "The prefixed bi in biniʿmatin loses the shared Hindi पर; include the existing postposition after bounty."
+    },
+    {
+      "ref": "3:172",
+      "words": [
+        3
+      ],
+      "reason": "Lillāh participates in the coordinated possessive पुकार; share की so the local selection retains the relation अल्लाह की."
+    },
+    {
+      "ref": "3:174",
+      "words": [
+        2
+      ],
+      "reason": "Biniʿmatin includes with a favor; include the common के साथ in its highlight."
+    },
+    {
+      "ref": "3:179",
+      "words": [
+        29
+      ],
+      "reason": "The preposition in billāh is absent from its Hindi selection; share the existing पर in the coordinated expression."
+    },
+    {
+      "ref": "3:180",
+      "words": [
+        20,
+        24
+      ],
+      "reason": "Bihi includes its pronoun: share जिस with में and teach उसमें. Separately replace the inaccurate base सब कुछ आख़िर for mīrāth with विरासत and explain the retained Hindi paraphrase."
+    },
+    {
+      "ref": "3:181",
+      "words": [
+        15
+      ],
+      "reason": "The attached hum in wa-qatlahum identifies their act of killing; include the written उन्होंने shared by the two coordinated acts."
+    },
+    {
+      "ref": "3:185",
+      "words": [
+        6
+      ],
+      "reason": "Tuwaffawna in this recompense clause should select the complete Hindi predicate तुम्हें पूरा बदला दिया जाएगा while keeping reward ownership on ujūrakum as well."
+    },
+    {
+      "ref": "3:186",
+      "words": [
+        12,
+        13
+      ],
+      "reason": "Wa-mina was reduced to conjunction और; transfer the exact से from alladhīna to the preposition while retaining the people/relative clause on alladhīna."
+    },
+    {
+      "ref": "3:187",
+      "words": [
+        11
+      ],
+      "reason": "Taktumūnahu includes the object it; share the written इसे from the preceding coordinated explain-it phrase."
+    },
+    {
+      "ref": "3:195",
+      "words": [
+        1,
+        2
+      ],
+      "reason": "Move the lexical दुआ in the response predicate to fa-istajāba; lahum means to/for them and must not teach their prayer as its standalone meaning. Preserve the full sentence."
+    }
+  ],
+  "changedAyahs": 15,
+  "literalCases": 27,
+  "fullParagraphsChanged": 0,
+  "teacherSummariesChanged": 0,
+  "sources": [
+    "source-vault/tanzil/quran-uthmani.txt",
+    "source-vault/translations/hindi_omari.json",
+    "source-vault/translations/english_saheeh.json"
+  ],
+  "targetedPrimaryChecks": [
+    "https://corpus.quran.com/wordmorphology.jsp?location=(3:151:8)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(3:159:1)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(3:180:24)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(3:195:1)"
+  ],
+  "validation": "Each proposed source row, enriched/refined row and generated expanded row passes check_row; independently authored literal cases match expected character sets. No repository files written.",
+  "reviewedRows": [
+    {
+      "ref": "3:147",
+      "bodyWords": 19,
+      "sourceRowSha256": "0b32306ea617ac5b9b7dabea9ef7216870151974ae0b059c2264f50f6e5dec08"
+    },
+    {
+      "ref": "3:148",
+      "bodyWords": 10,
+      "sourceRowSha256": "9c3b288f8b970ab198eda69b1e761e007f59c18e7bccec6b7bdb36d11d19e3dc"
+    },
+    {
+      "ref": "3:149",
+      "bodyWords": 12,
+      "sourceRowSha256": "dab7862f5a182b49c6dfed99db5099ae668bb3b4786101f03f0427a3a5684668"
+    },
+    {
+      "ref": "3:150",
+      "bodyWords": 6,
+      "sourceRowSha256": "8d2a50cc2c1a140b508a0dd21ab16894a49308798668bb3d857f9a94eb822657"
+    },
+    {
+      "ref": "3:151",
+      "bodyWords": 19,
+      "sourceRowSha256": "9811cafc147e88e9e708348c9ab2c131f2e58b19c2ef842a9b1ad8356fde9832"
+    },
+    {
+      "ref": "3:152",
+      "bodyWords": 40,
+      "sourceRowSha256": "621693edd63fc066da2aede02a132cabcfb99481d16f241e0087befa5d1a6d4b"
+    },
+    {
+      "ref": "3:153",
+      "bodyWords": 25,
+      "sourceRowSha256": "e7d1af42a0dd7f0d5250df6a3a101824c9ccdaa059a4686d6bff3a825a6d0206"
+    },
+    {
+      "ref": "3:154",
+      "bodyWords": 75,
+      "sourceRowSha256": "943d83ff89a8092be79a7a3d24dc4c92f0e07fc22a7d0827fb1669febd22d7f2"
+    },
+    {
+      "ref": "3:155",
+      "bodyWords": 21,
+      "sourceRowSha256": "1ad527559f722b05663ab1ad4ab11b3dc8cab81a2f94cb8195419622ee22e52b"
+    },
+    {
+      "ref": "3:156",
+      "bodyWords": 36,
+      "sourceRowSha256": "cf386c1e63f03619f509e7231a7736b161b9b7ef029916caf87ccd1fa5284105"
+    },
+    {
+      "ref": "3:157",
+      "bodyWords": 14,
+      "sourceRowSha256": "8d994aaa2afb13d9425675cf4fc5917b9ebc1f4f14fc591fc711fdfe16ddd63f"
+    },
+    {
+      "ref": "3:158",
+      "bodyWords": 7,
+      "sourceRowSha256": "661ff08005093d8aecfd0aee9f9b2e0aebd7255ab335d3be9df3871f8f60b53b"
+    },
+    {
+      "ref": "3:159",
+      "bodyWords": 30,
+      "sourceRowSha256": "0723a74b7854c676dcdde2cf3ca68f1f710b1baa41e1652d2244ccfac005b8a9"
+    },
+    {
+      "ref": "3:160",
+      "bodyWords": 18,
+      "sourceRowSha256": "86f4ff62220b2b259641607a1c7904208ba77d0aadd2fce7e4f5a10c49d034b4"
+    },
+    {
+      "ref": "3:161",
+      "bodyWords": 21,
+      "sourceRowSha256": "0d9227a55fc2d414b6378fbdabafb2112776199a80871fec0a3b92252c88d62b"
+    },
+    {
+      "ref": "3:162",
+      "bodyWords": 13,
+      "sourceRowSha256": "6508dfb3eb54476ada071d1ae487482794f4e3ee2d4ce245c90fad75d202505f"
+    },
+    {
+      "ref": "3:163",
+      "bodyWords": 8,
+      "sourceRowSha256": "0e60f88ba2e71300fc94bb6bb0ad6ff09a85535009e61100d8207ebefe5314df"
+    },
+    {
+      "ref": "3:164",
+      "bodyWords": 25,
+      "sourceRowSha256": "c0a68346a34272a9d4a5bd0dfdef6878cafbf19b6f925b72e47040d4a4ac9f07"
+    },
+    {
+      "ref": "3:165",
+      "bodyWords": 20,
+      "sourceRowSha256": "8ba93ec93a81d97403d3f5176fd7f224d728cc986d6951b4bc722171c25a8e8b"
+    },
+    {
+      "ref": "3:166",
+      "bodyWords": 9,
+      "sourceRowSha256": "3be0b8b889ba396dd93cfeadea9244cb66cb64deec1e848ec3e38bb88673b2fd"
+    },
+    {
+      "ref": "3:167",
+      "bodyWords": 33,
+      "sourceRowSha256": "b9dbe0036f954822d93686d0c85f03cc109b2fe16153b7c178f921d33edc9b82"
+    },
+    {
+      "ref": "3:168",
+      "bodyWords": 16,
+      "sourceRowSha256": "1984f4858cff64f54632dfceed709b046b1d49d89e4caebe1bdcf104b46155ed"
+    },
+    {
+      "ref": "3:169",
+      "bodyWords": 13,
+      "sourceRowSha256": "6b0fb98acbcda4215fda9e77824504f9fd2bfbbce9c69944cc5c7fc00380e44d"
+    },
+    {
+      "ref": "3:170",
+      "bodyWords": 19,
+      "sourceRowSha256": "a3d4061512f3d19d21d7febdd2aa6f7b1a65824d0f00ab67ac0d1d7c26f38ee9"
+    },
+    {
+      "ref": "3:171",
+      "bodyWords": 11,
+      "sourceRowSha256": "cc062137fb125aa69d2deb884d3eb871bc1981d2be33ba6f76c83b0353d9d715"
+    },
+    {
+      "ref": "3:172",
+      "bodyWords": 15,
+      "sourceRowSha256": "926bc48d0f9c6ccc05dac92d8b9de7eca65a4470b7c26943fd3acb500b53fa1d"
+    },
+    {
+      "ref": "3:173",
+      "bodyWords": 17,
+      "sourceRowSha256": "5789bb28531dcfd81bdddc6c81ad7089521909b7c4be061ddc147d45b047563a"
+    },
+    {
+      "ref": "3:174",
+      "bodyWords": 15,
+      "sourceRowSha256": "cfea8b3b38cbdc06febda653813c2924450174ae835613735352165d3395b04a"
+    },
+    {
+      "ref": "3:175",
+      "bodyWords": 11,
+      "sourceRowSha256": "f082a00e73fbb10adba12939354e11dc2af48d345ab19a10c4386cf523934922"
+    },
+    {
+      "ref": "3:176",
+      "bodyWords": 22,
+      "sourceRowSha256": "bd5f5bfe8d9f06b8e42be6e008e184d88d2e8f1acf444dc3d1d2eb156058d339"
+    },
+    {
+      "ref": "3:177",
+      "bodyWords": 12,
+      "sourceRowSha256": "d44932e44be2211079bfd4fa211f687fd49152dd966c160a0e4929d5f576561e"
+    },
+    {
+      "ref": "3:178",
+      "bodyWords": 17,
+      "sourceRowSha256": "a06230f4a33f39fa82d73c99d9d78b8c175c14b0b835721e982b81a9757bac19"
+    },
+    {
+      "ref": "3:179",
+      "bodyWords": 36,
+      "sourceRowSha256": "97f5763c4d516afe4eed4857a64bdc0b0a29608ef395952d3de9da226723bc9d"
+    },
+    {
+      "ref": "3:180",
+      "bodyWords": 30,
+      "sourceRowSha256": "1e5d434fd63cc2a419ceb3bfce70de018a3d2ea3d1031bcab5f35922a8b5aba0"
+    },
+    {
+      "ref": "3:181",
+      "bodyWords": 22,
+      "sourceRowSha256": "519050c263ac9a1ed1d3accc855fae937ade89c058c91e22fbbc1da4ba5513dd"
+    },
+    {
+      "ref": "3:182",
+      "bodyWords": 9,
+      "sourceRowSha256": "4d04b5e2f7599058157d7f37f11e3d9363af03ffc7566239f9ef68a41df5ee44"
+    },
+    {
+      "ref": "3:183",
+      "bodyWords": 28,
+      "sourceRowSha256": "cbca7182ac037b9e22f2e10160175d6c28e3706cda9c2cfcec343faf0536718c"
+    },
+    {
+      "ref": "3:184",
+      "bodyWords": 12,
+      "sourceRowSha256": "6235254197ac2f10a9e5378c5835498a3033dd618cd73a42b0e5478b4ab1bb58"
+    },
+    {
+      "ref": "3:185",
+      "bodyWords": 23,
+      "sourceRowSha256": "7c813afb95c0f639997a84540901eaa34a239694baa8c92e3538a9bb297dd931"
+    },
+    {
+      "ref": "3:186",
+      "bodyWords": 24,
+      "sourceRowSha256": "18e4d7670666a39cddf91e10a32221f3c2b7c42548fd16430de297deb25a78b5"
+    },
+    {
+      "ref": "3:187",
+      "bodyWords": 21,
+      "sourceRowSha256": "21bdac09e6a9287d1bf75776ea020755c7366ee1be5aab7cf73e0683c2c63f2f"
+    },
+    {
+      "ref": "3:188",
+      "bodyWords": 20,
+      "sourceRowSha256": "c5a59f2853e2889e1fa2213cef90b02fd9347eebe14d6b976639c7c878814955"
+    },
+    {
+      "ref": "3:189",
+      "bodyWords": 9,
+      "sourceRowSha256": "a6e96ae21ce9dffc2fcb0ddfbfc5bee118766b7382ea8eff4b44ef882976a26a"
+    },
+    {
+      "ref": "3:190",
+      "bodyWords": 11,
+      "sourceRowSha256": "064930e74e2f6d0ad523ff8a80a0592bf55764315400b2f8d0368785cf559a55"
+    },
+    {
+      "ref": "3:191",
+      "bodyWords": 21,
+      "sourceRowSha256": "a8d3344082aea1938c35ba9e7f072ea1b4070a9f4966c1c2b9356e756356ced0"
+    },
+    {
+      "ref": "3:192",
+      "bodyWords": 11,
+      "sourceRowSha256": "779bab848cb191b2509538e99dce350c291f36d3ec72e8123ffd3c8de27c9ce5"
+    },
+    {
+      "ref": "3:193",
+      "bodyWords": 20,
+      "sourceRowSha256": "7262c3bd9057f011c54b94dea77dfe7007043cb6ede543396a94b6b84ed254b6"
+    },
+    {
+      "ref": "3:194",
+      "bodyWords": 14,
+      "sourceRowSha256": "5fb745ff21f22cbdfa592d4cbe4170d1a80ab53bd71c7182004e2e725564da6c"
+    },
+    {
+      "ref": "3:195",
+      "bodyWords": 43,
+      "sourceRowSha256": "3140e6e55b39adcbacb78251df13559ea8ddde68adcf3d5194d30703c6c114a1"
+    },
+    {
+      "ref": "3:196",
+      "bodyWords": 7,
+      "sourceRowSha256": "52e9c17892960ef18af93670af5c3055add4e21a8087dc80c30d1e7890a6a929"
+    },
+    {
+      "ref": "3:197",
+      "bodyWords": 7,
+      "sourceRowSha256": "17ede5d65271c090a16e5f993703416041c22788e27122240a900d4d3038df64"
+    },
+    {
+      "ref": "3:198",
+      "bodyWords": 21,
+      "sourceRowSha256": "1370366f2659b878b1ebdca99138fbf18accf235fa21d81c0aa223104dcf1934"
+    },
+    {
+      "ref": "3:199",
+      "bodyWords": 30,
+      "sourceRowSha256": "560962f9efef21eb2bd3b55c78711b39541d58a68dd68ebf2a637eeba2281b89"
+    },
+    {
+      "ref": "3:200",
+      "bodyWords": 10,
+      "sourceRowSha256": "a7dda9a5c240d9bbbd934ad9be11cee406efa787e773d4b7fc1eb3dec088ba2d"
+    }
+  ],
+  "limits": "AI semantic review, not human scholarly certification. Native touch testing belongs to integrating parent; no physical device run in this subtask."
+}

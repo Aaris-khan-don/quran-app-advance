@@ -1,0 +1,254 @@
+{
+  "scope": {
+    "firstRef": "4:1",
+    "lastRef": "4:23",
+    "ayahs": 23,
+    "bodyWords": 602
+  },
+  "method": "Read every full ayah, teacher summary, word base/context meaning, non-template teaching note, source clause note, phrase group and primary/shared mapping; compare full stored Saheeh and Hindi Omari; primary Corpus morphology checks for ambiguous repairs.",
+  "sourceFiles": [
+    "source-vault/tanzil/quran-uthmani.txt",
+    "source-vault/translations/english_saheeh.json",
+    "source-vault/translations/hindi_omari.json",
+    "source-vault/easy-hindi/surah-004.json",
+    "data/easy-hindi/004.json"
+  ],
+  "fullProseChanges": 0,
+  "teacherSummaryChanges": 0,
+  "changedAyahs": 8,
+  "literalCases": 32,
+  "findings": [
+    {
+      "ref": "4:4",
+      "words": [
+        11,
+        13
+      ],
+      "issue": "Incomplete consent/adverb selection: nafsan selected only अपनी; hani-an omitted the shared से.",
+      "repair": "Share the existing खुशी से with 11 and final से with 13, retaining primary Hindi owners.",
+      "sources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:4:11)",
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:4:6)"
+      ]
+    },
+    {
+      "ref": "4:5",
+      "words": [
+        2,
+        3
+      ],
+      "issue": "Give was reduced to करो while हवाले was incorrectly included in the recipient noun.",
+      "repair": "Move हवाले from 3 to 2; keep the entire sentence unchanged.",
+      "sources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:5:2)"
+      ]
+    },
+    {
+      "ref": "4:12",
+      "words": [
+        53,
+        58,
+        60
+      ],
+      "issue": "Passive verb taught as bare noun विरासत; individual sibling taps did not show the maternal-sibling context already present in clause note.",
+      "repair": "Complete विरासत हो and expose the already chosen maternal-sibling interpretation in individual word notes.",
+      "sources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:12:53)",
+        "source-vault/translations/english_saheeh.json 4:12 footnote 167",
+        "existing source clause note and editorialNotes"
+      ]
+    },
+    {
+      "ref": "4:13",
+      "words": [
+        6
+      ],
+      "issue": "The common Hindi की in अल्लाह और उसके रसूल की बात was absent from the first coordinated object highlight.",
+      "repair": "Share the existing की with the Allah word without changing the second object or prose.",
+      "sources": []
+    },
+    {
+      "ref": "4:14",
+      "words": [
+        3
+      ],
+      "issue": "The common Hindi की in अल्लाह और उसके रसूल की बात was absent from the first coordinated object highlight.",
+      "repair": "Share the existing की with the Allah word without changing the second object or prose.",
+      "sources": []
+    },
+    {
+      "ref": "4:16",
+      "words": [
+        9
+      ],
+      "issue": "Base meaning उनका concealed the dual preposition-pronoun in an idiomatic Hindi rendering.",
+      "repair": "Keep idiomatic context उनका and explain the literal dual meaning उन दोनों से.",
+      "sources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:16:9)"
+      ]
+    },
+    {
+      "ref": "4:18",
+      "words": [
+        13
+      ],
+      "issue": "The subject suffix of تُبْتُ was omitted from its Hindi selection.",
+      "repair": "Share the written मैंने with the complete repentance verb.",
+      "sources": []
+    },
+    {
+      "ref": "4:23",
+      "words": [
+        4,
+        5,
+        6,
+        7,
+        28,
+        31,
+        32
+      ],
+      "issue": "Missing shared possessive suffixes, missing pronoun in with-them, and auxiliary takunu incorrectly taught as merely तुमने.",
+      "repair": "Share तुम्हारी and जिनके; represent the auxiliary/main-verb as a true phrase with individual notes and preserve separate negation.",
+      "sources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:23:28)",
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:23:31)",
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:23:32)"
+      ]
+    }
+  ],
+  "reviewedRetainedDecisions": [
+    "4:3 numerical alternatives two/three/four, not summation; fairness limitation preserved.",
+    "4:11 conventional two-or-more-daughters interpretation and all fractions preserved.",
+    "4:12 kalala means no child and no father; maternal-sibling clause and more than one sibling interpretation remain as recorded.",
+    "4:15–16 existing historical punishment language preserved; no modern ruling added.",
+    "4:22–23 marriage relationships and consummation-related stepdaughter condition checked against both comparison editions.",
+    "No categorical claim that the translation is infallible; this is AI source review, not human scholarly certification."
+  ],
+  "changedSourceRows": [
+    "4:4",
+    "4:5",
+    "4:12",
+    "4:13",
+    "4:14",
+    "4:16",
+    "4:18",
+    "4:23"
+  ],
+  "reviewedRows": [
+    {
+      "ref": "4:1",
+      "wordCount": 28,
+      "sha256": "a1eb648c0d8548f43684d2c6c73a41045a4e0160cf8f7d65257dca817fe72a5e"
+    },
+    {
+      "ref": "4:2",
+      "wordCount": 16,
+      "sha256": "e2ac4128370aafdd1a75c0bcbd2e52994af861f9e16497525b2b038352e25131"
+    },
+    {
+      "ref": "4:3",
+      "wordCount": 28,
+      "sha256": "9bbd63cdb32efe1f42efba9a0563fe12fa1868714674c6fc00c1aef21f1c7f3d"
+    },
+    {
+      "ref": "4:4",
+      "wordCount": 14,
+      "sha256": "a61d8bb8b3484bbba56ffcf49c220bfedde92bf1f113657993d3e388fe41bd99"
+    },
+    {
+      "ref": "4:5",
+      "wordCount": 16,
+      "sha256": "d49945be12afae38824e0d0c6694a9230a9165f36c063cf6c19dd9d0f8f551f5"
+    },
+    {
+      "ref": "4:6",
+      "wordCount": 37,
+      "sha256": "ba19860fc7fac3d41ee2df13c8dc575cff58ef81a0a0651c1e9dc11e1a34243e"
+    },
+    {
+      "ref": "4:7",
+      "wordCount": 19,
+      "sha256": "011d824df5c9b109be2ae2aedfccaa184ebd21d2ba01331a35c148aa9f7c1141"
+    },
+    {
+      "ref": "4:8",
+      "wordCount": 13,
+      "sha256": "7701c542d2862621c9fae5a086730955cf9d34392fffb2e5af79d4e2d57e6e35"
+    },
+    {
+      "ref": "4:9",
+      "wordCount": 15,
+      "sha256": "9ebf1e97a86d5e96a3c625047375661c7e8b85814021a2ab68f5826581921b4a"
+    },
+    {
+      "ref": "4:10",
+      "wordCount": 13,
+      "sha256": "6914c06c899e3d0a1675bad89692275c41500224a18fdebe413c3938115d4ff7"
+    },
+    {
+      "ref": "4:11",
+      "wordCount": 71,
+      "sha256": "1d6e3d9049fd556cb50c876b84de6fea074168a61a564bbcd2c3cb05daabc48c"
+    },
+    {
+      "ref": "4:12",
+      "wordCount": 88,
+      "sha256": "d83199f2b6794db304fc522954658003bdf8fc3c04fe72209bd13083398f7aba"
+    },
+    {
+      "ref": "4:13",
+      "wordCount": 18,
+      "sha256": "5af2766d27b895a5964527a3892ea47b22b05bb71256e7819b128e7f62e352f8"
+    },
+    {
+      "ref": "4:14",
+      "wordCount": 13,
+      "sha256": "f102504ab77cf6e616c4c6f8fa5afb6c34e2c147a6ec1bba3d76e9cfbba3877b"
+    },
+    {
+      "ref": "4:15",
+      "wordCount": 22,
+      "sha256": "788a0f7626d9e305e9ddd980cc8ba5e652b7baac425f669c69b0a84e8bc1a98e"
+    },
+    {
+      "ref": "4:16",
+      "wordCount": 14,
+      "sha256": "c543c1a85f2ed2515949f76548c8dd366ed5fbd74b7a65c64b10cba6ec5e419e"
+    },
+    {
+      "ref": "4:17",
+      "wordCount": 20,
+      "sha256": "480bdc3e547f8eb4f8574634829dde28e9754d998de888e00d4e69b620ed5e38"
+    },
+    {
+      "ref": "4:18",
+      "wordCount": 24,
+      "sha256": "d057eefdcedaafe31d28b24475f63b4e790cadf915aa9de455ac0b5166f9ee7a"
+    },
+    {
+      "ref": "4:19",
+      "wordCount": 34,
+      "sha256": "113b456e94fe6e9f45757e619dcc3629005f70a023c99a8a78420a194cc9f017"
+    },
+    {
+      "ref": "4:20",
+      "wordCount": 17,
+      "sha256": "edb9fa5f35046da7f18e6d88a1501593dc6fbc8a8ba9622c2fce62d049140128"
+    },
+    {
+      "ref": "4:21",
+      "wordCount": 11,
+      "sha256": "3e07d9b80527f4d51a76ee693a53a9ac42b1a04b6bbfc75c1288399db02134c5"
+    },
+    {
+      "ref": "4:22",
+      "wordCount": 17,
+      "sha256": "c9f276d84c1a920d26c8a95137973ca2527634d612275988d5107c87d3bcfa86"
+    },
+    {
+      "ref": "4:23",
+      "wordCount": 54,
+      "sha256": "176d832862a9ed4351d0333f46a43827cc20614feb46ba5e3b2c276e5a2ae60f"
+    }
+  ]
+}
