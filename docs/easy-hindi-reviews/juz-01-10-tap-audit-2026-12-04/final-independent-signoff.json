@@ -1,0 +1,60 @@
+{
+  "role": "Sentence and Phrase Auditor",
+  "baseMain": "d06790c2f6eca864d1965fed8f0fd5a10758e0c0",
+  "scope": "Juz 1–10; child newly audited 7:41–9:92 and final reviewed areas listed below; parent owns aggregate earlier coverage receipts.",
+  "newSequentialSourceAudit": {
+    "start": "7:41",
+    "end": "9:92",
+    "ayahs": 333,
+    "arabicWords": 5685,
+    "eachArabicWordRead": true,
+    "originalArabicAndJalandhariUrduCompared": true,
+    "otherHindiScholarTranslationUsed": false,
+    "receipt": "source-review.json"
+  },
+  "priorDraftHindiChangeClassification": {
+    "rows": 102,
+    "restoredClauses": 109,
+    "everyMainAndDraftClauseRead": true,
+    "proposals": "restored-clause-proposals.json",
+    "mainProsePreserved": true
+  },
+  "actualRestoredSourceVerification": {
+    "clauses": 109,
+    "arabicWords": 1042,
+    "comparison": "final-restored-current-comparison.json",
+    "snapshot": "final-restored-snapshot.json",
+    "approvedDifferences": 3,
+    "unresolvedConfirmedDefects": 0
+  },
+  "finalSurah7SourceVerification": {
+    "changedRows": 80,
+    "changedClauses": 93,
+    "initialRows": 78,
+    "additionalRows": [
+      "7:50",
+      "7:53"
+    ],
+    "allSubsequentDeltasRead": true,
+    "receipt": "final-source-review.json",
+    "snapshot": "final-s007-current-snapshot.json",
+    "sourceFileSha256": "08da19267e2593f5442675bebabb4164a62925e47f3f83bec80813a1e233f302",
+    "unresolvedConfirmedDefects": 0
+  },
+  "constraintsVerifiedInReviewedChanges": [
+    "Full main Hindi verse prose retained.",
+    "No forced one-Arabic-to-one-Hindi mapping.",
+    "Full multiword phrases and genuine shared Hindi realization retained.",
+    "Correct unique explanatory notes remain available.",
+    "Only Arabic, Aaris Hindi, and Fateh Muhammad Jalandhari Urdu used for semantic source comparison."
+  ],
+  "interpretiveCaution": "Existing paraphrases are not automatically errors. Context-sensitive explanations such as 2:204, 2:217, 3:78, 6:125 and earlier recorded interpretive variants remain documented in source-review and clause proposals. No unverified rewrite was authorized by this audit.",
+  "unresolvedConfirmedFindingsWithinFinalReviewedScope": 0,
+  "verifiedAtUtc": "2026-12-05T01:27:16.432496+00:00",
+  "finalSupplement8_41": {
+    "receipt": "final-8-41-adjudication.json",
+    "status": "applied_and_verified",
+    "finalCurrentRowSha256": "12f7467ebf3b4f1afb9687ae0e10aa4ed9d9cb9877a398265023cb2bb144b79f",
+    "actualHighlight33": "करने की ताक़त रखता है।"
+  }
+}

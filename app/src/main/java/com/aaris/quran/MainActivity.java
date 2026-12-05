@@ -1372,6 +1372,8 @@ public final class MainActivity extends Activity {
         int recitationOfflineState=app.recitationDownloads.markedCompleteState(reciter,readerSurah,s.count);
         boolean recitationOffline=recitationOfflineState>0;
         List<Ayah> ayahs=content.page(readerSurah,readerStart,8);
+        List<ReadingAlignment.Clause> opening=linkedFatiha&&readerStart==1&&readerSurah!=1&&readerSurah!=9
+            ?app.translations.easyHindi.clauses(1,1):Collections.emptyList();
         List<FrameLayout> recitationPlayButtons=new ArrayList<>();
         Map<String,List<ContentStore.Word>> pageWords=content.words(ayahs);
         List<String> pageIds=new ArrayList<>();for(Ayah a:ayahs)pageIds.add(a.id);
@@ -1411,7 +1413,8 @@ public final class MainActivity extends Activity {
             QuranText verse=new QuranText(this,arabicFont,a,words,arabicSize,this::tapWord);verse.setReliefEnabled(!highContrast);verse.setLineSpacing(dp(this,appearance.spacing),1.08f);
             verse.setLongClickable(true);verse.setOnLongClickListener(ayahLongPress);readerVerses.put(a.id,verse);panel.addView(verse,new LinearLayout.LayoutParams(-1,-2));
             LinkedAyahTranslation aligned=linkedFatiha?LinkedAyahTranslation.create(this,verse,words,
-                fatihaAlignment.verse(a.number),appearance,highContrast,this::selectLinkedWord,this::wordDetails):null;
+                fatihaAlignment.verse(a.number),a.number==1?opening:Collections.emptyList(),
+                appearance,highContrast,this::selectLinkedWord,this::wordDetails):null;
             if(aligned!=null){
                 panel.setOnClickListener(v->{
                     if(activeLinkedTranslation!=null&&activeLinkedTranslation.hasSelection()){hidePeek();return;}

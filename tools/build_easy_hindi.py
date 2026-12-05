@@ -11,7 +11,7 @@ import hashlib
 import json
 import copy
 from pathlib import Path
-from validate_easy_hindi import (COUNTS, SURAHS, AUTHORED_SURAHS, AYAH_COUNT,
+from validate_easy_hindi import (COUNTS, SURAHS, AUTHORED_SURAHS, AYAH_COUNT, GROUPED_WORD_MEANINGS_END,
                                  AUTHORED_AYAH_COUNT, canonical_words, check_row, read_rows)
 from easy_hindi_notes import enrich, lexical
 from easy_hindi_clauses import refine
@@ -80,12 +80,16 @@ def expanded(row, arabic):
                     token['meaningScope'] = 'word' if custom.get('contextMeaning') else 'aligned_phrase'
                     token['groupMeaning'] = gloss
                 item['arTokens'].append(token)
-        for first, fragment in clause['hindi']:
+        for segment in clause['hindi']:
+            first, fragment = segment[:2]
             if first:
                 group_id, color, word_ids = groups[first]
                 target = {'text': fragment, 'linkId': group_id, 'color': color}
                 if len(word_ids) > 1:
                     target['wordIds'] = word_ids
+                if len(segment) == 3:
+                    target['sharedLinkIds'] = [groups[owner][0] for owner in segment[2]]
+                    target['sharedWordIds'] = [word for owner in segment[2] for word in groups[owner][2]]
             else:
                 target = {'text': fragment, 'linkId': None, 'color': None}
             item['hiTokens'].append(target)
@@ -102,7 +106,7 @@ def fatiha_export(canonical):
         for clause in clauses:
             clause['startWord'] = clause['links'][0][0]
             clause['endWord'] = clause['links'][-1][1]
-            clause['clauseHindi'] = ''.join(text for _, text in clause['hindi'])
+            clause['clauseHindi'] = ''.join(segment[1] for segment in clause['hindi'])
             clause.setdefault('connector', None)
         row = {'ref': f'1:{number}', 'teacherSummary': FATIHA_SUMMARIES[number-1],
                'fullAyahEasy': ' '.join(c['clauseHindi'] for c in clauses), 'clauses': clauses}
@@ -112,6 +116,28 @@ def fatiha_export(canonical):
         check_row(item, canonical)
         exported.append(item)
     return encode(exported)
+
+
+def runtime_clause(clause, word_meanings, arabic, include_grouped_meanings):
+    compact = {key: clause[key] for key in ('hindi', 'note', 'connector')}
+    compact['links'] = []
+    grouped_meanings = {}
+    for first, last, gloss, note in clause['links']:
+        if first == last:
+            known = lexical(arabic[first - 1])
+            custom = word_meanings.get(str(first), {})
+            base = custom.get('baseMeaning', known[0] if known else gloss)
+        else:
+            base = gloss
+            if include_grouped_meanings:
+                for position in range(first, last + 1):
+                    key = str(position)
+                    if key in word_meanings:
+                        grouped_meanings[key] = word_meanings[key]
+        compact['links'].append([first, last, gloss, note, base])
+    if grouped_meanings:
+        compact['wordMeanings'] = grouped_meanings
+    return compact
 
 
 def main():
@@ -155,21 +181,14 @@ def main():
             stats = check_row(row, canonical)
             groups += stats['groups']
             number = row['ref'].split(':')[1]
+            include_grouped_meanings = (surah, int(number)) <= GROUPED_WORD_MEANINGS_END
             runtime['verses'][number] = {
                 'fullAyahEasy': row['fullAyahEasy'],
                 'teacherSummary': row['teacherSummary'],
                 'wordCount': len(canonical[row['ref']]),
-                'clauses': []
+                'clauses': [runtime_clause(clause, row.get('wordMeanings', {}), canonical[row['ref']], include_grouped_meanings)
+                            for clause in row['clauses']]
             }
-            for clause in row['clauses']:
-                compact = {key: clause[key] for key in ('hindi', 'note', 'connector')}
-                compact['links'] = []
-                for first, last, gloss, note in clause['links']:
-                    known = lexical(canonical[row['ref']][first-1]) if first == last else None
-                    custom = row.get('wordMeanings', {}).get(str(first), {}) if first == last else {}
-                    base = custom.get('baseMeaning', known[0] if known else gloss)
-                    compact['links'].append([first, last, gloss, note, base])
-                runtime['verses'][number]['clauses'].append(compact)
             item = expanded(row, canonical[row['ref']])
             check_row(item, canonical)
             export.append(item)

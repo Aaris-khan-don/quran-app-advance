@@ -1,0 +1,52 @@
+{
+  "status": "audit_complete_ready_for_authorized_merge",
+  "date": "2026-12-05",
+  "scope": "Juz 1–10, 1:1–9:92; no sampling",
+  "baseMain": "d06790c2f6eca864d1965fed8f0fd5a10758e0c0",
+  "previousPrHead": "7620a81244e74a5b7a5381dd84a2dedccf03e0c7",
+  "sourceReadFrontier": "9:92",
+  "mappingReadFrontier": "9:92",
+  "sourceReadAyahs": 1327,
+  "mappingReadAyahs": 1327,
+  "bodyWordCountPerRole": 25527,
+  "prefatoryBismillahWordCount": 28,
+  "changedSourceAyahs": 719,
+  "fullHindiSentencesChanged": 0,
+  "authoredAyahsChangedOutsideBatch": 0,
+  "finalCurrentSourceAndMappingReviewsComplete": true,
+  "unresolvedConfirmedFindings": 0,
+  "checks": {
+    "hindiUnitTests": 50,
+    "coreChecks": 163,
+    "nativeMethods": 7,
+    "nativeLiteralPhraseExpectations": 86,
+    "nativeBodyTaps": 25527,
+    "nativePrefatoryTaps": 28,
+    "nativeGroupMemberMeanings": 30,
+    "nativeResult": "PASS",
+    "nativeInputFileHashesStable": 50,
+    "androidApi35JavaCompile": "PASS",
+    "androidResourcesAndManifestLink": "PASS",
+    "wholeCorpusIntegrity": "PASS"
+  },
+  "references": {
+    "arabic": "source-vault/tanzil/quran-uthmani.txt",
+    "arabicSha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+    "urdu": "https://tanzil.net/trans/ur.jalandhry",
+    "urduSha256": "c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a",
+    "otherHindiTranslationUsed": false
+  },
+  "evidence": {
+    "coverage": "coverage-final.json",
+    "sentencePreservation": "sentence-preservation.json",
+    "sourceFinal": "final-independent-signoff.json",
+    "mappingFinal": "final-mapping-current-review.json",
+    "contextBridges": "final-context-bridge-review.json",
+    "notePreservation": "final-note-preservation-review.json",
+    "native": "../native-reader/verification.json",
+    "localGates": "local-verification.json",
+    "sourceDifferences": "source-comparison-notes.md"
+  },
+  "publication": "User explicitly authorized merging the completed first10 batch into main. Publication result is recorded by PR #84 and its merge commit.",
+  "nextBatch": "Wait for the user to say next before starting paras11–20."
+}

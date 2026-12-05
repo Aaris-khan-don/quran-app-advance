@@ -1,0 +1,3309 @@
+{
+  "method": "Read every zero-owner text segment with complete containing Arabic clause, Aaris Hindi clause and Jalandhry Urdu verse. No sampling. Nominal copulas, explanatory bridges, resumed subjects and Hindi if/then connectors without a separately expressed Arabic token are retained; definite explicit source contributions proposed for exact attribution. Corrections await lead verification.",
+  "decisions": {
+    "2:2/0/2": {
+      "ref": "2:2",
+      "clause": 0,
+      "segment": 2,
+      "text": " है ",
+      "rowSha256": "552d0b6158445b1b2946483ba86e758781b2f3672fbb77b32f3a0e4deaa2cf0b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:2/1/0": {
+      "ref": "2:2",
+      "clause": 1,
+      "segment": 0,
+      "text": "यह ",
+      "rowSha256": "552d0b6158445b1b2946483ba86e758781b2f3672fbb77b32f3a0e4deaa2cf0b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:5/0/3": {
+      "ref": "2:5",
+      "clause": 0,
+      "segment": 3,
+      "text": " मिली",
+      "rowSha256": "0becaa98c961e1cd83dd5158de037916c55d0f687147621b27102ed80811aa0c",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:5/0/6": {
+      "ref": "2:5",
+      "clause": 0,
+      "segment": 6,
+      "text": " हैं,",
+      "rowSha256": "0becaa98c961e1cd83dd5158de037916c55d0f687147621b27102ed80811aa0c",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:5/1/2": {
+      "ref": "2:5",
+      "clause": 1,
+      "segment": 2,
+      "text": " हैं।",
+      "rowSha256": "0becaa98c961e1cd83dd5158de037916c55d0f687147621b27102ed80811aa0c",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:6/0/1": {
+      "ref": "2:6",
+      "clause": 0,
+      "segment": 1,
+      "text": " कि ",
+      "rowSha256": "5e0cb17d77a2b02c8732a15c798ea64d2d3895b94bfe255b0c4db2a3062eec0e",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 1,
+      "reason": "إِنَّ introduces the asserted clause; the complete existing expression is सच तो यह है कि, so attach its कि to the same link without rewriting."
+    },
+    "2:6/0/7": {
+      "ref": "2:6",
+      "clause": 0,
+      "segment": 7,
+      "text": " कि ",
+      "rowSha256": "5e0cb17d77a2b02c8732a15c798ea64d2d3895b94bfe255b0c4db2a3062eec0e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:7/2/3": {
+      "ref": "2:7",
+      "clause": 2,
+      "segment": 3,
+      "text": " है।",
+      "rowSha256": "2361a29203251fec9547ee2c075c1e8c8b728827c671597c7be208db015ba4a2",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:8/1/4": {
+      "ref": "2:8",
+      "clause": 1,
+      "segment": 4,
+      "text": " हैं।",
+      "rowSha256": "bddb84f28eeb3a9b75b2732f64e39223916044524c2cb9568547559b6c7cba87",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:9/1/1": {
+      "ref": "2:9",
+      "clause": 1,
+      "segment": 1,
+      "text": " असल में",
+      "rowSha256": "491524a307b03835f616ccc8dd00c2dcc0b1baa7b79c828a0edd8cb310225306",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:9/1/5": {
+      "ref": "2:9",
+      "clause": 1,
+      "segment": 5,
+      "text": " किसी को",
+      "rowSha256": "491524a307b03835f616ccc8dd00c2dcc0b1baa7b79c828a0edd8cb310225306",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:9/2/2": {
+      "ref": "2:9",
+      "clause": 2,
+      "segment": 2,
+      "text": " भी",
+      "rowSha256": "491524a307b03835f616ccc8dd00c2dcc0b1baa7b79c828a0edd8cb310225306",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:10/0/3": {
+      "ref": "2:10",
+      "clause": 0,
+      "segment": 3,
+      "text": " है, ",
+      "rowSha256": "80e9e02556faf4415ac6c8ddf9f390fe61babc939ddd6c62e4936f28d59617f1",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:10/1/6": {
+      "ref": "2:10",
+      "clause": 1,
+      "segment": 6,
+      "text": " है।",
+      "rowSha256": "80e9e02556faf4415ac6c8ddf9f390fe61babc939ddd6c62e4936f28d59617f1",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:15/1/1": {
+      "ref": "2:15",
+      "clause": 1,
+      "segment": 1,
+      "text": " कि ",
+      "rowSha256": "ffe42f29479120c5de9fb86a5c3efff90bb84f1f9ca4d3f476d5cfc43f7452b7",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:17/2/4": {
+      "ref": "2:17",
+      "clause": 2,
+      "segment": 4,
+      "text": ", जहाँ ",
+      "rowSha256": "5fca0564bc8ca8c2855dd24543d29b46e0c8aa2d7efd43357c0866b820c4e41a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:18/0/0": {
+      "ref": "2:18",
+      "clause": 0,
+      "segment": 0,
+      "text": "वे ",
+      "rowSha256": "62660262c318f2d8d35ec3ccccbe2010f6e8fbb9c5603eb02daabd4d0afd9a38",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:18/0/4": {
+      "ref": "2:18",
+      "clause": 0,
+      "segment": 4,
+      "text": " और ",
+      "rowSha256": "62660262c318f2d8d35ec3ccccbe2010f6e8fbb9c5603eb02daabd4d0afd9a38",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:19/0/1": {
+      "ref": "2:19",
+      "clause": 0,
+      "segment": 1,
+      "text": " इनकी मिसाल ",
+      "rowSha256": "7ae849af24abcce87f20165618c7beb44fcfcf07e0f975cf46c35a79d645f914",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:19/0/10": {
+      "ref": "2:19",
+      "clause": 0,
+      "segment": 10,
+      "text": " हो।",
+      "rowSha256": "7ae849af24abcce87f20165618c7beb44fcfcf07e0f975cf46c35a79d645f914",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:24/1/7": {
+      "ref": "2:24",
+      "clause": 1,
+      "segment": 7,
+      "text": " हैं।",
+      "rowSha256": "8b23c62086e2233c0978e10d5b789aae62bd29e9f003fa12ad43a0be6a9042de",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:24/2/0": {
+      "ref": "2:24",
+      "clause": 2,
+      "segment": 0,
+      "text": "वह ",
+      "rowSha256": "8b23c62086e2233c0978e10d5b789aae62bd29e9f003fa12ad43a0be6a9042de",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:25/3/4": {
+      "ref": "2:25",
+      "clause": 3,
+      "segment": 4,
+      "text": " होंगे, ",
+      "rowSha256": "80c89b7557f2c8d213b8d103c62b3b8cf798a9e6843d8734e4c43f4a17cb402b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:28/2/5": {
+      "ref": "2:28",
+      "clause": 2,
+      "segment": 5,
+      "text": ", और ",
+      "rowSha256": "12a30d477e6653c36dbd34ae3a19cf860ec189b635105dd73a092a0db8d4eff2",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:31/1/10": {
+      "ref": "2:31",
+      "clause": 1,
+      "segment": 10,
+      "text": " तो",
+      "rowSha256": "3c833720350590998b02de40181392b736627d053f2c69ddbb0cc972c1a02d2a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:32/1/3": {
+      "ref": "2:32",
+      "clause": 1,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "b709fd7090ee56903b4e925740cd90f8547b8ffb29ed023c07632473ae9c0f1d",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:33/2/4": {
+      "ref": "2:33",
+      "clause": 2,
+      "segment": 4,
+      "text": " वह",
+      "rowSha256": "539d97dce45ccb67a95ae913d0c1e465447013f96fdb0db5738f274bdbdcae0a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:37/1/3": {
+      "ref": "2:37",
+      "clause": 1,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "037bc668feae5b6057be15e0818733c66997df8803a3fbcd1f8cd42864348df4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:48/0/3": {
+      "ref": "2:48",
+      "clause": 0,
+      "segment": 3,
+      "text": " जब",
+      "rowSha256": "531f3fca68cf7c1f86e64e1641e1d4dbc4368c08ef2e9b400b15dc348db7d75f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:54/3/6": {
+      "ref": "2:54",
+      "clause": 3,
+      "segment": 6,
+      "text": " और",
+      "rowSha256": "b4ea1461f491d9221f58b93c58cb7d2e1b761f2ef59bb5fcb56c7080c9bd2db5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:55/0/7": {
+      "ref": "2:55",
+      "clause": 0,
+      "segment": 7,
+      "text": " न",
+      "rowSha256": "66ccce7fce65d2973399ea23554b8349cf9c0d4a54722f8cecafe1b8438af427",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 7,
+      "reason": "Hindi जब तक...न realizes حَتَّىٰ with subjunctive see. Attach न to حتى, not to positive نَرَى."
+    },
+    "2:61/1/3": {
+      "ref": "2:61",
+      "clause": 1,
+      "segment": 3,
+      "text": " कि",
+      "rowSha256": "315f2879ae26d4f687bfe82528a771b2e850a65ea4da4a88f687b6a081957ed8",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:61/1/8": {
+      "ref": "2:61",
+      "clause": 1,
+      "segment": 8,
+      "text": " जिन्हें",
+      "rowSha256": "315f2879ae26d4f687bfe82528a771b2e850a65ea4da4a88f687b6a081957ed8",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 14,
+      "reason": "مِمَّا is from what: existing relative जिन्हें belongs to its relative part, while تُنبِت is only grows."
+    },
+    "2:63/1/0": {
+      "ref": "2:63",
+      "clause": 1,
+      "segment": 0,
+      "text": "तो कहा, “",
+      "rowSha256": "9d992ca88f9d68d39117abab04b9e520c9674aaf9e37474b27707df0f4e16691",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:67/2/9": {
+      "ref": "2:67",
+      "clause": 2,
+      "segment": 9,
+      "text": " न",
+      "rowSha256": "05ea1e37a82fc6102591557da7e15df86edd4d1fa59a0fb2cb10d7945fca9a62",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 15,
+      "reason": "Hindi पनाह माँगता हूँ...न realizes seeking refuge أَعُوذُ from becoming foolish; keep contextual negation with refuge verb rather than positive أَكُونَ."
+    },
+    "2:68/0/4": {
+      "ref": "2:68",
+      "clause": 0,
+      "segment": 4,
+      "text": " कि",
+      "rowSha256": "b62816487fd922a82899cf7ada92386fff90f68f4dcc5c5e70b2c108ef831ea8",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:68/0/7": {
+      "ref": "2:68",
+      "clause": 0,
+      "segment": 7,
+      "text": " कि",
+      "rowSha256": "b62816487fd922a82899cf7ada92386fff90f68f4dcc5c5e70b2c108ef831ea8",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:68/1/9": {
+      "ref": "2:68",
+      "clause": 1,
+      "segment": 9,
+      "text": " बल्कि",
+      "rowSha256": "b62816487fd922a82899cf7ada92386fff90f68f4dcc5c5e70b2c108ef831ea8",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:68/2/3": {
+      "ref": "2:68",
+      "clause": 2,
+      "segment": 3,
+      "text": " उसे",
+      "rowSha256": "b62816487fd922a82899cf7ada92386fff90f68f4dcc5c5e70b2c108ef831ea8",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:69/0/4": {
+      "ref": "2:69",
+      "clause": 0,
+      "segment": 4,
+      "text": " कि",
+      "rowSha256": "7b831b3cbf798e1e84f08f145a7c532ebcfa05a30145093530aadc2800169a27",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:69/0/7": {
+      "ref": "2:69",
+      "clause": 0,
+      "segment": 7,
+      "text": " कि",
+      "rowSha256": "7b831b3cbf798e1e84f08f145a7c532ebcfa05a30145093530aadc2800169a27",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:69/1/8": {
+      "ref": "2:69",
+      "clause": 1,
+      "segment": 8,
+      "text": " और",
+      "rowSha256": "7b831b3cbf798e1e84f08f145a7c532ebcfa05a30145093530aadc2800169a27",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:70/0/4": {
+      "ref": "2:70",
+      "clause": 0,
+      "segment": 4,
+      "text": " कि",
+      "rowSha256": "a4aa123d6bbe833c4867977d317c3a524e3a99a0c3850028e2f6ac42378a18c9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:70/0/7": {
+      "ref": "2:70",
+      "clause": 0,
+      "segment": 7,
+      "text": " कि",
+      "rowSha256": "a4aa123d6bbe833c4867977d317c3a524e3a99a0c3850028e2f6ac42378a18c9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:71/0/8": {
+      "ref": "2:71",
+      "clause": 0,
+      "segment": 8,
+      "text": " न",
+      "rowSha256": "a233a009e2f4ec74016f0827b0af4007af248ddfce8b9b4069fbc20f7eb519c7",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 6,
+      "reason": "Second Hindi न repeats the scope of لَا over ذلول تثير. Same explicit negative link6 owns both written occurrences; no additional Hindi."
+    },
+    "2:71/1/1": {
+      "ref": "2:71",
+      "clause": 1,
+      "segment": 1,
+      "text": " और",
+      "rowSha256": "a233a009e2f4ec74016f0827b0af4007af248ddfce8b9b4069fbc20f7eb519c7",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:78/0/2": {
+      "ref": "2:78",
+      "clause": 0,
+      "segment": 2,
+      "text": " जो",
+      "rowSha256": "eb90b200b3277ce9192cccebfc3eb09b6cb21a574f3d6127eaaaa6fa7174d818",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:83/0/6": {
+      "ref": "2:83",
+      "clause": 0,
+      "segment": 6,
+      "text": " कि",
+      "rowSha256": "4436f0fc5feeb6d5a21192fcd874f573a5c4d0047c81562313c37fb54076e308",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:83/0/9": {
+      "ref": "2:83",
+      "clause": 0,
+      "segment": 9,
+      "text": " किसी की",
+      "rowSha256": "4436f0fc5feeb6d5a21192fcd874f573a5c4d0047c81562313c37fb54076e308",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:83/1/1": {
+      "ref": "2:83",
+      "clause": 1,
+      "segment": 1,
+      "text": " और",
+      "rowSha256": "4436f0fc5feeb6d5a21192fcd874f573a5c4d0047c81562313c37fb54076e308",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 12,
+      "reason": "Explicit conjunction وَ in وَذِي الْقُرْبَى is this unlinked और; preserve same genuine kinship group12–13."
+    },
+    "2:84/0/4": {
+      "ref": "2:84",
+      "clause": 0,
+      "segment": 4,
+      "text": " कि",
+      "rowSha256": "0eb3261fa188c046d95561255c25d1056b64a5b4fec23120ea709aad45b6fae7",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:89/0/6": {
+      "ref": "2:89",
+      "clause": 0,
+      "segment": 6,
+      "text": " जो",
+      "rowSha256": "536f39235b89302c05c166a0b4a859c743fa1624516a023f27384886e83e733e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:91/1/5": {
+      "ref": "2:91",
+      "clause": 1,
+      "segment": 5,
+      "text": " और",
+      "rowSha256": "cf743d12a15806c3595b757370aabe52e44d8a8d1a4f80709222659be653dbf2",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:93/0/8": {
+      "ref": "2:93",
+      "clause": 0,
+      "segment": 8,
+      "text": " तो कहा, “",
+      "rowSha256": "50e80e3439e6eb8422441857271dba48097b3afa7929f90559caf6f54802f083",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:93/3/5": {
+      "ref": "2:93",
+      "clause": 3,
+      "segment": 5,
+      "text": " तो",
+      "rowSha256": "50e80e3439e6eb8422441857271dba48097b3afa7929f90559caf6f54802f083",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:97/0/5": {
+      "ref": "2:97",
+      "clause": 0,
+      "segment": 5,
+      "text": " वह जाने कि",
+      "rowSha256": "ea180b7048fd0425ddcb135a535d93fee1837981c31148bcc22fac8348504093",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:99/1/3": {
+      "ref": "2:99",
+      "clause": 1,
+      "segment": 3,
+      "text": " कोई",
+      "rowSha256": "e26fcf599984c36ce2196775565261a75090627b5ee7ef0e3ff8ef7d020319f0",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:101/0/6": {
+      "ref": "2:101",
+      "clause": 0,
+      "segment": 6,
+      "text": " जो",
+      "rowSha256": "21b967f3189ac04649bac6deca66be9f206d12c0df1523498cb2f1aee7f6fc32",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:101/1/0": {
+      "ref": "2:101",
+      "clause": 1,
+      "segment": 0,
+      "text": "तो",
+      "rowSha256": "21b967f3189ac04649bac6deca66be9f206d12c0df1523498cb2f1aee7f6fc32",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:102/2/0": {
+      "ref": "2:102",
+      "clause": 2,
+      "segment": 0,
+      "text": "वे",
+      "rowSha256": "d75d860b69c8b584bed3169f840487657be90572cf5906bfc0c2672a2044fe84",
+      "status": "retain_hindi_bridge",
+      "reason": "Resumed subject of earlier وَاتَّبَعُوا outside this authored clause; no new Arabic pronoun in current clause. Preserve as Hindi narrative bridge."
+    },
+    "2:102/2/2": {
+      "ref": "2:102",
+      "clause": 2,
+      "segment": 2,
+      "text": " पीछे लगे",
+      "rowSha256": "d75d860b69c8b584bed3169f840487657be90572cf5906bfc0c2672a2044fe84",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi repeats the earlier followed predicate for its second object after an intervening explanation; no new follow verb occurs in this clause. Do not assign it falsely to أُنزِلَ or وَمَا."
+    },
+    "2:109/1/4": {
+      "ref": "2:109",
+      "clause": 1,
+      "segment": 4,
+      "text": " यह",
+      "rowSha256": "9a2daebae8f45597f99b05370d3a6a9fa50c2d7932e322ffae543028d5df08f9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:111/0/2": {
+      "ref": "2:111",
+      "clause": 0,
+      "segment": 2,
+      "text": " कोई",
+      "rowSha256": "0789f3c7f3765fba57296b6b83f400f93505674703aff76fe803c948ae8c476b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:111/2/5": {
+      "ref": "2:111",
+      "clause": 2,
+      "segment": 5,
+      "text": " तो",
+      "rowSha256": "0789f3c7f3765fba57296b6b83f400f93505674703aff76fe803c948ae8c476b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:113/1/4": {
+      "ref": "2:113",
+      "clause": 1,
+      "segment": 4,
+      "text": " उन्होंने",
+      "rowSha256": "ce03ee2ae055b9a1e81de10045322f9cc2b0111226650f62416166809165c950",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi resumes the already-linked relative subject जो लोग with उन्होंने; no new Arabic pronoun, so leave bridge rather than move subject to comparison noun."
+    },
+    "2:113/1/7": {
+      "ref": "2:113",
+      "clause": 1,
+      "segment": 7,
+      "text": " बात",
+      "rowSha256": "ce03ee2ae055b9a1e81de10045322f9cc2b0111226650f62416166809165c950",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi repeats बात in the comparator phrase; Arabic has one explicit قَوْلِهِم already fully linked to इनकी बात, the added generic repetition remains a Hindi bridge."
+    },
+    "2:115/2/3": {
+      "ref": "2:115",
+      "clause": 2,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "fd8d28fb7c192f7b9f6cdf27b0c9ee354b78d54e58453927f38529d12f76d93a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:120/2/8": {
+      "ref": "2:120",
+      "clause": 2,
+      "segment": 8,
+      "text": " तो",
+      "rowSha256": "e88e7c5d8bd4203720b73e474936e6db3e1543066b3dd6b223bde5a016b606d3",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:123/0/3": {
+      "ref": "2:123",
+      "clause": 0,
+      "segment": 3,
+      "text": " जब",
+      "rowSha256": "e3e9788253d6936c15d6f3323b43152219008f4c6f927f343c846aaff10e44e4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:127/0/7": {
+      "ref": "2:127",
+      "clause": 0,
+      "segment": 7,
+      "text": " उन्होंने कहा, “",
+      "rowSha256": "41d9e49c7c9c273bc84bd26237b090f414ea129a4982382ecfe4c15ed848a823",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:127/0/10": {
+      "ref": "2:127",
+      "clause": 0,
+      "segment": 10,
+      "text": " इसे",
+      "rowSha256": "41d9e49c7c9c273bc84bd26237b090f414ea129a4982382ecfe4c15ed848a823",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:127/1/3": {
+      "ref": "2:127",
+      "clause": 1,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "41d9e49c7c9c273bc84bd26237b090f414ea129a4982382ecfe4c15ed848a823",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:128/2/3": {
+      "ref": "2:128",
+      "clause": 2,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "fc98a535cb3c9f20a1bd47aea38111cc457b5aa6c4070fd5a051ecd352e8924e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:129/0/6": {
+      "ref": "2:129",
+      "clause": 0,
+      "segment": 6,
+      "text": " जो",
+      "rowSha256": "eef6b0995b823458dc734e576f0979f49c31ac2a889d3c180d616c6a9ff035b5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:129/1/3": {
+      "ref": "2:129",
+      "clause": 1,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "eef6b0995b823458dc734e576f0979f49c31ac2a889d3c180d616c6a9ff035b5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:135/1/2": {
+      "ref": "2:135",
+      "clause": 1,
+      "segment": 2,
+      "text": " हम",
+      "rowSha256": "cff11223ec90d7dc6ff9a9277363290651521ab1503167ff9ebddd330664b7b4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:137/3/2": {
+      "ref": "2:137",
+      "clause": 3,
+      "segment": 2,
+      "text": " और",
+      "rowSha256": "0e73140432ce1e4bc4e1f2d7a29b6fb524abe502fa114a7f767a23c17b591429",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:151/0/6": {
+      "ref": "2:151",
+      "clause": 0,
+      "segment": 6,
+      "text": " जो",
+      "rowSha256": "f03a25f7f3be2fe92e4df9f091b1f662a56a31c4496761842c5b3c5b6f5d8751",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:158/2/7": {
+      "ref": "2:158",
+      "clause": 2,
+      "segment": 7,
+      "text": " और",
+      "rowSha256": "8b2e0c81988cfd1d07c15bb92f7be359085bf70f318b9d0797583518d2fb80de",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:160/1/2": {
+      "ref": "2:160",
+      "clause": 1,
+      "segment": 2,
+      "text": " और",
+      "rowSha256": "d16e41434d4b71da4836e5329b0ed808cb0f263d4e4fa775050187c53b246444",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:163/1/2": {
+      "ref": "2:163",
+      "clause": 1,
+      "segment": 2,
+      "text": " कोई",
+      "rowSha256": "bdf25def1c667bcf7bdb1b178a6af11d3487d49a369935ed1b523e94ecaf47f3",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:163/2/0": {
+      "ref": "2:163",
+      "clause": 2,
+      "segment": 0,
+      "text": "वह ",
+      "rowSha256": "bdf25def1c667bcf7bdb1b178a6af11d3487d49a369935ed1b523e94ecaf47f3",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:163/2/2": {
+      "ref": "2:163",
+      "clause": 2,
+      "segment": 2,
+      "text": " और",
+      "rowSha256": "bdf25def1c667bcf7bdb1b178a6af11d3487d49a369935ed1b523e94ecaf47f3",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:164/3/3": {
+      "ref": "2:164",
+      "clause": 3,
+      "segment": 3,
+      "text": " जो",
+      "rowSha256": "ca2a053eb16dda1d9eeaedab1a779184fe60b6d791312a0123806a2028f12164",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:164/3/8": {
+      "ref": "2:164",
+      "clause": 3,
+      "segment": 8,
+      "text": "इन सबमें",
+      "rowSha256": "ca2a053eb16dda1d9eeaedab1a779184fe60b6d791312a0123806a2028f12164",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:165/2/3": {
+      "ref": "2:165",
+      "clause": 2,
+      "segment": 3,
+      "text": " जो",
+      "rowSha256": "11aad564a154366b914185b86795b3590a9d407f9f74fb2d3456f71000d46602",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:165/2/6": {
+      "ref": "2:165",
+      "clause": 2,
+      "segment": 6,
+      "text": " समझेंगे—",
+      "rowSha256": "11aad564a154366b914185b86795b3590a9d407f9f74fb2d3456f71000d46602",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:171/0/11": {
+      "ref": "2:171",
+      "clause": 0,
+      "segment": 11,
+      "text": " कुछ",
+      "rowSha256": "08aec3c56293e1819ec568bee911476ee73750f6a158acd41dd183af6e5f7c99",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:173/2/3": {
+      "ref": "2:173",
+      "clause": 2,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "6d71ddb9d187f41e89e5cca7324fd06b94db9f1903a08bb904c174852700a67d",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:174/0/19": {
+      "ref": "2:174",
+      "clause": 0,
+      "segment": 19,
+      "text": " कुछ",
+      "rowSha256": "d307d670f58d8cf30519b6f3a338e3c13d1df3ba747bbefc4b69778cd0c076f7",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:177/2/11": {
+      "ref": "2:177",
+      "clause": 2,
+      "segment": 11,
+      "text": " को",
+      "rowSha256": "647584fa880c842a9385b3750f38b827c80d25cf8b67d11425d129a4ecdfc02d",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:180/0/9": {
+      "ref": "2:180",
+      "clause": 0,
+      "segment": 9,
+      "text": " तो",
+      "rowSha256": "f952d79bcf879375246e8f47154a90883c539c8bc0d54ef0896a4943ffce1f9b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:181/1/3": {
+      "ref": "2:181",
+      "clause": 1,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "50af5387d85c7ac118c6c41ad94d63d0b5cd1b13a2522558000e5abda42d9f1d",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:182/1/3": {
+      "ref": "2:182",
+      "clause": 1,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "ac94cbade75d4889f8b427a3fcf162ccee0aacba69b0378e84ac05a276340aba",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:185/0/6": {
+      "ref": "2:185",
+      "clause": 0,
+      "segment": 6,
+      "text": " यह",
+      "rowSha256": "6c496cfbf6e661d00105530f4b0aa1d2b4335de9dca3a648d178696f20065e3c",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:186/1/3": {
+      "ref": "2:186",
+      "clause": 1,
+      "segment": 3,
+      "text": " मैं",
+      "rowSha256": "2a812a0ab64df3057fed96c9389124bd2f861a021db36545fadb5e2e757e8a82",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 7,
+      "reason": "The first-person prefix in أُجِيبُ explicitly supplies मैं; it belongs with पूरा जवाब देता हूँ, not an unlinked subject."
+    },
+    "2:187/6/4": {
+      "ref": "2:187",
+      "clause": 6,
+      "segment": 4,
+      "text": " तो",
+      "rowSha256": "e9d1adbe9484d52e84003cd4a2dfd899c9e8d1174f902ed7f2ac99a5945d9b3e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:192/0/5": {
+      "ref": "2:192",
+      "clause": 0,
+      "segment": 5,
+      "text": " और",
+      "rowSha256": "40d348e0c8c4a8b73377d525b7aadfaf71e3cc8b4b165f6e7153b69ac3cbeb68",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:193/1/5": {
+      "ref": "2:193",
+      "clause": 1,
+      "segment": 5,
+      "text": " किसी",
+      "rowSha256": "f7f9e9993c2acd8091eda85b363086d7aff24b0bf68549ce8dce176cc98e11f2",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:195/0/7": {
+      "ref": "2:195",
+      "clause": 0,
+      "segment": 7,
+      "text": " ख़ुद को",
+      "rowSha256": "989eb71192abc4382f45bb2864d09d0a0af2552d78daeb9f1a3fe81704578171",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:196/1/7": {
+      "ref": "2:196",
+      "clause": 1,
+      "segment": 7,
+      "text": " पेश करो।",
+      "rowSha256": "fec3b426cc8457aa6467448a4f0b27b53a932536506f1d869892e94e2e208429",
+      "status": "retain_hindi_bridge",
+      "reason": "Supply/present is an ellipsed obligation completed in Hindi; no new explicit Arabic give verb occurs."
+    },
+    "2:196/4/12": {
+      "ref": "2:196",
+      "clause": 4,
+      "segment": 12,
+      "text": " पेश करे।",
+      "rowSha256": "fec3b426cc8457aa6467448a4f0b27b53a932536506f1d869892e94e2e208429",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi completes an ellipsed offering obligation; no separate Arabic give verb to attach."
+    },
+    "2:199/2/3": {
+      "ref": "2:199",
+      "clause": 2,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "dbc59522af0862cc059a91fe978a32e388e596fd5934d42fe72f6087d73ccc30",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:209/1/4": {
+      "ref": "2:209",
+      "clause": 1,
+      "segment": 4,
+      "text": " और",
+      "rowSha256": "1465b017399720e021ed0f3db35bbdc959db26d0803f2c4fedd0085b9ab3a4bc",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:211/0/3": {
+      "ref": "2:211",
+      "clause": 0,
+      "segment": 3,
+      "text": " कि",
+      "rowSha256": "ce9cdb049a838eb4848ac11bff64b6f089f4f22e92d86c59b775d40020624279",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:213/2/9": {
+      "ref": "2:213",
+      "clause": 2,
+      "segment": 9,
+      "text": " उनका",
+      "rowSha256": "be21be1317d0c2eec1228d59c022e38e87d7a22e325e787b01b0284844607d6f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:215/0/1": {
+      "ref": "2:215",
+      "clause": 0,
+      "segment": 1,
+      "text": " कि",
+      "rowSha256": "32298ffcfb9550d7c0e457fbba1784068ec131b59dec3392b3d301453403d2b6",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:218/1/2": {
+      "ref": "2:218",
+      "clause": 1,
+      "segment": 2,
+      "text": " और",
+      "rowSha256": "ee5330494467cda927ca65069426344c9e866487dbd96e06f474b8bbba9b3859",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:219/2/1": {
+      "ref": "2:219",
+      "clause": 2,
+      "segment": 1,
+      "text": " कि",
+      "rowSha256": "07fa507f88752b362d5c345dde80a25f09c93d0b60aa791472f030e860575f44",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:220/0/3": {
+      "ref": "2:220",
+      "clause": 0,
+      "segment": 3,
+      "text": " सोचो।",
+      "rowSha256": "3ebaf309068a4e8c13c93c59f08832b122ac721efce28de2b030a4d9969f5549",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:220/4/7": {
+      "ref": "2:220",
+      "clause": 4,
+      "segment": 7,
+      "text": " और",
+      "rowSha256": "3ebaf309068a4e8c13c93c59f08832b122ac721efce28de2b030a4d9969f5549",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:228/1/8": {
+      "ref": "2:228",
+      "clause": 1,
+      "segment": 8,
+      "text": " तो",
+      "rowSha256": "e86fb80343ee7e51a8092785510de9ec0373d8515ed0d6ba3d161ea5b6b624e0",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:233/1/6": {
+      "ref": "2:233",
+      "clause": 1,
+      "segment": 6,
+      "text": " इंतज़ाम है।",
+      "rowSha256": "433a290985e4c701c36937ab57e9457f2a7609f436b28b57045cede514385700",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:233/4/3": {
+      "ref": "2:233",
+      "clause": 4,
+      "segment": 3,
+      "text": " भी",
+      "rowSha256": "433a290985e4c701c36937ab57e9457f2a7609f436b28b57045cede514385700",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:233/4/6": {
+      "ref": "2:233",
+      "clause": 4,
+      "segment": 6,
+      "text": " ज़िम्मेदारी है।",
+      "rowSha256": "433a290985e4c701c36937ab57e9457f2a7609f436b28b57045cede514385700",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 30,
+      "reason": "وَعَلَى states obligation upon the heir; the existing explicit Hindi ज़िम्मेदारी है completes that obligation sense, rather than qualifying وارث or مثل alone."
+    },
+    "2:234/0/7": {
+      "ref": "2:234",
+      "clause": 0,
+      "segment": 7,
+      "text": " वे पत्नियाँ",
+      "rowSha256": "37a2c5b9f74d666ff68834f51f8484f90b97fbeb59a205f42a9a9e7ac72f9a0e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:236/0/12": {
+      "ref": "2:236",
+      "clause": 0,
+      "segment": 12,
+      "text": " तो",
+      "rowSha256": "b18c9866e3194aaaef241f5ae1c2acaa7937a895dd58996767585084eca4a1e3",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:237/0/9": {
+      "ref": "2:237",
+      "clause": 0,
+      "segment": 9,
+      "text": " दो",
+      "rowSha256": "1ae4f645142f1874e6a388dd918a21eb92257d8a42ce6e81c30e427ed23ecb19",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi दो explicates the obligation of half the dowry; Arabic has nominal فَنِصْفُ, no explicit new give verb. Preserve explanatory bridge."
+    },
+    "2:239/0/5": {
+      "ref": "2:239",
+      "clause": 0,
+      "segment": 5,
+      "text": " नमाज़ पढ़ लो।",
+      "rowSha256": "013e0f35b73e2e9bd59748784f7994d67a225f4d1fb8d66eae99e41e52406e81",
+      "status": "retain_hindi_bridge",
+      "reason": "The pray imperative is understood from previous verse2:238, not separately stated in this Arabic clause. Preserve the explanatory Hindi completion rather than pretending رِجَالًا means pray."
+    },
+    "2:246/0/19": {
+      "ref": "2:246",
+      "clause": 0,
+      "segment": 19,
+      "text": " ताकि",
+      "rowSha256": "c1c5cbf95a8b50b24dd82f67c3a48f3810033c771ecfeb6d3611a71ad9870645",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 18,
+      "reason": "The jussive نُقَاتِلْ is the purpose/result of requesting a king. Existing Hindi ताकि हम लड़ें expresses that full verbal clause; attach ताकि to18."
+    },
+    "2:247/1/14": {
+      "ref": "2:247",
+      "clause": 1,
+      "segment": 14,
+      "text": " भी",
+      "rowSha256": "0ccdfa093e1e8caf6d0f0813e785c796906e3586697129bd5307057393e36c29",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:259/2/3": {
+      "ref": "2:259",
+      "clause": 2,
+      "segment": 3,
+      "text": " और",
+      "rowSha256": "8df1f07a57839482e93100c57370363310c514e8e6fdc7ec08b19069943e8dc9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:259/2/6": {
+      "ref": "2:259",
+      "clause": 2,
+      "segment": 6,
+      "text": " उसी हालत में रखा",
+      "rowSha256": "8df1f07a57839482e93100c57370363310c514e8e6fdc7ec08b19069943e8dc9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:259/4/10": {
+      "ref": "2:259",
+      "clause": 4,
+      "segment": 10,
+      "text": " वे",
+      "rowSha256": "8df1f07a57839482e93100c57370363310c514e8e6fdc7ec08b19069943e8dc9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:260/0/5": {
+      "ref": "2:260",
+      "clause": 0,
+      "segment": 5,
+      "text": " कि",
+      "rowSha256": "4457d83cdf5b8a8c3925a376c683bbc948ad872065018f5fdab0b12d04aa5c6e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:265/1/12": {
+      "ref": "2:265",
+      "clause": 1,
+      "segment": 12,
+      "text": " काफ़ी है।",
+      "rowSha256": "83040a1f0f9232d6a91ba9f678c4b41660adc52a95d13250582385191cbdef5a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:266/0/19": {
+      "ref": "2:266",
+      "clause": 0,
+      "segment": 19,
+      "text": " कुछ हो,",
+      "rowSha256": "64f49cf0b8936c08406ad2b7b816131ba10b8f0880d5930160999345de8a6bd5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "2:280/1/2": {
+      "ref": "2:280",
+      "clause": 1,
+      "segment": 2,
+      "text": ", तो यह",
+      "rowSha256": "3258634db1c25035b9b8e6061eeee205ede7ff5d3534f16b7ea0a19af0b49c6d",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:49/0/6": {
+      "ref": "3:49",
+      "clause": 0,
+      "segment": 6,
+      "text": "। वह कहेगा,",
+      "rowSha256": "902dafdbb1af1b57013e4be8879e72f5b1b83f4379b2cf106cff31c2aad72f68",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:61/0/18": {
+      "ref": "3:61",
+      "clause": 0,
+      "segment": 18,
+      "text": " आएँ।",
+      "rowSha256": "762e0093dec2bd37d23e7a952fce855bb0b982d8b61e6648a41bd33710639358",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:73/1/0": {
+      "ref": "3:73",
+      "clause": 1,
+      "segment": 0,
+      "text": "वे यह भी कहते हैं, “यह मत मानो",
+      "rowSha256": "168ccd4d9ef9dc80a5d3090b8bb0f4def3d765eb2b02376909ed9eda7c2ebcd5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:79/1/1": {
+      "ref": "3:79",
+      "clause": 1,
+      "segment": 1,
+      "text": " वह कहेगा,",
+      "rowSha256": "3b1ddcb9d76afee5450d8cba2df7295d1a3c6f92695ff487b16ac0f4b951135c",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:80/0/2": {
+      "ref": "3:80",
+      "clause": 0,
+      "segment": 2,
+      "text": " यह",
+      "rowSha256": "c4cce40cd0dd0fab22cce87043dd30d6737f407f3b9e945e64769b93fa14a2fd",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:106/1/4": {
+      "ref": "3:106",
+      "clause": 1,
+      "segment": 4,
+      "text": "उनसे कहा जाएगा, “",
+      "rowSha256": "aba28ebdf08b30ee3630350b36068519ba4859b6b6e6da25a79ab3f75f76b897",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:154/2/17": {
+      "ref": "3:154",
+      "clause": 2,
+      "segment": 17,
+      "text": "तो ",
+      "rowSha256": "b39bea522ce1d4610e11cd7e75c69712605291c2778d491366fce36a593bf124",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:154/3/6": {
+      "ref": "3:154",
+      "clause": 3,
+      "segment": 6,
+      "text": "तो ",
+      "rowSha256": "b39bea522ce1d4610e11cd7e75c69712605291c2778d491366fce36a593bf124",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 56,
+      "reason": "Conditional result is explicit in لَبَرَزَ; exact existing तो belongs to that verb, with ज़रूर निकल आते."
+    },
+    "3:159/0/11": {
+      "ref": "3:159",
+      "clause": 0,
+      "segment": 11,
+      "text": "और ",
+      "rowSha256": "384ce8e7b460fcf05866569f0d3e03e52e1b39deecedfc031cbc04395661161e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:165/0/9": {
+      "ref": "3:165",
+      "clause": 0,
+      "segment": 9,
+      "text": "आ गई?”",
+      "rowSha256": "779642c164b2b5516897d6536716b4dcf2538ff3a87acc4db42ab0612a6b4d89",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:169/0/16": {
+      "ref": "3:169",
+      "clause": 0,
+      "segment": 16,
+      "text": "और ",
+      "rowSha256": "9f0bce833b112698917433362cd3bf66c899f85c7d73668d7ea49d611c1cf4ac",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "3:170/1/5": {
+      "ref": "3:170",
+      "clause": 1,
+      "segment": 5,
+      "text": "हैं और ",
+      "rowSha256": "341065cee45cf8209fa7ef470b6b786cb243294a95765d29cd3aad873296055f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:9/0/8": {
+      "ref": "4:9",
+      "clause": 0,
+      "segment": 8,
+      "text": "तो ",
+      "rowSha256": "d0b02fabc8cd6261d01ec4e6f59ca905876dcfa3cbc0a92fd74062aa41391265",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:11/6/0": {
+      "ref": "4:11",
+      "clause": 6,
+      "segment": 0,
+      "text": "यह बँटवारा ",
+      "rowSha256": "5e307ad2aa819c3ec36d430438151a580a7336fcb04a69a49784824ce308e899",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:11/8/0": {
+      "ref": "4:11",
+      "clause": 8,
+      "segment": 0,
+      "text": "ये ",
+      "rowSha256": "5e307ad2aa819c3ec36d430438151a580a7336fcb04a69a49784824ce308e899",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:11/8/7": {
+      "ref": "4:11",
+      "clause": 8,
+      "segment": 7,
+      "text": "और ",
+      "rowSha256": "5e307ad2aa819c3ec36d430438151a580a7336fcb04a69a49784824ce308e899",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:12/6/0": {
+      "ref": "4:12",
+      "clause": 6,
+      "segment": 0,
+      "text": "यह बँटवारा ",
+      "rowSha256": "efd54ad81e7d5b3b1d0f6f5ef68e724d5a7f840fa0f77b0c488b961b6cc5e25f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:12/7/0": {
+      "ref": "4:12",
+      "clause": 7,
+      "segment": 0,
+      "text": "यह ",
+      "rowSha256": "efd54ad81e7d5b3b1d0f6f5ef68e724d5a7f840fa0f77b0c488b961b6cc5e25f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:12/7/6": {
+      "ref": "4:12",
+      "clause": 7,
+      "segment": 6,
+      "text": "और ",
+      "rowSha256": "efd54ad81e7d5b3b1d0f6f5ef68e724d5a7f840fa0f77b0c488b961b6cc5e25f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:17/2/3": {
+      "ref": "4:17",
+      "clause": 2,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "eea525bf191c2f2a88cf648f04c7730c3495d4f0e9b1984931fcef7ad5d753d7",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:23/2/4": {
+      "ref": "4:23",
+      "clause": 2,
+      "segment": 4,
+      "text": "और ",
+      "rowSha256": "bfb010c93ee8f304768bec467cb2ba2fe3c03634e0f023f74d308391cc5c00a7",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:24/0/2": {
+      "ref": "4:24",
+      "clause": 0,
+      "segment": 2,
+      "text": "हराम हैं, ",
+      "rowSha256": "3674a5644e5bfe1004eab648a9abb089e80af42e897ef5f7ad7b2a0b16db719e",
+      "status": "retain_hindi_bridge",
+      "reason": "The prohibited predicate continues from4:23 حُرِّمَتْ; this verse Arabic begins with another coordinated noun, not a new prohibition verb. Preserve Hindi resumption, do not redefine المُحصنات as prohibition."
+    },
+    "4:24/0/5": {
+      "ref": "4:24",
+      "clause": 0,
+      "segment": 5,
+      "text": "यह ",
+      "rowSha256": "3674a5644e5bfe1004eab648a9abb089e80af42e897ef5f7ad7b2a0b16db719e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:24/4/3": {
+      "ref": "4:24",
+      "clause": 4,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "3674a5644e5bfe1004eab648a9abb089e80af42e897ef5f7ad7b2a0b16db719e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:26/1/2": {
+      "ref": "4:26",
+      "clause": 1,
+      "segment": 2,
+      "text": "और ",
+      "rowSha256": "7e2cd449da3e182534a66a64b9d86980ff3d8eb2a73c66aa82f69a7a38298348",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:29/1/6": {
+      "ref": "4:29",
+      "clause": 1,
+      "segment": 6,
+      "text": "तो ठीक है।",
+      "rowSha256": "a312f2ff7c687784823fdeed294afc187a169d5e4eceb11a28a38971dd789ecb",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi completes the permission implied by the exception clause; no explicit new Arabic okay predicate. Genuinegroupإلا أن already conveys exception, preserved."
+    },
+    "4:34/1/2": {
+      "ref": "4:34",
+      "clause": 1,
+      "segment": 2,
+      "text": "और ",
+      "rowSha256": "76f2d87ab98d736c91ac9bb9bc60e0ce8a48bcab0103a35bbe46732535eac33d",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:35/1/4": {
+      "ref": "4:35",
+      "clause": 1,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "390751b1eefe4ec91911c478c83ad756bc599712c3e904da85bf07c1ca5ca342",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:35/2/3": {
+      "ref": "4:35",
+      "clause": 2,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "390751b1eefe4ec91911c478c83ad756bc599712c3e904da85bf07c1ca5ca342",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:36/2/8": {
+      "ref": "4:36",
+      "clause": 2,
+      "segment": 8,
+      "text": "और ",
+      "rowSha256": "0eaac2a15a4ebd902645cadfa2cc5b3591d11c147b22c19f532cd3a2024a9d49",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:56/2/3": {
+      "ref": "4:56",
+      "clause": 2,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "4bbbf356ff846dcbc8afabbd5d402f1d5d38775e6ddb46b3998754a198e96c82",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:58/3/3": {
+      "ref": "4:58",
+      "clause": 3,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "f6c81a07cea070e1ac200af38d50252ac9f8aaf98b6ff996dec0619970e362f3",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:61/1/1": {
+      "ref": "4:61",
+      "clause": 1,
+      "segment": 1,
+      "text": "कि ",
+      "rowSha256": "694f0ed8445a0abc9f51862148464846baffa2b9a77a2d618f67d51f1f893b9f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:62/1/4": {
+      "ref": "4:62",
+      "clause": 1,
+      "segment": 4,
+      "text": "कि ",
+      "rowSha256": "ebf9073e6849e9588e8a3ffe2d59bcef321970a010c736dc024a24a23a8e3f88",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:63/1/8": {
+      "ref": "4:63",
+      "clause": 1,
+      "segment": 8,
+      "text": "जो ",
+      "rowSha256": "9f3875cc58a836678b444f063b0788749ac24d3be6d8f3d84fd9e3e00f09f116",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:66/0/11": {
+      "ref": "4:66",
+      "clause": 0,
+      "segment": 11,
+      "text": "तो ",
+      "rowSha256": "538ccc3bbd8c39c92025ea2f91a23c538ef40ee050ddf8d44082443d573a7981",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:72/1/3": {
+      "ref": "4:72",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "87ef3a31263b4468b5eade5a113a3583a2ed53af3120f60bc1f37c10f6102e6e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:75/0/2": {
+      "ref": "4:75",
+      "clause": 0,
+      "segment": 2,
+      "text": "कि ",
+      "rowSha256": "a4c928ce38bfdde434745a4dbe4688c73ae3e64f3ada52ce481208979559b124",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:78/3/6": {
+      "ref": "4:78",
+      "clause": 3,
+      "segment": 6,
+      "text": "कि ",
+      "rowSha256": "2d82bf9c9648528a2971e64b515fd96b1b9f2264e157732055001d26f7645863",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:82/1/5": {
+      "ref": "4:82",
+      "clause": 1,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "f939bd29d78fdbfe07fea962d0a6b775c7aa576dcbd6215d9ad649a893bbd75b",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 10,
+      "reason": "The written Hindi result particle तो is the explicit conditional-answer لَـ in لَوَجَدُوا۟, so the complete verb contribution is तो वे पाते. Preserve all wording."
+    },
+    "4:83/0/7": {
+      "ref": "4:83",
+      "clause": 0,
+      "segment": 7,
+      "text": "तो ",
+      "rowSha256": "90b83014013e01de6f4a132dd5e5b619f32424f339a74c0326425b87dd4702d2",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:92/4/5": {
+      "ref": "4:92",
+      "clause": 4,
+      "segment": 5,
+      "text": "यह ",
+      "rowSha256": "b5035adebf3a162284ca8283d27e6053708ec40f6c2dd79316384440d0535238",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:94/1/9": {
+      "ref": "4:94",
+      "clause": 1,
+      "segment": 9,
+      "text": "कि ",
+      "rowSha256": "250584bfe548f6b359e459c7105379cb4dd5b08fe44efba98e6642e00b312f8b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:98/0/6": {
+      "ref": "4:98",
+      "clause": 0,
+      "segment": 6,
+      "text": "जो ",
+      "rowSha256": "432572f7bee07f8b6c6a1f7978787ad7e9ca0d032dfcb6591cff178f68fce7a6",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:122/1/0": {
+      "ref": "4:122",
+      "clause": 1,
+      "segment": 0,
+      "text": "यह ",
+      "rowSha256": "8c1f502b32b424d224d98bbec07a235979c765cec7608c4a90bb1b99ec04e148",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:122/1/10": {
+      "ref": "4:122",
+      "clause": 1,
+      "segment": 10,
+      "text": "कह सकता है?",
+      "rowSha256": "8c1f502b32b424d224d98bbec07a235979c765cec7608c4a90bb1b99ec04e148",
+      "status": "retain_hindi_bridge",
+      "reason": "The comparative nominal Arabic means who is truer than Allah in speech. Hindi expresses that whole comparison as कौन ... कह सकता है; no independently expressed ability/finite saying verb exists. Keep as a sentence-level paraphrase bridge pending any finer reviewed grouping, rather than assign ability to a nonexistent Arabic token."
+    },
+    "4:123/0/0": {
+      "ref": "4:123",
+      "clause": 0,
+      "segment": 0,
+      "text": "बात ",
+      "rowSha256": "fd22fb124bd3c348054eff0be66e621a8cf29714ea1a4f7456cfcd17a3a03a1b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:126/0/7": {
+      "ref": "4:126",
+      "clause": 0,
+      "segment": 7,
+      "text": "सब ",
+      "rowSha256": "e486b73fbd0294976ec16c4fc773a61620a7e91c1672418ec563f79d2ebcc17a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:127/2/4": {
+      "ref": "4:127",
+      "clause": 2,
+      "segment": 4,
+      "text": "भी हुक्म है। ",
+      "rowSha256": "6b256965cdc790f5dff7e04383b90be588b5747fa4806f5611f6a0590bbd59ed",
+      "status": "retain_hindi_bridge",
+      "reason": "हुक्म है resumes the earlier يفتيكم outside this clause; the Arabic here is a coordinated nominal complement, not a newly repeated ruling verb."
+    },
+    "4:131/0/7": {
+      "ref": "4:131",
+      "clause": 0,
+      "segment": 7,
+      "text": "सब ",
+      "rowSha256": "75cb0f24e8c82f0c38f7defdb3a35fddeea9c5724507b2c7c5178b3531200934",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:131/2/9": {
+      "ref": "4:131",
+      "clause": 2,
+      "segment": 9,
+      "text": "सब ",
+      "rowSha256": "75cb0f24e8c82f0c38f7defdb3a35fddeea9c5724507b2c7c5178b3531200934",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:132/0/7": {
+      "ref": "4:132",
+      "clause": 0,
+      "segment": 7,
+      "text": "सब ",
+      "rowSha256": "1308dc5f66682f523fb1d4127a81fba40f537e5c388fd3bab27b9478eadba230",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:135/0/11": {
+      "ref": "4:135",
+      "clause": 0,
+      "segment": 11,
+      "text": "हो ",
+      "rowSha256": "f4120e84dc0d0ef453008231654b880d12df09f3cb75bad74276d6720695571e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:140/0/10": {
+      "ref": "4:140",
+      "clause": 0,
+      "segment": 10,
+      "text": "कि ",
+      "rowSha256": "1f2b6f854f24df73f7e237210da5448540e7e482d3ff8b1a61165c62a4e574dd",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:150/1/1": {
+      "ref": "4:150",
+      "clause": 1,
+      "segment": 1,
+      "text": "कि ",
+      "rowSha256": "b267a53831feaf5608c3fc49b43e31e1070e052c99416227cf2ed2e9c4a87f15",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:155/0/15": {
+      "ref": "4:155",
+      "clause": 0,
+      "segment": 15,
+      "text": "हमने उन्हें अपनी रहमत से दूर कर दिया।",
+      "rowSha256": "cf216cc53a20bd4d0b349e25566fd0761b22b879edb934f59739231144131c98",
+      "status": "retain_hindi_bridge",
+      "reason": "The source begins a causal list with an omitted consequence. Jalandhry explicitly supplies the exclusion/rejection consequence in parentheses. This is explanatory sentence completion, with no separate Arabic lexical predicate here; do not falsely make فبما or غلف mean the entire punishment."
+    },
+    "4:170/0/9": {
+      "ref": "4:170",
+      "clause": 0,
+      "segment": 9,
+      "text": "यही ",
+      "rowSha256": "665904619b2148cd6f5fc069abdd85593dd60a77b205013e8c63dd8fc68f2587",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "4:171/2/8": {
+      "ref": "4:171",
+      "clause": 2,
+      "segment": 8,
+      "text": "ख़ुदा ",
+      "rowSha256": "d8cad7bb1f7529e25fe85ff7e3325c64d41b7f9aedeb3f8a95dfceaf3ac8b70a",
+      "status": "retain_hindi_bridge",
+      "reason": "ख़ुदा is the supplied understood subject of the quoted तीन हैं, likewise parenthesized in Jalandhry; this clause has no new Arabic divine-name token at this position."
+    },
+    "4:171/4/6": {
+      "ref": "4:171",
+      "clause": 4,
+      "segment": 6,
+      "text": "सब ",
+      "rowSha256": "d8cad7bb1f7529e25fe85ff7e3325c64d41b7f9aedeb3f8a95dfceaf3ac8b70a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:4/0/1": {
+      "ref": "5:4",
+      "clause": 0,
+      "segment": 1,
+      "text": "कि ",
+      "rowSha256": "4ef7cf48aea451c1f2df06e555353c0ea8e5c1e5c30633aa15b75c16c89f9d20",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:5/2/10": {
+      "ref": "5:5",
+      "clause": 2,
+      "segment": 10,
+      "text": "तुम्हारे लिए हलाल हैं, ",
+      "rowSha256": "eeb79c57f4dd07a6a50a29ed47ae575e6821d145e343939c8e932024c4ef8f6e",
+      "status": "retain_hindi_bridge",
+      "reason": "The coordinated noun phrases resume أُحِلَّ لكم from the opening clause. The Hindi repeats the understood predicate; there is no new halal verb in this clause, so keep the explanatory repetition unowned."
+    },
+    "5:9/0/8": {
+      "ref": "5:9",
+      "clause": 0,
+      "segment": 8,
+      "text": "कि ",
+      "rowSha256": "e8f5480573cda7e3014d5ae406eb2fa567cf6586cbe6e8f440b07ec4258db8de",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:17/2/4": {
+      "ref": "5:17",
+      "clause": 2,
+      "segment": 4,
+      "text": "उन पर ",
+      "rowSha256": "82f327530f1a5d6963b40340b8834e539f3e736f08ecbed03395fb830b1d6285",
+      "status": "retain_hindi_bridge",
+      "reason": "उन पर resumes the coordinated objects of ملك as a natural Hindi possessive-domain bridge; no additional upon pronoun is present."
+    },
+    "5:18/3/4": {
+      "ref": "5:18",
+      "clause": 3,
+      "segment": 4,
+      "text": "उन पर ",
+      "rowSha256": "a7f8aefeaf1838fe564619cd909fad9bff7918b2e4c579086b1a9bbd10b5ff67",
+      "status": "retain_hindi_bridge",
+      "reason": "उन पर resumes the coordinated objects of ملك as a natural Hindi possessive-domain bridge; no additional upon pronoun is present."
+    },
+    "5:19/0/14": {
+      "ref": "5:19",
+      "clause": 0,
+      "segment": 14,
+      "text": "कि ",
+      "rowSha256": "7ce539c855a351cea60e0185cf9f83b4fcd3a0ee8c7a281f71727c70614771cf",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:31/0/9": {
+      "ref": "5:31",
+      "clause": 0,
+      "segment": 9,
+      "text": "कि ",
+      "rowSha256": "36d600025a16c448685903567295384853f73bf1d11ac1c995ab9f65f246e13c",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:41/1/3": {
+      "ref": "5:41",
+      "clause": 1,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "857c4c41d031e99d9d849ded112e835145a99772dbcd19ac712a5175b81d292f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:42/0/3": {
+      "ref": "5:42",
+      "clause": 0,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "b13f2bf4db9563ab0543994dac6a1220bebbc1a0375483b89382b61179af17ca",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:52/0/1": {
+      "ref": "5:52",
+      "clause": 0,
+      "segment": 1,
+      "text": "कि ",
+      "rowSha256": "f4c4cac6cbd8e4a02d8d113d34599d688622431825ff9e4a2d2a501950fb0cf5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:60/0/3": {
+      "ref": "5:60",
+      "clause": 0,
+      "segment": 3,
+      "text": "कि ",
+      "rowSha256": "5ec702d5661ba43572be121de38f09864bfdf45310d2a196e0913884de2928f8",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:60/0/10": {
+      "ref": "5:60",
+      "clause": 0,
+      "segment": 10,
+      "text": "किनका है?",
+      "rowSha256": "5ec702d5661ba43572be121de38f09864bfdf45310d2a196e0913884de2928f8",
+      "status": "retain_hindi_bridge",
+      "reason": "The Hindi rhetorical question supplies whose recompense in anticipation of the following identifying relative clause. No separate possessive/interrogative Arabic token occurs in this clause."
+    },
+    "5:62/0/4": {
+      "ref": "5:62",
+      "clause": 0,
+      "segment": 4,
+      "text": "कि ",
+      "rowSha256": "d65c47beabedff659ddbd75c070ca72e0688c032fb8bddf806c8e42843a6c8c0",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:80/0/4": {
+      "ref": "5:80",
+      "clause": 0,
+      "segment": 4,
+      "text": "कि ",
+      "rowSha256": "ffd27a0f2c7932e1c0cc92bef1827a8743bdc673f6d720a60243b8ddcc0113d7",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:83/0/9": {
+      "ref": "5:83",
+      "clause": 0,
+      "segment": 9,
+      "text": "कि ",
+      "rowSha256": "ae902ca7f1347eda708aab36a96003ce29351d5a06b77536fa4019924b2dc821",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:94/0/12": {
+      "ref": "5:94",
+      "clause": 0,
+      "segment": 12,
+      "text": "कि ",
+      "rowSha256": "bc97787a362b0b298df16d86da423daecd2c2a9e29e4f9319936fd5b005aa106",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:106/2/2": {
+      "ref": "5:106",
+      "clause": 2,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "c8094c937f99fe8a793741a857ecf0ce8e00a7920f3f7266f416dfeffb4e2d3f",
+      "status": "retain_hindi_bridge",
+      "reason": "The Hindi reorders إن ارتبتم before تحبسونهما and supplies a natural conditional तो. The explicit fa on فيقسمان connects the later oath, so attributing this तो to the oath verb would mislead."
+    },
+    "5:116/0/10": {
+      "ref": "5:116",
+      "clause": 0,
+      "segment": 10,
+      "text": "कि ",
+      "rowSha256": "3207778915d797cc1e1c23810b3f4478dae452439c66f247c8a45243af46f79e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "5:120/0/4": {
+      "ref": "5:120",
+      "clause": 0,
+      "segment": 4,
+      "text": "उस सब पर ",
+      "rowSha256": "12a2e4d452e5077a0e6195b5682cd7d53d0f9d2662eea750182e9b11a1f9e7a3",
+      "status": "retain_hindi_bridge",
+      "reason": "उस सब पर is the Hindi resumptive domain construction for the coordinated genitives after ملك, without an independently expressed extra pronoun/quantifier."
+    },
+    "6:3/0/14": {
+      "ref": "6:3",
+      "clause": 0,
+      "segment": 14,
+      "text": "भी ",
+      "rowSha256": "2d0db6ab7648a9ff23078f657542ff47dd4b95583fc23bbd82c79c9068b62e28",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 10,
+      "reason": "भी completes the additive repeated predicate وَيَعْلَمُ: और ... भी जानता है. The source explicitly repeats knowing with waw; do not attribute भी to ما or the human action."
+    },
+    "6:8/1/3": {
+      "ref": "6:8",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "ffa2b9ea775ce2747801ec018df291b4c9d1073f24a84722279995425984c334",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 9,
+      "reason": "तो realizes the explicit conditional-answer لَـ in لَّقُضِىَ: तो ... तय हो जाता."
+    },
+    "6:15/0/4": {
+      "ref": "6:15",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "62d044a0ab279fcc05cae2e3f7fb5b6e2016ca53e2b5121405347392e9d44537",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:25/2/4": {
+      "ref": "6:25",
+      "clause": 2,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "5726410a3d1d0e18fef872a5b411498aca8e1a31c9e60baeeb0c0e42a2044418",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:35/1/3": {
+      "ref": "6:35",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "b674984e425af03a50b37f948f3809f6243633291415855f2a5e7981efe2ad6d",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 22,
+      "reason": "तो realizes the explicit conditional-answer لَـ in لَجَمَعَهُمْ: तो ... उन सबको इकट्ठा कर देता."
+    },
+    "6:40/0/9": {
+      "ref": "6:40",
+      "clause": 0,
+      "segment": 9,
+      "text": "तो ",
+      "rowSha256": "ae6f1281ee66cea5955dd649b47e09c1c4d4ced875355bf89f32913cc416212b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:46/0/11": {
+      "ref": "6:46",
+      "clause": 0,
+      "segment": 11,
+      "text": "तो ",
+      "rowSha256": "cc56987d6efa9eeb5f4b4deffa024fc5026957bc1b4fb2eec0b98205105faab4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:47/0/13": {
+      "ref": "6:47",
+      "clause": 0,
+      "segment": 13,
+      "text": "कोई और ",
+      "rowSha256": "6630e212ef8094ebda89ac239af5e742de3ede4172c58c16cc8649f8245619a6",
+      "status": "retain_hindi_bridge",
+      "reason": "कोई और supplies the Hindi indefinite subject in the rhetorical exclusion هل ... إلا. No separate indefinite-pronoun Arabic token is expressed; retain the clause bridge rather than falsely map it to people already specified by القوم."
+    },
+    "6:58/0/8": {
+      "ref": "6:58",
+      "clause": 0,
+      "segment": 8,
+      "text": "तो ",
+      "rowSha256": "c654d55f7579d730fb08412c8e3ade7cac6d6daa98d0d7d9b7c48ef1b25615fd",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 8,
+      "reason": "तो realizes the explicit conditional-answer لَـ in لَقُضِىَ: तो ... तय हो चुका होता."
+    },
+    "6:70/2/4": {
+      "ref": "6:70",
+      "clause": 2,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "e983884cc3d6bee9e8b961c23c406fff627d480f6c4c24ede4a130617152b285",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:88/1/2": {
+      "ref": "6:88",
+      "clause": 1,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "bdeabf4d2a869eecef5063430f162c58bf608e0e88320449d0c58f77c41e9024",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 12,
+      "reason": "तो realizes the explicit conditional-answer لَـ in لَحَبِطَ: तो ... बेकार हो जाता."
+    },
+    "6:99/2/2": {
+      "ref": "6:99",
+      "clause": 2,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "bb7e56875fe1f42734e25ddbfa7fd505b189df9b481d11c7d40af9bf4971b729",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:107/0/3": {
+      "ref": "6:107",
+      "clause": 0,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "470f96f76fc6be7aebe55b520121f38d3b4fa7189baaff7d07e50e841ec02cb0",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:109/1/10": {
+      "ref": "6:109",
+      "clause": 1,
+      "segment": 10,
+      "text": "तब भी ",
+      "rowSha256": "04b07c97bc0c119d99fb6c078bbc111c7a508fe12dd790eb998e1d90e19e27b5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:112/1/3": {
+      "ref": "6:112",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "b5bc7c60c4cde61614afdec410f698275e960970d7b1bb05c43a8ff9cf323b15",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:116/0/7": {
+      "ref": "6:116",
+      "clause": 0,
+      "segment": 7,
+      "text": "तो ",
+      "rowSha256": "485b75eab4043eb37fd6f35d40676ab904eaed299f81077ca2507828228aa1c9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:122/0/15": {
+      "ref": "6:122",
+      "clause": 0,
+      "segment": 15,
+      "text": "और ",
+      "rowSha256": "29e43c3c569a9bdf32b06adf1d82a1e8df9650b9e464bbeb94b4bac0c52a8e8a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:125/1/6": {
+      "ref": "6:125",
+      "clause": 1,
+      "segment": 6,
+      "text": "और ",
+      "rowSha256": "2a3475596e49091c4f1f9c1dc0c373012ad1188ecf07916b185a0f7b8c8ab478",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:133/0/2": {
+      "ref": "6:133",
+      "clause": 0,
+      "segment": 2,
+      "text": "और वह ",
+      "rowSha256": "b67904f22392afcca85ce4f1d6337ba24d84c9b30e81fa6391771089b3f009a0",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:137/1/3": {
+      "ref": "6:137",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "b0caba61fee54980dfeb25534e94bd9db25af9b50d524d93566c44f911f35e06",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:141/1/2": {
+      "ref": "6:141",
+      "clause": 1,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "1a44bafba83f67fdbeb2e51af8805da40a97d9e3efc0e41ee61542e885c31501",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:143/2/4": {
+      "ref": "6:143",
+      "clause": 2,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "8cbc3b2db4a2c6634cae23c4f8f2e333bc2132e80da20f0367051ada7acf2b96",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:148/0/5": {
+      "ref": "6:148",
+      "clause": 0,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "def11c04b17786ad334861107ebd29c34655112c29d60cacb847d74969e15c6d",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "6:157/0/6": {
+      "ref": "6:157",
+      "clause": 0,
+      "segment": 6,
+      "text": "तो ",
+      "rowSha256": "b30b287dcb26f33a06e88f72dfb532e2de9b12b1dda38d07a9792800fd63e0cc",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 8,
+      "reason": "तो realizes the explicit conditional-answer لَـ in لَكُنَّا: तो ... हम होते."
+    },
+    "7:2/0/0": {
+      "ref": "7:2",
+      "clause": 0,
+      "segment": 0,
+      "text": "यह ",
+      "rowSha256": "199a0fb3f79a1d0750c4b3aa84ae385bb41de1b105fed9bff8f4bdf5f68a3f2a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:4/1/5": {
+      "ref": "7:4",
+      "clause": 1,
+      "segment": 5,
+      "text": "उस वक़्त जब ",
+      "rowSha256": "2aa9d7c535704ed0fd443ff9fcde5d8d6d7a2f9b06eaddd391052ad7d0c70bdd",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:12/0/3": {
+      "ref": "7:12",
+      "clause": 0,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "c1725f0ab9ddca7272895a00e3df55da4ce69b39483e86c19a1d94f6e16d1f4f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:18/0/2": {
+      "ref": "7:18",
+      "clause": 0,
+      "segment": 2,
+      "text": "और ",
+      "rowSha256": "3907305734b06cd86a45e16411d6e1ea6a3c55687ae275365a0ffeabb818bf33",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:22/1/4": {
+      "ref": "7:22",
+      "clause": 1,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "d02b444bc4cd83f314f21b299ad607d55388a64e87db126001762da5e6b7a5ee",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:28/0/4": {
+      "ref": "7:28",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "4d43c5eee8835643a3d8647c75af687f09ead25828dbcbf421fdceefca38568f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:32/1/6": {
+      "ref": "7:32",
+      "clause": 1,
+      "segment": 6,
+      "text": "और ",
+      "rowSha256": "8e4c95f27f59adf307ac42b1f3b2141d6944937dad2f6bd94e21ac8c69a372e9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:34/1/3": {
+      "ref": "7:34",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "2f954b90ac70fe449960cdddd44d0d1289c4fd36d37bf0a5cfec61e4dc284ade",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:35/0/7": {
+      "ref": "7:35",
+      "clause": 0,
+      "segment": 7,
+      "text": "और ",
+      "rowSha256": "19554bd166d08c88b8c07f63d10d5ef5ca9ae749183d3f8b8de218b9b814cff9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:37/2/5": {
+      "ref": "7:37",
+      "clause": 2,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "fc351434f22c20132d8a2679d7a03c31d343963987f985910eccfd685d0dc657",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:38/2/5": {
+      "ref": "7:38",
+      "clause": 2,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "7089a22b9525d89689f4dfd587bd1134f6bc8755267836e4586fb24d79bba0a5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:43/4/4": {
+      "ref": "7:43",
+      "clause": 4,
+      "segment": 4,
+      "text": "जो ",
+      "rowSha256": "1e15b1d334f82d8ac2ba0b11f409199e094406f753c946632af4b126052ca186",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:47/0/6": {
+      "ref": "7:47",
+      "clause": 0,
+      "segment": 6,
+      "text": "तो ",
+      "rowSha256": "9232e8dff660cb750737424f2c09df8adc9dcfc99d85dd0812e1a8936444e778",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:49/0/3": {
+      "ref": "7:49",
+      "clause": 0,
+      "segment": 3,
+      "text": "कि ",
+      "rowSha256": "39245dcd05254f42613760bc46e3ac168743aff093d27656888ebdd98c487860",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:50/0/13": {
+      "ref": "7:50",
+      "clause": 0,
+      "segment": 13,
+      "text": "दे दो ",
+      "rowSha256": "d72a6e41d198b883360f09b381082a60cdc24a06a1790276384efbcfc1d58042",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 7,
+      "reason": "أَفِيضُوا۟ governs both coordinated requests: water डाल दो and provision दे दो. This is the second Hindi realization of the same in-clause imperative, so selecting the Arabic verb should include both finite command pieces."
+    },
+    "7:52/1/0": {
+      "ref": "7:52",
+      "clause": 1,
+      "segment": 0,
+      "text": "वह ",
+      "rowSha256": "99261e4b1652bcd3cb5665811efdd8a47a43b8d1b5529cae9ba8db046032d7be",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:53/4/9": {
+      "ref": "7:53",
+      "clause": 4,
+      "segment": 9,
+      "text": "वह ",
+      "rowSha256": "71b80a6e49434eed7b7a4c037eb644dc43a186d1cc1441a92f2f8b3ea3818341",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 36,
+      "reason": "वह is the explicit Hindi correlative of जो कुछ for the same relative مَا; include both halves of जो कुछ ... वह without changing or duplicating the sentence."
+    },
+    "7:57/1/6": {
+      "ref": "7:57",
+      "clause": 1,
+      "segment": 6,
+      "text": "तो ",
+      "rowSha256": "d89c919b454163f782505813d1c97fcf749501ceabfd57516966002e0d30dfeb",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:58/1/3": {
+      "ref": "7:58",
+      "clause": 1,
+      "segment": 3,
+      "text": "उससे ",
+      "rowSha256": "c5595decf8996bf2d967e5dec43a4ec7b69be56ce5618bf797cd4b5b98516715",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:65/0/3": {
+      "ref": "7:65",
+      "clause": 0,
+      "segment": 3,
+      "text": "हमने ",
+      "rowSha256": "2c135f111e1db9f32c0aa84da3890fa4009ffaa058ffa136bc5c635d6f8ee5a3",
+      "status": "retain_hindi_bridge",
+      "reason": "The supplied हमने resumes the sending narration from 7:59; this verse has no new Arabic send verb or first-person subject."
+    },
+    "7:65/0/6": {
+      "ref": "7:65",
+      "clause": 0,
+      "segment": 6,
+      "text": "भेजा।",
+      "rowSha256": "2c135f111e1db9f32c0aa84da3890fa4009ffaa058ffa136bc5c635d6f8ee5a3",
+      "status": "retain_hindi_bridge",
+      "reason": "भेजा resumes the ellipsed sending predicate from 7:59; do not assign it to the name Hud or the preposition."
+    },
+    "7:70/1/7": {
+      "ref": "7:70",
+      "clause": 1,
+      "segment": 7,
+      "text": "सज़ा ",
+      "rowSha256": "eeb41758aa996bf9e5f398f908142e6c8b0c8c54d9f46a392b3eeac032ab880f",
+      "status": "retain_hindi_bridge",
+      "reason": "सज़ा explicates the contextual referent of what you threaten; no separate Arabic punishment noun is expressed."
+    },
+    "7:73/0/3": {
+      "ref": "7:73",
+      "clause": 0,
+      "segment": 3,
+      "text": "हमने ",
+      "rowSha256": "87a9894074d2682a843c730fd870b60850d5afee421bd4bfa8c7c8b7f5dbdf4a",
+      "status": "retain_hindi_bridge",
+      "reason": "The supplied हमने resumes the sending narrative; no new Arabic first-person send verb appears."
+    },
+    "7:73/0/6": {
+      "ref": "7:73",
+      "clause": 0,
+      "segment": 6,
+      "text": "भेजा।",
+      "rowSha256": "87a9894074d2682a843c730fd870b60850d5afee421bd4bfa8c7c8b7f5dbdf4a",
+      "status": "retain_hindi_bridge",
+      "reason": "भेजा supplies the understood send verb of the coordinated prophetic mission, not the meaning of the proper name."
+    },
+    "7:75/0/9": {
+      "ref": "7:75",
+      "clause": 0,
+      "segment": 9,
+      "text": "यानी ",
+      "rowSha256": "8402a4eac1dd9dab92609a0df1ebfa8872f101916605e9b00b83b67dd4b1b618",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:77/1/9": {
+      "ref": "7:77",
+      "clause": 1,
+      "segment": 9,
+      "text": "सज़ा ",
+      "rowSha256": "faf29e257d78418fa6f16544678fafb195f1f7950879feaa74d0eb54832c98d8",
+      "status": "retain_hindi_bridge",
+      "reason": "सज़ा explicates the contextual referent of what you threaten; no separate Arabic punishment noun is expressed."
+    },
+    "7:80/0/1": {
+      "ref": "7:80",
+      "clause": 0,
+      "segment": 1,
+      "text": "भेजा, ",
+      "rowSha256": "9089ade47b002d85ccd5d9e96a6a86abf82ef6c1597f9e7e78eedb413f88361d",
+      "status": "retain_hindi_bridge",
+      "reason": "भेजा supplies the understood send predicate after the coordinated proper name Lot; no explicit send verb occurs in this verse."
+    },
+    "7:85/0/3": {
+      "ref": "7:85",
+      "clause": 0,
+      "segment": 3,
+      "text": "हमने ",
+      "rowSha256": "f931191c7e34bfb75ca058290b1678cbfb2fc1479ac117193dd2fae3e25497cb",
+      "status": "retain_hindi_bridge",
+      "reason": "हमने supplies the understood first-person sending subject from the preceding parallel mission narrative, without a new Arabic pronoun/verb here."
+    },
+    "7:85/0/6": {
+      "ref": "7:85",
+      "clause": 0,
+      "segment": 6,
+      "text": "भेजा।",
+      "rowSha256": "f931191c7e34bfb75ca058290b1678cbfb2fc1479ac117193dd2fae3e25497cb",
+      "status": "retain_hindi_bridge",
+      "reason": "भेजा supplies the understood sending predicate in the coordinated mission narrative; do not assign it to Shuayb or the preposition."
+    },
+    "7:85/5/4": {
+      "ref": "7:85",
+      "clause": 5,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "f931191c7e34bfb75ca058290b1678cbfb2fc1479ac117193dd2fae3e25497cb",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:89/0/10": {
+      "ref": "7:89",
+      "clause": 0,
+      "segment": 10,
+      "text": "तो ",
+      "rowSha256": "17529c5b0b128a3ffc42f5add0e8bda495bc4ea1655e96e2f0512f0f7765a262",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:99/1/2": {
+      "ref": "7:99",
+      "clause": 1,
+      "segment": 2,
+      "text": "कोई ",
+      "rowSha256": "1d95abab1f6202e2fbc3fb86da6351505162f403bce8787a41fc2782011e89fc",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:100/0/2": {
+      "ref": "7:100",
+      "clause": 0,
+      "segment": 2,
+      "text": "यह ",
+      "rowSha256": "57ff54c9999b4f5e52beca3c38d1bd021e76dc5e0c05aa7115421be462a8fdbd",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:105/0/6": {
+      "ref": "7:105",
+      "clause": 0,
+      "segment": 6,
+      "text": "कुछ ",
+      "rowSha256": "2f7c013415955b35b3039db1927cdc3a186b52ccfad21c5497c9608b5c1ff4da",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:116/1/2": {
+      "ref": "7:116",
+      "clause": 1,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "92f8a958066a48b22bdb64ce47abb1836335b6c34f643a10bc7f2afb5a2fdbac",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:131/0/3": {
+      "ref": "7:131",
+      "clause": 0,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "39d81361ba2cd60d2a0a007af83da7b2d45a8223f5aff1cd174978aa4e0ef7a6",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:131/1/3": {
+      "ref": "7:131",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "39d81361ba2cd60d2a0a007af83da7b2d45a8223f5aff1cd174978aa4e0ef7a6",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:134/0/4": {
+      "ref": "7:134",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "679a378e3d8f09bd496c8e17bed0d5cd4e64729ae1a434a5eb0a2c592ccecfaf",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 1,
+      "reason": "Existing verified gloss of وَلَمَّا is और जब … तो but its second correlative is unowned; include the exact existing तो in that conjunction target."
+    },
+    "7:134/0/11": {
+      "ref": "7:134",
+      "clause": 0,
+      "segment": 11,
+      "text": "वादे के सहारे जो ",
+      "rowSha256": "679a378e3d8f09bd496c8e17bed0d5cd4e64729ae1a434a5eb0a2c592ccecfaf",
+      "status": "proposed_explicit_source_attribution",
+      "pieces": [
+        [
+          11,
+          "वादे "
+        ],
+        [
+          10,
+          "के सहारे जो "
+        ]
+      ],
+      "reason": "The noun वादे completes عَهِدَ and its existing full gloss; के सहारे जो completes بِمَا and its existing full gloss. Both explicit meanings are presently wholly unowned. Split this existing text only at its Hindi word boundary; do not change any characters."
+    },
+    "7:135/0/7": {
+      "ref": "7:135",
+      "clause": 0,
+      "segment": 7,
+      "text": "जिस समय तक ",
+      "rowSha256": "977d0ebba135b636cf041e7a2aba17d44055844ec9e4a354fab15fd042e2529e",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 8,
+      "reason": "بالغوه contains the object pronoun referring to أجل, and the already-authored gloss explicitly includes जिस समय तक पहुँचना था. The exact Hindi relative/object phrase is unowned; include it with word8 to restore the complete intended target."
+    },
+    "7:143/0/7": {
+      "ref": "7:143",
+      "clause": 0,
+      "segment": 7,
+      "text": "तो ",
+      "rowSha256": "76634b306a46fa2bc058b890f540c0c7d9aed4e9433372af632cff45eadaeca4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:143/2/4": {
+      "ref": "7:143",
+      "clause": 2,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "76634b306a46fa2bc058b890f540c0c7d9aed4e9433372af632cff45eadaeca4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:143/3/2": {
+      "ref": "7:143",
+      "clause": 3,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "76634b306a46fa2bc058b890f540c0c7d9aed4e9433372af632cff45eadaeca4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:146/1/5": {
+      "ref": "7:146",
+      "clause": 1,
+      "segment": 5,
+      "text": "तब भी ",
+      "rowSha256": "aca4744b23aa4ab406bfc6e39f5715c661d0e7ec7a1d1014250ed373988016ef",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:146/2/4": {
+      "ref": "7:146",
+      "clause": 2,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "aca4744b23aa4ab406bfc6e39f5715c661d0e7ec7a1d1014250ed373988016ef",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:146/3/4": {
+      "ref": "7:146",
+      "clause": 3,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "aca4744b23aa4ab406bfc6e39f5715c661d0e7ec7a1d1014250ed373988016ef",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:150/0/7": {
+      "ref": "7:150",
+      "clause": 0,
+      "segment": 7,
+      "text": "तो ",
+      "rowSha256": "cf2f4db0e58f845aaf1d5cfb1baa94e94da43657cc466dcce17a67f6c4480d80",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:154/0/5": {
+      "ref": "7:154",
+      "clause": 0,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "1076fb0a9c3c9e10a2085c63640a4db41b57b1050566ec8dd46beb2bf13c1d2b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:155/1/3": {
+      "ref": "7:155",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "b6764d03b91c0617309ac9618c762e2437c642fe5eb3aa167cd97a7c314e46e4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:165/0/4": {
+      "ref": "7:165",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "f5e19491c05e4e77432271b56dcb5de2c53b59e7ae4cde1eda389fc648a27124",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:166/0/3": {
+      "ref": "7:166",
+      "clause": 0,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "cdca5e980db5f04398e32dd669f20f27918d0422d1ff6be2578398c33bbeb268",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:169/1/4": {
+      "ref": "7:169",
+      "clause": 1,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "4e9da85f34b849a3109ca0bded96e6f54e4cc3e516e44af4b6ae7e1ee982804f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:169/2/11": {
+      "ref": "7:169",
+      "clause": 2,
+      "segment": 11,
+      "text": "कुछ ",
+      "rowSha256": "4e9da85f34b849a3109ca0bded96e6f54e4cc3e516e44af4b6ae7e1ee982804f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:171/0/5": {
+      "ref": "7:171",
+      "clause": 0,
+      "segment": 5,
+      "text": "कर दिया, ",
+      "rowSha256": "6f61db051ba772edf56bb1b81a5338578333e4ac00310ed6f118f9fc6dd7b79f",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 2,
+      "reason": "कर दिया completes the Hindi causative predicate हमने उठाकर ... कर दिया for نَتَقْنَا, already stated in this link gloss. Leaving it unowned truncates the verb target."
+    },
+    "7:176/1/6": {
+      "ref": "7:176",
+      "clause": 1,
+      "segment": 6,
+      "text": "तो भी ",
+      "rowSha256": "d9c40ccb8905ca375e546fb1e57669822b39cf14fc2065581f48dfcaf5214384",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:176/1/10": {
+      "ref": "7:176",
+      "clause": 1,
+      "segment": 10,
+      "text": "तो भी ",
+      "rowSha256": "d9c40ccb8905ca375e546fb1e57669822b39cf14fc2065581f48dfcaf5214384",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:179/1/2": {
+      "ref": "7:179",
+      "clause": 1,
+      "segment": 2,
+      "text": "मगर ",
+      "rowSha256": "6d1a9fd78b1e1d17f4653525d295b4ca1d57a62440a1c710a8952553ae4532f1",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:179/2/2": {
+      "ref": "7:179",
+      "clause": 2,
+      "segment": 2,
+      "text": "मगर ",
+      "rowSha256": "6d1a9fd78b1e1d17f4653525d295b4ca1d57a62440a1c710a8952553ae4532f1",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:179/3/2": {
+      "ref": "7:179",
+      "clause": 3,
+      "segment": 2,
+      "text": "मगर ",
+      "rowSha256": "6d1a9fd78b1e1d17f4653525d295b4ca1d57a62440a1c710a8952553ae4532f1",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:185/0/8": {
+      "ref": "7:185",
+      "clause": 0,
+      "segment": 8,
+      "text": "गौर ",
+      "rowSha256": "42438f532274e7e5b5145a72e8a795487af5b286eaa5680fc0ac82c71de4841c",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 2,
+      "reason": "गौर is indispensable to यَنظُرُوا۟ in this context and already present in its gloss उन्होंने गौर किया. Currently this central noun of the Hindi complex verb is unowned."
+    },
+    "7:189/1/2": {
+      "ref": "7:189",
+      "clause": 1,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "a6d4b21509a40728bd142bf205b7d9aa836c23a930b165986b822231da133754",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:189/2/2": {
+      "ref": "7:189",
+      "clause": 2,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "a6d4b21509a40728bd142bf205b7d9aa836c23a930b165986b822231da133754",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:190/0/4": {
+      "ref": "7:190",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "79837461a3525c12198f53c5c90eb65b88ffcd5bca192f727da1f424334c7d41",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:193/0/5": {
+      "ref": "7:193",
+      "clause": 0,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "f4eaae0b2d5f6462afa9a8cc286f57d3565db40bc63ca26e637433fc43cdbc6b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:194/0/6": {
+      "ref": "7:194",
+      "clause": 0,
+      "segment": 6,
+      "text": "वे ",
+      "rowSha256": "cdb3b654b54f6b53a943c3bf34d8b8cc19d346da1b47eb1ea05aa58717950716",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 2,
+      "reason": "वे completes the existing Hindi relative-correlative जिन्हें … वे for ٱلَّذِينَ, already authored in its verified gloss."
+    },
+    "7:197/0/5": {
+      "ref": "7:197",
+      "clause": 0,
+      "segment": 5,
+      "text": "वे ",
+      "rowSha256": "06221f233a9d0515281cd90c328e5529518bcc738eca391038d2c77cd29d1398",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 1,
+      "reason": "वे completes the existing Hindi relative-correlative और जिन्हें … वे for وَٱلَّذِينَ, already authored in its verified gloss."
+    },
+    "7:198/0/5": {
+      "ref": "7:198",
+      "clause": 0,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "90eb8bfc9e912d1d994e1294366bf5f50f4e80aba446ef7e0173146d25a86ed9",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:200/1/2": {
+      "ref": "7:200",
+      "clause": 1,
+      "segment": 2,
+      "text": "और ",
+      "rowSha256": "d27b135a5554d4736ccf627d1bc40cc8071763616260040da2a3e833741c5765",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:201/0/8": {
+      "ref": "7:201",
+      "clause": 0,
+      "segment": 8,
+      "text": "तो ",
+      "rowSha256": "7643ae388faa23e4aef73c47a8e49133463e744aa7563539417b894806287481",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:203/0/5": {
+      "ref": "7:203",
+      "clause": 0,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "3f07027ee4c5d67eed7528dcaa1543509f0ec808c091cbcad00930e00b177701",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "7:206/0/4": {
+      "ref": "7:206",
+      "clause": 0,
+      "segment": 4,
+      "text": "वे ",
+      "rowSha256": "67bf31d62af366d0e0b0a82990893daa93ebdd67303f84bf71a88d1df1c8ccf4",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 2,
+      "reason": "वे completes the existing Hindi relative-correlative जो … वे for ٱلَّذِينَ, already authored in its verified gloss."
+    },
+    "8:17/1/3": {
+      "ref": "8:17",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "f6b907603de2039a16977d2cabad4faf01155990855e0276c4c7f4d91f8b9102",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:17/3/3": {
+      "ref": "8:17",
+      "clause": 3,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "f6b907603de2039a16977d2cabad4faf01155990855e0276c4c7f4d91f8b9102",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:23/1/2": {
+      "ref": "8:23",
+      "clause": 1,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "ad1dcdb481ce7ee26a9ca5a3fb6b03f0bd836341fa3ae1ffc4725698961a4e65",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 9,
+      "reason": "तो realizes the explicit conditional-answer لَـ in لَتَوَلَّوا۟: तो ... लौट जाते."
+    },
+    "8:24/0/7": {
+      "ref": "8:24",
+      "clause": 0,
+      "segment": 7,
+      "text": "तो ",
+      "rowSha256": "c4d7f71a953aa0ed92229d8ba00350da90c0a394ef8a3f1505b3014270a802ef",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:26/0/6": {
+      "ref": "8:26",
+      "clause": 0,
+      "segment": 6,
+      "text": "और ",
+      "rowSha256": "215054dd0f23926737163a5acde2b1a8210db3d3e9ad605a7f03d8a24125f70a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:31/0/4": {
+      "ref": "8:31",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "cf887e072892a5f235be11195f0165b3f8aa907adf75f46bb15f5b1aa4491d9f",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:31/0/11": {
+      "ref": "8:31",
+      "clause": 0,
+      "segment": 11,
+      "text": "तो ",
+      "rowSha256": "cf887e072892a5f235be11195f0165b3f8aa907adf75f46bb15f5b1aa4491d9f",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 10,
+      "reason": "तो realizes the explicit conditional-answer لَـ in لَقُلْنَا: तो ... हम भी कह दें."
+    },
+    "8:38/0/4": {
+      "ref": "8:38",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "cea3262a80c7c62e0b83279b5f7a49db1c0dd5d1d86c1fc3f662bad12fb97be5",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:42/3/3": {
+      "ref": "8:42",
+      "clause": 3,
+      "segment": 3,
+      "text": "वह ",
+      "rowSha256": "211c2b600d65dbff8035165a62c03f48f1440ecd93c4cf8efe8e464ed3234add",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 23,
+      "reason": "वह is the Hindi correlative completing जो ... वह for the relative مَنْ referring to the person who perishes."
+    },
+    "8:42/3/12": {
+      "ref": "8:42",
+      "clause": 3,
+      "segment": 12,
+      "text": "वह ",
+      "rowSha256": "211c2b600d65dbff8035165a62c03f48f1440ecd93c4cf8efe8e464ed3234add",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 28,
+      "reason": "वह is the Hindi correlative completing जो ... वह for the relative مَنْ referring to the person who lives."
+    },
+    "8:42/4/3": {
+      "ref": "8:42",
+      "clause": 4,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "211c2b600d65dbff8035165a62c03f48f1440ecd93c4cf8efe8e464ed3234add",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:44/0/3": {
+      "ref": "8:44",
+      "clause": 0,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "13e0c13e1e582b364c48931615fb9003020985214fb39ea7156138ce81efb658",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:47/0/13": {
+      "ref": "8:47",
+      "clause": 0,
+      "segment": 13,
+      "text": " लोगों को",
+      "rowSha256": "bfd11198538c2bcfec6a0f50fdfa7c5ce0646f77877b43c452d01a8e7b1c9ec8",
+      "status": "retain_hindi_bridge",
+      "reason": "The second लोगों को supplies the understood object of يصدون, whereas the explicit الناس belongs to the prior ostentatious display. Keep the contextual repetition rather than make that explicit earlier noun govern a different syntactic predicate."
+    },
+    "8:48/1/3": {
+      "ref": "8:48",
+      "clause": 1,
+      "segment": 3,
+      "text": "तो ",
+      "rowSha256": "2eb0c393a1ddaa46b4cbf17950e05a735e97d8ddaaf31a905f2fe45ee8270df6",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:49/1/7": {
+      "ref": "8:49",
+      "clause": 1,
+      "segment": 7,
+      "text": "और ",
+      "rowSha256": "67ed239196380da36b06cd3221608b4500564bcae7294b0f71ea048a1f34ca5b",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:53/1/3": {
+      "ref": "8:53",
+      "clause": 1,
+      "segment": 3,
+      "text": "और ",
+      "rowSha256": "63ed9130a8952ee25c08a62f42a8e68049a0fcc505f446a46f23cef8b46899ea",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:56/0/0": {
+      "ref": "8:56",
+      "clause": 0,
+      "segment": 0,
+      "text": "ये ",
+      "rowSha256": "c65c650586fa2f165f8a6c80bb2c455bcc842babc4640b1776d23a0d72ff2fb2",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:56/0/2": {
+      "ref": "8:56",
+      "clause": 0,
+      "segment": 2,
+      "text": " से वे लोग हैं",
+      "rowSha256": "c65c650586fa2f165f8a6c80bb2c455bcc842babc4640b1776d23a0d72ff2fb2",
+      "status": "proposed_explicit_source_attribution",
+      "pieces": [
+        [
+          3,
+          " से "
+        ],
+        [
+          1,
+          "वे लोग हैं"
+        ]
+      ],
+      "reason": "से completes the explicit partitive مِنْهُمْ (उनमें से); वे लोग हैं is the Hindi relative head completing ٱلَّذِينَ ... जिनसे. Split the already-written fragment exactly without adding letters."
+    },
+    "8:60/2/6": {
+      "ref": "8:60",
+      "clause": 2,
+      "segment": 6,
+      "text": "उसका बदला ",
+      "rowSha256": "e1b04d52edd7b5e8fdc18223da9b0e0f0317615249978407b8c8943def1b918c",
+      "status": "proposed_explicit_source_attribution",
+      "pieces": [
+        [
+          22,
+          "उसका "
+        ],
+        [
+          29,
+          "बदला "
+        ]
+      ],
+      "reason": "उसका is the Hindi correlative to وَمَا (जो ... उसका). बदला is the payment/recompense sense of يُوَفَّ in the context, completing बदला ... पूरा दिया जाएगा; Jalandhry explicitly renders اس کا ثواب ... پورا پورا دیا جائے گا."
+    },
+    "8:61/1/2": {
+      "ref": "8:61",
+      "clause": 1,
+      "segment": 2,
+      "text": "और ",
+      "rowSha256": "3361090a045344ad91dacf06c93bdb3d368804f99fd4cd7e7643454c80c04218",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:63/1/6": {
+      "ref": "8:63",
+      "clause": 1,
+      "segment": 6,
+      "text": "तब भी ",
+      "rowSha256": "31c71237f76079db4bc442c92822a43a4f6982fdf62a5cca243256328c9676c4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:65/1/5": {
+      "ref": "8:65",
+      "clause": 1,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "4b8e178266f100a9abbef801ee38e77c1542467d91d09a362f35badd7eea374c",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:65/2/4": {
+      "ref": "8:65",
+      "clause": 2,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "4b8e178266f100a9abbef801ee38e77c1542467d91d09a362f35badd7eea374c",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:66/1/5": {
+      "ref": "8:66",
+      "clause": 1,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "117d0db562077144be4e48a88feb6058d8731b4602e50de457cf4be414b4778a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:66/2/4": {
+      "ref": "8:66",
+      "clause": 2,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "117d0db562077144be4e48a88feb6058d8731b4602e50de457cf4be414b4778a",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:67/1/5": {
+      "ref": "8:67",
+      "clause": 1,
+      "segment": 5,
+      "text": "तुम्हारे लिए ",
+      "rowSha256": "42c7aa0a618e4aaee2e5a43e6e605f17edc5ad84debb94101b834d1ba959558d",
+      "status": "retain_hindi_bridge",
+      "reason": "तुम्हारे लिए supplies the benefactive explanation understood in the contrast between your earthly gain and divine preference for your hereafter; no explicit second-person benefactive token occurs here."
+    },
+    "8:67/1/7": {
+      "ref": "8:67",
+      "clause": 1,
+      "segment": 7,
+      "text": " की भलाई",
+      "rowSha256": "42c7aa0a618e4aaee2e5a43e6e605f17edc5ad84debb94101b834d1ba959558d",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 17,
+      "reason": "की भलाई is the contextual expansion of ٱلْـَٔاخِرَةَ itself, Jalandhry explicitly writes آخرت (کی بھلائی). The word target should include its whole existing context phrase आख़िरत की भलाई rather than stopping at the noun."
+    },
+    "8:69/0/4": {
+      "ref": "8:69",
+      "clause": 0,
+      "segment": 4,
+      "text": "और ",
+      "rowSha256": "65ca363656225293f60c70222c066bfa5a8d22990ced60796e7932d9f54431e1",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:70/1/6": {
+      "ref": "8:70",
+      "clause": 1,
+      "segment": 6,
+      "text": "तो ",
+      "rowSha256": "34e836d7f84be4146ce0a4749f274ff2c5470d3f6340a30a392d57ecddf237bd",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:71/1/2": {
+      "ref": "8:71",
+      "clause": 1,
+      "segment": 2,
+      "text": "और ",
+      "rowSha256": "0f762be22f6f492dc29dae1a407c77bf1c6ea25077ce14fd83847b09300ac621",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "8:73/1/4": {
+      "ref": "8:73",
+      "clause": 1,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "3995d6e76d97b755d5cb3fe11e10788cc50d1b6a38bc80fdc9d08fada2474c9d",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:8/0/4": {
+      "ref": "9:8",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "676e6e32ffbc463b1d5365bc27169a768a1f0d1de2b0085b7a0dd20b88676dc4",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:9/1/4": {
+      "ref": "9:9",
+      "clause": 1,
+      "segment": 4,
+      "text": "वह ",
+      "rowSha256": "369c9edde592f703341d3d1044c78312a42d0a2efdd5b34ec98902a5098469db",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 11,
+      "reason": "वह completes the Hindi relative-correlative जो ... वह supplied by مَا, preserving its full contextual referent."
+    },
+    "9:17/0/7": {
+      "ref": "9:17",
+      "clause": 0,
+      "segment": 7,
+      "text": "जबकि ",
+      "rowSha256": "baabee22260f7028bff4e7c4a2b63c3bb1e90ca25a8f4a71b2f183e83edc9e37",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:25/1/4": {
+      "ref": "9:25",
+      "clause": 1,
+      "segment": 4,
+      "text": "तुम्हें ",
+      "rowSha256": "a1ca589b40a4d808adba0d7d52eb46f1fcfec54f566eb2f417805412c1e4f87a",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 10,
+      "reason": "तुम्हें is the explicit -كُمْ object in أَعْجَبَتْكُمْ, and must accompany the existing गर्व था target."
+    },
+    "9:25/1/8": {
+      "ref": "9:25",
+      "clause": 1,
+      "segment": 8,
+      "text": " वह संख्या",
+      "rowSha256": "a1ca589b40a4d808adba0d7d52eb46f1fcfec54f566eb2f417805412c1e4f87a",
+      "status": "retain_hindi_bridge",
+      "reason": "वह संख्या explicitly names the feminine subject understood in تُغْنِ and resumes the prior كثرتكم. No separate new noun is present at the second predicate; preserve this explanatory repetition rather than invent a fresh Arabic noun target."
+    },
+    "9:30/2/6": {
+      "ref": "9:30",
+      "clause": 2,
+      "segment": 6,
+      "text": "उनकी ",
+      "rowSha256": "135733feda1053f0be5d4eeef1f83ca90ca00d1a396b3e14a5045ba1fd1f780f",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 16,
+      "reason": "उनकी completes the Hindi relative-correlative जिन लोगों ने ... उनकी for ٱلَّذِينَ, the people whose earlier statement is imitated."
+    },
+    "9:35/1/9": {
+      "ref": "9:35",
+      "clause": 1,
+      "segment": 9,
+      "text": "उसका मज़ा ",
+      "rowSha256": "23adb2e5104a83b10d159b54c2cf7ab9d84ff1957c731e6b93187a37b4407ef4",
+      "status": "proposed_explicit_source_attribution",
+      "pieces": [
+        [
+          17,
+          "उसका "
+        ],
+        [
+          16,
+          "मज़ा "
+        ]
+      ],
+      "reason": "उसका is the correlative of مَا (जो ... उसका); मज़ा completes the Hindi complex verb मज़ा चखो for فَذُوقُوا۟. Both exact source contributions currently have owner0."
+    },
+    "9:37/1/1": {
+      "ref": "9:37",
+      "clause": 1,
+      "segment": 1,
+      "text": "वे",
+      "rowSha256": "c0fde0fb93e28a4372292df8a0ac76cdb91786ef8767a1028aa11d5b69ad2253",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 10,
+      "reason": "वे is the explicit third-person plural subject in يُحِلُّونَهُۥ, whose Hindi target currently drops the pronoun."
+    },
+    "9:37/1/6": {
+      "ref": "9:37",
+      "clause": 1,
+      "segment": 6,
+      "text": " फिर ",
+      "rowSha256": "c0fde0fb93e28a4372292df8a0ac76cdb91786ef8767a1028aa11d5b69ad2253",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:37/1/12": {
+      "ref": "9:37",
+      "clause": 1,
+      "segment": 12,
+      "text": "उनकी ",
+      "rowSha256": "c0fde0fb93e28a4372292df8a0ac76cdb91786ef8767a1028aa11d5b69ad2253",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 16,
+      "reason": "उनकी is the correlative completing जिन महीनों को ... उनकी for مَا, the sacred months whose number is being matched."
+    },
+    "9:37/1/19": {
+      "ref": "9:37",
+      "clause": 1,
+      "segment": 19,
+      "text": "उसे ",
+      "rowSha256": "c0fde0fb93e28a4372292df8a0ac76cdb91786ef8767a1028aa11d5b69ad2253",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 20,
+      "reason": "उसे is the correlative completing जिस बात को ... उसे for مَا; it is not a separate new object or subject."
+    },
+    "9:38/0/11": {
+      "ref": "9:38",
+      "clause": 0,
+      "segment": 11,
+      "text": "तो ",
+      "rowSha256": "782bdc359406207e143510d95454a1217e2094316cd677808c48e5c4f1e52b30",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:40/0/10": {
+      "ref": "9:40",
+      "clause": 0,
+      "segment": 10,
+      "text": "उस",
+      "rowSha256": "bc4e17569b392773a47fa85977d43e66c9f55204b4c2f549b85683ef9e825347",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 10,
+      "reason": "The existing group10–15 includes إِذْ12 and explicitly glosses the temporal phrase उस समय. Include the missing written उस with वक़्त. If root splits the broad group, assign this specifically to word12إذ."
+    },
+    "9:42/1/5": {
+      "ref": "9:42",
+      "clause": 1,
+      "segment": 5,
+      "text": "तो ",
+      "rowSha256": "6c4527509507a90fd8f4056cc94776c4cb96db010ad2a26ff0a23afd373123cb",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 16,
+      "reason": "तो realizes the explicit conditional-answer لَـ in لَخَرَجْنَا: तो ... हम ज़रूर निकलते."
+    },
+    "9:44/0/4": {
+      "ref": "9:44",
+      "clause": 0,
+      "segment": 4,
+      "text": "वे ",
+      "rowSha256": "6497c13a711734d1eae4158e5dfbe5e7d27e5f8cd366d5bb3f66e47b06d19b8e",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 3,
+      "reason": "वे completes the relative-correlative जो ... वे for ٱلَّذِينَ, without adding or duplicating any Hindi."
+    },
+    "9:49/0/4": {
+      "ref": "9:49",
+      "clause": 0,
+      "segment": 4,
+      "text": " पीछे रहने की",
+      "rowSha256": "a843a4ea65a38471c85544c4bd741c7b829c560c3c0f3596bdedd95d03a26106",
+      "status": "retain_hindi_bridge",
+      "reason": "पीछे रहने की clarifies the object of requesting permission within the campaign narrative. The Arabic has ائذن without an explicit stay-behind infinitive; keep this context expansion and ensure the word note explains it without defining the verb as stay behind."
+    },
+    "9:52/0/6": {
+      "ref": "9:52",
+      "clause": 0,
+      "segment": 6,
+      "text": "और किसी चीज़ का ",
+      "rowSha256": "46da891a4c0d90d6d9cef5114a330c4cfd9e9b11837945d04f8f43ccb0db3338",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:66/1/4": {
+      "ref": "9:66",
+      "clause": 1,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "1b7fc2efaba347c3512ce3d22f29cd84688251edd0ae7840f8d7b9f7ee5816a3",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:72/0/17": {
+      "ref": "9:72",
+      "clause": 0,
+      "segment": 17,
+      "text": " वादा किया है जहाँ वे सदा बसेंगे",
+      "rowSha256": "d76544699dc2b4e971fa915444d37c8168353acaa982f71ef88c0a7dabd80b98",
+      "status": "proposed_explicit_source_attribution",
+      "pieces": [
+        [
+          1,
+          " वादा किया है "
+        ],
+        [
+          15,
+          "जहाँ वे सदा बसेंगे"
+        ]
+      ],
+      "reason": "The second वादा किया है repeats وَعَدَ1 over the coordinated house promise. जहाँ वे सदा बसेंगे is the core enduring-abode meaning of the existing جَنَّاتِ عَدْنٍ15–16 group, already stated in that gloss. Leaving this whole segment unowned loses two substantive meanings, not just a Hindi connective."
+    },
+    "9:74/3/2": {
+      "ref": "9:74",
+      "clause": 3,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "f01c3c50020d49a3116c9f2df8f502838d79530933e7fe53603ce72625c40e1e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:74/4/2": {
+      "ref": "9:74",
+      "clause": 4,
+      "segment": 2,
+      "text": "तो ",
+      "rowSha256": "f01c3c50020d49a3116c9f2df8f502838d79530933e7fe53603ce72625c40e1e",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:76/0/4": {
+      "ref": "9:76",
+      "clause": 0,
+      "segment": 4,
+      "text": "तो ",
+      "rowSha256": "e16dd2ff68bed8eed6ad36cd6a131b518407232027a558df74691242cb702f85",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    },
+    "9:77/1/4": {
+      "ref": "9:77",
+      "clause": 1,
+      "segment": 4,
+      "text": "उसे ",
+      "rowSha256": "2bad83d45ea16650dcd26d15ecef4187158a8f144842322b1244e6e92872976f",
+      "status": "proposed_explicit_source_attribution",
+      "owner": 11,
+      "reason": "उसे completes the relative-correlative जो ... उसे for مَا, the promise they broke."
+    },
+    "9:81/2/3": {
+      "ref": "9:81",
+      "clause": 2,
+      "segment": 3,
+      "text": "इससे ",
+      "rowSha256": "25ab9d86dd13be34e09d5d65adabc0a965b2e87683596a6574c12e3d9546e9a0",
+      "status": "retain_hindi_bridge",
+      "reason": "इससे supplies the understood standard of the comparative أشد (the worldly heat just mentioned). No separate Arabic demonstrative is expressed; retain the contextual comparison bridge."
+    },
+    "9:86/1/0": {
+      "ref": "9:86",
+      "clause": 1,
+      "segment": 0,
+      "text": "तो ",
+      "rowSha256": "bfc9fde7fd8279660f258c7d6e79ebb77d2ec097adc9db1b0d236669671c8e27",
+      "status": "retain_hindi_bridge",
+      "reason": "Hindi connective, nominal copula, explanatory repetition or resumed subject; this clause has no separate Arabic lexical item that uniquely supplies this added wording. Preserve sentence and avoid false word attribution."
+    }
+  }
+}

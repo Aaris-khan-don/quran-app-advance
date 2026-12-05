@@ -1,0 +1,329 @@
+{
+  "mainCommit": "d06790c2f6eca864d1965fed8f0fd5a10758e0c0",
+  "fatihaSourceUnchanged": false,
+  "modifiedRowsExamined": 719,
+  "candidateCount": 13,
+  "affectedWordCandidateCount": 37,
+  "status": "every_candidate_manually_reviewed_no_remaining_valid_content_loss",
+  "reviewMethod": "Read all exact-string candidates, actual current notes and source context; distinguish meaningful loss from semantic paraphrase and relevant-word relocation. Preserve original valid teaching content without copying irrelevant clause notes onto every word.",
+  "decisions": [
+    {
+      "ref": "1:1",
+      "rowSha256": "a0b7e993d08b085a910955be886fa0c43ff56447ca93f60b92c197589f798f5d",
+      "oldNote": "अल्लाह का नाम लेकर शुरू करते हैं। आगे उसकी मेहरबानी और रहम का ज़िक्र है।",
+      "origins": [
+        "clause:0"
+      ],
+      "candidateWords": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "valid_content_retained",
+      "reason": "The start-in-Allah-name explanation is retained on words 1 and 2; mercy is retained on words 3 and 4. The former general clause note is now expressed by the relevant specific words.",
+      "retainedAtWords": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "currentNotes": {
+        "1": "यहाँ अल्लाह का नाम लेकर शुरुआत करने की बात है।",
+        "2": "अल्लाह ही का नाम लेकर शुरू किया जा रहा है।",
+        "3": "यह अल्लाह की बहुत बड़ी मेहरबानी बताता है।",
+        "4": "यह अल्लाह के बेहद रहम करने की बात है।"
+      }
+    },
+    {
+      "ref": "1:2",
+      "rowSha256": "1769e68a6b652c424a0ed4a6d948093e5e68f558b3a7517b0b23e761c22bafc5",
+      "oldNote": "यहाँ ‘रब’ का मतलब है सबको पालने वाला।",
+      "origins": [
+        "clause:0"
+      ],
+      "candidateWords": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "valid_content_retained",
+      "reason": "The complete old rab definition remains on word 3, expanded with सँभालने वाला. Copying that lexical definition onto praise and worlds would add unrelated word notes.",
+      "retainedAtWords": [
+        3
+      ],
+      "currentNotes": {
+        "1": "यहाँ सारी तारीफ़ की बात है।",
+        "2": "यहाँ सारी तारीफ़ अल्लाह ही के लिए है।",
+        "3": "यहाँ रब का मतलब है सबको पालने और सँभालने वाला।",
+        "4": "इसमें अल्लाह की बनाई सारी मख़लूक़ात शामिल हैं।"
+      }
+    },
+    {
+      "ref": "1:3",
+      "rowSha256": "78c183330f68e29e141a32f7cf59ed386a55679940b530ed6864b5473745eece",
+      "oldNote": "ये दोनों लफ़्ज़ अल्लाह की रहमत बताते हैं।",
+      "origins": [
+        "clause:0"
+      ],
+      "candidateWords": [
+        1,
+        2
+      ],
+      "status": "valid_content_retained",
+      "reason": "Each of the two words still explicitly teaches Allah’s mercy; the old general statement that both express mercy is preserved semantically.",
+      "retainedAtWords": [
+        1,
+        2
+      ],
+      "currentNotes": {
+        "1": "यह फिर से अल्लाह की बहुत बड़ी मेहरबानी याद दिलाता है।",
+        "2": "यह फिर से अल्लाह के बेहद रहम करने की बात बताता है।"
+      }
+    },
+    {
+      "ref": "1:4",
+      "rowSha256": "cd6a00c51ea3a76c8973ffe6d6bcd24d00ed4f2bfe17562a590cd7fe369b3690",
+      "oldNote": "यह उस दिन की बात है जब कामों का हिसाब और उनका बदला होगा।",
+      "origins": [
+        "clause:0"
+      ],
+      "candidateWords": [
+        1,
+        2,
+        3
+      ],
+      "status": "valid_content_retained",
+      "reason": "The day, accounting, and recompense content is retained by the specific notes for يوم and الدين; the owner note identifies Allah and the day of accounting.",
+      "retainedAtWords": [
+        1,
+        2,
+        3
+      ],
+      "currentNotes": {
+        "1": "यहाँ अल्लाह को हिसाब के दिन का मालिक कहा गया है।",
+        "2": "यह उस दिन की बात है जब कामों का हिसाब होगा।",
+        "3": "यहाँ दीन से मुराद कामों का हिसाब और उनका बदला है।"
+      }
+    },
+    {
+      "ref": "1:5",
+      "rowSha256": "5b4b4d7a96ed6c7e521369b0987c609eb98628e13aed1f32b4c0b58f731d1209",
+      "oldNote": "पहले हिस्से में अल्लाह ही की इबादत करने की बात है।",
+      "origins": [
+        "clause:0"
+      ],
+      "candidateWords": [
+        1,
+        2
+      ],
+      "status": "valid_content_retained",
+      "reason": "Worship exclusivity is explicitly retained on إياك; نعبد correctly teaches the complete plural-subject worship verb. No former teaching content disappears from the clause.",
+      "retainedAtWords": [
+        1,
+        2
+      ],
+      "currentNotes": {
+        "1": "अल्लाह से कहा जा रहा है कि इबादत उसी की की जाती है।",
+        "2": "इस क्रिया में हम और इबादत करना दोनों हैं।"
+      }
+    },
+    {
+      "ref": "1:5",
+      "rowSha256": "5b4b4d7a96ed6c7e521369b0987c609eb98628e13aed1f32b4c0b58f731d1209",
+      "oldNote": "दूसरे हिस्से में मदद अल्लाह ही से माँगी जाती है।",
+      "origins": [
+        "clause:1"
+      ],
+      "candidateWords": [
+        3,
+        4
+      ],
+      "status": "valid_content_retained",
+      "reason": "Seeking help only from Allah is explicitly retained on وإياك; نستعين teaches the complete plural-subject help-seeking verb.",
+      "retainedAtWords": [
+        3,
+        4
+      ],
+      "currentNotes": {
+        "3": "अल्लाह ही से मदद माँगने पर ज़ोर है।",
+        "4": "इस क्रिया में हम और मदद माँगना दोनों हैं।"
+      }
+    },
+    {
+      "ref": "1:6",
+      "rowSha256": "bb4dc1fa82239792cb2b692a778a4b9859e00e9432dd2c16222f900fd29e54b5",
+      "oldNote": "यहाँ हम अल्लाह से सही राह दिखाने की दुआ करते हैं।",
+      "origins": [
+        "clause:0"
+      ],
+      "candidateWords": [
+        1,
+        2,
+        3
+      ],
+      "status": "valid_content_retained",
+      "reason": "The prayer to Allah for the right path is retained on اهدنا; the path and straightness notes remain attached to their own words.",
+      "retainedAtWords": [
+        1,
+        2,
+        3
+      ],
+      "currentNotes": {
+        "1": "यह अल्लाह से अपने लिए सही राह दिखाने की दुआ है।",
+        "2": "यह वह राह है जिसे दिखाने की दुआ की जा रही है।",
+        "3": "यह उस रास्ते के सीधा होने की बात है।"
+      }
+    },
+    {
+      "ref": "1:7",
+      "rowSha256": "db8a8f80145c57d8c55c97a4f50d657c5822aa0817a11819d9b80e60a85210f3",
+      "oldNote": "माँगी गई राह उन लोगों की है जिन्हें अल्लाह ने नेमतें दीं।",
+      "origins": [
+        "clause:0"
+      ],
+      "candidateWords": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "valid_content_retained",
+      "reason": "The sought path and recipients of Allah’s blessings remain explicitly explained across صراط, الذين, أنعمت and عليهم. The whole clause teaching remains accessible on its relevant words.",
+      "retainedAtWords": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "currentNotes": {
+        "1": "यह वही राह है जिसे दिखाने की दुआ पिछली आयत में की गई है।",
+        "2": "यह उन लोगों की ओर इशारा है जिन्हें अल्लाह ने नेमतें दीं।",
+        "3": "अल्लाह से कहा जा रहा है कि उसने उन लोगों को नेमतें दीं।",
+        "4": "यह शब्द उन लोगों के लिए है जिन्हें नेमतें दी गईं।"
+      }
+    },
+    {
+      "ref": "1:7",
+      "rowSha256": "db8a8f80145c57d8c55c97a4f50d657c5822aa0817a11819d9b80e60a85210f3",
+      "oldNote": "यहाँ ग़ज़ब का मतलब सख़्त नाराज़गी है।",
+      "origins": [
+        "clause:1"
+      ],
+      "candidateWords": [
+        5,
+        7
+      ],
+      "status": "valid_content_retained",
+      "reason": "The exact old غضب definition is still visible on word 6 المغضوب. It need not be duplicated on the exception and pronoun words.",
+      "retainedAtWords": [
+        6
+      ],
+      "currentNotes": {
+        "5": "उन लोगों की राह नहीं माँगी गई जिन पर नाराज़गी हुई।",
+        "7": "यह शब्द उन लोगों की ओर इशारा करता है जिन पर नाराज़गी हुई।"
+      }
+    },
+    {
+      "ref": "1:7",
+      "rowSha256": "db8a8f80145c57d8c55c97a4f50d657c5822aa0817a11819d9b80e60a85210f3",
+      "oldNote": "दुआ में भटके हुए लोगों की राह से भी बचना माँगा गया है।",
+      "origins": [
+        "clause:2"
+      ],
+      "candidateWords": [
+        9
+      ],
+      "status": "valid_content_retained",
+      "reason": "The exact old explanation about avoiding the strayers’ path remains on word 8 ولا. The following word still correctly explains those who went astray.",
+      "retainedAtWords": [
+        8,
+        9
+      ],
+      "currentNotes": {
+        "9": "यह उन लोगों की बात है जो सही राह से भटक गए।"
+      }
+    },
+    {
+      "ref": "3:55",
+      "rowSha256": "8e7c991bbec64c3715ff9c908e1c331f999d380d05d7b4e0d54f5fb1b2b9ae59",
+      "oldNote": "यहाँ तुम्हें ले लूँगा वाला अर्थ रखा गया है। अगले शब्द ईसा को अल्लाह की ओर उठाए जाने की बात करते हैं।",
+      "origins": [
+        "glossary:तुम्हें ले लूँगा"
+      ],
+      "candidateWords": [
+        6
+      ],
+      "status": "valid_content_retained",
+      "reason": "The revised source-specific Jalandhry explanation retains worldly term completion and the following raising to Allah. It supersedes the old vague wording without losing valid information.",
+      "retainedAtWords": [
+        6
+      ],
+      "currentNotes": {
+        "6": "जालंधरी इसे ईसा की दुनिया में तय मुद्दत पूरी करने से समझाते हैं। इसके बाद अल्लाह अपनी ओर उठाने की बात कहता है।"
+      }
+    },
+    {
+      "ref": "4:25",
+      "rowSha256": "c21ed30a38a167256ae3a2b4fc80b7b4fe43df4ba17215124e514bedf7969f9b",
+      "oldNote": "पहला शब्द तो उनमें से का संबंध बताता है। निकाह करने की बात पिछले हिस्से से समझी जाती है। यहाँ तुम लोगों का संबोधन पूरे समाज से है।",
+      "origins": [
+        "link:10-16"
+      ],
+      "candidateWords": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "status": "valid_content_retained",
+      "reason": "Every original teaching point remains on the original words. After remapping, पहला शब्द was correctly replaced by explicit فَمِن to avoid falsely naming a new first word.",
+      "retainedAtWords": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "currentNotes": {
+        "10": "इस शब्द में तो और में से का संबंध है। निकाह करने की बात पिछले हिस्से से समझी जाती है। यहाँ तुम लोगों का संबोधन पूरे समाज से है; आगे मालिकों की इजाज़त लेने की बात है।",
+        "11": "इस पूरे हिस्से में فَمِن तो उनमें से का संबंध बताता है। निकाह करने की बात पिछले हिस्से से समझी जाती है। यहाँ तुम लोगों का संबोधन पूरे समाज से है। आगे मालिकों की इजाज़त लेने का ज़िक्र है।",
+        "12": "इस पूरे हिस्से में فَمِن तो उनमें से का संबंध बताता है। निकाह करने की बात पिछले हिस्से से समझी जाती है। यहाँ तुम लोगों का संबोधन पूरे समाज से है। आगे मालिकों की इजाज़त लेने का ज़िक्र है।",
+        "13": "इस पूरे हिस्से में فَمِن तो उनमें से का संबंध बताता है। निकाह करने की बात पिछले हिस्से से समझी जाती है। यहाँ तुम लोगों का संबोधन पूरे समाज से है। आगे मालिकों की इजाज़त लेने का ज़िक्र है।",
+        "14": "इस पूरे हिस्से में فَمِن तो उनमें से का संबंध बताता है। निकाह करने की बात पिछले हिस्से से समझी जाती है। यहाँ तुम लोगों का संबोधन पूरे समाज से है।\nइन शब्दों को साथ समझो: उन गुलाम औरतों।",
+        "15": "इस पूरे हिस्से में فَمِن तो उनमें से का संबंध बताता है। निकाह करने की बात पिछले हिस्से से समझी जाती है। यहाँ तुम लोगों का संबोधन पूरे समाज से है।\nइन शब्दों को साथ समझो: उन गुलाम औरतों।",
+        "16": "यहाँ इस शब्द का मतलब है: ईमान वाली।\nइस पूरे हिस्से में فَمِن तो उनमें से का संबंध बताता है। निकाह करने की बात पिछले हिस्से से समझी जाती है। यहाँ तुम लोगों का संबोधन पूरे समाज से है।"
+      }
+    },
+    {
+      "ref": "7:20",
+      "rowSha256": "297ae5759942d3d080f09bc01b8aeda2f91ecf2d6fc0e47eab7b30ae955c78fb",
+      "oldNote": "यह शैतान की बहकाने वाली बात है। वह रोकने की वजह का झूठा दावा कर रहा था।",
+      "origins": [
+        "glossary:सिर्फ़ इसलिए"
+      ],
+      "candidateWords": [
+        12,
+        18
+      ],
+      "status": "valid_content_retained",
+      "reason": "The current note retains Satan’s deceptive false claim exactly in substance; only the sentence boundary changed to a colon while the restriction explanation was added.",
+      "retainedAtWords": [
+        12,
+        18
+      ],
+      "currentNotes": {
+        "12": "مَا … إِلَّا मिलकर यहाँ सिर्फ़ का भाव देते हैं। यह शैतान की बहकाने वाली बात है: वह रोकने की वजह का झूठा दावा कर रहा था।",
+        "18": "مَا … إِلَّا मिलकर यहाँ सिर्फ़ का भाव देते हैं। यह शैतान की बहकाने वाली बात है: वह रोकने की वजह का झूठा दावा कर रहा था।"
+      }
+    }
+  ],
+  "fatihaBodyWordsInspected": 29,
+  "includesSevenFatihaRows": true
+}

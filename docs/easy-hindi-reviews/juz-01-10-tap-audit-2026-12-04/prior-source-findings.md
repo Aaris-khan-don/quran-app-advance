@@ -1,0 +1,249 @@
+# Arabic and Jalandhry source review
+
+Base commit d06790c2f6eca864d1965fed8f0fd5a10758e0c0. Canonical Tanzil Arabic and official Tanzil ur.jalandhry are the reference texts. Arabic body coordinates omit the separate prefatory bismillah before 2:1. The separate coverage log records individually reviewed ayahs.
+
+- 2:7 w3 عَلَىٰ is inside g3_4, which highlights only उनके दिलों. The single common पर is assigned to w5–6 only. Exact corresponding parallel prepositions are possible with [4 उनके दिलों][3 पर][5 और][6 उनकी सुनने की ताक़त][5 पर].
+- 2:8 w6 بِٱللَّهِ excludes its पर from the highlight because the shared पर is assigned to w7 alone. Use अल्लाह पर और आख़िरी दिन पर while maintaining three separate links.
+- 2:13 when the hypocrites speak, w11 ءَامَنَ is in g10_11 with only की तरह as the Hindi highlight. Use क्या हम भी वैसे ईमान ले आएँ जैसे वे बेवक़ूफ़ ईमान लाए हैं? and link w9 क्या हम भी and ईमान ले आएँ, w10 वैसे and जैसे, w12 वे बेवक़ूफ़, w11 ईमान लाए हैं.
+- 2:14 w16 مُسْتَهْزِءُونَ is an active participle in direct speech. Past-tense उड़ा रहे थे introduces a time reference absent from the Arabic and the Jalandhry habitual. उनका मज़ाक़ उड़ाते हैं restores the habitual.
+- 2:20 w22 through w25 are grouped although पर, हर, चीज़, and the predicate can each have a precise highlight in हर चीज़ पर पूरी क़ुदरत रखता है. W18 hearing and w19 sight correspond to their respective abilities, which can be called out separately so ताक़त is represented for both.
+- 2:25 ٱلَّذِينَ (w2) is the shared relative and corresponds to वालों को. Current Hindi places वालों को under w4 (وَعَمِلُوا۟) while g2_3 only highlights ईमान लाने. Keep the paragraph and attach w2 वालों को, w3 ईमान लाने, w4 और and करने, and w5 अच्छे काम. In the third clause, assign whom/given to w25 وَأُتُوا۟, फल to w26 بِهِۦ, and मिलते-जुलते to w27 مُتَشَٰبِهًا. Current group g25_26 misses the referenced object and the adjective incorrectly receives it.
+- 2:26 split w1 إِنَّ (तो) from w2 ٱللَّهَ (अल्लाह), and w12 فَأَمَّا (तो) from w13–14 (ईमान वाले). For w27–28, demonstrative/preposition w27 بِهَٰذَا is इस and से, and w28 مَثَلًا is मिसाल. The current aligned phrase groups hide those individual spans. The first g5_8 can be split as g5_6 giving देने से and g7_8 for की मिसाल.
+- 2:27 the g5_7 alignment conflates the temporal expression مِنۢ بَعْدِ (w5–6, के बाद) with the act of making the agreement binding (w7 مِيثَٰقِهِۦ, पक्का करने). The same paragraph allows separate groups.
+- 2:33 linking वह in वह भी मैं जानता हूँ to w17 وَأَعْلَمُ treats the supplied resumptive of both preceding objects as part of the verb. Mark वह neutral and keep भी मैं जानता हूँ on w17.
+- 2:36 w5 مِمَّا has जिस हाल and उससे, w6 كَانَا has वे and थे, and w7 فِيهِ has में. The same wording allows these exact separate matches instead of assigning all three to वे जिस हाल में थे उससे.
+- 2:38 the तुम in तुम सब comes from the plural imperative w2 ٱهْبِطُوا۟, rather than the totality marker w4 جَمِيعًا. Move तुम to the existing w2 highlight of उतर जाओ and keep सब on w4.
+- 2:42 w1 وَلَا has scope over both coordinated verbs. Its second visible Hindi मत is currently neutral and should be the second match for w1.
+- 2:44 in the second question, move तुम from w9 أَفَلَا to second-person plural w10 تَعْقِلُونَ. Keep क्या and नहीं on w9, and the translation itself unchanged.
+- 2:45 w2 بِٱلصَّبْرِ loses its shared से, currently assigned solely to w3. Repeat the shared postposition as सब्र से और नमाज़ से for exact independent spans.
+- 2:46 in वे लोग जिन्हें यक़ीन है, the relative जिन्हें belongs to w1 ٱلَّذِينَ and the certainty यक़ीन है to w2 يَظُنُّونَ, rather than assigning the relative to the verb.
+- 2:49 in और इसमें, दोनों parts और and में belong to w13 وَفِى while इस belongs to w14 ذَٰلِكُم. Current span इसमें assigns the w13 preposition to the w14 demonstrative.
+- 2:51 w2 وَٰعَدْنَا expresses the appointment or promise with Moses. Jalandhry has the promise with Moses. हमने मूसा से चालीस रातों का वादा किया retains it directly, w2 हमने and का वादा किया, w3 मूसा से, w4 चालीस, w5 रातों.
+- 2:59 w4 قَوْلًا means the replacement statement, while बात currently appears inside the original उनसे कही गई बात. In जो उनसे कहा गया था, उसे बदलकर दूसरी बात कह दी, w6 is जो and उसे, w8 उनसे, w7 कहा गया था, w5 दूसरी, w4 बात, and w1 बदलकर and कह दी.
+- 2:60 w7 بِعَصَاكَ is the instrument. पत्थर पर अपनी लाठी से मारो makes the role of the staff explicit, with पत्थर पर on w8 and अपनी लाठी से on w7.
+- 2:61 w25 and w26 should share a group for वह चीज़ and जो, and w28 and w29 should share a group for उस चीज़ के बदले and जो. In each pair, the relative जो is not the personal pronoun هُوَ alone. W34 لَكُم maps तुम्हें and मिल जाएगा, w35 مَّا maps वह and जो, and w36 سَأَلْتُمْ maps तुमने माँगा है. The possessive उनकी in उनकी नाफ़रमानी belongs to plural w57 عَصَوا۟, leaving only की वजह से था on the causal phrase w56 بِمَا.
+- 2:62 repeat पर in अल्लाह पर और आख़िरी दिन पर because current w10 بِٱللَّهِ is missing its preposition, present solely on w11. Also w2 and w3 can be split in unchanged Hindi as वाले हों and ईमान लाने.
+- 2:63 the two occurrences of Arabic مَا each own the paired Hindi जो and उसे. The first उसे is neutral, the second is assigned to the verb याद रखो.
+- 2:66 w8 وَمَوْعِظَةً corresponds to और and सीख. W9 لِّلْمُتَّقِينَ has no conjunction. Use के लिए separately with the w3–5 group to keep the first recipient expression complete.
+- 2:67 w9 تَذْبَحُوا۟ owns तुम as second-person plural; w18 أَكُونَ owns मैं, शामिल, and हो जाऊँ whereas the supplied Hindi negation remains neutral.
+- 2:68 w22 مَا owns the paired जो and उसे.
+- 2:71 split g22_24 as w22 हालाँकि and नहीं, w23 वे and के क़रीब भी and थे, w24 ऐसा करने. Also w20 بِٱلْحَقِّ is सही बात rather than साफ़ बात, since the point is the accuracy of the description. The Urdu comparison uses درست.
+- 2:74 w36 عَمَّا corresponds to जो and उससे. W37 تَعْمَلُونَ corresponds to तुम and करते हो.
+- 2:75 वे is the subject of w3 يُؤْمِنُوا۟, not part of w4 لَكُمْ.
+- 2:76 last तुम belongs to w23 تَعْقِلُونَ, not the interrogative and negation w22 أَفَلَا.
+- 2:77 वे is the subject of w2 يَعْلَمُونَ, not part of the negative question particle w1 أَوَلَا.
+- 2:79 both w18 and w23 مِّمَّا correspond to the paired जो and उसकी वजह से. Keep लिखा on w19 and वे कमाते हैं on w24. A natural ending is उनके हाथों ने जो लिखा, उसकी वजह से उनके लिए तबाही है। और जो वे कमाते हैं, उसकी वजह से भी उनके लिए तबाही है।
+- 2:83 the करना of इबादत करना belongs with w7 تَعْبُدُونَ. Repeating के साथ after माँ-बाप fixes missing Hindi representation of the preposition of w10 وَبِٱلْوَٰلِدَيْنِ, currently stranded on the final noun.
+- 2:85 w13 بِٱلْإِثْمِ has its own Hindi में, currently assigned solely to w14. In the conditional, वही लोग belongs to w16 يَأْتُوكُمْ, while w17 أُسَٰرَىٰ owns only क़ैदी बनकर. In the rhetorical question, उसके लिए resumes the relative w30 مَن and belongs with its जो, rather than the interrogative w28 فَمَا.
+- 2:87 w18 جَآءَكُمْ gives तुम्हारे पास आया and w20 بِمَا gives ऐसी बात लेकर and the relative जो. Current लाया conflates the two.
+- 2:88 w9 مَّا emphasizes the small degree in w8 فَقَلِيلًا. Group those two for इसलिए बहुत कम ही and leave w10 يُؤْمِنُونَ for वे ईमान लाते हैं.
+- 2:93 the neutral उसे in जो हमने तुम्हें दिया है उसे belongs with its जो on w8 مَآ.
+- 2:95 w4 بِمَا corresponds to कामों की वजह से and w5 قَدَّمَتْ to आगे भेजे हुए. The noun presently belongs to the verb.
+- 2:97 the first और of the second sentence is neutral but corresponds to w16 وَهُدًى, in addition to सही राह.
+- 2:98 the first divine name w4 لِّلَّهِ loses its relation because the list shares the का tagged to the final noun. Repeat the genitive in अल्लाह का, उसके फ़रिश्तों का, उसके रसूलों का, जिब्रील का और मीकाल का.
+- 2:99 the neutral करता belongs with इनकार on w7 يَكْفُرُ.
+- 2:101 split g13_15 as w13 ٱلَّذِينَ लोगों, w14 أُوتُوا۟ पाए हुए, and w15 ٱلْكِتَٰبَ किताब.
+- 2:102 in the denial of Solomon's disbelief, w9 كَفَرَ corresponds to इनकार and the currently unlinked किया था. The वे in वे लोगों को जादू सिखाते थे belongs on the plural verb w14 يُعَلِّمُونَ and not the object w15 ٱلنَّاسَ. Leave w72 لَوْ on काश, and g73_74 on वे जानते.
+- 2:103 in तो अल्लाह, तो belongs to the result sign on w5 لَمَثُوبَةٌ and not w8 ٱللَّهِ. The standalone w10 لَّوْ corresponds to काश, and g11_12 to वे जानते.
+- 2:106 relative pronoun तुम in the question belongs to w13 تَعْلَمْ, rather than w12 أَلَمْ. W16–19 is the same over-broad power formula as 2:20 and has four clear Hindi spans.
+- 2:107 तुम belongs to w2 تَعْلَمْ, not w1 أَلَمْ. W4 ٱللَّهَ can highlight अल्लाह separately from w5 لَهُۥ ही की है.
+- 2:108 the Hindi comparative वैसे ही and जैसे both belong to w6 كَمَا. Current वैसे ही is under w4 تَسْـَٔلُوا۟.
+- 2:109 the return marker फिर in तुम्हें फिर इनकार करने वाला बना दें comes from w7 يَرُدُّونَكُم rather than w11 كُفَّارًا. The conventional Hindi negative in जब तक ... न belongs with w24 حَتَّىٰ. It does not negate w25 يَأْتِىَ, which means ले आए in context. W30–33 is the same divisible power formula as 2:20.
+- 2:113 use तो अल्लाह क़यामत के दिन उनके बीच उन बातों का फ़ैसला करेगा जिन पर वे झगड़ते थे. W28 means उन बातों का and जिन, w29 वे and थे, w30 पर, w31 झगड़ते.
+- 2:114 preserve text and split g15–18 into w15 مَا नहीं, w16 كَانَ थे, w17 لَهُمْ हक़दार, and w18 أَن के (after दाख़िल होने).
+- 2:116 the first सब resumes the relative w8 مَا. Put जो कुछ है and सब under w8, and only उसी का है under w7 لَهُۥ.
+- 2:118 narrow g13_15 to w13 ٱلَّذِينَ लोगों ने and w14–15 مِن قَبْلِهِم उनसे पहले के. W16 مِّثْلَ gives जैसी independent of w17 قَوْلِهِمْ इनके and बात.
+- 2:120 the neutral तुम belongs to w8 تَتَّبِعَ. Link the Hindi temporal construction जब तक and its matching न to w7 حَتَّىٰ.
+- 2:121 w14 هُمُ is emphatic, not the noun लोग. A natural split is तो वे ही लोग, with तो वे and लोग under w13 فَأُو۟لَٰٓئِكَ and ही under w14 هُمُ.
+- 2:125 in the first clause w4 مَثَابَةً denotes a place to return, but the single mention of जगह is presently assigned only to w6 وَأَمْنًا. Use लोगों के लिए बार-बार लौटकर आने की जगह और अमन का ठिकाना बनाया, with w5 लोगों के लिए, w4 बार-बार लौटकर आने की जगह, and w6 और अमन का ठिकाना. In the last clause w19 لِلطَّآئِفِينَ lacks its के लिए, presently tagged solely to the end of the list. Repeat के लिए specifically after चक्कर लगाने वालों.
+- 2:126 neutral उन्हें resumes w13 مَنْ जो and belongs to that link. W16 بِٱللَّهِ loses its पर, presently shared only under w17. Repeat it as अल्लाह पर और आख़िरी दिन पर.
+- 2:127 exact split of g5_6 as w5 مِنَ (की) and w6 ٱلْبَيْتِ (काबे).
+- 2:128 the dual both in हम दोनों को derives from w3 مُسْلِمَيْنِ, not the plural object suffix on w2 وَٱجْعَلْنَا. W3 can highlight both and झुकने वाला. The second बना resumes w2 and is presently neutral. The two लَكَ (w4 and w9) directly address the Lord, so तेरे आगे is clearer than अपने लिए alongside झुकने वाला.
+- 2:130 w8 سَفِهَ means नासमझ बना लिया and w9 نَفْسَهُۥ means ख़ुद को. Both are independently present, removing the need for g8_9.
+- 2:134 and 2:141 reshuffle the Hindi object pronouns off the pronouns of possession. W6 مَا owns जो and उसका. W9 مَّا owns जो and उसका, currently linked in part to w8 وَلَكُم. W13 عَمَّا owns जो and उसका in the final clause. W15 يَعْمَلُونَ is वे and करते, w14 كَانُوا۟ थे.
+- 2:137 split g4_6 into w4 مَآ जिस, w5 ءَامَنتُم तुम ईमान लाए हो, and w6 بِهِۦ पर.
+- 2:139 in और तुम्हारे काम तुम्हारे लिए, move और from w11 أَعْمَٰلُكُمْ to w10 وَلَكُمْ. W14 مُخْلِصُونَ conveys sincere devotion. और हम दिल से सिर्फ़ उसी की इबादत करते हैं clearly maps w12 और हम, w13 सिर्फ़ उसी की, w14 दिल से and इबादत करते हैं.
+- 2:143 g13_19 wrongly treats the first qibla sentence as one seven-word highlight. In और पहले जिस क़िबले की ओर तुम थे, उसे हमने बस इसलिए रखा था कि जान लें, w13 وَمَا gives और with the negative carried by the Hindi affirmative exception, w14 جَعَلْنَا हमने and रखा था, w15 ٱلْقِبْلَةَ क़िबले, w16 ٱلَّتِى जिस and उसे, w17 كُنتَ पहले and तुम थे, w18 عَلَيْهَآ की ओर, w19 إِلَّا बस, w20 لِنَعْلَمَ इसलिए and कि जान लें. In the next clause, w29 كَانَتْ corresponds to यह and थी rather than putting the subject यह under adjective w30. In और अल्लाह ऐसा नहीं है कि तुम्हारा ईमान बेकार जाने दे, w36 gives और and नहीं, w37 ऐसा and है, w38 अल्लाह, w39 कि and बेकार जाने दे, w40 तुम्हारा ईमान. This prevents w37 كَانَ from owning the Hindi verb देगा assigned to it currently.
+- 2:144 split g22_24 without changing Hindi as w22 जिन्हें, w23 दी गई है, and w24 किताब.
+- 2:145 split g3_5 as w3 लोगों, w4 पाए हुए, and w5 किताब. The current के पास comes from w2 أَتَيْتَ, not the recipients of the Book as a group.
+- 2:148 w13 جَمِيعًا corresponds to सब and इकट्ठा कर, w11 بِكُمُ to तुम and को, w10 يَأْتِ to लाएगा. The final group w16–19 is the same over-broad power formula as 2:20.
+- 2:149 and 2:150 split first g1_2 as w1 وَمِنْ और and से, w2 حَيْثُ जहाँ and भी.
+- 2:152 the final neutral करो belongs to w6 تَكْفُرُونِ with मेरी नाशुक्री.
+- 2:153 w5 بِٱلصَّبْرِ needs its से, currently stranded on w6 وَٱلصَّلَوٰةِ. Repeat सब्र से और नमाज़ से.
+- 2:155 the loss in w6 وَنَقْصٍ includes lives. Replace माल, जानों और फलों की कमी with माल, जानों और फलों के नुक़सान, and align w6 और and नुक़सान, w7 के.
+- 2:156 temporal w2 إِذَآ means जब and does not source the relative pronoun. In ये वे लोग हैं, जिन पर जब कोई मुसीबत पड़ती है तो वे कहते हैं, w1 owns ये वे लोग हैं and जिन, w2 जब, w3 पर and पड़ती है, w4 कोई मुसीबत, w5 तो वे कहते हैं.
+- 2:157 w8 هُمُ is emphatic. और वे ही लोग with w7 और वे and लोग, w8 ही, expresses it accurately.
+- 2:158 हज करे without borrowing the करे from उमरा करे gives the finite w8 حَجَّ its own complete Hindi span.
+- 2:159 w12 بَيَّنَّٰهُ is active first person plural. Restore its agent in a wording such as जबकि हम उन्हें लोगों के लिए किताब में पहले ही साफ़ कर चुके हैं.
+- 2:162 move the subject वे from w2 فِيهَا to w1 خَٰلِدِينَ. The explicit उसी लानत में also follows the reference's antecedent.
+- 2:163 the next sentence's वह resumes w7 هُوَ, rather than the adjective w8 ٱلرَّحْمَٰنُ.
+- 2:164 narrow g31_33 to w31–32 हर तरह के and w33 जीव.
+- 2:165 w23 ٱلْعَذَابَ can be separated as सज़ा from the time and verbal idiom in w21–22.
+- 2:166 split g3_4 exactly into w3 वे लोग जिनके and w4 पीछे चला गया था, and g6_7 into w6 वालों and w7 अपने पीछे चलने.
+- 2:167 in the recalled act of dissociation, इन्होंने belongs to the plural verb w11 تَبَرَّءُوا۟, not to w12 مِنَّا. The मिले in one last return belongs to w6 لَنَا with हमें. W7 كَرَّةً is एक बार फिर लौटना.
+- 2:169 वह is the subject of w2 يَأْمُرُكُم, not part of w1 إِنَّمَا. The later तुम is the subject of w11 تَعْلَمُونَ, not part of w10 لَا.
+- 2:170 w5 مَآ corresponds to both जो and its resumptive उस पर. In the quoted reply, w11 مَآ corresponds to both उसी पर and the relative जिस, with only पर on w13 عَلَيْهِ.
+- 2:172 the तुम belongs to the second-person plural verb construction w12 كُنتُمْ and w14 تَعْبُدُونَ. W13 إِيَّاهُ corresponds to the fronted object उसी की only.
+- 2:173 the जिस in जिस पर belongs with और वह जानवर under relative w8 وَمَآ, and w10 بِهِۦ is पर.
+- 2:176 the subject वे resumes w8 ٱلَّذِينَ, rather than belonging to adjective w14 بَعِيدٍ. A natural option is वे गहरे विरोध में हैं, w14 गहरे, w13 विरोध, w12 में हैं.
+- 2:177 w13 بِٱللَّهِ requires its own पर. Repeat it independently in अल्लाह पर, आख़िरी दिन पर, फ़रिश्तों पर, किताब पर और नबियों पर. Final w50 هُمُ is emphatic. Use और वे ही लोग, w49 और वे and लोग, w50 ही.
+- 2:180 वह belongs to the verb w8 تَرَكَ, rather than its object w9 خَيْرًا; अगर वह कुछ माल छोड़ रहा हो is direct. Repeat के लिए after parents w11 لِلْوَٰلِدَيْنِ, currently shared only under w12.
+- 2:181 split g9_10 as w9 ٱلَّذِينَ वालों and w10 يُبَدِّلُونَهُۥٓ बदलने.
+- 2:182 तो belongs to the result marker w10 فَلَآ, not w12 عَلَيْهِ. W5 جَنَفًا is bias or deviation from fairness, for which Jalandhry says तरफ़दारी. पक्षपात या गुनाह preserves the two terms independently.
+- 2:184 वह is a resumed subject of w3 فَمَن, not part of the adjective w13 أُخَرَ. Move और from w15 ٱلَّذِينَ to w14 وَعَلَى.
+- 2:185 तो belongs to w13 فَمَن, not w15 مِنكُمُ. Move वह from w27 أُخَرَ to w18 وَمَن. W14 شَهِدَ refers to being present in the month. जो इस महीने में मौजूद हो expresses the wording directly.
+- 2:187 जो is the relative of w27 مَا with वह, rather than part of w26 وَٱبْتَغُوا۟. Split g41_42 as w41 مِنَ की and w42 ٱلْفَجْرِ सुबह.
+- 2:188 the second मत follows the grammatical scope of w1 وَلَا but is in a distinct reading clause. Keep the teaching notes independently accessible if joining the clauses. Existing clauses can instead give w6 وَتُدْلُوا۟ the contextual equivalent मत पहुँचाओ.
+- 2:191 w6 حَيْثُ corresponds to वहाँ and जहाँ, w5 مِنْ to both occurrences of से, and w7 أَخْرَجُوكُمْ to उन्होंने तुम्हें निकाला. The temporal Hindi negative in जब तक ... न belongs to w17 حَتَّىٰ rather than affirmative w18 يُقَٰتِلُوكُمْ.
+- 2:193 move the neutral तो to w11 فَلَا. The noun عُدْوَٰنَ (w12) is aggression or transgression, so ज़्यादती is broader and nearer to Jalandhry than the particular gesture हाथ उठाना.
+- 2:194 the matching response in the second occurrence is idiomatic. उसे उतना ही जवाब दो जितनी ज़्यादती उसने तुम्हारे साथ की preserves proportionality and keeps the wrongdoing actually done under w14 ٱعْتَدَىٰ.
+- 2:196 temporal न belongs to w14 حَتَّىٰ along with जब तक, not the affirmative verb w15 يَبْلُغَ. The रखे assigned to w28 مِن alone actually belongs with the whole fasting phrase g28_29 रोज़े रखे. Move वह from w52 ٱلْحَجِّ to conditional w45 فَمَن with जिसे.
+- 2:197 move वह from w15 ٱلْحَجِّ to w4 فَمَن with तो जो.
+- 2:198 move result तो from holy-place group g16_17 to w13 فَٱذْكُرُوا۟. Move तुम from noun w26 ٱلضَّآلِّينَ to finite w22 كُنتُم with थे.
+- 2:199 split both instances of the relative construction so w3 مِنْ highlights both से and w4 حَيْثُ highlights वहीं and जहाँ. The second जहाँ से is currently neutral.
+- 2:200 move तो from the divine name w5 ٱللَّهَ to the result marker on w4 فَٱذْكُرُوا۟.
+- 2:201 the second neutral दे repeats the imperative w5 ءَاتِنَا.
+- 2:204 relative जिसकी resumes w3 مَن, leaving बात under w5 قَوْلُهُۥ. In the second relative, w12 مَا gives जो है उस and w11 عَلَىٰ gives पर.
+- 2:205 move result तो from w5 ٱلْأَرْضِ to the predicate w3 سَعَىٰ, and और from w9 ٱلْحَرْثَ to w8 وَيُهْلِكَ.
+- 2:206 move result तो from noun w7 ٱلْعِزَّةُ to predicate w6 أَخَذَتْهُ.
+- 2:210 the final w16 تُرْجَعُ is passive, लौटाए जाते हैं, not लौटते हैं.
+- 2:212 the righteous subject वे resumes w10 وَٱلَّذِينَ with लेकिन जो, not w12 فَوْقَهُمْ, which gives उनसे ऊपर होंगे.
+- 2:213 the g20_23 highlights a full phrase including separable disagreement, reference, and focus. Map w21 ٱخْتَلَفَ to उलझे थे, w22 فِيهِ to उसमें, w23 إِلَّا to ही, and w20 to coordinating और in the affirmative Hindi exception. In the final relative w37 لِمَا gives जिस and उसकी. W39 فِيهِ gives में, not the current w40 مِنَ, and w40–41 correspond to सच.
+- 2:215 the resumptive वह belongs with जो भी on w5 مَآ, not under w9 فَلِلْوَٰلِدَيْنِ. Repeat के लिए on the parent phrase because its explicit preposition is currently lost in the final recipient only.
+- 2:217 w47 حَبِطَتْ is intransitive and its subject is w48 أَعْمَٰلُهُمْ. उन्होंने अपने काम बेकार किए changes the actor. Use तो ऐसे लोगों के काम दुनिया में और आख़िरत में बेकार हो जाएँगे with w46 तो ऐसे लोगों के, w48 काम, and w47 बेकार हो जाएँगे. Earlier w35 دِينِكُمْ must lose तो to conditional w36 and तुम्हें to causative verb w33.
+- 2:221 both temporal Hindi negations belong with जब तक and तब तक on their respective Arabic حَتَّىٰ (w4 and w16). W5 and w17 are affirmative.
+- 2:222 same temporal issue with w13 and w14. The relative जो or जिसका belongs to g18_19 مِنْ حَيْثُ rather than the divine name. W20 أَمَرَكُمُ gives तुम्हें हुक्म दिया है, consistent with उसी तरीक़े से जिसका अल्लाह ने तुम्हें हुक्म दिया है.
+- 2:227 move the subject वे from noun w3 ٱلطَّلَٰقَ to verb w2 عَزَمُوا۟.
+- 2:228 w11 مَا gives जो and उसे. W19 بِٱللَّهِ should have its own पर. Use अगर वे अल्लाह पर और आख़िरी दिन पर ईमान रखती हैं. W25 فِى gives में and w26 ذَٰلِكَ gives इस समय.
+- 2:229 both subordinate particles w19 and w25 أَلَّا give कि and नहीं. Move वे or वे दोनों to verbs w20 and w26 respectively. Final w45 هُمُ is emphatic ही, and w44 gives तो वे and लोग.
+- 2:230 the female subject वह belongs in the highlight of feminine verb w4 تَحِلُّ rather than w5 لَهُۥ, which is the former husband as indirect object. Move temporal न from w9 to w8 and the dual subject वे from w21 أَن to w22 يُقِيمَا.
+- 2:231 उसने is the subject of w19 ظَلَمَ and not part of w18 فَقَدْ. Narrow g33_35 to g33_34 for किताब and w35 for और समझ-बूझ.
+- 2:232 w22 بِٱللَّهِ needs its own पर rather than only using the one marked on the last noun phrase. The relationship “पहले पतियों” is a contextual choice, not an exclusive literal meaning of أَزْوَٰجَهُنَّ. The corresponding Jalandhry rendering says दूसरे शौहर. Keep a clear note if retaining the specific interpretation.
+- 2:233 w11 and w30 وَعَلَى each own पर, currently assigned to the next noun. Move वे दोनों to dual verb w35 أَرَادَا, leaving आपसी for w39 مِنْهُمَا as the two parties to the agreement. The resumptive उसे joins its relative जो हक़ on w54 مَّآ. The last उसे joins its relative जो on w62 بِمَا, rather than the predicate.
+- 2:234 move वे from w17 فِيمَا to feminine plural verb w18 فَعَلْنَ. The final उसकी resumes w23 بِمَا and should link there.
+- 2:235 temporal न belongs to w31 حَتَّىٰ rather than the w32–34 group. The remaining text can split as w33 तय की हुई, w34 मोहलत, w32 पूरी and हो जाए. The final उसे is a resumptive of w39 مَا, and belongs with जो कुछ.
+- 2:236 g7_9 is separable as w7 जिनसे, w8 अभी and न, w9 शारीरिक संबंध and बनाए हों.
+- 2:237 जिसके joins वह under w19 ٱلَّذِى rather than w20 بِيَدِهِۦ, which gives हाथ में. The final उसे resumes w33 بِمَا and belongs with जो.
+- 2:238 w2 عَلَى scopes both coordinated نماز references. Attach both occurrences of का to w2 so the second does not appear as part of the noun w4 alone.
+- 2:239 in पहले तुम नहीं जानते थे, tense थे belongs to w14 تَكُونُوا۟ with पहले तुम, leaving जानते on w15 تَعْلَمُونَ.
+- 2:240 the first वे resumes w1 وَٱلَّذِينَ rather than the wives noun w7. In जो करें, उसमें, उस resumes w19 مَا and w18 فِى means में.
+- 2:243 the relative जो comes from w4 ٱلَّذِينَ alongside उन लोगों, not from w5 خَرَجُوا۟.
+- 2:246 split g6_7 as w6 की औलाद and w7 इसराईल. Move subject तुम from w29 أَلَّا to w30 تُقَٰتِلُوا۟, and its accompanying result तो to the conditional w25 इِن. Likewise final तो should link to w44 فَلَمَّا instead of w51 مِّنْهُمْ.
+- 2:247 narrow g23_25 to w23 बहुत (the abundance) and w24–25 माल (the thing); the Hindi भी is contextual emphasis.
+- 2:249 in the drinkers clause, सबने belongs to plural verb w25 فَشَرِبُوا۟, not w26 مِنْهُ. In the crossing clause, फिर जब तालूत और उनके साथ ईमान लाने वाले लोग नदी पार कर चुके maps w32 तालूत, w33 और and लोग, w34 ईमान लाने वाले, w35 उनके साथ, w31 नदी पार कर चुके.
+- 2:251 move जो from w13 يَشَآءُ to the relative w12 مِمَّا, and move तो from the earth noun w21 ٱلْأَرْضُ to result marker w20 لَّفَسَدَتِ.
+- 2:252 w5 عَلَيْكَ gives तुम्हें. Move जो and हम to w4 نَتْلُوهَا, whose object resumes the ayahs and whose subject is first-person plural. पढ़कर सुनाते हैं is the exact recitation verb as Jalandhry reads it.
+- 2:253 w36 ٱخْتَلَفُوا۟ is disagreement. उनमें आपस में मतभेद हो गया conveys that more clearly than physically separating. The final जो belongs with वही on w51 مَا rather than the predicate w52.
+- 2:255 वे is the plural subject of w34 يُحِيطُونَ and not the particle w33 وَلَا.
+- 2:256 move उसने from result particle w15 فَقَدِ to the action on w16 ٱسْتَمْسَكَ.
+- 2:257 complete the first w5 يُخْرِجُهُم highlight with the neutral लाता है, and the second w14 يُخْرِجُونَهُم highlight with the neutral निकालकर.
+- 2:258 move जिसने from w5 حَآجَّ to relative w4 ٱلَّذِى.
+- 2:259 move जो from w3 مَرَّ to w2 كَٱلَّذِى and हम from w52 كَيْفَ to w53 نُنشِزُهَا. W64–67 already splits the common power formula accurately. To make the hundred-year duration attach to death rather than the act of causing death, use उसे मौत दी और सौ साल तक उसी हालत में रखा, फिर ज़िंदा किया.
+- 2:260 move तू from w6 كَيْفَ to verb w7 تُحْىِ, तुम्हें from w10 أَوَلَمْ to w11 تُؤْمِن, and वे from w34 سَعْيًا to w33 يَأْتِينَكَ. The Jalandhry explanation of the portions of the birds is relevant as context for w22–30, and lexical interpretation of w22 has multiple readings.
+- 2:261 उनकी resumes w2 ٱلَّذِينَ, leaving only मिसाल under w1 مَّثَلُ.
+- 2:262 w9 يُتْبِعُونَ means के बाद in context, and उस resumes the paired जो from w10 مَآ.
+- 2:264 w16 بِٱللَّهِ needs its own पर, rather than only hearing it from the final plural group.
+- 2:265 their resumptive उनकी belongs to relative w2 rather than w1. The last उसे resumes w25 بِمَا. W8–10 is inner steadfastness or purity of intention. अपनी नीयत में पक्के होकर ties the inward firmness to the reason for giving, as supported by Jalandhry's خلوص نیت.
+- 2:267 move उसकी from w6 طَيِّبَٰتِ to w7 مَا alongside जो. Move the temporal/exceptional Hindi न from w23 تُغْمِضُوا۟ to g21_22 with जब तक.
+- 2:269 move वह from relative w3 مَن to subject of w1 يُؤْتِى. The later उसे resumes w5 وَمَن and does not belong to the result particle w8 فَقَدْ.
+- 2:271 link the final उसकी with जो on w18 بِمَا, rather than assigning it to w20 خَبِيرٌ.
+- 2:272 move first वह from w13 to relative w9 and final उसका from w24 to relative w20. Split g14_16 into w14 और, w15 तुम and ख़र्च करते हो, and w16 सिर्फ़.
+- 2:275 relative जिसे belongs with वह इंसान on w9 ٱلَّذِى, not w11 ٱلشَّيْطَٰنُ. Repeat the finite किया है after हलाल to let w21 وَأَحَلَّ highlight its full verb independently of w24 وَحَرَّمَ. Put तो and उसी का है under w32 فَلَهُۥ, and जो and वह under its relative w33 مَا.
+- 2:278 the resumptive उसे belongs with जो on w7 مَا, not the following instruction w6 وَذَرُوا۟.
+- 2:280 in context the lenders are addressed. अगर तुम उसका क़र्ज़ माफ़ कर दो explicitly describes them waiving the indebted person's debt, restoring the intended reference of तुम्हारा क़र्ज़ माफ़ कर देना.
+- 2:281 move उसका from w8 تُوَفَّىٰ to relative w11 مَّا with जो.
+- 2:282 move वह from w24 to relative w25 and the later वह from w40 to relative w37. Move तुम from negation w94 أَلَّا to w95 تَرْتَابُوٓا۟, and the तुम from w102 بَيْنَكُمْ to w101 تُدِيرُونَهَا. The exception clause can place अगर on w97 أَن, हो on w98 تَكُونَ, and सौदा on w99 تِجَٰرَةً. In the negative writing complement, w106 أَلَّا maps न and में, w107 تَكْتُبُوهَا maps उसे and लिखने. Move the purchase conditional's तो from w108 to w109 इِذَا with जब. W112 يُضَآرَّ admits both active and passive readings; the preserved Jalandhry and Aaris point in complementary directions.
+- 2:283 move the first वह from the deposit noun w17 to the relative w15 ٱلَّذِى, and move final उसे from w32 to w30 بِمَا.
+- 2:284 the उसे in उसे ज़ाहिर करो resumes relative w10 مَا, not w9 تُبْدُوا۟.
+- 2:285 जो moves from w7 رَّبِّهِۦ to w3 بِمَآ with उस बात पर.
+- 2:286 pair each उसका with its reference जो on w8 and w11, moving और to w10 وَعَلَيْهَا. Move conditional तो to w16 إِن from w15 تُؤَاخِذْنَآ. W28 ٱلَّذِينَ corresponds to उन लोगों and जो, and g29_30 مِن قَبْلِنَا to हमसे पहले थे, rather than w29 مِن alone appearing as थे. Move जिसके to w34 مَا, leaving लिए on w38 بِهِۦ.
+- 3:3 w6 لِّمَا is the object, किताबों को, and g7_8 is अपने से पहले आई. The relative जो is the Hindi rendering of the adjectival w5 مُصَدِّقًا rather than of its object w6.
+- 3:7 pair जिनका with उन आयतों के under relative w20 مَا. W21 تَشَٰبَهَ gives मतलब पूरी तरह खुला नहीं है. W23 ٱبْتِغَآءَ gives उनका मकसद, w24 ٱلْفِتْنَةِ gives उलझन फैलाना, w25 وَٱبْتِغَآءَ gives और and होता है, and w26 تَأْوِيلِهِۦ gives उनका मतलब निकालना.
+- 3:8 बेशक तू ही captures the intended emphasis directly. W13 gives बेशक तू and w14 gives ही.
+- 3:10 separate w10 مِّنَ के सामने and w11 ٱللَّهِ अल्लाह. Final w14 هُمْ is emphatic. Use और वे ही लोग, with w13 corresponding to और वे and लोग, w14 ही.
+- 3:11 move relative जो to w4 وَٱلَّذِينَ, and group w5–6 مِن قَبْلِهِمْ for उनसे पहले थे rather than assigning थे to مِن alone.
+- 3:14 w23 حُسْنُ means अच्छा. W24 ٱلْمَـَٔابِ means लौटने का and ठिकाना है, moving ठिकाना off the adjective.
+- 3:15 move subject वे from w16 فِيهَا to w15 خَٰلِدِينَ. W16 is only उनमें. W21 ٱللَّهِ can independently highlight अल्लाह, narrowing the present g19_21 to g19_20 और and उनसे राज़ी होगा.
+- 3:18 move वह from w12 بِٱلْقِسْطِ to the predicate w11 قَآئِمًۢا. The Arabic singular and the chosen Jalandhry reading place the attribute differently. Preserve context without representing an interpretive choice as unambiguous.
+- 3:19 split g6_11 with unchanged Hindi. W6 और, w7 मतभेद किया, w8 जिन्हें and उन्होंने, w9 दी गई, w10 किताब, w11 ही.
+- 3:20 move उनसे from w9 to its paired relative w10 لِّلَّذِينَ (जिन्हें and उनसे). Move तो from w22 عَلَيْكَ to w21 فَإِنَّمَا with बस.
+- 3:21 w11 ٱلَّذِينَ gives उन्हें and जो. W12 يَأْمُرُونَ describes enjoining justice. जो इंसाफ़ का हुक्म देते हैं gives इंसाफ़ का for w13 and हुक्म देते हैं for w12.
+- 3:23 जिन्हें moves from w8 ٱلْكِتَٰبِ to relative w4 ٱلَّذِينَ with उन लोगों.
+- 3:24 उसी ने pairs with जो झूठ on w13 مَّا rather than the misleading Hindi verb on w10.
+- 3:25 उसका is the resumptive of जो on w11 مَّا rather than part of the paid-in-full verb w8 وَوُفِّيَتْ.
+- 3:26 तू belongs with the w5 تُؤْتِى predicate तू and देता है, not the object relative w7 مَن.
+- 3:28 the possessive उसका resumes व9 مَن whoever does so, rather than belonging to divine name w14.
+- 3:29 the first उसे resumes w4 مَا and goes with जो है.
+- 3:32 independent links can each include the common possessive if phrased अल्लाह का और रसूल का हुक्म मानो.
+- 3:35 उसे resumes w9 مَا (जो बच्चा है), not w12 مُحَرَّرًا. Simplify literal emphatic बेशक तू, तू ही to बेशक तू ही.
+- 3:36 move किसे to w10 بِمَا with कि. W11 وَضَعَتْ gives उन्होंने and जन्म दिया था.
+- 3:44 w5 نُوحِيهِ gives जो हम and उतार रहे हैं. W6 إِلَيْكَ gives तुम्हारी ओर. In the casting of pens, move subject वे to plural w11 يُلْقُونَ from its object w12 أَقْلَٰمَهُمْ. Jalandhry explains casting by lot.
+- 3:45 the subject वह goes with the predicate w15 وَجِيهًا, not with the noun w17 ٱلدُّنْيَا.
+- 3:46 w5 وَكَهْلًا describes adulthood or maturity. बड़े होने पर भी avoids interpreting बड़ी उम्र as specifically old age.
+- 3:49 split g3_4 with w3 की औलाद and w4 इसराईल.
+- 3:50 w2 لِّمَا contributes the object relation को. The temporal phrase अपने से पहले आई belongs to g3_4, with g5_6 तौरात.
+- 3:55 pair each relative pronoun with its ٱلَّذِينَ rather than the action in its relative clause. Move जिन्होंने w12 to w11 and w18 to w17, and move जो w15 to w14. Move final जिन from w29 to relative w27 فِيمَا with उन बातों का, leaving w29 फِيهِ पर.
+- 3:58 जो हम moves to w2 نَتْلُوهُ with the recitation, not w3 عَلَيْكَ, which only supplies तुम्हें.
+- 3:61 उससे resumes जो on w1 فَمَنْ, rather than being a component of the verb on w10 فَقُلْ.
+- 3:62 w12 ٱللَّهَ independently corresponds to अल्लाह and w13 لَهُوَ to emphatic ही.
+- 3:64 first हम and करें are part of first-person plural worship w11 نَعْبُدَ, not the negative complement w10 أَلَّا.
+- 3:65 g7_11 combines a full phrase. जबकि तौरात और इंजील उनके बाद ही उतारी गई थीं gives w7 जबकि, w8 उतारी गई थीं, w9 तौरात, w10 और इंजील, w11 ही, and g12_13 उनके बाद.
+- 3:66 जिन्होंने qualifies the copular expression वही लोग हो on w2, not prepositional w4 فِيمَا, which has उस बात पर.
+- 3:67 वे belongs with finite w8 كَانَ and not w9 حَنِيفًا.
+- 3:68 जो belongs with वे हैं on relative w5 لَلَّذِينَ and not verb w6 ٱتَّبَعُوهُ.
+- 3:69 वे is the subject of w9 يُضِلُّونَ and not part of particle w8 وَمَا.
+- 3:72 split g10_11 as w10 वालों and w11 ईमान. W17 يَرْجِعُونَ refers to turning back from their faith, explicit in Jalandhry; शायद वे अपने ईमान से फिर जाएँ resolves the direction.
+- 3:73 move उसके from w3 إِلَّا to w4 لِمَن with जो. Move later वह from w28 to the predicate on w27 يُؤْتِيهِ.
+- 3:74 वह is the subject of w1 يَخْتَصُّ, rather than part of w3 مَن.
+- 3:75 both तो results belong to the respective अगर conditions w5 and w12 rather than to w9 or w16. Move temporal न from w20 دُمْتَ to g18_19 with जब तक.
+- 3:77 the covenant is with Allah rather than simply a promise made by Allah. अल्लाह से किए वादे gives the relationship directly. W4 بِعَهْدِ can independently highlight its के बदले too.
+- 3:78 direct object w5 أَلْسِنَتَهُم means their tongues. जो किताब पढ़ते हुए अपनी ज़बान मरोड़ता है preserves the act of twisting tongues in recitation. Map w4 मरोड़ता है, w5 अपनी ज़बान, w6 किताब पढ़ते हुए.
+- 3:81 separate g8_9 किताब from w10 وَحِكْمَةٍ और समझ-बूझ. The first जो in जो उसे सच्चा बताए जो तुम्हारे पास है belongs with w14's attributive predicate. The second जो and its resumptive उसे belong to w15 لِّمَا. W16 مَعَكُمْ supplies only तुम्हारे पास है. Move result तो from w18 بِهِۦ to w17 لَتُؤْمِنُنَّ.
+- 3:82 w6 هُمُ is emphatic ही. W5 gives तो वे and लोग in तो वे ही लोग.
+- 3:83 move जो from sky noun w9 to relative w7 مَن alongside वे सब. For طَوْعًا وَكَرْهًا the alternatives are ख़ुशी से या मजबूर होकर, consistent with Jalandhry.
+- 3:86 जो belongs with the noun-relative pair w4 and w5, not in w7 إِيمَٰنِهِمْ. Assign उन लोगों को and जो to w4 and only अपने ईमान to w7.
+- 3:88 the subject वे belongs with w1 خَٰلِدِينَ, rather than the locative w2 فِيهَا.
+- 3:89 उन्हें pairs with जो in w2 ٱلَّذِينَ. W1 إِلَّا covers हाँ and छोड़कर in existing Hindi.
+- 3:90 w13 هُمُ is emphatic ही. W12 corresponds to और वे and लोग in और वे ही लोग.
+- 3:91 w8 يُقْبَلَ supplies क़बूल and होगा. W7 फَلَن gives तो and हरगिज़ नहीं.
+- 3:92 move तुम from w1 لَن to the second-person plural w2 تَنَالُوا۟. Move temporal न from affirmative w5 تُنفِقُوا۟ to w4 حَتَّىٰ. W6 مِمَّا gives चीज़ों में से and w7 تُحِبُّونَ gives अपनी प्यारी.
+- 3:93 put सारी under w1 كُلُّ and खाने की and चीज़ें under w2 ٱلطَّعَامِ.
+- 3:94 final w10 هُمُ is emphatic ही, allowing w9 तो वे and लोग.
+- 3:96 pair जो with वही है on w6 لَلَّذِى. W7 بِبَكَّةَ covers बक्का में है.
+- 3:97 the first वह pairs with और जो on w6 وَمَن, leaving है on w8 كَانَ.
+- 3:98 move the resumptive उस from w10 عَلَىٰ to w11 مَا with जो, leaving पर on w10.
+- 3:101 move तुम to verb w2 تَكْفُرُونَ from question particle w1 وَكَيْفَ. Move उसे from result marker w13 فَقَدْ to relative w10 وَمَن.
+- 3:102 वैसा pairs with जैसा under w6 حَقَّ. Split g8_10 as w8 और, w9 मरना तो and मरना, w10 ही in the Hindi affirmative exception.
+- 3:103 तुम belongs to the imperative w1 وَٱعْتَصِمُوا۟, not to w4 جَمِيعًا, which only gives सब मिलकर.
+- 3:104 w13 هُمُ is emphatic ही in और वे ही लोग, w12 और वे and लोग.
+- 3:105 use the genuine g8_9 for उनके पास आ जाने rather than assigning the arrival action itself to particle w8 مَا alone.
+- 3:106 अपने belongs with the doing in g16_17, and w15 بِمَا supplies की वजह से.
+- 3:107 the first वे resumes जिनके on w2 ٱلَّذِينَ. W5 فَفِى is में होंगे.
+- 3:110 तुम is the subject of w6 تَأْمُرُونَ, not part of its object w7 بِٱلْمَعْرُوفِ.
+- 3:111 move conditional result तो from w8 ٱلْأَدْبَارَ to w5 وَإِن.
+- 3:112 the first بِحَبْلٍ also requires its का साथ equivalent. Using के साथ with the first सहारे gives w8 a complete match.
+- 3:113 the first वे is the subject of recitation w8 يَتْلُونَ, not w12 ٱلَّيْلِ.
+- 3:114 repeat पर after w2 بِٱللَّهِ.
+- 3:115 move वे from w1 to w2, and उसकी from g5_6 to w1 as a resumptive of जो. In the current affirmative exception, w5 فَلَن contributes ज़रूर, and w6 يُكْفَرُوهُ contributes क़द्र and की जाएगी.
+- 3:117 move first वे from w2 to w3 and first उसकी from w1 to w2. Move the final subject वे from conjunction w21 to verb w23.
+- 3:118 move first वे तुम्हें from w11 to w10 يَأْلُونَكُمْ. W11 خَبَالًا is resulting harm or ruin, so नुक़सान पहुँचाने में is clearer than character corruption. Final वह resumes w20 وَمَا and does not belong to w23 أَكْبَرُ.
+- 3:119 move subject वे from w4 to w5 يُحِبُّونَكُمْ. Move तो from w16 عَلَيْكُمُ to the condition w13 وَإِذَا.
+- 3:120 move तो from w15 to conditional w10 وَإِن. Move जो from w20 to relative w19 بِمَا with उन सब कामों को.
+- 3:122 w4 مِنكُمْ is तुममें से rather than merely तुम्हारे.
+- 3:123 move तो from the divine name w8 to w7 فَٱتَّقُوا۟.
+- 3:124 move तुम from w3 لِلْمُؤْمِنِينَ to second-person verb w2 تَقُولُ.
+- 3:125 move तो from w10 رَبُّكُم to conditional w2 إِن.
+- 3:126 split g1_4 with w1 और, w2 यह or इसे and बनाई or बनाया, w3 अल्लाह ने, and w4 बस. और अल्लाह ने इसे बस तुम्हारे लिए ख़ुशख़बरी बनाया, ताकि इससे तुम्हारे दिलों को चैन मिले conveys the clause. Split g10_12 as w10 और, w11 जीत की मदद तो, w12 सिर्फ़.
+- 3:128 subject वह belongs with w7 يَتُوبَ, leaving चाहे on w6 أَوْ.
+- 3:129 move वह from the relative w9 to verb w8 يَغْفِرُ.
+- 3:132 use अल्लाह का और रसूल का, as at 3:32, to link the shared idiomatic Hindi postposition to each individual word.
+- 3:133 the second sentence's वह is the feminine subject of w10 أُعِدَّتْ, not part of w11 لِلْمُتَّقِينَ.
+- 3:135 move तो from the divine name w9 to conditional w2 إِذَا with जब.
+- 3:136 move वे from locative w12 फِيهَا to participle w11 خَٰلِدِينَ.
+- 3:137 the implied indirect-question complement कि belongs with देखें on w9 فَٱنظُرُوا۟, not the noun w13 ٱلْمُكَذِّبِينَ.
+- 3:139 move तो from w5 وَأَنتُمُ to conditional w7 إِن.
+- 3:140 w4 فَقَدْ gives तो and w5 مَسَّ gives पहुँच चुकी है.
+- 3:141 w3 ٱلَّذِينَ gives वालों को, w4 ءَامَنُوا۟ gives ईमान लाने.
+- 3:143 तुम मौत की तमन्ना करते थे, इससे पहले कि तुम उसका सामना करते restores the explicit subject and associates मौत directly with w4 ٱلْمَوْتَ. W2 gives तुम and थे, w3 तमन्ना करते, w4 मौत की, g5_6 इससे पहले, w7 कि, w8 तुम उसका सामना करते.
+- 3:144 split g1_3 as w1 और, w2 मुहम्मद, w3 तो बस in the affirmative Hindi exceptive. Move क्या from w14 to w10 أَفَإِي۟ن, and वह from w21 to relative w17 وَمَن.
+- 3:145 w1 وَمَا gives और and नहीं, w2 كَانَ gives सकता, w3 لِنَفْسٍ gives कोई भी, and g4_5 gives मर.

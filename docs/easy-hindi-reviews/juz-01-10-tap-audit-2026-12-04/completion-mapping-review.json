@@ -1,0 +1,1165 @@
+{
+  "role": "independent tap/highlight/context mapping auditor",
+  "baseMain": "d06790c2f6eca864d1965fed8f0fd5a10758e0c0",
+  "priorMappingReadThrough": "8:40",
+  "method": "Sequential every-word Arabic, Jalandhry Urdu, Aaris Hindi fragment and contextual meaning/note review. Generic and lexical notes checked through exact generator; all custom overrides emitted. Proposed edits await lead and source review. Hashes record baseline projections, not a final corrected-row signoff.",
+  "coverage": {
+    "8:41": {
+      "words": 33,
+      "baselineProjectionSha256": "bbc3f41361521c15de3c1fb1a4fb5a590549c3acd78c49ccd1f2a2ae632bb490"
+    },
+    "8:42": {
+      "words": 35,
+      "baselineProjectionSha256": "1a1844620a16ec39f5229b52da57ea970d77f9c28a30bbff128566d38522c44a"
+    },
+    "8:43": {
+      "words": 20,
+      "baselineProjectionSha256": "295bd444f60860901b7ccd24ddd4fc8e068bb644f761856da8e59df11a005541"
+    },
+    "8:44": {
+      "words": 19,
+      "baselineProjectionSha256": "4506f1e22d48d5aca9a74fb6eef27540c2616d99f48c5189735f122ec5d6a78b"
+    },
+    "8:45": {
+      "words": 12,
+      "baselineProjectionSha256": "53ebf5ecb3f5c4b5de8a0bfc5221b249a12fe13aa151048600ea2352beac5d01"
+    },
+    "8:46": {
+      "words": 13,
+      "baselineProjectionSha256": "ae54a6924127df47a3d74ab324870b35639240275c0317a1a72a59e59dc31b69"
+    },
+    "8:47": {
+      "words": 17,
+      "baselineProjectionSha256": "2ef602df9579343dfefe544265d5f895705e6465e3c83e83be79286162fb7a56"
+    },
+    "8:48": {
+      "words": 36,
+      "baselineProjectionSha256": "686aeb049b0c1b22912c14787b46a96600934bfb4e1e600a585f18a267af1ce0"
+    },
+    "8:49": {
+      "words": 18,
+      "baselineProjectionSha256": "cb363333b9af38d82c3da8150cd83e6c49c61469e2e946cb744d7c61592c0b0b"
+    },
+    "8:50": {
+      "words": 13,
+      "baselineProjectionSha256": "eb0d40cc1054d8ba2bd55ba54a648c4fa9f09c26cd68201899171fd387d5f00a"
+    },
+    "8:51": {
+      "words": 9,
+      "baselineProjectionSha256": "6cd873d048271f6e4c9f5fabd8d1cfb997cc923e598706c772ed52ac65db574f"
+    },
+    "8:52": {
+      "words": 17,
+      "baselineProjectionSha256": "7e3e91973039401c75ac2a419ba51fcc8d90060c1ccd787a42f1da9f85ab63fb"
+    },
+    "8:53": {
+      "words": 18,
+      "baselineProjectionSha256": "8eca5b4adc3f841caa2fd0e091fbbc8eef55c6f49a367dd7be485b3610b7cf7f"
+    },
+    "8:54": {
+      "words": 17,
+      "baselineProjectionSha256": "492cae27e015e3186fcd3ee28f3edcf3f64a8adc29ecf4a6cc845b605a7ae6ad"
+    },
+    "8:55": {
+      "words": 10,
+      "baselineProjectionSha256": "080bdde6f699bc2eddc4332cdcaf6053e8e09465c385ddb3bdb0c977fc74f6f0"
+    },
+    "8:56": {
+      "words": 12,
+      "baselineProjectionSha256": "a40c63380d1b6e0d3e3429daeced33c8b5d55ad89e7e1719cbf972d9a6c2ab86"
+    },
+    "8:57": {
+      "words": 10,
+      "baselineProjectionSha256": "5ac3ef656bb33854576926a6991037ce3fd25cb33efe6f77f578d32573da3272"
+    },
+    "8:58": {
+      "words": 14,
+      "baselineProjectionSha256": "cdd7f22de40d25c0f3e6aa320032a170e5af8b494fe54d0b7f907cf0c283f29e"
+    },
+    "8:59": {
+      "words": 8,
+      "baselineProjectionSha256": "3e007c8eee10bc376918217c2d20ebe3814eed1df7e437f6bae94fa52499768f"
+    },
+    "8:60": {
+      "words": 33,
+      "baselineProjectionSha256": "a4fdf5e8666cf4f60880c00764fe83e40d68bb8e7722c296a5bd329fbcccb7b0"
+    },
+    "8:61": {
+      "words": 12,
+      "baselineProjectionSha256": "9a261c31b6a7e15c6b507073ee58564178fe272d8b206696fb651091a24e9547"
+    },
+    "8:62": {
+      "words": 12,
+      "baselineProjectionSha256": "46fd6e2a45d9e72415b250edc116a882ac0b448893256ab816f4ad25ff46dc44"
+    },
+    "8:63": {
+      "words": 20,
+      "baselineProjectionSha256": "2f4ef13c351e634cc1da4cd69abeb31fbfa5fff42cfbeddf12b50ca9664b91cc"
+    },
+    "8:64": {
+      "words": 8,
+      "baselineProjectionSha256": "a1c90ec079bc93c9d0ad25fe76e3ff61183d75817ada309fe65e6b79ef0baf8b"
+    },
+    "8:65": {
+      "words": 26,
+      "baselineProjectionSha256": "e49c86d048e6c846c64ad44d32f4e5bf657366ec5a0576df21aae77d9e17db5e"
+    },
+    "8:66": {
+      "words": 26,
+      "baselineProjectionSha256": "f8a557c66168e1f17242cf4e87dbd1eb17ad63e3eafbd685f4e7b94f61ab8702"
+    },
+    "8:67": {
+      "words": 20,
+      "baselineProjectionSha256": "81a86d1c9bc2074f9a285fd721beeeb32649ff4f0a320f97c715a079cc4c2bd0"
+    },
+    "8:68": {
+      "words": 10,
+      "baselineProjectionSha256": "5138299e5a513f1b62c85a6e44b31457d78a7c81c4ff37a2b1c949786e6c2022"
+    },
+    "8:69": {
+      "words": 11,
+      "baselineProjectionSha256": "b3bb033ea001b7196203be25d2f56080d13df395295bb5639df6ecaa27a0c665"
+    },
+    "8:70": {
+      "words": 24,
+      "baselineProjectionSha256": "e7c5b09d0e46536ce8f01b72c8c377fd81bdc14c86b9d4c0af2a720626dced15"
+    },
+    "8:71": {
+      "words": 13,
+      "baselineProjectionSha256": "b9fd49a74178d41f0816ae4b03c11c2e0193084dbc1b8f7646ca8df3265ade1a"
+    },
+    "8:72": {
+      "words": 45,
+      "baselineProjectionSha256": "0c7675e626e48c0650220d366d202acc09434efdbc3b9d17c9546cf6779aa530"
+    },
+    "8:73": {
+      "words": 13,
+      "baselineProjectionSha256": "3c4b7d4082f98b06fd4d84438fc36a3f2e18b305a504c4bc42e55933d2be6ec0"
+    },
+    "8:74": {
+      "words": 18,
+      "baselineProjectionSha256": "8b7b654bdde736cf465674eaff078ad18409b49da82e9a90f66f2b12abe60127"
+    },
+    "8:75": {
+      "words": 22,
+      "baselineProjectionSha256": "02638cfb3fe59983242af76df49930392ea9ed250d1484dd32e7f617eca4a9f1"
+    },
+    "9:1": {
+      "words": 9,
+      "baselineProjectionSha256": "de834202b0f44f33c933d8a2175ae31785b8d25747b84db66f6cd4ff1871f6b7"
+    },
+    "9:2": {
+      "words": 14,
+      "baselineProjectionSha256": "a19515ecffc8e43ca986436b6e9345742dff6cb4786c1298c01d2e51f49dc8dc"
+    },
+    "9:3": {
+      "words": 32,
+      "baselineProjectionSha256": "da64cfe3779dd11c5e6d6fac84efa560d3057a845ab5cde2ce579cf116b53f26"
+    },
+    "9:4": {
+      "words": 22,
+      "baselineProjectionSha256": "42697b7f8d2f0fd9da2df02d77c7c36e768eb84b27887a1d3c0a5259ed458783"
+    },
+    "9:5": {
+      "words": 26,
+      "baselineProjectionSha256": "ec2c694dfa324a545ecfedf47e98bbaafc5bc40e95ede077882f6dc4f002687e"
+    },
+    "9:6": {
+      "words": 18,
+      "baselineProjectionSha256": "92dd59dd3ee26b5e43906e28427ea21a4e28a528e50019073b1e58744c067ab9"
+    },
+    "9:7": {
+      "words": 23,
+      "baselineProjectionSha256": "19ac430b7ccd2279ffe7f745beba3e7ed77945d1fd6e3eed45b6041bdcfed281"
+    },
+    "9:8": {
+      "words": 16,
+      "baselineProjectionSha256": "01cf3eeb80a61a525a08e593ae51e166b52349db5aa97b38765cc59e5eae39d0"
+    },
+    "9:9": {
+      "words": 13,
+      "baselineProjectionSha256": "706553670fdf9602677657bdbcc2913e2b0e917e9c56908748392e386cd3d6fa"
+    },
+    "9:10": {
+      "words": 10,
+      "baselineProjectionSha256": "7e2d6625b75d271ca642eb32451eaf4fd9ee74bcccb54a10275f13a72c44fac5"
+    },
+    "9:11": {
+      "words": 13,
+      "baselineProjectionSha256": "60078bde57faf4504f2805d07d9c55746830db4526841cd71bbb35d53a8fd4db"
+    },
+    "9:12": {
+      "words": 18,
+      "baselineProjectionSha256": "d29f09a1f618437bc1e4c136e5bdc2be93975b9b18438a75eefb198f9eb43b99"
+    },
+    "9:13": {
+      "words": 20,
+      "baselineProjectionSha256": "d240f72b2661c88ec90da58fd19fea79d2c772447f286c835ae53eae07c8b360"
+    },
+    "9:14": {
+      "words": 11,
+      "baselineProjectionSha256": "58680fd6a7641c5db0a7febe7e6389f4a9e77c734d3698e80580df08ef369dc9"
+    },
+    "9:15": {
+      "words": 11,
+      "baselineProjectionSha256": "10db5d6784632fb20b9e5de47f11ee8cbf8fe1f35faf883068dad5ba46f9418a"
+    },
+    "9:16": {
+      "words": 24,
+      "baselineProjectionSha256": "ec8c22ad42662ee03b878001684df326517529e4cdea4dfda47c7bea12dcfd30"
+    },
+    "9:17": {
+      "words": 18,
+      "baselineProjectionSha256": "a124ab82754d2a51ebf2bcca26960311a397b71d73ba2eb86880a12f0af84349"
+    },
+    "9:18": {
+      "words": 23,
+      "baselineProjectionSha256": "96bf10327059d2c56ca3af125c98b547532d295980a1db0babebea3354323f74"
+    },
+    "9:19": {
+      "words": 24,
+      "baselineProjectionSha256": "6dadbd7d54b6d28a1c46d44b211038089bc32ef6b0164913aef5d68afb611d5c"
+    },
+    "9:20": {
+      "words": 16,
+      "baselineProjectionSha256": "8dd29744feef2a8b32a6593e176896b981d23a3dbffced2532dca8313c6a4208"
+    },
+    "9:21": {
+      "words": 10,
+      "baselineProjectionSha256": "08f1929adba4359191ecb29e506d97fc25155468831e2ea6036b4f7c2c2d6cf0"
+    },
+    "9:22": {
+      "words": 8,
+      "baselineProjectionSha256": "cdc9212eace2e49b8dd3062071c68563855bcdd11e90276ba95cf767f19bd458"
+    },
+    "9:23": {
+      "words": 19,
+      "baselineProjectionSha256": "06bf322c4d10f0818ce60e30a172c7361330280dfae1e44d2987419f6be29b7b"
+    },
+    "9:24": {
+      "words": 33,
+      "baselineProjectionSha256": "6373a7445777d8715289b35bd58ddccc26b57fec740aa12f7fe7e6131f5a568c"
+    },
+    "9:25": {
+      "words": 23,
+      "baselineProjectionSha256": "f1273a88227921bc821a2f63b2fd06fb679f125dc7a49c97dcf7136a825c79cb"
+    },
+    "9:26": {
+      "words": 18,
+      "baselineProjectionSha256": "312d0a81d17458ae448ea980d6960e41f2c468f1a35c198991b201e418160f90"
+    },
+    "9:27": {
+      "words": 12,
+      "baselineProjectionSha256": "e1eb83cee31aeabe5e605e31fab30bcece0fa6fb52a8150d56015a6d0eeafe26"
+    },
+    "9:28": {
+      "words": 27,
+      "baselineProjectionSha256": "d3f5c4caa458dfe7fac6c70413a82971353b436e70781a7f258636db1e4f71e9"
+    },
+    "9:29": {
+      "words": 29,
+      "baselineProjectionSha256": "a43df36704d67cc9964f2452640ae4563f1e4af81e47d418d274da20cfb61253"
+    },
+    "9:30": {
+      "words": 23,
+      "baselineProjectionSha256": "584c1f7620a85899dc2bcc63e02011097f0ae8868d214fc7e037edcba435feea"
+    },
+    "9:31": {
+      "words": 23,
+      "baselineProjectionSha256": "e762059288d001e0ab158d52c79cc4623db1fcf8e88526003b45029e462048bc"
+    },
+    "9:32": {
+      "words": 15,
+      "baselineProjectionSha256": "3d98c67daaa97d719d10386ce12fedb357e6dc508b9da2459880c0851aa6fd65"
+    },
+    "9:33": {
+      "words": 14,
+      "baselineProjectionSha256": "1d2f4a87370fbce1a4bcf7749e2f2a2d6f83f0426c50656d6b4fa36b421f8373"
+    },
+    "9:34": {
+      "words": 28,
+      "baselineProjectionSha256": "30fbe6d2190b62f5054a39048f889eb54a90f062d2d10f8715886a990a1351ca"
+    },
+    "9:35": {
+      "words": 19,
+      "baselineProjectionSha256": "b61530bb8cda82c1f260badb25509930e2d889b64e706f1e6b9f696bc2d3024a"
+    },
+    "9:36": {
+      "words": 36,
+      "baselineProjectionSha256": "2dcf4568054e40502bbb94546f94ea497033ca3571d1fafa98be10a87d279738"
+    },
+    "9:37": {
+      "words": 31,
+      "baselineProjectionSha256": "f00ea1c8576de9ed161e6c4ad4b4b58bb0652b7e6e6d463f3a1ca865257a6f4b"
+    },
+    "9:38": {
+      "words": 28,
+      "baselineProjectionSha256": "0b02ca5923a6e5ce9f680c36390a13ebc320d0df1dba7468b3661691d32d2065"
+    },
+    "9:39": {
+      "words": 16,
+      "baselineProjectionSha256": "7aa6ce26113a22558968211689a3321c886037709b46d099276126124a5a4426"
+    },
+    "9:40": {
+      "words": 43,
+      "baselineProjectionSha256": "99dd9d3f1ae549a41c46dc1ecdf932e4dfb62a4e5deb4f8e1228248a2f204143"
+    },
+    "9:41": {
+      "words": 15,
+      "baselineProjectionSha256": "1b3b2eccc4419eadd3ea308a0434f9c4d17cd2a9b0a8dce6015e3aa6b284c6cc"
+    },
+    "9:42": {
+      "words": 23,
+      "baselineProjectionSha256": "0b1e90486af623df5e8531f03f14440b15b516f8d0b1b49f68f54982fd57720f"
+    },
+    "9:43": {
+      "words": 13,
+      "baselineProjectionSha256": "0db1cf66e3f910318eccf95ad27c7a14c85361be0025f465895ba1d0721dd9e4"
+    },
+    "9:44": {
+      "words": 14,
+      "baselineProjectionSha256": "bae2a728502ad6ff4f9b66c5a213e961af2125bd49095d2ff7f9cf2b6963d542"
+    },
+    "9:45": {
+      "words": 14,
+      "baselineProjectionSha256": "84ccdae02be2cd8bb1e157b6159c86f1d8dfb57ae235f6e272f72f960b5c1d94"
+    },
+    "9:46": {
+      "words": 15,
+      "baselineProjectionSha256": "6689c601d4ba2b9143e3687286bfcbe6b6d9037189e841adb81b810c5422d44d"
+    },
+    "9:47": {
+      "words": 17,
+      "baselineProjectionSha256": "b958d4fb38774984772d8bca5f4054a9074c857fdb05907a3f76c32c708b9c28"
+    },
+    "9:48": {
+      "words": 16,
+      "baselineProjectionSha256": "daee4aef3466e58c09b5b8f4cf5650fd43cf340b2c37605701d89b35859e222a"
+    },
+    "9:49": {
+      "words": 15,
+      "baselineProjectionSha256": "a2f1d329236311006e091bcf97fdb4d6bb5385e0215d128e89e1694a84d55eb0"
+    },
+    "9:50": {
+      "words": 16,
+      "baselineProjectionSha256": "1e864075a9e86026cdc215b61855f1529fcbbff13e392a41be58b4ba96464fa2"
+    },
+    "9:51": {
+      "words": 14,
+      "baselineProjectionSha256": "5853f4b88a0e9ed84239ac73be6d07ecb13592a9fd39198c2240ede07be981ed"
+    },
+    "9:52": {
+      "words": 22,
+      "baselineProjectionSha256": "c3cab5b7268f8e814f35d89148cdc3c3bdecba422e3bfdc4b028be6a1361518b"
+    },
+    "9:53": {
+      "words": 12,
+      "baselineProjectionSha256": "e8dae715e51924db2433bd6642038e827bb30bf9eb6657ccaba0304051730bc9"
+    },
+    "9:54": {
+      "words": 22,
+      "baselineProjectionSha256": "b6aceb19cc40767fffd058074a9531d20eaf09bfddd65d309383c986f40df177"
+    },
+    "9:55": {
+      "words": 17,
+      "baselineProjectionSha256": "9f0f876328b3391f4632d4799545123f2d48c172e14ff3daf760f0c22582eb8e"
+    },
+    "9:56": {
+      "words": 10,
+      "baselineProjectionSha256": "96d7109cdd7075905ba1c30aed3d9aac272b207ece41742519445367ff7b3254"
+    },
+    "9:57": {
+      "words": 11,
+      "baselineProjectionSha256": "442133f902cdf6561bfdf03421cb257be9a29fb335810d2dc24f77ab8aaf76cb"
+    },
+    "9:58": {
+      "words": 16,
+      "baselineProjectionSha256": "08c21b4e982680ba455ee122e258e92eaad69a4a530912e96eb09e684945b4ed"
+    },
+    "9:59": {
+      "words": 19,
+      "baselineProjectionSha256": "c2163da5bfc6c86ca723f2e0ab902d4233b690feacd0ad0fea6b83172c3e5742"
+    },
+    "9:60": {
+      "words": 22,
+      "baselineProjectionSha256": "42e19fb79875f0181be21887d61422b595d0fcf6693a962f4d610633b19ca467"
+    },
+    "9:61": {
+      "words": 26,
+      "baselineProjectionSha256": "a674f85df5372cc521ace290e257778dc0cf6e9bdfbbebe406677a4cdec027bb"
+    },
+    "9:62": {
+      "words": 12,
+      "baselineProjectionSha256": "87e27db1c36fb1b9d8a1e72514c6ea2ccff7d06fa520d84411640b6aaa7c4909"
+    },
+    "9:63": {
+      "words": 16,
+      "baselineProjectionSha256": "508e35ee25ea3c49dfa5c14292d30f498b65fe913b819609fc0ca760cefe7cab"
+    },
+    "9:64": {
+      "words": 17,
+      "baselineProjectionSha256": "88abd290294569839dd066a74eb63d89e81c9a9d5312634355bb3a496f39b6bd"
+    },
+    "9:65": {
+      "words": 13,
+      "baselineProjectionSha256": "1876bdfbe60bc3ac2d303bc9d73ca9da4575757461f456f090d7458bd4adbd81"
+    },
+    "9:66": {
+      "words": 16,
+      "baselineProjectionSha256": "79e0246b60810244a584430025d745e49692263afc0f2a1facb1e2ee528401db"
+    },
+    "9:67": {
+      "words": 19,
+      "baselineProjectionSha256": "2f0707c068497a9cb6d152bf15b5d3d1d9d1e34fff52f000f48bd03c3497058b"
+    },
+    "9:68": {
+      "words": 16,
+      "baselineProjectionSha256": "b8a5faead5d8fba6e08e3f795761e12f31bf1c793e6100249b6d7c5c45bcbe2a"
+    },
+    "9:69": {
+      "words": 32,
+      "baselineProjectionSha256": "0a5826846ada5cb6beab73ca910800362ba000b8fa5c013c10c36d69686efac4"
+    },
+    "9:70": {
+      "words": 26,
+      "baselineProjectionSha256": "c33ada27e3fec639b837058f17be97c62bc19e00418325080df133f73d2091af"
+    },
+    "9:71": {
+      "words": 24,
+      "baselineProjectionSha256": "5c563360d5da219b137777491dac0cb523bb147ea0dc2de112db41c66f5302ed"
+    },
+    "9:72": {
+      "words": 24,
+      "baselineProjectionSha256": "0ee9e3de671e45603fe0175d1368f7fe1a0b774a59842fd4ad407ee1ea81a5b9"
+    },
+    "9:73": {
+      "words": 11,
+      "baselineProjectionSha256": "3bbb6127d41028e3c6a30ce6259855f2303dec067a34308f9762447baf008492"
+    },
+    "9:74": {
+      "words": 46,
+      "baselineProjectionSha256": "de5a93bc89f0a50f7cd33cda82b721829ce6bd6607d5d2c30c630dca081d75e7"
+    },
+    "9:75": {
+      "words": 12,
+      "baselineProjectionSha256": "2e9687693a14ce5c59a880af5147772efeea6ade14081f7d0d497d8fd029422a"
+    },
+    "9:76": {
+      "words": 9,
+      "baselineProjectionSha256": "ae1e7d1fd940e81de135b71b0a1d58b132a23c873ecc25e45e00e49ac953970e"
+    },
+    "9:77": {
+      "words": 15,
+      "baselineProjectionSha256": "cb0cfa923b94e8ba3bd080845dd81b56b4dd94688bb5eef7394f138a5bc5365d"
+    },
+    "9:78": {
+      "words": 11,
+      "baselineProjectionSha256": "135d778cde63fc5060972b411a9a87bf809cc3996f20e0d80423c1ebd38325ba"
+    },
+    "9:79": {
+      "words": 20,
+      "baselineProjectionSha256": "8070f1b744f444ad0ddc61c66a7043e6139ebc1a7ed9905b7265323cdf15f576"
+    },
+    "9:80": {
+      "words": 25,
+      "baselineProjectionSha256": "07cdeab31e47477710112edcdb1889fe62da5fb17d89a1b444cdf5d6cff87aef"
+    },
+    "9:81": {
+      "words": 27,
+      "baselineProjectionSha256": "0a42748363cdd05455d7f738983b4a5c6958edc899aff16097e9264f3c0ade26"
+    },
+    "9:82": {
+      "words": 8,
+      "baselineProjectionSha256": "45fdc50ef34ee0eb0934d20d8d616317867398b33b7e74c609e2f895fd69d174"
+    },
+    "9:83": {
+      "words": 25,
+      "baselineProjectionSha256": "b5364f430b289e9ff8734486cb5b2f04fb08bf6ba8319662d10305f4c603a2ad"
+    },
+    "9:84": {
+      "words": 18,
+      "baselineProjectionSha256": "ee26cd27549391b6994f3833df918923d6ff1e92f7dbc9ead5668d63b8c05064"
+    },
+    "9:85": {
+      "words": 16,
+      "baselineProjectionSha256": "0879c3ef5bc0d45e24c5c8315e6f5cc59282206df6d0bdeee7f2c068850ba0f3"
+    },
+    "9:86": {
+      "words": 18,
+      "baselineProjectionSha256": "58deb2f69ca24c9b21af04d2033e1783b10ff758bfbba9ba1e69c69b651a3825"
+    },
+    "9:87": {
+      "words": 11,
+      "baselineProjectionSha256": "04b25c71115356b48802531215f0690a8d2dcaeb4d27aabcb77de84f9cb28ff6"
+    },
+    "9:88": {
+      "words": 14,
+      "baselineProjectionSha256": "5b8df213f048cd6095b6e1b2facbb8b6594b8f20dff332b6d03fd1ca7770f579"
+    },
+    "9:89": {
+      "words": 13,
+      "baselineProjectionSha256": "3a8320e2c59fd5b5e3a37058f5deca97c6bbd14da70c62e44f47dc8f7a37c5fb"
+    },
+    "9:90": {
+      "words": 17,
+      "baselineProjectionSha256": "a44d81f445217d85a10dbe098ed06862be25919583059f765b9c0da201b75bce"
+    },
+    "9:91": {
+      "words": 26,
+      "baselineProjectionSha256": "b4804f07630452101d5be5f4642b23db8bc4853604d5b84eaf949903fe72eeaa"
+    },
+    "9:92": {
+      "words": 23,
+      "baselineProjectionSha256": "7a639b27649a45ac32644c934bc270417d0261c442b2134f278e63113ed8e22b"
+    }
+  },
+  "findings": [
+    {
+      "ref": "8:41",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 32,
+      "toLink": 33,
+      "text": "करने",
+      "reason": "Doing belongs to ability/power قَدِيرٌ; شَيْءٍ is something, here कुछ.",
+      "updateGlossesFor": [
+        32,
+        33
+      ]
+    },
+    {
+      "ref": "8:42",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 15,
+      "toLink": 13,
+      "text": "तो",
+      "reason": "Conditional result belongs to لَاخْتَلَفْتُمْ, not appointment noun.",
+      "updateGlossesFor": [
+        15,
+        13
+      ]
+    },
+    {
+      "ref": "8:42",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 22,
+      "toLink": 25,
+      "text": "पर",
+      "reason": "Complete prepositional expression सामने होने पर belongs to عَنْ; لِيَهْلِكَ owns ताकि...मरे.",
+      "updateGlossesFor": [
+        22,
+        25
+      ]
+    },
+    {
+      "ref": "8:48",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 20,
+      "toLink": 19,
+      "text": "वह",
+      "reason": "Subject belongs to نَكَصَ, not عَلَىٰ عَقِبَيْهِ.",
+      "updateGlossesFor": [
+        20,
+        19
+      ]
+    },
+    {
+      "ref": "8:49",
+      "operation": "shareExactRelativePossessive",
+      "reason": "Split जिनके from word6 قُلُوبِهِم and share exact segment with4 وَالَّذِينَ: relative belongs4 while genitive possessive belongs6. Do not remove possessive from6."
+    },
+    {
+      "ref": "8:44",
+      "operation": "reviewCollapsedTemporalLink",
+      "reason": "إِذِ position3 maps to तुम, which is wrong. Existing Hindi has one जब for two Arabic temporal links; evaluate grouping 3–4 while preserving complete Hindi and word notes, never invent extra जब."
+    },
+    {
+      "ref": "8:47",
+      "operation": "reviewNominalizedPhraseGroup",
+      "reason": "بِمَا15 maps to उनके, which is not its meaning; يَعْمَلُونَ16 maps to सारे कामों को. Their full combined Hindi उनके सारे कामों को nominalizes what they do; consider group15–16 with member meanings instead of forced token ownership."
+    },
+    {
+      "ref": "8:51",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 3,
+      "toLink": 2,
+      "text": "जो",
+      "reason": "Relative belongs to بِمَا; group قَدَّمَتْ أَيْدِيكُمْ owns तुमने ख़ुद किए हैं.",
+      "updateGlossesFor": [
+        3,
+        2
+      ]
+    },
+    {
+      "ref": "8:52",
+      "operation": "reviewBeforePhraseGroup",
+      "reason": "مِن5 maps to गुज़रे, incorrect alone. Preserve مِن قَبْلِهِم5–6 as phrase उनसे पहले गुज़रे; move relative जो6→4 وَالَّذِينَ and comparator जैसा है4→1 كَدَأْبِ."
+    },
+    {
+      "ref": "8:54",
+      "operation": "reviewBeforePhraseGroup",
+      "reason": "Same as8:52: مِن5 alone is not गुज़रे; group مِن قَبْلِهِم5–6; relative जो6→4; जैसा है4→1."
+    },
+    {
+      "ref": "8:57",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 8,
+      "toLink": 7,
+      "text": "जो",
+      "reason": "Relative belongs to مَنْ; خَلْفَهُمْ owns उनके पीछे हैं.",
+      "updateGlossesFor": [
+        8,
+        7
+      ]
+    },
+    {
+      "ref": "8:41",
+      "operation": "reviewRelativePhrase",
+      "reason": "أَنَّمَا2 currently only कि while relative जो भी is assigned to مِن شَيْءٍ4–5. Consider कि जो भी2 and माल4–5; no added Hindi."
+    },
+    {
+      "ref": "8:60",
+      "operation": "reviewRelativePhrase",
+      "reason": "وَمَا22 currently only और while relative जो भी is assigned to مِن شَيْءٍ24–25. Consider और जो भी22 and चीज़24–25; no added Hindi."
+    },
+    {
+      "ref": "8:64",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 6,
+      "toLink": 5,
+      "text": "जो",
+      "reason": "Relative belongs to وَمَنِ; اتَّبَعَكَ owns तुम्हारे पीछे चलते हैं.",
+      "updateGlossesFor": [
+        6,
+        5
+      ]
+    },
+    {
+      "ref": "8:66",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 4,
+      "toLink": 2,
+      "text": "बोझ",
+      "reason": "Relieving/lightening burden is خَفَّفَ; عَنْكُمْ encodes तुम्हारा/तुमसे, not burden.",
+      "updateGlossesFor": [
+        4,
+        2
+      ]
+    },
+    {
+      "ref": "8:68",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 8,
+      "toLink": 7,
+      "text": "जो",
+      "reason": "Relative belongs to فِيمَا; أَخَذْتُمْ owns तुमने लिया.",
+      "updateGlossesFor": [
+        8,
+        7
+      ]
+    },
+    {
+      "ref": "8:69",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 3,
+      "toLink": 2,
+      "text": "जो",
+      "reason": "Relative belongs to مِمَّا; غَنِمْتُمْ owns जंग में ... माल मिला है.",
+      "updateGlossesFor": [
+        3,
+        2
+      ]
+    },
+    {
+      "ref": "8:70",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 18,
+      "toLink": 17,
+      "text": "जो",
+      "reason": "Relative belongs to مِمَّا; أُخِذَ owns लिया गया है.",
+      "updateGlossesFor": [
+        18,
+        17
+      ]
+    },
+    {
+      "ref": "8:71",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 4,
+      "toLink": 5,
+      "text": "वे",
+      "reason": "Subject belongs to خَانُوا; فَقَدْ is result/emphasis.",
+      "updateGlossesFor": [
+        4,
+        5
+      ]
+    },
+    {
+      "ref": "8:72",
+      "operation": "reviewNominalizedPhraseGroup",
+      "reason": "بِمَا43 maps to तुम्हारे, not its meaning. تَعْمَلُون44 maps काम. Full phrase तुम्हारे काम nominalizes what you do: consider group43–44 and preserve word meanings."
+    },
+    {
+      "ref": "8:72",
+      "operation": "reviewBetweenPhraseGroup",
+      "reason": "بَيْنَكُمْ39=तुम्हारे बीच, وَبَيْنَهُم40=जिसके और. Their existing Hindi is जिसके और तुम्हारे बीच, sharing बीच. Consider group39–40; preserve valid agreement exception note on41."
+    },
+    {
+      "ref": "9:4",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 8,
+      "text": "कमी",
+      "reason": "Lessening/failing belongs to يَنْقُصُوكُمْ; شَيْئًا supplies कोई.",
+      "updateGlossesFor": [
+        9,
+        8
+      ]
+    },
+    {
+      "ref": "9:7",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 11,
+      "toLink": 10,
+      "text": "जिनसे",
+      "reason": "Relative belongs to الَّذِينَ; عَاهَدتُّم owns तुमने...समझौता किया था.",
+      "updateGlossesFor": [
+        11,
+        10
+      ]
+    },
+    {
+      "ref": "9:8",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 12,
+      "toLink": 11,
+      "text": "वे",
+      "reason": "Subject belongs to يُرْضُونَكُمْ; بِأَفْوَاهِهِم owns मुँह की बातों से.",
+      "updateGlossesFor": [
+        12,
+        11
+      ]
+    },
+    {
+      "ref": "9:9",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 12,
+      "toLink": 13,
+      "text": "करते",
+      "reason": "Doing belongs to يَعْمَلُونَ; كَانُوا owns past aspect रहे.",
+      "updateGlossesFor": [
+        12,
+        13
+      ]
+    },
+    {
+      "ref": "9:13",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 10,
+      "text": "तुम्हारे ख़िलाफ़",
+      "reason": "Second person object belongs to بَدَءُوكُمْ, not وَهُمْ.",
+      "updateGlossesFor": [
+        9,
+        10
+      ]
+    },
+    {
+      "ref": "9:13",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 10,
+      "toLink": 9,
+      "text": "उन्होंने ही",
+      "reason": "Emphatic pronoun belongs to وَهُمْ; بَدَءُوكُمْ owns action toward you.",
+      "updateGlossesFor": [
+        10,
+        9
+      ]
+    },
+    {
+      "ref": "9:13",
+      "operation": "reviewInitiatedPhrase",
+      "reason": "Existing पहल11–12 (أَوَّلَ مَرَّةٍ) also realizes start in بَدَءُوكُمْ10; consider shared precise span or group10–12 with word notes, no fabricated Hindi."
+    },
+    {
+      "ref": "9:16",
+      "operation": "reviewNominalizedPhraseGroup",
+      "reason": "بِمَا23 currently तुम्हारे and تَعْمَلُون24 कामों की; combine exact nominalized Hindi तुम्हारे कामों की with member meanings rather than label relative as possessive."
+    },
+    {
+      "ref": "9:25",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 19,
+      "toLink": 20,
+      "text": "अपनी",
+      "reason": "Possessive/spaciousness describes رَحُبَتْ; بِمَا is concessive relationship.",
+      "updateGlossesFor": [
+        19,
+        20
+      ]
+    },
+    {
+      "ref": "9:25",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 20,
+      "toLink": 19,
+      "text": "के बावजूद",
+      "reason": "Concessive relationship belongs to بِمَا; رَحُبَتْ realizes इतनी चौड़ाई.",
+      "updateGlossesFor": [
+        20,
+        19
+      ]
+    },
+    {
+      "ref": "9:28",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 7,
+      "toLink": 8,
+      "text": "वे",
+      "reason": "Plural subject belongs to يَقْرَبُوا; فَلَا owns इसलिए...न.",
+      "updateGlossesFor": [
+        7,
+        8
+      ]
+    },
+    {
+      "ref": "9:30",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 22,
+      "toLink": 23,
+      "text": "वे",
+      "reason": "Subject belongs to يُؤْفَكُونَ; أَنَّىٰ asks किधर.",
+      "updateGlossesFor": [
+        22,
+        23
+      ]
+    },
+    {
+      "ref": "9:18",
+      "operation": "shareExactPostposition",
+      "reason": "बِاللَّهِ7 currently highlights only अल्लाह; shared पर is at end of group8–9 وَالْيَوْمِ الْآخِرِ. Split exact segment and alias only पर to7 to capture अल्लाह पर without adding Hindi."
+    },
+    {
+      "ref": "9:19",
+      "operation": "shareExactPostposition",
+      "reason": "Same shared पर: بِاللَّهِ9 lacks postposition currently owned by group10–11. Preserve main Hindi, share only पर precisely."
+    },
+    {
+      "ref": "9:31",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 23,
+      "toLink": 22,
+      "text": "जिन्हें",
+      "reason": "Relative belongs to عَمَّا; يُشْرِكُون owns ये उसका साझी बनाते हैं.",
+      "updateGlossesFor": [
+        23,
+        22
+      ]
+    },
+    {
+      "ref": "9:35",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 15,
+      "toLink": 14,
+      "text": "तुमने",
+      "reason": "Subject belongs to كَنَزْتُمْ; لِأَنفُسِكُمْ owns अपने लिए.",
+      "updateGlossesFor": [
+        15,
+        14
+      ]
+    },
+    {
+      "ref": "9:36",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 31,
+      "toLink": 30,
+      "text": "वे",
+      "reason": "Subject belongs to يُقَاتِلُونَكُمْ; كَافَّةً owns सब मिलकर.",
+      "updateGlossesFor": [
+        31,
+        30
+      ]
+    },
+    {
+      "ref": "9:37",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 10,
+      "toLink": 12,
+      "text": "उसे",
+      "reason": "Second use refers to considering it forbidden وَيُحَرِّمُونَهُ, not considering permitted يُحِلُّونَهُ.",
+      "updateGlossesFor": [
+        10,
+        12
+      ]
+    },
+    {
+      "ref": "9:39",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 15,
+      "toLink": 16,
+      "text": "करने",
+      "reason": "Doing belongs to power قَدِيرٌ; شَيْءٍ supplies कुछ.",
+      "updateGlossesFor": [
+        15,
+        16
+      ]
+    },
+    {
+      "ref": "9:42",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 3,
+      "toLink": 4,
+      "text": "वाला",
+      "reason": "Complete adjective जल्दी मिलने वाला belongs to قَرِيبًا, not benefit noun عَرَضًا.",
+      "updateGlossesFor": [
+        3,
+        4
+      ]
+    },
+    {
+      "ref": "9:42",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 19,
+      "toLink": 18,
+      "text": "वे",
+      "reason": "Subject belongs to يُهْلِكُونَ; أَنفُسَهُمْ owns खुद को.",
+      "updateGlossesFor": [
+        19,
+        18
+      ]
+    },
+    {
+      "ref": "9:32",
+      "operation": "reviewOverbroadRestrictionGroup",
+      "reason": "Existing group7–11 وَيَأْبَى الله إلا أن يتم highlights Allah even for refuses/except. With precise shared spans can split7 refusal+लेकिन;8 अल्लाह;9 ही;10–11 पूरी करके; shareही9 to7 if independently verified. No Hindi edits."
+    },
+    {
+      "ref": "9:38",
+      "operation": "shareRestrictionRealization",
+      "reason": "ما in فَمَا21 combines with إِلَّا27 as Hindi बस. Keepतो21 and alias exactबस27 to21, no broad group including world/Hereafter."
+    },
+    {
+      "ref": "9:45",
+      "operation": "shareExactRelativePossessive",
+      "reason": "Share exact जिनके (primary10 قُلُوبُهُمْ) with3 الَّذِينَ, preserving possessive10; do not move away completely."
+    },
+    {
+      "ref": "9:45",
+      "operation": "shareRestrictionRealization",
+      "reason": "वही currently primary3 الَّذِينَ combines pronoun वह and exclusivity ही from إِنَّمَا1; keepwholeword and alias to1, without splitting Hindi orthography."
+    },
+    {
+      "ref": "9:44",
+      "operation": "shareExactPostposition",
+      "reason": "बِاللَّهِ5 currently only अल्लाह; share finalपर ofgroup6–7 وَالْيَوْمِ الْآخِرِ."
+    },
+    {
+      "ref": "9:45",
+      "operation": "shareExactPostposition",
+      "reason": "बِاللَّهِ6 currently only अल्लाह; share finalपर ofgroup7–8 وَالْيَوْمِ الْآخِرِ."
+    },
+    {
+      "ref": "9:46",
+      "operation": "shareLightVerbNoun",
+      "reason": "لَأَعَدُّوا4 has only तो...करते, while preparation is onعُدَّة6 तैयारी. Exact तैयारी may be shared with4 to give complete तैयारी करते without removing noun6 meaning."
+    },
+    {
+      "ref": "9:54",
+      "operation": "reviewOverbroadRestrictionGroups",
+      "reason": "Groups1–7,12–17,18–22 currently cause whole Hindi sentence highlights on unrelated expense/prayer nouns. Precise shared बस/सिर्फ़ can allow narrower original meanings without changing Hindi. Firstgroup likely1 neg+7 exception shareबस,2रोकतीहै,3–4कबूलहोनेसे,5/6shareउनका,6खर्च; secondgroup12/15shareसिर्फ़,13वे...आतेहैं,14नमाज़केलिए,16sharedवे,17सुस्तीसे; thirdgroup18/20shareसिर्फ़,18और,19खर्चकरतेहैं,21–22मनमारकर. Requires independent source adjudication, not automatic edits."
+    },
+    {
+      "ref": "9:60",
+      "operation": "reviewWorkerPhrase",
+      "reason": "العاملين5=और बाँटने वाले लोगों, عَلَيْهَا6=ज़कात जमा करने wrongly assigns collecting action to prepositional pronoun. Prefer genuinegroup5–6 full workerphrase with specific word notes, or precise authored5जमा करने और बाँटने वाले लोगों /6ज़कात referent. Preserve valid zakat and recipient notes."
+    },
+    {
+      "ref": "9:64",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 7,
+      "text": "खोलकर सामने रख",
+      "reason": "Informing/revealing belongs to تُنَبِّئُهُم, not preposition فِي.",
+      "updateGlossesFor": [
+        9,
+        7
+      ]
+    },
+    {
+      "ref": "9:64",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 17,
+      "toLink": 16,
+      "text": "जिससे",
+      "reason": "Relative belongs to مَا; تَحْذَرُون owns तुम डरते हो.",
+      "updateGlossesFor": [
+        17,
+        16
+      ]
+    },
+    {
+      "ref": "9:66",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 3,
+      "toLink": 4,
+      "text": "तुम",
+      "reason": "Subject belongs to كَفَرْتُم; قَدْ marks emphasis/completion.",
+      "updateGlossesFor": [
+        3,
+        4
+      ]
+    },
+    {
+      "ref": "9:70",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 25,
+      "toLink": 24,
+      "text": "वे",
+      "reason": "Subject belongs to كَانُوا; أَنفُسَهُمْ owns खुद अपने ऊपर.",
+      "updateGlossesFor": [
+        25,
+        24
+      ]
+    },
+    {
+      "ref": "9:71",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 7,
+      "toLink": 6,
+      "text": "वे",
+      "reason": "Subject belongs to يَأْمُرُونَ; بِالْمَعْرُوفِ owns भलाई का.",
+      "updateGlossesFor": [
+        7,
+        6
+      ]
+    },
+    {
+      "ref": "9:74",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 15,
+      "toLink": 13,
+      "text": "जिसे",
+      "reason": "Relative belongs to بِمَا; يَنَالُوا owns पूरा कर सके.",
+      "updateGlossesFor": [
+        15,
+        13
+      ]
+    },
+    {
+      "ref": "9:69",
+      "operation": "reviewBeforePhraseGroups",
+      "reason": "مِن2/18 currently गुज़रे; they need genuine مِن قَبْلِكُمْ groups2–3 /18–19. Relativeजो3→1 كَالَّذِينَ andजो19→17 الَّذِينَ. No Hindi words split."
+    },
+    {
+      "ref": "9:70",
+      "operation": "reviewBeforePhraseGroup",
+      "reason": "مِن5 currently गुज़रे, not its meaning alone. Group5–6 مِن قَبْلِهِم; relativeजो6→4 الَّذِينَ."
+    },
+    {
+      "ref": "9:64",
+      "operation": "reviewInformingTopic",
+      "reason": "After moving revealing verb to7, बातें should belong to8 بِمَا, की to9 فِي; existingजो8 is grammatical relative of indefinite सूरह not a separate wordwhat. Independently review exactJo role, do not invent text."
+    },
+    {
+      "ref": "9:72",
+      "operation": "alignMeaningfulUnownedText",
+      "reason": "Unlinked0 text वादा किया है जहाँ वे सदा बसेंगे: assign वादा किया है to1 وَعَدَ; जहाँ वे सदा बसेंगे togroup15–16 جَنَّاتِ عَدْنٍ. Existing group highlights onlyउन बाग़ों, missing core permanence meaning."
+    },
+    {
+      "ref": "9:40",
+      "operation": "alignMeaningfulUnownedText",
+      "reason": "Unlinked0 उस belongs to temporal phrase/group10–15, or refined12 إِذْ if group split. No sentence edit."
+    },
+    {
+      "ref": "9:67",
+      "operation": "shareRepeatedModifier",
+      "reason": "Existingmodifierईमान का दिखावा करने वाले in1 applies to both1 men and2 women. Share exact modifier with2 while preserving entire Hindi."
+    },
+    {
+      "ref": "9:68",
+      "operation": "shareRepeatedModifier",
+      "reason": "Existingmodifierईमान का दिखावा करने वाले in3 applies to both3 men and4 women. Share exact modifier with4."
+    },
+    {
+      "ref": "9:72",
+      "operation": "shareRepeatedModifier",
+      "reason": "Existingईमान वाले in3 also qualifies women4. Share exact modifier with4; do not duplicate text."
+    },
+    {
+      "ref": "9:80",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 2,
+      "toLink": 1,
+      "text": "तुम",
+      "reason": "Subject belongs to imperative اسْتَغْفِر; لَهُمْ owns उनके लिए.",
+      "updateGlossesFor": [
+        2,
+        1
+      ]
+    },
+    {
+      "ref": "9:82",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 8,
+      "toLink": 6,
+      "text": "जो",
+      "reason": "Relative belongs to بِمَا; يَكْسِبُون owns कामों...वे करते.",
+      "updateGlossesFor": [
+        8,
+        6
+      ]
+    },
+    {
+      "ref": "9:83",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 10,
+      "toLink": 11,
+      "text": "तुम",
+      "reason": "Subject belongs to تَخْرُجُوا; لَنْ supplies नहीं.",
+      "updateGlossesFor": [
+        10,
+        11
+      ]
+    },
+    {
+      "ref": "9:87",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 2,
+      "toLink": 1,
+      "text": "वे",
+      "reason": "Subject belongs to رَضُوا; بِأَن owns इसपर...कि.",
+      "updateGlossesFor": [
+        2,
+        1
+      ]
+    },
+    {
+      "ref": "9:91",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 11,
+      "toLink": 9,
+      "text": "जिनके",
+      "reason": "Relative belongs to الَّذِينَ; يَجِدُون supplies पास (possession).",
+      "updateGlossesFor": [
+        11,
+        9
+      ]
+    },
+    {
+      "ref": "9:92",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 7,
+      "toLink": 6,
+      "text": "आए",
+      "reason": "Coming belongs to أَتَوْكَ; لِتَحْمِلَهُمْ owns purpose सवारी माँगने.",
+      "updateGlossesFor": [
+        7,
+        6
+      ]
+    },
+    {
+      "ref": "9:79",
+      "operation": "repairRestrictionVerbMisassignment",
+      "reason": "لَا9 currentlyपातेहैं, يَجِدُون10=जो, إِلَّا11=हीदे, جُهْدَهُمْ12=अपनीहैसियतभरथोड़ा. Verified existing Hindi: moveजो10→8الَّذِينَ; moveपातेहैं9→10; moveदे11→10; keepही11, aliasexactही to9. Set clear explanatory word notes and natural gloss, never concatenate repeatहीही."
+    }
+  ]
+}

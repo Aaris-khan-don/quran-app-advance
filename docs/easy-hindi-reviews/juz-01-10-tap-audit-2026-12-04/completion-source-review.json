@@ -1,0 +1,5658 @@
+{
+  "role": "Sentence and phrase auditor",
+  "baselineHead": "7dfbbcd",
+  "scope": "Resume from 7:41 through 9:92, current Juz 1–10 batch",
+  "sources": {
+    "arabic": "source-vault/tanzil/quran-uthmani.txt",
+    "urdu": "source-vault/translations/urdu_jalandhari.json",
+    "otherHindiTranslationUsed": false
+  },
+  "coverageIsSourceReadNotFinalRuntimeSignoff": true,
+  "reviewed": [
+    {
+      "ref": "7:41",
+      "wordCount": 10,
+      "authoredRowSha256": "65cbe0c9c3753d2fdd78ff2861832ebb8fd3c4be749ca2e3f10cec8a8ca7bc2a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:42",
+      "wordCount": 15,
+      "authoredRowSha256": "7918a7754fc203848ed9d239f10c399482f37d50fc322cef15b4fcff7c762ee9",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:43",
+      "wordCount": 36,
+      "authoredRowSha256": "8fe342e0fe055419e86d8bb5f53b3f17d549ac1fecdc83af491185190e365111",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:44",
+      "wordCount": 28,
+      "authoredRowSha256": "ff4d820eb54a277a10cbeaedf68c0e6cfcc82e92026866ccfd4984de64240f4b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "7:45",
+      "wordCount": 10,
+      "authoredRowSha256": "7672c24321f387686659df8568d88480ff0c6c6dc2e762cc1ed65a14f06674d7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:46",
+      "wordCount": 18,
+      "authoredRowSha256": "21f820bd1dae63ea9cb990487ccdb2e39b5b527acc6ccc211386d4c65e133c01",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:47",
+      "wordCount": 13,
+      "authoredRowSha256": "81e9981b64c77d3075ef5e59deb7a9d2c0e61ef75d641adc12b7739dc2df54cc",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:48",
+      "wordCount": 14,
+      "authoredRowSha256": "d4f9660333c5ba78c4ce8f9f4b92543cbbd5a2019e80cbc7de763c7ead2f3a4d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:49",
+      "wordCount": 15,
+      "authoredRowSha256": "d0e17b50b69342ce435fff412315c67da7326627edc3d02f42d7c26ceed131d5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:50",
+      "wordCount": 20,
+      "authoredRowSha256": "25586b21baac3079cfd0e9984bc49acf395ca6d4b77730805f46184d9f89fffb",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:51",
+      "wordCount": 19,
+      "authoredRowSha256": "2dab261207e5d2914d40de13be630b9c5a4e711ca24312262fcbdeaaa86392f1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:52",
+      "wordCount": 10,
+      "authoredRowSha256": "9d0e586f2234783a4a1d4e86f8a879f9385e93b4b1223abf76a8eb3d62acf050",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:53",
+      "wordCount": 38,
+      "authoredRowSha256": "9ffabffdf8543bf1ca4218419a510e841336eb9e4b2b77ca14ea0c133f334976",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:54",
+      "wordCount": 32,
+      "authoredRowSha256": "36fbf2a753cadfc05027434465a8ff6bd57a62eafc5819d1ce1a59b63e58777b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:55",
+      "wordCount": 8,
+      "authoredRowSha256": "9210712674d9b7873f5cf201f7ecb7689d95bd02e938eebfb577607f1e615798",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:56",
+      "wordCount": 15,
+      "authoredRowSha256": "87b1d1e98d7126c3cc0668f5e3448ff566ff158024c22f5d57793de42e9e151a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:57",
+      "wordCount": 29,
+      "authoredRowSha256": "2012dfad15f28ed587018faf7dbe24b38002f7bd3ccabcaa784c5a72479c5251",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:58",
+      "wordCount": 17,
+      "authoredRowSha256": "5ba9d86d3b2859d521f9a50d9ad08392bb085b1a00fe52b1148d8f7238814a4c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:59",
+      "wordCount": 20,
+      "authoredRowSha256": "98b8e99c55ffe72427b95aa3c3923da3c9a996b952193ad84b2f463dc1e11cb7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:60",
+      "wordCount": 9,
+      "authoredRowSha256": "fd47ee1be42e107410a1cc7423e3edc7fc75833718c5386c7591c0d95bb3717c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:61",
+      "wordCount": 10,
+      "authoredRowSha256": "21ebd974de7d2b7e65655802b0455907e3ac45dfb82d0606a780f268c42e08d7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:62",
+      "wordCount": 11,
+      "authoredRowSha256": "3729e3b0064494a2365803081799999d36cd5b1ed3f73a5830522a601b108e39",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:63",
+      "wordCount": 13,
+      "authoredRowSha256": "473ef07d327fd8ed6e146a8474b8b0aee78fcaac44dd1ba747dff7f0617c1df4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:64",
+      "wordCount": 14,
+      "authoredRowSha256": "d717d72285df0fe87a1e6fb5196a911fba2a6bf17c0630f3ed013ce43383c5f3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:65",
+      "wordCount": 15,
+      "authoredRowSha256": "d563390fa0e4a9d440e764d0863bd5f3816c47a9a1943ef71defa4cd99e66493",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:66",
+      "wordCount": 14,
+      "authoredRowSha256": "2b9cf4c62e24c2bd04c3ea58b05546936b02511ff2345c24b3e06ab13e15fda2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:67",
+      "wordCount": 10,
+      "authoredRowSha256": "90caf1aee133120647a480631cb8e856d55895945aea44dd8c929e0a5f66ba29",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:68",
+      "wordCount": 7,
+      "authoredRowSha256": "f82020b6471cd6e252d5666ee09a7ef9a554e801bdb0486f57bc6103327e315d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:69",
+      "wordCount": 27,
+      "authoredRowSha256": "5bdfa5c2ee4522e46e25ad26fb6e05630ef654ff85c9bee5009e6e61efbcaa92",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:70",
+      "wordCount": 17,
+      "authoredRowSha256": "c8ecae7881c7c115906f936db0efd597fc1d3de6ac69d14ea27c19816e4940f8",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:71",
+      "wordCount": 25,
+      "authoredRowSha256": "54367da2f93c24d86f069224ab4e521ca2c84f515774c3b7e01ceaf5b45e354b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:72",
+      "wordCount": 13,
+      "authoredRowSha256": "53c8ddad63fef7d6481464d17c1c8613c0110ddf40438df3e431b41f4dc2b776",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:73",
+      "wordCount": 34,
+      "authoredRowSha256": "ccf0bc8096d794809f88986633f3d2b4732b44494b1da3b2f1e1ef0be818ca3d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:74",
+      "wordCount": 25,
+      "authoredRowSha256": "531aad8c5503ece70f47617ff09c78d857c2086fa2e3de569b63ae635577d61a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:75",
+      "wordCount": 23,
+      "authoredRowSha256": "542f3d2a0c20c19f7da6d3eef1d0b7fc823d1e408b1542287f9d640252a86b07",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:76",
+      "wordCount": 8,
+      "authoredRowSha256": "74a0b11cb121d19890cc213066935d8427dd42c02ada30a455301c9b2c05e96e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:77",
+      "wordCount": 15,
+      "authoredRowSha256": "171830ce4bd8985a303a99d8b70844a1b5b693455ee02648000628f6e7088507",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:78",
+      "wordCount": 6,
+      "authoredRowSha256": "e7db4de136028bf44441f45daf561c35a4558d16e9b8592a38700364ec0b5483",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:79",
+      "wordCount": 14,
+      "authoredRowSha256": "e5d7e139940afd9ac047fc5f2f9b045315182645862a636f3b1f4a06bfac6807",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:80",
+      "wordCount": 13,
+      "authoredRowSha256": "9c6e04bfba5ad02470bfece7d4fc5c9f3cdfd11c817c74f84bec57ca940794b8",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:81",
+      "wordCount": 11,
+      "authoredRowSha256": "e76255a4c56d0b241fdbefaf2a81b497666669ea34ba7a358d1be78ef17f1fe3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:82",
+      "wordCount": 13,
+      "authoredRowSha256": "b73d1686a5f9fd7c6f875d8449acc92808719556de9aecff4aae6e2df3a96828",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:83",
+      "wordCount": 7,
+      "authoredRowSha256": "da37c28bdc806656bcbea19d69253f578745d68f5ecfc55be84eac5dcc6c3644",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:84",
+      "wordCount": 8,
+      "authoredRowSha256": "e075e3e5472a0da046b2bb43e0ecf7513af3ef1c99d4ce53112bf50642a6deb4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:85",
+      "wordCount": 37,
+      "authoredRowSha256": "56626b457520ea3d2ecf7cd4c29c18cbb422af4450080737ad0ae231a338ac08",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:86",
+      "wordCount": 24,
+      "authoredRowSha256": "749d438575d247bf45ad3124d890f7f2aba1d5fd77b23b6d9367e9790bd0cf1a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "7:87",
+      "wordCount": 19,
+      "authoredRowSha256": "214c997554265e933d9e1177a67cc108fcfb4475b443ac52eb4b96df99f8c319",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "7:88",
+      "wordCount": 21,
+      "authoredRowSha256": "14d87afb1102cbf0c7fb207ad8ae4332ede579f1b92c742ebffa3c2442672353",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:89",
+      "wordCount": 42,
+      "authoredRowSha256": "8fe2ef6fcc9952e5ba7fb87da14fdf18e4df857a490a331e27544e27ffa6e750",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:90",
+      "wordCount": 12,
+      "authoredRowSha256": "917aa6029395449d8d0e2a99317c003b847d3f04613c8f2d6929b9b8adb84045",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:91",
+      "wordCount": 6,
+      "authoredRowSha256": "6f9eba75000ee3c3edb1d003865b7a0cfcadc2a13962bc9f9633bdf6879671a5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:92",
+      "wordCount": 13,
+      "authoredRowSha256": "dfc6c57b12292a14e525a6c73d1533496722db1865354b842188e14a9bf7589b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:93",
+      "wordCount": 15,
+      "authoredRowSha256": "2fe466af3c827da5dcec3f02050812078488e0b1bcc08aa8c9c24ebd0af4831f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:94",
+      "wordCount": 13,
+      "authoredRowSha256": "4513780f3d1dac41a8f1b3c373591576ced948d2ebb40e3cffb54dfffb3693ff",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:95",
+      "wordCount": 18,
+      "authoredRowSha256": "42c881249b7d25c0660ec2ace79c97a9a8dcc471c72c0087e354a16f111e4ad7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:96",
+      "wordCount": 18,
+      "authoredRowSha256": "ebae7d6b507d06a42ce98c3df363a47d09602dd6b3259b5106daa00ea25de67d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:97",
+      "wordCount": 9,
+      "authoredRowSha256": "d690c8d0be37555bdc62f7e7ee571d0dee6c122b32c422a7fd8eb76f6f1aeae7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:98",
+      "wordCount": 9,
+      "authoredRowSha256": "f311fdf05140790f1d9c49ea9a83ce8a3eddb955310962b1a95d3a7d095ea1a7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:99",
+      "wordCount": 10,
+      "authoredRowSha256": "ba7d1172e3178314ac100e81b140ef5e3553ff7b37bbec57976dca7716b41446",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:100",
+      "wordCount": 19,
+      "authoredRowSha256": "6da39a3a54a30fae1e50d69340866638927d44603d5f530923c7802c337c312d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:101",
+      "wordCount": 23,
+      "authoredRowSha256": "a54dc1cc9a7066c265d4696b2cb60771862a847522b66a330632bc27273232b7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:102",
+      "wordCount": 9,
+      "authoredRowSha256": "dacdae6e68f84ea437dd38167ce8ae24964d5ac17371040e209d56abf750856a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:103",
+      "wordCount": 16,
+      "authoredRowSha256": "5f0f5995fcf443c11192fbab4d1edf5064e2d743fea5206a11efee854fd05474",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:104",
+      "wordCount": 8,
+      "authoredRowSha256": "2d4841931cc61890b9507a4e09c73b4255643e7a89386bf74446e0ffb1008895",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:105",
+      "wordCount": 18,
+      "authoredRowSha256": "acf7c001b5eefe5c740a2d3329c1dafd548c547fae7603d49ad7de95400045e0",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:106",
+      "wordCount": 11,
+      "authoredRowSha256": "3f6d94f13b24f1365b3b38042649f6d82a555876efcc2d3f4b054beef8e5a72b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:107",
+      "wordCount": 6,
+      "authoredRowSha256": "8492e8124399653127dfa403e1105e539dac95ff0df83722d94d49dd35a0f9a4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:108",
+      "wordCount": 6,
+      "authoredRowSha256": "71cc56a90635b333ad8f36c8d3d7184983184402e0b1665a777d61bc78e69983",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:109",
+      "wordCount": 9,
+      "authoredRowSha256": "54ce33bfbd814ec5e9c7a5098a2c757a756f10126e72de5d8899479f770e2a7f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:110",
+      "wordCount": 7,
+      "authoredRowSha256": "d3673dece6ebcfcbbbfbb6673fcbce635da14f241b2dc45869e2eed80d0f3a0c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:111",
+      "wordCount": 7,
+      "authoredRowSha256": "0b20c4d1b9691e1827bdac95b1994107404f0d74e100e841c1a8ad12d6edeef5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:112",
+      "wordCount": 4,
+      "authoredRowSha256": "fb2f577764f18258475f41991e332fa6a2938260eb51490d501fb385f863a77c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:113",
+      "wordCount": 11,
+      "authoredRowSha256": "a024083fd91c4d8b1bd1cbbbe456f62fb49a722bcb44b468e82e97fafd13e1c4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:114",
+      "wordCount": 5,
+      "authoredRowSha256": "ca5fe2cf7b569c38e996ba4713779aa63bfc6b3fc0eaa7eeeadcfb2a6797b635",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:115",
+      "wordCount": 10,
+      "authoredRowSha256": "bc428ad42b0cfaced366db3ee6ebbaae1144daea90c387e971194d64baeb8fbe",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:116",
+      "wordCount": 11,
+      "authoredRowSha256": "9008235023e995fe1355afc0a6f86ea7a4ffb556c41892578d9d76f653e66c3e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:117",
+      "wordCount": 11,
+      "authoredRowSha256": "e44bc5b4142a67ef58d2abf2d9d5c5d3be93463ed842d1da6f65a611fbfe57d4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:118",
+      "wordCount": 6,
+      "authoredRowSha256": "52d58f007982b0b93b3263cf747699c956c23836a1e378dac1766376eb8e5705",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:119",
+      "wordCount": 4,
+      "authoredRowSha256": "0fe3a92b43c7dd60cab4f5b50230211cfb7c6c1459c3d606e19451dabc0b7205",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:120",
+      "wordCount": 3,
+      "authoredRowSha256": "bbbd07fb06461bea809ead5a6868bbb279be6c66f4496a18f34646f74babb516",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:121",
+      "wordCount": 4,
+      "authoredRowSha256": "ee110703da073cd36c1e23b3e5d713d7f9fb4d033cda9e6e4a1db462f6bd33d2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:122",
+      "wordCount": 3,
+      "authoredRowSha256": "a8c65c8b872b981fb5d2ebe543f16008de4e7280f31e4c5ec62a627e6bc87f2c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:123",
+      "wordCount": 19,
+      "authoredRowSha256": "309c943d6ef38c8355d589cee958cdf97d20efe55a062d8e78e93e28c3ed5977",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:124",
+      "wordCount": 8,
+      "authoredRowSha256": "36f6e38fdd9295fbe3a29d5c01ac5dcc36aafa07fb1e00ad2453f56eb015342e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:125",
+      "wordCount": 5,
+      "authoredRowSha256": "1e46cc1360e17f2f07a169ca9f58c1360e6f593f73ba946ad278881d787530b6",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:126",
+      "wordCount": 16,
+      "authoredRowSha256": "85fc86717c80413939b11f80a9f0b9b3d1360cd884d7d6f5857001ee23f395f2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "7:127",
+      "wordCount": 21,
+      "authoredRowSha256": "8f91703258d47f08e79fe841ca8181ca0545413f4cdce693f67a023287ece9f5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:128",
+      "wordCount": 16,
+      "authoredRowSha256": "b6f7e3c0a44aa0ab94041e01c03103218ffb47f3b6dedbc18eb895aadabd623f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:129",
+      "wordCount": 22,
+      "authoredRowSha256": "db73d3af9b811cf7985a1c7368c22cbe996064d6c7b8f50ee8e0225294df26fd",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:130",
+      "wordCount": 10,
+      "authoredRowSha256": "08feb6154a1049b73830b83a5685e38b9c48bff960a8220eccdcec1437942aab",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:131",
+      "wordCount": 22,
+      "authoredRowSha256": "06769e742bcd5eea3ea0e2df22e08be8583d2d3ff878a0d69323901fa185f6a5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:132",
+      "wordCount": 12,
+      "authoredRowSha256": "45aea1ac2ddea41017973d76f6620a9f7a1150eb588f336c0e8f7a34593b787e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:133",
+      "wordCount": 13,
+      "authoredRowSha256": "89e6c0b98011e583f03d5c402bdf08a9fd34ba4077840bef65106f67194d63f1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:134",
+      "wordCount": 22,
+      "authoredRowSha256": "66bbd0f0fbd73281f077224ae06404dfc577b71c406cbe31aa4acf56b6d1cc44",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:135",
+      "wordCount": 11,
+      "authoredRowSha256": "1b06e037b0ddb8ef617d08e919e0d15dffcccee06767f9822fa02e2096af9162",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:136",
+      "wordCount": 11,
+      "authoredRowSha256": "0a4b8e2134d7f4ad33c2e75007d2b2bdb999ea71124302f6bf37280095eefdc3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:137",
+      "wordCount": 29,
+      "authoredRowSha256": "4c3bb47a9876db1f3433afda2aee1446efae69c762e314d56f22fe5383bbecca",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2,
+      "receiptNote": "Baseline row was actually read; concurrent root edits before receipt-write excluded. Corrected row still needs reread."
+    },
+    {
+      "ref": "7:138",
+      "wordCount": 23,
+      "authoredRowSha256": "9730b532ca739b2ff6c46339ddcf0e7ed23b8f1047320e522d85abd113093f0b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:139",
+      "wordCount": 10,
+      "authoredRowSha256": "4217c2bccf06ed055aa8569ef6e45c0b36d7ed249ab02ca053e6c8cbbb576792",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2,
+      "receiptNote": "Baseline row was actually read; concurrent root edits before receipt-write excluded. Corrected row still needs reread."
+    },
+    {
+      "ref": "7:140",
+      "wordCount": 9,
+      "authoredRowSha256": "07b1b354e64138bc63b076d816475bd0ce1212140b76511d5353d759ce317c88",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:141",
+      "wordCount": 18,
+      "authoredRowSha256": "ee0657aa2fcc268662b54f51f6763f1a178d74da4345ec52acfe98bee234d89a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:142",
+      "wordCount": 23,
+      "authoredRowSha256": "69b981aba1814412dc50e12c3458ea41f26ba9b62e8e52b16c755fcb676df914",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:143",
+      "wordCount": 41,
+      "authoredRowSha256": "15a4e38b6b2fdde4d3ff8cd1427028c9f164b1e46189cf4a8e1a5aeae53c5a1b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:144",
+      "wordCount": 14,
+      "authoredRowSha256": "4556cdf0d652c252cd126caf124319c9885608cf5556f431a7734198107f8003",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1,
+      "receiptNote": "Baseline row was actually read; concurrent root edits before receipt-write excluded. Corrected row still needs reread."
+    },
+    {
+      "ref": "7:145",
+      "wordCount": 20,
+      "authoredRowSha256": "89b87b2e1eb3616bbfa813697db121d80cb681d2bdf145b6143965b1e7697181",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:146",
+      "wordCount": 36,
+      "authoredRowSha256": "2d0575c13d9546b0d659b8ed29de14793e9c02c13bffe8e74714c0c33e5c3cce",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:147",
+      "wordCount": 13,
+      "authoredRowSha256": "12e1e482badd9493f58cbd3c8bb09e7f14ba614517a180d16a6a1904a937c27b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:148",
+      "wordCount": 22,
+      "authoredRowSha256": "45949d3ea4337c4dc63b4d0faff08b087c5e8d8abf8d10c335b059874605878a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:149",
+      "wordCount": 18,
+      "authoredRowSha256": "c46b2100e4dc9dd773ca71a9193dfc35f946291b02b7b9e3e08b1efce06fdf7f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1,
+      "receiptNote": "Baseline row was actually read; concurrent root edits before receipt-write excluded. Corrected row still needs reread."
+    },
+    {
+      "ref": "7:150",
+      "wordCount": 39,
+      "authoredRowSha256": "dff621cbbcec9d67b8a79953c1f41621dfc8970eab50796cf81f5c8f31bfc594",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:151",
+      "wordCount": 11,
+      "authoredRowSha256": "4f72a6ea716672d4d710c9dfbccb3000c44f0bc58a78e4c5bb069927b5aa50fd",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:152",
+      "wordCount": 15,
+      "authoredRowSha256": "5769ae65bf2c23861a569e37204c3aa2dde98799aa4e4c248352594c38deeae0",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:153",
+      "wordCount": 14,
+      "authoredRowSha256": "993d2a8b07659e6e26c4e4663c5c6e1b0865c2f3e53c1523bd2be6f25316bfdf",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:154",
+      "wordCount": 15,
+      "authoredRowSha256": "80780a4ce5465a52b993a0db328f7e2e92b190aac6d254d9bdc141864e2117f5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:155",
+      "wordCount": 41,
+      "authoredRowSha256": "57f881f6e0ec25f9d88d018815776885931ddb1cca9f764477ccc99d43430fe6",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:156",
+      "wordCount": 30,
+      "authoredRowSha256": "691cade6277105854c9ebc531090262ce09581261c3a8094301b057f9cd8a07c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:157",
+      "wordCount": 43,
+      "authoredRowSha256": "c44842bc09150e53d90e07b50964a44e65f64d60c3da18bc58355cb928709316",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:158",
+      "wordCount": 31,
+      "authoredRowSha256": "dd390d64a83a40ba3b3224980f5bf2664c463e668d6539416587aebd957a7a0e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "7:159",
+      "wordCount": 8,
+      "authoredRowSha256": "9f64b6c45a4e9e5cbfa6306d2c4f7101f549f242ab3793159119baf5d74813cd",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:160",
+      "wordCount": 43,
+      "authoredRowSha256": "398c3d9821b232cd30ae9d7a628f250c77c6d4bf3122e110664e329d53f7144b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:161",
+      "wordCount": 20,
+      "authoredRowSha256": "ec75f04ba2a9c15141fb6e043cbcceb0a0ffd876ec8fa7c694a670be712aa907",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:162",
+      "wordCount": 17,
+      "authoredRowSha256": "6b6d4cbf5fbc061726c6e4f5606371be70c2df9811e73a20308315989f55e660",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:163",
+      "wordCount": 27,
+      "authoredRowSha256": "ec45e30dfb14b3bad859b82714581ffe9894a7e1795c4d8137888a7494f7c67e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "7:164",
+      "wordCount": 19,
+      "authoredRowSha256": "b37e30b0455d2abbf808cd66b0f2fbf00178742b725fbd9a007f6dcb42ce361f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:165",
+      "wordCount": 18,
+      "authoredRowSha256": "29cb9c0148e5b45f6fb4450351c078a4a29c8e1bfecfe852c93c5db89c52d5d1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:166",
+      "wordCount": 11,
+      "authoredRowSha256": "75dff78436f656ba30870659b2966529607608f8a814eba120dadb5405d40beb",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:167",
+      "wordCount": 19,
+      "authoredRowSha256": "45b1d3f7aee91f716d6279c389f5581d4d8635362e0f44d6c875c146b5c9d3af",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:168",
+      "wordCount": 14,
+      "authoredRowSha256": "3fc462cf04acb35d70163d13f8289c1f81f545933c7ac66c92f32db39707504a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "7:169",
+      "wordCount": 40,
+      "authoredRowSha256": "f8968d83b28af167e5592b6ff124bf73fcea685547252fd8274aaf60622cf115",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:170",
+      "wordCount": 10,
+      "authoredRowSha256": "a6437998670d252202bcd7446cdbad6926f76230d8ea67eb15c3cf4311c1294f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:171",
+      "wordCount": 19,
+      "authoredRowSha256": "8d83b27b87e2e0572cb05bc516a697aa0d4fdfeb862de2dbd2df106af1c90919",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:172",
+      "wordCount": 26,
+      "authoredRowSha256": "cbcff38f86a7d0aba9ccf5a0ff84b097c2975c692a895fd51761811762a50433",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:173",
+      "wordCount": 15,
+      "authoredRowSha256": "8e466c79333861cb263de21fcf41cf5fe86828531779eebba592937e48f685ba",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:174",
+      "wordCount": 5,
+      "authoredRowSha256": "8e89bf5bb34a297f18a3e24b0b8ded6b5e0e5edfbf83323e6699735c0a3c5fed",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:175",
+      "wordCount": 13,
+      "authoredRowSha256": "f0baa55afb5c387e82b26d0b5cdbd3fa0910a35b03646b817f397d3dda067482",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:176",
+      "wordCount": 30,
+      "authoredRowSha256": "0cc79426eab06d6deb9bd86260e3cf39c27e556285433a891f2c73f8854d99e1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:177",
+      "wordCount": 9,
+      "authoredRowSha256": "44293c77343041495843eda9fc021e4feb8cb7a59b081d9306a01cbff5893f0e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:178",
+      "wordCount": 10,
+      "authoredRowSha256": "3f4e526aaea82033d61789f161afff3c73948dbda80cb1a3a078e05324ba81cb",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:179",
+      "wordCount": 30,
+      "authoredRowSha256": "19bc6fe2180e3dff7cbc27e663a3a817dbab5a0fd6957e6ff53dd0d8a68865ac",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:180",
+      "wordCount": 14,
+      "authoredRowSha256": "24d1b71d524246aa57295207b8c181b05ba54bf1bc9ba4ebc9908513ab190b55",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:181",
+      "wordCount": 7,
+      "authoredRowSha256": "e9dd763d4d07c769519a47452bad34e6a22eeea304e000cdd2e4e9dc4d233c48",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:182",
+      "wordCount": 8,
+      "authoredRowSha256": "032bed8c3a83dd12696ad4681e929bbe835ed8a8cb0cc0c39ea7082f5c57aeb4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:183",
+      "wordCount": 5,
+      "authoredRowSha256": "6449f4af4288c119810b762b4c3bd5f96f0b9fc826af26beb6f1fae2dfe69a57",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:184",
+      "wordCount": 11,
+      "authoredRowSha256": "7e80fabd488a3bb60a6199f118f5b2a34b9a24e8f20aff09aa1b26c2ec33cdb5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:185",
+      "wordCount": 22,
+      "authoredRowSha256": "e5ebac0c9769dd0b4e907ad498b2d370d7acb8f2b135bd169e533ef63ab63140",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:186",
+      "wordCount": 10,
+      "authoredRowSha256": "35ac2a3570024a8e6aff9240025374267af890a6792aeb72674384b58ca6ff15",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:187",
+      "wordCount": 37,
+      "authoredRowSha256": "e2a63f3754a2a3e64c58fe7e389cb4cd9fbd554876845d19981d31c1d2ae8c7e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "7:188",
+      "wordCount": 28,
+      "authoredRowSha256": "24e06001dfee55348166fc046f765cbc80fc2f643d82241df6a99cbd4ae88372",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:189",
+      "wordCount": 29,
+      "authoredRowSha256": "4dcb01e8b7b86cc270b0ecb56527ca9d573b4cf413ea949cd3d54eef0a2fd706",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:190",
+      "wordCount": 12,
+      "authoredRowSha256": "88184ef4953370a0f2e3005fceb1cf3a0e9a5519e8ce35457830f605912a9881",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:191",
+      "wordCount": 7,
+      "authoredRowSha256": "eb312c361ff3562e5c1be94f742c0de1adc8b61e1ef352b6530010f2fb71bca1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:192",
+      "wordCount": 7,
+      "authoredRowSha256": "f3697048c95145da7f2ba3d763ce1715802a2b68999a861efa09bf89df8423f2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:193",
+      "wordCount": 12,
+      "authoredRowSha256": "b9da0dd63529c840a91e00780445ada105b46984edbbe52f0fefaf9417c98d7c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:194",
+      "wordCount": 14,
+      "authoredRowSha256": "a062a97d1c78b042ecc32e3c40f6c8e315738e64301423fcf5e38af290f5e617",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:195",
+      "wordCount": 26,
+      "authoredRowSha256": "57ecc8e4373072dc8212894adb3d8eacec80702609bd6fff951dc7a879ea6f69",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:196",
+      "wordCount": 9,
+      "authoredRowSha256": "90be5937c62674044df66ac8130a505b0c601cccee6d4c59b97cae1f378e3a2b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:197",
+      "wordCount": 10,
+      "authoredRowSha256": "6a65a210f6860efdf7e7e0c2dd0e34e3c03ad58aaf943397cd84ac20fa072fc2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:198",
+      "wordCount": 12,
+      "authoredRowSha256": "16a37d952281e7ad991aefecedd1a73630761b996ceee6e8893c16c641ee2113",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:199",
+      "wordCount": 7,
+      "authoredRowSha256": "2a25ed39185d7500a90273da7070c60edd0e9529872200d525b385420f7929a8",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:200",
+      "wordCount": 10,
+      "authoredRowSha256": "fd50decf4e3a92312c32fcaa4a5f7562698d5b6caedca35a4bb280a7e0dffc3a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:201",
+      "wordCount": 12,
+      "authoredRowSha256": "4d2cfd4e4618661afc033e602ff3c58ae9ec70f12892369300d605a36fa2dace",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:202",
+      "wordCount": 7,
+      "authoredRowSha256": "445ef5f4becce9dde0a27b44352f444e1b72be79079ea652315e729687292a85",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:203",
+      "wordCount": 23,
+      "authoredRowSha256": "90960673877c06c52b900cb2cddb414f4ced3e9d778e640e527368d90225e816",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:204",
+      "wordCount": 8,
+      "authoredRowSha256": "62bce1eed60d4d0617b73a52fa92f0da9662f5a1244628fa1cba91f3b917e259",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "7:205",
+      "wordCount": 16,
+      "authoredRowSha256": "566eea8a0ef64778dc25128b392325875432446b9f5898461c8f8b5d8cf3df56",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "7:206",
+      "wordCount": 11,
+      "authoredRowSha256": "f86d817c243f0768b9ba360c7c88acdc616c73a200a3d676e6982467c20d93e1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:1",
+      "wordCount": 18,
+      "authoredRowSha256": "11bdc359fbc174a7f46357bd1441373098fbf9e87784575faf9492e3d32a225c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:2",
+      "wordCount": 17,
+      "authoredRowSha256": "d9f1273eac6f486f818e2e94270dc4c056e4310095af670d0c2e7d59ddadc8a7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:3",
+      "wordCount": 6,
+      "authoredRowSha256": "5fdac53cb145792b5120de89dcf2c823b37433d75261d0b2e3434d673daebfe8",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:4",
+      "wordCount": 11,
+      "authoredRowSha256": "cdf0b72758b618e2a1eede795d0ab3bdb272cfa627efd840ad47f2b07fa5b054",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:5",
+      "wordCount": 11,
+      "authoredRowSha256": "721c52286854c18c9bd815db4d628ca7740e4de9a300620bc61c665aad7260fd",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:6",
+      "wordCount": 12,
+      "authoredRowSha256": "b063b85044109364a9246bfd975d8e4e50b052b7bd75f0bdfcb41f7237a08d87",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:7",
+      "wordCount": 23,
+      "authoredRowSha256": "fe45b5837c45dbff663b0df10aab751d773675afafdce466172f416cdc1ea042",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:8",
+      "wordCount": 7,
+      "authoredRowSha256": "6c02e9d437fa10cb42dd0a720b0d2b80b9a2fa4ebfb391db1f862afe362b8739",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:9",
+      "wordCount": 11,
+      "authoredRowSha256": "bbed542380716c925b3e33ed7d2a802905f661c726c3f0b0dda71df626ddd983",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:10",
+      "wordCount": 18,
+      "authoredRowSha256": "6db0db7b83594c64c149434d1f43c7c14e9f80121eec6e722ef236551c91a64a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "8:11",
+      "wordCount": 22,
+      "authoredRowSha256": "ff0831eb67163f0bb6a8b1c9d6edb72dc6897a1d73f81abce2584058d0ed32f4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:12",
+      "wordCount": 23,
+      "authoredRowSha256": "2af3d4cd9f24e704bec4747d476ac7686754d1ea9aa7b8338991f5a13fa011c5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:13",
+      "wordCount": 13,
+      "authoredRowSha256": "1062d10f6f86fa4eb6d9d6aaa0328ef765efaebbd1d0f226b874387aec9a9b1d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:14",
+      "wordCount": 6,
+      "authoredRowSha256": "c448670843668994f72878331b41551f040362f7b14f983bd900c8a6f293476a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:15",
+      "wordCount": 11,
+      "authoredRowSha256": "cb3c7b0af763d57fbf6ed9702adad438e933e3210f2a77a2f377fe12815a106d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:16",
+      "wordCount": 20,
+      "authoredRowSha256": "0dc02fe8ec325bc582bbaf26ab5316247bf5fdb0f595b8d6887eeba06c55b7a3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:17",
+      "wordCount": 21,
+      "authoredRowSha256": "d323a00baeb808f506b0ab6d0af4c03be375875346f405c986357e0f44b03581",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:18",
+      "wordCount": 6,
+      "authoredRowSha256": "55cac26820d72e911001c2411cd0af529ce7ba9c0fca84e2658493d55675e8c1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:19",
+      "wordCount": 24,
+      "authoredRowSha256": "33ca0f30a8a14eb00b4e243d48c1eb7043285d06afe50e6ec4c9aa2522d740a5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:20",
+      "wordCount": 11,
+      "authoredRowSha256": "dece7a5368f7093ba769a048a0a7187c9a163dcbb69ed1254482318907be3f03",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:21",
+      "wordCount": 8,
+      "authoredRowSha256": "a62c92654493de60c1d1e930fc5b5a5d936948e8b6f6b6d333134d5db3a3fc77",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:22",
+      "wordCount": 10,
+      "authoredRowSha256": "84d6a7377e41e33639473f3fc782328fe3e4a74771eb65cf3795fc398567c94d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:23",
+      "wordCount": 11,
+      "authoredRowSha256": "64e5260f21c4f4fb9be18a2eab8dee224ff4578105d19f528f3ed2023a345985",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:24",
+      "wordCount": 20,
+      "authoredRowSha256": "e1d9d8dcc899862eac7dec5891f60c42c0723f6c455215e880d92dd3237a77b8",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:25",
+      "wordCount": 13,
+      "authoredRowSha256": "28c4a828bdfd551ef9f2357ceb1a0a0a1fd8e910b8f792f22d58720dc08ae4e3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:26",
+      "wordCount": 19,
+      "authoredRowSha256": "50579e43e8a49438f768261be2e388c08dda02045ce20dabc08aac9ae491d9c1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:27",
+      "wordCount": 11,
+      "authoredRowSha256": "5101778e951e91b26a16b77a0eba60483d7f9557d89093d142999bb33b9442eb",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:28",
+      "wordCount": 10,
+      "authoredRowSha256": "e8d067f36209fa21de816e85d60f949babebf6faa3396663b3f76c80367c1063",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:29",
+      "wordCount": 18,
+      "authoredRowSha256": "c78cbab4b2aabd93b2fc36d6f75f41f755ef9b2cf4e1aea3ce2377f5a0a9e811",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:30",
+      "wordCount": 16,
+      "authoredRowSha256": "c1ace87c24f5734f6bc81b165bcdee05151968c99ecd46d1f40dd359e631398b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:31",
+      "wordCount": 17,
+      "authoredRowSha256": "0bd0ac96d655c7e5bb074bf03105a38240925a800660ad5b594b7ee39547134c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:32",
+      "wordCount": 19,
+      "authoredRowSha256": "caf2dc500bad3bbeabdcad92325dad1bd64ac35064c599fe2a20078ab475f7d5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:33",
+      "wordCount": 12,
+      "authoredRowSha256": "a50b26a95017b9e6a779a2f2c200eb0f8078b279965060d390325b5d94f45651",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "8:34",
+      "wordCount": 21,
+      "authoredRowSha256": "f8601e33a3b9d8e74f58f8397344ce8a6cadc505a6827f7a9e974457d121c106",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:35",
+      "wordCount": 13,
+      "authoredRowSha256": "8447e9f324d263f136d1cc89dc7236e8e3d13c67f93b3e882003cfde2fe7eeef",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "8:36",
+      "wordCount": 21,
+      "authoredRowSha256": "f6c3273ba78568928bf25016be78d576af7684a7ffb0a7fe442bc51b510427ae",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:37",
+      "wordCount": 18,
+      "authoredRowSha256": "b3f8a65b6ad1a88ef004e82d1d7d7b3eb64183b06107a2b4bc44a78277dc95fc",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:38",
+      "wordCount": 16,
+      "authoredRowSha256": "ba982cbc6684ac4039b3f53d8e5d5e86262a052d40c7ecb2618f461f11604c5e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:39",
+      "wordCount": 16,
+      "authoredRowSha256": "ff0885918d564f00cd6f4fc8f557dd1768e12cfc9922689b4fdbb766d43905de",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:40",
+      "wordCount": 10,
+      "authoredRowSha256": "b7751c5bf20f9d2bac5603d289a0210fef46c50645f6067c77c8f6f7ec3ec4b7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:41",
+      "wordCount": 33,
+      "authoredRowSha256": "1c637700569e813271f530569e790b4d4eca096e4066009c1dffb0cc659a87b3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "8:42",
+      "wordCount": 35,
+      "authoredRowSha256": "6561f46c1bc21a278af228e0f9e77d1db259137fbfb84cffa176bb440c637fb9",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "8:43",
+      "wordCount": 20,
+      "authoredRowSha256": "2cfff8b6fe1b7380f3077c5a777d0cda23711cc097ea1bc736670a70ad41269f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:44",
+      "wordCount": 19,
+      "authoredRowSha256": "c23a64ea5e2c226d95acacd32a0eae1612f46022a4f483af2d2853ac54f04a29",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:45",
+      "wordCount": 12,
+      "authoredRowSha256": "4a7fc401a1d4489b76f6c1dd962632d2ccb2c9473d5dd1006b5fabed6ce65511",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:46",
+      "wordCount": 13,
+      "authoredRowSha256": "636ace42b2fcde7aef0b0e3f426f5a40dd042a06233ce36cd2e78089b736baa2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:47",
+      "wordCount": 17,
+      "authoredRowSha256": "7cf3b18b36ba153fa414477f51fb6d22ed72a05eb3a559ec85a08217821d4b6c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:48",
+      "wordCount": 36,
+      "authoredRowSha256": "d39b2c7306a955c0915e7fc218614a3c8c65d9205a13299884fc97d475e1af37",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:49",
+      "wordCount": 18,
+      "authoredRowSha256": "b73a8da86ced4024d5596109d38d9fcc2c9c47cae3f84acd322a8499b793e2bc",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:50",
+      "wordCount": 13,
+      "authoredRowSha256": "fc84e0de702f2cf317ec06414c23916936c73e855a3174d82c7e016ba429362e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:51",
+      "wordCount": 9,
+      "authoredRowSha256": "e9c1f42b07817d28c4ae21cee0dffda871f0f88d02cfbf4897608cf00d010b74",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:52",
+      "wordCount": 17,
+      "authoredRowSha256": "147b55985cc51234ae167bf95294fe54f5803845e07d22008583861500e27496",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:53",
+      "wordCount": 18,
+      "authoredRowSha256": "ab12c8374e54026c7e3ffa5c09d0999f8097b5272fbb7e574d36c6edd898dc47",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:54",
+      "wordCount": 17,
+      "authoredRowSha256": "e29c6eb741c76db8ca8f7b638df599155ff9c159e3bc4b1239e1008e8117f881",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:55",
+      "wordCount": 10,
+      "authoredRowSha256": "2c427d7c37850dde5cb9fc4f78179b09af81114e39dc29dceef3e1c7218ce940",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:56",
+      "wordCount": 12,
+      "authoredRowSha256": "98fe326966dc9bef239f4b44873a3871f5bac97566476b8b9ee2b5798bc1b55e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:57",
+      "wordCount": 10,
+      "authoredRowSha256": "2dccca48ba0ea1ab228b440239726ee91426d2e6e71ddcaa6f7141296900547c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:58",
+      "wordCount": 14,
+      "authoredRowSha256": "28b60e49be8421433db586ad7778f28d9d965e1ec576e77da1f015eb59ed5c6f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:59",
+      "wordCount": 8,
+      "authoredRowSha256": "761b36a8f5d0babc737cab3104e82de475522e77f1a829eb309b4665d962f71b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:60",
+      "wordCount": 33,
+      "authoredRowSha256": "4a05f875a635157a95855794d7c7762b758bdb3da1a9ff89da38f00067513cc0",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "8:61",
+      "wordCount": 12,
+      "authoredRowSha256": "447c1ef93d15724d9cc567c1dca7266e3e2a200e5ca8cd01a3e1e6b5e6adab69",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:62",
+      "wordCount": 12,
+      "authoredRowSha256": "367cc9e254248ecc84c659ba57e3a2890bfc161cbcb1748985f847a61c87cb8a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "8:63",
+      "wordCount": 20,
+      "authoredRowSha256": "8f0d07030c5439677a72280d24f78fdd911111502c3f656dfebf44130dffd490",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:64",
+      "wordCount": 8,
+      "authoredRowSha256": "d90fb229c6f80e0cdd9292b8aa576cd67bfd527fe49e4c7d285b30de14748936",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:65",
+      "wordCount": 26,
+      "authoredRowSha256": "4c6397079e9290e687dc3050adbb15d5cf4c4b8a8c546d177150682f46d9d474",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:66",
+      "wordCount": 26,
+      "authoredRowSha256": "4eef213c0cefad0db1ac7b4ca31fd3e41892958f689e8c8ead1d01066b5e9a1e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:67",
+      "wordCount": 20,
+      "authoredRowSha256": "e8f3e2c1d43838ecf483f166bf89d539405bbac5b500a31833a839fcc22f4720",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "8:68",
+      "wordCount": 10,
+      "authoredRowSha256": "3f6de3dba97ebd497f72a486c19cd850b2882f1d0025a7f4b2bd9d4facc1274d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:69",
+      "wordCount": 11,
+      "authoredRowSha256": "ffbc833649369bf9b78dbfe264c192fecdb3981c5a84a45a55ad197c98e95091",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:70",
+      "wordCount": 24,
+      "authoredRowSha256": "bd204105d90b616a974756f87029ab464f60e2db191b5bc25c7afb68e21d9b09",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:71",
+      "wordCount": 13,
+      "authoredRowSha256": "9d99f64a375cefe42a7240dc4681b919f25b5d23cd069ee4d073e2374fc9e152",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:72",
+      "wordCount": 45,
+      "authoredRowSha256": "e062a9367c11cd801ab763d6cd0e4d602c53226b3000952a43fedb04118f75a7",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "8:73",
+      "wordCount": 13,
+      "authoredRowSha256": "e2fa5a041aec4a4bf1a5caca97441be610ad16e60535100ce54e4c58e6375eb1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "8:74",
+      "wordCount": 18,
+      "authoredRowSha256": "f99ce604089a234a06b8e7af7c8001116cbe813ca4aff924896f4bb502d42e80",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "8:75",
+      "wordCount": 22,
+      "authoredRowSha256": "d4eb50c7015e7a591d078386f78977fbe7683fb5c5827550a61469850815165b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:1",
+      "wordCount": 9,
+      "authoredRowSha256": "8f8eb34a87ee1253e93d0f82e455eb845fa5432383c9fff0de0cccf5801beb19",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:2",
+      "wordCount": 14,
+      "authoredRowSha256": "82f1cc91b5b2d2dce4fb88ed9094bb0024434a098f9debc41fad009b130d195a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:3",
+      "wordCount": 32,
+      "authoredRowSha256": "3b8b044e848d1ba4bbb89b04bbb8baec24a948198f0b049732350d37e8fcc7a8",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:4",
+      "wordCount": 22,
+      "authoredRowSha256": "2b3558a9a14dd86116826d426d69d96a55b28851bda95d88e30aca2131f494c1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:5",
+      "wordCount": 26,
+      "authoredRowSha256": "a67bf8ed111a43eb8a724dd6f90b8a31f366af8df33987d093c4151f6f596976",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:6",
+      "wordCount": 18,
+      "authoredRowSha256": "ffddf9fa923e2432f9095029a60b206d0ab1168ba7cae123bfd78d66edfa4fbb",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:7",
+      "wordCount": 23,
+      "authoredRowSha256": "d5c25236e0ca163355cb15fc936417454d99868ea2d003c3331ca17ee19a9c5d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:8",
+      "wordCount": 16,
+      "authoredRowSha256": "abc61dab314e32f77eb6783e1628247ab3607c45970b1f13f5b3de0d1be4bb3c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:9",
+      "wordCount": 13,
+      "authoredRowSha256": "9ab0a3b425305dfdebbba823c9735b68366e38356c39a19cbc872f17022e1d40",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:10",
+      "wordCount": 10,
+      "authoredRowSha256": "b2899bebd025b0e35a046fc79b715983aedbede2f50ca89275fc92081f2284a9",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:11",
+      "wordCount": 13,
+      "authoredRowSha256": "beacdcd0b79a93066949de6af9c62552da2eb520f1e3b357b1b6fe8f7a81f36b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:12",
+      "wordCount": 18,
+      "authoredRowSha256": "2f7e05d1d3a0a045e503c7db75be81e561a76180776e7f9fca948f30607dbcbb",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:13",
+      "wordCount": 20,
+      "authoredRowSha256": "012e053b7adf31b4a30fcfe7033d87d74a51d8c92a8261821654b61c43567853",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:14",
+      "wordCount": 11,
+      "authoredRowSha256": "c546cc1733ef2a6d75013d49130cfc428a1a44039c7191d94702818fe740431b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:15",
+      "wordCount": 11,
+      "authoredRowSha256": "0af7a8f72d78f556dd2e53b632a974ed2361ef1ebb21c2373f3240341cdd99a3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:16",
+      "wordCount": 24,
+      "authoredRowSha256": "008522076c70440be6ceb72b8d0b84848b84b6375d89b241e3d9a13f6e8ef3e1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:17",
+      "wordCount": 18,
+      "authoredRowSha256": "df1bc0027e870c8c9216d0d389eb263451e85cd7f9051d45d6175fb9cf7caec3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:18",
+      "wordCount": 23,
+      "authoredRowSha256": "399782b959ddee6f499208a353d90c7df40834425d353010cbfd00405feb9268",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:19",
+      "wordCount": 24,
+      "authoredRowSha256": "f15add98b1889360279334617fa61893c23447dd4f9be647cb66a51bcd91df0f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:20",
+      "wordCount": 16,
+      "authoredRowSha256": "16a4197db1f87d6bad508577455c0a1ad601ba6d29c9691fe3445274f45b9149",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "9:21",
+      "wordCount": 10,
+      "authoredRowSha256": "81dcc74dad53571f059367117e8f320756396c76d413f457d2f36121fb198da9",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:22",
+      "wordCount": 8,
+      "authoredRowSha256": "6421e72296c635b2270912e3923da59da938f0a7ac296f89ef9f2345f35be1ad",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:23",
+      "wordCount": 19,
+      "authoredRowSha256": "82234c165091600ed3e832c3f20ce72646c1eef76df63776f5c902339a207ddf",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:24",
+      "wordCount": 33,
+      "authoredRowSha256": "72942bcfd27893c60f774585b8bcf5d07ab992a024f3e801c2aab5bc9b8320a2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:25",
+      "wordCount": 23,
+      "authoredRowSha256": "fa1e156d51921c79f9eb1e86c38ae0719b683ab7f3e4648a3ca66c043ec54b14",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:26",
+      "wordCount": 18,
+      "authoredRowSha256": "97383b065bef783cb1257d9a2f83c1b63c070b86b7adaddf3aa120c17d3f8491",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:27",
+      "wordCount": 12,
+      "authoredRowSha256": "cd3bd456eaff5ab8f300adac8265390cb619142d8535a7483729327f2ec8cbda",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:28",
+      "wordCount": 27,
+      "authoredRowSha256": "2de39ac902231b38f4447b3378e56ecca1a0bf4c4535de92170b199a05a6ace2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:29",
+      "wordCount": 29,
+      "authoredRowSha256": "e4ba3a37a4b30c37849ef2d458de20123550ae26cd3f7042df95f880628131b6",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:30",
+      "wordCount": 23,
+      "authoredRowSha256": "89393f2921f8d39cc0a3e95cf4a75db9894eec9440af3b55f4d47f2289ea1f5f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:31",
+      "wordCount": 23,
+      "authoredRowSha256": "f9fc3e3a04d3de49ac747feb0dfce11aac2cb2b61f07c5be61dabbe16085185e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "9:32",
+      "wordCount": 15,
+      "authoredRowSha256": "5030b6f6406961161bd25a141a0a275f5dee4656f81818850f0ffdb101e4a1db",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:33",
+      "wordCount": 14,
+      "authoredRowSha256": "354f6dae7eb6d2efc3703145485da35afac2b732c8b236e4f0b6ab00d73fd1d5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:34",
+      "wordCount": 28,
+      "authoredRowSha256": "f4ced7a7be6c24060c30679b1a737a178b35fda3c5d97ef489c6be67b41d6dda",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:35",
+      "wordCount": 19,
+      "authoredRowSha256": "175acf9973b1e155f641a6af9e80a1aab71e82cde7e8cd241246d5254302512d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:36",
+      "wordCount": 36,
+      "authoredRowSha256": "f50a1b3a7e7a58c072dc7568eb2d9d27e6c33f06b62e93d41524ca0eeb4c33d3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:37",
+      "wordCount": 31,
+      "authoredRowSha256": "5e58a15f68f7c3cf2d421df4002a5f8998b5bde03edbf6cb9547cc606fadba9e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:38",
+      "wordCount": 28,
+      "authoredRowSha256": "3b3d78b7eceb8bfe5fe6c308bb58bf1f1b2eae900ae881a57a574e4fe9eaac73",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:39",
+      "wordCount": 16,
+      "authoredRowSha256": "a4676c0208f891fc26fd859cf5e587f487a6ffd4c4961c8bf51612c4e4194c57",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "9:40",
+      "wordCount": 43,
+      "authoredRowSha256": "bafa28f2922ad54c585e4102c440f8d0df509d3ad2d091578fadd1f64116bbfc",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:41",
+      "wordCount": 15,
+      "authoredRowSha256": "3a4762a320613072e47c97fc35912936666863893d7d221e0905e42bd3ba23f4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:42",
+      "wordCount": 23,
+      "authoredRowSha256": "385a06e1bd91f8f31af7ecdf05c0ee6c1d31afe0a71e5c6a1ece7a381983288c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:43",
+      "wordCount": 13,
+      "authoredRowSha256": "dea6b4b5e01b876a949529db6cb20411cb6051b1355ffef61a7786b91fab5441",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:44",
+      "wordCount": 14,
+      "authoredRowSha256": "bbc870d85a644baf9917de77efc9cdd936050dc5817bc262b565c9eb319686f3",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "9:45",
+      "wordCount": 14,
+      "authoredRowSha256": "9c9322044f9b43df26149e71a86a0b2957938f5fdc7461e3ffe164d334aabb6e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:46",
+      "wordCount": 15,
+      "authoredRowSha256": "6e3618b28bbd51b72d372cc492319dcb7f12825b558508e6d469d5d15e00f079",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:47",
+      "wordCount": 17,
+      "authoredRowSha256": "90399006d6f59f6fcdec14228cee1f374d347b11b847aa4dd1887755cb7bd27a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:48",
+      "wordCount": 16,
+      "authoredRowSha256": "714780d2a60d8b3c3f63cbd6edc60a26b987f4a90156d283130f6282bbb58eb6",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:49",
+      "wordCount": 15,
+      "authoredRowSha256": "9971805cd2c1b15632b977936dd0065fdd02ad7d9eb9daed962178e91dfc3383",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:50",
+      "wordCount": 16,
+      "authoredRowSha256": "31b8b0c279d6f9af5c08ba8c7419ee3c8905591021dd83c68bc416c66ced2753",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:51",
+      "wordCount": 14,
+      "authoredRowSha256": "6f6d34268dd10f275054bc2fb25c2cde9f0be523806221a8428415e64fa74f97",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:52",
+      "wordCount": 22,
+      "authoredRowSha256": "e806b08a423c11e9f9953b2140303ccf72d702aa8bc636941bc4a1bfd4a28ebd",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:53",
+      "wordCount": 12,
+      "authoredRowSha256": "781ae1b6a8d6031898c78ab4bf980b5e1dec9850dc41968ff55dd220f4e83db9",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:54",
+      "wordCount": 22,
+      "authoredRowSha256": "3acbbce79c93c97eb700765142179615ecceed300002caeeb09d9538298b6b17",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "9:55",
+      "wordCount": 17,
+      "authoredRowSha256": "f9732aa9681674ec3938b41b91ebae8d186b06e83fa16782ee2534e91343388e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:56",
+      "wordCount": 10,
+      "authoredRowSha256": "12c3084f0686ffbe79214615c4dd310e65adc8bcd6f0be2eb55f301099d97cd5",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:57",
+      "wordCount": 11,
+      "authoredRowSha256": "382234d5ff630dae21152c97cf624adfe6d1c4ed228954761ccf6dc78c5e5377",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:58",
+      "wordCount": 16,
+      "authoredRowSha256": "fba9e722137cffe96f2636c647dc01dd0e5041b5f3bfe5e67e4fe913c4723251",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:59",
+      "wordCount": 19,
+      "authoredRowSha256": "a8edc057eb332d1f7ad846b7ac2d033429f612361a85a709f16c2b105b46e779",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:60",
+      "wordCount": 22,
+      "authoredRowSha256": "e68e261100cfb35135899343936661330740c13581ce2525a50102088c6aec81",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:61",
+      "wordCount": 26,
+      "authoredRowSha256": "8afaeea05cd4aaef498e3e4042630c39d8b5269e9442ef063c9690fd3aabe810",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:62",
+      "wordCount": 12,
+      "authoredRowSha256": "b46446ed072886d29485dbdf44107ddfc65455c7575b75600a42f9aa1a05770d",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:63",
+      "wordCount": 16,
+      "authoredRowSha256": "5674a638087be16ecada2dec6b96a1eaa552f789361714a28aa48109268f3315",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:64",
+      "wordCount": 17,
+      "authoredRowSha256": "9db4cd52462fa76fd96fec8eea819b28a6d729fea3c91e53e5a497277526985b",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:65",
+      "wordCount": 13,
+      "authoredRowSha256": "789c163545e1543b9124be12be2acb041e803458dc8854afbf151e42ceb19bdc",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:66",
+      "wordCount": 16,
+      "authoredRowSha256": "f2f3327db3e4dce988364cba918ed532f2069fba61b02738087b947a6f8dcfbe",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:67",
+      "wordCount": 19,
+      "authoredRowSha256": "b6f05adf072d1f056a9bdbcbcc6f99cbc5804426b68b0430ace7717eeb2998d4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:68",
+      "wordCount": 16,
+      "authoredRowSha256": "c1d1d76a63dce87289a9176b89beda15860c55bbe8c10d081753f1a3002102d4",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:69",
+      "wordCount": 32,
+      "authoredRowSha256": "e66a0d4f8f2be0f09e0c3a1f411ce04b3b3a685a5b50c7da4d65d611498aa359",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "9:70",
+      "wordCount": 26,
+      "authoredRowSha256": "8f3dcf08e1e2a54ca212c5965f594223d53d00777cd8117500cbddb892c1d8dd",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:71",
+      "wordCount": 24,
+      "authoredRowSha256": "f865541debd46b9755f382970e5926bbe5ee9519eb2fe052e9002cf1c644d1cd",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:72",
+      "wordCount": 24,
+      "authoredRowSha256": "42ed5b59907423eb433aa2fa4c60703fbfd0c187806e051d5e1db57c8d362de6",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:73",
+      "wordCount": 11,
+      "authoredRowSha256": "3cc54ad40a6ec3ef798836e5159e672c8c064c5a445369d860c5f24f89da05c2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:74",
+      "wordCount": 46,
+      "authoredRowSha256": "73b3ebec8800ee8d60851ea354de1541f8efd15f18d2ff70869eb04898b1a8c2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 4
+    },
+    {
+      "ref": "9:75",
+      "wordCount": 12,
+      "authoredRowSha256": "a7e7d4d2cae08c4b7a999aeab98197265b8cc480de15cd13408caca536bae09f",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:76",
+      "wordCount": 9,
+      "authoredRowSha256": "569d4dc28eb626c4505b90b01735bb800e8ffe0b7eaf733d686ef9e3584ff7a0",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:77",
+      "wordCount": 15,
+      "authoredRowSha256": "7aee327c521d2a87e410e1c79c01ad7ddc3c61984baa4bb21a4ce30492bc9401",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:78",
+      "wordCount": 11,
+      "authoredRowSha256": "2b76fbb38a806d62d97525dabd86eb8da8a0b9ca24f1279ddffe156c34aefc0e",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:79",
+      "wordCount": 20,
+      "authoredRowSha256": "c11581843edc2ad40003048cd205c7dbe4643bc90d32dd0befd4ea22dcec3574",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:80",
+      "wordCount": 25,
+      "authoredRowSha256": "792768ea884cb2ef7f255041072da50a86ca7830ef713867746b13dd1cc2f1f1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:81",
+      "wordCount": 27,
+      "authoredRowSha256": "b588b8bc906a970afda283078544285b8b4a90c4ac3fde645651972b2fbbff82",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 3
+    },
+    {
+      "ref": "9:82",
+      "wordCount": 8,
+      "authoredRowSha256": "fa72e5909f31206393eb76edc438bc5ae7d0bc1f74164b1a3c5b1b9e622b3c4a",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:83",
+      "wordCount": 25,
+      "authoredRowSha256": "2fd40d49288c9c57a3c9132527c14aeecad396a7bf2bd2b357db8ecaa3fb76cc",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:84",
+      "wordCount": 18,
+      "authoredRowSha256": "4e5549441b24911b296a74457f84943887c6bce5eb898009a840cad2321faa93",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:85",
+      "wordCount": 16,
+      "authoredRowSha256": "be98152077f4379d622a7878800c65ad040a3749b0234fef0b27b88c1af56307",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:86",
+      "wordCount": 18,
+      "authoredRowSha256": "fd60e5dcbd804fdfe2a96117a334162310e7baa1c5bdb7925e947251a0f6426c",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:87",
+      "wordCount": 11,
+      "authoredRowSha256": "36b1d383158cf5def572ed2d58de76f6e439ed1dca1f30e551232452f74b5df2",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:88",
+      "wordCount": 14,
+      "authoredRowSha256": "6560611deb611aeab88b3825ca07c389158973458a41a2bae40517eb427c72d1",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:89",
+      "wordCount": 13,
+      "authoredRowSha256": "2ca0e774ac11153bf0ea9b845bd9f68adc008232e3cee4f2a94d5c81f6069afd",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 0
+    },
+    {
+      "ref": "9:90",
+      "wordCount": 17,
+      "authoredRowSha256": "5519cbfa5a73473f04de965613dfae1fe2d6f22c22c8892572c8735f87851046",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 1
+    },
+    {
+      "ref": "9:91",
+      "wordCount": 26,
+      "authoredRowSha256": "afb0cb8890352e01edd96df7a61729d8ef940eeeebfc4d402c0c1b5f0bd7a6cb",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    },
+    {
+      "ref": "9:92",
+      "wordCount": 23,
+      "authoredRowSha256": "e0f06e67cbe738221c5d92bd06f0d550d200bd9b580e83c1da5eb835692f14fe",
+      "allArabicWordsRead": true,
+      "jalandhariUrduCompared": true,
+      "findings": 2
+    }
+  ],
+  "findings": [
+    {
+      "ref": "7:44",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 23,
+      "toLink": 21,
+      "text": "तब ",
+      "newGlosses": {
+        "21": "तब पुकारेगा",
+        "23": "उनके बीच"
+      },
+      "reason": "فَأَذَّنَ carries the sequencing फـ, while بَيْنَهُمْ supplies only उनके बीच; Jalandhari تو (اس وقت) ... پکارے گا separates the sequence from ان میں."
+    },
+    {
+      "ref": "7:46",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 16,
+      "toLink": 15,
+      "text": "अभी ",
+      "newGlosses": {
+        "15": "अभी नहीं",
+        "16": "वे खुद उसमें दाख़िल हुए होंगे"
+      },
+      "reason": "لَمْ supplies the not-yet/past negation in अभी ... नहीं; يَدْخُلُوهَا supplies their entering it. Preserve the complete displayed Hindi sentence and existing notes."
+    },
+    {
+      "ref": "7:54",
+      "status": "source_discrepancy_preserve",
+      "operation": "none",
+      "reason": "Current Hindi says दिन को रात से ढक देता है while Jalandhari digital Urdu says رات کو دن کا لباس پہناتا ہے. Arabic يُغْشِى ٱلَّيْلَ ٱلنَّهَارَ permits the known translation ordering discussion; do not change Hindi sentence or reverse targets without authoritative resolution. Existing editorialNotes mention other translations from prior authorship; no such translation consulted in this review."
+    },
+    {
+      "ref": "7:64",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 7,
+      "toLink": 8,
+      "text": "उन्हें ",
+      "newGlosses": {
+        "7": "और डुबो दिया",
+        "8": "जिन्होंने उन्हें"
+      },
+      "reason": "وَأَغْرَقْنَا is and We drowned; the Hindi correlative object उन्हें belongs to the relative phrase ٱلَّذِينَ ... (जिन्होंने ... उन्हें). Arabic has no object pronoun in w7."
+    },
+    {
+      "ref": "7:69",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          14,
+          13,
+          "बसाया"
+        ],
+        [
+          21,
+          19,
+          "तुम्हारे "
+        ],
+        [
+          20,
+          21,
+          "की बनावट"
+        ],
+        [
+          22,
+          20,
+          "में "
+        ]
+      ],
+      "newGlosses": {
+        "13": "उसने तुम्हें बसाया",
+        "14": "उनकी जगह",
+        "19": "और तुम्हारे बढ़ाई",
+        "20": "में",
+        "21": "शरीर की बनावट",
+        "22": "लंबाई-चौड़ाई"
+      },
+      "reason": "جَعَلَكُمْ supplies made/settled you; خُلَفَآءَ successors is उनकी जगह. وَزَادَكُمْ supplies increase to you; فِى is में and cannot mean की बनावट. ٱلْخَلْقِ is शरीर की बनावट; بَصْطَةً is लंबाई-चौड़ाई. Urdu: تم کو ... سردار بنایا ... تم کو پھیلاؤ زیادہ دیا. Hindi sentence remains unchanged."
+    },
+    {
+      "ref": "7:70",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 11,
+      "toLink": 12,
+      "text": "वह ",
+      "newGlosses": {
+        "11": "तो ले आओ",
+        "12": "वह जिसकी"
+      },
+      "reason": "فَأْتِنَا supplies so bring us; بِمَا supplies the relative object वह ... जिसकी. Existing contextual सज़ा (unlinked) is preserved."
+    },
+    {
+      "ref": "7:42",
+      "status": "verified_proposal",
+      "operation": "contextNote",
+      "positions": [
+        8,
+        9
+      ],
+      "proposedNote": "यह हिस्सा पूरी नकार वाली बात लَا ... إِلَّا के साथ समझें। मतलब है कि हम किसी जान पर उसकी सामर्थ्य से अधिक बोझ नहीं डालते। अकेले إِلَّا وُسْعَهَا का अर्थ उसकी ताक़त से ज़्यादा नहीं है।",
+      "reason": "Existing target is correct within full negative-exception sentence but default popup falsely teaches إلا وسعها as beyond capacity in isolation. Add context without changing displayed Hindi or deleting correct notes."
+    },
+    {
+      "ref": "7:43",
+      "status": "verified_proposal",
+      "operation": "neutralizeSuppliedRelative",
+      "positions": [
+        34,
+        35,
+        36
+      ],
+      "text": "जो ",
+      "reason": "The Hindi जो resumes inherited جنة, while بما كنتم تعملون means तुम्हारे कामों के बदले. Keep inherited causal nominalization group, leave supplied relative neutral or attach to inherited-it w33 if schema safely supports it."
+    },
+    {
+      "ref": "7:44",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        7,
+        8
+      ],
+      "proposedMapping": {
+        "7": "तो",
+        "8": "हमने पाया है"
+      },
+      "reason": "قَدْ is the already/assertive तो; وَجَدْنَا is हमने ... पाया है. Both map to separately present Hindi substrings, so tapping either need not highlight the other's wording."
+    },
+    {
+      "ref": "7:52",
+      "status": "verified_proposal",
+      "operation": "neutralizeSuppliedSubject",
+      "positions": [
+        9,
+        10
+      ],
+      "text": "वह ",
+      "reason": "वह refers to किताब, not believing people in لِّقَوْمٍ يُؤْمِنُونَ; remove from that group's target. Do not invent a cross-clause link if existing schema cannot express it."
+    },
+    {
+      "ref": "7:72",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          7,
+          8,
+          "उनकी "
+        ],
+        [
+          11,
+          12,
+          "वे "
+        ]
+      ],
+      "reason": "دابر is root/end; relative الذين supplies their in जिन्होंने ... उनकी. وَمَا is and not; subject वे is in كَانُوا."
+    },
+    {
+      "ref": "7:74",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          4,
+          3,
+          "बसाया"
+        ],
+        [
+          17,
+          15,
+          "बनाते हो"
+        ]
+      ],
+      "reason": "جَعَلَكُمْ supplies उसने तुम्हें बसाया and خُلَفَآءَ their succession. وَتَنْحِتُونَ means carving/building and owns तराशकर ... बनाते हो; بُيُوتًا only घर."
+    },
+    {
+      "ref": "7:75",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        20,
+        21,
+        22
+      ],
+      "proposedMapping": {
+        "20": "जो पैगाम उस पर",
+        "21": "वे भेजे गए हैं",
+        "22": "लेकर"
+      },
+      "reason": "بِمَا relative object, أُرْسِلَ passive sending, بِهِ carrying it each have separately present Hindi spans. Preserve phrase notes/any correct source explanations."
+    },
+    {
+      "ref": "7:77",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 10,
+      "text": "वह ",
+      "reason": "The demonstrative correlates with بما (वह ... जिसकी), not ائتنا bring us."
+    },
+    {
+      "ref": "7:80",
+      "status": "verified_proposal",
+      "operation": "groupExistingTargets",
+      "positions": [
+        8,
+        9
+      ],
+      "proposedTarget": "जो तुमसे पहले किया",
+      "proposedNote": "سَبَقَكُم بِهَا का मतलब इस काम में तुमसे पहले होना है। पूरी बात कहती है कि दुनिया में किसी ने तुमसे पहले यह काम नहीं किया।",
+      "reason": "بِهَا by itself is in/with it, not a Hindi relative जो; precedence plus preposition translated together as तुमसे पहले ... किया. Existing Hindi fixed."
+    },
+    {
+      "ref": "7:82",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        5,
+        6,
+        7
+      ],
+      "proposedMapping": {
+        "5": "सिवा इसके",
+        "6": "कि",
+        "7": "उन्होंने कहा"
+      },
+      "reason": "إِلَّا exception, أَن complementizer, قَالُوا speech have individually exact existing multiword Hindi spans; no rewrite needed."
+    },
+    {
+      "ref": "7:84",
+      "status": "verified_proposal",
+      "operation": "contextNote",
+      "positions": [
+        3
+      ],
+      "proposedNote": "यह लूत की क़ौम पर सज़ा के रूप में बरसाई गई पत्थरों की बारिश का ज़िक्र है।",
+      "reason": "Jalandhari explicitly پتھروں کا مینھ. Current literal एक बरसात can remain, but note should explain this verse's punitive shower rather than suggest ordinary rain."
+    },
+    {
+      "ref": "7:86",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          4,
+          3,
+          "पर"
+        ],
+        [
+          6,
+          1,
+          "मत "
+        ],
+        [
+          13,
+          1,
+          "मत "
+        ],
+        [
+          0,
+          10,
+          "उसे "
+        ]
+      ],
+      "reason": "بِكُلِّ supplies हर ... पर; صراط is रास्ते. Shared prohibition belongs to وَلَا, not independent positive verbs وَتَصُدُّونَ / وَتَبْغُونَهَا. Correlative उसे resumes مَنْ (जो ... उसे). Preserve full sentence and complete multiword verb spans."
+    },
+    {
+      "ref": "7:86",
+      "status": "source_discrepancy_preserve",
+      "operation": "none",
+      "reason": "Stored Jalandhari Urdu says خدا پر ایمان نہیں لاتا, but Arabic مَنْ ءَامَنَ بِهِ explicitly means one who believes. Current Hindi जो अल्लाह पर ईमान लाए agrees with Arabic; do not insert erroneous negation."
+    },
+    {
+      "ref": "7:87",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        6,
+        7,
+        8
+      ],
+      "proposedMapping": {
+        "6": "उस पैगाम पर जिसके",
+        "7": "मैं भेजा गया हूँ",
+        "8": "साथ"
+      },
+      "reason": "بِالَّذِي relative object, أُرْسِلْتُ passive sending, بِهِ accompanying preposition have distinct existing Hindi spans. Any phrase/teacher note must remain accessible on all relevant taps."
+    },
+    {
+      "ref": "7:87",
+      "status": "source_discrepancy_preserve",
+      "operation": "none",
+      "reason": "Stored Jalandhari text repeats اور ایک جماعت ایمان نہیں لائی twice, but Arabic وَطَائِفَةٌ لَّمْ يُؤْمِنُوا occurs once. Preserve single Hindi occurrence."
+    },
+    {
+      "ref": "7:89",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        21,
+        22
+      ],
+      "proposedMapping": {
+        "21": "सिवा इसके",
+        "22": "कि"
+      },
+      "reason": "Exception إِلَّا and complementizer أَن have exact separate existing Hindi spans; no sentence rewrite needed."
+    },
+    {
+      "ref": "7:92",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 6,
+      "toLink": 5,
+      "text": "कभी ",
+      "reason": "كأن لم يغنوا as if they had never dwelt: temporal never is कभी ... न with لَمْ; dwelling is बसे ही ... हों with يَغْنَوْا."
+    },
+    {
+      "ref": "7:96",
+      "status": "verified_proposal",
+      "operation": "groupExistingTargets",
+      "positions": [
+        16,
+        17,
+        18
+      ],
+      "proposedTarget": "उनके किए पर",
+      "reason": "بِمَا كَانُوا يَكْسِبُونَ is the genuine nominalization because of what they earned/did. Current بِمَا only पर omits relative object contribution; group preserves unchanged Hindi and full causal meaning without inventing words."
+    },
+    {
+      "ref": "7:117",
+      "status": "verified_proposal",
+      "operation": "groupExistingTargets",
+      "positions": [
+        10,
+        11
+      ],
+      "proposedTarget": "उनके गढ़े हुए झूठ को",
+      "reason": "مَا يَأْفِكُونَ is the nominalized what they fabricated. مَا by itself cannot mean possessive उनके; preserve genuine nominalization with its full unchanged Hindi."
+    },
+    {
+      "ref": "7:118",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          4,
+          5,
+          "वे "
+        ],
+        [
+          3,
+          4,
+          "वह "
+        ]
+      ],
+      "reason": "Subject वे belongs to كَانُوا; correlative जो ... वह belongs to مَا, not وَبَطَلَ."
+    },
+    {
+      "ref": "7:123",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        6,
+        7,
+        8
+      ],
+      "proposedMapping": {
+        "6-7": "मेरे इजाज़त देने",
+        "8": "तुम्हें"
+      },
+      "reason": "Keep أَنْ آذَنَ nominalized giving-permission phrase together, but لكم has exact existing तुम्हें and need not trigger whole permission clause."
+    },
+    {
+      "ref": "7:124",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "proposedMapping": {
+        "2": "तुम्हारे हाथ",
+        "3": "और तुम्हारे पैर",
+        "4-5": "एक तरफ़ के दूसरी तरफ़ के"
+      },
+      "sharedSegments": [
+        {
+          "text": "तुम्हारे ",
+          "owners": [
+            2,
+            3
+          ]
+        }
+      ],
+      "reason": "أَيْدِيَكُمْ hands-of-you and وَأَرْجُلَكُمْ and-feet-of-you have separate nouns but one Hindi possessive shared across both. مِّنْ خِلَافٍ supplies opposite sides. Existing shared-target support can prevent each limb tap from selecting both limbs while preserving sentence exactly and keeping existing alternate-sides glossary note."
+    },
+    {
+      "ref": "7:126",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "proposedMapping": {
+        "1": "बस",
+        "2": "तुम्हें नाराज़गी है",
+        "3": "हमसे",
+        "4": "बस यही",
+        "5": "कि"
+      },
+      "sharedSegments": [
+        {
+          "text": "बस ",
+          "owners": [
+            1,
+            4
+          ]
+        }
+      ],
+      "proposedNote": "यहाँ وَمَا ... إِلَّا की पूरी बनावट का मतलब बस यही है। पूरी बात है कि तुम्हें हमारी इसी बात पर नाराज़गी है कि हम ईमान लाए।",
+      "reason": "Negative-exception pair وَمَا ... إِلَّا jointly supplies बस, while تنقم supplies grievance, منا from-us, أن कि. Shared target avoids inventing negative Hindi or making every word highlight entire clause. Context note required for negative particle's nonliteral standalone target."
+    },
+    {
+      "ref": "7:126",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 14,
+      "toLink": 12,
+      "text": "खूब ",
+      "reason": "أَفْرِغْ is pour abundantly, supplying खूब ... उतार; صَبْرًا supplies सब्र. Jalandhari expands صبرواستقامت کے دہانے کھول دے."
+    },
+    {
+      "ref": "7:129",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 7,
+      "text": "और ",
+      "reason": "Conjunction is in وَمِنْ بَعْدِ; nominalization مَا جِئْتَنَا supplies तुम्हारे आने only. Preserve both genuine two-word groups."
+    },
+    {
+      "ref": "7:130",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 6,
+      "toLink": 5,
+      "text": "में",
+      "reason": "Preposition is ب in بِالسِّنِينَ; وَنَقْصٍ supplies और कमी. Hindi shared terminal में governs coordinated drought/shortage, and belongs to source preposition."
+    },
+    {
+      "ref": "7:132",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "proposedMapping": {
+        "2": "चाहे जो",
+        "3": "तुम हमारे पास ले आओ",
+        "4": "चाहे जो",
+        "5-6": "निशानी"
+      },
+      "sharedSegments": [
+        {
+          "text": "चाहे जो ",
+          "owners": [
+            2,
+            4
+          ]
+        }
+      ],
+      "reason": "مَهْمَا and resumed pronoun بِهِ refer to whichever sign; تَأْتِنَا independently supplies तुम हमारे पास ले आओ, while مِنْ آيَةٍ supplies निशानी. Preserve Hindi exactly; keep reference explanation for pronoun and generic-relative shared target."
+    },
+    {
+      "ref": "7:134",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          0,
+          11,
+          "वादे "
+        ],
+        [
+          0,
+          10,
+          "के सहारे जो "
+        ]
+      ],
+      "newGlosses": {
+        "10": "उस के सहारे जो",
+        "11": "उसने वादा किया है"
+      },
+      "reason": "Unlinked phrase वादे के सहारे जो actually translates عَهِدَ (pledged) and بِمَا (by that which). Existing w10 only उस and w11 उसने किया है are incomplete. Preserve exact sentence spelling वादे, with natural contextual gloss वादा किया है."
+    },
+    {
+      "ref": "7:135",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 8,
+      "text": "जिस समय तक ",
+      "reason": "بَالِغُوهُ is reaching it, including -hu reference to مقرر أجل. Existing Hindi relative object जिस समय तक is currently unlinked; whole target जिस समय तक पहुँचना था captures reach-that-appointed-term."
+    },
+    {
+      "ref": "7:137",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          1,
+          3,
+          "उन्हें "
+        ],
+        [
+          15,
+          13,
+          "का "
+        ]
+      ],
+      "reason": "وَأَوْرَثْنَا has no object suffix; correlative जिन ... उन्हें belongs to الَّذِينَ. الْحُسْنَى supplies अच्छा; possessive का joins كَلِمَتُ as रब का वादा."
+    },
+    {
+      "ref": "7:137",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "text": "सब ",
+      "fromLink": 21,
+      "owners": [
+        22,
+        27
+      ],
+      "reason": "सब is the combined object of two relatives مَا ... وَمَا (all that was built and erected), not part of the verb وَدَمَّرْنَا. Sharing avoids changing sentence or grouping across Pharaoh and people."
+    },
+    {
+      "ref": "7:138",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 16,
+      "toLink": 15,
+      "text": "भी ",
+      "reason": "Relative additional-beneficiary emphasis belongs to हमारे लिए भी (لَنَا) in comparison with their deities; إِلَهًا supplies कोई ऐसा जिसकी हम पूजा करें."
+    },
+    {
+      "ref": "7:139",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          3,
+          4,
+          "वह "
+        ],
+        [
+          7,
+          8,
+          "वह "
+        ]
+      ],
+      "reason": "Both Hindi correlative objects वह resume مَا phrases; they do not belong to predicate adjectives مُتَبَّرٌ / بَاطِلٌ."
+    },
+    {
+      "ref": "7:139",
+      "status": "verified_proposal",
+      "operation": "repairPronounPredicateWithSharedTarget",
+      "positions": [
+        2,
+        5,
+        6
+      ],
+      "sharedSegments": [
+        {
+          "text": "ये ",
+          "owners": [
+            2,
+            5
+          ]
+        }
+      ],
+      "moves": [
+        [
+          5,
+          6,
+          "लगे हैं"
+        ]
+      ],
+      "reason": "هُمْ means they, not लगे हैं. Shared ये preserves its anaphoric subject with هَؤُلَاءِ; فِيهِ supplies involvement in it, represented in fixed Hindi by में लगे हैं."
+    },
+    {
+      "ref": "7:140",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 5,
+      "toLink": 2,
+      "text": "और ",
+      "reason": "أَغَيْرَ supplies interrogative other-than relation क्या ... के सिवा ... और; إِلَهًا means someone as deity/for worship, not otherness itself."
+    },
+    {
+      "ref": "7:142",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 15,
+      "toLink": 14,
+      "text": "से",
+      "reason": "لِأَخِيهِ contains speaking-to-his-brother relation, so owns अपने भाई ... से. هَارُونَ is name हारून alone."
+    },
+    {
+      "ref": "7:144",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 10,
+      "text": "उसे ",
+      "reason": "Correlative जो ... उसे belongs to مَا; فَخُذْ is इसलिए थामे रखो without object suffix."
+    },
+    {
+      "ref": "7:145",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 10,
+      "text": "की ",
+      "reason": "لِّكُلِّ supplies for/of every thing, rendered हर ... की; وَتَفْصِيلًا supplies और साफ़ समझ. Preserve text and its phrase order."
+    },
+    {
+      "ref": "7:149",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          11,
+          12,
+          "करे"
+        ],
+        [
+          14,
+          11,
+          "न "
+        ]
+      ],
+      "newGlosses": {
+        "11": "न",
+        "12": "हम पर रहम करे",
+        "14": "और माफ़ करे"
+      },
+      "reason": "لَمْ supplies both scoped negations; يَرْحَمْنَا supplies mercy/action and وَيَغْفِرْ forgiveness/action. Current lam target न करे incorrectly owns the mercy verb; second न belongs to same negation scope."
+    },
+    {
+      "ref": "7:150",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 14,
+      "toLink": 13,
+      "text": "से पहले ही ",
+      "reason": "أَعَجِلْتُمْ expresses hastening ahead/acting prematurely; أَمْرَ supplies के हुक्म. Current noun target includes unrelated early-before wording."
+    },
+    {
+      "ref": "7:155",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        23,
+        24,
+        25
+      ],
+      "proposedMapping": {
+        "23": "बस",
+        "24": "यह",
+        "25": "तो बस"
+      },
+      "sharedSegments": [
+        {
+          "text": "बस ",
+          "owners": [
+            23,
+            25
+          ]
+        }
+      ],
+      "proposedNote": "إِنْ ... إِلَّا की पूरी नकार-अपवाद बनावट यहाँ बस का अर्थ देती है; पूरी बात है कि यह तेरी आज़माइश ही है।",
+      "reason": "Pronoun هِيَ should target यह, while negative-exception pair jointly supplies restrictive बस. Preserve तो emphatic connective with exception and do not generate isolated negative-particle meaning बस without context note."
+    },
+    {
+      "ref": "7:156",
+      "status": "verified_proposal",
+      "operation": "repairPronounReferentWithSharedHindi",
+      "positions": [
+        13,
+        15,
+        16
+      ],
+      "moves": [
+        [
+          15,
+          16,
+          "उसे "
+        ]
+      ],
+      "sharedSegments": [
+        {
+          "text": "मेरी सज़ा",
+          "owners": [
+            13,
+            15
+          ]
+        }
+      ],
+      "reason": "بِهِ refers back to punishment عَذَابِي, not its recipient; recipient correlative जिसे ... उसे belongs to مَنْ. Shared punishment text makes pronoun reference exact without grouping unrelated will/recipient words."
+    },
+    {
+      "ref": "7:158",
+      "status": "verified_proposal",
+      "operation": "groupExistingTargets",
+      "positions": [
+        7,
+        8
+      ],
+      "proposedTarget": "तुम सबकी ओर",
+      "reason": "إِلَيْكُمْ جَمِيعًا translates to the inflected combined Hindi तुम सबकी ओर. Preserve fused सबकी rather than splitting a visible Hindi token to force separate source-word targets."
+    },
+    {
+      "ref": "7:158",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 22,
+      "text": "पर",
+      "owners": [
+        21,
+        22
+      ],
+      "reason": "One Hindi पर governs both Allah and His messenger; بِاللَّهِ must include it and coordinated وَرَسُولِهِ retains same case relation. Do not duplicate text."
+    },
+    {
+      "ref": "7:158",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 28,
+      "text": "पर",
+      "owners": [
+        27,
+        28
+      ],
+      "reason": "One Hindi पर governs both Allah and His words; بِاللَّهِ must include it and coordinated وَكَلِمَاتِهِ retains same case relation. Do not duplicate text."
+    },
+    {
+      "ref": "7:162",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 1,
+      "toLink": 2,
+      "text": "उन्होंने ",
+      "reason": "Correlative subject जिन्होंने ... उन्होंने belongs to الَّذِينَ; the following فَبَدَّلَ is the replacing/saying predicate."
+    },
+    {
+      "ref": "7:163",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 8,
+      "toLink": 9,
+      "text": "वे",
+      "reason": "إِذْ is when; subject वे belongs to plural verb يَعْدُونَ (they transgressed)."
+    },
+    {
+      "ref": "7:163",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        18,
+        19,
+        20
+      ],
+      "proposedMapping": {
+        "18": "और जिस दिन",
+        "19": "नहीं",
+        "20": "शनिवार होता था"
+      },
+      "reason": "وَيَوْمَ day connective, لَا negation, يَسْبِتُونَ Sabbath-keeping/day predicate have distinct existing Hindi targets without changing wording."
+    },
+    {
+      "ref": "7:164",
+      "status": "verified_proposal",
+      "operation": "sharePredicateAndPronoun",
+      "positions": [
+        9,
+        11,
+        12
+      ],
+      "sharedSegments": [
+        {
+          "text": "जिन्हें ",
+          "owners": [
+            9,
+            11
+          ]
+        },
+        {
+          "text": "सज़ा ",
+          "owners": [
+            11,
+            12
+          ]
+        }
+      ],
+      "reason": "مُعَذِّبُهُمْ means punishing them, not merely देगा; عَذَابًا repeats same punishment meaning. Source -hum in both مُهْلِكُهُمْ and مُعَذِّبُهُمْ shares the one recipient जिन्हें. Both exact meanings can highlight shared existing Hindi without changing sentence."
+    },
+    {
+      "ref": "7:165",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        3,
+        4,
+        5
+      ],
+      "proposedMapping": {
+        "3": "बात",
+        "4": "याद दिलाई गई",
+        "5": "बात"
+      },
+      "sharedSegments": [
+        {
+          "text": "बात ",
+          "owners": [
+            3,
+            5
+          ]
+        }
+      ],
+      "reason": "مَا and resumed بِهِ represent the same reminded matter (बात); ذُكِّرُوا supplies reminder predicate. Sharing preserves one Hindi noun and avoids each word highlighting the entire remembered-matter phrase."
+    },
+    {
+      "ref": "7:166",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 2,
+      "toLink": 3,
+      "text": "वही ",
+      "reason": "वही is the correlative referent of मَا within existing عن ما نهوا عنه group (वही ... जिससे उन्हें रोका गया), not the transgression predicate عَتَوْا."
+    },
+    {
+      "ref": "7:168",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 4,
+      "toLink": 1,
+      "text": "अलग-अलग ",
+      "reason": "وَقَطَّعْنَاهُمْ conveys division/scattering; أُمَمًا supplies गिरोहों में, not अलग-अलग itself."
+    },
+    {
+      "ref": "7:168",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 12,
+      "text": "हालात से",
+      "owners": [
+        11,
+        12
+      ],
+      "reason": "Hindi has one shared nominal head/preposition for अच्छे और बुरे हालात से. Both Arabic nominal conditions بِالْحَسَنَاتِ / وَالسَّيِّئَاتِ need complete respective Hindi phrases. Shared span preserves one copy and prevents positive-conditions tap from selecting only adjective अच्छे."
+    },
+    {
+      "ref": "7:171",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 2,
+      "text": "कर दिया,",
+      "reason": "नَتَقْنَا supplies complete perfect action हमने ... उठाकर ... कर दिया; current unlinked auxiliary leaves its target as dangling उठाकर."
+    },
+    {
+      "ref": "7:175",
+      "status": "verified_proposal",
+      "operation": "correctContextNote",
+      "old": "इल्म पाकर उसे छोड़ देने वाला शैतान के पीछे लगकर भटक गया।",
+      "new": "इल्म पाकर उसे छोड़ देने वाले के पीछे शैतान लग गया और वह भटक गया।",
+      "fields": "teacherSummary and matching clause notes only; fullAyahEasy unchanged",
+      "reason": "Arabic فَأَتْبَعَهُ الشَّيْطَانُ and Jalandhari پھر شیطان اس کے پیچھے لگا make Satan the following subject. Existing summary reverses subject/object, although displayed Hindi verse is already correct."
+    },
+    {
+      "ref": "7:184",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        7,
+        8,
+        9
+      ],
+      "proposedMapping": {
+        "7": "बस",
+        "8": "वे",
+        "9": "तो बस"
+      },
+      "sharedSegments": [
+        {
+          "text": "बस ",
+          "owners": [
+            7,
+            9
+          ]
+        }
+      ],
+      "proposedNote": "إِنْ ... إِلَّا की नकार-अपवाद बनावट यहाँ बस का अर्थ देती है। पूरी बात है कि वे केवल साफ़ खबरदार करने वाले हैं।",
+      "reason": "هو is pronoun वे; negation and exception jointly give restriction. Keep full displayed wording."
+    },
+    {
+      "ref": "7:185",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          10,
+          3,
+          "पर"
+        ],
+        [
+          20,
+          19,
+          "पर"
+        ]
+      ],
+      "reason": "First पर after हर चीज़ is governed by earlier فِي (look into dominion and creation); second belongs to ب in فَبِأَيِّ, not noun حَدِيثٍ. Existing Hindi text stays unchanged."
+    },
+    {
+      "ref": "7:187",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposedMapping": {
+        "11": "वही",
+        "12": "उसे सामने लाएगा",
+        "13": "उसके समय पर",
+        "14": "वही",
+        "15": "वही"
+      },
+      "sharedSegments": [
+        {
+          "text": "वही ",
+          "owners": [
+            11,
+            14,
+            15
+          ]
+        }
+      ],
+      "proposedNote": "لَا ... إِلَّا هُوَ की पूरी बनावट का अर्थ है कि केवल वही ऐसा करेगा। आसान हिंदी का वही नकार, अपवाद और वह—इन तीनों का संयुक्त भाव व्यक्त करता है।",
+      "reason": "Current broad group makes the revelation verb and timing word highlight each other's content and God's exclusive pronoun. Exact shared वही preserves fused Hindi pronoun/emphasis, while verb and time retain separate full phrases."
+    },
+    {
+      "ref": "7:187",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "proposedMapping": {
+        "20": "ही",
+        "21": "वह तुम्हारे पास आएगी",
+        "22": "ही",
+        "23": "अचानक"
+      },
+      "sharedSegments": [
+        {
+          "text": "ही ",
+          "owners": [
+            20,
+            22
+          ]
+        }
+      ],
+      "proposedNote": "لَا ... إِلَّا यहाँ केवल अचानक आने की बात बताता है। हिंदी में इसी संयुक्त भाव को अचानक ही कहा गया है।",
+      "reason": "Negation and exception jointly restrict manner, while تأتيكم arrival and بغتة suddenness have separate exact existing Hindi phrases."
+    },
+    {
+      "ref": "7:188",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        22,
+        23,
+        24
+      ],
+      "proposedMapping": {
+        "22": "बस",
+        "23": "मैं",
+        "24": "तो बस"
+      },
+      "sharedSegments": [
+        {
+          "text": "बस ",
+          "owners": [
+            22,
+            24
+          ]
+        }
+      ],
+      "proposedNote": "إِنْ ... إِلَّا की पूरी नकार-अपवाद बनावट यहाँ बस का अर्थ देती है। वक्ता अपना काम केवल खबरदार करना और खुशख़बरी देना बताते हैं।",
+      "reason": "أَنَا is pronoun मैं; other two source words jointly supply restrictive बस, without replacing Hindi sentence."
+    },
+    {
+      "ref": "7:194",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 2,
+      "text": "वे ",
+      "reason": "Supplied Hindi correlative वे resumes relative الَّذِينَ (जिन्हें ... वे); connect its exact existing span."
+    },
+    {
+      "ref": "7:197",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 1,
+      "text": "वे ",
+      "reason": "Supplied Hindi correlative वे resumes relative وَالَّذِينَ (और जिन्हें ... वे)."
+    },
+    {
+      "ref": "7:205",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "proposedMapping": {
+        "7": "बिना",
+        "8-10": "ऊँची आवाज़ किए"
+      },
+      "reason": "وَدُونَ is independently rendered बिना; keep الْجَهْرِ مِنَ الْقَوْلِ as genuine loud-speech expression rather than forcing each component onto an arbitrary Hindi token."
+    },
+    {
+      "ref": "7:206",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 2,
+      "text": "वे ",
+      "reason": "Supplied correlative वे belongs to الَّذِينَ (जो ... वे); no new Hindi or meaning change."
+    },
+    {
+      "ref": "8:1",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 7,
+      "text": "का है",
+      "owners": [
+        6,
+        7
+      ],
+      "reason": "لِلَّهِ contains explicit ownership; current target अल्लाह loses it while one shared Hindi का है follows अल्लाह और रसूल. Share the existing ending across both coordinated possessors."
+    },
+    {
+      "ref": "8:7",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        10,
+        11,
+        12
+      ],
+      "proposedMapping": {
+        "10": "बिना",
+        "11-12": "हथियार वाला गिरोह"
+      },
+      "reason": "غَيْرَ corresponds independently to बिना. Preserve ذَاتِ الشَّوْكَةِ as genuine armed-party expression rather than forcing extra Hindi words."
+    },
+    {
+      "ref": "8:9",
+      "status": "verified_proposal",
+      "operation": "moveAndRegroup",
+      "moves": [
+        [
+          9,
+          8,
+          "से"
+        ]
+      ],
+      "group": [
+        9,
+        10
+      ],
+      "proposedMapping": {
+        "8": "एक हज़ार से",
+        "9-10": "फ़रिश्तों"
+      },
+      "reason": "بِأَلْفٍ is instrumental with a thousand; مِنَ الْمَلَائِكَةِ identifies a thousand of angels. Hindi final से corresponds to b in w8, not min in w9; keep suppressed partitive plus angel noun grouped so no arbitrary one-word target is fabricated."
+    },
+    {
+      "ref": "8:10",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "proposedMapping": {
+        "1": "बस",
+        "2": "इसे बनाया",
+        "3": "अल्लाह ने",
+        "4": "बस",
+        "5": "खुशख़बरी"
+      },
+      "sharedSegments": [
+        {
+          "text": "बस ",
+          "owners": [
+            1,
+            4
+          ]
+        }
+      ],
+      "moves": [
+        [
+          5,
+          2,
+          "बनाया"
+        ]
+      ],
+      "proposedNote": "وَمَا ... إِلَّا की पूरी नकार-अपवाद बनावट यहाँ बस का अर्थ देती है। अल्लाह ने इस मदद को केवल खुशख़बरी बनाया।",
+      "reason": "Current broad first group makes every source word include Allah; بشرى also wrongly owns verb बनाया. Exact shared restriction and individual multiword verb/name/noun targets preserve sentence."
+    },
+    {
+      "ref": "8:10",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        9,
+        10,
+        11
+      ],
+      "proposedMapping": {
+        "9": "सिर्फ़",
+        "10": "जीत",
+        "11": "तो सिर्फ़"
+      },
+      "sharedSegments": [
+        {
+          "text": "सिर्फ़ ",
+          "owners": [
+            9,
+            11
+          ]
+        }
+      ],
+      "proposedNote": "وَمَا ... إِلَّا की पूरी बनावट जीत को केवल अल्लाह की ओर से होने तक सीमित करती है; हिंदी में यह सिर्फ़ के रूप में आया है।",
+      "reason": "النصر is distinct victory noun; negation and exception jointly provide restriction, without forcing either to take all three Hindi roles."
+    },
+    {
+      "ref": "8:16",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 5,
+      "text": "के",
+      "reason": "Hindi exception frame is सिवाय ... के; إِلَّا owns both ends. مُتَحَيِّزًا supplies जा मिलने, not final exception-marker के."
+    },
+    {
+      "ref": "8:23",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        10,
+        11
+      ],
+      "proposedMapping": {
+        "10": "वे",
+        "11": "मुँह फेरते हुए"
+      },
+      "reason": "وَهُم pronoun and مُعْرِضُونَ turning-away predicate have independent exact existing spans; neither needs to select both meanings."
+    },
+    {
+      "ref": "8:24",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 6,
+      "text": "की",
+      "owners": [
+        5,
+        6
+      ],
+      "reason": "Both لِلَّهِ and وَلِلرَّسُولِ have explicit relation; single Hindi की belongs to coordinated अल्लाह और रसूल की पुकार. Share without duplicating text."
+    },
+    {
+      "ref": "8:30",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 6,
+      "text": "तुम्हें ",
+      "owners": [
+        6,
+        8,
+        10
+      ],
+      "reason": "All three threat verbs لِيُثْبِتُوكَ / يَقْتُلُوكَ / يُخْرِجُوكَ contain object -ka, realized by one shared Hindi तुम्हें in कैद करें या मार डालें या निकाल दें."
+    },
+    {
+      "ref": "8:31",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        13,
+        14,
+        15
+      ],
+      "proposedMapping": {
+        "13": "बस",
+        "14": "ये",
+        "15": "तो बस"
+      },
+      "sharedSegments": [
+        {
+          "text": "बस ",
+          "owners": [
+            13,
+            15
+          ]
+        }
+      ],
+      "proposedNote": "إِنْ ... إِلَّا की पूरी नकार-अपवाद बनावट यहाँ बस का अर्थ देती है। यह इनकार करने वालों के दावे का बयान है।",
+      "reason": "هَذَا is separate demonstrative ये, while restrictive pair jointly maps बस. Preserve quoted claim and notes."
+    },
+    {
+      "ref": "8:33",
+      "status": "verified_proposal",
+      "operation": "repairModalAndPredicate",
+      "positions": [
+        1,
+        2,
+        4
+      ],
+      "group": [
+        1,
+        2
+      ],
+      "proposedMapping": {
+        "1-2": "नहीं",
+        "4": "उन्हें सज़ा देने वाला"
+      },
+      "moves": [
+        [
+          2,
+          4,
+          "वाला"
+        ]
+      ],
+      "proposedNote": "وَمَا كَانَ ... لِيُعَذِّبَهُمْ की पूरी बनावट बताती है कि वह उन्हें सज़ा देने वाला नहीं था; अकेले كَانَ का अर्थ वाला नहीं है।",
+      "reason": "Current كان→वाला is false standalone meaning. Keep modal negation together while attaching complete Hindi punishment predicate to لِيُعَذِّبَهُمْ; Allah remains separate."
+    },
+    {
+      "ref": "8:33",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        11,
+        12
+      ],
+      "proposedMapping": {
+        "11": "और जब तक वे",
+        "12": "माफ़ी माँग रहे हों"
+      },
+      "reason": "وَهُمْ marks continuing subject/circumstance; يَسْتَغْفِرُونَ is full forgiveness-seeking predicate with exact existing Hindi phrase."
+    },
+    {
+      "ref": "8:34",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        14,
+        15,
+        16
+      ],
+      "proposedMapping": {
+        "14": "केवल",
+        "15": "उसके रखवाले",
+        "16": "तो केवल"
+      },
+      "sharedSegments": [
+        {
+          "text": "केवल ",
+          "owners": [
+            14,
+            16
+          ]
+        }
+      ],
+      "proposedNote": "إِنْ ... إِلَّا की पूरी नकार-अपवाद बनावट यहाँ केवल का अर्थ देती है; रखवाले होने की बात अल्लाह से डरने वालों तक सीमित है।",
+      "reason": "أَوْلِيَاؤُهُ has distinct complete Hindi noun phrase; restrictive particles need not highlight guardianship noun."
+    },
+    {
+      "ref": "8:35",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "proposedMapping": {
+        "1": "बस",
+        "2": "थी",
+        "3": "उनकी नमाज़",
+        "4": "के पास",
+        "5": "उस घर",
+        "6": "बस"
+      },
+      "sharedSegments": [
+        {
+          "text": "बस ",
+          "owners": [
+            1,
+            6
+          ]
+        }
+      ],
+      "proposedNote": "وَمَا ... إِلَّا की पूरी नकार-अपवाद बनावट यहाँ बस का अर्थ देती है। पूरी बात में उनकी नमाज़ को सीटी और ताली तक सीमित बताया गया है।",
+      "reason": "Broad group incorrectly makes every word highlight prayer, God's house and position together. Each has exact separate fixed Hindi span; paired restriction shares बस."
+    },
+    {
+      "ref": "8:35",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 8,
+      "text": "बजाना",
+      "owners": [
+        7,
+        8
+      ],
+      "reason": "مُكَاءً and تَصْدِيَةً are whistling/clapping actions; Hindi has shared action बजाना following सीटियाँ और तालियाँ. Include it on both respective actions without duplicating Hindi."
+    },
+    {
+      "ref": "8:39",
+      "status": "interpretive_difference_preserve",
+      "operation": "none",
+      "reason": "فتنة Aaris Hindi is religious persecution, while Jalandhari Urdu explicitly glosses یعنی کفر کا فساد. Existing editorialNotes acknowledge interpretive choice. No unambiguous wrong meaning established from Arabic+specified source alone; preserve existing Hindi and do not claim exact source agreement on this term."
+    },
+    {
+      "ref": "8:41",
+      "status": "verified_current_fix",
+      "operation": "none",
+      "reason": "Current source correctly assigns करने to قَدِيرٌ w33, not شَيْءٍ w32. Independently confirmed with Arabic all-things ability and Jalandhari ہر چیز پر قادر."
+    },
+    {
+      "ref": "8:41",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 14,
+      "text": "के लिए",
+      "owners": [
+        10,
+        12,
+        13,
+        14
+      ],
+      "reason": "One trailing Hindi beneficiary phrase serves kin, orphans, needy and traveler. Explicit وَلِذِي and coordinated recipients require complete for-them meaning without duplicating Hindi."
+    },
+    {
+      "ref": "8:42",
+      "status": "verified_current_fix",
+      "operation": "none",
+      "reason": "Current source correctly moves conditional तो to لَاخْتَلَفْتُمْ w13 and evidential पर to عَنْ w25. Arabic+Jalandhari support exact current roles."
+    },
+    {
+      "ref": "8:42",
+      "status": "verified_proposal",
+      "operation": "linkSuppliedCorrelatives",
+      "moves": [
+        {
+          "text": "वह ",
+          "occurrence": 1,
+          "fromLink": 0,
+          "toLink": 23
+        },
+        {
+          "text": "वह ",
+          "occurrence": 2,
+          "fromLink": 0,
+          "toLink": 28
+        }
+      ],
+      "reason": "Each repeated जो ... वह corresponds to its own مَنْ relative (perishing clause then living clause). Preserve repeated words and distinguish occurrences."
+    },
+    {
+      "ref": "8:44",
+      "status": "verified_proposal",
+      "operation": "repairWhenAndSubjectWithSharedHindi",
+      "moves": [
+        [
+          3,
+          4,
+          "तुम "
+        ]
+      ],
+      "sharedSegments": [
+        {
+          "text": "जब ",
+          "owners": [
+            1,
+            3
+          ]
+        }
+      ],
+      "reason": "إِذْ w3 cannot mean तुम. Both وَإِذْ and إِذْ are realized by the one Hindi जब; plural meeting verb الْتَقَيْتُمْ owns तुम आमने-सामने हुए. Share existing temporal word without adding another जब."
+    },
+    {
+      "ref": "8:47",
+      "status": "verified_current_fix",
+      "operation": "none",
+      "reason": "Current بِمَا يَعْمَلُونَ group15–16 properly represents nominalized उनके सारे कामों को; source no longer falsely teaches بما as possessive उनके alone."
+    },
+    {
+      "ref": "8:48",
+      "status": "verified_current_fix",
+      "operation": "none",
+      "reason": "Current source correctly assigns वह to نَكَصَ w19 and leaves عَلَى عَقِبَيْهِ w20–21 as उलटे पाँव."
+    },
+    {
+      "ref": "8:49",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 6,
+      "text": "जिनके ",
+      "owners": [
+        4,
+        6
+      ],
+      "reason": "Hindi जिनके combines relative الَّذِينَ and possessive -هم of قُلُوبِهِم. Sharing preserves both true roles; exclusive move would remove genuine possession."
+    },
+    {
+      "ref": "8:50",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 9,
+      "text": "उनके ",
+      "owners": [
+        9,
+        10
+      ],
+      "reason": "Both وُجُوهَهُمْ and وَأَدْبَارَهُمْ have -hum; fixed Hindi shares one possessive across faces and backs. Tap on either noun should include that pronoun without duplicating sentence."
+    },
+    {
+      "ref": "8:53",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 12,
+      "toLink": 11,
+      "text": "न ",
+      "reason": "Hindi temporal frame जब तक ... न corresponds to حَتَّى after main negation; يغيّروا is positive they-change verb. Keep words unchanged."
+    },
+    {
+      "ref": "8:56",
+      "status": "verified_proposal",
+      "operation": "linkUnassignedRelativeAndPartitive",
+      "moves": [
+        [
+          0,
+          3,
+          "से "
+        ],
+        [
+          0,
+          1,
+          "वे लोग हैं "
+        ],
+        [
+          0,
+          1,
+          "ये "
+        ]
+      ],
+      "reason": "مِنْهُمْ supplies उनमें से; الَّذِينَ supplies existing demonstrative/relative frame ये ... वे लोग हैं जिनसे. Current neutral text cuts off the full partitive and relative referent."
+    },
+    {
+      "ref": "8:59",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 1,
+      "toLink": 2,
+      "text": "यह ",
+      "reason": "وَلَا supplies और ... न; supplied object यह belongs with knowing/thinking predicate يَحْسَبَنَّ and its following content clause, not negation particle."
+    },
+    {
+      "ref": "8:60",
+      "status": "verified_proposal",
+      "operation": "splitGroupsWithSharedHindi",
+      "positions": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "proposedMapping": {
+        "5": "में से",
+        "6": "ताक़त",
+        "7": "और में से",
+        "8": "तैयार",
+        "9": "घोड़ों"
+      },
+      "sharedSegments": [
+        {
+          "text": "में से ",
+          "owners": [
+            5,
+            7
+          ]
+        }
+      ],
+      "reason": "Both مِن prepositions govern coordinated strength and prepared horses. One final Hindi में से serves both; nouns/description have exact separate spans, so do not make strength tap omit its preposition or min tap include entire horse phrase."
+    },
+    {
+      "ref": "8:60",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          24,
+          22,
+          "जो "
+        ],
+        [
+          0,
+          22,
+          "उसका "
+        ],
+        [
+          0,
+          29,
+          "बदला "
+        ]
+      ],
+      "reason": "Relative conditional وَمَا owns जो ... उसका; مِن شَيْءٍ retains भी चीज़. Repayment predicate يُوَفَّ supplies बदला ... पूरा दिया जाएगा, currently incomplete because its natural supplied reward noun is unlinked."
+    },
+    {
+      "ref": "8:61",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        9,
+        10
+      ],
+      "proposedMapping": {
+        "9": "बेशक वही",
+        "10": "वही"
+      },
+      "sharedSegments": [
+        {
+          "text": "वही ",
+          "owners": [
+            9,
+            10
+          ]
+        }
+      ],
+      "reason": "إِنَّهُ includes indeed plus he, and هُوَ repeats/emphasizes same pronoun. One fused Hindi वही expresses both; بेशक belongs only to first word."
+    },
+    {
+      "ref": "8:62",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        8,
+        9
+      ],
+      "proposedMapping": {
+        "8": "वही है",
+        "9": "जिसने"
+      },
+      "reason": "هُوَ pronoun and الَّذِي relative have distinct exact present Hindi spans; no rewrite or one-to-one forcing needed."
+    },
+    {
+      "ref": "8:62",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 12,
+      "text": "के ज़रिए",
+      "owners": [
+        11,
+        12
+      ],
+      "reason": "Both بِنَصْرِهِ and وَبِالْمُؤْمِنِينَ explicitly carry instrumental b; Hindi has one shared के ज़रिए after help and believers."
+    },
+    {
+      "ref": "8:63",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 6,
+      "text": "वह ",
+      "reason": "Relative मَا is जो कुछ ... वह; جَمِيعًا supplies सब, not its demonstrative correlative."
+    },
+    {
+      "ref": "8:67",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 9,
+      "toLink": 8,
+      "text": "न ",
+      "reason": "حَتَّى supplies Hindi temporal जब तक ... न; يُثْخِنَ is the affirmative battle-subduing predicate and should not own temporal negation."
+    },
+    {
+      "ref": "8:67",
+      "status": "interpretive_difference_preserve",
+      "operation": "none",
+      "reason": "Aaris expresses يُثْخِن as decisively breaking enemy strength; Jalandhari expands extensive bloodshed in battle. Arabic can express thorough subduing, and existing editorial note transparently acknowledges comparison range. Preserve Hindi; no unambiguous correction established."
+    },
+    {
+      "ref": "8:72",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 7,
+      "text": "लगाकर",
+      "owners": [
+        6,
+        7
+      ],
+      "reason": "بِأَمْوَالِهِمْ and coordinated وَأَنْفُسِهِمْ together are instrumental spending/fighting with wealth and lives. Single Hindi लगाकर must complete both respective meanings; otherwise wealth tap only gets static noun while source b is lost."
+    },
+    {
+      "ref": "8:72",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 29,
+      "toLink": 28,
+      "text": "न ",
+      "reason": "حَتَّى supplies the temporal जब तक ... न; يهاجروا supplies वे घर छोड़कर आएँ without independent negation."
+    },
+    {
+      "ref": "8:72",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 39,
+      "text": "बीच",
+      "owners": [
+        39,
+        40
+      ],
+      "reason": "Both بَيْنَكُمْ and وَبَيْنَهُمْ contain between; fixed Hindi uses one बीच after coordinated parties. Share exact word to avoid wrong وبينهم = जिसके और alone."
+    },
+    {
+      "ref": "8:73",
+      "status": "verified_preserve_existing_note",
+      "operation": "none",
+      "reason": "Existing wordMeaning override6 correctly distinguishes conditional إِلَّا (=إن لا, अगर नहीं) from ordinary except. Existing word7 note correctly refers to preceding mutual-help duty. Preserve both notes during any alignment work."
+    },
+    {
+      "ref": "9:5",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 6,
+      "text": "इन लोगों को",
+      "owners": [
+        6,
+        8
+      ],
+      "reason": "وَجَدْتُمُوهُمْ includes object -hum; fixed Hindi has one object in इन लोगों को जहाँ पाओ मार डालो. Share pronoun phrase with w8 rather than make found-them target only पाओ or copy whole description into it."
+    },
+    {
+      "ref": "9:5",
+      "status": "verified_preserve_existing_note",
+      "operation": "none",
+      "reason": "Existing teacherSummary and word4 sacred-month note preserve treaty-honoring and asylum context in adjacent verses. Their continued visibility is required after changes."
+    },
+    {
+      "ref": "9:9",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 11,
+      "text": "वह ",
+      "reason": "Correlative जो ... वह belongs to مَا describing what they did, not unassigned supplied wording."
+    },
+    {
+      "ref": "9:10",
+      "status": "verified_proposal",
+      "operation": "shareDemonstrativePronounPhrase",
+      "positions": [
+        8,
+        9
+      ],
+      "proposedMapping": {
+        "8": "और यही लोग",
+        "9": "यही लोग"
+      },
+      "sharedSegments": [
+        {
+          "text": "यही लोग ",
+          "owners": [
+            8,
+            9
+          ]
+        }
+      ],
+      "reason": "أُولَئِكَ and هُم are co-referential demonstrative/emphatic pronoun realized jointly as यही लोग. Current هم→लोग alone falsely looks like noun people; share complete phrase while और remains w8 only."
+    },
+    {
+      "ref": "9:13",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 11,
+      "text": "पहल ",
+      "owners": [
+        10,
+        11
+      ],
+      "reason": "بَدَءُوكُمْ supplies starting against you and أَوَّلَ مَرَّةٍ emphasizes being first. Hindi initiative पहल realizes both; current verb target only तुम्हारे ख़िलाफ़ ... की omits starting action. Share existing initiative with genuine two-word first-time group and explain combined idiom if needed."
+    },
+    {
+      "ref": "9:15",
+      "status": "verified_preserve_existing_note",
+      "operation": "none",
+      "reason": "Both glossary तौबा and wordMeaning4 correctly explain divine وَيَتُوبُ as accepting the servant's repentance/showing mercy, not Allah repenting. Preserve both source-specific notes."
+    },
+    {
+      "ref": "9:17",
+      "status": "verified_proposal",
+      "operation": "narrowExistingGroup",
+      "positions": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "proposedMapping": {
+        "8": "जबकि गवाही दे रहे हैं",
+        "9-11": "ख़ुद अपने इनकार की"
+      },
+      "moves": [
+        [
+          0,
+          8,
+          "जबकि "
+        ]
+      ],
+      "proposedNote": "यह अपने ही खिलाफ इनकार की गवाही देने का वर्णन है। हिंदी में पूरी बात ख़ुद अपने इनकार की गवाही देने के रूप में कही गई है।",
+      "reason": "شَاهِدِينَ has exact testimony predicate independently present. Keep remaining combined self/disbelief relation together because fixed Hindi compresses against-self and disbelief into one possessive phrase; do not invent missing पर or separate Hindi words."
+    },
+    {
+      "ref": "9:18",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 8,
+      "text": "पर",
+      "owners": [
+        7,
+        8
+      ],
+      "reason": "Explicit بِاللَّهِ and coordinated final-day group share one Hindi पर; include it on Allah's prepositional word too."
+    },
+    {
+      "ref": "9:19",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 10,
+      "text": "पर",
+      "owners": [
+        9,
+        10
+      ],
+      "reason": "Explicit بِاللَّهِ and coordinated final-day group share one Hindi पर; no sentence duplication."
+    },
+    {
+      "ref": "9:20",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 9,
+      "text": "से",
+      "owners": [
+        8,
+        9
+      ],
+      "reason": "Wealth and lives are coordinated under instrumental b in بِأَمْوَالِهِم; Hindi final से applies to both."
+    },
+    {
+      "ref": "9:20",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 11,
+      "toLink": 1,
+      "text": "उनका ",
+      "reason": "दَرَجَةً is degree/rank, while correlative जो ... उनका resumes الَّذِينَ. Degree noun has no possessive suffix."
+    },
+    {
+      "ref": "9:20",
+      "status": "verified_proposal",
+      "operation": "shareDemonstrativePronounPhrase",
+      "positions": [
+        14,
+        15
+      ],
+      "proposedMapping": {
+        "14": "और यही लोग",
+        "15": "यही लोग"
+      },
+      "sharedSegments": [
+        {
+          "text": "यही लोग ",
+          "owners": [
+            14,
+            15
+          ]
+        }
+      ],
+      "reason": "Co-referential أُولَئِكَ هُم jointly realize Hindi यही लोग; do not falsely isolate هم as generic noun लोग. Conjunction stays14 only."
+    },
+    {
+      "ref": "9:22",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 3,
+      "text": "हमेशा-हमेशा ",
+      "owners": [
+        1,
+        3
+      ],
+      "reason": "خَالِدِينَ expresses abiding forever and أَبَدًا reinforces permanence. One Hindi हमेशा-हमेशा realizes both; current khalidin target वे रहेंगे loses eternity."
+    },
+    {
+      "ref": "9:23",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 6,
+      "text": "अपने ",
+      "owners": [
+        6,
+        7
+      ],
+      "reason": "Both fathers and brothers source nouns contain -kum; fixed Hindi shares अपने across both."
+    },
+    {
+      "ref": "9:23",
+      "status": "verified_proposal",
+      "operation": "shareDemonstrativePronounPhrase",
+      "positions": [
+        17,
+        18
+      ],
+      "proposedMapping": {
+        "17": "तो ऐसे ही लोग",
+        "18": "ऐसे ही लोग"
+      },
+      "sharedSegments": [
+        {
+          "text": "ऐसे ही लोग ",
+          "owners": [
+            17,
+            18
+          ]
+        }
+      ],
+      "reason": "أُولَئِكَ هُم jointly correspond to ऐसे ही लोग; pronoun hum should not be taught as noun लोग in isolation."
+    },
+    {
+      "ref": "9:25",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          0,
+          10,
+          "तुम्हें "
+        ],
+        [
+          0,
+          11,
+          "वह संख्या "
+        ]
+      ],
+      "reason": "أَعْجَبَتْكُمْ includes recipient -kum, and كَثْرَتُكُمْ is the repeated Hindi number/crowd referent. Both current supplied fragments are unlinked even though their source ownership is explicit."
+    },
+    {
+      "ref": "9:27",
+      "status": "verified_preserve_existing_note",
+      "operation": "none",
+      "reason": "Existing word2/glossary explains God's accepting repentance, preserving correct subject and meaning. Do not replace with generic human repentance note."
+    },
+    {
+      "ref": "9:30",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 16,
+      "text": "उनकी ",
+      "reason": "Correlative जिन लोगों ने ... उनकी belongs to الَّذِينَ; current phrase is unlinked."
+    },
+    {
+      "ref": "9:31",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        11,
+        12,
+        13
+      ],
+      "proposedMapping": {
+        "11": "जबकि सिर्फ़",
+        "12": "उन्हें का हुक्म दिया गया था",
+        "13": "सिर्फ़"
+      },
+      "sharedSegments": [
+        {
+          "text": "सिर्फ़ ",
+          "owners": [
+            11,
+            13
+          ]
+        }
+      ],
+      "proposedNote": "وَمَا ... إِلَّا की पूरी नकार-अपवाद बनावट यहाँ सिर्फ़ का अर्थ देती है; उन्हें केवल एक ख़ुदा की इबादत का हुक्म मिला था।",
+      "reason": "أُمِرُوا has independently exact passive command phrase, while negative/exception jointly restrict it. Preserve spaced predicate pieces; natural gloss can be उन्हें हुक्म दिया गया था."
+    },
+    {
+      "ref": "9:31",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        15,
+        16
+      ],
+      "proposedMapping": {
+        "15": "ख़ुदा की",
+        "16": "एक ही"
+      },
+      "reason": "إِلَهًا deity noun and وَاحِدًا oneness adjective have distinct existing Hindi phrases; no rewrite needed."
+    },
+    {
+      "ref": "9:31",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 23,
+      "toLink": 22,
+      "text": "जिन्हें ",
+      "reason": "عَمَّا contains relative मَا, supplying उन सबसे ... जिन्हें; يَشْرِكُونَ supplies ये उसका साझी बनाते हैं."
+    },
+    {
+      "ref": "9:32",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "proposedMapping": {
+        "7": "लेकिन ही रहेगा",
+        "8": "अल्लाह",
+        "9": "ही",
+        "10-11": "पूरी करके"
+      },
+      "sharedSegments": [
+        {
+          "text": "ही ",
+          "owners": [
+            7,
+            9
+          ]
+        }
+      ],
+      "proposedNote": "وَيَأْبَى ... إِلَّا أَن يُتِمَّ की पूरी बात बताती है कि अल्लाह अपनी रोशनी पूरी किए बिना नहीं रहेगा। हिंदी में इसी दृढ़ बात को पूरी करके ही रहेगा कहा गया है।",
+      "reason": "Refusal/exception predicate translates jointly as insisting on completion; preserve nominalized completion group10–11, isolate God's name8 and share restrictive ही. Avoid teaching يأبى as generic future रहेगा or making every word highlight Allah."
+    },
+    {
+      "ref": "9:33",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 6,
+      "text": "देकर",
+      "owners": [
+        5,
+        6
+      ],
+      "reason": "Instrumental بِالْهُدَى and coordinated true religion together are rendered सही राह और सच्चा दीन देकर. Shared देकर completes both given-with senses."
+    },
+    {
+      "ref": "9:35",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          15,
+          14,
+          "तुमने "
+        ],
+        [
+          0,
+          17,
+          "उसका "
+        ],
+        [
+          0,
+          16,
+          "मज़ा "
+        ],
+        [
+          19,
+          18,
+          "रहे"
+        ]
+      ],
+      "reason": "كنزتم carries subject तुमने; لأَنْفُسِكُمْ only अपने लिए. Correlative जो ... उसका belongs to مَا; Hindi tasting predicate is मज़ा चखो for ذوقوا. Past habitual रहे belongs to كُنْتُمْ, while تَكْنِزُونَ supplies जमा करते."
+    },
+    {
+      "ref": "9:36",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 31,
+      "toLink": 30,
+      "text": "वे ",
+      "reason": "يُقَاتِلُونَكُمْ carries plural fighting subject; كَافَّةً is सब मिलकर, not subject वे."
+    },
+    {
+      "ref": "9:37",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          10,
+          12,
+          "उसे "
+        ],
+        [
+          0,
+          10,
+          "वे "
+        ],
+        [
+          0,
+          16,
+          "उनकी "
+        ],
+        [
+          0,
+          20,
+          "उसे "
+        ]
+      ],
+      "reason": "Second-year pronoun उसे belongs to وَيُحَرِّمُونَهُ, not first-year permissibility verb. Plural subject वे belongs to يُحِلُّونَهُ; relative correlatives जिन महीनों ... उनकी and जिस बात ... उसे belong to respective مَا16/20."
+    },
+    {
+      "ref": "9:38",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 27,
+      "text": "बस ",
+      "owners": [
+        21,
+        27
+      ],
+      "proposedNote": "فَمَا ... إِلَّا की पूरी नकार-अपवाद बनावट दुनिया के फायदे को बस थोड़ा-सा बताती है।",
+      "reason": "Negative فَمَا and exception إِلَّا jointly express restrictive बस; current فما→तो drops negation contribution."
+    },
+    {
+      "ref": "9:39",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 4,
+      "text": "सज़ा ",
+      "owners": [
+        3,
+        4
+      ],
+      "reason": "يُعَذِّبْكُمْ means punish you, not give you; cognate عَذَابًا uses same Hindi सज़ा noun. Sharing restores complete punish-predicate without duplicating Hindi."
+    },
+    {
+      "ref": "9:39",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 8,
+      "text": "तुम्हारी जगह ",
+      "owners": [
+        6,
+        8
+      ],
+      "reason": "وَيَسْتَبْدِلْ is replace, while غَيْرَكُمْ is others than you; Hindi तुम्हारी जगह realizes both replacement and other-than-you relation. Current verb only ले आएगा loses replacement."
+    },
+    {
+      "ref": "9:39",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 15,
+      "toLink": 16,
+      "text": "करने ",
+      "reason": "قَدِيرٌ supplies करने की ताक़त रखता है; شَيْءٍ is only कुछ. Same confirmed pattern as8:41."
+    },
+    {
+      "ref": "9:40",
+      "status": "compressed_translation_preserve_and_explain",
+      "operation": "narrowLocationAndTimeOnly",
+      "positions": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "safeTargets": {
+        "12": "उस वक़्त",
+        "14": "में",
+        "15": "गुफ़ा"
+      },
+      "actualArabicMeaning10_11": "दो में से एक",
+      "fixedHindi": "उस वक़्त गुफ़ा में वे दो ही लोग थे।",
+      "reason": "Fixed Hindi conveys the pair but does not explicitly lexicalize one-of-two ثَانِيَ اثْنَيْنِ. Do not fabricate दूसरे/एक in Hindi. Retain genuine nominal group10–11 with correct gloss and contextual note; any shared दो ही लोग mapping with dualهما13 requires lead judgment and must explain compression rather than claim exact literal identity."
+    },
+    {
+      "ref": "9:41",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 6,
+      "text": "से",
+      "owners": [
+        5,
+        6
+      ],
+      "reason": "Wealth and lives share instrumental b in بِأَمْوَالِكُمْ; one final Hindi से completes both respective instrument phrases."
+    },
+    {
+      "ref": "9:42",
+      "status": "verified_proposal",
+      "operation": "multipleExactHindiMoves",
+      "moves": [
+        [
+          3,
+          4,
+          "वाला "
+        ],
+        [
+          19,
+          18,
+          "वे "
+        ]
+      ],
+      "reason": "قَرِيبًا is full adjective phrase जल्दी मिलने वाला, while عَرَضًا supplies फ़ायदा. Subject वे belongs to يُهْلِكُونَ; أَنْفُسَهُمْ supplies object खुद को."
+    },
+    {
+      "ref": "9:44",
+      "status": "verified_proposal",
+      "operation": "contextNote",
+      "positions": [
+        8,
+        9
+      ],
+      "proposedNote": "यहाँ इजाज़त माँगना लड़ाई से पीछे रहने के लिए है। أَن يُجَاهِدُوا अपने आप में जूझने की बात है; पीछे रहने का अर्थ पूरी इजाज़त वाली बात के संदर्भ से आता है।",
+      "reason": "Fixed Hindi जूझने से बचने की is supported by Jalandhari's explicit parenthetical پیچھے رہ جائیں. Default group gloss without context would falsely teach positive jihad phrase as avoiding it. Preserve Hindi and clarify note."
+    },
+    {
+      "ref": "9:44",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 3,
+      "text": "वे ",
+      "reason": "Correlative जो ... वे belongs to الَّذِينَ."
+    },
+    {
+      "ref": "9:44",
+      "status": "verified_proposal",
+      "operation": "shareMultipleHindiSubstrings",
+      "sharedSegments": [
+        {
+          "text": "पर",
+          "fromLink": 6,
+          "owners": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "से",
+          "fromLink": 11,
+          "owners": [
+            10,
+            11
+          ]
+        }
+      ],
+      "reason": "One पर serves explicit بِاللَّهِ and last-day coordinate; one से serves instrumental wealth/lives coordinate. Preserve exact full noun phrases and sentence."
+    },
+    {
+      "ref": "9:45",
+      "status": "verified_proposal",
+      "operation": "shareMultipleHindiSubstrings",
+      "sharedSegments": [
+        {
+          "text": "पर",
+          "fromLink": 7,
+          "owners": [
+            6,
+            7
+          ]
+        },
+        {
+          "text": "जिनके ",
+          "fromLink": 10,
+          "owners": [
+            3,
+            10
+          ]
+        },
+        {
+          "text": "वही ",
+          "fromLink": 3,
+          "owners": [
+            1,
+            3
+          ]
+        }
+      ],
+      "reason": "पर completes بِاللَّهِ; जिनके jointly expresses relative الَّذِينَ and possessive -هم of hearts; fused वही includes restrictive إِنَّمَا and relative demonstrative frame. Shared fields avoid removing any genuine role or adding Hindi."
+    },
+    {
+      "ref": "9:46",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 6,
+      "text": "तैयारी ",
+      "owners": [
+        4,
+        6
+      ],
+      "reason": "لَأَعَدُّوا is prepare, while عُدَّةً is preparation. One Hindi तैयारी realizes cognate verb and noun; current verb only तो करते is incomplete."
+    },
+    {
+      "ref": "9:47",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        4,
+        5,
+        6
+      ],
+      "proposedMapping": {
+        "4": "तो सिर्फ़",
+        "5": "तुम्हारे बीच बढ़ाते",
+        "6": "सिर्फ़"
+      },
+      "sharedSegments": [
+        {
+          "text": "सिर्फ़ ",
+          "owners": [
+            4,
+            6
+          ]
+        }
+      ],
+      "proposedNote": "مَا ... إِلَّا की पूरी नकार-अपवाद बनावट यहाँ सिर्फ़ का अर्थ देती है: साथ आकर वे केवल उलझन बढ़ाते।",
+      "reason": "زَادُوكُمْ has exact increasing-among-you phrase independent of restrictive pair; preserve existing Hindi and expose complete verb meaning."
+    },
+    {
+      "ref": "9:47",
+      "status": "verified_preserve_existing_note",
+      "operation": "none",
+      "reason": "Word13 existing note accurately retains both listening-to-them and listening-for-them/informant interpretation. Jalandhari chooses جاسوس. Preserve this context note rather than narrowing certainty or claiming identical Urdu gloss."
+    },
+    {
+      "ref": "9:49",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 0,
+      "toLink": 4,
+      "text": "पीछे रहने की ",
+      "reason": "ٱئْذَن in this campaign context is grant leave to remain behind; existing supplied Hindi completes the permission request and is currently unlinked. Keep exact source sentence."
+    },
+    {
+      "ref": "9:51",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "proposedMapping": {
+        "2": "सिर्फ़ (shared with 4)",
+        "3": "हमें ... पहुँचेगा",
+        "4": "सिर्फ़ वही"
+      },
+      "reason": "لن...إلا has a restrictive realization in fixed Hindi. Keep the complete verb phrase for يصيبنا and explain that shared सिर्फ़ reflects the whole negation-exception construction."
+    },
+    {
+      "ref": "9:54",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "proposedMapping": {
+        "1": "बस (shared with 7)",
+        "2": "रोकती है",
+        "3-4": "कबूल होने से",
+        "5": "उनका (shared with 6)",
+        "6": "उनका खर्च",
+        "7": "बस यही बात"
+      },
+      "reason": "Full broad group contains expenditure, acceptance, obstruction, and exclusion; distinct unchanged Hindi spans exist. منهم and نفقاتهم share the single possessive उनका in nominalized Hindi; the original separate from-them phrase is compressed. Restriction note must prevent teaching ما = बस independently."
+    },
+    {
+      "ref": "9:54",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "proposedMapping": {
+        "12": "सिर्फ़ (shared with 15)",
+        "13": "वे (shared with 16) ... आते हैं",
+        "14": "नमाज़ के लिए",
+        "15": "सिर्फ़",
+        "16": "वे",
+        "17": "सुस्ती से"
+      },
+      "reason": "Prayer and laziness have exact separate Hindi targets. ولا...إلا gives restrictive सिर्फ़, while Hindi वे realizes both verb subject and circumstantial هم."
+    },
+    {
+      "ref": "9:54",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "proposedMapping": {
+        "18": "और ... सिर्फ़ (shared with 20)",
+        "19": "खर्च करते हैं",
+        "20": "सिर्फ़",
+        "21-22": "मन मारकर"
+      },
+      "reason": "Circumstantial وهم كارهون is naturally compressed into the genuine phrase मन मारकर; do not fabricate another pronoun. Negative-exception construction shares सिर्फ़."
+    },
+    {
+      "ref": "9:57",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 8,
+      "text": "वे",
+      "owners": [
+        8,
+        10
+      ],
+      "reason": "هم in وهم supplies the same plural subject already expressed once with वे मुड़ जाएँ; current وهم only catches और and loses its pronoun."
+    },
+    {
+      "ref": "9:59",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 7,
+      "text": "ने",
+      "owners": [
+        6,
+        7
+      ],
+      "reason": "The single ergative marker applies to coordinated Allah and His messenger, both subjects of gave."
+    },
+    {
+      "ref": "9:60",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 7,
+      "text": "के लिए है",
+      "owners": [
+        3,
+        7
+      ],
+      "reason": "للفقراء has the beneficiary preposition li, realized once after the coordinated Hindi recipient list; current गरीबों alone omits that relation."
+    },
+    {
+      "ref": "9:60",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 8,
+      "text": "जिनके",
+      "owners": [
+        7,
+        8
+      ],
+      "reason": "The Hindi relative possessive simultaneously introduces people whose hearts are reconciled and realizes the possessive hum of hearts. Preserve full दिलों को for قلوبهم and जोड़ना है for المؤلفة."
+    },
+    {
+      "ref": "9:61",
+      "status": "verified_proposal",
+      "operation": "splitExistingGroup",
+      "positions": [
+        9,
+        10,
+        11
+      ],
+      "proposedMapping": {
+        "9": "उनका सुनना",
+        "10": "भलाई",
+        "11": "तुम्हारी ... के लिए है"
+      },
+      "reason": "Distinct ear/listening, good, and beneficiary spans exist in fixed Hindi; tapping خير should not highlight all listening and recipient words."
+    },
+    {
+      "ref": "9:63",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 7,
+      "text": "से",
+      "owners": [
+        6,
+        7
+      ],
+      "reason": "The one Hindi postposition governs both coordinated opponents Allah and His messenger."
+    },
+    {
+      "ref": "9:64",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstrings",
+      "moves": [
+        [
+          9,
+          8,
+          "बातें"
+        ],
+        [
+          9,
+          7,
+          "खोलकर सामने रख"
+        ],
+        [
+          17,
+          16,
+          "जिससे"
+        ],
+        [
+          8,
+          0,
+          "जो"
+        ],
+        [
+          4,
+          3,
+          "न"
+        ]
+      ],
+      "proposedMapping": {
+        "7": "खोलकर सामने रख दे",
+        "8": "बातें",
+        "9": "की",
+        "16": "वह बात ... जिससे",
+        "17": "तुम डरते हो",
+        "3": "कि कहीं ... न",
+        "4": "उतार दी जाए"
+      },
+      "reason": "تنبئهم is the disclosure verb, بما what/things, and في the relationship to hearts compressed as Hindi की. Relative जिससे belongs ما rather than the fear verb. The new word9 gloss should explicitly explain the fixed-Hindi relationship rather than teach في = खोलकर सामने रख. Supervisor cross-check: initial जो modifies indefinite सूरह and is the Hindi attributive-clause connective, not بِمَا; preserve it as contextual0. Fear-complement न belongs कि कहीं ... न, not positive passive تُنَزَّلَ, and needs a scoped note."
+    },
+    {
+      "ref": "9:66",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 3,
+      "toLink": 4,
+      "text": "तुम",
+      "reason": "قَدْ is emphasis/completion; plural addressee तुम comes from كفرتم, not qad."
+    },
+    {
+      "ref": "9:67",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 1,
+      "text": "ईमान का दिखावा करने वाले",
+      "owners": [
+        1,
+        2
+      ],
+      "reason": "The one Hindi modifying phrase applies to both hypocrite men and hypocrite women; المنافقات must not be taught merely as women. Preserve existing forgetting-God and withholding-hands explanatory notes."
+    },
+    {
+      "ref": "9:68",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 3,
+      "text": "ईमान का दिखावा करने वाले",
+      "owners": [
+        3,
+        4
+      ],
+      "reason": "The one Hindi modifying phrase applies to both hypocrite men and hypocrite women; current المنافقات target और औरतों omits the defining contextual meaning."
+    },
+    {
+      "ref": "9:69",
+      "status": "verified_proposal",
+      "operation": "genuinePhraseGroupingAndRelativeMoves",
+      "groups": [
+        [
+          2,
+          3,
+          "तुमसे पहले गुज़रे"
+        ],
+        [
+          18,
+          19,
+          "तुमसे पहले गुज़रे"
+        ]
+      ],
+      "moves": [
+        [
+          3,
+          1,
+          "जो"
+        ],
+        [
+          19,
+          17,
+          "जो"
+        ]
+      ],
+      "reason": "من is not a finite past verb गुज़रे. Genuine temporal phrases من قبلكم express previous people with the implicit existence made explicit in Hindi. Relative जो belongs the actual relative pronouns."
+    },
+    {
+      "ref": "9:69",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 10,
+      "text": "में",
+      "owners": [
+        9,
+        10
+      ],
+      "reason": "The one comparative specification postposition applies to both wealth and children."
+    },
+    {
+      "ref": "9:69",
+      "status": "verified_proposal",
+      "operation": "genuinePhraseGrouping",
+      "positions": [
+        30,
+        31
+      ],
+      "text": "और यही लोग",
+      "reason": "Hindi nominal demonstrative phrase realizes أولئك هم together; isolated هم -> लोग wrongly suggests the pronoun's meaning is a separate lexical noun people."
+    },
+    {
+      "ref": "9:70",
+      "status": "verified_proposal",
+      "operation": "genuinePhraseGroupingAndRelativeMoves",
+      "groups": [
+        [
+          5,
+          6,
+          "इनसे पहले गुज़रे"
+        ]
+      ],
+      "moves": [
+        [
+          6,
+          4,
+          "जो"
+        ],
+        [
+          25,
+          24,
+          "वे"
+        ]
+      ],
+      "reason": "من cannot mean गुज़रे alone; retain genuine من قبلهم temporal phrase and attach जो to الذين. Final explicit वे is subject of كانوا, while أنفسهم means खुद अपने ऊपर."
+    },
+    {
+      "ref": "9:71",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 7,
+      "toLink": 6,
+      "text": "वे",
+      "reason": "Subject वे belongs يأمرون, not بالمعروف good."
+    },
+    {
+      "ref": "9:71",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 17,
+      "text": "की",
+      "owners": [
+        16,
+        17
+      ],
+      "reason": "The same Hindi relation governs Allah and His messenger in obeying their word."
+    },
+    {
+      "ref": "9:72",
+      "status": "verified_proposal",
+      "operation": "mapNeutralAndSplitGenuineGroup",
+      "moves": [
+        [
+          0,
+          1,
+          "वादा किया है"
+        ],
+        [
+          0,
+          16,
+          "जहाँ वे सदा बसेंगे"
+        ]
+      ],
+      "proposedMapping": {
+        "15": "उन बाग़ों",
+        "16": "जहाँ वे सदा बसेंगे"
+      },
+      "reason": "عدن signifies abiding and its explicit Hindi paraphrase is entirely owner0; it must highlight the whole phrase. The repeated promise predicate belongs وعد. Distinct gardens and eternal dwelling spans allow group15–16 to split."
+    },
+    {
+      "ref": "9:72",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstrings",
+      "shares": [
+        [
+          3,
+          4,
+          "ईमान वाले"
+        ],
+        [
+          4,
+          3,
+          "से"
+        ]
+      ],
+      "reason": "Hindi combines believer men and women under one adjective and one recipient marker; female believer must highlight its faith component as well."
+    },
+    {
+      "ref": "9:73",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 5,
+      "text": "का",
+      "owners": [
+        4,
+        5
+      ],
+      "reason": "One postposition governs both coordinated objects of सामना करो."
+    },
+    {
+      "ref": "9:74",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 15,
+      "toLink": 13,
+      "text": "जिसे",
+      "reason": "जिसे is relative continuation of بما, while ينالوا supplies reaching/accomplishing the purpose."
+    },
+    {
+      "ref": "9:74",
+      "status": "verified_proposal",
+      "operation": "splitGroupWithSharedHindi",
+      "positions": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "proposedMapping": {
+        "16": "बस (shared with 18)",
+        "17": "उन्हें ... खटकी",
+        "18": "बस यही बात",
+        "19": "कि"
+      },
+      "reason": "Negative-exception restriction and resentment have precise separate Hindi spans; preserve a scope note so وما is not lexically taught as बस."
+    },
+    {
+      "ref": "9:74",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 22,
+      "text": "ने",
+      "owners": [
+        21,
+        22
+      ],
+      "reason": "Single agentive ने governs both coordinated agents of enriched."
+    },
+    {
+      "ref": "9:74",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 34,
+      "text": "सज़ा",
+      "owners": [
+        32,
+        34
+      ],
+      "reason": "يعذبهم means He will punish them; current उन्हें देगा lacks punishment, realized by cognate noun عذابا in the Hindi सज़ा ... उन्हें देगा."
+    },
+    {
+      "ref": "9:77",
+      "status": "verified_proposal",
+      "operation": "mapNeutralHindiSubstring",
+      "toLink": 11,
+      "text": "उसे",
+      "reason": "Resumed Hindi उसे refers to वही/जो promise, expressing the relative ما object across the Hindi reordered sentence."
+    },
+    {
+      "ref": "9:79",
+      "status": "verified_proposal",
+      "operation": "splitNegativeExceptionAndFixMisownedWords",
+      "moves": [
+        [
+          10,
+          8,
+          "जो"
+        ],
+        [
+          9,
+          10,
+          "पाते हैं"
+        ],
+        [
+          11,
+          10,
+          "दे"
+        ]
+      ],
+      "sharedSegments": [
+        {
+          "text": "ही",
+          "owners": [
+            9,
+            11
+          ]
+        }
+      ],
+      "proposedMapping": {
+        "8": "और उन लोगों को भी ... जो",
+        "9": "ही (shared with 11)",
+        "10": "दे पाते हैं",
+        "11": "ही",
+        "12": "अपनी हैसियत भर थोड़ा"
+      },
+      "reason": "Current لا -> पाते हैं, يجدون -> जो, إلا -> ही दे are forced and semantically false. Whole لا...إلا restriction has Hindi ही; يجدون is rendered contextually as can give what they can find/afford. Keep this contextual note and exact unchanged Hindi."
+    },
+    {
+      "ref": "9:80",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 2,
+      "toLink": 1,
+      "text": "तुम",
+      "reason": "Imperative addressee belongs استغفر, not لهم for-them."
+    },
+    {
+      "ref": "9:80",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 20,
+      "text": "का",
+      "owners": [
+        19,
+        20
+      ],
+      "reason": "Single Hindi postposition completes coordinated disbelief in Allah and His messenger."
+    },
+    {
+      "ref": "9:81",
+      "status": "interpretive_difference_preserve",
+      "operation": "preserveHindiConsiderScopedNote",
+      "positions": [
+        4
+      ],
+      "reason": "خلاف may be behind/after the Messenger's departure or contrary to him. Jalandhari selects opposition to his will; Aaris has after his going. Do not rewrite viable fixed Hindi, but a contextual note may state that remaining behind also disobeyed the summons."
+    },
+    {
+      "ref": "9:81",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 11,
+      "text": "से",
+      "owners": [
+        10,
+        11
+      ],
+      "reason": "The instrumental postposition applies to both wealth and lives."
+    },
+    {
+      "ref": "9:81",
+      "status": "verified_proposal",
+      "operation": "mapNeutralHindiSubstring",
+      "toLink": 23,
+      "text": "इससे",
+      "reason": "The explicit comparative complement belongs أشد, completing इससे कहीं ज़्यादा."
+    },
+    {
+      "ref": "9:82",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstrings",
+      "moves": [
+        [
+          8,
+          6,
+          "कामों"
+        ],
+        [
+          8,
+          6,
+          "जो"
+        ]
+      ],
+      "proposedMapping": {
+        "6": "उन कामों ... जो",
+        "8": "वे करते"
+      },
+      "reason": "بما names the deeds/what for which they are recompensed; يكسبون supplies performing them. The relative जो cannot be owned solely by the verb."
+    },
+    {
+      "ref": "9:83",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 10,
+      "toLink": 11,
+      "text": "तुम",
+      "reason": "Plural addressee is in تخرجوا, not negative particle لن."
+    },
+    {
+      "ref": "9:84",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 3,
+      "text": "उसकी",
+      "owners": [
+        3,
+        4
+      ],
+      "reason": "The fixed Hindi resumed possessive refers to أحد, while على's prayer-for relation is expressed as उसकी जनाज़े की नमाज़. Retain a note to explain the grammatical change instead of teaching على as a free-standing possessive."
+    },
+    {
+      "ref": "9:84",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 15,
+      "text": "का",
+      "owners": [
+        14,
+        15
+      ],
+      "reason": "One Hindi postposition completes coordinated disbelief in Allah and His messenger."
+    },
+    {
+      "ref": "9:87",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 2,
+      "toLink": 1,
+      "text": "वे",
+      "reason": "Explicit subject वे belongs رضوا, not بأن."
+    },
+    {
+      "ref": "9:88",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 8,
+      "text": "से",
+      "owners": [
+        7,
+        8
+      ],
+      "reason": "One instrumental postposition applies to both wealth and lives."
+    },
+    {
+      "ref": "9:88",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 9,
+      "text": "उन्हीं",
+      "owners": [
+        9,
+        10
+      ],
+      "reason": "The single Hindi pronoun realizes both demonstrative أولئك and resumed hum of لهم; for-them must include its beneficiary pronoun."
+    },
+    {
+      "ref": "9:90",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 11,
+      "text": "से",
+      "owners": [
+        10,
+        11
+      ],
+      "reason": "The postposition links both coordinated recipients of lying."
+    },
+    {
+      "ref": "9:91",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 11,
+      "text": "जिनके",
+      "owners": [
+        9,
+        11
+      ],
+      "reason": "Hindi possessive relative combines الذين with the have/can-find predicate يجدون; both roles are present in the same जिनके."
+    },
+    {
+      "ref": "9:91",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 18,
+      "text": "के लिए",
+      "owners": [
+        17,
+        18
+      ],
+      "reason": "لله has explicit li, realized once at the end of the coordinated Hindi Allah and His messenger phrase."
+    },
+    {
+      "ref": "9:92",
+      "status": "verified_proposal",
+      "operation": "moveExactHindiSubstring",
+      "fromLink": 7,
+      "toLink": 6,
+      "text": "आए",
+      "reason": "أتوك is they came to you; لتحملهم is the purpose, naturally rendered सवारी माँगने. Current link7 wrongly owns the motion verb."
+    },
+    {
+      "ref": "9:92",
+      "status": "verified_proposal",
+      "operation": "shareExactHindiSubstring",
+      "fromLink": 13,
+      "text": "जिस",
+      "owners": [
+        11,
+        13
+      ],
+      "reason": "The Hindi relative refers to ما (what/any mount) and simultaneously represents the resumed pronoun in عليه; retain full जिस पर for عليه."
+    }
+  ],
+  "frontier": "9:92",
+  "verseCount": 333,
+  "wordCount": 5685,
+  "receiptConcurrencyNote": "Starting 7:151, read_source.py writes an exact row snapshot at read time; receipt writer uses that immutable snapshot. Earlier source reads were baseline HEAD except explicitly logged corrected reads."
+}
