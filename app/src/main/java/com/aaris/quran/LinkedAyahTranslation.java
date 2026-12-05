@@ -151,7 +151,7 @@ final class LinkedAyahTranslation extends LinearLayout {
             }
         }
         renderTranslation(false);
-        if (arabic.firstJuz) installHindiWordTouches(context);
+        if (arabic.useHindiWordTouches) installHindiWordTouches(context);
         else installHindiHold(context);
         addView(translation, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 
