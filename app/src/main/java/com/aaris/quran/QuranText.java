@@ -48,9 +48,7 @@ final class QuranText extends ArabicText {
     @SuppressLint("WrongConstant") // SDK 35 annotates this API with LineBreaker constants that are unavailable below API 29.
     QuranText(Context c,Typeface font,Ayah ayah,List<ContentStore.Word> words,float size,Listener listener) {
         super(c);highlight=new RoundedTextHighlight(c);wordListener=listener;source=ayah.arabic;touchSlop=ViewConfiguration.get(c).getScaledTouchSlop();setTypeface(font);setTextSize(size);
-        useHindiWordTouches = (ayah.surah >= 1 && ayah.surah <= 20)
-                || (ayah.surah == 29 && ayah.number >= 46)
-                || (ayah.surah >= 30 && ayah.surah <= 35)
+        useHindiWordTouches = (ayah.surah >= 1 && ayah.surah < 36)
                 || (ayah.surah == 36 && ayah.number <= 27);
         setTextDirection(View.TEXT_DIRECTION_RTL);setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         setGravity(Gravity.START);setIncludeFontPadding(true);setLineSpacing(Glass.dp(c,10),1.08f);
