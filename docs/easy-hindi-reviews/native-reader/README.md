@@ -12,9 +12,23 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | 4 (focused audit) | 3:93–4:23 | 131 | 2,506 | 4 | 360 and 510 px |
 | 5 (focused audit) | 4:24–4:147 | 124 | 2,579 | 0 | 360 and 510 px |
 | 6 (focused audit) | 4:148–5:81 | 110 | 2,503 | 4 | 360 and 510 px |
+| 7 (focused audit) | 5:82–6:110 | 149 | 2,774 | 4 | 360 and 510 px |
+| 8 (focused audit) | 6:111–7:87 | 142 | 2,566 | 4 | 360 and 510 px |
+| 9 (focused audit) | 7:88–8:40 | 159 | 2,487 | 4 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
+
+Para 9 includes the four opening words before 8:1. At each width the focused
+test also taps 5,486 Hindi words. At 360 px the previous reader selected a
+neighbor when touching **के** in 7:88. The independent phrase tests include
+the two verbs in 8:35 and the individual words for **मुमकिन** and **हमारे लिए**
+in 7:89. To repeat the Para 9 checks and the Para 8 regression, run the
+prepared harness with this Maven test selection.
+
+```text
+-Dtest=ReaderHitTest#productionTapsForEveryJuzNineWord+juzNineSelectsPreciseHindiPhrases+productionTapsForEveryJuzEightWord+juzEightSelectsPreciseHindiPhrases+juzFiveRoutingKeepsNeighboringRangesUnchanged
+```
 
 ## What was checked
 
