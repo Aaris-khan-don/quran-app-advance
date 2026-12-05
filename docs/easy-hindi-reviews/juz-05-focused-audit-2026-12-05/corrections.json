@@ -1,0 +1,2249 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "baselineCommit": "95b67fef0f83d72e354d18587353e4b4fa6b6454",
+  "scope": {
+    "juz": 5,
+    "firstRef": "4:24",
+    "lastRef": "4:147",
+    "ayahs": 124,
+    "bodyWords": 2579
+  },
+  "counts": {
+    "changedAyahs": 40,
+    "changedMeaningOrNoteRecords": 58,
+    "meaningfulChangedSelections": 48
+  },
+  "countNote": "Categories overlap; they are not additive counts of distinct defects.",
+  "originalMainHindiAndSummariesPreserved": true,
+  "originalAuthoredClauseSentencesPreserved": true,
+  "fragmentNote": "Fragments follow displayed Hindi order and preserve punctuation/spacing. Splitting an existing span can change this representation without changing selected letters; verify.py compares significant character positions.",
+  "corrections": [
+    {
+      "ref": "4:28",
+      "reasons": [
+        {
+          "words": [
+            5
+          ],
+          "reason": "The local possessive rendering तुम्हारा was also presented as the base of عَنكُمْ; distinguish the preposition-plus-pronoun from the idiom about removing a burden."
+        }
+      ],
+      "beforeSourceRowSha256": "22509d60c95ba508083ab03b7f596b8058cbf8cb42590a2bb91a2c99adf54751",
+      "afterSourceRowSha256": "b8337ce343ee0e32602190e6cdbd29cbe972b41d7bc0f1ccfa44f0a6da26a787",
+      "wordChanges": [
+        {
+          "word": 5,
+          "arabic": "عَنكُمْ",
+          "beforeFragments": [
+            "तुम्हारा "
+          ],
+          "afterFragments": [
+            "तुम्हारा "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "तुम्हारा",
+              "after": "तुम पर से"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: तुम्हारा।",
+              "after": "عَنكُمْ में तुमसे या तुम पर से का संबंध है। यहाँ बोझ हटाने की बात को सहज हिंदी में तुम्हारा बोझ हल्का करे कहा गया है। तुम्हारा इसका हर जगह का अर्थ नहीं है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:29",
+      "reasons": [
+        {
+          "words": [
+            17
+          ],
+          "reason": "The kill verb selected and taught only लो, losing its lexical action; share the existing जानें while preserving the independent negative and object owner."
+        }
+      ],
+      "beforeSourceRowSha256": "be630833ae9fc7ed0ef8c806f829864bdaf45b983c7a721f26d2c43d5167962e",
+      "afterSourceRowSha256": "9898b46222408651a0559229fb8a30f92cf8805e5fb7924cb686f8b12cf7ae86",
+      "wordChanges": [
+        {
+          "word": 17,
+          "arabic": "تَقْتُلُوٓا۟",
+          "beforeFragments": [
+            "लो।"
+          ],
+          "afterFragments": [
+            "जानें ",
+            "लो।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "लो",
+              "after": "क़त्ल करो"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "लो",
+              "after": "जानें लो"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: लो।",
+              "after": "تَقْتُلُوا में जान लेने की क्रिया है। हिंदी में अपनी जानें मत लो कहा गया है, इसलिए जानें और लो मिलकर इस क्रिया को पूरा करते हैं। रोकने वाला मत अलग अरबी शब्द से है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:30",
+      "reasons": [
+        {
+          "words": [
+            4
+          ],
+          "reason": "The two coordinated adverbial motives share the single written से; include it in ज़्यादती से without taking the conjunction or ज़ुल्म."
+        }
+      ],
+      "beforeSourceRowSha256": "1ea79db4cdea0a1b0759704a6cc78226707df47fdb84c476ed0e62a126ffcfdb",
+      "afterSourceRowSha256": "2f3f99156b70d5798dab318bc589915423848923c208f86d82da6becaec81e04",
+      "wordChanges": [
+        {
+          "word": 4,
+          "arabic": "عُدْوَٰنًا",
+          "beforeFragments": [
+            "ज़्यादती "
+          ],
+          "afterFragments": [
+            "ज़्यादती ",
+            "से "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "ज़्यादती",
+              "after": "ज़्यादती से"
+            },
+            "contextMeaning": {
+              "before": "ज़्यादती",
+              "after": "ज़्यादती से"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: ज़्यादती।",
+              "after": "यहाँ इस शब्द का मतलब है: ज़्यादती से।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:38",
+      "reasons": [
+        {
+          "words": [
+            12,
+            15
+          ],
+          "reason": "The relative وَمَن was reduced to और and its relative realization was assigned wholly to لَهُ. Share जिसका and distinguish the literal pronominal base of لَهُ."
+        }
+      ],
+      "beforeSourceRowSha256": "1b4a9efc3cc09f1171e23128b2a596c97a79bd26df98f6bb3c9f947d66a6d805",
+      "afterSourceRowSha256": "ee7d7f3dcdc892c63531729ad3d998ae09351919a6ba9637a2d643e94e16923a",
+      "wordChanges": [
+        {
+          "word": 12,
+          "arabic": "وَمَن",
+          "beforeFragments": [
+            "और "
+          ],
+          "afterFragments": [
+            "और ",
+            "जिसका "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और",
+              "after": "और जो"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "और",
+              "after": "और जिसका"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और।",
+              "after": "وَمَن में और के साथ जो व्यक्ति का संबंध भी है। हिंदी में यह और जिसका साथी शैतान हो बनता है, इसलिए जिसका दोनों जुड़े अरबी संबंधों को दिखाता है।"
+            }
+          }
+        },
+        {
+          "word": 15,
+          "arabic": "لَهُۥ",
+          "beforeFragments": [
+            "जिसका "
+          ],
+          "afterFragments": [
+            "जिसका "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "जिसका",
+              "after": "उसके लिए"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: जिसका।",
+              "after": "لَهُ उसी व्यक्ति की ओर लौटता है जिसका साथी शैतान है। अरबी में उसके लिए साथी होने का संबंध है; सहज हिंदी इसे जिसका साथी कहती है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:39",
+      "reasons": [
+        {
+          "words": [
+            5
+          ],
+          "reason": "The preposition in بِٱللَّهِ is written once after the coordinated Last Day phrase; share only पर with अल्लाह."
+        }
+      ],
+      "beforeSourceRowSha256": "2832f4b3a00778262714ecff1746010ae718e3c23aba56af1f6b0be23fd7a875",
+      "afterSourceRowSha256": "0f9e7b79b98993645b761e63df323bb3b84db7e8f2b3732c3bdb4b4557557420",
+      "wordChanges": [
+        {
+          "word": 5,
+          "arabic": "بِٱللَّهِ",
+          "beforeFragments": [
+            "अल्लाह "
+          ],
+          "afterFragments": [
+            "अल्लाह ",
+            "पर "
+          ],
+          "meaningAndNoteChanges": {
+            "contextMeaning": {
+              "before": "अल्लाह",
+              "after": "अल्लाह पर"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:43",
+      "reasons": [
+        {
+          "words": [
+            42,
+            43
+          ],
+          "reason": "The coordinated face/hand expressions share the written possessive अपने and postposition पर; each attached तुम-plural body-part expression should retain its complete local meaning."
+        }
+      ],
+      "beforeSourceRowSha256": "4f868fd55757016e9549ca56830121e780fa07bf336a79f5c6f6c985e50351ad",
+      "afterSourceRowSha256": "89778d493753c2bd0db721173d9f2796de67f3e08fc1995968e191ed814e354e",
+      "wordChanges": [
+        {
+          "word": 42,
+          "arabic": "بِوُجُوهِكُمْ",
+          "beforeFragments": [
+            "अपने चेहरों "
+          ],
+          "afterFragments": [
+            "अपने",
+            " चेहरों ",
+            "पर "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "अपने चेहरों",
+              "after": "अपने चेहरों पर"
+            },
+            "contextMeaning": {
+              "before": "अपने चेहरों",
+              "after": "अपने चेहरों पर"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: अपने चेहरों।",
+              "after": "यहाँ इस शब्द का मतलब है: अपने चेहरों पर।"
+            }
+          }
+        },
+        {
+          "word": 43,
+          "arabic": "وَأَيْدِيكُمْ",
+          "beforeFragments": [
+            "और हाथों पर "
+          ],
+          "afterFragments": [
+            "अपने",
+            "और हाथों ",
+            "पर "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और हाथों पर",
+              "after": "और अपने हाथों पर"
+            },
+            "contextMeaning": {
+              "before": "और हाथों पर",
+              "after": "और अपने हाथों पर"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और हाथों पर।",
+              "after": "यहाँ इस शब्द का मतलब है: और अपने हाथों पर।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:46",
+      "reasons": [
+        {
+          "words": [
+            10,
+            24
+          ],
+          "reason": "Both first-person plural verbs share the written हमने with the preceding heard verb, anchored to their distinct disobedient/obedient quoted clauses."
+        }
+      ],
+      "beforeSourceRowSha256": "73f6dae106eb601053e18c2385def1b4a3450600f0f3b06a2dc45136211eab72",
+      "afterSourceRowSha256": "058e4511378e988fd076b5ec5268517cc704d4f998e8008ae51aa0d848c26197",
+      "wordChanges": [
+        {
+          "word": 10,
+          "arabic": "وَعَصَيْنَا",
+          "beforeFragments": [
+            "और नहीं माना; "
+          ],
+          "afterFragments": [
+            "हमने",
+            "और नहीं माना; "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और नहीं माना",
+              "after": "और हमने नहीं माना"
+            },
+            "contextMeaning": {
+              "before": "और नहीं माना",
+              "after": "और हमने नहीं माना"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और नहीं माना।",
+              "after": "यहाँ इस शब्द का मतलब है: और हमने नहीं माना।"
+            }
+          }
+        },
+        {
+          "word": 24,
+          "arabic": "وَأَطَعْنَا",
+          "beforeFragments": [
+            "और माना; "
+          ],
+          "afterFragments": [
+            "हमने",
+            "और माना; "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और माना",
+              "after": "और हमने माना"
+            },
+            "contextMeaning": {
+              "before": "और माना",
+              "after": "और हमने माना"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और माना।",
+              "after": "यहाँ इस शब्द का मतलब है: और हमने माना।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:47",
+      "reasons": [
+        {
+          "words": [
+            16,
+            20,
+            22
+          ],
+          "reason": "Restore the first-person actor and the face object to the turning verb; the second curse verb was reduced to किया था, so share its already-written lexical action and explain the ellipsis."
+        }
+      ],
+      "beforeSourceRowSha256": "afc18f7744a90cd5dea4ab3405610fa6002b4ed55b86b659b548c8207ab534d7",
+      "afterSourceRowSha256": "ab8f073385c7e8b480e42fec55a6ae2a8f3d29ccf3256d04a76e8684dd1691e2",
+      "wordChanges": [
+        {
+          "word": 16,
+          "arabic": "فَنَرُدَّهَا",
+          "beforeFragments": [
+            "फेर दें, "
+          ],
+          "afterFragments": [
+            "चेहरे ",
+            "हम",
+            "फेर दें, "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "फेर दें",
+              "after": "तो हम उन्हें फेर दें"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "फेर दें",
+              "after": "हम चेहरे फेर दें"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: फेर दें।",
+              "after": "فَنَرُدَّهَا में हम और उन्हें दोनों जुड़े हैं; उन्हें से पहले बताए चेहरे मुराद हैं। हिंदी के चेहरे और हम उसी क्रिया के साथ भी जुड़े हैं।"
+            }
+          }
+        },
+        {
+          "word": 20,
+          "arabic": "نَلْعَنَهُمْ",
+          "beforeFragments": [
+            "उन्हें अपनी रहमत से दूर कर दें "
+          ],
+          "afterFragments": [
+            "हम",
+            "उन्हें ",
+            "अपनी रहमत से दूर",
+            " कर दें "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "उन्हें अपनी रहमत से दूर कर दें",
+              "after": "हम उन्हें अपनी रहमत से दूर कर दें"
+            },
+            "contextMeaning": {
+              "before": "उन्हें अपनी रहमत से दूर कर दें",
+              "after": "हम उन्हें अपनी रहमत से दूर कर दें"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: उन्हें अपनी रहमत से दूर कर दें।",
+              "after": "यहाँ इस शब्द का मतलब है: हम उन्हें अपनी रहमत से दूर कर दें।"
+            }
+          }
+        },
+        {
+          "word": 22,
+          "arabic": "لَعَنَّآ",
+          "beforeFragments": [
+            "किया था।"
+          ],
+          "afterFragments": [
+            "हम",
+            "अपनी रहमत से दूर",
+            "किया था।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "किया था",
+              "after": "हमने रहमत से दूर किया"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "किया था",
+              "after": "हमने अपनी रहमत से दूर किया था"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: किया था।",
+              "after": "لَعَنَّا में हमने लानत की का अर्थ है। सहज हिंदी में पहले लिखे अपनी रहमत से दूर को दोहराए बिना किया था कहा गया है; किया था को अकेले इस शब्द का अर्थ न समझें।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:51",
+      "reasons": [
+        {
+          "words": [
+            10
+          ],
+          "reason": "Complete the explicit bi-preposition by sharing the written पर after the coordinated object."
+        }
+      ],
+      "beforeSourceRowSha256": "fd55d472f2d7da61b2d248c1f76b0940b8ced6844dafd3c96d71c32853fcf555",
+      "afterSourceRowSha256": "f5a005f0d6c72e20b1ed7802dc7a9a4ed7b4527bc049bfdb0b4f5d92852afe8e",
+      "wordChanges": [
+        {
+          "word": 10,
+          "arabic": "بِٱلْجِبْتِ",
+          "beforeFragments": [
+            "मूर्तियों "
+          ],
+          "afterFragments": [
+            "मूर्तियों ",
+            "पर "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "मूर्तियों",
+              "after": "मूर्तियों पर"
+            },
+            "contextMeaning": {
+              "before": "मूर्तियों",
+              "after": "मूर्तियों पर"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: मूर्तियों।",
+              "after": "यहाँ इस शब्द का मतलब है: मूर्तियों पर।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:52",
+      "reasons": [
+        {
+          "words": [
+            3
+          ],
+          "reason": "The curse verb has an attached plural object, realized by the relative जिन्हें; include it without changing the relative word primary owner."
+        }
+      ],
+      "beforeSourceRowSha256": "65bf6a02dc640d365929395d5fc6d99d68f0fccd3c051f4dd7647d91eb1a31ef",
+      "afterSourceRowSha256": "0ff326661f0185b0fcd70dd006bc8c1b0689c95f46be28def6f0aba52c63b605",
+      "wordChanges": [
+        {
+          "word": 3,
+          "arabic": "لَعَنَهُمُ",
+          "beforeFragments": [
+            "अपनी रहमत से दूर कर दिया।"
+          ],
+          "afterFragments": [
+            "जिन्हें ",
+            "अपनी रहमत से दूर कर दिया।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "अपनी रहमत से दूर कर दिया",
+              "after": "उन्हें रहमत से दूर किया"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "अपनी रहमत से दूर कर दिया",
+              "after": "जिन्हें अपनी रहमत से दूर कर दिया"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: अपनी रहमत से दूर कर दिया।",
+              "after": "لَعَنَهُم में उन्हें भी जुड़ा है। हिंदी में वही लोग जिन्हें से बताए गए हैं; जिन्हें और रहमत से दूर करने की पूरी बात इसी क्रिया से भी जुड़ती है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:54",
+      "reasons": [
+        {
+          "words": [
+            16
+          ],
+          "reason": "Include the written first-person actor in the second coordinated gave-them verb; the actor is already written once for both clauses."
+        }
+      ],
+      "beforeSourceRowSha256": "00e3422ecef7382826516c15eeafc8d969910a1d19d0f73d95297de33514ee7c",
+      "afterSourceRowSha256": "ed2f2aa73a197dfe48181de273b86f0c2f57954e5672c4d8a7ce86f4324300b6",
+      "wordChanges": [
+        {
+          "word": 16,
+          "arabic": "وَءَاتَيْنَٰهُم",
+          "beforeFragments": [
+            "और उन्हें ",
+            "दी थी।"
+          ],
+          "afterFragments": [
+            "हम ",
+            "और उन्हें ",
+            "दी थी।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और उन्हें दी थी",
+              "after": "और हमने उन्हें दिया"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "और उन्हें दी थी",
+              "after": "और हमने उन्हें दी थी"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और उन्हें दी थी।",
+              "after": "وَآتَيْنَاهُم में हमने और उन्हें दोनों हैं। हिंदी में पहले लिखा हम, दे चुके हैं और दी थी दोनों क्रियाओं का करने वाला है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:59",
+      "reasons": [
+        {
+          "words": [
+            22
+          ],
+          "reason": "Complete بِٱللَّهِ with the shared written पर in the belief clause, not the earlier अल्लाह occurrence in the referral clause."
+        }
+      ],
+      "beforeSourceRowSha256": "c76b65ddcc9258265ce3e1c5c239d8c0506068ce7cbd2b5cd2b1d900dedb518a",
+      "afterSourceRowSha256": "5e536d57e7696ce14de5fbe494c6868df0c10c5f4a5de76c3f8e84a1ce754012",
+      "wordChanges": [
+        {
+          "word": 22,
+          "arabic": "بِٱللَّهِ",
+          "beforeFragments": [
+            "अल्लाह "
+          ],
+          "afterFragments": [
+            "अल्लाह ",
+            "पर "
+          ],
+          "meaningAndNoteChanges": {
+            "contextMeaning": {
+              "before": "अल्लाह",
+              "after": "अल्लाह पर"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:60",
+      "reasons": [
+        {
+          "words": [
+            28
+          ],
+          "reason": "The mislead-them verb only selected उन्हें ले जाए; include the written lexical misdirection भटकाकर shared with its cognate noun."
+        }
+      ],
+      "beforeSourceRowSha256": "c1466750200b6699d5edac96a689b7f966159c3e0e7da2a7bdea36b6471a60e9",
+      "afterSourceRowSha256": "705ee9042bd92733b85283f0ae2aa141b3272258ce7fd9e2fa3589b60767f88d",
+      "wordChanges": [
+        {
+          "word": 28,
+          "arabic": "يُضِلَّهُمْ",
+          "beforeFragments": [
+            "उन्हें ",
+            "ले जाए।"
+          ],
+          "afterFragments": [
+            "उन्हें ",
+            "भटकाकर ",
+            "ले जाए।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "उन्हें ले जाए",
+              "after": "उन्हें भटका दे"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "उन्हें ले जाए",
+              "after": "उन्हें भटकाकर ले जाए"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: उन्हें ले जाए।",
+              "after": "يُضِلَّهُمْ में लोगों को भटकाने की क्रिया है। हिंदी का भटकाकर क्रिया और उसके साथ आए भटकाव वाले शब्द दोनों का अर्थ दिखाता है; केवल ले जाए से बात पूरी नहीं होती।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:63",
+      "reasons": [
+        {
+          "words": [
+            7,
+            16
+          ],
+          "reason": "Restore the hearts possessive shown by जिनके, and distinguish the effective/reaching adjective from the local finite-verb rendering पहुँच जाए."
+        }
+      ],
+      "beforeSourceRowSha256": "8ab9b80a54b0e14311b7634898e2045fb79575dadfb7bf17e907ebf3c77b99a3",
+      "afterSourceRowSha256": "a233e4b6a00e048e1296d2c88510cc18b1c493e10636d45a06a7efe58137dd3b",
+      "wordChanges": [
+        {
+          "word": 7,
+          "arabic": "قُلُوبِهِمْ",
+          "beforeFragments": [
+            "दिलों "
+          ],
+          "afterFragments": [
+            "जिनके ",
+            "दिलों "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "दिलों",
+              "after": "उनके दिल"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "दिलों",
+              "after": "जिनके दिलों"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: दिलों।",
+              "after": "قُلُوبِهِم में दिलों के साथ उनका संबंध भी है। हिंदी में जिनके उन्हीं लोगों की ओर इशारा करता है, इसलिए उसे दिलों के साथ भी पढ़ो।"
+            }
+          }
+        },
+        {
+          "word": 16,
+          "arabic": "بَلِيغًا",
+          "beforeFragments": [
+            "पहुँच जाए।"
+          ],
+          "afterFragments": [
+            "पहुँच जाए।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "पहुँच जाए",
+              "after": "गहरा असर करने वाली"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: पहुँच जाए।",
+              "after": "بَلِيغًا बात के गहरे असर को बताता है। यहाँ सहज हिंदी में बात को उनके दिल तक पहुँच जाए कहा गया है; यह केवल जगह तक पहुँचने की क्रिया नहीं है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:64",
+      "reasons": [
+        {
+          "words": [
+            1
+          ],
+          "reason": "The negation in وَمَا had disappeared from the tap meaning and ownership; share the exclusive-purpose Hindi realization with إِلَّا, retaining the literal negative base and explanatory note."
+        }
+      ],
+      "beforeSourceRowSha256": "9f1e8b902dd6a6fca9480176bebd79f5135968993e6b68b298e3175eda47ec6f",
+      "afterSourceRowSha256": "8575a7c4c78fc54aef1055a9ec5a370937d6ef80e436c1596de8a4c74299a236",
+      "wordChanges": [
+        {
+          "word": 1,
+          "arabic": "وَمَآ",
+          "beforeFragments": [
+            "और "
+          ],
+          "afterFragments": [
+            "और ",
+            "इसीलिए "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और",
+              "after": "और नहीं"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "और",
+              "after": "और … इसीलिए"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और।",
+              "after": "وَمَا में नकार है। यहाँ आगे के إِلَّا के साथ किसी रसूल को नहीं भेजा सिवाय इस मकसद के वाली बात सहज हिंदी में हर रसूल को इसीलिए भेजा बनती है। इसलिए इसीलिए पर दोनों का संबंध है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:66",
+      "reasons": [
+        {
+          "words": [
+            3
+          ],
+          "reason": "The decree verb contains its first-person plural actor; share the existing हमने with the introductory particle that already carries it."
+        }
+      ],
+      "beforeSourceRowSha256": "18ec5f5f632bbfc39ef908d31e2243adb437f9115815370ce56c1602429cf3be",
+      "afterSourceRowSha256": "03c7fa8ab7d3884d34171fe506e492762bfc096b98112b1396d14dfa23f03ffc",
+      "wordChanges": [
+        {
+          "word": 3,
+          "arabic": "كَتَبْنَا",
+          "beforeFragments": [
+            "हुक्म दिया होता "
+          ],
+          "afterFragments": [
+            "हमने ",
+            "हुक्म दिया होता "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "हुक्म दिया होता",
+              "after": "हमने हुक्म दिया होता"
+            },
+            "contextMeaning": {
+              "before": "हुक्म दिया होता",
+              "after": "हमने हुक्म दिया होता"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: हुक्म दिया होता।",
+              "after": "यहाँ इस शब्द का मतलब है: हमने हुक्म दिया होता।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:69",
+      "reasons": [
+        {
+          "words": [
+            7,
+            10
+          ],
+          "reason": "Restore the relative continuation जिन to ٱلَّذِينَ without stealing पर from عَلَيْهِم; explain the literal pronominal base."
+        }
+      ],
+      "beforeSourceRowSha256": "99eea9dbe0cf99c6d1d62def21fe66a50f0449e0f037f92e9d79a165b8f3a168",
+      "afterSourceRowSha256": "e4698aeb2b17e7a6e1e01233c5a7b1416eea47f6c6d4b7a0d84d3d6ff9ff31a6",
+      "wordChanges": [
+        {
+          "word": 7,
+          "arabic": "ٱلَّذِينَ",
+          "beforeFragments": [
+            "उन लोगों "
+          ],
+          "afterFragments": [
+            "उन लोगों ",
+            "जिन"
+          ],
+          "meaningAndNoteChanges": {
+            "contextMeaning": {
+              "before": "उन लोगों",
+              "after": "उन लोगों … जिन"
+            }
+          }
+        },
+        {
+          "word": 10,
+          "arabic": "عَلَيْهِم",
+          "beforeFragments": [
+            "जिन पर "
+          ],
+          "afterFragments": [
+            "जिन",
+            " पर "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "जिन पर",
+              "after": "उन पर"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: जिन पर।",
+              "after": "عَلَيْهِم उन्हीं लोगों की ओर लौटता है जिन पर इनाम हुआ। सहज हिंदी में यह जिन पर बनता है; जिन का संबंध पहले के ٱلَّذِينَ से भी है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:72",
+      "reasons": [
+        {
+          "words": [
+            12
+          ],
+          "reason": "The generic lexicon base पर dropped the first-person suffix; retain the already-correct contextual selection मुझ पर and make the base precise."
+        }
+      ],
+      "beforeSourceRowSha256": "bafc0acea5ec657ae89296c6bca016a1859486a49e180c031cdd1dc41becf884",
+      "afterSourceRowSha256": "c0d09a881ceaaf5c134254fe45ec53b5455cd305f836390a3364cd47b0342c47",
+      "wordChanges": [
+        {
+          "word": 12,
+          "arabic": "عَلَىَّ",
+          "beforeFragments": [
+            "मुझ पर "
+          ],
+          "afterFragments": [
+            "मुझ पर "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "पर",
+              "after": "मुझ पर"
+            },
+            "baseMeaningSource": {
+              "before": "lexicon",
+              "after": "editorial"
+            },
+            "teacherNote": {
+              "before": "इसका हिंदी रूप वाक्य के रिश्ते के हिसाब से पर या के ज़िम्मे हो सकता है।",
+              "after": "عَلَىَّ में पर के साथ मेरी ओर लौटने वाला सर्वनाम जुड़ा है। यहाँ बोलने वाला अपने ऊपर हुई मेहरबानी का दावा कर रहा है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:73",
+      "reasons": [
+        {
+          "words": [
+            10,
+            14,
+            16
+          ],
+          "reason": "Complete the two-sided between relation, the first-person was verb, and the attain-success verb with the existing shared बीच, मैं and कामयाबी."
+        }
+      ],
+      "beforeSourceRowSha256": "4e2f2cc0076a86902f3aa2544de9223dba6fada689a8a28ef47554957dcaea67",
+      "afterSourceRowSha256": "2d67980dbe3f5491b6af9d624ac87aaf519dd710cab9b0587165012c01f08a00",
+      "wordChanges": [
+        {
+          "word": 10,
+          "arabic": "بَيْنَكُمْ",
+          "beforeFragments": [
+            "तुम्हारे "
+          ],
+          "afterFragments": [
+            "तुम्हारे ",
+            "बीच "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "तुम्हारे",
+              "after": "तुम्हारे बीच"
+            },
+            "contextMeaning": {
+              "before": "तुम्हारे",
+              "after": "तुम्हारे बीच"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: तुम्हारे।",
+              "after": "यहाँ इस शब्द का मतलब है: तुम्हारे बीच।"
+            }
+          }
+        },
+        {
+          "word": 14,
+          "arabic": "كُنتُ",
+          "beforeFragments": [
+            "होता, "
+          ],
+          "afterFragments": [
+            "मैं ",
+            "होता, "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "होता",
+              "after": "मैं होता"
+            },
+            "contextMeaning": {
+              "before": "होता",
+              "after": "मैं होता"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: होता।",
+              "after": "यहाँ इस शब्द का मतलब है: मैं होता।"
+            }
+          }
+        },
+        {
+          "word": 16,
+          "arabic": "فَأَفُوزَ",
+          "beforeFragments": [
+            "तो ",
+            "पा लेता।"
+          ],
+          "afterFragments": [
+            "मैं ",
+            "तो ",
+            "कामयाबी ",
+            "पा लेता।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "तो पा लेता",
+              "after": "तो मैं कामयाब होता"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "तो पा लेता",
+              "after": "तो मैं कामयाबी पा लेता"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: तो पा लेता।",
+              "after": "فَأَفُوزَ में मेरे कामयाब होने की क्रिया है। हिंदी में पहले आया मैं और बाद का कामयाबी पा लेता मिलकर यह अर्थ पूरा करते हैं।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:77",
+      "reasons": [
+        {
+          "words": [
+            4,
+            6
+          ],
+          "reason": "Restore the relative continuation जिन to ٱلَّذِينَ while preserving the primary owner for जिनसे and explaining its local pronominal base."
+        }
+      ],
+      "beforeSourceRowSha256": "9978cbcdfc43451f280807749813eac3966649953e15407aba2e234260adfc4a",
+      "afterSourceRowSha256": "511b75a1c9b1b5b163510923e86ceb12e656c1a4bc9ecd8f57781cdf7f1aa3f8",
+      "wordChanges": [
+        {
+          "word": 4,
+          "arabic": "ٱلَّذِينَ",
+          "beforeFragments": [
+            "उन्हें "
+          ],
+          "afterFragments": [
+            "उन्हें ",
+            "जिन"
+          ],
+          "meaningAndNoteChanges": {
+            "contextMeaning": {
+              "before": "उन्हें",
+              "after": "उन्हें … जिन"
+            }
+          }
+        },
+        {
+          "word": 6,
+          "arabic": "لَهُمْ",
+          "beforeFragments": [
+            "जिनसे "
+          ],
+          "afterFragments": [
+            "जिन",
+            "से "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "जिनसे",
+              "after": "उनसे"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: जिनसे।",
+              "after": "لَهُمْ उन्हीं लोगों की ओर लौटता है जिनसे कहा गया था। हिंदी में जिनसे का जिन, पहले के ٱلَّذِينَ से जुड़ा संबंध भी दिखाता है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:78",
+      "reasons": [
+        {
+          "words": [
+            6
+          ],
+          "reason": "The second second-person plural being verb shares the one written तुम in the same conditional sentence."
+        }
+      ],
+      "beforeSourceRowSha256": "62c585d663b817e9ed7e80dd763d56116684a5a045aa3a466c743a577eec95c3",
+      "afterSourceRowSha256": "99d637bbef09fae93e7972ef0b5d06ca25ab6696e8729af0d0d135396e7d10c6",
+      "wordChanges": [
+        {
+          "word": 6,
+          "arabic": "كُنتُمْ",
+          "beforeFragments": [
+            "हो।"
+          ],
+          "afterFragments": [
+            "तुम",
+            "हो।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "हो",
+              "after": "तुम हो"
+            },
+            "contextMeaning": {
+              "before": "हो",
+              "after": "तुम हो"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: हो।",
+              "after": "यहाँ इस शब्द का मतलब है: तुम हो।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:85",
+      "reasons": [
+        {
+          "words": [
+            2,
+            10
+          ],
+          "reason": "Both intercede verbs were reduced to करे; share each separately written सिफारिश with its own verb without mixing good and evil recommendation clauses."
+        }
+      ],
+      "beforeSourceRowSha256": "1a8c5eefd81285a08807ee5b74ec3f9d9846b8bafe85064b3f78220bda67256d",
+      "afterSourceRowSha256": "2501b782efedcb06e31ab5592474661603569807bc515703f32588942a76aff5",
+      "wordChanges": [
+        {
+          "word": 2,
+          "arabic": "يَشْفَعْ",
+          "beforeFragments": [
+            "करे, "
+          ],
+          "afterFragments": [
+            "सिफारिश ",
+            "करे, "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "करे",
+              "after": "सिफारिश करे"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "करे",
+              "after": "सिफारिश करे"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: करे।",
+              "after": "يَشْفَعْ में सिफारिश करने की पूरी क्रिया है। आगे शफ़ाअत और अच्छी उसका प्रकार बताते हैं। हिंदी में सिफारिश एक बार लिखी है और क्रिया के साथ भी जुड़ती है।"
+            }
+          }
+        },
+        {
+          "word": 10,
+          "arabic": "يَشْفَعْ",
+          "beforeFragments": [
+            "करे, "
+          ],
+          "afterFragments": [
+            "सिफारिश ",
+            "करे, "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "करे",
+              "after": "सिफारिश करे"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "करे",
+              "after": "सिफारिश करे"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: करे।",
+              "after": "यहाँ भी يَشْفَعْ सिफारिश करने की क्रिया है; इस बार आगे बुरी सिफारिश की बात है। दूसरी लिखी सिफारिश को इसी दूसरी क्रिया के साथ पढ़ो।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:86",
+      "reasons": [
+        {
+          "words": [
+            2
+          ],
+          "reason": "The passive greeting verb was reduced to an empty किया जाए; share the existing greeting noun while retaining its primary owner.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:86:2)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "535619deebd9b35431b92bf174a99ca04f983db0398f92a37d62909562ed12a9",
+      "afterSourceRowSha256": "ec8ca0e9a8f91092d3f21deaf4ccd1de9d0ff9093960e7802b16f17186fe105b",
+      "wordChanges": [
+        {
+          "word": 2,
+          "arabic": "حُيِّيتُم",
+          "beforeFragments": [
+            "तुम्हें ",
+            "किया जाए, "
+          ],
+          "afterFragments": [
+            "तुम्हें ",
+            "सलाम ",
+            "किया जाए, "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "तुम्हें किया जाए",
+              "after": "तुम्हें सलाम किया जाए"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "तुम्हें किया जाए",
+              "after": "तुम्हें सलाम किया जाए"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: तुम्हें किया जाए।",
+              "after": "حُيِّيتُم में तुम्हें अभिवादन किए जाने का अर्थ है। यहाँ वह अभिवादन सलाम है; हिंदी का एक बार लिखा सलाम क्रिया और بِتَحِيَّةٍ दोनों को स्पष्ट करता है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:89",
+      "reasons": [
+        {
+          "words": [
+            20
+          ],
+          "reason": "Restore the explicitly realized plural object for وَاقْتُلُوهُمْ; do not include the locating word जहाँ.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "3cf01fd6fe10a823d11c852c3fc75568c96f4ab51d06416c66ee896352dd2e35",
+      "afterSourceRowSha256": "082d8ad8ec672ab86bc607d8eeddd8a494b1489c6ea0e802a0be66058788d9fa",
+      "wordChanges": [
+        {
+          "word": 20,
+          "arabic": "وَٱقْتُلُوهُمْ",
+          "beforeFragments": [
+            "और ",
+            "मार डालो।"
+          ],
+          "afterFragments": [
+            "और ",
+            "उन्हें ",
+            "मार डालो।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और मार डालो",
+              "after": "और उन्हें मार डालो"
+            },
+            "contextMeaning": {
+              "before": "और मार डालो",
+              "after": "और उन्हें मार डालो"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और मार डालो।",
+              "after": "इस क्रिया का हुम उसी समूह का कर्म है। हिंदी में जहाँ उन्हें पाओ का उन्हें, मार डालो के कर्म को भी व्यक्त करता है। आयत 4:90 में दिए अपवाद भी साथ पढ़ो।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:90",
+      "reasons": [
+        {
+          "words": [
+            7
+          ],
+          "reason": "The second between-relation lost बीच because Hindi writes the shared postposition once.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:90:7)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "60c3537ca3a4c5dc9b896a75c2c97c70578b1e8ead44dd56367ac8b32a16182b",
+      "afterSourceRowSha256": "e5d4062e08e529fd6f4e7224c3ebfc48801f68508b7015f65d83d0f59154460f",
+      "wordChanges": [
+        {
+          "word": 7,
+          "arabic": "وَبَيْنَهُم",
+          "beforeFragments": [
+            "जिनके और "
+          ],
+          "afterFragments": [
+            "जिनके और ",
+            "बीच "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "जिनके और",
+              "after": "और उनके बीच"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "जिनके और",
+              "after": "जिनके और … बीच"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: जिनके और।",
+              "after": "وَبَيْنَهُم में और उनके बीच का अर्थ है। हिंदी में जिनके और तुम्हारे बीच कहने पर बीच दोनों पक्षों के लिए एक ही बार लिखा है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:91",
+      "reasons": [
+        {
+          "words": [
+            24
+          ],
+          "reason": "Restore the explicitly written object pronoun shared by the locating and consequent actions.",
+          "primaryVerificationUrls": []
+        },
+        {
+          "words": [
+            16
+          ],
+          "reason": "Replace the concatenated popup न न न with the negative meaning and explain the unchanged three-span scope.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "5b78548100a48c906d3aded51d536cd6044e24204e39d82e9bc08152e2a3e198",
+      "afterSourceRowSha256": "d71747ad061a5f0ccd37c8269a8c3e070ea48c5abe80db097342fef0bceeef74",
+      "wordChanges": [
+        {
+          "word": 16,
+          "arabic": "لَّمْ",
+          "beforeFragments": [
+            "न ",
+            "न ",
+            "न "
+          ],
+          "afterFragments": [
+            "न ",
+            "न ",
+            "न "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaningSource": {
+              "before": "lexicon",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "न न न",
+              "after": "नहीं"
+            },
+            "teacherNote": {
+              "before": "यह काम के न होने की बात बताता है।",
+              "after": "لَمْ का नकार आगे की तीन जुड़ी क्रियाओं पर लागू है: अलग न रहें, अमन का प्रस्ताव न दें और हाथ न रोकें। हिंदी में न तीन बार लिखा है; इससे अरबी शब्द का अलग अर्थ न न न नहीं बन जाता।"
+            }
+          }
+        },
+        {
+          "word": 24,
+          "arabic": "وَٱقْتُلُوهُمْ",
+          "beforeFragments": [
+            "और ",
+            "मार डालो।"
+          ],
+          "afterFragments": [
+            "और ",
+            "उन्हें ",
+            "मार डालो।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और मार डालो",
+              "after": "और उन्हें मार डालो"
+            },
+            "contextMeaning": {
+              "before": "और मार डालो",
+              "after": "और उन्हें मार डालो"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और मार डालो।",
+              "after": "क्रिया में जुड़ा हुम उसी बताए हुए समूह का कर्म है। हिंदी में जहाँ उन्हें पा लो का उन्हें, मार डालो में भी समझा जाता है। इसी आयत की शर्तें पूरी पढ़ो।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:92",
+      "reasons": [
+        {
+          "words": [
+            38
+          ],
+          "reason": "Complete the first between-relation by sharing the single written बीच.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:92:38)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "b19ad110ab857e0a81378d08df7393cc0e5759ce454a737197dc7cc397fee273",
+      "afterSourceRowSha256": "31ceffc0eedd4d794c6073a2f7203b164dafc34f7214cdc155e5af2d098b5679",
+      "wordChanges": [
+        {
+          "word": 38,
+          "arabic": "بَيْنَكُمْ",
+          "beforeFragments": [
+            "कि तुम्हारे "
+          ],
+          "afterFragments": [
+            "कि तुम्हारे ",
+            "बीच "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "कि तुम्हारे",
+              "after": "तुम्हारे बीच"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "कि तुम्हारे",
+              "after": "कि तुम्हारे … बीच"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: कि तुम्हारे।",
+              "after": "بَيْنَكُمْ का अर्थ तुम्हारे बीच है। हिंदी में तुम्हारे और उनके बीच में बीच दोनों पक्षों के साथ जुड़ा है; कि वाक्य को जोड़ने का हिंदी ढंग है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:95",
+      "reasons": [
+        {
+          "words": [
+            13,
+            18
+          ],
+          "reason": "The two بِأَمْوَالِهِمْ selections omitted the shared instrumental लगाकर while the adjacent lives phrase retained it.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "8de1104b69ea24666a91b278871f538b2600ae1a63e135b9aef0e50017326d2f",
+      "afterSourceRowSha256": "d6e17eaea7b4d9972fbcb8ba832059395c796793ac379abcfd5691b8eecec844",
+      "wordChanges": [
+        {
+          "word": 13,
+          "arabic": "بِأَمْوَٰلِهِمْ",
+          "beforeFragments": [
+            "अपने माल "
+          ],
+          "afterFragments": [
+            "अपने माल ",
+            "लगाकर "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "अपने माल",
+              "after": "अपने माल के साथ"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "अपने माल",
+              "after": "अपने माल लगाकर"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: अपने माल।",
+              "after": "बि यहाँ साधन बताता है। हिंदी में अपने माल और जान लगाकर का लगाकर माल और जान दोनों के साथ जुड़ता है।"
+            }
+          }
+        },
+        {
+          "word": 18,
+          "arabic": "بِأَمْوَٰلِهِمْ",
+          "beforeFragments": [
+            "अपने माल "
+          ],
+          "afterFragments": [
+            "अपने माल ",
+            "लगाकर "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "अपने माल",
+              "after": "अपने माल के साथ"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "अपने माल",
+              "after": "अपने माल लगाकर"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: अपने माल।",
+              "after": "बि यहाँ साधन बताता है। हिंदी में अपने माल और जान लगाकर का लगाकर माल और जान दोनों के साथ जुड़ता है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:102",
+      "reasons": [
+        {
+          "words": [
+            35
+          ],
+          "reason": "Restore the possessive expressed in وَأَمْتِعَتِكُمْ using the existing shared अपने.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "82babf328aad5450bfe867b67660fa9d15f10247844a1a803654c9ef6aafd00c",
+      "afterSourceRowSha256": "1dc69970fba7af512c292301d2cee5aefa9ef423e915ac39003da1bf040ac76b",
+      "wordChanges": [
+        {
+          "word": 35,
+          "arabic": "وَأَمْتِعَتِكُمْ",
+          "beforeFragments": [
+            "और सामान "
+          ],
+          "afterFragments": [
+            "अपने ",
+            "और सामान "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और सामान",
+              "after": "और अपने सामान"
+            },
+            "contextMeaning": {
+              "before": "और सामान",
+              "after": "और अपने सामान"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और सामान।",
+              "after": "अम्तिअतिकुम में कुम से तुम्हारा सामान कहा गया है। हिंदी का अपने, हथियारों और सामान दोनों के लिए साझा है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:104",
+      "reasons": [
+        {
+          "words": [
+            18
+          ],
+          "reason": "The lexical hope verb showed only वे रखते and lost the common noun उम्मीद.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:104:18)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "52554e95fb8f9a3f258625e7f382d2f303795fcb8fc9e52c3ff9c7047b0f9a37",
+      "afterSourceRowSha256": "67cdbc0b376e315a78eeed3180eff0202b046c3ab8b8180a35bb39feac7f7c8e",
+      "wordChanges": [
+        {
+          "word": 18,
+          "arabic": "يَرْجُونَ",
+          "beforeFragments": [
+            "वे ",
+            "रखते।"
+          ],
+          "afterFragments": [
+            "उम्मीद ",
+            "वे ",
+            "रखते।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "वे रखते",
+              "after": "वे उम्मीद रखते हैं"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "वे रखते",
+              "after": "वे उम्मीद रखते"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: वे रखते।",
+              "after": "يَرْجُونَ उम्मीद रखने की क्रिया है। हिंदी में उम्मीद एक बार लिखी गई है और दोनों पक्षों की क्रिया के साथ समझी जाती है; नहीं अलग अरबी शब्द لَا का अर्थ है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:105",
+      "reasons": [
+        {
+          "words": [
+            2
+          ],
+          "reason": "Restore the first-person plural subject explicitly present in أَنزَلْنَا by sharing हमने from إِنَّا.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "124c2e1fbaa070a5ef226ff046a10a7420e30398e667af0ef4ed8dc62a6770e1",
+      "afterSourceRowSha256": "40b5917ac6b5480337d7ce00bff657eb16a1b6272e5fdcf497902bad3cbaad99",
+      "wordChanges": [
+        {
+          "word": 2,
+          "arabic": "أَنزَلْنَآ",
+          "beforeFragments": [
+            "उतारी है, "
+          ],
+          "afterFragments": [
+            "हमने ",
+            "उतारी है, "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "उतारी है",
+              "after": "हमने उतारी है"
+            },
+            "contextMeaning": {
+              "before": "उतारी है",
+              "after": "हमने उतारी है"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: उतारी है।",
+              "after": "अन्ज़ल्ना में ना, हमने का कर्ता बताता है। वही हमने हिंदी में इन्ना के साथ एक बार लिखा है और उतारने की क्रिया से भी जुड़ता है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:119",
+      "reasons": [
+        {
+          "words": [
+            2,
+            3,
+            7
+          ],
+          "reason": "Restore the common first-person subject and explicit emphatic assurance for the coordinated Satan speech; anchor the two repeated commands separately.",
+          "primaryVerificationUrls": []
+        },
+        {
+          "words": [
+            19
+          ],
+          "reason": "The loss verb was reduced to the generic वह पड़ गया; share the existing loss realization.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:119:19)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "c857c859f32bbb925875d1f3a5f12849e89905744002f7efe46a6d6270a68d27",
+      "afterSourceRowSha256": "d26322a8d33b87546a782d118edbb7845367e5608b291ebfe7e1b51e1eb0efc3",
+      "wordChanges": [
+        {
+          "word": 2,
+          "arabic": "وَلَأُمَنِّيَنَّهُمْ",
+          "beforeFragments": [
+            "उन्हें झूठी उम्मीदें दिलाऊँगा, "
+          ],
+          "afterFragments": [
+            "मैं ",
+            "ज़रूर ",
+            "उन्हें झूठी उम्मीदें दिलाऊँगा, "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "उन्हें झूठी उम्मीदें दिलाऊँगा",
+              "after": "मैं उन्हें ज़रूर झूठी उम्मीदें दिलाऊँगा"
+            },
+            "contextMeaning": {
+              "before": "उन्हें झूठी उम्मीदें दिलाऊँगा",
+              "after": "मैं उन्हें ज़रूर झूठी उम्मीदें दिलाऊँगा"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: उन्हें झूठी उम्मीदें दिलाऊँगा।",
+              "after": "यह शैतान के कथन की पहली-पुरुष और ज़ोर वाली क्रिया है। शुरू का मैं और ज़रूर आगे की जुड़ी क्रियाओं में भी समझे जाते हैं।"
+            }
+          }
+        },
+        {
+          "word": 3,
+          "arabic": "وَلَـَٔامُرَنَّهُمْ",
+          "beforeFragments": [
+            "उन्हें हुक्म दूँगा "
+          ],
+          "afterFragments": [
+            "मैं ",
+            "ज़रूर ",
+            "उन्हें हुक्म दूँगा "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "उन्हें हुक्म दूँगा",
+              "after": "मैं उन्हें ज़रूर हुक्म दूँगा"
+            },
+            "contextMeaning": {
+              "before": "उन्हें हुक्म दूँगा",
+              "after": "मैं उन्हें ज़रूर हुक्म दूँगा"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: उन्हें हुक्म दूँगा।",
+              "after": "यह शैतान के उसी कथन में पहला हुक्म देना है। मैं और ज़रूर साझा हैं, लेकिन इन्हें अगले अलग हुक्म के हिंदी अंश से न जोड़ो।"
+            }
+          }
+        },
+        {
+          "word": 7,
+          "arabic": "وَلَـَٔامُرَنَّهُمْ",
+          "beforeFragments": [
+            "और उन्हें हुक्म दूँगा "
+          ],
+          "afterFragments": [
+            "मैं ",
+            "ज़रूर ",
+            "और उन्हें हुक्म दूँगा "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और उन्हें हुक्म दूँगा",
+              "after": "और मैं उन्हें ज़रूर हुक्म दूँगा"
+            },
+            "contextMeaning": {
+              "before": "और उन्हें हुक्म दूँगा",
+              "after": "और मैं उन्हें ज़रूर हुक्म दूँगा"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और उन्हें हुक्म दूँगा।",
+              "after": "यह उसी कथन में दूसरी बार हुक्म देना है। शुरू का मैं और ज़रूर यहाँ भी लागू हैं; हुक्म का यह अंश रचना बदलने वाले अगले हिस्से से जुड़ा है।"
+            }
+          }
+        },
+        {
+          "word": 19,
+          "arabic": "خَسِرَ",
+          "beforeFragments": [
+            "वह ",
+            "पड़ गया।"
+          ],
+          "afterFragments": [
+            "वह ",
+            "नुकसान में ",
+            "पड़ गया।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "वह पड़ गया",
+              "after": "उसने नुकसान उठाया"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "वह पड़ गया",
+              "after": "वह नुकसान में पड़ गया"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: वह पड़ गया।",
+              "after": "خَسِرَ का अर्थ नुकसान उठाना है। इस हिंदी वाक्य में नुकसान में पड़ गया उस क्रिया को पूरा करता है; नुकसान, उसके बाद के ख़ुसरानन का भी साझा अर्थ है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:122",
+      "reasons": [
+        {
+          "words": [
+            18
+          ],
+          "reason": "Complete the Hindi predicate for the comparison in truthful speech, leaving the separate बात noun on قِيلًا and explicitly separating lexical truth from Hindi modal wording.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:122:18)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "4aa4d21eda4f6d02ae118e2d047ee9fc5e4656898ca0ccd47c9e2540ff0b4fa3",
+      "afterSourceRowSha256": "3478527b838a1880eb71fbe98f64ed6f4b6ef720d594837a0d01b1a9441fa620",
+      "wordChanges": [
+        {
+          "word": 18,
+          "arabic": "أَصْدَقُ",
+          "beforeFragments": [
+            "बढ़कर सच्ची "
+          ],
+          "afterFragments": [
+            "बढ़कर सच्ची ",
+            "कह सकता है?"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "बढ़कर सच्ची",
+              "after": "ज़्यादा सच्चा"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "बढ़कर सच्ची",
+              "after": "बढ़कर सच्ची … कह सकता है"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: बढ़कर सच्ची।",
+              "after": "أَصْدَقُ का मूल अर्थ ज़्यादा सच्चा है। यहाँ बात कहने की सच्चाई पूछी गई है; हिंदी में बढ़कर सच्ची … कह सकता है इसी पूरे प्रश्न का विधेय है। सकता है को इस अरबी शब्द का अलग ताक़त का अर्थ न समझें।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:127",
+      "reasons": [
+        {
+          "words": [
+            18,
+            22
+          ],
+          "reason": "Restore the feminine plural object of giving and the shared second-person subject of desiring, without changing the selected interpretation of the marriage phrase.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "c4e7c49c3ae24915202b6d8bd730881106d8e42c7d90e25b2fe6662ce5b9a03d",
+      "afterSourceRowSha256": "fbd1b580dae9a72499698c9d44774258c9f6f2be8015dcaa83701659dfa8ca8b",
+      "wordChanges": [
+        {
+          "word": 18,
+          "arabic": "تُؤْتُونَهُنَّ",
+          "beforeFragments": [
+            "तुम ",
+            "देते "
+          ],
+          "afterFragments": [
+            "जिन्हें ",
+            "तुम ",
+            "देते "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "तुम देते",
+              "after": "तुम उन्हें देते"
+            },
+            "contextMeaning": {
+              "before": "तुम देते",
+              "after": "तुम उन्हें देते"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: तुम देते।",
+              "after": "तुʼतूनहुन्न में तुम देने वाले हो और हुन्न उन्हीं यतीम लड़कियों का कर्म है। हिंदी का जिन्हें, क्रिया और संबंध बताने वाले शब्द दोनों से जुड़ा है।"
+            }
+          }
+        },
+        {
+          "word": 22,
+          "arabic": "وَتَرْغَبُونَ",
+          "beforeFragments": [
+            "और ",
+            "चाहते हो।"
+          ],
+          "afterFragments": [
+            "तुम ",
+            "और ",
+            "चाहते हो।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और चाहते हो",
+              "after": "और तुम चाहते हो"
+            },
+            "contextMeaning": {
+              "before": "और चाहते हो",
+              "after": "और तुम चाहते हो"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और चाहते हो।",
+              "after": "इस बहुवचन क्रिया का कर्ता तुम है। उसी हिंदी वाक्य में पहले लिखा तुम, इस जुड़ी हुई क्रिया में भी लागू है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:128",
+      "reasons": [
+        {
+          "words": [
+            13
+          ],
+          "reason": "The dual making-peace verb was reduced to generic कर लें; share the cognate settlement noun while preserving the noun owner.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:128:13)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "a3f554ce61aec6913bf5691b538870693bb3b89faad9d13131e58ffea6f07311",
+      "afterSourceRowSha256": "b35ea5d18efcaca18d9cfc7522345e9b0ff7fd0d7c014b377c60bf67ff72e638",
+      "wordChanges": [
+        {
+          "word": 13,
+          "arabic": "يُصْلِحَا",
+          "beforeFragments": [
+            "कर लें।"
+          ],
+          "afterFragments": [
+            "सुलह ",
+            "कर लें।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "कर लें",
+              "after": "दोनों सुलह कर लें"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "कर लें",
+              "after": "सुलह कर लें"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: कर लें।",
+              "after": "يُصْلِحَا दोनों के सुलह करने की क्रिया है। हिंदी में सुलह क्रिया और उसके साथ आए सुल्हन दोनों को पूरा करता है; केवल कर लें इसका पूरा अर्थ नहीं है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:135",
+      "reasons": [
+        {
+          "words": [
+            13
+          ],
+          "reason": "Complete the shared Hindi against-relation for the parents as well as relatives.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "5f555acca59ef1f38043743f85e6d263647b19cf424ff3ca5a9642ccf3e56656",
+      "afterSourceRowSha256": "ae9bd67d69ae4a6b4e47f84f358f4d347f219be2053a405fd5246117d2a5781b",
+      "wordChanges": [
+        {
+          "word": 13,
+          "arabic": "ٱلْوَٰلِدَيْنِ",
+          "beforeFragments": [
+            "माँ-बाप "
+          ],
+          "afterFragments": [
+            "माँ-बाप ",
+            "के खिलाफ़।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "माँ-बाप",
+              "after": "माँ-बाप के खिलाफ़"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: माँ-बाप।",
+              "after": "हिंदी में माँ-बाप और क़रीबी रिश्तेदारों के खिलाफ़ कहने पर के खिलाफ़ दोनों रिश्तों के साथ जुड़ा है। यहाँ उन्हीं के विरुद्ध गवाही देने की स्थिति है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:137",
+      "reasons": [
+        {
+          "words": [
+            19
+          ],
+          "reason": "Restore the lexical guidance content missing from the bare उन्हें दिखाने वाला.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "6e4b577aa4f9d164dcbf9fb8281ea088f49da0ab86c345c8789fdb810de79e0e",
+      "afterSourceRowSha256": "a49986705630df520e24f35da5b774ac9e284e9ecd7356790929d4e53190ce08",
+      "wordChanges": [
+        {
+          "word": 19,
+          "arabic": "لِيَهْدِيَهُمْ",
+          "beforeFragments": [
+            "उन्हें ",
+            "दिखाने वाला।"
+          ],
+          "afterFragments": [
+            "उन्हें ",
+            "रास्ता ",
+            "दिखाने वाला।"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "उन्हें दिखाने वाला",
+              "after": "उन्हें राह दिखाए"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "उन्हें दिखाने वाला",
+              "after": "उन्हें रास्ता दिखाने वाला"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: उन्हें दिखाने वाला।",
+              "after": "लियहदियहुम में उन्हें राह दिखाने की क्रिया है। यहाँ रास्ता उसके बाद के सबीलन का भी अर्थ है; हिंदी में यह शब्द एक बार लिखा गया है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:141",
+      "reasons": [
+        {
+          "words": [
+            22
+          ],
+          "reason": "Restore the first-person plural subject of وَنَمْنَعْكُمْ from the single written हम.",
+          "primaryVerificationUrls": []
+        },
+        {
+          "words": [
+            19
+          ],
+          "reason": "Replace the concatenated popup क्या नहीं नहीं with its actual interrogative-negative meaning while preserving both negative selections.",
+          "primaryVerificationUrls": []
+        }
+      ],
+      "beforeSourceRowSha256": "cb1d485e2a85c4724a4311f8299d1a5149527268ad79a1502161b0e771212117",
+      "afterSourceRowSha256": "47ee1f2e3188579557c5f107fbcb59e535c98b2192fbfaa66accae4f78f897e3",
+      "wordChanges": [
+        {
+          "word": 19,
+          "arabic": "أَلَمْ",
+          "beforeFragments": [
+            "क्या ",
+            "नहीं ",
+            "नहीं "
+          ],
+          "afterFragments": [
+            "क्या ",
+            "नहीं ",
+            "नहीं "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "क्या नहीं नहीं",
+              "after": "क्या नहीं"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "क्या नहीं नहीं",
+              "after": "क्या नहीं"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: क्या नहीं नहीं।",
+              "after": "أَلَمْ प्रश्न के साथ नकार जोड़ता है। यहाँ वह क़ाबू रखने और बचाने दोनों जुड़ी क्रियाओं पर लागू है, इसलिए हिंदी में नहीं दो बार लिखा गया है।"
+            }
+          }
+        },
+        {
+          "word": 22,
+          "arabic": "وَنَمْنَعْكُم",
+          "beforeFragments": [
+            "और तुम्हें ",
+            "बचाते थे?"
+          ],
+          "afterFragments": [
+            "हम ",
+            "और तुम्हें ",
+            "बचाते थे?"
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और तुम्हें बचाते थे",
+              "after": "और हम तुम्हें बचाते थे"
+            },
+            "contextMeaning": {
+              "before": "और तुम्हें बचाते थे",
+              "after": "और हम तुम्हें बचाते थे"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और तुम्हें बचाते थे।",
+              "after": "व-नम्नअकुम में हम कर्ता और तुम्हें कर्म है। हिंदी में पहले लिखा हम, क़ाबू रखने और बचाने दोनों क्रियाओं में साझा है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:142",
+      "reasons": [
+        {
+          "words": [
+            13
+          ],
+          "reason": "The standalone popup generic दिखाते हैं did not teach the form-III showing-off sense; clarify the meaning and note without rewriting the sound Hindi sentence.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:142:13)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "f2d79b2d9a03b96ced3cb10253d66157199987dfad05de0c51aa106dfa8857fc",
+      "afterSourceRowSha256": "7ac75afb0e682e84e98cd945745d90744395a5e550b72caf8fb02f2346ee5e03",
+      "wordChanges": [
+        {
+          "word": 13,
+          "arabic": "يُرَآءُونَ",
+          "beforeFragments": [
+            "दिखाते हैं "
+          ],
+          "afterFragments": [
+            "दिखाते हैं "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "दिखाते हैं",
+              "after": "दिखावा करते हैं"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "दिखाते हैं",
+              "after": "दिखावा करते हैं"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: दिखाते हैं।",
+              "after": "يُرَاءُونَ में दिखावा करना मुराद है। यहाँ वे नमाज़ लोगों को दिखाने और उनकी नज़र में अच्छा बनने के लिए करते हैं; केवल कोई चीज़ दिखाने की सामान्य क्रिया नहीं है।"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ref": "4:146",
+      "reasons": [
+        {
+          "words": [
+            7
+          ],
+          "reason": "The isolated popup और ही कर लें erased the lexical sincerity/exclusivity sense; keep the correct selection but add the contextual meaning and explanation.",
+          "primaryVerificationUrls": [
+            "https://corpus.quran.com/wordmorphology.jsp?location=(4:146:7)"
+          ]
+        }
+      ],
+      "beforeSourceRowSha256": "37b6c485a6ca619a839cf4daba30cea6477df2f7aba6f9f503399f81eef5f3f3",
+      "afterSourceRowSha256": "044bcc0b5f7694d8ef21ae4c4dc587368639476fbc69cda0cfe6aedbecaadc55",
+      "wordChanges": [
+        {
+          "word": 7,
+          "arabic": "وَأَخْلَصُوا۟",
+          "beforeFragments": [
+            "और ",
+            "ही कर लें। "
+          ],
+          "afterFragments": [
+            "और ",
+            "ही कर लें। "
+          ],
+          "meaningAndNoteChanges": {
+            "baseMeaning": {
+              "before": "और ही कर लें",
+              "after": "और नीयत ख़ालिस कर लें"
+            },
+            "baseMeaningSource": {
+              "before": "local_context",
+              "after": "editorial"
+            },
+            "contextMeaning": {
+              "before": "और ही कर लें",
+              "after": "और नीयत ख़ालिस कर लें"
+            },
+            "teacherNote": {
+              "before": "यहाँ इस शब्द का मतलब है: और ही कर लें।",
+              "after": "أَخْلَصُوا का अर्थ नीयत को ख़ालिस करना है। यहाँ अपना दीन और इबादत केवल अल्लाह के लिए करने की बात है। हिंदी में ही कर लें इसी इख़लास को व्यक्त करता है; केवल कोई काम कर लेना इसका अर्थ नहीं है।"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
