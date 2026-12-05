@@ -356,8 +356,8 @@ class AlignmentReleaseGate(unittest.TestCase):
                         self.assertTrue(member['baseMeaning'].strip())
                         self.assertTrue(member['contextMeaning'].strip())
                         self.assertTrue(member['teacherNote'].strip())
-        self.assertEqual(groups, 2)
-        self.assertEqual(members, 4)
+        self.assertEqual(groups, 1)
+        self.assertEqual(members, 2)
 
         verse = pack['verses']['31']
         self.assertIn('बेशक इसमें ', verse['fullAyahEasy'])

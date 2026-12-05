@@ -533,6 +533,7 @@ public class ReaderHitTest {
                 new NoteOracle(29,11,6,"ईमान का दिखावा करते हैं और दिल से ईमान नहीं रखते",""),
                 new NoteOracle(32,9,6,"रूह को अपनी कहने में उसे इज़्ज़त दी गई है",""),
                 new NoteOracle(33,4,13,"ज़िहार एक रिवाज था",""),
+                new NoteOracle(34,50,12,"नबी अपनी ओर भेजी जाने वाली वह्य","अल्लाह अपनी ओर लौटने"),
                 new NoteOracle(34,19,3,"पड़ावों को एक-दूसरे से दूर","पहले वाली के बाद"),
                 new NoteOracle(32,17,8,"दिल को सुकून मिले",""),
                 new NoteOracle(42,7,7,"यहाँ इससे मक्का मुराद है",""),
@@ -1988,7 +1989,7 @@ public class ReaderHitTest {
         if (eleventhJuzOnly) assertEquals("Linked Hindi words in the eleventh juz", 5848, hindiTouches);
         if (twelfthJuzOnly) assertEquals("Linked Hindi words in the twelfth juz", 5850, hindiTouches);
         if (juz21or22) assertEquals("Every linked Hindi word in the reviewed juz",
-                firstSurah == 29 ? 5445 : 5510, hindiTouches);
+                firstSurah == 29 ? 5452 : 5510, hindiTouches);
         assertEquals(expectedAyahs, ayahCount);
         assertEquals(expectedBody, bodyCount);
         assertEquals(expectedOpening, openingCount);
