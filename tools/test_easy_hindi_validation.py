@@ -186,6 +186,64 @@ class AlignmentReleaseGate(unittest.TestCase):
                                     self.assertTrue(member['baseMeaning'].strip())
                                     self.assertTrue(member['contextMeaning'].strip())
 
+    def focused_juz_rows(self):
+        """Walk the four reviewed paras separately, loading at most one surah."""
+        metadata = (ROOT/'source-vault/tanzil/quran-data.js').read_text()
+        section = metadata.split('QuranData.Juz = [', 1)[1].split('];', 1)[0]
+        starts = [tuple(map(int, match))
+                  for match in re.findall(r'\[(\d+),\s*(\d+)\]', section)]
+        for juz in range(17, 21):
+            first, stop = starts[juz-1], starts[juz]
+            last_surah = stop[0] if stop[1] > 1 else stop[0]-1
+            for surah in range(first[0], last_surah+1):
+                path = ROOT/f'app/src/main/assets/easy-hindi/{surah:03}.json'
+                verses = json.loads(path.read_text())['verses']
+                for number in sorted(map(int, verses)):
+                    if first <= (surah, number) < stop:
+                        yield juz, f'{surah}:{number}', verses[str(number)]
+
+    def test_focused_juz_seventeen_to_twenty_follow_tanzil_boundaries(self):
+        expected = {
+            17: ('21:1', '22:78', 190, 2443, 8),
+            18: ('23:1', '25:20', 202, 2641, 12),
+            19: ('25:21', '27:55', 339, 2611, 8),
+            20: ('27:56', '29:45', 171, 2554, 8),
+        }
+        observed = {}
+        for juz, ref, _ in self.focused_juz_rows():
+            item = observed.setdefault(juz, [ref, ref, 0, 0, 0])
+            item[1] = ref
+            item[2] += 1
+            item[3] += len(self.canonical[ref])
+            item[4] += 4 if ref.endswith(':1') else 0
+        self.assertEqual({juz: tuple(row) for juz, row in observed.items()}, expected)
+
+    def test_focused_juz_seventeen_to_twenty_have_no_unselectable_hindi(self):
+        for juz, ref, row in self.focused_juz_rows():
+            for clause in row['clauses']:
+                for owner, fragment, *_ in clause['hindi']:
+                    if any(ch.isalpha() or ch.isdigit() for ch in fragment):
+                        with self.subTest(juz=juz, ref=ref, fragment=fragment):
+                            self.assertGreater(owner, 0)
+
+    def test_focused_juz_seventeen_to_twenty_phrase_members_keep_own_meanings(self):
+        for juz, ref, row in self.focused_juz_rows():
+            for clause in row['clauses']:
+                meanings = clause.get('wordMeanings', {})
+                for first, last, gloss, note, base in clause['links']:
+                    with self.subTest(juz=juz, ref=ref, first=first, last=last):
+                        self.assertTrue(gloss.strip())
+                        self.assertTrue(base.strip())
+                        self.assertTrue(note.strip())
+                        if first == last:
+                            continue
+                        for position in range(first, last+1):
+                            member = meanings.get(str(position))
+                            self.assertIsNotNone(member, f'{ref}:W:{position}')
+                            for field in ('baseMeaning', 'contextMeaning', 'teacherNote'):
+                                self.assertTrue(member.get(field, '').strip(),
+                                                f'{ref}:W:{position} missing {field}')
+
     def test_fatiha_notes_attach_to_the_selected_word(self):
         verses = json.loads((ROOT / 'app/src/main/assets/fatiha-hindi.json').read_text())['verses']
         for clauses in verses.values():
@@ -425,7 +483,9 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertIn('जो नेकी लेकर आएगा', pack['verses']['84']['fullAyahEasy'])
         self.assertIn('जो बुराई लेकर आएगा', pack['verses']['84']['fullAyahEasy'])
         self.assertIn('केवल', pack['verses']['84']['fullAyahEasy'])
-        self.assertIn('उन्होंने देखा', pack['verses']['23']['fullAyahEasy'])
+        # The focused review consistently uses उसने in this narrative; the
+        # explicit observation must still survive the wording change.
+        self.assertIn('उसने देखा', pack['verses']['23']['fullAyahEasy'])
 
     def test_juz20_popups_keep_existing_teaching_explanations_after_group_splits(self):
         # Keep the original valid explanation on EVERY former group member.

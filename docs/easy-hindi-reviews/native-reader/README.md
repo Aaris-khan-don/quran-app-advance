@@ -16,6 +16,12 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | 8 (focused audit) | 6:111–7:87 | 142 | 2,566 | 4 | 360 and 510 px |
 | 9 (focused audit) | 7:88–8:40 | 159 | 2,487 | 4 | 360 and 510 px |
 | 10 (focused audit) | 8:41–9:92 | 127 | 2,389 | 0 | 360 and 510 px |
+| 17 (focused audit) | 21:1–22:78 | 190 | 2,443 | 8 | 360 and 510 px |
+| 18 (focused audit) | 23:1–25:20 | 202 | 2,641 | 12 | 360 and 510 px |
+| 19 (focused audit) | 25:21–27:55 | 339 | 2,611 | 8 | 360 and 510 px |
+| 20 (focused audit) | 27:56–29:45 | 171 | 2,554 | 8 | 360 and 510 px |
+| 21 (preserved upstream audit) | 29:46–33:30 | 178 | 2,582 | 16 | 360 and 510 px |
+| 22 (preserved upstream audit) | 33:31–36:27 | 169 | 2,638 | 12 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
@@ -37,6 +43,49 @@ prepared harness with this Maven test selection.
 ```
 
 ## What was checked
+
+### Focused paras 17–20
+
+The [para 17–20 review](../juz-17-20-focused-audit.md) records the verse-by-verse
+language review separately from runtime testing. Each of the four native
+traversals derives its boundaries from the app's Tanzil para table and streams
+only that para's canonical rows. It checks every Arabic body word, each opening
+Bismillah word, all Hindi word/subword targets in collapsed and expanded
+layouts, and every retained phrase member's individual meaning and note.
+Substantive Hindi fragments with owner zero fail the test. The Bismillah inside
+27:30 remains numbered-ayah content; it is not an opening prefix.
+
+[`juz-17-20-literal-cases.json`](../juz-17-20-literal-cases.json) contains
+independently authored expected Hindi selections, literal bases and required
+note excerpts. Optional `reverse` entries also specify the expected Arabic
+position independently of the production link arrays:
+
+```json
+{
+  "ref": "22:26",
+  "word": 13,
+  "hindi": "तवाफ़ करने वालों के लिए",
+  "reverse": [
+    {"anchor": "सजदा करने वालों के लिए मेरा घर", "text": "के लिए", "word": 13}
+  ]
+}
+```
+
+Each anchor must occur once in the rendered ayah, and `text` must occur once
+inside its anchor. Every token or subtoken in `text` receives both a tap and a
+long press at both widths and in both layouts. The expected reverse target
+comes only from the fixture's `word`, so an incorrect primary owner cannot
+validate itself. Every Hindi gesture must emit exactly one fresh selection
+callback with the expected word and tap/hold identity. Preselecting a word to
+open the expanded layout cannot satisfy that assertion. Long presses must pin
+that same word. The scope regression preserves the upstream para 21–22 route,
+including both sides of 29:45/29:46 and the 36:27/36:28 boundary.
+
+Run the full `ReaderHitTest` suite for the earlier para regressions as well as
+these four traversals. The [review ledger](../juz-17-20-review-ledger.json)
+records every reviewed ayah, changes against the baseline and final source
+hashes. [Verification evidence](../juz-17-20-verification.json) records the
+native inputs, counts and executed test methods.
 
 The [focused Para 6 audit](../juz-06-focused-audit-2026-12-05/README.md)
 checks every Arabic word and 5,435 linked Hindi tokens at both widths. Its
@@ -122,14 +171,15 @@ Six focused test methods cover:
 Six independent contextual examples also check master/burden/there meanings and
 original notes after group splits.
 
-The test uses a 510-pixel reader width and 48sp Arabic text for the complete
-traversal; the isolated glyph/opening identity tests also use 1100 pixels. These
+The complete traversals use the widths listed above and 48sp Arabic text;
+the isolated glyph/opening identity tests also use 1100 pixels. These
 results do not claim every device/font/size combination or every user gesture.
 
 ## Reproduce
 
-Use a Linux environment with Python 3, JDK 17 and Maven. The audited run used
-Temurin 17.0.17+10 and Maven 3.9.12. `pom.xml` pins JUnit 4.13.2,
+Use a Linux environment with Python 3, JDK 17 or later and Maven. The original
+recorded run used Temurin 17.0.17+10 and Maven 3.9.12. The focused para 17–20
+report records its own local runtime; GitHub Actions uses Temurin 17. `pom.xml` pins JUnit 4.13.2,
 Robolectric 4.16.1, Android-all `15-robolectric-12650502`, AndroidX Test Monitor
 1.8.0, Espresso Idling Resource 3.7.0 and Surefire 3.5.4. The two AndroidX AAR
 archive hashes are checked by `prepare.py`; their `classes.jar` files are used
@@ -167,7 +217,8 @@ certificate path is required by this harness.
 
 Surefire writes method-level results to
 `target/surefire-reports/TEST-com.aaris.quran.ReaderHitTest.xml` and the adjacent
-text report. A successful run prints the 86 and 74 literal cases, six note/base cases and all scope counts.
+text report. A successful run prints the independent literal, note/base and
+reverse-selection case counts, followed by the complete scope summaries.
 Robolectric may mention that API 36 requires Java 21; this harness explicitly
 selects API 35 and does not request API 36.
 
