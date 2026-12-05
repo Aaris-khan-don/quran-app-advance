@@ -1636,11 +1636,11 @@ public class ReaderHitTest {
         }
     }
 
-    @Test public void surahLuqmanUsesPreciseHindiWordTouchesOnlyInsideReviewedRange() throws Exception {
-        for (int[] ref : new int[][] {{30, 60, 0}, {31, 1, 1}, {31, 34, 1}, {32, 1, 0}}) {
+    @Test public void surahLuqmanAndSajdahUsePreciseHindiWordTouchesOnlyInsideReviewedRange() throws Exception {
+        for (int[] ref : new int[][] {{30, 60, 0}, {31, 1, 1}, {31, 34, 1}, {32, 1, 1}, {32, 30, 1}, {33, 1, 0}}) {
             Ayah ayah = ayah(ref[0], ref[1]);
             QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, 510);
-            assertEquals("Focused Luqman touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
+            assertEquals("Focused Luqman/Sajdah touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
         }
     }
 
@@ -1671,6 +1671,35 @@ public class ReaderHitTest {
         TextView note = (TextView) privateField(linked, "note");
         assertTrue(note.getText().toString().contains("मन बहलाने वाली चीज़"));
         assertTrue(note.getText().toString().contains("बहलाने वाली बातें"));
+    }
+
+    @Test public void surahSajdahKeepsNaturalIsmeinWithSeparateReverseTapTargets() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(32, 26, 14, p("इसमें", "में")),
+                o(32, 26, 15, p("इसमें", "इस"))));
+    }
+
+    @Test public void surahSajdahGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline() throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        Appearance theme = new Appearance();
+        theme.reducedEffects = true;
+        Ayah ayah = ayah(32, 7);
+        List<ContentStore.Word> words = words(ayah);
+        QuranText arabic = reader(ayah, words, (word, owner) -> fail("Unexpected fallback " + word.id), 510);
+        LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                store.clauses(32, 7), List.of(), theme, false,
+                (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
+                word -> fail("Unexpected details " + word.id));
+        assertNotNull(linked);
+        ContentStore.Word thing = words.stream().filter(word -> word.position == 4).findFirst().orElseThrow();
+        assertTrue(linked.select(thing, true, false));
+        TextView gloss = (TextView) privateField(linked, "gloss");
+        assertTrue(gloss.getText().toString().endsWith("चीज़"));
+        assertArabicUnderlinedWord(arabic, "شَىْءٍ");
+        TextView note = (TextView) privateField(linked, "note");
+        assertTrue(note.getText().toString().contains("चीज़"));
+        assertTrue(note.getText().toString().contains("अपनी पैदा की हुई हर चीज़"));
     }
 
     @Test public void juzElevenAndTwelveSelectPreciseHindiPhrases() throws Exception {
