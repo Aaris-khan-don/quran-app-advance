@@ -1,0 +1,38 @@
+{
+  "ref": "8:41",
+  "arabic": "وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+  "jalandhariUrdu": "اور خدا ہر چیز پر قادر ہے",
+  "exactHindi": "और अल्लाह सब कुछ करने की ताक़त रखता है।",
+  "sourceArabicJalandhariHindiDirectlyReread": true,
+  "proposal": {
+    "segment": "की",
+    "primaryOwner": 30,
+    "additionalOwner": 33,
+    "gloss33": "करने की ताक़त रखता है"
+  },
+  "reason": "The Hindi genitive links the infinitival domain to the ability noun, simultaneously expressing عَلَىٰ’s relation and completing قَدِيرٌ’s contextual ability predicate. Sharing preserves every Hindi character and exact predicate completeness.",
+  "status": "applied_and_verified",
+  "finalCurrentRowSha256": "12f7467ebf3b4f1afb9687ae0e10aa4ed9d9cb9877a398265023cb2bb144b79f",
+  "actualHighlight33": "करने की ताक़त रखता है।",
+  "mainHindiUnchanged": true,
+  "noHiddenMeaningOverride": true,
+  "verifiedAtUtc": "2026-12-05T01:28:26.765772+00:00",
+  "reviewedSnapshotRowSha256": "12f7467ebf3b4f1afb9687ae0e10aa4ed9d9cb9877a398265023cb2bb144b79f",
+  "rowHashSerialization": {
+    "encoding": "UTF-8",
+    "jsonDumpsEnsureAscii": false,
+    "jsonDumpsSeparators": [
+      ",",
+      ":"
+    ],
+    "keyOrder": "original insertion order; sort_keys=False"
+  },
+  "snapshotTimingCorrection": "The first receipt was written after the lead applied the change, so reviewedSnapshotRowSha256 is the reviewed current snapshot and is not a before-edit hash. finalCurrentRowSha256 independently identifies the applied and verified row using the same serialization.",
+  "leadDecisionChangeHashes": {
+    "source": "lead_review/lead-decisions.json",
+    "serialization": "UTF-8 JSON, ensure_ascii=False, compact separators comma/colon, sorted keys",
+    "before": "c818fcfbb272d80d1db551cd37cacc88ce0430df43e7e41bd8e4955144b8ffca",
+    "after": "3bc2676f9145996006d2901f0b588f5d8ddaced2f76cd9fd56992ec7f5140042",
+    "provenance": "Actual before/after edit hashes supplied by lead decision receipt; different serialization from this auditor original-key-order row hashes."
+  }
+}

@@ -26,14 +26,17 @@ def connector(text):
 def split_clause(clause):
     parts = clause['hindi']
     links = {link[0]: link for link in clause['links']}
-    remaining = Counter(first for first, _ in parts if first)
+    def owners(part):
+        return ([part[0]] + (part[2] if len(part) == 3 else [])) if part[0] else []
+    remaining = Counter(owner for part in parts for owner in owners(part))
     seen = set()
     cuts = []
     next_source = clause['startWord']
-    for index, (first, fragment) in enumerate(parts):
-        if first:
-            remaining[first] -= 1
-            seen.add(first)
+    for index, part in enumerate(parts):
+        fragment = part[1]
+        for owner in owners(part):
+            remaining[owner] -= 1
+            seen.add(owner)
         if index == len(parts)-1 or not ENDING.search(fragment):
             continue
         if not seen or any(remaining[group] for group in seen):
@@ -64,7 +67,7 @@ def split_clause(clause):
             return [clause]
         spans[0][1] = spans[0][1].lstrip()
         spans[-1][1] = spans[-1][1].rstrip()
-        text = ''.join(value for _, value in spans)
+        text = ''.join(part[1] for part in spans)
         piece = copy.deepcopy(clause)
         piece.update(startWord=first, endWord=last, clauseHindi=text,
                      hindi=spans, connector=connector(text),

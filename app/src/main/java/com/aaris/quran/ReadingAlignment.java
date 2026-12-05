@@ -37,11 +37,13 @@ final class ReadingAlignment {
 
     static final class Segment {
         final Link link;
+        final List<Link> owners;
         final String text;
 
-        Segment(Link link, String text) {
+        Segment(Link link, String text, List<Link> owners) {
             this.link = link;
             this.text = text;
+            this.owners = Collections.unmodifiableList(owners);
         }
     }
 
@@ -205,12 +207,30 @@ final class ReadingAlignment {
         List<Link> referenced = new ArrayList<>();
         for (int i = 0; i < targets.length(); i++) {
             JSONArray target = targets.getJSONArray(i);
+            if (target.length() != 2 && target.length() != 3) throw new JSONException("Invalid Hindi span shape");
             int start = target.getInt(0);
             Link link = byFirstWord.get(start);
             String text = target.getString(1);
             if (text.isEmpty() || (start != 0 && link == null)) throw new JSONException("Invalid Hindi link");
-            hindi.add(new Segment(link, text));
-            if (link != null) referenced.add(link);
+            List<Link> owners = new ArrayList<>();
+            if (link != null) owners.add(link);
+            if (target.length() == 3) {
+                JSONArray aliases = target.getJSONArray(2);
+                if (link == null || aliases.length() == 0 || text.trim().isEmpty()) {
+                    throw new JSONException("Invalid shared Hindi span");
+                }
+                for (int j = 0; j < aliases.length(); j++) {
+                    Object position = aliases.get(j);
+                    if (!(position instanceof Integer)) throw new JSONException("Invalid shared Hindi source position");
+                    Link owner = byFirstWord.get((Integer) position);
+                    if (owner == null || owners.contains(owner)) {
+                        throw new JSONException("Unknown or duplicate shared Hindi owner");
+                    }
+                    owners.add(owner);
+                }
+            }
+            hindi.add(new Segment(link, text, owners));
+            referenced.addAll(owners);
         }
         if (links.isEmpty() || !referenced.containsAll(links)) throw new JSONException("Incomplete clause alignment");
         String connector = row.isNull("connector") ? "" : row.optString("connector", "");

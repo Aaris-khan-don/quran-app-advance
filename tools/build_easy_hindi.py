@@ -80,12 +80,16 @@ def expanded(row, arabic):
                     token['meaningScope'] = 'word' if custom.get('contextMeaning') else 'aligned_phrase'
                     token['groupMeaning'] = gloss
                 item['arTokens'].append(token)
-        for first, fragment in clause['hindi']:
+        for segment in clause['hindi']:
+            first, fragment = segment[:2]
             if first:
                 group_id, color, word_ids = groups[first]
                 target = {'text': fragment, 'linkId': group_id, 'color': color}
                 if len(word_ids) > 1:
                     target['wordIds'] = word_ids
+                if len(segment) == 3:
+                    target['sharedLinkIds'] = [groups[owner][0] for owner in segment[2]]
+                    target['sharedWordIds'] = [word for owner in segment[2] for word in groups[owner][2]]
             else:
                 target = {'text': fragment, 'linkId': None, 'color': None}
             item['hiTokens'].append(target)
@@ -102,7 +106,7 @@ def fatiha_export(canonical):
         for clause in clauses:
             clause['startWord'] = clause['links'][0][0]
             clause['endWord'] = clause['links'][-1][1]
-            clause['clauseHindi'] = ''.join(text for _, text in clause['hindi'])
+            clause['clauseHindi'] = ''.join(segment[1] for segment in clause['hindi'])
             clause.setdefault('connector', None)
         row = {'ref': f'1:{number}', 'teacherSummary': FATIHA_SUMMARIES[number-1],
                'fullAyahEasy': ' '.join(c['clauseHindi'] for c in clauses), 'clauses': clauses}

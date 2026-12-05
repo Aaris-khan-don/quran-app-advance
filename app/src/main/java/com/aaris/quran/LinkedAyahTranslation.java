@@ -127,7 +127,7 @@ final class LinkedAyahTranslation extends LinearLayout {
                 if (active != null && getText() instanceof Spanned) {
                     Spanned hindi = (Spanned) getText();
                     for (HindiSpan span : hindi.getSpans(0, hindi.length(), HindiSpan.class)) {
-                        if (span.target == active) {
+                        if (span.owners.contains(active)) {
                             highlight.draw(canvas, this, hindi.getSpanStart(span), hindi.getSpanEnd(span), clauseColor);
                         }
                     }
@@ -234,13 +234,18 @@ final class LinkedAyahTranslation extends LinearLayout {
     }
     private final class HindiSpan extends ClickableSpan {
         final Target target;
-        HindiSpan(Target target) { this.target = target; }
+        final List<Target> owners;
+        HindiSpan(Target target, List<Target> owners) {
+            this.target = target;
+            this.owners = owners;
+        }
         @Override public void onClick(View widget) {
             selection.choose(LinkedAyahTranslation.this, target.passage.wordAt(target.link.firstWord), false, false);
         }
         @Override public void updateDrawState(TextPaint paint) {
-            paint.setColor(selected == target ? wordColor : translationColor);
-            paint.setUnderlineText(selected == target);
+            boolean active = owners.contains(selected);
+            paint.setColor(active ? wordColor : translationColor);
+            paint.setUnderlineText(active);
         }
     }
 
@@ -256,8 +261,15 @@ final class LinkedAyahTranslation extends LinearLayout {
                 hindi.append(segment.text);
                 if (segment.link == null) continue;
                 while (start < hindi.length() && Character.isWhitespace(hindi.charAt(start))) start++;
-                if (start < hindi.length()) hindi.setSpan(new HindiSpan(targets.get(passage.wordAt(segment.link.firstWord).id)),
-                        start, hindi.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                if (start < hindi.length()) {
+                    List<Target> owners = new ArrayList<>();
+                    for (ReadingAlignment.Link owner : segment.owners) {
+                        owners.add(targets.get(passage.wordAt(owner.firstWord).id));
+                    }
+                    // A shared Hindi fragment keeps its original reverse-tap target.
+                    hindi.setSpan(new HindiSpan(targets.get(passage.wordAt(segment.link.firstWord).id), owners),
+                            start, hindi.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                }
             }
             String connector = passage.clause.connector;
             if (expanded && connector != null && !connector.isEmpty()
@@ -344,7 +356,8 @@ final class LinkedAyahTranslation extends LinearLayout {
         ReadingAlignment.WordMeaning specific = fromArabic ? clause.wordMeanings.get(word.position) : null;
         if (specific != null) {
             if (!specific.teacherNote.isEmpty() && !specific.teacherNote.equals(result)) {
-                result = specific.teacherNote + "\n" + result;
+                result = specific.teacherNote.contains(result)
+                        ? specific.teacherNote : specific.teacherNote + "\n" + result;
             }
             if (!specific.contextMeaning.isEmpty() && !specific.contextMeaning.equals(context)) {
                 context = specific.contextMeaning;

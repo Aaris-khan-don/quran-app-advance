@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-05",
+  "checks": [
+    {
+      "command": "python tools/build_easy_hindi.py",
+      "result": "PASS",
+      "authoredAyahs": 6229,
+      "existingFatihaAyahs": 7
+    },
+    {
+      "command": "python tools/test_easy_hindi_validation.py",
+      "result": "PASS",
+      "testCount": 50
+    },
+    {
+      "command": "python tools/check.py --android-jar <Android35>/android.jar --aapt2 <aapt2>",
+      "result": "PASS",
+      "coreChecks": 163,
+      "canonicalAyahs": 6236,
+      "canonicalWordRanges": 77881,
+      "translatedSourceTextsAndFootnotes": 31180,
+      "androidResourcesAndManifestCompile": "PASS",
+      "androidJavaCompile": "PASS",
+      "localHadithPack": "not bundled; corpus-specific Hadith fixture reported separately by the existing checker"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "limits": "The corpus-wide build and integrity gates do not claim a new semantic audit outside Juz 1–10. Android Java/resource compilation is not device or APK execution. The separate native-reader receipt runs the actual reader with Android35/Robolectric and the bundled font; no physical handset test is claimed."
+}

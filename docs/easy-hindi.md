@@ -109,6 +109,43 @@ the individual meaning of every Arabic word. An independently supplied
 word-specific context meaning uses `meaningScope: word` instead. A null Hindi
 `linkId` denotes supplied grammar, punctuation or explicitly documented contextual wording.
 
+There is no one-Arabic-word-to-one-Hindi-word requirement. One Arabic word may
+need a complete Hindi phrase, including its subject, auxiliary verbs or other
+words required by the context. Keep the accepted Hindi sentence intact and
+link the complete meaning; do not shorten or rewrite it to fit a token count.
+
+Editable and compact runtime Hindi segments normally use
+`[primaryLinkStart, "exact Hindi text"]`. An explicitly reviewed shared
+realization can use the optional third field:
+
+```json
+[5, "पर ", [3]]
+```
+
+This fragment from 2:7 keeps the single written `पर` associated with the link
+starting at Arabic word 5 and also associates it with the link starting at word
+3. Tapping either Arabic link highlights that same exact Hindi fragment.
+Other fragments of each link, such as the conjunction belonging to word 5,
+keep their separate reviewed ownership. Tapping or holding the Hindi fragment
+selects its primary owner, word 5, so reverse selection remains deterministic.
+The meaning and teaching notes shown for an Arabic tap still belong to the
+Arabic word actually tapped.
+
+The additional owners are link **start positions**, including the start of a
+phrase group, within the same clause. Unknown positions, cross-clause owners,
+duplicates, the primary owner itself, zero, and an empty additional-owner list
+are rejected. An unowned segment with primary position zero cannot have shared
+owners. A link can receive its full Hindi coverage through shared fragments;
+it need not have a second, duplicated occurrence in the sentence. The builder
+never infers these relationships, and a shared fragment prevents a clause split
+that would separate its owners.
+
+Expanded `hiTokens` retain the primary `linkId`, `color`, and any `wordIds`.
+For a shared segment, `sharedLinkIds` lists the additional links and
+`sharedWordIds` lists all Arabic word IDs in those links. Existing two-field
+segments keep their behavior. Assets using the optional third field ship with
+the reader that understands it in the same APK.
+
 Base meanings come from a small contextual lexicon or an explicit editorial
 override; otherwise the selected local meaning is retained. `baseMeaningScope`
 separately distinguishes a word from an `aligned_phrase`, and

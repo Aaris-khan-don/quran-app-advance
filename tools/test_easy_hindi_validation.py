@@ -180,16 +180,59 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertNotEqual(praise[3], sustainer[3])
 
     def test_shared_hindi_preposition_points_to_both_arabic_occurrences(self):
-        assets = ROOT / 'app/src/main/assets/easy-hindi'
-        verses = json.loads((assets / '002.json').read_text())['verses']
-        for ayah, expected in {
-            '7': {3: ['पर'], 4: ['उनके दिलों'], 5: ['और', 'पर'], 6: ['उनकी सुनने की ताक़त']},
-            '8': {6: ['अल्लाह पर'], 7: ['और', 'दिन पर']},
-        }.items():
-            for word, fragments in expected.items():
-                with self.subTest(ayah=ayah, word=word):
-                    self.assertEqual([fragment.strip() for clause in verses[ayah]['clauses']
-                                      for first, fragment in clause['hindi'] if first == word], fragments)
+        # One written हम can realize both Arabic plural verbs without adding
+        # another Hindi subject or broadening either verb's other fragments.
+        row = self.fixture()
+        before = row['fullAyahEasy']
+        row['clauses'][0]['hindi'][0].append([4])
+        check_row(row, self.canonical)
+        out = expanded(row, self.canonical[row['ref']])
+        check_row(out, self.canonical)
+        self.assertEqual(out['fullAyahEasy'], before)
+        self.assertEqual(out['clauses'][0]['hiTokens'][0]['sharedLinkIds'], ['w4'])
+        self.assertEqual(out['clauses'][0]['hiTokens'][0]['sharedWordIds'], ['w4'])
+        self.assertEqual(out['clauses'][0]['hiTokens'][0]['linkId'], 'w2')
+        self.assertEqual([t['text'].strip() for t in out['clauses'][0]['hiTokens']
+                          if t['linkId'] == 'w4' or 'w4' in t.get('sharedLinkIds', [])],
+                         ['हम', 'मदद माँगते हैं।'])
+
+    def test_invalid_shared_hindi_owners_are_rejected(self):
+        for aliases in ([], [2], [4,4], [99], [0], [True], ['4'], [4.0], None):
+            row = self.fixture()
+            row['clauses'][0]['hindi'][0].append(aliases)
+            with self.subTest(aliases=aliases), self.assertRaises(InvalidContent):
+                check_row(row, self.canonical)
+        row = self.fixture()
+        row['clauses'][0]['hindi'][0] = [0, 'हम', [4]]
+        with self.assertRaisesRegex(InvalidContent, 'shared Hindi span'):
+            check_row(row, self.canonical)
+
+    def test_alias_only_owner_is_covered_and_export_cannot_drop_it(self):
+        row = self.fixture()
+        # A Hindi phrase can have a primary and a second owner without a
+        # second written occurrence. This fixture checks coverage, not meaning.
+        clause = row['clauses'][0]
+        clause['hindi'][1] = [2, clause['hindi'][1][1], [1]]
+        check_row(row, self.canonical)
+        out = expanded(row, self.canonical[row['ref']])
+        check_row(out, self.canonical)
+        del out['clauses'][0]['hiTokens'][1]['sharedWordIds']
+        with self.assertRaisesRegex(InvalidContent, 'shared word IDs'):
+            check_row(out, self.canonical)
+
+    def test_shared_hindi_span_prevents_cross_clause_split(self):
+        row = self.fixture()
+        clause = parse_clause('{1}तेरी {2}हम इबादत करते हैं। {3}और तुझसे {4}मदद माँगते हैं।', 1, 4)
+        clause.update(startWord=1, endWord=4, connector=None, note='दोनों क्रियाओं में हम शामिल है।')
+        # The first sentence's subject is also owned by the second verb.
+        clause['hindi'][1:2] = [[2, 'हम ', [4]], [2, 'इबादत करते हैं। ']]
+        row['clauses'] = [clause]
+        row['fullAyahEasy'] = clause['clauseHindi']
+        before = row['fullAyahEasy']
+        refine(row)
+        self.assertEqual(len(row['clauses']), 1)
+        self.assertEqual(row['fullAyahEasy'], before)
+        check_row(row, self.canonical)
 
     def test_shared_attribute_words_do_not_invent_the_subject(self):
         # 7:109 describes a magician as alim; 9:128 describes the Messenger as rahim.
@@ -445,7 +488,8 @@ class LearningMeaningRegression(unittest.TestCase):
         token = self.token(ref, position)
         group = token.get('groupId', token['id'])
         return ' '.join(target['text'].strip() for clause in self.result(ref)[1]['clauses']
-                        for target in clause['hiTokens'] if target['linkId'] == group)
+                        for target in clause['hiTokens']
+                        if target['linkId'] == group or group in target.get('sharedLinkIds', []))
 
     def assert_word_or_phrase(self, ref, position, sense, partner):
         """A particle may use its own sense or a real group containing its verb."""

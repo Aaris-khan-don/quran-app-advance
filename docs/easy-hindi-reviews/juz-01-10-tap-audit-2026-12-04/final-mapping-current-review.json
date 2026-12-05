@@ -1,0 +1,1806 @@
+{
+  "mainCommit": "d06790c2f6eca864d1965fed8f0fd5a10758e0c0",
+  "scope": "Every changed mapping clause in surahs 8 and 9 through 9:92, with earlier contiguous full read 8:41–9:92",
+  "baselineContiguousFullRead": {
+    "first": "8:41",
+    "last": "9:92",
+    "ayahs": 127,
+    "words": 2389,
+    "receipt": "mapping-review.json"
+  },
+  "method": "All changed surah 8 clauses were read again against current original Arabic and Jalandhry after the final repairs. Every changed surah 9 clause was read fully in the current-source pass; subsequent shared-subject/case, zero-owner and note deltas were re-read and checked against their source-approved exact changes. Full Hindi text was preserved. This is semantic mapping evidence, separate from the native structural traversal.",
+  "finalSupplement": {
+    "ref": "8:41",
+    "word": 33,
+    "sharedPrimaryWord": 30,
+    "exactExistingHindi": "की",
+    "completeMeaning": "करने की ताक़त रखता है",
+    "independentSourceReviewerApproval": true
+  },
+  "sourceFileSha256": {
+    "source-vault/easy-hindi/surah-008.json": "c80252c59fe38183f7b19a288c0a56692e1fad4c95cab599cc92d3c007ab5761",
+    "source-vault/easy-hindi/surah-009.json": "aa4fd55222ac932c9feb81ae432e75b294a52193c22379fb6147a9057c1de290"
+  },
+  "changedAyahs": 103,
+  "changedClauses": 136,
+  "changedClauseWordCount": 1175,
+  "status": "complete_no_unresolved_findings",
+  "rows": [
+    {
+      "ref": "8:1",
+      "rowSha256": "f97084c31e2eeb813668e1ca8e1c39563519e718ebf11ef78e93a6bb29cd7e10",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 4,
+          "lastWord": 7,
+          "clauseSha256": "c0b208825e4aef2cf504ab1b413ddce1c2ccd0c97db4bb31ac48190c79af095d",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:3",
+      "rowSha256": "e36ff11bc7a8e950777697e8f9562bb32d519b07cef54ee735e377bc9b055ec2",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 4,
+          "lastWord": 6,
+          "clauseSha256": "9647b347c1600ecb30b3a50b37c943fd6b791f9d73905479b91ec83b82f9e91d",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:7",
+      "rowSha256": "4ae42f26e4d8fe18e76e0c37ed100a46a35d756548f2e495f236f37a84420c2e",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 8,
+          "lastWord": 14,
+          "clauseSha256": "4676a15334bc79bd5932a8d9222bdaa337255dcd97b6cbda90fd604700f37d5e",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:9",
+      "rowSha256": "a001e43728b08b02bec73e6de6b8d4c5eadf29121f39e3a1dc38c68b90706f2e",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 6,
+          "lastWord": 11,
+          "clauseSha256": "5b92ff62afa96b1c78c364c9b60eb1e9ad9ab0d59dd9b15645d8847d574386ac",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:10",
+      "rowSha256": "45c0ec6b1ffa5542a4fe9bbf03d158c15b6f3ec8de64c760e10910d8ad91beeb",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 8,
+          "clauseSha256": "ede86170eb6dc3093dbd60ff7c866dbcb1b8db5dd71486a5cff02dbfda339b10",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 9,
+          "lastWord": 14,
+          "clauseSha256": "49a4593320ac173f2fef159ef8d983aca410042681ad5fc45ac7387f5a9659c7",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:16",
+      "rowSha256": "b4740b9d5b4c3f113fe40d02e09d7b2854ed11424f75a79a45f3e9267318a508",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "5bf0d2570ec8b1242d04ff49ada37ff4f32a49b59b643f9dfc31aeb4ba8a9158",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:23",
+      "rowSha256": "c39085ac1864a1c72e07cffe68b43a343fb3db75466b2e83ce0c9758475b5de4",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 7,
+          "lastWord": 11,
+          "clauseSha256": "e3c1f2d1f65738976b567c4c31ed359a07f3486fc21ac9f0c1c549ce35fb605a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:24",
+      "rowSha256": "c350e67952fc5b58f42f55873c274df68b276c841d00ff5030632245337230ac",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "e160cef24a84e1b04f8731209820725f0f300b332af73aabab029b163e4967d7",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:30",
+      "rowSha256": "42578190dc10fa57ac7f0cab705a95f1cb0636ff5217bd3b087a736723015aa5",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "59f74c772faaa3cd9c2409dd9059dd361bc6df60689165b9b5917b9b4a17efe5",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:31",
+      "rowSha256": "e77b39bf79554e84fa11d4ab89557336ce3df57ba87284306a5b83013dc46321",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 12,
+          "clauseSha256": "0246b8f57c26184a0d399539c9a280f3b99f6f16f69c39ddc315280394f7c23a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 13,
+          "lastWord": 17,
+          "clauseSha256": "cc1c95b2eba6a65df0ba275e923a2c58bf227fb2f25a791290bd965bb8355584",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:33",
+      "rowSha256": "cb20462f842242d46afb154a822b88857cefd306ba3efb3f80db6475e480b7ce",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 6,
+          "clauseSha256": "ab5dfb40740700e3e220ca49901c2558c00aaa13b7252ef70b428405f2f9921d",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 7,
+          "lastWord": 12,
+          "clauseSha256": "7e6501ac24947b0ad6a3d6a1d1f1fc97d379c958bd1eee11cc49ff54174c0eb0",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:34",
+      "rowSha256": "daeefdece5f2893f5f0ce9e766e2cb4d30f179ab3f28c042426d33c827af6e75",
+      "changedClauses": [
+        {
+          "clause": 2,
+          "firstWord": 14,
+          "lastWord": 21,
+          "clauseSha256": "ffbbfa0949594791a77c23f0d3ba427b7f91b26925fdd5ab79d98345c1c60107",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:35",
+      "rowSha256": "15b5b0edc6a33fb686d857e33b82bc9ec74a9b7de1204b2d336f62125888fbe6",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 8,
+          "clauseSha256": "72692daf3e272182a9b3888643bed2565528b98ffcbbd5d674bd60fd40cae241",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 9,
+          "lastWord": 13,
+          "clauseSha256": "39515713069eb9bdf5dc49340ec1d7475b1241e5000750ff124b1743f3dc3b1a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:38",
+      "rowSha256": "cea3262a80c7c62e0b83279b5f7a49db1c0dd5d1d86c1fc3f662bad12fb97be5",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "5bda12585b20af066f170682f1e93a5cc7a4a44279845e7e19a335b0a560eef2",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:39",
+      "rowSha256": "92dff889542092da1a401282881dab22ac9319a45eb5ec0dfed591e88fdad49a",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 10,
+          "lastWord": 16,
+          "clauseSha256": "3df7b1bd4eead3e0d05bb61e098d59d7fd5fd2c30034a03723f24e7e1ee7743a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:41",
+      "rowSha256": "1fc790f0887d642bfadc344190603e07c5775ea56eaa330829ba21107de95cd1",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 15,
+          "clauseSha256": "30dcc28897524312347bf64ea801e9e20dd4b1eeea67ca4cdbe8905dde11ec02",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 29,
+          "lastWord": 33,
+          "clauseSha256": "8ea1c798a31edd54468afd91a1e9de55c605f4233712522ebb279b15d9c725dc",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:42",
+      "rowSha256": "2af85d263880e06e9c543298723f943cd934d1294b79429b142f709d41166247",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 11,
+          "lastWord": 15,
+          "clauseSha256": "d6b462400f6b799af2471cdaae8b26e8422d82cf8db1b461b583dbfaa6689e53",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 3,
+          "firstWord": 22,
+          "lastWord": 31,
+          "clauseSha256": "4e7ef410743a307c5293b6febf5fa55c73ebf5b70b6e98a64281dd247fee65ce",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:44",
+      "rowSha256": "26f1ce0753073dc8d3178982ebe6952ac164c756187b7f11c4c3cdf5f12e5777",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "b9dc217318f5c43b1327923c5f558456440343b39dcafecdb0af82729dacd42e",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:47",
+      "rowSha256": "bfd11198538c2bcfec6a0f50fdfa7c5ce0646f77877b43c452d01a8e7b1c9ec8",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 14,
+          "lastWord": 17,
+          "clauseSha256": "2214d4e5494c166c5d8df9306ae44ed4d9c9db69fd2bdfaad9e3357c2cb308d2",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:48",
+      "rowSha256": "2eb0c393a1ddaa46b4cbf17950e05a735e97d8ddaaf31a905f2fe45ee8270df6",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 16,
+          "lastWord": 21,
+          "clauseSha256": "f7acc3a7dc6f29b15795266a8038b4a64d19d0a9c9e9870a5c02bfb400abab2e",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:49",
+      "rowSha256": "f46b6d2b25ced08e8a5f8ebe93ef3f2abce05864e2801eec56e4f401bc4af31c",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "0d2a36e94786129a4a245e1fd2edd40c3b03f46d1c727e3e3388912bd947053b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:50",
+      "rowSha256": "6607802b70a99d2b9c19e853346e4ef346091a544b7c3f1d4f654ed2251e46ad",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "e97717302086e726799f839c2625bb1ab2f402e2116e66c1a231db0e04d3054f",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:51",
+      "rowSha256": "c1f07a4a1ca8136299aa0b82d825b8ad977ffa5c15899b2268d1d906a3a383c1",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 9,
+          "clauseSha256": "bfc57c9d733aaf80473fe61f6ec9847ee466489766263997b0b46846933091a6",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:52",
+      "rowSha256": "70bc3d1bfc77e72f21784259955b76cd736ee51fe14016564f467d51d542d79e",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 12,
+          "clauseSha256": "d36a0dcfeb1d6ac54f23e6171008e2c7d45c0db141e3f014252b714110daeb43",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:53",
+      "rowSha256": "72de2ee75a533c4b54d49cd16ce3bb2ef2c8e7cdad203c276a2d158d3a48b423",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 14,
+          "clauseSha256": "ef2a15ac4d345628ea729c395072df5de5024f468398f31c33e087ca9a80b087",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:54",
+      "rowSha256": "f45a31036ccbfe0a0c9dbc2ccd1a489ac70e0015943c102b034536afff82fe4f",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "e45ccfc33d2e573b0ca52fc3d1bd39f838be08331c65b81991dcd50d1f79b79b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:56",
+      "rowSha256": "23539bbb196effaa94ff35370c354a361e0ce2ab1929866a3f2d79ce65c85ddb",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 12,
+          "clauseSha256": "bac142ab4d6133fe736865e387e3efce8cd76889f268d086325de48fd9c97081",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:57",
+      "rowSha256": "49575dc0870ce36631ec525b9499cd70795a34b31dc4c26e6ccddccdb1718537",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "acc9c3f68d67e30eea0eec29c35d8990bb43d09a51f47f1237d201e5bb3874ab",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:59",
+      "rowSha256": "041f49323871afa74dfa00260b54f79f6043a2aea3ef24aa0e30d72141314285",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 5,
+          "clauseSha256": "d3f0842a01f86e5f68930d01df95dd184cbb7b6fcbcbeda6a3d7126298b88e40",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:60",
+      "rowSha256": "1435b98284fdd29e9fd1b9860e3b0c3238a84cb58d3c498302f3e1f5bee0c00d",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 9,
+          "clauseSha256": "34fb326b7b4b56ca5328ba0c5565acaa14869e2ce9494e52de5e92ce5d5a359b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 22,
+          "lastWord": 33,
+          "clauseSha256": "c869b4c1800ee92657d39c72aef8f0f2f833acf28e86fe7d8b304a59a8c88828",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:61",
+      "rowSha256": "c395b61c5db207b0516f23d2515b307f872e0e857c0dcf44f502d8776531a041",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 9,
+          "lastWord": 12,
+          "clauseSha256": "2f496aa1869a9b6aa3b1079ad82d5492f67703163055733c50b8f8b6c79b4f48",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:62",
+      "rowSha256": "559ab958d63197ddc9d04c5505c7f12d7ffccb6df8250cb6a6e3b822db589a18",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 8,
+          "lastWord": 12,
+          "clauseSha256": "566fb636bf6b678871c6f424502504699f26550b0e367fe12e662c6d2b012687",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:63",
+      "rowSha256": "9e488fabbb8954fe26ccc0a10154489540d1144cd5ecd06bd90fa0831af18b96",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 4,
+          "lastWord": 13,
+          "clauseSha256": "05110355b366d4e202c481d647ce5c998376f912c4db97769ebb9093b7089e37",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:64",
+      "rowSha256": "f5792fe2b26a856e36cedf8a1931c04e68b433193f60c2bf3d2976cd50e27f3b",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 8,
+          "clauseSha256": "92ff000f307ac48c0d71179ae9ab07ea960a785525e413c0a7b186090f4e4c42",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:66",
+      "rowSha256": "117d0db562077144be4e48a88feb6058d8731b4602e50de457cf4be414b4778a",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 8,
+          "clauseSha256": "149d15db0a78aad03163c8a90d8a3f4789255b6db303830050b80784677ebdde",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:67",
+      "rowSha256": "ec72b620e187942356d6fe5744aff78308e8f14bc8ecf7e4e8b6689c4030f43a",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "bb8d6848111b3347f790d784a17115cbb5f5379cab1afa1ab2c20099e0503af6",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 12,
+          "lastWord": 17,
+          "clauseSha256": "98b51820c2f4286d339fc956333dcd0ddf47dcda6a4e311c1e6c4776766a109d",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:68",
+      "rowSha256": "028267db9f7e42f0157ffa2b152b89fcfe91989ea5da228755bb0a88e62c7f0a",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "fd503dc8a2d8c9f8fd4c6bb6418d862b98ee8e2f3e0177fbf905d59dc9631ab2",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:69",
+      "rowSha256": "65ca363656225293f60c70222c066bfa5a8d22990ced60796e7932d9f54431e1",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 5,
+          "clauseSha256": "6e12934a4e9095763199efeebdd1b65bd4e00ef31a3abf56fe5b0617d0789257",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:70",
+      "rowSha256": "34e836d7f84be4146ce0a4749f274ff2c5470d3f6340a30a392d57ecddf237bd",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 9,
+          "lastWord": 21,
+          "clauseSha256": "3715cb11da869ea200cd0ce1a6cba8ff08aff7c34c56e79665ab9bb32c3b40e2",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:71",
+      "rowSha256": "0f762be22f6f492dc29dae1a407c77bf1c6ea25077ce14fd83847b09300ac621",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "2ddfbcb1c538d5545429705a08023bd02e50019c48ff3cecb990c9eb44220d91",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "8:72",
+      "rowSha256": "e1e32651722bb200eafbc03bb17405a24d23153a50d75b398f17065b5dd0d483",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 17,
+          "clauseSha256": "92db16f84adc5270782c5f59d8dc29c168601ca0d350050eb97ad21ed7f35cef",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 18,
+          "lastWord": 29,
+          "clauseSha256": "db0c6d7f1776ce2fa5b4080d8196e76c34bb3f46c982eebe3d863f536f9142fa",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 30,
+          "lastWord": 41,
+          "clauseSha256": "fb3a768761553cd88f5197ae0037af12ef7274c938ec9a6761077d8775881b5d",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 3,
+          "firstWord": 42,
+          "lastWord": 45,
+          "clauseSha256": "ef54d70547c882f39a39f2419d8247de84cccda13f374199bc449ad9d44188d9",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:4",
+      "rowSha256": "089984f15e75d908874045840a241e6724cfacb8afd6850411d49a21ab74c776",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 13,
+          "clauseSha256": "fc6a454a5aa5a9765adf026b71e79f42f2540624f4420e59afe2b14b3060f0c5",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:5",
+      "rowSha256": "3e0bb91e2b66f81ca3c0e2ee502b96415a2c5507e18569de4e3bd72791762fed",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 14,
+          "clauseSha256": "3c33e0baf7fa5fa22aeea55c9dbf35854b6ebdd17f4c8d6834bbbc3e02220286",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:7",
+      "rowSha256": "4869e6f8043f201c5316e7f73a97097340ca6bbd5a73afc3ac4de6e8e223d5e8",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 14,
+          "clauseSha256": "03d931703ab534cfc8b78ad97f3a41392fec15cfee890dbcaeaee8df8f78bbb1",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:8",
+      "rowSha256": "676e6e32ffbc463b1d5365bc27169a768a1f0d1de2b0085b7a0dd20b88676dc4",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 11,
+          "lastWord": 14,
+          "clauseSha256": "8c24b8f1fb2177bd4f74aed867409a9284894fb9014358069123a81182e2bcfc",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:9",
+      "rowSha256": "e7209eb1d300a246dc86ac8717fab460bd0eac934e81bc841b6205b0a23cafb2",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 9,
+          "lastWord": 13,
+          "clauseSha256": "1e73c254229cf3f73cbeb73102f9632260bf66ee96d2addc224a496e7a9cf28e",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:10",
+      "rowSha256": "e689fec3a20e9323c5d8ffe15ee140910e03e1ef13d633a25d5190d0f2ec521d",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 8,
+          "lastWord": 10,
+          "clauseSha256": "a1c6d76571448ea89e0b459254dfcd4dfee2cd678defe812bcf22e15370e68ac",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:13",
+      "rowSha256": "fa16c84ab5d1c64a94fbf6f4aa8f2e48cac8a97a96e98102b7bf294579c339c8",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 12,
+          "clauseSha256": "c37fbe1773f1a7362ec8b3ad63dc9d798d4cc672cb3d230dfae8ccc2e1023632",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:16",
+      "rowSha256": "0f6f8df8af6f55c5f724f545612108d1a0cff2777140691bedcd63ad3b482a18",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 21,
+          "lastWord": 24,
+          "clauseSha256": "f583d98733682379ec3613a9c8faab99e921ac64b3a403043cc957ba349b9444",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:17",
+      "rowSha256": "7b54483b5b895f6253dd5df907a84caf05ef3708ec96e48849e7c86c389cc486",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "10b9178933242d82f60d25f339e48e32fba6761c38b9bbe2cac45c6098d81f51",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:18",
+      "rowSha256": "ad18ff2b107a6307956889bdf07357c5191ed7993c56816f7e90ddb1bb4f6759",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 17,
+          "clauseSha256": "f550a1afb45cc0cd0d0d405a0174972b8a70243a9949f73eff1f36f5c27e4565",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:19",
+      "rowSha256": "5d3c96f3b062cfec2a3be2fa9942e7f319606905669aa20d1cb224493c3b5179",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 15,
+          "clauseSha256": "e62c55f1df1461583dc41f7569ef6f41537edf718af835d465f039bbbff6150b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:20",
+      "rowSha256": "e2cb667a1a2852f3f1c520b0d96ac021d8794a31764a421594935962ac4f97e1",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 13,
+          "clauseSha256": "f0d6dbca83e444a0c00dd795e5f0c81ed7c70361f6b2a752994fe0b725df0ce2",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 14,
+          "lastWord": 16,
+          "clauseSha256": "a21ea29f503de5b1690c160d25c671f1ada0299143e354e28401e2d6f3bc837c",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:22",
+      "rowSha256": "e363b891579b775ff03f5c6ab6110e8790c09e86b1887921398a03dfa2b250c2",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 3,
+          "clauseSha256": "325d3a7acb6b22a3134e6790cda24784007a7a295609476721dd151134683c03",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:23",
+      "rowSha256": "d0c25620dc5e2d7801dddf7cbd0cef2edd8eebdcced22dab4a7d58f98f54521f",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 13,
+          "clauseSha256": "ec3982dbc44ab42cd066e273236c54d837bc41a399650c3e4bb7d011cf346ecb",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 14,
+          "lastWord": 19,
+          "clauseSha256": "13e7188a604fee83cfee8a331eda40cf975198ed4eafa65ab15001d895056111",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:25",
+      "rowSha256": "97811bd4a57ef17618c9b89fe6d8b3d378dc4e71105ad80bdff3aa5762254f56",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 7,
+          "lastWord": 15,
+          "clauseSha256": "533c29656fe1f9d2f409f76de7192631320d3c298047d8edf5960a3f373da00b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 16,
+          "lastWord": 20,
+          "clauseSha256": "50e156d404c3b2f227ec75ea2f5d7d7f75079d214eb091422481151c5387ec90",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:28",
+      "rowSha256": "28321916968ad42248cebd899d1b8e3f6d7ae643b14a4cb0d8ed5f56a06e38a9",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 13,
+          "clauseSha256": "06fc9a638977ea85b2975216217f0e3753771a850cba2b7b3b83f2b5cce2ec54",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:30",
+      "rowSha256": "4e2109df90e6681aab592b1a7d140866af14048524d6fe533aebf4bb01dd1d2c",
+      "changedClauses": [
+        {
+          "clause": 2,
+          "firstWord": 11,
+          "lastWord": 19,
+          "clauseSha256": "d650278c2512f0a0a7b802bc7ec770d7c07eb23523c941af260f6090194899af",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 3,
+          "firstWord": 20,
+          "lastWord": 23,
+          "clauseSha256": "666b13ac970aa90b60203638f7e2520622aa8368f697d96805d12c92557dbc84",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:31",
+      "rowSha256": "8732165eebf017e5137df14d04b6feb0f65d1e790acf6a01d3232db31bc696c2",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 11,
+          "lastWord": 16,
+          "clauseSha256": "983ba5347cec77cc33bdfb22f2eb36e82f8968989f689247255497da3f9355a2",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 3,
+          "firstWord": 21,
+          "lastWord": 23,
+          "clauseSha256": "873fd61162b3f1f40fd27c74f247cd6997889579ec2f6f03b5c2151255f5d2fe",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:32",
+      "rowSha256": "6c29ad62baa9d4597ec2c28cd0dde68a74dc82323f0972623dd0bd424570ecfc",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 7,
+          "lastWord": 15,
+          "clauseSha256": "3ca041f10c396474d2eca21ac271d29d8ede42b1210d4004564c24592235dc92",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:33",
+      "rowSha256": "1c6573e90e8749b347ca0f53f9f47ac79bff34be7d7bc347017b47ac5509903a",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "6416514808a86786c11b122fd927a4318dc6bd387b111c3b95af899c67b1ef25",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:35",
+      "rowSha256": "1193bad0c3c0f33915ef7bd6692b101a8a2c690ff8c220682e9f66857a59a039",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 12,
+          "lastWord": 19,
+          "clauseSha256": "08052679778a1e5de7dd45240de63ddc919223e993409e84b7cdefb8d7c56ed4",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:36",
+      "rowSha256": "664718d9ae7cccc630849fe27aa996faa4ab90bf05bf09dead18e0a096ad11e8",
+      "changedClauses": [
+        {
+          "clause": 2,
+          "firstWord": 26,
+          "lastWord": 31,
+          "clauseSha256": "3dbde8fe0bd20e6fda7937217015bbe600fad267f1a809620b96373354b72751",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:37",
+      "rowSha256": "fb17a711432d03966b4a8c7322d46979b69290cd6f20d70a7b9102d83be07ebf",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 10,
+          "lastWord": 22,
+          "clauseSha256": "06b2c4bced708744e6e6031a33876b6ed19d9c1266dea8146adc4fc924c1ce4b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:38",
+      "rowSha256": "a993f76d685658b11b4dee3cf4095e3f2f7ad7519cbabb39f7755ac14a922fa6",
+      "changedClauses": [
+        {
+          "clause": 2,
+          "firstWord": 21,
+          "lastWord": 28,
+          "clauseSha256": "b8af03f608f29af2d4bfcfe3799d6be9f51e0f2464ef9d4d54cf60e478030f0d",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:39",
+      "rowSha256": "7a9908bea9a108621d5d415a639c078b4fbdac1a8c23566506e157e8cb56b788",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "a1b0423aaaa9b6d6ebc77542e49b20ec3814b235629b43dbb4514a92feac9e92",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 12,
+          "lastWord": 16,
+          "clauseSha256": "b62a295b3b77bc4ab2a9f368ba6fa35e5a89f9b46d291d2297c03b51b0b515c1",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:40",
+      "rowSha256": "1022276f8936d157a9d24a6ae50b3e9e43461d66061025b4c07860b6c6889552",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 15,
+          "clauseSha256": "2884d4145ab5a75011c7440ef93478c1f1ea371611eef46bcb033c285dde13d5",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:41",
+      "rowSha256": "754fc530c62b10397bc9e336fb3dc784b5431b5fb6ea0821b5cfd79d4f77e7b0",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 9,
+          "clauseSha256": "ae426bf0435e71529d460042a0c4d0ff78a2cfd6239f118dfdde88f77606953a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:42",
+      "rowSha256": "74bc186bb425bc038b173373b8ad924e2d5e29737ebcc83ac92d4985936f40c9",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "49582adaa68ffb4ef63eecec7e790dba5bda62d00f008b8d39da013747a6cd20",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 12,
+          "lastWord": 17,
+          "clauseSha256": "9538eaa5b695feb70d3c77231b07c14719374d82d386a1aee44462c83165d2bf",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 18,
+          "lastWord": 19,
+          "clauseSha256": "200f0f920a3bb810ea8ea45fe9c09d476538ff92b3035ee4a209e710ddf9f2fd",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:44",
+      "rowSha256": "46de0f5200e44a743e40a6ef808d618b4ba65ab9137f9dbe456dad259b607d65",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "a34c537349c16797832c3123c0fc793c606e46367376d6fc6aa1d544fe5fcc17",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:45",
+      "rowSha256": "f98caf766659b4827dfe36df3a3ff924168a62fec5929aa7b9c909d89a762cf0",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "ceed9c63ad938160b431ff3ff04231e865bad63d1d4e21a5d9b1ece081708879",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:46",
+      "rowSha256": "b439bef599a21395f58972be92d17576282448e172338ff936cb0542818b38ca",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 6,
+          "clauseSha256": "ff4efdb8f0fba2b0527bd42e2faf5c6f109c9392561368aa81627e765e8b8c4a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:47",
+      "rowSha256": "0e7c577ee66b3d30b780c286aa6555d11e83c7e4e062823a2caa5a6671a76db3",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "097a3e47bd14517e9aa1f5a11fd04f08916072fc76a96c8f2b409d79ddb4b57e",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:49",
+      "rowSha256": "25e60df249013e6945ae821960a851fc5f9ffb8a71633b8373acbab0b7110ce4",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 7,
+          "clauseSha256": "a159a96a336dbbe604fb953289bfdbcfde859aed147845b13a821d1e24530235",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:51",
+      "rowSha256": "2664005b4301e65618a74b4041ca3b729a6fa95e878ec6ae8810678754284d60",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "7de24b777d6bc41b860d5be4378bf51cd75e5a6d9a61478c07bb0b12581c3b44",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:54",
+      "rowSha256": "8cfcf06f749135eb13aa395f8739ee96efef51525a1c29fcd4e218a6881d2fd5",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "a168c134f5dc5cc8793b7f2db0a49442623dce6b34a566bfcd900185dcf1ea3b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 12,
+          "lastWord": 17,
+          "clauseSha256": "0ec6355fe41242c42d0c44557f4320c0b0afcfa5d36ca5ee80f65cd16489e80f",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 18,
+          "lastWord": 22,
+          "clauseSha256": "b2457b0c14cfce3c70c658fae0c16dca267a91f124b1209275fdcfdb0e91d58a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:57",
+      "rowSha256": "900c6c15be39f0cf8293767b2e484940945cf9fb10052cdd8c4483c66d5490d0",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "83eb05a7882ddf6c291510a211ba59f9834e52a2d01ba2c614a8758aeca9c9a9",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:59",
+      "rowSha256": "f58eb607efc3400b4afe33ab7577936109c04002ecce90c30b478de14e32f607",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 7,
+          "clauseSha256": "d22159d6bce850f0070e652681ab31cf5a4258238c9a844e7a1100b2bc5af9e6",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:60",
+      "rowSha256": "ea972ebfdc259b64394d8a30c4a12631e67083a9f3057d82476508b40372948f",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 16,
+          "clauseSha256": "1aa1e199c235655a99d22b3876f1a8e54a7b2cd3c16bd3f4c307af2fd71d0e84",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 17,
+          "lastWord": 19,
+          "clauseSha256": "98249a20892867915791ada474b9c4fa334fe5f3e6e1d8d0ac024eaa2a29be5b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 20,
+          "lastWord": 22,
+          "clauseSha256": "152eda5ddb3b976b1302e030928da36b1c75872d473be5fb68c24ce56d4846cf",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:61",
+      "rowSha256": "aa51c90d6a7dd6c7b9a94809e8a13445f841b5dce5f422ccd11c13c2fbec96e8",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 8,
+          "lastWord": 11,
+          "clauseSha256": "d8828bb6802fbd1589fcd2f314c9acb32fd0328d3e2279521e6048e794f9e2ed",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:63",
+      "rowSha256": "b9503416518ae929522824b24b44175a965cd651a27ee1e7de5720b0dfc19cf9",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 13,
+          "clauseSha256": "1ea051b821e55f0d7be8bdd06e44e9fc3f8965a6c7c37a8c191d80612ddfd48a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:64",
+      "rowSha256": "0948d0a7c209cc347e5cdfc2c92e668162a9c071194106a2b2d5f2576adf52a3",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "672e71ce664043993a95f0cb04ea6a682725ab34a25513999167dffa033c137a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 11,
+          "lastWord": 17,
+          "clauseSha256": "4941570fcc5549788a464682f70dd0a06549eea2cea6ae988e8bad7c3644469f",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:66",
+      "rowSha256": "64c8025f5272d5da0e9b19650703979fa3116b6e24bb5bc717fee88c4d996cb4",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 6,
+          "clauseSha256": "b8a5cd06ecedae588578e5ce9b2906a87cc7e943257e4c7f1cabc30dadf928bb",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:67",
+      "rowSha256": "c7f71078bb17738589d1d33955ab0094d4bc55b0ff47320f04cf27bce6f134a9",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 5,
+          "clauseSha256": "d6e4d582d8213d56a7182fdf48e5e4aa90a5b085c20cc9a83742cf540bb24f04",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:68",
+      "rowSha256": "d6698fb9fed459d9528e893a65f85dc30dbf907124df536314234e39bd09846b",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "a898e0b7e35c761ec02c36530a8d7080313fa94b4a630201ae01860b1f5069f1",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:69",
+      "rowSha256": "0797812a1f7dc8bee9d5dd9328d676008cb85b4b6158d589f969e03f3400d520",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 10,
+          "clauseSha256": "19bd79598c0d063c29c87a333cef1cca265eadf1e835db613bc1cec8a93aa18b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 11,
+          "lastWord": 20,
+          "clauseSha256": "ef514706dce4b2691e38c7cd38bc4bc8e6848f728313e99adfc229daf8de5fa3",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 4,
+          "firstWord": 30,
+          "lastWord": 32,
+          "clauseSha256": "7a4b45f0521b4086f66a6395152f2763db36bab7d6f8333d77949010a34dbb10",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:70",
+      "rowSha256": "6a83525f6c24f5df2112138c97b79e3cbf63495470563e8454d8fb13ec91342a",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 15,
+          "clauseSha256": "ab3d9e67f2c6ab98a96a3ec9bcf908fc95a57bc0eba4551ebc910b1829a15159",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 19,
+          "lastWord": 26,
+          "clauseSha256": "7b58d1ca267f0b5d689ea61ed604c5939e2be2a18180e159d42bba038e3fa284",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:71",
+      "rowSha256": "a4301710f05fa0321f9adb307f9e17a95e8240f8e7b96513068966b2b9b36131",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 6,
+          "lastWord": 17,
+          "clauseSha256": "e850eb19b8416ecf745fed1425cefc70e5d3edfe40b726d359f271034cdf11f1",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:72",
+      "rowSha256": "fceeff39cda7dc20e728acfa00f8bc87ea63833508def0d62ce35831d60ff7f4",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 16,
+          "clauseSha256": "18128e6f68ae5298e9c84524536cb50ebd3cd549548c108005c3321ab5f1f20a",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:73",
+      "rowSha256": "4c795a70ff112661567b70646bbd903ae9b48ce8c4ce28b1dbec4f53074a60b9",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 7,
+          "clauseSha256": "3cf0923fbfb06ead6f7dd16bd35d3d18b9fec3f9171e9d9c657c2d3c1559c1ef",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:74",
+      "rowSha256": "6aacb3bb8ab2d22c60ff345d0ace80a2405707a1353a55f0ecce79c7ea651461",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 12,
+          "lastWord": 15,
+          "clauseSha256": "45a3f30ea0ded08866a76b24de33023a168e698821dffd959791325b1ee5e72b",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 16,
+          "lastWord": 24,
+          "clauseSha256": "b99ccc23d5bd581cbba86d041a7d144befbbda24cd88f3f148fb3283a4dbed00",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 4,
+          "firstWord": 30,
+          "lastWord": 38,
+          "clauseSha256": "8dc939d069c6720f31b0dd7c39166f1711fc967723fb69d5a37c5d0c635872af",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:77",
+      "rowSha256": "263fdae51973a26938a17e1f1feabad958b1f61002e603154d0092bf6e4b9ece",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 8,
+          "lastWord": 15,
+          "clauseSha256": "8c18b044473097053e46d9a36f813bd388ee0ee04ef7ea8fc36474b267607ea5",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:79",
+      "rowSha256": "d539f041c6ef6fb740a164701ac0c046074797c183c84cbe717e12a74f6b3e2c",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 14,
+          "clauseSha256": "bf1fca68aa6fb18e15dc30e97e97e72bed0b0053a7648dc0650007271e094d90",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:80",
+      "rowSha256": "4e8c40f64df61bf484b1803230942974677af04bb2740ef5db6c73f012d6f220",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 6,
+          "clauseSha256": "2ebd7a032f5c053c101611b0182b6d34554cc30aa8ab5f13937332bfa127ab48",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 16,
+          "lastWord": 20,
+          "clauseSha256": "34a51778f8b7b4ff756a4c52ce49f38e45f208170ac7a8bbff1154eba6e0a883",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:81",
+      "rowSha256": "b882200f7f08c33ccd8ec7099a08cf538213d55964097ed137c2ea2c082249a1",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 14,
+          "clauseSha256": "32f0801f448950ed9d0ee673436ca91eb566b0903dc95e4397c4142a3512627e",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 2,
+          "firstWord": 20,
+          "lastWord": 27,
+          "clauseSha256": "f145d118d3358f44eb8d1c94052edadf34bd69d16e803f00995afea429389146",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:82",
+      "rowSha256": "bfebbdf4b331eef25f6c1f4e0c0315281216c339d17ffcee7f65a87815ae115f",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 8,
+          "clauseSha256": "5d4db56b7843b6e114f09135587288b384e33ead232b97f2eb9cfbf5539aedfa",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:83",
+      "rowSha256": "74e8c228f82e91545dcf0ddb5fcc906ef2aa591cdfb755dad982774d16a1d3f9",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 9,
+          "lastWord": 17,
+          "clauseSha256": "9bed2ad982bacb58fab1f4177a6dedefc95fae21fd67a3c79c91d79bf14a009f",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:84",
+      "rowSha256": "525bce6c53332cb00fa397e823880b397118291ca4e4b4347a0739a6593eba95",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 11,
+          "clauseSha256": "2c678090e200251b6624ad97e5bd5fdeb1c3c06dc1fea1a68a0b675f2e435c8e",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 12,
+          "lastWord": 18,
+          "clauseSha256": "d16211d4f5afaf73fc549b9b33d4216b2594749c086f9198926b06d3ce642ab7",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:87",
+      "rowSha256": "f4c2990bea005b7f8bf6d9a3b39963337a5ac1a52a9e8d8ca27430e576c28b32",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 5,
+          "clauseSha256": "2e86429c6c0d78d7a22254d79623becfac4b5bd708ec3c8e85c66b83262a4da4",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:88",
+      "rowSha256": "c3e5f08614f797dd577fac0aa49a44d99d14b573c121ce0e9e89d22d5bf8c985",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 8,
+          "clauseSha256": "779ed284995f1dcc78e0fedd7430922f1bb1ac8b17d42f6a58f3daba8041fe46",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        },
+        {
+          "clause": 1,
+          "firstWord": 9,
+          "lastWord": 14,
+          "clauseSha256": "ebeb37a313096157fb740c3156d96fc34dc1d88b1c8d9feb98bb22c5dcf5817e",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:90",
+      "rowSha256": "a86e48d85fbe9216194bb511a2f4f995be330f2895cd6c1275a4995a35deb378",
+      "changedClauses": [
+        {
+          "clause": 1,
+          "firstWord": 7,
+          "lastWord": 11,
+          "clauseSha256": "11e20c0af70d8c18373850b621af33eecab1b69934953c8a81a3b8d33643879c",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:91",
+      "rowSha256": "53efd5c6b29f8490d5d001c5aa28e62cc35448cf0fc891aa71b07ee9557b3ab7",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 18,
+          "clauseSha256": "91bb6ccf55af8cd593969fb68c2ad75479889131113f366e4b6b2b41cba376fc",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    },
+    {
+      "ref": "9:92",
+      "rowSha256": "349effd88a9e1387e573f23862ecbd1d2f87cc4791799934d441b8538adffb81",
+      "changedClauses": [
+        {
+          "clause": 0,
+          "firstWord": 1,
+          "lastWord": 13,
+          "clauseSha256": "cf34efb7fac8d166f4c53ed998f5259f6e60d9bb3ed9817545f747e475c691cc",
+          "status": "all_arabic_words_hindi_owned_fragments_glosses_and_explicit_notes_read"
+        }
+      ],
+      "teacherSummaryRead": true,
+      "status": "reviewed_final_mapping"
+    }
+  ]
+}

@@ -104,8 +104,9 @@ def check_compact(clause, start, end, where):
     referenced=set();hindi=[]
     for i,target in enumerate(targets):
         at=f'{where}.hindi[{i}]'
-        require(isinstance(target,list) and len(target)==2,at,'expected [sourceGroupStart,text]')
-        first,fragment=target
+        require(isinstance(target,list) and len(target) in (2,3),at,
+                'expected [sourceGroupStart,text,optionalSharedStarts]')
+        first,fragment=target[:2]
         require(type(first) is int and (first==0 or first in by),at,'unknown or cross-clause link')
         text(fragment,at,empty=True)
         require(fragment!='',at,'empty Hindi span')
@@ -113,6 +114,13 @@ def check_compact(clause, start, end, where):
         if first:
             require(bool(fragment.strip()),at,'linked whitespace has no meaning')
             referenced.add(first)
+        if len(target)==3:
+            shared=target[2]
+            require(first!=0 and isinstance(shared,list) and bool(shared),at,'invalid shared Hindi span')
+            require(all(type(owner) is int and owner in by for owner in shared),at,
+                    'unknown or cross-clause shared owner')
+            require(first not in shared and len(shared)==len(set(shared)),at,'duplicate shared Hindi owner')
+            referenced.update(shared)
     require(referenced==set(by),where,'source group has no linked Hindi meaning')
     require(''.join(hindi)==clause['clauseHindi'],where,'Hindi spans do not reconstruct clauseHindi exactly')
     return len(links)
@@ -152,6 +160,8 @@ def check_expanded(clause, canonical, start, end, where):
         # Null/0 are allowed only for explicitly unaligned grammar and punctuation.
         if link in (None,0,''):
             require(not target.get('wordIds'),at,'unaligned span contains source word IDs')
+            require('sharedLinkIds' not in target and 'sharedWordIds' not in target,at,
+                    'unaligned span contains shared owners')
             continue
         linked=groups.get(link) or ([by[link]] if link in by else None)
         require(linked is not None,at,'unknown or cross-clause linkId')
@@ -160,6 +170,15 @@ def check_expanded(clause, canonical, start, end, where):
             require(isinstance(word_ids,list) and set(word_ids)=={t['id'] for t in linked},at,'wordIds do not match source group')
         require(all(target.get('color')==t['color'] for t in linked),at,'Arabic/Hindi link colors differ')
         used.update(t['id'] for t in linked)
+        if 'sharedLinkIds' in target or 'sharedWordIds' in target:
+            shared=target.get('sharedLinkIds')
+            require(isinstance(shared,list) and bool(shared),at,'missing shared link IDs')
+            require(all(isinstance(owner,str) and owner in groups for owner in shared),at,
+                    'unknown or cross-clause shared link ID')
+            require(link not in shared and len(shared)==len(set(shared)),at,'duplicate shared Hindi owner')
+            shared_words=[token['id'] for owner in shared for token in groups[owner]]
+            require(target.get('sharedWordIds')==shared_words,at,'shared word IDs do not match source groups')
+            used.update(shared_words)
     require(used==set(by),where,'Arabic tokens without linked Hindi spans')
     require(''.join(fragments)==clause['clauseHindi'],where,'hiTokens do not reconstruct clauseHindi exactly')
     return len(groups)
@@ -250,7 +269,7 @@ def check_runtime_pack(root=ROOT):
             totals.update(stats);totals['ayahs']+=1
             groups+=stats['groups'];words+=len(canonical[ref])
             if surah==1:
-                paragraph=' '.join(''.join(t for _,t in c['hindi']) for c in fatiha[number])
+                paragraph=' '.join(''.join(segment[1] for segment in c['hindi']) for c in fatiha[number])
                 require(paragraph==item['fullAyahEasy'],ref,'Fatiha paragraph changed')
                 continue
             runtime_row=rows[number]
@@ -285,12 +304,17 @@ def check_runtime_pack(root=ROOT):
                             require('groupId' not in token and token['baseMeaning']==base and token['teacherNote']==note,
                                     ref,'runtime/export standalone word meaning differs')
                 require(source.get('wordMeanings',{})==expected_meanings,ref,'runtime grouped word meanings missing or stale')
-                require(source['hindi']==[[target_starts.get(target['linkId']),target['text']]
-                                          for target in expanded_clause['hiTokens']],
+                expected_hindi=[]
+                for target in expanded_clause['hiTokens']:
+                    segment=[target_starts.get(target['linkId']),target['text']]
+                    if 'sharedLinkIds' in target:
+                        segment.append([target_starts.get(owner) for owner in target['sharedLinkIds']])
+                    expected_hindi.append(segment)
+                require(source['hindi']==expected_hindi,
                         ref,'runtime/export Hindi span coordinates differ')
                 clause={**source,'links':[link[:4] for link in source['links']],
                         'startWord':source['links'][0][0],'endWord':source['links'][-1][1],
-                        'clauseHindi':''.join(t for _,t in source['hindi'])}
+                        'clauseHindi':''.join(segment[1] for segment in source['hindi'])}
                 require(clause['clauseHindi']==expanded_clause['clauseHindi'],ref,'runtime/export clause text differs')
                 require(clause.get('connector')==expanded_clause.get('connector'),ref,'connector differs')
                 compact.append(clause)
