@@ -1289,7 +1289,7 @@ public class ReaderHitTest {
 
     @Test public void juzFiveRoutingKeepsNeighboringRangesUnchanged() throws Exception {
         // Preserve the reviewed routes through Para 6, without extending into Para 7.
-        for (int[] ref : new int[][] {{4, 23, 1}, {4, 24, 1}, {4, 147, 1}, {4, 148, 1}, {4, 176, 1}, {5, 1, 1}, {5, 81, 1}, {5, 82, 0}, {3, 92, 1}, {3, 93, 1}}) {
+        for (int[] ref : new int[][] {{4, 23, 1}, {4, 24, 1}, {4, 147, 1}, {4, 148, 1}, {4, 176, 1}, {5, 1, 1}, {5, 81, 1}, {5, 82, 1}, {6, 110, 1}, {6, 111, 0}, {3, 92, 1}, {3, 93, 1}}) {
             Ayah ayah = ayah(ref[0], ref[1]);
             QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, 510);
             assertEquals("Reviewed touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
@@ -1535,6 +1535,28 @@ public class ReaderHitTest {
         verifyTraversal(4, 148, 5, 81, 110, 2503, 4, 360);
     }
 
+    @Test public void juzSevenSelectsPreciseHindiPhrases() throws Exception {
+        verifyLiteralPhrases(List.of(
+                o(5, 82, 17, p("बेशक हम")),
+                o(5, 99, 1, p("सिर्फ़")), o(5, 99, 2, p("के ज़िम्मे")),
+                o(5, 99, 3, p("रसूल")), o(5, 99, 4, p("सिर्फ़")),
+                o(5, 99, 5, p("पैगाम पहुँचा देना है")),
+                o(5, 110, 14, p("रूह"), p("पाक रूह के ज़रिए", "के ज़रिए")),
+                o(5, 110, 15, p("पाक रूह", "पाक")),
+                o(5, 117, 2, p("मैंने"), p("वही कहा", "कहा")), o(5, 117, 3, p("उनसे")),
+                o(6, 32, 2, p("की ज़िंदगी")), o(6, 32, 3, p("दुनिया")),
+                o(6, 48, 2, p("हम रसूलों", "हम"), p("भेजते हैं")), o(6, 48, 3, p("रसूलों को")),
+                o(6, 57, 15, p("फैसला सिर्फ़", "फैसला")),
+                o(6, 59, 30, p("सब एक", "एक"), p("किताब")), o(6, 59, 31, p("साफ़")),
+                o(6, 109, 1, p("और वे"), p("कसमें खाते हैं")), o(6, 109, 3, p("पक्की-पक्की")),
+                o(6, 109, 4, p("कसमें"))));
+    }
+
+    @Test public void productionTapsForEveryJuzSevenWord() throws Exception {
+        verifyTraversal(5, 82, 6, 110, 149, 2774, 4, 360);
+        verifyTraversal(5, 82, 6, 110, 149, 2774, 4, 510);
+    }
+
     private static int verifyHindiTouches(LinkedAyahTranslation linked, List<ReadingAlignment.Clause> body,
             List<ReadingAlignment.Clause> opening, List<ContentStore.Word> words, int width) throws Exception {
         TextView view = (TextView) privateField(linked, "translation");
@@ -1625,6 +1647,7 @@ public class ReaderHitTest {
         boolean fourthJuzOnly = firstSurah == 3 && firstAyah == 93 && lastSurah == 4 && lastAyah == 23;
         boolean fifthJuzOnly = firstSurah == 4 && firstAyah == 24 && lastSurah == 4 && lastAyah == 147;
         boolean sixthJuzOnly = firstSurah == 4 && firstAyah == 148 && lastSurah == 5 && lastAyah == 81;
+        boolean seventhJuzOnly = firstSurah == 5 && firstAyah == 82 && lastSurah == 6 && lastAyah == 110;
         int hindiTouches = 0;
         int ayahCount = 0, bodyCount = 0, openingCount = 0, localGroupNotes = 0;
         try (var source = Files.lines(REPO.resolve("source-vault/tanzil/quran-uthmani.txt"))) {
@@ -1645,7 +1668,7 @@ public class ReaderHitTest {
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, text, words, body, opening, theme,
                         false, (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold), badFallback);
                 assertNotNull(ayah.id, linked);
-                if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly || sixthJuzOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width);
+                if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly || sixthJuzOnly || seventhJuzOnly) hindiTouches += verifyHindiTouches(linked, body, opening, words, width);
                 TextView note = (TextView) privateField(linked, "note");
                 TextView gloss = (TextView) privateField(linked, "gloss");
                 RoundedTextHighlight geometry = new RoundedTextHighlight(context);
@@ -1699,6 +1722,7 @@ public class ReaderHitTest {
         if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5530, hindiTouches);
         if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5393, hindiTouches);
         if (sixthJuzOnly) assertEquals("Linked Hindi words in the sixth juz", 5435, hindiTouches);
+        if (seventhJuzOnly) assertEquals("Linked Hindi words in the seventh juz", 6039, hindiTouches);
         assertEquals(expectedAyahs, ayahCount);
         assertEquals(expectedBody, bodyCount);
         assertEquals(expectedOpening, openingCount);
