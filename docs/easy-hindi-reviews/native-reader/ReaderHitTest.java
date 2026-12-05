@@ -564,7 +564,7 @@ public class ReaderHitTest {
         // Independently reviewed literal meanings. Do not derive these from runtime link arrays.
         List<MeaningCase> cases = List.of(
                 new MeaningCase(256, 21, "उसके लिए", "जो", "यह मज़बूत सहारे की ओर इशारा है।"),
-                new MeaningCase(286, 6, "उसकी ताक़त", "उसकी ताक़त से बढ़कर",
+                new MeaningCase(286, 6, "उसकी ताक़त", "उस इंसान की ताक़त",
                         "इस शब्द का संदर्भ में अर्थ है उस इंसान की ताक़त।"),
                 new MeaningCase(286, 40, "हमसे / हमें", "हमारी गलतियाँ", "عَنَّا में हमसे का भाव है।"),
                 new MeaningCase(282, 70, "दोनों में से एक", "दूसरी", "यहाँ याद दिलाने वाली गवाह"),
@@ -1182,7 +1182,7 @@ public class ReaderHitTest {
                 new MeaningCase(4,12,53,"जिसका माल विरासत में मिले","विरासत हो","मरने वाले का माल विरासत में मिले"),
                 new MeaningCase(4,16,9,"उन दोनों से","उनका","यह दोनों की ओर इशारा करता है"),
                 new MeaningCase(4,23,31,"तुम हो","तुमने ऐसा संबंध बनाया","होना का सहायक क्रियारूप"),
-                new MeaningCase(4,23,32,"तुमने प्रवेश किया","तुमने ऐसा संबंध बनाया","बीवी के साथ पति-पत्नी का संबंध"));
+                new MeaningCase(4,23,32,"तुमने प्रवेश किया","तुमने पति-पत्नी का संबंध बनाया","बीवी के साथ पति-पत्नी का संबंध"));
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
         assertTrue(store.available());
@@ -1213,7 +1213,7 @@ public class ReaderHitTest {
                     visible.lines().anyMatch(value -> value.equals("आम अर्थ: " + oracle.base)));
             assertTrue(word.id + " must explain the reviewed context; actual=" + visible, visible.contains(oracle.note));
             String gloss = ((TextView) privateField(linked, "gloss")).getText().toString();
-            assertTrue(word.id + " must retain its sentence meaning; actual=" + gloss, gloss.endsWith(oracle.phrase));
+            assertTrue(word.id + " must show its reviewed context/sentence meaning; actual=" + gloss, gloss.endsWith(oracle.phrase));
             linked.clearSelection();
         }
         System.out.println("Independent Para 4 base and context examples checked: " + cases.size());
