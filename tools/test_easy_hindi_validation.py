@@ -739,5 +739,33 @@ class LearningMeaningRegression(unittest.TestCase):
                             self.assertEqual(note, self.token(ref, first)['teacherNote'])
 
 
+    def test_surah13_phrase_members_and_hindi_taps_are_complete(self):
+        pack = json.loads((ROOT/'app/src/main/assets/easy-hindi/013.json').read_text())
+        groups = members = unlinked = 0
+        for number, verse in pack['verses'].items():
+            for clause in verse['clauses']:
+                for owner, fragment, *_ in clause['hindi']:
+                    if any(ch.isalpha() or ch.isdigit() for ch in fragment):
+                        self.assertGreater(owner, 0, f'13:{number} untappable: {fragment!r}')
+                    if not owner and any(ch.isalpha() or ch.isdigit() for ch in fragment):
+                        unlinked += 1
+                meanings = clause.get('wordMeanings', {})
+                for first, last, *_ in clause['links']:
+                    if first == last:
+                        continue
+                    groups += 1
+                    for position in range(first, last + 1):
+                        members += 1
+                        item = meanings.get(str(position))
+                        self.assertIsNotNone(item, f'missing 13:{number} phrase member {position}')
+                        self.assertTrue(item['baseMeaning'].strip())
+                        self.assertTrue(item['contextMeaning'].strip())
+                        self.assertTrue(item['teacherNote'].strip())
+        self.assertEqual((groups, members, unlinked), (48, 98, 0))
+        self.assertIn('वह रात को दिन पर छा देता है', pack['verses']['3']['fullAyahEasy'])
+        self.assertIn('अल्लाह से उन्हें बचाने वाला कोई नहीं', pack['verses']['34']['fullAyahEasy'])
+        self.assertNotIn('अल्लाह की सज़ा से', pack['verses']['34']['fullAyahEasy'])
+
+
 if __name__ == '__main__':
     unittest.main()
