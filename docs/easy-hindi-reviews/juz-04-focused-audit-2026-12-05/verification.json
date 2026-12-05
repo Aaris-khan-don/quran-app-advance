@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-05",
+  "baselineCommit": "95b67fef0f83d72e354d18587353e4b4fa6b6454",
+  "environment": {
+    "java": "OpenJDK 21.0.13.1",
+    "maven": "3.9.9",
+    "robolectric": "4.16.1",
+    "androidApi": 35,
+    "graphics": "NATIVE",
+    "arabicSizeSp": 48,
+    "fullTraversalWidthsPixels": [
+      360,
+      510
+    ]
+  },
+  "finalNativeRun": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 44.845,
+    "methods": [
+      {
+        "name": "juzFourReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+        "seconds": 10.273,
+        "failureMessages": []
+      },
+      {
+        "name": "reviewedJuzFourLiteralTargetsKeepCompleteContext",
+        "seconds": 3.229,
+        "failureMessages": []
+      },
+      {
+        "name": "productionTapsForEveryJuzFourWord",
+        "seconds": 29.612,
+        "failureMessages": []
+      },
+      {
+        "name": "juzFourHindiBoundaryTapsAndHoldKeepExactTargets",
+        "seconds": 1.043,
+        "failureMessages": []
+      }
+    ],
+    "reportSha256": "d0a493ef9c42c0b93e1065d5ab8c08c71f655df84fc95cfa9fbd80a8b45131d0"
+  },
+  "scopeVerification": {
+    "result": "PASS",
+    "baseCommit": "95b67fef0f83d72e354d18587353e4b4fa6b6454",
+    "ayahs": 131,
+    "bodyWords": 2506,
+    "openingWords": 4,
+    "changedAyahsByLayer": {
+      "source": 32,
+      "runtime": 32,
+      "expanded": 32
+    },
+    "changedAyahRefs": [
+      "3:97",
+      "3:101",
+      "3:105",
+      "3:106",
+      "3:107",
+      "3:112",
+      "3:118",
+      "3:125",
+      "3:134",
+      "3:147",
+      "3:151",
+      "3:159",
+      "3:164",
+      "3:171",
+      "3:172",
+      "3:174",
+      "3:179",
+      "3:180",
+      "3:181",
+      "3:185",
+      "3:186",
+      "3:187",
+      "3:193",
+      "3:195",
+      "4:4",
+      "4:5",
+      "4:12",
+      "4:13",
+      "4:14",
+      "4:16",
+      "4:18",
+      "4:23"
+    ],
+    "meaningfulChangedWordSelections": 41,
+    "addedMeaningCharacterMemberships": 164,
+    "removedMeaningCharacterMemberships": 18,
+    "literalCases": 85,
+    "changedSelectionsCovered": 41,
+    "unchangedControlsOrMeaningOnlyCases": 44,
+    "outOfScopeAyahsPreserved": 6105,
+    "otherProtectedFilesByteIdentical": 336,
+    "originalHindiSentencesAndSummariesPreserved": true,
+    "canonicalArabicPreserved": true,
+    "manifestRuntimeAndSourceHashesChecked": 113
+  },
+  "independentLiteralCases": 85,
+  "independentBaseContextCases": 11,
+  "linkedHindiTokensPerWidth": 5530,
+  "arabicBodyWordsPerWidth": 2506,
+  "openingArabicWordsPerWidth": 4,
+  "individualGroupMemberNotesPerWidth": 2,
+  "negativeControls": {
+    "originalTouchRoute": {
+      "test": "juzFourHindiBoundaryTapsAndHoldKeepExactTargets",
+      "result": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 11.477,
+        "methods": [
+          {
+            "name": "juzFourHindiBoundaryTapsAndHoldKeepExactTargets",
+            "seconds": 10.467,
+            "failureMessages": [
+              "तो selects فَقَدْ at 510; expanded=false expected:<Q:3:101:W:1[3]> but was:<Q:3:101:W:1[1]>"
+            ]
+          }
+        ],
+        "reportSha256": "630fd5768a3e09104ed55e7b1d1a6e14fc003cd5db78b6d494df0384ed2527ae"
+      },
+      "expected": "Q:3:101:W:13",
+      "actual": "Q:3:101:W:11",
+      "productionQuranTextSha256": "026a285cfb27144ce51e6e620c126fd9b39fe1cde05c6c3e76fb74c8407e197f",
+      "scope": "Original route fails on 510px collapsed-layout Hindi तो. The final focused test passes both510/360 widths, collapsed/expanded modes, whitespace and hold."
+    },
+    "originalSemanticAssets": {
+      "test": "reviewedJuzFourLiteralTargetsKeepCompleteContext",
+      "result": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 11.549,
+        "methods": [
+          {
+            "name": "reviewedJuzFourLiteralTargetsKeepCompleteContext",
+            "seconds": 10.757,
+            "failureMessages": [
+              "Exact independently reviewed Hindi characters Q:3:97:W:13; actual=[उसका हज करे।] expected:<[176, 177, 172, 173, 175]> but was:<[176, 177, 167, 168, 169, 170, 172, 173, 175]>"
+            ]
+          }
+        ],
+        "reportSha256": "5f0eef7609d6f7a46ddbf29a631de56673e78dc4c3df450b9e41ae909912f794"
+      },
+      "firstFailingWord": "Q:3:97:W:13",
+      "oldSelectedText": "उसका हज करे",
+      "expectedSelectedText": "हज करे",
+      "baselineCommit": "95b67fef0f83d72e354d18587353e4b4fa6b6454"
+    },
+    "initialRouteOnlyPreflight": {
+      "result": {
+        "tests": 2,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 28.661,
+        "methods": [
+          {
+            "name": "productionTapsForEveryJuzFourWord",
+            "seconds": 26.674,
+            "failureMessages": [
+              "Authored word notes within a shared phrase are present"
+            ]
+          },
+          {
+            "name": "juzFourHindiBoundaryTapsAndHoldKeepExactTargets",
+            "seconds": 1.283,
+            "failureMessages": []
+          }
+        ],
+        "reportSha256": "705e1fcc6a484c27be9fc994327e234122c5ea7940557c30d24106a689efff96"
+      },
+      "note": "Focused route regression passed. Full traversal reached its final510px assertion and failed the inherited requirement for at least one group-member note; original Para4 has0. That unsupported requirement is excluded for Para4. Final traversal visits both widths and verifies all2 new member notes; independent base test also asserts both members."
+    }
+  },
+  "structureValidation": {
+    "check": "STRUCTURE_ONLY_NOT_SCHOLARLY_APPROVAL",
+    "ayahs": 6229,
+    "expectedAyahs": 6229,
+    "missingAyahs": 0,
+    "clauses": 9359,
+    "groups": 73891,
+    "pendingClauses": 0,
+    "readyForStructuralRelease": true
+  },
+  "validatorRegressions": {
+    "tests": 51,
+    "passed": true,
+    "logSha256": "7f467ad8fb5f1e8c05e5e76edc13837efb7be183806e819660f9086237464278"
+  },
+  "packBuild": {
+    "passed": true,
+    "authoredAyahs": 6229,
+    "existingFatihaAyahs": 7,
+    "logSha256": "02bb376c41fb20c53f99e7e20b8a81ec51b4699569a3dfc16b220e683948bab3"
+  },
+  "finalNativeLogSha256": "a2fb34cb12f73b8d7f54d493fe90061c1d292ccd76e25fccc7972e22245dfd68",
+  "inputHashes": {
+    "app/src/main/assets/easy-hindi/003.json": "66164601e2101a68ad1f0e2a2655a36e69beef42e5f1ce3044e94b01486f10f7",
+    "app/src/main/assets/easy-hindi/004.json": "e7ac70a644e0e8e76d3fc2b6e6e5abc19dad76130a37d5cf98f18dc2681d8353",
+    "app/src/main/assets/easy-hindi/manifest.json": "7cf594d03ef3804eca68cca8ee4fe0e85cc8d3bb5cc3650a5325f820e896560b",
+    "app/src/main/assets/fatiha-hindi.json": "3d6fd8b6a7a8aad3fe230f9e1fd5b9d51d2b7df4719ac1d7c43d8d50ea638239",
+    "app/src/main/assets/fonts/AmiriQuran.ttf": "8fa95faaf7bd18b71789f6f57312003e30c5029218a035e5baf613a0222ab82d",
+    "data/easy-hindi/003.json": "2e1ca887c675d3a12c30a9a3b107a971d7cf3d80cdab783a642939d12d5e9826",
+    "data/easy-hindi/004.json": "7afbba3f156d9bd21b64bca9b71726302371531cb4b4ef437673272a55a0adf1",
+    "source-vault/easy-hindi/surah-003.json": "7927d335ebb6291f5215295b3c0b2ba907db81fc65f1bf2adc9f5ef81d9998a0",
+    "source-vault/easy-hindi/surah-004.json": "9f6fcb085ae25cf1e54146211f008e7195c6b4bf6b0543189e6072b7b75be0ba",
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/translations/english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439",
+    "source-vault/translations/hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a",
+    "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "090072ea09981b0225342087bcf8981ecac8b11af30c4731cc730e5db855c1ca",
+    "docs/easy-hindi-reviews/juz-04-focused-audit-2026-12-05/literal-cases.json": "45afb3d3c8fa2f090773e627615a5630f9075726fbb4973f9ab2ceb0c4f09a4f"
+  },
+  "preparedProductionJavaHashes": {
+    "app/src/main/java/com/aaris/quran/Appearance.java": "c3437d752753d1c0ba4d338e25b96bcf7dd7261bbb36067f0ea35ac8ae181c1a",
+    "app/src/main/java/com/aaris/quran/ArabicText.java": "265388a2763c6585e1fba09918a8fd8496ed94096e5c008722e9ccde34ed01e5",
+    "app/src/main/java/com/aaris/quran/ContentStore.java": "3a95466da08a0baf5027f8bfc90cceec64940dd8d792ba33e80fd5ffc6467fa0",
+    "app/src/main/java/com/aaris/quran/EasyHindiStore.java": "1ddcbd3c0fd0f43286a9ac5092111d0d89840fb79c77245d8b25682547314077",
+    "app/src/main/java/com/aaris/quran/Glass.java": "2dad91cf6d110aa068495733f3244c4d434a7a4f8591a986dc15803cd9e11177",
+    "app/src/main/java/com/aaris/quran/LinkedAyahTranslation.java": "87d6ee3522f970354f87bd791479d72a05f04cf5c0fa9a596b5c3b6151ca096e",
+    "app/src/main/java/com/aaris/quran/QuranText.java": "fb4e74a7c9da13a180748d9fd0630c8d64f88b2122b5759fa644a20267181183",
+    "app/src/main/java/com/aaris/quran/ReadingAlignment.java": "25c251d180be47ba6cf44df7d81fdc16e4f38c4e4e78d1b7e60aca0811507c9c",
+    "app/src/main/java/com/aaris/quran/RoundedTextHighlight.java": "834ca19a6e03e851da0d8e45a68841f4c8fc96ba4e37bc09db644ba556b1bee6",
+    "app/src/main/java/com/aaris/quran/TranslationStore.java": "37c9a932e1b8f82028e2a2359064fcddf0643b55b07e96f22aaedab74ad34847",
+    "core/src/main/java/com/aaris/quran/core/AmbientSession.java": "a4c6c6fcef1e7daecdec0a62b8f8518aec20f538f2eed79a099f859117790fe8",
+    "core/src/main/java/com/aaris/quran/core/Arabic.java": "cb6b0c257bb0da816e3d63a9a36a7edf3f18236ffe6c4eb42550442024f58759",
+    "core/src/main/java/com/aaris/quran/core/Ayah.java": "156a81db905d43d9bedc7df8beddacd313d67038ca918509c483c448ddb648a2",
+    "core/src/main/java/com/aaris/quran/core/AyahTransition.java": "369d2a4d419bdf88b27306845582a4d41ab6b8d4900a888a7f36d9f2616a84b7",
+    "core/src/main/java/com/aaris/quran/core/ExportStaging.java": "21fbc2185b9266025b2d602201e7f5f6cd9eed9b1f07e936395633aa398b82d4",
+    "core/src/main/java/com/aaris/quran/core/FragmentSearch.java": "4dc94709652f5c2133087646da8b24cf3b9a6b7d4da8fcb41d036301713ee82a",
+    "core/src/main/java/com/aaris/quran/core/HadithQuery.java": "7db4333e0d7f3bf1a2570c0a5f0f20537ecd9dc4e06ffafb01909cfda311fa15",
+    "core/src/main/java/com/aaris/quran/core/HadithRecallQuery.java": "c1491e842e27d9872a4f3ecc31d1020df707f342dd6c01f1903e4392931c4820",
+    "core/src/main/java/com/aaris/quran/core/HadithSearchPlan.java": "d52a47d9c7f2ffcfd6ed6cd71587ac3d9c4e96e362f2e6cebc729197f963a007",
+    "core/src/main/java/com/aaris/quran/core/LongQuery.java": "4d569f09d55dc54b63d4f565e11e91e586c0e9c5fa233ffd017dc05bff65483d",
+    "core/src/main/java/com/aaris/quran/core/MeaningSearch.java": "5dc564fbaf7cdc4bfc74aa08c97931c83f6ffdc87820e57bdebfff709fe5c83f",
+    "core/src/main/java/com/aaris/quran/core/ReadingPosition.java": "ed5a2101c631705e580878a323a0d5fb98ab1ed74c8efec669b97e5879978f77",
+    "core/src/main/java/com/aaris/quran/core/Recall.java": "02baa9b43c440d21868ec2efd9c98284ec75c567e62b481b3e804325f8d1d868",
+    "core/src/main/java/com/aaris/quran/core/RecallTarget.java": "3133ba18038e8acc36d89982841d87837d297a43ba362ac5acb4b41801c9ddd4",
+    "core/src/main/java/com/aaris/quran/core/RecitationAddress.java": "21afdfeeb8c9e16cecd777be93ad6acd05fc4c19fe6a59020600874963740093",
+    "core/src/main/java/com/aaris/quran/core/References.java": "d0b50524df71b50e41b6918ee74af85f398893f8a9a5f9e9771a9aae28980cd2",
+    "core/src/main/java/com/aaris/quran/core/SearchEngine.java": "4aa10a8cb2567c4525eac5964afd293a6263cf9ce9a1b725660fcbc1d2a5b6a8",
+    "core/src/main/java/com/aaris/quran/core/SourceText.java": "1a8839dcc8c7cd37ce49e8b9550dbff64acebcec0db4b2deddf497d1554d8b51",
+    "core/src/main/java/com/aaris/quran/core/TextMatch.java": "31b13fa601ad74feb4e307240421cd45e5b337a5b07349db00ed0fc02f555617",
+    "core/src/main/java/com/aaris/quran/core/UnifiedQuery.java": "23bb5444e13260d8888bc44ab20e6cc27c8a031ed89c7c954055ca4db9f1fc7a"
+  },
+  "currentProductionJavaMatchesPreparedInputs": true,
+  "executedHarnessMatchesRepositorySource": true,
+  "dataInputsChangedDuringFinalNativeRun": false,
+  "limitations": [
+    "AI source review and independent AI correction cross-review, not human scholarly certification.",
+    "Native Robolectric software gestures, not a physical-phone session.",
+    "Runtime/data consistency and hashes do not establish semantic correctness by themselves.",
+    "Full scope tested at360 and510px; other font/size/device combinations are not claimed."
+  ]
+}
