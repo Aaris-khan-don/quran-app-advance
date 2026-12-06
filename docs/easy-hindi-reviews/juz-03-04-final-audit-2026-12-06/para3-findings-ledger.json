@@ -1,0 +1,341 @@
+{
+  "scope": "Para3 2:253–286 and3:1–92 only",
+  "changedVerseCount": 47,
+  "changedRefs": [
+    "2:255",
+    "2:256",
+    "2:258",
+    "2:259",
+    "2:260",
+    "2:261",
+    "2:263",
+    "2:264",
+    "2:267",
+    "2:268",
+    "2:270",
+    "2:272",
+    "2:273",
+    "2:278",
+    "2:282",
+    "2:286",
+    "3:2",
+    "3:4",
+    "3:6",
+    "3:7",
+    "3:9",
+    "3:18",
+    "3:19",
+    "3:20",
+    "3:21",
+    "3:27",
+    "3:30",
+    "3:36",
+    "3:37",
+    "3:41",
+    "3:43",
+    "3:44",
+    "3:46",
+    "3:49",
+    "3:59",
+    "3:62",
+    "3:65",
+    "3:68",
+    "3:69",
+    "3:71",
+    "3:72",
+    "3:73",
+    "3:76",
+    "3:77",
+    "3:78",
+    "3:85",
+    "3:89"
+  ],
+  "counts": {
+    "verses": 126,
+    "sourceClauses": 274,
+    "exportedClauses": 414,
+    "arabicWords": 2622,
+    "hindiSegments": 3023,
+    "neutralSegments": 70,
+    "sharedHindiSegments": 40
+  },
+  "stageSha256": "6aad367f6c674fc9cdfe4a08f3e9b3f9fb76e336c77a8d9be89c12190c75ebff",
+  "replacementSha256": "4f7c26a36ad98a52cff9d883310f11c3c5a9e44c2a57e7361dbd30828f5b3505",
+  "semanticAndMappingDecisions": [
+    {
+      "ref": "3:65",
+      "reason": "Primary Hindi ही now selects إِلَّا w11; negative construction remains shared with w7."
+    },
+    {
+      "ref": "2:273",
+      "reason": "Ungrounded Hindi conjunction is neutral; ability verb no longer claims और."
+    },
+    {
+      "ref": "3:20",
+      "reason": "Shared indirect object उनसे includes both addressed groups."
+    },
+    {
+      "ref": "3:59",
+      "reason": "Honorific plural pronoun agrees with आदम/उनसे."
+    },
+    {
+      "ref": "2:272",
+      "reason": "Negative-exception construction uses contextual gloss without replacing literal negative base."
+    },
+    {
+      "ref": "3:19",
+      "reason": "Negative-exception construction uses contextual gloss without replacing literal negative base."
+    },
+    {
+      "ref": "3:2",
+      "reason": "Preserve valid coreferential pronoun selection and explain both Hindi forms."
+    },
+    {
+      "ref": "3:6",
+      "reason": "Preserve valid coreferential pronoun selection and explain both Hindi forms."
+    },
+    {
+      "ref": "3:18",
+      "reason": "Preserve valid coreferential pronoun selection and explain both Hindi forms."
+    },
+    {
+      "ref": "3:43",
+      "reason": "Preserve valid repeated referent; contextual note explicitly explains it."
+    },
+    {
+      "ref": "2:258",
+      "reason": "Remove genitive का already represented by preceding Arabic preposition."
+    },
+    {
+      "ref": "2:260",
+      "reason": "Clarify lexical verb versus naturally omitted Hindi copula."
+    },
+    {
+      "ref": "3:36",
+      "reason": "Natural name order; explicit contextual gloss for repeated subject."
+    },
+    {
+      "ref": "3:21",
+      "reason": "Preserve command-to-justice force of يَأْمُرُونَ."
+    },
+    {
+      "ref": "3:72",
+      "reason": "Make the intended return away from faith explicit."
+    },
+    {
+      "ref": "3:78",
+      "reason": "Separate Arabic plural base from collective-singular Hindi expression."
+    },
+    {
+      "ref": "2:286",
+      "reason": "Add individual exception meaning; retain distinct individual capacity meaning and shared phrase."
+    },
+    {
+      "ref": "2:270",
+      "reason": "Summary now says vows rather than generic promises."
+    },
+    {
+      "ref": "2:282",
+      "reason": "Correct exception word teaching; natural Hindi exception introduction remains."
+    },
+    {
+      "ref": "3:27",
+      "reason": "Add distinct member meanings for बिना and हिसाब while preserving phrase selection."
+    },
+    {
+      "ref": "3:37",
+      "reason": "Add distinct member meanings for बिना and हिसाब while preserving phrase selection."
+    },
+    {
+      "ref": "2:259",
+      "reason": "Separate death and revival; hundred years remains the interval."
+    },
+    {
+      "ref": "3:30",
+      "reason": "Explicitly carry the seeing predicate to both good and evil deeds; neutral Hindi connective भी/तब."
+    },
+    {
+      "ref": "3:44",
+      "reason": "Clarify selection by casting pens and correct Hindi plural."
+    },
+    {
+      "ref": "3:77",
+      "reason": "Clarify covenant obligation rather than implying Allah fails to keep a promise."
+    },
+    {
+      "ref": "2:255",
+      "word": 50,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "2:256",
+      "word": 24,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "2:260",
+      "word": 39,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "2:261",
+      "word": 24,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "2:263",
+      "word": 11,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "2:267",
+      "word": 29,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "2:268",
+      "word": 13,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "3:6",
+      "word": 13,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "3:18",
+      "word": 18,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "3:62",
+      "word": 15,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "3:73",
+      "word": 32,
+      "kind": "inserted_conjunction",
+      "decision": "Hindi और between two Arabic divine attributes is neutral; word gloss retains only the attribute. The Arabic adjective has no conjunctive wāw."
+    },
+    {
+      "ref": "3:4",
+      "word": "g17_18",
+      "reason": "Inserted और between divine attributes is neutral; grouped phrase gloss is बदला लेने वाला है."
+    },
+    {
+      "ref": "3:65",
+      "word": 7,
+      "reason": "Explicit lexical base और नहीं; contextual तो / ही and full negative-exception explanation."
+    },
+    {
+      "ref": "2:282",
+      "word": 97,
+      "reason": "Explicit grammatical lexical base कि; contextual अगर retained within exception wording."
+    },
+    {
+      "ref": "3:77",
+      "word": 4,
+      "reason": "After reordering, से किए remains with covenant word w4 rather than अल्लाह w5."
+    },
+    {
+      "ref": "3:30",
+      "reason": "Final natural order uses one shared पाएगा predicate with explicit note; no duplicated predicate added."
+    },
+    {
+      "ref": "2:264",
+      "word": 13,
+      "field": "teacherNote",
+      "before": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।",
+      "after": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाक़ी हिस्सा बताता है।",
+      "reason": "Scoped override normalizes a shared dictionary fallback without affecting other verses."
+    },
+    {
+      "ref": "2:273",
+      "word": 21,
+      "field": "teacherNote",
+      "before": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।",
+      "after": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाक़ी हिस्सा बताता है।",
+      "reason": "Scoped override normalizes a shared dictionary fallback without affecting other verses."
+    },
+    {
+      "ref": "3:9",
+      "word": 4,
+      "field": "teacherNote",
+      "before": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।",
+      "after": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाक़ी हिस्सा बताता है।",
+      "reason": "Scoped override normalizes a shared dictionary fallback without affecting other verses."
+    },
+    {
+      "ref": "3:21",
+      "word": 15,
+      "field": "teacherNote",
+      "before": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।",
+      "after": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाक़ी हिस्सा बताता है।",
+      "reason": "Scoped override normalizes a shared dictionary fallback without affecting other verses."
+    },
+    {
+      "ref": "3:41",
+      "word": 10,
+      "field": "teacherNote",
+      "before": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।",
+      "after": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाक़ी हिस्सा बताता है।",
+      "reason": "Scoped override normalizes a shared dictionary fallback without affecting other verses."
+    },
+    {
+      "ref": "3:46",
+      "word": 2,
+      "field": "teacherNote",
+      "before": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।",
+      "after": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाक़ी हिस्सा बताता है।",
+      "reason": "Scoped override normalizes a shared dictionary fallback without affecting other verses."
+    },
+    {
+      "ref": "3:68",
+      "word": 3,
+      "field": "teacherNote",
+      "before": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।",
+      "after": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाक़ी हिस्सा बताता है।",
+      "reason": "Scoped override normalizes a shared dictionary fallback without affecting other verses."
+    },
+    {
+      "ref": "3:76",
+      "word": 9,
+      "field": "teacherNote",
+      "before": "यह डर सही राह पर टिकने और गलत काम छोड़ने की फ़िक्र है।",
+      "after": "यह डर सही राह पर टिकने और ग़लत काम छोड़ने की फ़िक्र है।",
+      "reason": "Scoped override normalizes a shared dictionary fallback without affecting other verses."
+    }
+  ],
+  "preservedDecisions": [
+    "3:2,3:6,3:18 هُوَ selects valid same-referent उसके and वह; contextual gloss and note now explain both.",
+    "3:43 لربك legitimately supplies own Lord and उसकी; preserve both spans and explain reference.",
+    "2:286 and3:27/3:37 individual member meanings stay distinct from the whole phrase gloss.",
+    "2:272/3:19/3:65 lexical وَمَا stays और नहीं while full negation+exception yields contextual सिर्फ़/ही.",
+    "2:282 إِلَّا base is सिवाय/इसके अलावा; natural Hindi हाँ introduces an exception, not literal yes.",
+    "3:13 current pronoun interpretation agrees with locally stored Urdu Jalandhari; differences in other translations are not treated as hard mapping errors.",
+    "3:49 existing सफ़ेद दाग explanatory translation retained; no doctrinal or interpretive rewrite based solely on English comparator.",
+    "Whitespace attachment and punctuation neutrality are left intact because the runtime supports both; only unsupported added conjunctions are neutralized.",
+    "Degree/comparison और and Arabic fa conjunctions retained after full scope scan.",
+    "Existing PR corrections including2:253 मतभेद,2:280 debtor debt,3:3 plural उतारी थीं were preserved."
+  ],
+  "validation": {
+    "sourceAndRenderedSchema": "126+126 passed",
+    "canonicalArabicEquality": "2622/2622 exact words",
+    "fullHindiReconstruction": "126/126 exact",
+    "approvedOldSpellingsInAllSourceAndRenderedStrings": 0,
+    "doubleSpacesInFullHindi": 0,
+    "curlyDialogueQuotes": "balanced across whole Para3 sequence",
+    "unresolvedVerifiedDefects": []
+  }
+}

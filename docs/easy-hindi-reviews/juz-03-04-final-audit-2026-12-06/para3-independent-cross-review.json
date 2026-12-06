@@ -1,0 +1,85 @@
+{
+  "reviewer": "para4_semantics, independent of Para3 author",
+  "scope": "Final substantive Para3 deltas, not a new whole-Para3 pass or repeated full test suite",
+  "inputs": {
+    "/workspace/scratch/419b00dd3a11/quran/data/easy-hindi/002.json": "01e398ad990d99d87e06a3a13139a3b1d71f8e3358fcc73fbed1f1345efa3580",
+    "/workspace/scratch/419b00dd3a11/quran/data/easy-hindi/003.json": "3f9aa1a0c7d2e9382a091413693f27b93a2d5dfaceb1cb90d838a99c4ed38894"
+  },
+  "disposition": "No concrete residual semantic or ownership issue found in reviewed final deltas.",
+  "sensitive_cases": [
+    {
+      "ref": "2:282",
+      "result": "clean",
+      "evidence": "Integrated clause2_282_13: إِلَّا w96 base is सिवाय / इसके अलावा; natural हाँ introduces an exception rather than affirmative yes. أَن w97 base कि is distinguished from contextual अगर and explained in its note."
+    },
+    {
+      "ref": "2:286",
+      "result": "clean",
+      "evidence": "g5_6 shares the contextual phrase उसकी ताक़त से बढ़कर while individual w5 retains exception meaning and w6 capacity meaning. Notes correctly explain the complete negative-exception construction."
+    },
+    {
+      "ref": "3:20",
+      "result": "clean",
+      "evidence": "उनसे primary w10 plus shared w13 covers the book-recipient and other addressed groups. Arabic order and two group identities remain intact."
+    },
+    {
+      "ref": "3:30",
+      "result": "clean",
+      "evidence": "Single पाएगा remains primary w2 and is naturally understood with both coordinate objects, good and evil deeds. Teacher note explicitly states the shared predicate; neutral भी and तब make the connection clear. between phrase retains shared w17/w18 ownership."
+    },
+    {
+      "ref": "3:65",
+      "result": "clean",
+      "evidence": "ही primary w11 with shared w7; literal وَمَا base और नहीं remains distinct from contextual तो / ही. Both revealed books retain plural Hindi agreement."
+    },
+    {
+      "ref": "3:77",
+      "result": "clean",
+      "evidence": "अल्लाह has primary w5; से किए अपने वादे remains w4; के बदले shared across covenant and oaths. The sentence means a covenant undertaken with Allah and does not imply His failure to keep a promise."
+    },
+    {
+      "ref": "3:78",
+      "result": "clean",
+      "evidence": "w4 literal plural वे मरोड़ते हैं and w5 plural अपनी ज़बानें coexist with contextual collective-singular Hindi गिरोह/तोड़-मरोड़ता है/अपनी ज़बान से. Notes explain the grammatical agreement."
+    }
+  ],
+  "additional_initial_substantive_refs_read": [
+    "2:258",
+    "2:259",
+    "2:260",
+    "2:270",
+    "2:272",
+    "2:273",
+    "3:2",
+    "3:6",
+    "3:18",
+    "3:19",
+    "3:21",
+    "3:27",
+    "3:36",
+    "3:37",
+    "3:43",
+    "3:44",
+    "3:59",
+    "3:72"
+  ],
+  "additional_findings": "Read final verse text, changed glosses, individual notes and before/after decisions. Death/revival interval2:259, vow summary2:270, command-to-justice3:21, return from faith3:72 and casting-pens selection3:44 remain clear. Legitimate repeated pronoun references in3:2/6/18/43 are preserved with explanations.",
+  "inserted_attribute_connectives_reviewed": [
+    "2:255w50",
+    "2:256w24",
+    "2:260w39",
+    "2:261w24",
+    "2:263w11",
+    "2:267w29",
+    "2:268w13",
+    "3:6w13",
+    "3:18w18",
+    "3:62w15",
+    "3:73w32",
+    "3:4g17_18"
+  ],
+  "connective_result": "All reviewed inserted attribute conjunctions are neutral; final contextual glosses omit the inserted conjunction. Actual earlier और at3:62w6 is retained.",
+  "residual_issues": [],
+  "mutations": "None to source, assets, or repository; only this review artifact was written.",
+  "limitations": "This is a focused independent semantic/delta review. Native hit-testing and full automated gates belong to the runtime reviewer and root."
+}

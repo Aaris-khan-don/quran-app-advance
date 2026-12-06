@@ -1,0 +1,21 @@
+{
+  "repository": "sundamunda299-rok/quran-app-advance",
+  "base_branch": "main",
+  "main_commit": "04ee44aa6d7db7c873588f4e06aa993f6f8f8881",
+  "existing_pr": 121,
+  "starting_commit": "abc5fb7f60772e35f0ebe914cd9e096a05479328",
+  "scope": {
+    "start": "2:253",
+    "end": "4:23",
+    "ayahs": 257,
+    "body_words": 5128,
+    "runtime_clauses": 795
+  },
+  "fixed_sources": {
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "source-vault/tanzil/quran-data.js": "aaf95d1dee4e7fa66f6d1fc6d08ecabdda334b424772ad128788bb06b6f6d66e",
+    "source-vault/translations/hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a",
+    "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9",
+    "source-vault/translations/english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439"
+  }
+}

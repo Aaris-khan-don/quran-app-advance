@@ -599,7 +599,7 @@ public class ReaderHitTest {
                 new MeaningCase(256, 21, "उसके लिए", "जो", "यह मज़बूत सहारे की ओर इशारा है।"),
                 new MeaningCase(286, 6, "उसकी ताक़त", "उस इंसान की ताक़त",
                         "इस शब्द का संदर्भ में अर्थ है उस इंसान की ताक़त।"),
-                new MeaningCase(286, 40, "हमसे / हमें", "हमारी गलतियाँ", "عَنَّا में हमसे का भाव है।"),
+                new MeaningCase(286, 40, "हमसे / हमें", "हमारी ग़लतियाँ", "عَنَّا में हमसे का भाव है।"),
                 new MeaningCase(282, 70, "दोनों में से एक", "दूसरी", "यहाँ याद दिलाने वाली गवाह"),
                 new MeaningCase(282, 71, "दूसरी", "उसे", "जिसे याद दिलाया जाए"));
         Context context = contextWithAssets();
@@ -1296,7 +1296,7 @@ public class ReaderHitTest {
         // Two cross-reviewers wrote these literal expectations from Arabic and the
         // original Hindi prose, before checking the final mappings. Every changed
         // significant-character selection and retained donor controls are included.
-        verifyLiteralPhrases(List.of(
+        for (int width : new int[] {360, 510}) verifyLiteralPhrases(List.of(
                 o(2,256,21,p("जो टूट नहीं सकता","जो")),
                 o(2,259,41,p("वे नहीं बदली हैं","नहीं")),
                 o(2,259,42,p("वे नहीं बदली हैं","वे"),p("वे नहीं बदली हैं","बदली हैं")),
@@ -1323,13 +1323,13 @@ public class ReaderHitTest {
                 o(2,286,5,p("उसकी ताक़त से बढ़कर","उसकी ताक़त से बढ़कर")),
                 o(2,286,6,p("उसकी ताक़त से बढ़कर","उसकी ताक़त से बढ़कर")),
                 o(2,286,38,p("जिसके लिए हममें ताक़त नहीं","जिसके लिए")),
-                o(2,286,40,p("और हमारी गलतियाँ माफ़ कर दे","हमारी गलतियाँ")),
+                o(2,286,40,p("और हमारी ग़लतियाँ माफ़ कर दे","हमारी ग़लतियाँ")),
                 o(3,5,2,p("अल्लाह से ज़मीन","अल्लाह")),
                 o(3,5,5,p("अल्लाह से ज़मीन","अल्लाह से")),
                 o(3,7,15,p("तो जिनके दिलों में टेढ़ापन","जिनके")),
                 o(3,7,17,p("तो जिनके दिलों में टेढ़ापन","जिनके दिलों")),
-                o(3,7,23,p("उनका मकसद उलझन फैलाना","उनका मकसद")),
-                o(3,7,25,p("उनका मकसद उलझन फैलाना और उनका मतलब निकालना होता है","मकसद"),p("उनका मकसद उलझन फैलाना और उनका मतलब निकालना होता है","और"),p("उनका मकसद उलझन फैलाना और उनका मतलब निकालना होता है","होता है")),
+                o(3,7,23,p("उनका मक़सद उलझन फैलाना","उनका मक़सद")),
+                o(3,7,25,p("उनका मक़सद उलझन फैलाना और उनका मतलब निकालना होता है","मक़सद"),p("उनका मक़सद उलझन फैलाना और उनका मतलब निकालना होता है","और"),p("उनका मक़सद उलझन फैलाना और उनका मतलब निकालना होता है","होता है")),
                 o(3,8,9,p("अपनी ओर से हमें रहमत दे","हमें")),
                 o(3,8,10,p("अपनी ओर से हमें रहमत दे","से")),
                 o(3,8,11,p("अपनी ओर से हमें रहमत दे","अपनी ओर")),
@@ -1363,7 +1363,7 @@ public class ReaderHitTest {
                 o(3,64,9,p("जो हमारे और तुम्हारे बीच बराबर है","और तुम्हारे बीच")),
                 o(3,91,15,p("भले ही उसे देकर वह अपनी रिहाई चाहे","देकर वह अपनी रिहाई चाहे")),
                 o(3,91,16,p("भले ही उसे देकर वह अपनी रिहाई चाहे","उसे देकर"))
-        ));
+        ), width);
     }
 
     @Test public void productionTapsForEveryJuzThreeWord() throws Exception {
@@ -1441,7 +1441,7 @@ public class ReaderHitTest {
                     value.getInt("word"), expected));
         }
         assertEquals("Recorded independent Para 4 examples", 85, cases.size());
-        verifyLiteralPhrases(cases);
+        for (int width : new int[] {360, 510}) verifyLiteralPhrases(cases, width);
     }
 
     @Test public void juzFourReviewedBaseMeaningsStayVisibleOnTheirExactWords() throws Exception {
@@ -1454,11 +1454,11 @@ public class ReaderHitTest {
                 new MeaningCase(3,159,1,"तो … के कारण","तो … से","अल्लाह की रहमत के कारण नरमी मिली"),
                 new MeaningCase(3,180,24,"विरासत","सब कुछ आख़िर","इस शब्द का मूल अर्थ विरासत है"),
                 new MeaningCase(3,195,2,"उनके लिए / उन्हें","उनकी","لَهُمْ का अर्थ उनके लिए या उन्हें है"),
-                new MeaningCase(4,4,11,"अपने मन से / अपनी रज़ामंदी से","अपनी खुशी से","मन की अपनी रज़ामंदी"),
+                new MeaningCase(4,4,11,"अपने मन से / अपनी रज़ामंदी से","अपनी ख़ुशी से","मन की अपनी रज़ामंदी"),
                 new MeaningCase(4,5,2,"तुम दो / हवाले करो","हवाले करो","मत अलग अरबी शब्द से आता है"),
                 new MeaningCase(4,12,53,"जिसका माल विरासत में मिले","विरासत हो","मरने वाले का माल विरासत में मिले"),
                 new MeaningCase(4,16,9,"उन दोनों से","उनका","यह दोनों की ओर इशारा करता है"),
-                new MeaningCase(4,23,31,"तुम हो","तुमने ऐसा संबंध बनाया","होना का सहायक क्रियारूप"),
+                new MeaningCase(4,23,31,"तुम हो","तुमने पति-पत्नी का संबंध बनाया था","होना का सहायक क्रियारूप"),
                 new MeaningCase(4,23,32,"तुमने प्रवेश किया","तुमने पति-पत्नी का संबंध बनाया","बीवी के साथ पति-पत्नी का संबंध"));
         Context context = contextWithAssets();
         EasyHindiStore store = new EasyHindiStore(context);
@@ -3032,7 +3032,7 @@ public class ReaderHitTest {
                     int collapsedTouches = verifyHindiTouches(linked, body, opening, words, width,
                             firstJuzOnly || secondJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz17through20 || juz21or22 || juz23or24 || exhaustiveHindi, hindiSelection);
                     hindiTouches += collapsedTouches;
-                    if (exhaustiveHindi || firstJuzOnly || secondJuzOnly) {
+                    if (exhaustiveHindi || firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly) {
                         assertEquals("Every Hindi target also works with expanded reading clauses " + ayah.id,
                                 collapsedTouches, verifyHindiTouches(linked, body, opening, words, width, exhaustiveHindi || firstJuzOnly || secondJuzOnly, true, hindiSelection));
                     }
@@ -3117,8 +3117,8 @@ public class ReaderHitTest {
         // 2:196 adds the addressed "तुम" (+1), and 2:210 restores the predicate (+3).
         if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5445, hindiTouches);
         if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5547, hindiTouches);
-        if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5720, hindiTouches);
-        if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5531, hindiTouches);
+        if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5715, hindiTouches);
+        if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5552, hindiTouches);
         if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5393, hindiTouches);
         if (sixthJuzOnly) assertEquals("Linked Hindi words in the sixth juz", 5436, hindiTouches);
         if (seventhJuzOnly) assertEquals("Linked Hindi words in the seventh juz", 6040, hindiTouches);
@@ -3136,7 +3136,241 @@ public class ReaderHitTest {
         if (exhaustiveHindi) assertTrue("Every para includes reverse Hindi touch targets", hindiTouches > 0);
         System.out.printf("Native Android reader at %d px checked %,d ayahs, %,d exact Arabic body touch targets, %,d opening touch targets, %,d Hindi touch targets, and %d group member meanings%n",
                 width, ayahCount, bodyCount, openingCount, hindiTouches, localGroupNotes);
-        if (exhaustiveHindi) System.out.printf("All %,d Hindi targets also passed expanded-clause taps at %d px%n", hindiTouches, width);
+        if (exhaustiveHindi || thirdJuzOnly || fourthJuzOnly) System.out.printf("All %,d Hindi targets also passed expanded-clause taps at %d px%n", hindiTouches, width);
     }
 
+    private void verifyParaThreeFourReverseCase(int surah, int number, int position,
+            String anchor, String fragment) throws Exception {
+        // These Arabic positions come from the reviewed Arabic words, not from
+        // the production Hindi arrays. Each gesture must make a fresh callback.
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        JSONObject oracle = new JSONObject().put("word", position).put("anchor", anchor).put("text", fragment);
+        for (int width : new int[] {360, 510}) {
+            Ayah ayah = ayah(surah, number);
+            List<ContentStore.Word> words = words(ayah);
+            QuranText arabic = reader(ayah, words, (word, owner) -> fail("Unexpected fallback " + word.id), width);
+            HindiSelectionProbe selection = new HindiSelectionProbe();
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                    store.clauses(surah, number), List.of(), new Appearance(), false, selection,
+                    details -> fail("Unexpected details action"));
+            for (boolean expanded : new boolean[] {false, true}) for (boolean hold : new boolean[] {false, true}) {
+                verifyExplicitReverseTouches(linked, words, oracle, width, expanded, hold, selection);
+            }
+            linked.clearSelection();
+        }
+    }
+
+    @Test public void paraThreeFourDeathHasItsOwnPrimaryTarget() throws Exception {
+        verifyParaThreeFourReverseCase(3, 143, 4, "मौत से तुम्हारा", "मौत");
+        verifyParaThreeFourReverseCase(3, 143, 2, "पहले तुम उसी", "तुम");
+    }
+
+    @Test public void paraThreeFourFinalLiteralSelectionsStayExactAtBothWidths() throws Exception {
+        verifyReviewedLiteralTargets("juz-03-04-final-audit-2026-12-06", 3, 4);
+    }
+
+    @Test public void paraThreeFourFinalLexicalBasesStayVisibleAtBothWidths() throws Exception {
+        verifyReviewedWordMeanings("juz-03-04-final-audit-2026-12-06", 3, 4, "base-cases.json");
+    }
+
+    @Test public void paraThreeFourContextNotesExplainSharedAndLiteralMeanings() throws Exception {
+        verifyReviewedWordMeanings("juz-03-04-final-audit-2026-12-06", 3, 4);
+    }
+
+    @Test public void paraThreeFourExclusiveParticleHasItsOwnPrimaryTarget() throws Exception {
+        verifyParaThreeFourReverseCase(3, 65, 11, "उनके बाद ही", "ही");
+    }
+
+    @Test public void paraThreeFourSharedAddresseeIncludesBothGroups() throws Exception {
+        // لِلَّذِينَ is the primary reverse owner, while وَالْأُمِّيِّينَ also
+        // contributes the shared addressee. A correct primary alone is insufficient.
+        verifyParaThreeFourReverseCase(3, 20, 10, "उनसे पूछो", "उनसे");
+        for (int width : new int[] {360, 510}) verifyLiteralPhrases(List.of(
+                o(3,20,13,p("और जिन्हें पहले अल्लाह की किताब नहीं दी गई"),p("उनसे पूछो","उनसे"))
+        ), width);
+    }
+
+    @Test public void paraThreeFourInsertedConjunctionRemainsNeutral() throws Exception {
+        verifyParaThreeFourNeutralFragment(2, 273, "रोक दिए गए हैं और ज़मीन", "और");
+        verifyParaThreeFourNeutralFragment(3, 4, "और बदला लेने वाला है", "और");
+        verifyParaThreeFourNeutralFragment(3, 6, "और हर काम समझ-बूझ से करता है", "और");
+        verifyParaThreeFourNeutralFragment(3, 99, "और उसे टेढ़ा", "और");
+        verifyParaThreeFourNeutralFragment(3, 126, "और हर काम समझदारी से करता है", "और");
+        verifyParaThreeFourNeutralFragment(4, 4, "ख़ुशी और बेफ़िक्री से", "और");
+        for (int width : new int[] {360, 510}) verifyLiteralPhrases(List.of(
+                o(3,4,17,p("बदला लेने वाला है")),
+                o(3,4,18,p("बदला लेने वाला है")),
+                o(3,6,13,p("हर काम समझ-बूझ से करता है")),
+                o(3,126,17,p("हर काम समझदारी से करता है")),
+                o(4,4,14,p("बेफ़िक्री"),p("बेफ़िक्री से", "से"))
+        ), width);
+    }
+
+    @Test public void paraThreeFourRootWawDoesNotInventAConjunction() throws Exception {
+        // وَدُّوا starts with root w-d-d. Its initial waw is not an Arabic
+        // coordinating conjunction and cannot own the added Hindi connector.
+        verifyParaThreeFourNeutralFragment(3, 118, "छोड़ते और चाहते हैं", "और");
+        for (int width : new int[] {360, 510}) verifyLiteralPhrases(List.of(
+                o(3,118,12,p("वे तुम्हें", "वे"),p("चाहते हैं"))
+        ), width);
+    }
+
+    private void verifyParaThreeFourNeutralFragment(int surah, int number, String anchor, String fragment) throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        for (int width : new int[] {360, 510}) {
+            Ayah ayah = ayah(surah, number);
+            List<ContentStore.Word> words = words(ayah);
+            QuranText arabic = reader(ayah, words, (word, owner) -> {}, width);
+            HindiSelectionProbe selection = new HindiSelectionProbe();
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                    store.clauses(surah,number), List.of(), new Appearance(), false, selection,
+                    details -> fail("Unexpected details action"));
+            TextView hindi = (TextView) privateField(linked, "translation");
+            for (boolean expanded : new boolean[] {false, true}) for (boolean hold : new boolean[] {false, true}) {
+                linked.clearSelection();
+                if (expanded) linked.select(words.get(0), true, false);
+                Object beforeWord = privateField(linked, "selectedWord");
+                Set<Integer> beforePaint = selectedHindiCharacters(linked);
+                int beforeCallbacks = selection.callbacks;
+                touchHindiFragment(hindi, anchor, fragment, hold, width);
+                assertEquals("The added Hindi conjunction has no Arabic selection callback", beforeCallbacks, selection.callbacks);
+                assertSame("A neutral conjunction keeps the existing selection", beforeWord, privateField(linked, "selectedWord"));
+                assertEquals("A neutral conjunction adds no highlight", beforePaint, selectedHindiCharacters(linked));
+                assertEquals("A neutral conjunction cannot pin a word", false, privateField(linked, "pinned"));
+            }
+            linked.clearSelection();
+        }
+    }
+
+    @Test public void paraThreeFourAllNeutralTokensIgnoreTapsAndHolds() throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        Pattern tokenPattern = Pattern.compile("\\S+");
+        int checks = 0, reviewedAyahs = 0;
+        for (int width : new int[] {360, 510}) {
+            for (int surah = 2; surah <= 4; surah++) {
+                int first = surah == 2 ? 253 : 1;
+                int last = surah == 2 ? 286 : surah == 3 ? 200 : 23;
+                for (int number = first; number <= last; number++) {
+                    List<ReadingAlignment.Clause> body = store.clauses(surah, number);
+                    List<ReadingAlignment.Clause> opening = number == 1 ? store.clauses(1, 1) : List.of();
+                    List<ReadingAlignment.Clause> clauses = new ArrayList<>(opening);
+                    clauses.addAll(body);
+                    if (clauses.stream().flatMap(clause -> clause.hindi.stream())
+                            .noneMatch(segment -> segment.link == null && !segment.text.isBlank())) continue;
+                    reviewedAyahs++;
+                    Ayah ayah = ayah(surah, number);
+                    List<ContentStore.Word> words = words(ayah);
+                    QuranText arabic = reader(ayah, words, (word, owner) -> {}, width);
+                    HindiSelectionProbe selection = new HindiSelectionProbe();
+                    LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                            body, opening, new Appearance(), false, selection,
+                            details -> fail("Unexpected details action"));
+                    TextView hindi = (TextView) privateField(linked, "translation");
+                    for (boolean expanded : new boolean[] {false, true}) {
+                        int offset = 0;
+                        for (int c = 0; c < clauses.size(); c++) {
+                            if (c > 0) offset += expanded || !opening.isEmpty() && c == opening.size() ? 2 : 1;
+                            for (ReadingAlignment.Segment segment : clauses.get(c).hindi) {
+                                int segmentStart = offset;
+                                offset += segment.text.length();
+                                if (segment.link != null) continue;
+                                Matcher tokens = tokenPattern.matcher(segment.text);
+                                while (tokens.find()) for (boolean hold : new boolean[] {false, true}) {
+                                    linked.clearSelection();
+                                    if (expanded) linked.select(words.get(0), true, false);
+                                    assertEquals(segment.text, hindi.getText().subSequence(segmentStart, offset).toString());
+                                    Object beforeWord = privateField(linked, "selectedWord");
+                                    Set<Integer> beforePaint = selectedHindiCharacters(linked);
+                                    int before = selection.callbacks;
+                                    int start = segmentStart + tokens.start(), end = segmentStart + tokens.end();
+                                    int spec = MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY);
+                                    hindi.measure(spec, MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
+                                    hindi.layout(0, 0, hindi.getMeasuredWidth(), hindi.getMeasuredHeight());
+                                    Layout layout = hindi.getLayout();
+                                    int line = layout.getLineForOffset(start);
+                                    end = Math.min(end, layout.getLineVisibleEnd(line));
+                                    float right = layout.getLineForOffset(end) == line
+                                            ? layout.getPrimaryHorizontal(end) : layout.getLineRight(line);
+                                    float x = (layout.getPrimaryHorizontal(start) + right) / 2f + hindi.getTotalPaddingLeft();
+                                    float y = (layout.getLineTop(line) + layout.getLineBottom(line)) / 2f + hindi.getTotalPaddingTop();
+                                    long time = SystemClock.uptimeMillis();
+                                    MotionEvent down = MotionEvent.obtain(time, time, MotionEvent.ACTION_DOWN, x, y, 0);
+                                    hindi.dispatchTouchEvent(down);
+                                    down.recycle();
+                                    if (hold) org.robolectric.Shadows.shadowOf(android.os.Looper.getMainLooper()).idleFor(
+                                            java.time.Duration.ofMillis(android.view.ViewConfiguration.getLongPressTimeout()
+                                                    + android.view.ViewConfiguration.getTapTimeout() + 25L));
+                                    MotionEvent up = MotionEvent.obtain(time, hold ? SystemClock.uptimeMillis() : time + 35,
+                                            MotionEvent.ACTION_UP, x, y, 0);
+                                    hindi.dispatchTouchEvent(up);
+                                    up.recycle();
+                                    String label = ayah.id + " neutral " + tokens.group() + " at " + width
+                                            + " expanded=" + expanded + " hold=" + hold;
+                                    assertEquals(label + " has no callback", before, selection.callbacks);
+                                    assertSame(label + " preserves selection", beforeWord, privateField(linked, "selectedWord"));
+                                    assertEquals(label + " preserves painted selection", beforePaint, selectedHindiCharacters(linked));
+                                    assertEquals(label + " cannot pin a word", false, privateField(linked, "pinned"));
+                                    checks++;
+                                }
+                            }
+                        }
+                    }
+                    linked.clearSelection();
+                }
+            }
+        }
+        assertTrue("Both paras retain deliberate neutral content", reviewedAyahs > 0 && checks > 0);
+        System.out.printf("Para 3/4 neutral words and punctuation: %d tap/hold checks at both widths and layouts, %d ayah/width combinations%n",
+                checks, reviewedAyahs);
+    }
+
+    @Test public void revisedParaThreeAndFourPhrases() throws Exception {
+        verifyLiteralPhrases(List.of(
+            o(2,253,36,p("उनमें आपस में मतभेद हो गया")),
+            o(2,280,8,p("और उसका क़र्ज़ माफ़ कर देना")),
+            o(2,280,9,p("और उसका क़र्ज़ माफ़ कर देना")),
+            o(3,3,9,p("और उसी ने"),p("उतारी थीं")),
+            o(3,140,20,p("गवाह चुने","गवाह"))
+        ));
+    }
+
+    @Test public void paraThreeAndFourCloseClearsBothScriptsAndAllowsReselection() throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        int[][] refs = {{3,13},{3,101},{3,143},{4,23}};
+        String[] anchors = {"बेशक इसमें देखने", "तो उसे सचमुच", "मौत से तुम्हारा", "उन बीवियों के साथ"};
+        String[] fragments = {"में", "उसे", "मौत", "बीवियों"};
+        for (int width : new int[] {360, 510}) for (int index = 0; index < refs.length; index++) {
+            int[] ref = refs[index];
+            Ayah ayah = ayah(ref[0], ref[1]);
+            List<ContentStore.Word> words = words(ayah);
+            QuranText arabic = reader(ayah, words, (word, owner) -> {}, width);
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                store.clauses(ref[0], ref[1]), List.of(), new Appearance(), false,
+                (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
+                selection -> fail("Unexpected details"));
+            ArrayList<android.view.View> buttons = new ArrayList<>();
+            TextView hindi = (TextView)privateField(linked, "translation");
+            String initial = hindi.getText().toString();
+            for (boolean hold : new boolean[]{false, true}) {
+                touchHindiFragment(hindi, anchors[index], fragments[index], hold, width);
+                assertTrue(linked.hasSelection());
+                assertFalse(selectedHindi(linked).isEmpty());
+                buttons.clear();
+                linked.findViewsWithText(buttons, "Clear word highlight", android.view.View.FIND_VIEWS_WITH_CONTENT_DESCRIPTION);
+                assertEquals(1, buttons.size());
+                assertTrue(buttons.get(0).performClick());
+                assertFalse(linked.hasSelection());
+                assertTrue(selectedHindi(linked).isEmpty());
+                assertNull(linked.detailsSelection());
+                assertEquals(-1, privateField(arabic, "linkedStart"));
+                assertEquals(-1, privateField(arabic, "clauseStart"));
+                assertEquals(android.view.View.GONE, ((android.view.View)privateField(linked, "explanation")).getVisibility());
+                assertEquals(initial, hindi.getText().toString());
+            }
+        }
+    }
 }

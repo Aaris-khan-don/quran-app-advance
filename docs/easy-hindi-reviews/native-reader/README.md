@@ -9,8 +9,8 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | --- | --- | ---: | ---: | ---: | --- |
 | 1 (focused audit) | 1:1–2:141 | 148 | 2,522 | 4 | 360 and 510 px |
 | 2 (final audit) | 2:142–2:252 | 111 | 2,579 | 0 | 360 and 510 px |
-| 3 (focused audit) | 2:253–3:92 | 126 | 2,622 | 4 | 360 and 510 px |
-| 4 (focused audit) | 3:93–4:23 | 131 | 2,506 | 4 | 360 and 510 px |
+| 3 (final audit) | 2:253–3:92 | 126 | 2,622 | 4 | 360 and 510 px |
+| 4 (final audit) | 3:93–4:23 | 131 | 2,506 | 4 | 360 and 510 px |
 | 5 (focused audit) | 4:24–4:147 | 124 | 2,579 | 0 | 360 and 510 px |
 | 6 (focused audit) | 4:148–5:81 | 110 | 2,503 | 4 | 360 and 510 px |
 | 7 (focused audit) | 5:82–6:110 | 149 | 2,774 | 4 | 360 and 510 px |
@@ -50,6 +50,30 @@ prepared harness with this Maven test selection.
 ```
 
 ## What was checked
+
+### Final paras 3–4
+
+The [final Para 3–4 review](../juz-03-04-final-audit-2026-12-06/README.md)
+records five complete content-reading passes for each para, followed by an
+independent AI review of the substantive changes. These reading records are
+separate from the automated checks. The 20-method focused run and complete
+109-method retained suite both pass with zero failures, errors or skips and no
+drift in the same 182 recorded source, asset, fixture, and harness files. The
+focused methods are part of the complete suite, not an additional 20 distinct
+tests.
+
+Both complete traversals cover 5,128 Arabic body words, eight opening words,
+and 5,715 / 5,552 linked Hindi targets for Paras 3 / 4 respectively at both
+widths and in collapsed and expanded Hindi layouts. New independent fixtures
+cover 24 literal selections, 22 individual base meanings and 18 contextual
+notes. Five baseline negative controls reproduce the reported primary/shared
+owner defects and the additional 3:118 root-waw defect before the fixes.
+The final fixtures pass, including 952 neutral-text tap/hold actions and
+selection clearing and reselection for 3:13, 3:101, 3:143 and 4:23.
+
+The [verification record](../juz-03-04-final-audit-2026-12-06/native-verification.json)
+preserves exact commands, method results and input hashes. These are native
+Android text/graphics tests under Robolectric, not physical-device tests.
 
 ### Final paras 1–2
 
