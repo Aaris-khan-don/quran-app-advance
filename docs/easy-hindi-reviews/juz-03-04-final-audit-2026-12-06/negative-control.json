@@ -1,0 +1,33 @@
+{
+  "baselineCommit": "abc5fb7f60772e35f0ebe914cd9e096a05479328",
+  "tests": 4,
+  "failures": 4,
+  "errors": 0,
+  "skipped": 0,
+  "elapsedSeconds": 14.16,
+  "expectedOutcome": "All four independently authored oracles reject the baseline for the reported semantic mapping defects.",
+  "cases": [
+    {
+      "name": "paraThreeFourSharedAddresseeIncludesBothGroups",
+      "failure": "Exact independently reviewed Hindi characters Q:3:20:W:13; actual=[और जिन्हें पहले अल्लाह की किताब नहीं दी गई,] expected:<[192, 193, 146, 147, 149, 150, 151, 152, 153, 154, 155, 157, 158, 159, 160, 162, 163, 164, 165, 166, 167, 169, 170, 172, 173, 174, 175, 176, 178, 179, 180, 181, 183, 184, 186, 187, 190, 191]> but was:<[146, 147, 149, 150, 151, 152, 153, 154, 155, 157, 158, 159, 160, 162, 163, 164, 165, 166, 167, 169, 170, 172, 173, 174, 175, 176, 178, 179, 180, 181, 183, 184, 186, 187]>"
+    },
+    {
+      "name": "paraThreeFourInsertedConjunctionRemainsNeutral",
+      "failure": "The added Hindi conjunction has no Arabic selection callback expected:<0> but was:<1>"
+    },
+    {
+      "name": "paraThreeFourDeathHasItsOwnPrimaryTarget",
+      "failure": "Explicit reverse Q:3:143:W:4 at 360 expanded=false: expected Q:3:143:W:4, selected Q:3:143:W:7 expected same:<com.aaris.quran.ContentStore$Word@55c4583> was not:<com.aaris.quran.ContentStore$Word@42b529d6>"
+    },
+    {
+      "name": "paraThreeFourExclusiveParticleHasItsOwnPrimaryTarget",
+      "failure": "Explicit reverse Q:3:65:W:11 at 360 expanded=false: expected Q:3:65:W:11, selected Q:3:65:W:7 expected same:<com.aaris.quran.ContentStore$Word@2d3d4185> was not:<com.aaris.quran.ContentStore$Word@7c862feb>"
+    }
+  ],
+  "inputs": {
+    "app/src/main/assets/easy-hindi/002.json": "48d286af44332b2df2bd10bda7ada99f966e10350300d7339462c0d6bf1cda95",
+    "app/src/main/assets/easy-hindi/003.json": "d6c998868a7e602038b29a377f77c864fdbe7d7e68a9e871af16f623ea5cfd99",
+    "app/src/main/assets/easy-hindi/004.json": "cc2c00527c22b59f0111a43de846f8ca34ef66a7199ee8a330d8f6111e746f9e",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "9dc9f9a482547c876dafa204b7126727e0efdf6c750096346788d05791d8c670"
+  }
+}

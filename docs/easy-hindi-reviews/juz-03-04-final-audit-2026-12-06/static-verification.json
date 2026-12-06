@@ -1,0 +1,42 @@
+{
+  "build": {
+    "command": "python tools/build_easy_hindi.py",
+    "status": "passed",
+    "authoredAyahs": 6229,
+    "existingFatihaAyahs": 7
+  },
+  "schema": {
+    "command": "python tools/validate_easy_hindi.py",
+    "status": "passed",
+    "missingAyahs": 0,
+    "pendingClauses": 0
+  },
+  "validationTests": {
+    "command": "python tools/test_easy_hindi_validation.py",
+    "tests": 82,
+    "failed": 0,
+    "status": "passed"
+  },
+  "sourceGlossTests": {
+    "command": "python tools/test_quran_gloss_mapping.py",
+    "tests": 7,
+    "failed": 0,
+    "status": "passed"
+  },
+  "scopeAndParity": {
+    "command": "python docs/easy-hindi-reviews/juz-03-04-final-audit-2026-12-06/verify_scope.py",
+    "status": "passed",
+    "evidence": "integrity-verification.json"
+  },
+  "diffWhitespace": {
+    "command": "git diff --check",
+    "status": "passed"
+  },
+  "builderSha256": "2ae024b4a966af4abbfadf344a5873d691d62363c5a4e8fdfefc7ce54a6650a8",
+  "logs": {
+    "build-final.log": "02bb376c41fb20c53f99e7e20b8a81ec51b4699569a3dfc16b220e683948bab3",
+    "validation.log": "a1238a6e35ad22dfcf84eaefa2848867d21357bce17f3e25c2f4874b444211fb",
+    "validation-tests.log": "f45ec0cba943af181a589b08bd3a7635570b4d37aabc2d31335b355c38aadfd6",
+    "gloss-tests.log": "458951d0e0f43a348a86d0aca5af879fa9c73eaa8d555981ca73944e9bb18724"
+  }
+}

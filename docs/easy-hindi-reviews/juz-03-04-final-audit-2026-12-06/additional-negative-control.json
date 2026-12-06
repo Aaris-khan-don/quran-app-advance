@@ -1,0 +1,19 @@
+{
+  "baselineCommit": "abc5fb7f60772e35f0ebe914cd9e096a05479328",
+  "tests": 1,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "elapsedSeconds": 9.308,
+  "expectedOutcome": "The independent oracle rejects the baseline because the root waw in وَدُّوا cannot own the inserted Hindi conjunction.",
+  "cases": [
+    {
+      "name": "paraThreeFourRootWawDoesNotInventAConjunction",
+      "failure": "The added Hindi conjunction has no Arabic selection callback expected:<0> but was:<1>"
+    }
+  ],
+  "inputs": {
+    "app/src/main/assets/easy-hindi/003.json": "d6c998868a7e602038b29a377f77c864fdbe7d7e68a9e871af16f623ea5cfd99",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "27ba6cfbd6de53b4bab899d10d0fc5a5969c6bb0ee51bbdc5057b2e69cf22b2e"
+  }
+}
