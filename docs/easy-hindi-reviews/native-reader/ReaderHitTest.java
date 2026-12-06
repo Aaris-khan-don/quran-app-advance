@@ -853,8 +853,8 @@ public class ReaderHitTest {
                 o(2,28,10,p("वह तुम्हें"),p("ज़िंदा करेगा")),
                 o(2,32,10,p("तू ही")),
                 o(2,33,15,p("आसमानों"),p("ज़मीन की", "की")),
-                o(2,33,21,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो")),
-                o(2,33,22,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो")),
+                o(2,33,21,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो", "रहे हो")),
+                o(2,33,22,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो", "छिपाते")),
                 o(2,37,9,p("वही")),
                 o(2,40,12,p("और सिर्फ़ मुझसे")),
                 o(2,40,13,p("सिर्फ़ मुझसे डरो", "मुझसे डरो")),
@@ -881,7 +881,7 @@ public class ReaderHitTest {
                 o(2,62,16,p("उनका इनाम")),
                 o(2,63,4,p("जब हमने तुमसे", "हमने"),p("और तुम्हारे ऊपर", "और"),p("उठाया")),
                 o(2,64,10,p("अल्लाह की"),p("और रहमत")),
-                o(2,68,18,p("बीच की उम्र की हो")),
+                o(2,68,18,p("बल्कि"),p("बीच की उम्र की हो")),
                 o(2,68,19,p("बीच की")),
                 o(2,72,10,p("तुम छिपा रहे थे")),
                 o(2,75,9,p("सुनता था")),
@@ -931,6 +931,19 @@ public class ReaderHitTest {
                 o(1,4,1,p("वह"),p("का मालिक है")),
                 o(2,57,6,p("मन्न नाम का मीठा खाना")),
                 o(2,79,21,p("और जो वे कमाते", "और"),p("कमाते हैं, उसकी वजह से उनके लिए तबाही है", "तबाही है")),
+                o(2,24,12,p("वह इनकार करने वालों", "वह"),p("तैयार की गई है")),
+                o(2,29,6,p("में मौजूद")), o(2,29,7,p("ज़मीन में", "ज़मीन")),
+                o(2,60,18,p("पानी पीने की अपनी जगह")),
+                o(2,104,2,p("ईमान वालो", "वालो")), o(2,104,3,p("ईमान वालो", "ईमान")),
+                o(2,198,16,p("मशअरे")), o(2,198,17,p("मशअरे-हराम","हराम")),
+                o(2,212,19,p("बेहिसाब","बे")), o(2,212,20,p("बेहिसाब","हिसाब")),
+                o(2,100,4,p("उसे ठुकरा देता है")),
+                o(2,102,1,p("और वे उन बातों", "और वे"),p("पीछे लग गए"),
+                        p("वे उन बातों के भी", "वे"),p("पीछे लगे")),
+                o(2,148,5,p("तो तुम"),p("एक-दूसरे से आगे बढ़ने की कोशिश करो")),
+                o(2,167,7,p("लौटने का एक और मौक़ा")),
+                o(2,220,1,p("के बारे में।", "के बारे में")),
+                o(2,236,23,p("यह ज़िम्मेदारी है")), o(2,241,4,p("यह ज़िम्मेदारी है")),
                 o(2,105,6,p("किताब वालों", "वालों")), o(2,105,7,p("किताब वालों", "किताब")),
                 o(2,144,13,p("मस्जिदे-हराम", "मस्जिदे")), o(2,144,14,p("मस्जिदे-हराम", "हराम")),
                 o(2,148,7,p("जहाँ भी", "जहाँ")), o(2,148,8,p("जहाँ भी", "भी")),
@@ -2815,11 +2828,11 @@ public class ReaderHitTest {
                 if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly || sixthJuzOnly || seventhJuzOnly || eighthJuzOnly || ninthJuzOnly || tenthJuzOnly
                         || eleventhJuzOnly || twelfthJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz17through20 || juz21or22 || juz23or24 || exhaustiveHindi) {
                     int collapsedTouches = verifyHindiTouches(linked, body, opening, words, width,
-                            thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz17through20 || juz21or22 || juz23or24 || exhaustiveHindi, hindiSelection);
+                            firstJuzOnly || secondJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz17through20 || juz21or22 || juz23or24 || exhaustiveHindi, hindiSelection);
                     hindiTouches += collapsedTouches;
                     if (exhaustiveHindi || firstJuzOnly || secondJuzOnly) {
                         assertEquals("Every Hindi target also works with expanded reading clauses " + ayah.id,
-                                collapsedTouches, verifyHindiTouches(linked, body, opening, words, width, exhaustiveHindi, true, hindiSelection));
+                                collapsedTouches, verifyHindiTouches(linked, body, opening, words, width, exhaustiveHindi || firstJuzOnly || secondJuzOnly, true, hindiSelection));
                     }
                 }
                 TextView note = (TextView) privateField(linked, "note");
@@ -2898,8 +2911,8 @@ public class ReaderHitTest {
                 }
             }
         }
-        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5367, hindiTouches);
-        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5507, hindiTouches);
+        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5443, hindiTouches);
+        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5543, hindiTouches);
         if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5720, hindiTouches);
         if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5531, hindiTouches);
         if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5393, hindiTouches);
