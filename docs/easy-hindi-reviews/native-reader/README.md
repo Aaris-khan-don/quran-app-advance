@@ -62,6 +62,7 @@ Independent expectations exercise the twelve corrected Hindi owners through
 every member; source phrase glosses cannot become individual Recall answers.
 The database-backed checks require `tools/build_content.py`, including in the
 independent CI reader job.
+The [complete retained 98-method run](../juz-01-02-final-audit-2026-12-06/native-full-suite-verification.json) also passes with zero failures, errors or skipped tests, preserving all 172 recorded executed inputs.
 
 ### Continued paras 27–28
 

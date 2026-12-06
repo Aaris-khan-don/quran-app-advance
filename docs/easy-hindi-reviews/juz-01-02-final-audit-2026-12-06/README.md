@@ -85,6 +85,8 @@ The scoped hashes are independently reproduced by `verify.py`. Hash agreement id
 
 The checked-in [native verification receipt](native-verification.json), [native result summary](native-results.txt), and [sanitized Surefire report](native-surefire.xml) record the exact executed methods, assertions, versions and inputs. The native suite uses production reader classes, the shipped assets, Android API 35 native text/graphics, widths 360 and 510 px, and collapsed/expanded layouts. It checks all 5,101 body-word meanings, all 144 groups, all 28 Hindi source phrase spans and 96 independent tap/hold cases for the twelve corrected targets, alongside the retained full Para 1–2 traversals and literal cases.
 
+The complete retained **98-method ReaderHitTest suite also passed: 0 failures, 0 errors, 0 skipped, in 938.011 seconds**. This includes the broader Juz 1–10 traversal and the existing regressions across all 30 paras. No additional production or fixture edit was needed. All 172 executed class/harness/runtime/fixture inputs stayed unchanged. See the [full-suite receipt](native-full-suite-verification.json), [all method results and recorded traversal output](native-full-suite-results.txt), and [sanitized full-suite XML](native-full-suite-surefire.xml). This broader runtime check is separate from the new semantic rereads of paras 1 and 2.
+
 Two isolated negative controls demonstrate that the new tests catch the original defects: baseline content selects w5 instead of w7 for **ही** at 2:9, and a first-member-only callback loses the second member of 2:22's group. Those controls never modify the working candidate.
 
 The four intentionally changed paragraphs alter only the expected Hindi token totals in the retained traversal: Para 1 increases from 5,443 to **5,445** targets, and Para 2 from 5,543 to **5,547**. All individual gesture/highlight assertions remain in place.
@@ -108,7 +110,7 @@ python3 tools/test_quran_gloss_mapping.py
 python3 docs/easy-hindi-reviews/juz-01-02-final-audit-2026-12-06/verify.py
 ```
 
-For the whole-application gate, prepare the repository's offline Hadith pack as in CI and run `tools/check.py` with a complete Java 17+ JDK and the SDK 35 `android.jar` and `aapt2` paths. The standard offline CI workflow also runs the focused recovered-finding verifier. Its separate reader job builds the Quran database before running the complete native suite. The existing native-reader harness README describes preparing and running the native tests; the exact selected method list is in this review's native receipt.
+For the whole-application gate, prepare the repository's offline Hadith pack as in CI and run `tools/check.py` with a complete Java 17+ JDK and the SDK 35 `android.jar` and `aapt2` paths. After these runs, only audit-completion metadata was finalized and the pack was rebuilt and validated again; [the exact metadata-only comparison](metadata-finalization.json) records that no tested verse, Java class or fixture changed. The standard offline CI workflow also runs the focused recovered-finding verifier. Its separate reader job builds the Quran database before running the complete native suite. The existing native-reader harness README describes preparing and running the native tests; the exact selected method list is in this review's native receipt.
 
 ## Reference material and limits
 
