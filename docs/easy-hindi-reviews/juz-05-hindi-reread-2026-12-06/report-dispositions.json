@@ -1,0 +1,1672 @@
+{
+  "task": "Reconciliation of all original 40 article.issue entries with the final reviewed candidate",
+  "reviewer": "/root/review_66_106",
+  "sourceReport": "/tmp/para5-source-report/Para-5-Hindi-Audit.html",
+  "sourceReportSha256": "eeda098f754f38f1ac645007dd988de8fca7e3d85a4c16fc0bd35056f5106139",
+  "baselineCommit": "4ae4bdfcb097306517d78d43aa1745ed2449dd0a",
+  "candidatePath": "/tmp/para5-candidate-review.json",
+  "candidateSha256": "0ccd07fc71a58f67251d83c8e9f2e29175f96a08614287552b45011b962429cf",
+  "method": "Parsed every original article.issue in document order; compared each finding with actual baseline and candidate runtime clause text/notes, summaries or individual word cards. All quoted before/after evidence is extracted data, not reconstructed prose. Multi-verse issue26 is one original finding and covers97,99,121.",
+  "counts": {
+    "originalFindings": 40,
+    "resolved": 40,
+    "unresolved": 0,
+    "resolutionClasses": {
+      "hindi_or_note_wording": 19,
+      "word_card_clarification": 14,
+      "translation_clarification": 4,
+      "accepted_interpretation_note_expanded": 3
+    }
+  },
+  "interpretationCautionHindi": "40 findings accounted for का अर्थ 40 गलत तर्जुमे नहीं है। कई सुधार हिंदी के प्रवाह, कार्ड में बिखरे शब्द, मूल/प्रसंग अर्थ के भेद या मान्य तफ़सीर के अतिरिक्त स्पष्टीकरण हैं। विशेषकर4:43,4:46,4:84,4:92,4:104,4:117,4:125,4:127 और4:134 में सही प्रसंगगत मुख्य अर्थ को गलत नहीं ठहराया गया।",
+  "findings": [
+    {
+      "originalFindingIndex": 1,
+      "originalHeading": "4:24 · नोट",
+      "ref": "4:24",
+      "coveredRefs": [
+        "4:24"
+      ],
+      "originalFinding": "दूसरे खंड «यह अल्लाह का तुम्हारे लिए तय हुक्म है» पर भी पहले खंड का दासियों वाला नोट दोहराया गया है।",
+      "originalSuggestion": "सुझाव — दूसरे खंड में समझाएँ कि यह पहले बताए निकाह के हुक्म की पुष्टि है।",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "दूसरे खंड में निकाह की बताई हदों की पुष्टि वाला अपना नोट है; संबंधित किताब शब्द के कार्ड में भी वही बात पहुँची है।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:24",
+          "surface": "runtime.clauses",
+          "field": "note",
+          "beforeArabicWordRange": [
+            8,
+            10
+          ],
+          "afterArabicWordRange": [
+            8,
+            10
+          ],
+          "before": "दासी वाला हिस्सा उस समय की गुलामी के संदर्भ का है।",
+          "after": "यह पहले बताए निकाह के हुक्मों की पुष्टि है। इन हदों को अल्लाह ने तय किया है।",
+          "changed": true
+        },
+        {
+          "ref": "4:24",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 8,
+          "arabic": "كِتَٰبَ",
+          "before": {
+            "baseMeaning": "तय हुक्म है",
+            "contextMeaning": "तय हुक्म है",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: तय हुक्म है।"
+          },
+          "after": {
+            "baseMeaning": "तय किया हुआ हुक्म",
+            "contextMeaning": "तय हुक्म है",
+            "teacherNote": "كِتَابَ यहाँ लिखी हुई किताब नहीं, अल्लाह के तय किए हुक्म का भाव देता है। पूरा वाक्य पहले बताई पाबंदियों की पुष्टि करता है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 2,
+      "originalHeading": "4:25 · हिंदी",
+      "ref": "4:25",
+      "coveredRefs": [
+        "4:25"
+      ],
+      "originalFinding": "खंड के नोट «वफ़ादार निकाह के रिश्ते की शर्त है» में गुण की जगह व्यक्ति का विशेषण आ गया है।",
+      "originalSuggestion": "सुझाव — «वफ़ादारी निकाह के रिश्ते की शर्त है।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "गुण बताने वाला सही शब्द वफ़ादारी किया गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:25",
+          "surface": "runtime.clauses",
+          "field": "note",
+          "beforeArabicWordRange": [
+            29,
+            34
+          ],
+          "afterArabicWordRange": [
+            29,
+            34
+          ],
+          "before": "वफ़ादार निकाह के रिश्ते की शर्त है।",
+          "after": "वफ़ादारी निकाह के रिश्ते की शर्त है।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 3,
+      "originalHeading": "4:32 · शब्द-कार्ड",
+      "ref": "4:32",
+      "coveredRefs": [
+        "4:32"
+      ],
+      "originalFinding": "शब्द 3 مَا पर «जिस चीज़ उसकी» दो अलग जगह आने वाले हिंदी टुकड़े बिना अंतर दिखाए जुड़ गए हैं।",
+      "originalSuggestion": "सुझाव — «जिस चीज़ … उसकी»। नोट में बताएँ कि «उसकी» आगे उसी चीज़ की ओर लौटता है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "जिस चीज़ … उसकी में अंतर दिखाया गया और एक ही चीज़ की ओर लौटने का संबंध नोट में स्पष्ट है।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:32",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 3,
+          "arabic": "مَا",
+          "before": {
+            "baseMeaning": "जो, क्या या नहीं",
+            "contextMeaning": "जिस चीज़ उसकी",
+            "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+          },
+          "after": {
+            "baseMeaning": "जो / जिस चीज़ को",
+            "contextMeaning": "जिस चीज़ … उसकी",
+            "teacherNote": "مَا यहाँ उस चीज़ का संबंध जोड़ता है जो अल्लाह ने दी है। हिंदी में जिस चीज़ और आगे उसकी उसी चीज़ की ओर लौटते हैं; ये वाक्य में अलग-अलग जगह आते हैं।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 4,
+      "originalHeading": "4:34 · शब्दार्थ",
+      "ref": "4:34",
+      "coveredRefs": [
+        "4:34"
+      ],
+      "originalFinding": "शब्द 35 سَبِيلًا का मूल अर्थ और नोट दोनों «कोई बहाना» कहते हैं। इससे संदर्भ की एक मिसाल ही शब्द का पूरा अर्थ लगती है।",
+      "originalSuggestion": "सुझाव — मूल «कोई राह या उपाय»। इस वाक्य में उनके विरुद्ध कार्रवाई या ज़्यादती का कोई रास्ता न ढूँढ़ने की बात है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "मूल रास्ता/उपाय और प्रसंगगत बहाना का अंतर बताया गया।",
+      "qualificationHindi": "पूरे वाक्य में बहाना स्वीकृत प्रसंगगत हिंदी है; सुधार शब्द के मूल अर्थ और शिक्षण नोट का है।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:34",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 35,
+          "arabic": "سَبِيلًا",
+          "before": {
+            "baseMeaning": "कोई बहाना",
+            "contextMeaning": "कोई बहाना",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: कोई बहाना।"
+          },
+          "after": {
+            "baseMeaning": "कोई रास्ता / उपाय",
+            "contextMeaning": "कोई बहाना",
+            "teacherNote": "سَبِيلًا का मूल अर्थ रास्ता या उपाय है। यहाँ उनके खिलाफ कार्रवाई या ज़्यादती का रास्ता खोजने से मना किया गया है; बहाना इसी प्रसंग का सहज हिंदी भाव है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 5,
+      "originalHeading": "4:35 · शब्दार्थ",
+      "ref": "4:35",
+      "coveredRefs": [
+        "4:35"
+      ],
+      "originalFinding": "शब्द 8 أَهْلِهِ और 11 أَهْلِهَا के मूल अर्थ «पति के घर» और «पत्नी के घर» हैं। नोट भी जगह की भाषा दोहराते हैं।",
+      "originalSuggestion": "सुझाव — «उसका परिवार» और «उसका परिवार» लिखकर क्रम से पति और पत्नी स्पष्ट करें। मुराद दोनों परिवारों में से एक-एक मध्यस्थ चुनना है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "अहल के परिवार वाले अर्थ और पति/पत्नी के सर्वनाम स्पष्ट किए; मुख्य हिंदी में भी घर की जगह परिवार है।",
+      "qualificationHindi": "घर का हिंदी प्रयोग परिवार के अर्थ में भी चलता है। परिवार करने से अस्पष्टता घटी; इससे पहले पूरा मध्यस्थता वाला कथन गलत होने का दावा नहीं है।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:35",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 8,
+          "arabic": "أَهْلِهِۦ",
+          "before": {
+            "baseMeaning": "पति के घर",
+            "contextMeaning": "पति के घर",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: पति के घर।"
+          },
+          "after": {
+            "baseMeaning": "उसका परिवार",
+            "contextMeaning": "पति के परिवार",
+            "teacherNote": "أَهْلِهِ में परिवार और उसका जुड़ा है। यहाँ पति के परिवार के लोग मुराद हैं, मकान नहीं; उनमें से एक मध्यस्थ चुना जाता है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:35",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 11,
+          "arabic": "أَهْلِهَآ",
+          "before": {
+            "baseMeaning": "पत्नी के घर",
+            "contextMeaning": "पत्नी के घर",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: पत्नी के घर।"
+          },
+          "after": {
+            "baseMeaning": "उसका परिवार",
+            "contextMeaning": "पत्नी के परिवार",
+            "teacherNote": "أَهْلِهَا में परिवार और उसका जुड़ा है। यहाँ पत्नी के परिवार के लोग मुराद हैं, मकान नहीं; उनमें से एक मध्यस्थ चुना जाता है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:35",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            11
+          ],
+          "afterArabicWordRange": [
+            1,
+            11
+          ],
+          "before": "और अगर तुम्हें पति-पत्नी के बीच फूट पड़ने का डर हो, तो एक फैसला कराने वाला पति के घर से और एक फैसला कराने वाला पत्नी के घर से भेजो।",
+          "after": "और अगर तुम्हें पति-पत्नी के बीच फूट पड़ने का डर हो, तो एक फैसला कराने वाला पति के परिवार से और एक फैसला कराने वाला पत्नी के परिवार से भेजो।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 6,
+      "originalHeading": "4:42 · तर्जुमा",
+      "ref": "4:42",
+      "coveredRefs": [
+        "4:42"
+      ],
+      "originalFinding": "«इनकार करने वाले और रसूल की बात न मानने वाले» से दो अलग समूह समझे जा सकते हैं। अरबी में एक ही «जो लोग» के साथ दोनों क्रियाएँ जुड़ी हैं।",
+      "originalSuggestion": "सुझाव — «उस दिन वे लोग जिन्होंने इनकार किया और रसूल की बात नहीं मानी, चाहेंगे कि…»",
+      "status": "resolved",
+      "resolutionClass": "translation_clarification",
+      "resolutionHindi": "एक ही वे लोग के साथ इनकार और रसूल की बात न मानने की दोनों क्रियाएँ जोड़ी गईं।",
+      "qualificationHindi": "यह एक समूह का आशय अधिक स्पष्ट करने का सुधार है; पुरानी हिंदी अनिवार्य रूप से दो अलग समूह कहती थी, ऐसा दावा नहीं।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:42",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            10
+          ],
+          "afterArabicWordRange": [
+            1,
+            10
+          ],
+          "before": "उस दिन इनकार करने वाले और रसूल की बात न मानने वाले चाहेंगे कि काश वे ज़मीन में मिलकर मिट जाएँ।",
+          "after": "उस दिन वे लोग जिन्होंने इनकार किया और रसूल की बात नहीं मानी, चाहेंगे कि काश वे ज़मीन में मिलकर मिट जाएँ।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 7,
+      "originalHeading": "4:43 · व्याख्या",
+      "ref": "4:43",
+      "coveredRefs": [
+        "4:43"
+      ],
+      "originalFinding": "शब्द 33 لَامَسْتُمُ के मूल अर्थ और नोट में केवल «तुमने शारीरिक संबंध बनाया हो» है।",
+      "originalSuggestion": "सुझाव — शाब्दिक अर्थ «तुमने छुआ» और निकट संबंध के लिए उसके सांकेतिक इस्तेमाल को समझाएँ। तफ़सीर में दोनों पाठ मिलते हैं। वर्तमान तर्जुमा एक मान्य व्याख्या है।",
+      "status": "resolved",
+      "resolutionClass": "accepted_interpretation_note_expanded",
+      "resolutionHindi": "छूने का शाब्दिक अर्थ तथा शारीरिक संबंध और स्पर्श की दोनों प्रचलित व्याख्याएँ नोट में बताई गईं।",
+      "qualificationHindi": "शारीरिक संबंध वाला मुख्य तर्जुमा एक मान्य तफ़सीर है और रखा गया है। रिपोर्ट की कमी व्याख्या की एकांगी प्रस्तुति थी।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:43",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 33,
+          "arabic": "لَٰمَسْتُمُ",
+          "before": {
+            "baseMeaning": "तुमने शारीरिक संबंध बनाया हो",
+            "contextMeaning": "तुमने शारीरिक संबंध बनाया हो",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: तुमने शारीरिक संबंध बनाया हो।"
+          },
+          "after": {
+            "baseMeaning": "तुमने छुआ हो",
+            "contextMeaning": "तुमने शारीरिक संबंध बनाया हो",
+            "teacherNote": "لَامَسْتُمُ का शाब्दिक अर्थ तुमने छुआ है। इस आयत में कुछ व्याख्याकार इसे शारीरिक संबंध का संकेत मानते हैं और कुछ शारीरिक स्पर्श का अर्थ लेते हैं। यहाँ तर्जुमे में शारीरिक संबंध वाली व्याख्या अपनाई गई है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 8,
+      "originalHeading": "4:43 · नोट",
+      "ref": "4:43",
+      "coveredRefs": [
+        "4:43"
+      ],
+      "originalFinding": "«इन हालात के बाद पानी न मिलने की आसानी» में लगता है कि पानी न मिलना ही आसानी है।",
+      "originalSuggestion": "सुझाव — «इन हालात में पानी न मिले तो तयम्मुम की सहूलत दी गई है।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "पानी न मिलना आसानी न लगे: सहूलत तयम्मुम है, यह स्पष्ट किया गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:43",
+          "surface": "runtime.clauses",
+          "field": "note",
+          "beforeArabicWordRange": [
+            20,
+            37
+          ],
+          "afterArabicWordRange": [
+            20,
+            37
+          ],
+          "before": "इन हालात के बाद पानी न मिलने की आसानी बताई जा रही है।",
+          "after": "इन हालात में पानी न मिले तो तयम्मुम की सहूलत दी गई है।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 9,
+      "originalHeading": "4:46 · हिंदी",
+      "ref": "4:46",
+      "coveredRefs": [
+        "4:46"
+      ],
+      "originalFinding": "«तुम्हें कुछ सुनना न नसीब हो» में नकार की जगह से वाक्य अटकता है।",
+      "originalSuggestion": "सुझाव — इसी चुने हुए भाव में «तुम्हें कुछ सुनना नसीब न हो»।",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "नकार को नसीब से बाद में रखकर चुना हुआ भाव सहज किया गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:46",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            11,
+            13
+          ],
+          "afterArabicWordRange": [
+            11,
+            13
+          ],
+          "before": "सुनो, तुम्हें कुछ सुनना न नसीब हो;",
+          "after": "सुनो, तुम्हें कुछ सुनना नसीब न हो;",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 10,
+      "originalHeading": "4:46 · व्याख्या",
+      "ref": "4:46",
+      "coveredRefs": [
+        "4:46"
+      ],
+      "originalFinding": "आख़िरी शब्द قَلِيلًا की व्याख्या सिर्फ़ «बहुत कम ईमान लाते हैं» से हुई है। कितने लोग, या कितना ईमान, दोनों प्रश्न अलग हैं।",
+      "originalSuggestion": "सुझाव — नोट में मौजूदा व्याख्या के साथ दूसरा प्रचलित अर्थ भी दें «उनमें से थोड़े ही ईमान लाते हैं»।",
+      "status": "resolved",
+      "resolutionClass": "accepted_interpretation_note_expanded",
+      "resolutionHindi": "बहुत कम ईमान और थोड़े लोग ईमान लाएँ—दोनों व्याख्याएँ नोट में हैं।",
+      "qualificationHindi": "बहुत कम ईमान वाला चुना अर्थ खारिज नहीं किया गया; दूसरा प्रचलित अर्थ समझाने के लिए नोट बढ़ाया गया।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:46",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 38,
+          "arabic": "قَلِيلًا",
+          "before": {
+            "baseMeaning": "थोड़ा",
+            "contextMeaning": "थोड़ा",
+            "teacherNote": "यह थोड़े का शब्द है। पूरे नकार और अपवाद वाले समूह में बहुत कम ईमान लाने की बात है।"
+          },
+          "after": {
+            "baseMeaning": "थोड़ा",
+            "contextMeaning": "थोड़ा",
+            "teacherNote": "قَلِيلًا का अर्थ थोड़ा या कम है। यहाँ पूरे नकार और अपवाद के साथ बहुत कम ईमान लाने का अर्थ लिया गया है। एक प्रचलित व्याख्या यह भी है कि उनमें से थोड़े ही लोग ईमान लाते हैं।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 11,
+      "originalHeading": "4:54 · हिंदी",
+      "ref": "4:54",
+      "coveredRefs": [
+        "4:54"
+      ],
+      "originalFinding": "«अल्लाह ने अपनी मेहरबानी से उन्हें दिया है» में जिस नेमत से जलन है उसका संदर्भ अधूरा लगता है।",
+      "originalSuggestion": "सुझाव — «क्या वे लोगों से उस चीज़ पर जलते हैं जो अल्लाह ने उन्हें अपनी मेहरबानी से दी है?»",
+      "status": "resolved",
+      "resolutionClass": "translation_clarification",
+      "resolutionHindi": "जलन की वस्तु उस चीज़ … जो से स्पष्ट की गई।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:54",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            9
+          ],
+          "afterArabicWordRange": [
+            1,
+            9
+          ],
+          "before": "या वे लोगों से इस बात पर जलते हैं कि अल्लाह ने अपनी मेहरबानी से उन्हें दिया है?",
+          "after": "या वे लोगों से उस चीज़ पर जलते हैं जो अल्लाह ने उन्हें अपनी मेहरबानी से दी है?",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 12,
+      "originalHeading": "4:58 · शब्द-कार्ड",
+      "ref": "4:58",
+      "coveredRefs": [
+        "4:58"
+      ],
+      "originalFinding": "शब्द 13 أَنْ का संदर्भार्थ «फैसला करने का काम» है। अकेला छोटा शब्द फैसला करने की क्रिया नहीं बताता। नोट में यह भेद समझाया गया है।",
+      "originalSuggestion": "सुझाव — कार्ड पर «कि / … करना» रखें। «फ़ैसला करो» अगली क्रिया تَحْكُمُوا के साथ दिखाएँ।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "अन् के कार्ड में कि / … करना है। फ़ैसला करने का अर्थ अगले तह्कुमू में है, जिसे नोट स्पष्ट करता है।",
+      "qualificationHindi": "पुराने कार्ड का मूल अर्थ और नोट पहले से इस भेद को जानते थे। असंगत संदर्भार्थ को उनसे मिलाया गया; पूरा तर्जुमा नहीं बदला।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:58",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 13,
+          "arabic": "أَن",
+          "before": {
+            "baseMeaning": "कि / … करना",
+            "contextMeaning": "फैसला करने का काम",
+            "teacherNote": "أَنْ आगे फ़ैसला करने की क्रिया को हुक्म का विषय बनाता है। दूसरा फैसला करो दोनों शब्दों से जुड़ा है; जब का हिंदी साथी तो पहले के وَإِذَا से जुड़ता है।"
+          },
+          "after": {
+            "baseMeaning": "कि / … करना",
+            "contextMeaning": "कि / … करना",
+            "teacherNote": "أَنْ आगे की क्रिया को जोड़ता है। यहाँ फ़ैसला करना अगले تَحْكُمُوا के साथ बनता है; अकेले أَنْ फ़ैसला करने की क्रिया नहीं बताता। साझा हिंदी हाइलाइट पूरा पद दिखाता है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:58",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 14,
+          "arabic": "تَحْكُمُوا۟",
+          "before": {
+            "baseMeaning": "फैसला करो",
+            "contextMeaning": "फैसला करो",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: फैसला करो।"
+          },
+          "after": {
+            "baseMeaning": "फैसला करो",
+            "contextMeaning": "फैसला करो",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: फैसला करो।"
+          },
+          "changed": false
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 13,
+      "originalHeading": "4:59 · नोट",
+      "ref": "4:59",
+      "coveredRefs": [
+        "4:59"
+      ],
+      "originalFinding": "«मतभेद का आधार अल्लाह और रसूल की शिक्षा बने» पढ़ने पर शिक्षा ही मतभेद की वजह लग सकती है।",
+      "originalSuggestion": "सुझाव — «मतभेद सुलझाने का आधार अल्लाह और रसूल की शिक्षा हो।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "शिक्षा को मतभेद का आधार कहने के बजाय मतभेद सुलझाने का आधार कहा गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:59",
+          "surface": "runtime.clauses",
+          "field": "note",
+          "beforeArabicWordRange": [
+            11,
+            24
+          ],
+          "afterArabicWordRange": [
+            11,
+            24
+          ],
+          "before": "मतभेद का आधार अल्लाह और रसूल की शिक्षा बने।",
+          "after": "मतभेद सुलझाने का आधार अल्लाह और रसूल की शिक्षा हो।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 14,
+      "originalHeading": "4:59 · हिंदी",
+      "ref": "4:59",
+      "coveredRefs": [
+        "4:59"
+      ],
+      "originalFinding": "«अगर … ईमान तुम रखते हो» में शब्दक्रम बोली की हिंदी में अटकता है।",
+      "originalSuggestion": "सुझाव — «अगर तुम अल्लाह और आख़िरत के दिन पर ईमान रखते हो।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "अगर तुम … ईमान रखते हो का सामान्य हिंदी शब्दक्रम अपनाया गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:59",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            11,
+            24
+          ],
+          "afterArabicWordRange": [
+            11,
+            24
+          ],
+          "before": "फिर अगर किसी बात पर तुम्हारे बीच झगड़ा हो, तो उसे अल्लाह और रसूल की ओर लौटाओ, अगर अल्लाह और आख़िरत के दिन पर ईमान तुम रखते हो।",
+          "after": "फिर अगर किसी बात पर तुम्हारे बीच झगड़ा हो, तो उसे अल्लाह और रसूल की ओर लौटाओ, अगर तुम अल्लाह और आख़िरत के दिन पर ईमान रखते हो।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 15,
+      "originalHeading": "4:63 · शब्दार्थ",
+      "ref": "4:63",
+      "coveredRefs": [
+        "4:63"
+      ],
+      "originalFinding": "शब्द 7 قُلُوبِهِمْ और 14 أَنفُسِهِمْ दोनों को दिल से समझाया गया है। दूसरे कार्ड का मूल अर्थ भी «उनके दिल» है।",
+      "originalSuggestion": "सुझाव — पहला «उनके दिल» है। दूसरे में «वे स्वयं / उनके अपने भीतर» का भाव है। पूरा हिंदी वाक्य «दिल तक पहुँच जाए» रखा जा सकता है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "क़ुलूब के दिल और अनफ़ुस के स्वयं वाले मूल अर्थ अलग किए; भीतर असर करने वाला पूरा हिंदी मुहावरा रखा।",
+      "qualificationHindi": "दिल तक पहुँच जाए पूरा हिंदी भाव स्वीकार्य है और रखा गया; अनफ़ुस को क़ुलूब का समान मूल शब्द समझने की गुंजाइश दूर हुई।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:63",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 7,
+          "arabic": "قُلُوبِهِمْ",
+          "before": {
+            "baseMeaning": "उनके दिल",
+            "contextMeaning": "जिनके दिलों",
+            "teacherNote": "قُلُوبِهِم में दिलों के साथ उनका संबंध भी है। हिंदी में जिनके उन्हीं लोगों की ओर इशारा करता है, इसलिए उसे दिलों के साथ भी पढ़ो।"
+          },
+          "after": {
+            "baseMeaning": "उनके दिल",
+            "contextMeaning": "जिनके दिलों",
+            "teacherNote": "قُلُوبِهِم में दिलों के साथ उनका संबंध भी है। हिंदी में जिनके उन्हीं लोगों की ओर इशारा करता है, इसलिए उसे दिलों के साथ भी पढ़ो।"
+          },
+          "changed": false
+        },
+        {
+          "ref": "4:63",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 14,
+          "arabic": "أَنفُسِهِمْ",
+          "before": {
+            "baseMeaning": "उनके दिल",
+            "contextMeaning": "उनके दिल",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: उनके दिल।"
+          },
+          "after": {
+            "baseMeaning": "उनकी अपनी जानें / वे स्वयं",
+            "contextMeaning": "उनके दिल",
+            "teacherNote": "أَنْفُسِهِمْ में नफ़्स का बहुवचन और उनका संबंध है; इसका मूल भाव वे स्वयं है। पहले قُلُوبِهِمْ दिलों का शब्द था। यहाँ पूरी बात का भाव ऐसी नसीहत है जो उनके भीतर गहरा असर करे; हिंदी में दिल तक पहुँच जाए कहा गया है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 16,
+      "originalHeading": "4:66 · हिंदी",
+      "ref": "4:66",
+      "coveredRefs": [
+        "4:66"
+      ],
+      "originalFinding": "«और ज़्यादा मजबूत बनाने वाला होता» में किसे मज़बूती मिलती, यह अधूरा रह जाता है।",
+      "originalSuggestion": "सुझाव — «तो यह उनके लिए बेहतर होता और उन्हें और दृढ़ करता।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "उन्हें ज़्यादा मज़बूत बनाता से किसे मज़बूती मिलती है स्पष्ट किया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:66",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            17,
+            27
+          ],
+          "afterArabicWordRange": [
+            17,
+            27
+          ],
+          "before": "और अगर वे उस दी हुई सीख पर चलते, तो यह उनके लिए बेहतर होता और ज़्यादा मजबूत बनाने वाला होता।",
+          "after": "और अगर वे उस दी हुई सीख पर चलते, तो यह उनके लिए बेहतर होता और उन्हें ज़्यादा मज़बूत बनाता।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 17,
+      "originalHeading": "4:72 · हिंदी",
+      "ref": "4:72",
+      "coveredRefs": [
+        "4:72"
+      ],
+      "originalFinding": "«उनके साथ मौजूद मैं नहीं था» में ज़ोर अनचाहे ढंग से «मैं» पर चला जाता है।",
+      "originalSuggestion": "सुझाव — «मैं उनके साथ मौजूद नहीं था।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "मैं उनके साथ मौजूद नहीं था किया गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:72",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            5,
+            17
+          ],
+          "afterArabicWordRange": [
+            5,
+            17
+          ],
+          "before": "फिर अगर मुसीबत तुम पर आ जाए तो कहता है, अल्लाह ने सचमुच मुझ पर मेहरबानी की कि उनके साथ मौजूद मैं नहीं था।",
+          "after": "फिर अगर मुसीबत तुम पर आ जाए तो कहता है, अल्लाह ने सचमुच मुझ पर मेहरबानी की कि मैं उनके साथ मौजूद नहीं था।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 18,
+      "originalHeading": "4:77 · हिंदी",
+      "ref": "4:77",
+      "coveredRefs": [
+        "4:77"
+      ],
+      "originalFinding": "«हम पर लड़ाई क्यों तूने ज़रूरी की?» में प्रश्न का शब्दक्रम अटपटा है।",
+      "originalSuggestion": "सुझाव — «तूने हम पर लड़ाई क्यों ज़रूरी की?»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "तूने हम पर लड़ाई क्यों ज़रूरी की किया गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:77",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            29,
+            32
+          ],
+          "afterArabicWordRange": [
+            29,
+            32
+          ],
+          "before": "हम पर लड़ाई क्यों तूने ज़रूरी की?",
+          "after": "तूने हम पर लड़ाई क्यों ज़रूरी की?",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 19,
+      "originalHeading": "4:78 · नोट",
+      "ref": "4:78",
+      "coveredRefs": [
+        "4:78"
+      ],
+      "originalFinding": "«हर घटना अल्लाह की सत्ता से बाहर नहीं है» में «हर … नहीं» का अर्थ «सभी बाहर नहीं हैं» भी निकलता है।",
+      "originalSuggestion": "सुझाव — «कोई भी घटना अल्लाह की सत्ता से बाहर नहीं है।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "कोई भी घटना … नहीं से नकार का दायरा स्पष्ट है; कुल्लुन के कार्ड में भी वही आशय है।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:78",
+          "surface": "runtime.clauses",
+          "field": "note",
+          "beforeArabicWordRange": [
+            25,
+            29
+          ],
+          "afterArabicWordRange": [
+            25,
+            29
+          ],
+          "before": "हर घटना अल्लाह की सत्ता से बाहर नहीं है।",
+          "after": "कोई भी घटना अल्लाह की सत्ता से बाहर नहीं है।",
+          "changed": true
+        },
+        {
+          "ref": "4:78",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 26,
+          "arabic": "كُلٌّ",
+          "before": {
+            "baseMeaning": "हर या सब",
+            "contextMeaning": "सब",
+            "teacherNote": "यह पूरी गिनती को शामिल करता है। किसी को अलग नहीं छोड़ता।"
+          },
+          "after": {
+            "baseMeaning": "हर या सब",
+            "contextMeaning": "सब",
+            "teacherNote": "كُلٌّ का अर्थ सब है। यहाँ बताई गई भलाई और बुराई, दोनों अल्लाह के अधिकार से बाहर नहीं हैं; कोई भी घटना उसकी सत्ता से बाहर नहीं है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 20,
+      "originalHeading": "4:81 · शब्द-कार्ड",
+      "ref": "4:81",
+      "coveredRefs": [
+        "4:81"
+      ],
+      "originalFinding": "शब्द 15 مَا पर «जो उसे» है। पढ़ने वाले को दो अलग जगह आए शब्द एक साथ दिखते हैं।",
+      "originalSuggestion": "सुझाव — «जो … उसे»। वाक्य «वे रात में जो योजना बनाते हैं, अल्लाह उसे लिख रहा है» से इसका संबंध दिखाएँ।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "जो … उसे और संबंधित नोट हिंदी के बिखरे अंशों का संबंध स्पष्ट करते हैं।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:81",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 15,
+          "arabic": "مَا",
+          "before": {
+            "baseMeaning": "जो, क्या या नहीं",
+            "contextMeaning": "जो उसे",
+            "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+          },
+          "after": {
+            "baseMeaning": "जो",
+            "contextMeaning": "जो … उसे",
+            "teacherNote": "مَا यहाँ जो का संबंध बताता है। वे जो योजना बनाते हैं, अल्लाह उसे लिखता है: हिंदी के जो और उसे एक ही योजना की ओर लौटते हैं और अलग जगह आए हैं।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 21,
+      "originalHeading": "4:81 · हिंदी",
+      "ref": "4:81",
+      "coveredRefs": [
+        "4:81"
+      ],
+      "originalFinding": "«और अल्लाह जो वे रात में योजना बनाते हैं, उसे लिख रहा है» और खंड का नोट «उनकी सामने और पीछे की बात अलग है» पढ़ने में अटकते हैं।",
+      "originalSuggestion": "सुझाव — «वे रात में जो योजना बनाते हैं, अल्लाह उसे लिख रहा है।» नोट «वे सामने कुछ कहते हैं और पीठ पीछे कुछ और तय करते हैं।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "योजना वाला वाक्य वे रात में जो … अल्लाह उसे से सहज किया; सामने/पीछे वाला अस्वाभाविक नोट भी बदला।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:81",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            13,
+            16
+          ],
+          "afterArabicWordRange": [
+            13,
+            16
+          ],
+          "before": "और अल्लाह जो वे रात में योजना बनाते हैं, उसे लिख रहा है।",
+          "after": "और वे रात में जो योजना बनाते हैं, अल्लाह उसे लिख रहा है।",
+          "changed": true
+        },
+        {
+          "ref": "4:81",
+          "surface": "runtime.clauses",
+          "field": "note",
+          "beforeArabicWordRange": [
+            1,
+            2
+          ],
+          "afterArabicWordRange": [
+            1,
+            2
+          ],
+          "before": "उनकी सामने और पीछे की बात अलग है।",
+          "after": "वे सामने कुछ कहते हैं और पीठ पीछे कुछ और तय करते हैं।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 22,
+      "originalHeading": "4:84 · शब्दार्थ",
+      "ref": "4:84",
+      "coveredRefs": [
+        "4:84"
+      ],
+      "originalFinding": "शब्द 8 نَفْسَكَ को मूल अर्थ और नोट दोनों में «अपनी ज़िम्मेदारी» कहा गया है।",
+      "originalSuggestion": "सुझाव — «तुम स्वयं / अपनी जान»। ज़िम्मेदारी का अर्थ पूरी बनावट لَا تُكَلَّفُ إِلَّا نَفْسَكَ से निकलता है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "नफ़्सका का मूल स्वयं है; अपनी जिम्मेदारी का भाव पूरे वाक्य से आने की बात नोट में स्पष्ट है।",
+      "qualificationHindi": "मुख्य वाक्य में केवल अपनी जिम्मेदारी वाला अर्थ मान्य है। स्वयं की संज्ञा और पूरी जवाबदेही वाली बनावट में भेद किया गया।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:84",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 8,
+          "arabic": "نَفْسَكَ",
+          "before": {
+            "baseMeaning": "अपनी ज़िम्मेदारी",
+            "contextMeaning": "अपनी ज़िम्मेदारी",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: अपनी ज़िम्मेदारी।"
+          },
+          "after": {
+            "baseMeaning": "तुम स्वयं / अपने आप",
+            "contextMeaning": "अपनी ज़िम्मेदारी",
+            "teacherNote": "نَفْسَكَ का अर्थ तुम स्वयं या अपने आप है। यहाँ केवल अपने लिए जवाबदेह होने की बात لَا تُكَلَّفُ إِلَّا نَفْسَكَ के पूरे वाक्य से निकलती है; ज़िम्मेदारी इस अकेले शब्द का मूल अर्थ नहीं है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 23,
+      "originalHeading": "4:84 · हिंदी",
+      "ref": "4:84",
+      "coveredRefs": [
+        "4:84"
+      ],
+      "originalFinding": "«कहीं ज़्यादा बढ़कर है» में तुलना दो बार आ गई है।",
+      "originalSuggestion": "सुझाव — «अल्लाह की ताक़त कहीं बढ़कर है।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "ज़्यादा बढ़कर की दोहरी तुलना हटाकर कहीं बढ़कर किया गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:84",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            18,
+            22
+          ],
+          "afterArabicWordRange": [
+            18,
+            22
+          ],
+          "before": "अल्लाह की ताकत कहीं ज़्यादा बढ़कर है और वह सज़ा देने में भी कहीं ज़्यादा सख्त है।",
+          "after": "अल्लाह की ताकत कहीं बढ़कर है और वह सज़ा देने में भी कहीं ज़्यादा सख्त है।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 24,
+      "originalHeading": "4:92 · शब्दार्थ",
+      "ref": "4:92",
+      "coveredRefs": [
+        "4:92"
+      ],
+      "originalFinding": "शब्द 14, 32 और 46 رَقَبَةٍ के कार्ड में मूल और प्रसंग दोनों में बस «गुलाम» है।",
+      "originalSuggestion": "सुझाव — प्रसंग में «ग़ुलाम» सही है। सीखने वाले के लिए बताएँ कि رَقَبَة का शाब्दिक अर्थ «गर्दन» है और «गर्दन आज़ाद करना» ग़ुलामी से किसी इंसान को मुक्त करने की अभिव्यक्ति है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "तीनों रक़बा कार्ड में गर्दन और इंसान को गुलामी से मुक्त करने की अभिव्यक्ति स्पष्ट है।",
+      "qualificationHindi": "इस प्रसंग में गुलाम सही अर्थ है और वही मुख्य तर्जुमा है। गर्दन का शाब्दिक अर्थ देने से मुहावरा समझाया गया; मुख्य पाठ में शाब्दिक गर्दन नहीं रखा गया।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:92",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 14,
+          "arabic": "رَقَبَةٍ",
+          "before": {
+            "baseMeaning": "गुलाम",
+            "contextMeaning": "गुलाम",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: गुलाम।"
+          },
+          "after": {
+            "baseMeaning": "गर्दन",
+            "contextMeaning": "गुलाम",
+            "teacherNote": "رَقَبَةٍ का शाब्दिक अर्थ गर्दन है। यहाँ गर्दन आज़ाद करना एक इंसान को गुलामी से मुक्त करने की अभिव्यक्ति है; तर्जुमे में इसी संदर्भ का अर्थ गुलाम दिया गया है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:92",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 32,
+          "arabic": "رَقَبَةٍ",
+          "before": {
+            "baseMeaning": "गुलाम",
+            "contextMeaning": "गुलाम",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: गुलाम।"
+          },
+          "after": {
+            "baseMeaning": "गर्दन",
+            "contextMeaning": "गुलाम",
+            "teacherNote": "رَقَبَةٍ का शाब्दिक अर्थ गर्दन है। यहाँ गर्दन आज़ाद करना एक इंसान को गुलामी से मुक्त करने की अभिव्यक्ति है; तर्जुमे में इसी संदर्भ का अर्थ गुलाम दिया गया है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:92",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 46,
+          "arabic": "رَقَبَةٍ",
+          "before": {
+            "baseMeaning": "गुलाम",
+            "contextMeaning": "गुलाम",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: गुलाम।"
+          },
+          "after": {
+            "baseMeaning": "गर्दन",
+            "contextMeaning": "गुलाम",
+            "teacherNote": "رَقَبَةٍ का शाब्दिक अर्थ गर्दन है। यहाँ गर्दन आज़ाद करना एक इंसान को गुलामी से मुक्त करने की अभिव्यक्ति है; तर्जुमे में इसी संदर्भ का अर्थ गुलाम दिया गया है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 25,
+      "originalHeading": "4:92 · हिंदी",
+      "ref": "4:92",
+      "coveredRefs": [
+        "4:92"
+      ],
+      "originalFinding": "«मारे गए के परिवार को» में «व्यक्ति» छूट जाने से वाक्य अटपटा है। «जब तक वे खुद माफ़ न कर दें» को समय-सीमा की तरह भी पढ़ा जा सकता है।",
+      "originalSuggestion": "सुझाव — «मारे गए व्यक्ति के परिवार को मुआवज़ा दे, सिवाय इसके कि परिवार खुद अपना हक़ माफ़ कर दे।»",
+      "status": "resolved",
+      "resolutionClass": "translation_clarification",
+      "resolutionHindi": "मारे गए व्यक्ति का परिवार स्पष्ट किया। भुगतान से अपवाद परिवार की स्वैच्छिक हक़-माफ़ी है, समय-सीमा नहीं।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:92",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            9,
+            22
+          ],
+          "afterArabicWordRange": [
+            9,
+            22
+          ],
+          "before": "और जो किसी ईमान वाले को गलती से मार डाले, वह एक ईमान वाला गुलाम आज़ाद करे और खून का मुआवज़ा मारे गए के परिवार को दे, जब तक वे खुद माफ़ न कर दें।",
+          "after": "और जो किसी ईमान वाले को गलती से मार डाले, वह एक ईमान वाला गुलाम आज़ाद करे और खून का मुआवज़ा मारे गए व्यक्ति के परिवार को दे, सिवाय इसके कि परिवार खुद अपना हक़ माफ़ कर दे।",
+          "changed": true
+        },
+        {
+          "ref": "4:92",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 20,
+          "arabic": "إِلَّآ",
+          "before": {
+            "baseMeaning": "सिवाय / मगर",
+            "contextMeaning": "सिवाय / मगर",
+            "teacherNote": "إِلَّا अपवाद बताता है। यहाँ परिवार अपना मुआवज़ा छोड़ दे तो उसे देने से अपवाद है; पूरी हिंदी बनावट जब तक … न से कही गई है।"
+          },
+          "after": {
+            "baseMeaning": "सिवाय / मगर",
+            "contextMeaning": "सिवाय",
+            "teacherNote": "إِلَّا अपवाद बताता है। यहाँ मुआवज़ा देने की जिम्मेदारी से अपवाद तब है जब मारे गए व्यक्ति का परिवार खुद अपना हक़ माफ़ कर दे; यह किसी समय तक इंतज़ार करने का हुक्म नहीं है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:92",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 22,
+          "arabic": "يَصَّدَّقُوا۟",
+          "before": {
+            "baseMeaning": "वे दान कर दें / अपना हक़ छोड़ दें",
+            "contextMeaning": "वे दान कर दें / अपना हक़ छोड़ दें",
+            "teacherNote": "يَصَّدَّقُوا का मूल भाव दान कर देना है। यहाँ मारे गए व्यक्ति के परिवार का अपना मुआवज़ा माफ़ कर देना मुराद है। नकार इस क्रिया में नहीं है; हिंदी में जब तक … न पूरी अपवाद-बनावट है।"
+          },
+          "after": {
+            "baseMeaning": "वे दान कर दें / अपना हक़ छोड़ दें",
+            "contextMeaning": "परिवार खुद अपना हक़ माफ़ कर दे",
+            "teacherNote": "يَصَّدَّقُوا का मूल भाव वे दान कर दें है। यहाँ कर्ता मारे गए व्यक्ति का परिवार है और मुराद अपने मुआवज़े का हक़ माफ़ कर देना है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 26,
+      "originalHeading": "4:97 · हिंदी",
+      "ref": "4:97",
+      "coveredRefs": [
+        "4:97",
+        "4:99",
+        "4:121"
+      ],
+      "originalFinding": "«तो ऐसे लोग, उनका ठिकाना» में एक ही कर्ता दो बार शुरू होता है। यही बनावट 4:121 में भी है।",
+      "originalSuggestion": "सुझाव — «ऐसे लोगों का ठिकाना…»। 4:99 में «तो ऐसे लोग, उम्मीद है कि…» को «उम्मीद है कि अल्लाह ऐसे लोगों को माफ़ कर देगा» कहें।",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "4:97 और 4:121 में ऐसे लोगों का ठिकाना तथा 4:99 में अल्लाह ऐसे लोगों को माफ़ कर देगा की सहज रचना है।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:97",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            23,
+            27
+          ],
+          "afterArabicWordRange": [
+            23,
+            27
+          ],
+          "before": "तो ऐसे लोग, उनका ठिकाना जहन्नम है, और वह कितना बुरा ठिकाना है!",
+          "after": "तो ऐसे लोगों का ठिकाना जहन्नम है, और वह कितना बुरा ठिकाना है!",
+          "changed": true
+        },
+        {
+          "ref": "4:99",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            6
+          ],
+          "afterArabicWordRange": [
+            1,
+            6
+          ],
+          "before": "तो ऐसे लोग, उम्मीद है कि अल्लाह उन्हें माफ़ कर देगा।",
+          "after": "तो उम्मीद है कि अल्लाह ऐसे लोगों को माफ़ कर देगा।",
+          "changed": true
+        },
+        {
+          "ref": "4:121",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            7
+          ],
+          "afterArabicWordRange": [
+            1,
+            7
+          ],
+          "before": "ऐसे लोग, उनका ठिकाना जहन्नम है और वे उससे निकलने का कोई रास्ता नहीं पाएँगे।",
+          "after": "ऐसे लोगों का ठिकाना जहन्नम है और वे उससे निकलने का कोई रास्ता नहीं पाएँगे।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 27,
+      "originalHeading": "4:104 · शब्दार्थ",
+      "ref": "4:104",
+      "coveredRefs": [
+        "4:104"
+      ],
+      "originalFinding": "शब्द 5 الْقَوْمِ का मूल अर्थ और नोट «दुश्मन का» है। इसी शब्द का मूल अर्थ ऐप में 4:78 पर «लोग» है।",
+      "originalSuggestion": "सुझाव — मूल «लोग / क़ौम», इस प्रसंग में «विरोधी दल»। वाक्य में «दुश्मन का पीछा» ठीक है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "लोग/क़ौम मूल और लड़ाई में विरोधी दल का संदर्भ अलग बताया गया।",
+      "qualificationHindi": "लड़ाई के इस प्रसंग में दुश्मन का पीछा सही संदर्भगत हिंदी है और बदली नहीं गई। लोग/क़ौम शब्द का स्वतंत्र मूल है।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:104",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 5,
+          "arabic": "ٱلْقَوْمِ",
+          "before": {
+            "baseMeaning": "दुश्मन का",
+            "contextMeaning": "दुश्मन का",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: दुश्मन का।"
+          },
+          "after": {
+            "baseMeaning": "लोग / क़ौम",
+            "contextMeaning": "दुश्मन का",
+            "teacherNote": "الْقَوْمِ का मूल अर्थ लोग या क़ौम है। यहाँ चल रही लड़ाई में विरोधी दल का ज़िक्र है, इसलिए पूरे हिंदी वाक्य में दुश्मन का पीछा कहा गया है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 28,
+      "originalHeading": "4:108 · शब्द-कार्ड",
+      "ref": "4:108",
+      "coveredRefs": [
+        "4:108"
+      ],
+      "originalFinding": "शब्द 12 مَا का संदर्भार्थ «ऐसी जो» पढ़ने में अधूरा है।",
+      "originalSuggestion": "सुझाव — «जो / ऐसी बातें जो…»। «बातें» आगे الْقَوْلِ से स्पष्ट होती हैं।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "ऐसी … जो से दो अंश अलग दिखते हैं। नोट में बातें आगे के क़ौल से आने का भेद है।",
+      "qualificationHindi": "ऐसी … जो और रिपोर्ट के जो/ऐसी बातें जो दोनों स्पष्टीकरण के रास्ते हैं। अपनाया रूप बातें को मَا का शाब्दिक अर्थ नहीं बनाता।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:108",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 12,
+          "arabic": "مَا",
+          "before": {
+            "baseMeaning": "जो, क्या या नहीं",
+            "contextMeaning": "ऐसी जो",
+            "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+          },
+          "after": {
+            "baseMeaning": "जो, क्या या नहीं",
+            "contextMeaning": "ऐसी … जो",
+            "teacherNote": "مَا यहाँ जो का संबंध जोड़ता है। हिंदी में ऐसी और जो अलग जगह हैं; बातों का अर्थ आगे के الْقَوْلِ से आता है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 29,
+      "originalHeading": "4:108 · हिंदी",
+      "ref": "4:108",
+      "coveredRefs": [
+        "4:108"
+      ],
+      "originalFinding": "«पूरी तरह अपनी जानकारी में घेरे हुए है» अरबी की बनावट को हिंदी में खींचता है।",
+      "originalSuggestion": "सुझाव — «वे जो कुछ करते हैं, वह सब अल्लाह के ज्ञान में है।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "वे जो कुछ करते हैं, अल्लाह उस सबको पूरी तरह जानता है किया। मुहीत के घेरे हुए मूल भाव को कार्ड में सुरक्षित रखा।",
+      "qualificationHindi": "घेरे हुए ज्ञान का भाव गलत नहीं था; नए मुख्य वाक्य ने वही आशय सहज हिंदी में दिया है।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:108",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            17,
+            21
+          ],
+          "afterArabicWordRange": [
+            17,
+            21
+          ],
+          "before": "और अल्लाह उनके किए कामों को पूरी तरह अपनी जानकारी में घेरे हुए है।",
+          "after": "और वे जो कुछ करते हैं, अल्लाह उस सबको पूरी तरह जानता है।",
+          "changed": true
+        },
+        {
+          "ref": "4:108",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 21,
+          "arabic": "مُحِيطًا",
+          "before": {
+            "baseMeaning": "पूरी तरह अपनी जानकारी में घेरे हुए",
+            "contextMeaning": "पूरी तरह अपनी जानकारी में घेरे हुए",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: पूरी तरह अपनी जानकारी में घेरे हुए।"
+          },
+          "after": {
+            "baseMeaning": "घेरे हुए",
+            "contextMeaning": "पूरी तरह जानता",
+            "teacherNote": "مُحِيطًا का शाब्दिक भाव चारों ओर से घेरे हुए है। यहाँ अल्लाह का ज्ञान उनके सभी कामों को समेटे हुए है; आसान हिंदी में पूरी तरह जानता कहा गया है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 30,
+      "originalHeading": "4:111 · नोट",
+      "ref": "4:111",
+      "coveredRefs": [
+        "4:111"
+      ],
+      "originalFinding": "आयत के सार «गुनाह का बोझ करने वाले पर ही आता है» में कर्म «गुनाह» का संबंध टूट गया है।",
+      "originalSuggestion": "सुझाव — «गुनाह का बोझ उसी पर आता है जो उसे करता है।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "सार में गुनाह का बोझ उसी पर आता है जो उसे करता है की पूरी रचना है।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:111",
+          "surface": "source",
+          "field": "teacherSummary",
+          "before": "गुनाह का बोझ करने वाले पर ही आता है।",
+          "after": "गुनाह का बोझ उसी पर आता है जो उसे करता है।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 31,
+      "originalHeading": "4:114 · हिंदी",
+      "ref": "4:114",
+      "coveredRefs": [
+        "4:114"
+      ],
+      "originalFinding": "«उनकी छिपकर की गई बातों में से बहुत-सी में» में दो बार «में» से वाक्य उलझता है।",
+      "originalSuggestion": "सुझाव — «उनकी बहुत-सी गुप्त बातों में कोई भलाई नहीं होती…»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "उनकी बहुत-सी गुप्त बातों में से वाक्य साफ़ हुआ।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:114",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            16
+          ],
+          "afterArabicWordRange": [
+            1,
+            16
+          ],
+          "before": "उनकी छिपकर की गई बातों में से बहुत-सी में कोई भलाई नहीं, सिवाय उसकी बात के जो दान देने या अच्छा काम करने या लोगों में सुलह कराने को कहे।",
+          "after": "उनकी बहुत-सी गुप्त बातों में कोई भलाई नहीं, सिवाय उसकी बात के जो दान देने या अच्छा काम करने या लोगों में सुलह कराने को कहे।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 32,
+      "originalHeading": "4:117 · शब्दार्थ",
+      "ref": "4:117",
+      "coveredRefs": [
+        "4:117"
+      ],
+      "originalFinding": "शब्द 6 إِنَاثًا के मूल अर्थ और शब्द-नोट दोनों में «देवियों» है।",
+      "originalSuggestion": "सुझाव — मूल «स्त्रियाँ / मादाएँ», यहाँ स्त्री-नाम से पुकारे जाने वाले पूज्य। पूरे प्रसंग का धार्मिक अर्थ अलग समझाएँ।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "إِنَاثًا का शाब्दिक स्त्रियाँ/मादाएँ और इस प्रसंग में स्त्री-नाम वाले पूज्यों का अर्थ अलग समझाया।",
+      "qualificationHindi": "देवियों का मुख्य प्रसंगगत अर्थ रखा गया। शाब्दिक स्त्रियाँ/मादाएँ जोड़ना सभी स्त्रियों पर कथन बनाने के लिए नहीं है।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:117",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 6,
+          "arabic": "إِنَٰثًا",
+          "before": {
+            "baseMeaning": "देवियों",
+            "contextMeaning": "देवियों",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: देवियों।"
+          },
+          "after": {
+            "baseMeaning": "स्त्रियाँ / मादाएँ",
+            "contextMeaning": "देवियों",
+            "teacherNote": "إِنَاثًا का शाब्दिक अर्थ स्त्रियाँ या मादाएँ है। यहाँ स्त्री-नाम वाले पूज्यों का संदर्भ है, इसलिए तर्जुमे में देवियाँ कहा गया है; यह हर स्त्री के बारे में कथन नहीं है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 33,
+      "originalHeading": "4:125 · शब्दार्थ",
+      "ref": "4:125",
+      "coveredRefs": [
+        "4:125"
+      ],
+      "originalFinding": "शब्द 6 وَجْهَهُ का मूल अर्थ और नोट दोनों «खुद को» हैं।",
+      "originalSuggestion": "सुझाव — शाब्दिक «अपना चेहरा»। पूरे मुहावरे أَسْلَمَ وَجْهَهُ لِلَّهِ में «खुद को अल्लाह के हवाले किया» सही भाव है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "अपना चेहरा मूल और स्वयं को अल्लाह के हवाले करने का पूरा मुहावरा समझाया गया।",
+      "qualificationHindi": "खुद को अल्लाह के हवाले किया पूरे मुहावरे का सही अर्थ है और रखा गया; चेहरा केवल शब्द के मूल अर्थ में बताया गया।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:125",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 6,
+          "arabic": "وَجْهَهُۥ",
+          "before": {
+            "baseMeaning": "खुद को",
+            "contextMeaning": "खुद को",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: खुद को।"
+          },
+          "after": {
+            "baseMeaning": "अपना चेहरा",
+            "contextMeaning": "खुद को",
+            "teacherNote": "وَجْهَهُ का शाब्दिक अर्थ अपना चेहरा है। أَسْلَمَ وَجْهَهُ لِلَّهِ का पूरा मुहावरा स्वयं को अल्लाह के हवाले करने, यानी पूरे मन से समर्पित होने का भाव देता है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 34,
+      "originalHeading": "4:125 · शब्दार्थ",
+      "ref": "4:125",
+      "coveredRefs": [
+        "4:125"
+      ],
+      "originalFinding": "शब्द 11 مِلَّةَ का मूल अर्थ भी «रास्ते पर» है। इससे धार्मिक परंपरा और आम रास्ते का फर्क खो जाता है।",
+      "originalSuggestion": "सुझाव — «दीन / धार्मिक परंपरा»। यहाँ इब्राहीम के दीन की पैरवी की बात है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "मिल्लत को दीन/धार्मिक परंपरा बताया; रास्ते पर चलना उसी की पैरवी का हिंदी रूप है।",
+      "qualificationHindi": "इब्राहीम के रास्ते पर चलना धार्मिक पैरवी का मान्य हिंदी भाव है। कार्ड में उसका धार्मिक अर्थ स्पष्ट किया गया है।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:125",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 11,
+          "arabic": "مِلَّةَ",
+          "before": {
+            "baseMeaning": "रास्ते पर",
+            "contextMeaning": "रास्ते पर",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: रास्ते पर।"
+          },
+          "after": {
+            "baseMeaning": "दीन / धार्मिक परंपरा",
+            "contextMeaning": "रास्ते पर",
+            "teacherNote": "مِلَّةَ दीन या धार्मिक परंपरा है। यहाँ इब्राहीम के दीन की पैरवी की बात है; रास्ते पर चलना उसी का सहज हिंदी भाव है, कोई भौतिक सड़क नहीं।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 35,
+      "originalHeading": "4:127 · व्याख्या",
+      "ref": "4:127",
+      "coveredRefs": [
+        "4:127"
+      ],
+      "originalFinding": "وَتَرْغَبُونَ أَن تَنكِحُوهُنَّ पर «उनसे निकाह करना चाहते हो» है। शब्द-नोट केवल कर्ता समझाता है।",
+      "originalSuggestion": "सुझाव — यह एक मान्य अर्थ है। तफ़सीर में संरक्षक का खुद निकाह न चाहना और लड़की की दूसरी शादी रोकना भी समझाया गया है। हक़ की रक्षा की बात समझाने के लिए यह दूसरा संदर्भ नोट में उपयोगी है।",
+      "status": "resolved",
+      "resolutionClass": "accepted_interpretation_note_expanded",
+      "resolutionHindi": "खुद निकाह चाहने के चुने अर्थ के साथ माल के लिए दूसरा निकाह रोकने वाली तफ़सीरी स्थिति नोट में जोड़ी गई।",
+      "qualificationHindi": "निकाह करना चाहते हो एक मान्य व्याख्या है और मुख्य तर्जुमा वही है। दूसरा संदर्भ जोड़ना पहले अर्थ को गलत ठहराना नहीं है।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:127",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 22,
+          "arabic": "وَتَرْغَبُونَ",
+          "before": {
+            "baseMeaning": "और तुम चाहते हो",
+            "contextMeaning": "और तुम चाहते हो",
+            "teacherNote": "इस बहुवचन क्रिया का कर्ता तुम है। उसी हिंदी वाक्य में पहले लिखा तुम, इस जुड़ी हुई क्रिया में भी लागू है।"
+          },
+          "after": {
+            "baseMeaning": "और तुम चाहते हो",
+            "contextMeaning": "और तुम चाहते हो",
+            "teacherNote": "इस बहुवचन क्रिया का कर्ता तुम है; पहले लिखा तुम यहाँ भी लागू है। यहाँ तर्जुमे में उनसे निकाह की चाह वाला अर्थ लिया गया है। तफ़सीर में यह स्थिति भी बताई गई है कि संरक्षक खुद निकाह नहीं चाहता, फिर भी माल के कारण उनका निकाह किसी और से रोकता है। दोनों स्थितियों में उनके हक़ और इंसाफ़ की रक्षा की बात है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:127",
+          "surface": "runtime.clauses",
+          "field": "note",
+          "beforeArabicWordRange": [
+            8,
+            24
+          ],
+          "afterArabicWordRange": [
+            8,
+            24
+          ],
+          "before": "निकाह की चाह के साथ उनका पूरा हक़ देना जरूरी है।",
+          "after": "यतीम लड़कियों का पूरा हक़ देना ज़रूरी है। तफ़सीर में उनसे खुद निकाह की इच्छा और माल के कारण किसी दूसरे से निकाह रोकने, दोनों स्थितियों का संदर्भ मिलता है।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 36,
+      "originalHeading": "4:134 · शब्दार्थ",
+      "ref": "4:134",
+      "coveredRefs": [
+        "4:134"
+      ],
+      "originalFinding": "शब्द 8 ثَوَابُ का मूल अर्थ, संदर्भार्थ और नोट «दोनों का इनाम है» कहते हैं। इसी आयत में शब्द 4 ثَوَابَ के लिए «इनाम» है।",
+      "originalSuggestion": "सुझाव — दोनों का मूल «इनाम / प्रतिफल» है। «दोनों» आगे «दुनिया और आख़िरत» से बनता है।",
+      "status": "resolved",
+      "resolutionClass": "word_card_clarification",
+      "resolutionHindi": "दोनों सवाब का मूल इनाम है। दोनों का दुनिया और आख़िरत से आने वाला साझा अर्थ शब्द नोट और हिंदी मैपिंग में स्पष्ट है।",
+      "qualificationHindi": "पूरे वाक्य में दुनिया और आख़िरत, दोनों का इनाम सही था और वही रहा। बदलाव अकेले सवाब को पूरे समूह का अर्थ देने में था।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:134",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 4,
+          "arabic": "ثَوَابَ",
+          "before": {
+            "baseMeaning": "इनाम",
+            "contextMeaning": "इनाम",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: इनाम।"
+          },
+          "after": {
+            "baseMeaning": "इनाम",
+            "contextMeaning": "इनाम",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: इनाम।"
+          },
+          "changed": false
+        },
+        {
+          "ref": "4:134",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 8,
+          "arabic": "ثَوَابُ",
+          "before": {
+            "baseMeaning": "दोनों का इनाम है",
+            "contextMeaning": "दोनों का इनाम है",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: दोनों का इनाम है।"
+          },
+          "after": {
+            "baseMeaning": "इनाम",
+            "contextMeaning": "इनाम",
+            "teacherNote": "ثَوَابُ का अपना अर्थ इनाम है। दोनों का अर्थ अगले दुनिया और आख़िरत के जोड़े से बनता है; इस अकेले शब्द में दोनों नहीं है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:134",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 9,
+          "arabic": "ٱلدُّنْيَا",
+          "before": {
+            "baseMeaning": "दुनिया",
+            "contextMeaning": "दुनिया",
+            "teacherNote": "यह हमारी अभी की ज़िंदगी और उसके सामान की बात करता है।"
+          },
+          "after": {
+            "baseMeaning": "दुनिया",
+            "contextMeaning": "दुनिया",
+            "teacherNote": "दुनिया इस जीवन को कहते हैं। आगे आख़िरत के साथ दुनिया और आख़िरत, दोनों का जोड़ा है; हिंदी का दोनों का इन दोनों शब्दों से साझा जुड़ा है।"
+          },
+          "changed": true
+        },
+        {
+          "ref": "4:134",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 10,
+          "arabic": "وَٱلْـَٔاخِرَةِ",
+          "before": {
+            "baseMeaning": "और आख़िरत",
+            "contextMeaning": "और आख़िरत",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: और आख़िरत।"
+          },
+          "after": {
+            "baseMeaning": "और आख़िरत",
+            "contextMeaning": "और आख़िरत",
+            "teacherNote": "وَالْآخِرَةِ में और के साथ आख़िरत है। पिछले दुनिया के साथ बने जोड़े से हिंदी का दोनों का पूरा अर्थ आता है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 37,
+      "originalHeading": "4:140 · हिंदी",
+      "ref": "4:140",
+      "coveredRefs": [
+        "4:140"
+      ],
+      "originalFinding": "«आयतों का इनकार और मज़ाक किया जा रहा है» में दोनों संज्ञाओं के साथ एक क्रिया लगाने से मज़ाक उड़ाने का भाव कमजोर होता है।",
+      "originalSuggestion": "सुझाव — «अल्लाह की आयतों का इनकार किया जा रहा है और उनका मज़ाक उड़ाया जा रहा है।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "इनकार किया जाना और मज़ाक उड़ाया जाना दोनों के अपने सहज क्रियापद हैं।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:140",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            22
+          ],
+          "afterArabicWordRange": [
+            1,
+            22
+          ],
+          "before": "और वह किताब में तुम्हारे लिए यह उतार चुका है कि जब तुम सुनो कि अल्लाह की आयतों का इनकार और मज़ाक किया जा रहा है, तो उनके साथ मत बैठो, जब तक वे किसी दूसरी बात में न लग जाएँ।",
+          "after": "और वह किताब में तुम्हारे लिए यह उतार चुका है कि जब तुम सुनो कि अल्लाह की आयतों का इनकार किया जा रहा है और उनका मज़ाक उड़ाया जा रहा है, तो उनके साथ मत बैठो, जब तक वे किसी दूसरी बात में न लग जाएँ।",
+          "changed": true
+        },
+        {
+          "ref": "4:140",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 13,
+          "arabic": "وَيُسْتَهْزَأُ",
+          "before": {
+            "baseMeaning": "और मज़ाक किया जा रहा है",
+            "contextMeaning": "और मज़ाक किया जा रहा है",
+            "teacherNote": "यहाँ इस शब्द का मतलब है: और मज़ाक किया जा रहा है।"
+          },
+          "after": {
+            "baseMeaning": "और मज़ाक उड़ाया जाता है",
+            "contextMeaning": "और मज़ाक उड़ाया जा रहा है",
+            "teacherNote": "وَيُسْتَهْزَأُ कर्मवाच्य है: मज़ाक उड़ाया जाता है। आगे بِهَا से पता चलता है कि मज़ाक उन्हीं आयतों का उड़ाया जा रहा है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 38,
+      "originalHeading": "4:142 · तर्जुमा",
+      "ref": "4:142",
+      "coveredRefs": [
+        "4:142"
+      ],
+      "originalFinding": "يُرَاءُونَ النَّاسَ का पूरा हिंदी वाक्य «लोगों को दिखाते हैं» कहता है। शब्द 13 का अपना कार्ड सही भाव «दिखावा करते हैं» देता है।",
+      "originalSuggestion": "सुझाव — «वे लोगों को दिखाने के लिए नमाज़ पढ़ते हैं» या «वे लोगों के सामने दिखावा करते हैं»।",
+      "status": "resolved",
+      "resolutionClass": "translation_clarification",
+      "resolutionHindi": "लोगों के सामने दिखावा करते हैं से रियाकारी का अर्थ स्पष्ट है; लोगों को कुछ दिखाने वाली अधूरी बात नहीं रह गई।",
+      "qualificationHindi": "मूल शब्द कार्ड में दिखावा करते हैं पहले से सही था। पूरे वाक्य को उसी अर्थ से मेल कराया और नोट स्पष्ट किया गया।",
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:142",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            7,
+            19
+          ],
+          "afterArabicWordRange": [
+            7,
+            19
+          ],
+          "before": "और जब वे नमाज़ के लिए खड़े होते हैं, तो सुस्ती से खड़े होते हैं, लोगों को दिखाते हैं और बहुत थोड़ा ही अल्लाह को याद करते हैं।",
+          "after": "और जब वे नमाज़ के लिए खड़े होते हैं, तो सुस्ती से खड़े होते हैं, लोगों के सामने दिखावा करते हैं और बहुत थोड़ा ही अल्लाह को याद करते हैं।",
+          "changed": true
+        },
+        {
+          "ref": "4:142",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 13,
+          "arabic": "يُرَآءُونَ",
+          "before": {
+            "baseMeaning": "दिखावा करते हैं",
+            "contextMeaning": "दिखावा करते हैं",
+            "teacherNote": "يُرَاءُونَ में दिखावा करना मुराद है। यहाँ वे नमाज़ लोगों को दिखाने और उनकी नज़र में अच्छा बनने के लिए करते हैं; केवल कोई चीज़ दिखाने की सामान्य क्रिया नहीं है।"
+          },
+          "after": {
+            "baseMeaning": "दिखावा करते हैं",
+            "contextMeaning": "दिखावा करते हैं",
+            "teacherNote": "يُرَاءُونَ में दिखावा करना मुराद है। यहाँ वे नमाज़ लोगों को दिखाने और उनकी नज़र में अच्छा बनने के लिए करते हैं; केवल कोई चीज़ दिखाने की सामान्य क्रिया नहीं है।"
+          },
+          "changed": false
+        },
+        {
+          "ref": "4:142",
+          "surface": "runtime word card, cross-checked with export.arTokens",
+          "position": 14,
+          "arabic": "ٱلنَّاسَ",
+          "before": {
+            "baseMeaning": "लोग",
+            "contextMeaning": "लोगों को",
+            "teacherNote": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।"
+          },
+          "after": {
+            "baseMeaning": "लोग",
+            "contextMeaning": "लोगों के सामने",
+            "teacherNote": "النَّاسَ लोगों को बताता है। दिखावा करने की क्रिया के साथ यहाँ लोगों के सामने अपनी इबादत दिखाने का भाव है।"
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 39,
+      "originalHeading": "4:143 · हिंदी",
+      "ref": "4:143",
+      "coveredRefs": [
+        "4:143"
+      ],
+      "originalFinding": "«न इन की तरफ़, न उन की तरफ़» में सर्वनाम के रूप अलग लिखे गए हैं।",
+      "originalSuggestion": "सुझाव — «न इनकी तरफ़, न उनकी तरफ़।»",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "इनकी और उनकी को सही जुड़े हुए हिंदी रूप में दिखाया गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:143",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            9
+          ],
+          "afterArabicWordRange": [
+            1,
+            9
+          ],
+          "before": "वे दोनों के बीच डोलते रहते हैं, न इन की तरफ़, न उन की तरफ़।",
+          "after": "वे दोनों के बीच डोलते रहते हैं, न इनकी तरफ़, न उनकी तरफ़।",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "originalFindingIndex": 40,
+      "originalHeading": "4:145 · हिंदी",
+      "ref": "4:145",
+      "coveredRefs": [
+        "4:145"
+      ],
+      "originalFinding": "«आग के सबसे नीचे हिस्से में» से आशय मिलता है लेकिन वाक्य असहज है।",
+      "originalSuggestion": "सुझाव — «आग के सबसे निचले हिस्से में»।",
+      "status": "resolved",
+      "resolutionClass": "hindi_or_note_wording",
+      "resolutionHindi": "सबसे निचले हिस्से का सही विशेषण रूप रखा गया।",
+      "qualificationHindi": null,
+      "actualBeforeAfterEvidence": [
+        {
+          "ref": "4:145",
+          "surface": "runtime.clauses",
+          "field": "hindi",
+          "beforeArabicWordRange": [
+            1,
+            7
+          ],
+          "afterArabicWordRange": [
+            1,
+            7
+          ],
+          "before": "सचमुच दोहरे चेहरे वाले आग के सबसे नीचे हिस्से में होंगे।",
+          "after": "सचमुच दोहरे चेहरे वाले आग के सबसे निचले हिस्से में होंगे।",
+          "changed": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Reconciles the specified report against this candidate hash; any later content delta should be checked separately.",
+    "Static data evidence does not constitute a phone tap test.",
+    "No repository files were edited by this reconciliation."
+  ]
+}

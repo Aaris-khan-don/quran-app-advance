@@ -1,0 +1,3560 @@
+{
+  "verificationType": "independent read-only technical integration verification; no new broad semantic reread",
+  "verifiedAtUtc": "2026-12-06T13:34:28.189494+00:00",
+  "repository": "/tmp/quran-para5-work",
+  "baselineCommit": "4ae4bdfcb097306517d78d43aa1745ed2449dd0a",
+  "candidatePath": "/tmp/para5-candidate-review.json",
+  "candidateSha256": "0ccd07fc71a58f67251d83c8e9f2e29175f96a08614287552b45011b962429cf",
+  "scope": [
+    "4:24",
+    "4:147"
+  ],
+  "status": "PASS",
+  "summary": {
+    "ayahs": 124,
+    "arabicWords": 2579,
+    "runtimeClauses": 366,
+    "singletonCards": 2362,
+    "groups": 101,
+    "explicitGroupedMemberCards": 217,
+    "changedSourceRows": 62,
+    "changedActualCards": 104,
+    "changedFullParagraphs": 24,
+    "changedSummaries": 2,
+    "noRepositoryWritesPerformed": true
+  },
+  "checks": [
+    {
+      "check": "complete ordered source/export Surah4 coordinates",
+      "status": "PASS",
+      "sourceRows": 176,
+      "exportRows": 176,
+      "runtimeRows": 176
+    },
+    {
+      "check": "candidate deep equality for all source/export/runtime rows",
+      "status": "PASS",
+      "sourceEqual": true,
+      "exportEqual": true,
+      "runtimeEqual": true,
+      "candidateSha256": "0ccd07fc71a58f67251d83c8e9f2e29175f96a08614287552b45011b962429cf",
+      "candidateSourceRows": 176,
+      "candidateExportRows": 176
+    },
+    {
+      "check": "read-only full Surah4 regeneration matches shipped bytes",
+      "status": "PASS",
+      "exportBytesEqual": true,
+      "runtimeBytesEqual": true,
+      "regeneratedExportSha256": "da23f369dc948125de79735e995818b14a947702db5575049349e6747c475a8d",
+      "regeneratedRuntimeSha256": "0220474e45fac458d34099ee1bad981a43871eaf36f1e3b3fe89229eb63be82e"
+    },
+    {
+      "check": "entire Para5 expected coverage",
+      "status": "PASS",
+      "ayahs": 124,
+      "words": 2579,
+      "runtimeClauses": 366
+    },
+    {
+      "check": "all Arabic words and canonical positions preserved",
+      "status": "PASS",
+      "checkedWords": 2579,
+      "errors": [],
+      "comparison": "immutable Tanzil lexical words,baseline expanded tokens,consecutive w1..wN IDs and runtime link ranges"
+    },
+    {
+      "check": "all actual runtime card triples equal expanded export",
+      "status": "PASS",
+      "checkedWords": 2579,
+      "singletonCards": 2362,
+      "groupedCards": 217,
+      "errors": []
+    },
+    {
+      "check": "explicit grouped member coverage",
+      "status": "PASS",
+      "groups": 101,
+      "explicitGroupedCards": 217,
+      "errors": []
+    },
+    {
+      "check": "expected actual change counts",
+      "status": "PASS",
+      "changedSourceRows": 62,
+      "changedActualCards": 104,
+      "changedFullParagraphs": 24,
+      "changedSummaries": 2
+    },
+    {
+      "check": "outside Para5 Surah4 rows unchanged",
+      "status": "PASS",
+      "rowsChecked": 52,
+      "sourceDifferences": [],
+      "exportDifferences": [],
+      "runtimeDifferences": []
+    },
+    {
+      "check": "all non-Surah4 translation JSON assets unchanged",
+      "status": "PASS",
+      "trackedJsonFilesChecked": 337,
+      "differences": [],
+      "method": "git hash-object current bytes versus baseline Git blob IDs; manifests checked separately"
+    },
+    {
+      "check": "all canonical Arabic and comparison archives unchanged",
+      "status": "PASS",
+      "trackedFilesChecked": 21,
+      "differences": []
+    },
+    {
+      "check": "edition1.3.28 manifests match actual source/runtime hashes",
+      "status": "PASS",
+      "version": "1.3.28",
+      "manifestFilesByteIdentical": true,
+      "surah4Entry": {
+        "surah": 4,
+        "ayahCount": 176,
+        "wordCount": 3747,
+        "alignmentGroups": 3554,
+        "sha256": "0220474e45fac458d34099ee1bad981a43871eaf36f1e3b3fe89229eb63be82e",
+        "sourceSha256": "af862eb377852a1a7aea07408ae2b2ecdf482755353ee2df2f003a16eff2adb2"
+      }
+    },
+    {
+      "check": "manifest only Surah4 data entry changed",
+      "status": "PASS",
+      "changedSurahEntries": [
+        4
+      ],
+      "otherChanges": "edition/review metadata intentionally updated"
+    },
+    {
+      "check": "verified input files remained stable during checks",
+      "status": "PASS",
+      "fileSha256": {
+        "source-vault/easy-hindi/surah-004.json": "af862eb377852a1a7aea07408ae2b2ecdf482755353ee2df2f003a16eff2adb2",
+        "data/easy-hindi/004.json": "da23f369dc948125de79735e995818b14a947702db5575049349e6747c475a8d",
+        "app/src/main/assets/easy-hindi/004.json": "0220474e45fac458d34099ee1bad981a43871eaf36f1e3b3fe89229eb63be82e",
+        "data/easy-hindi/manifest.json": "c77c7725e5b684b0c5537e01c6be74fc8837a53c164a7a54185a8189526cfe8c",
+        "app/src/main/assets/easy-hindi/manifest.json": "c77c7725e5b684b0c5537e01c6be74fc8837a53c164a7a54185a8189526cfe8c",
+        "tools/build_easy_hindi.py": "bf76871c0eaef0059df2cdd910ed82eeb6add68dc93122fd7358bc351e06e5c8"
+      }
+    }
+  ],
+  "fileHashes": {
+    "source-vault/easy-hindi/surah-004.json": {
+      "currentSha256": "af862eb377852a1a7aea07408ae2b2ecdf482755353ee2df2f003a16eff2adb2",
+      "baselineSha256": "894ab2eca7d35e6f7efaac53c9cd9531939d331cd46487139e7447f04e9a7070"
+    },
+    "data/easy-hindi/004.json": {
+      "currentSha256": "da23f369dc948125de79735e995818b14a947702db5575049349e6747c475a8d",
+      "baselineSha256": "be15c7f91117a72aa2cb4c9beed3993fd807afef198764a1b227bfe9a9a8cc9a"
+    },
+    "app/src/main/assets/easy-hindi/004.json": {
+      "currentSha256": "0220474e45fac458d34099ee1bad981a43871eaf36f1e3b3fe89229eb63be82e",
+      "baselineSha256": "1429ac0c20ba1660af8df81502a874bc3d4d5dc44e23db9dd1295fe52d5d0c25"
+    },
+    "data/easy-hindi/manifest.json": {
+      "currentSha256": "c77c7725e5b684b0c5537e01c6be74fc8837a53c164a7a54185a8189526cfe8c",
+      "baselineSha256": "80e45687a60b0e92d7c8fc7af0a714a91e8693cd6f581b19eb13958b24b12b9c"
+    },
+    "app/src/main/assets/easy-hindi/manifest.json": {
+      "currentSha256": "c77c7725e5b684b0c5537e01c6be74fc8837a53c164a7a54185a8189526cfe8c",
+      "baselineSha256": "80e45687a60b0e92d7c8fc7af0a714a91e8693cd6f581b19eb13958b24b12b9c"
+    },
+    "tools/build_easy_hindi.py": {
+      "currentSha256": "bf76871c0eaef0059df2cdd910ed82eeb6add68dc93122fd7358bc351e06e5c8",
+      "baselineSha256": "f97fe623b8c25dffdb9d217480976d53f03baa1cd65e5790d3a8fd4c46e054fa"
+    }
+  },
+  "changedSourceRefs": [
+    "4:24",
+    "4:25",
+    "4:29",
+    "4:31",
+    "4:32",
+    "4:34",
+    "4:35",
+    "4:38",
+    "4:39",
+    "4:42",
+    "4:43",
+    "4:46",
+    "4:51",
+    "4:52",
+    "4:54",
+    "4:57",
+    "4:58",
+    "4:59",
+    "4:62",
+    "4:63",
+    "4:65",
+    "4:66",
+    "4:72",
+    "4:74",
+    "4:77",
+    "4:78",
+    "4:79",
+    "4:81",
+    "4:84",
+    "4:88",
+    "4:90",
+    "4:92",
+    "4:94",
+    "4:97",
+    "4:99",
+    "4:104",
+    "4:105",
+    "4:107",
+    "4:108",
+    "4:110",
+    "4:111",
+    "4:112",
+    "4:113",
+    "4:114",
+    "4:115",
+    "4:116",
+    "4:117",
+    "4:119",
+    "4:121",
+    "4:124",
+    "4:125",
+    "4:127",
+    "4:128",
+    "4:129",
+    "4:134",
+    "4:139",
+    "4:140",
+    "4:141",
+    "4:142",
+    "4:143",
+    "4:145",
+    "4:146"
+  ],
+  "changedFullParagraphRefs": [
+    "4:35",
+    "4:39",
+    "4:42",
+    "4:46",
+    "4:52",
+    "4:54",
+    "4:59",
+    "4:66",
+    "4:72",
+    "4:77",
+    "4:81",
+    "4:84",
+    "4:92",
+    "4:97",
+    "4:99",
+    "4:108",
+    "4:114",
+    "4:121",
+    "4:139",
+    "4:140",
+    "4:141",
+    "4:142",
+    "4:143",
+    "4:145"
+  ],
+  "changedSummaryRefs": [
+    "4:66",
+    "4:111"
+  ],
+  "changedActualCards": [
+    {
+      "ref": "4:24",
+      "position": 8,
+      "arabic": "كِتَٰبَ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "तय हुक्म है",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तय हुक्म है।"
+      },
+      "after": {
+        "baseMeaning": "तय किया हुआ हुक्म",
+        "teacherNote": "كِتَابَ यहाँ लिखी हुई किताब नहीं, अल्लाह के तय किए हुक्म का भाव देता है। पूरा वाक्य पहले बताई पाबंदियों की पुष्टि करता है।"
+      }
+    },
+    {
+      "ref": "4:25",
+      "position": 5,
+      "arabic": "طَوْلًا",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "खर्च",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: खर्च।"
+      },
+      "after": {
+        "baseMeaning": "सामर्थ्य / साधन",
+        "teacherNote": "طَوْلًا यहाँ खर्च उठाने की सामर्थ्य है। पूरे वाक्य में आज़ाद ईमान वाली औरत से निकाह का खर्च उठा सकने की बात है।"
+      }
+    },
+    {
+      "ref": "4:29",
+      "position": 13,
+      "arabic": "عَن",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "से या के बारे में",
+        "teacherNote": "यह बताता है कि किससे दूर या किसके बारे में बात है।"
+      },
+      "after": {
+        "baseMeaning": "से / के आधार पर",
+        "teacherNote": "عَن यहाँ रज़ामंदी के आधार पर होने का संबंध देता है। تِجَارَةً عَن تَرَاضٍ का भाव आपसी रज़ामंदी से कारोबार है; यहाँ दूरी की बात नहीं है।"
+      }
+    },
+    {
+      "ref": "4:31",
+      "position": 9,
+      "arabic": "سَيِّـَٔاتِكُمْ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "तुम्हारी छोटी बुराइयाँ",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तुम्हारी छोटी बुराइयाँ।"
+      },
+      "after": {
+        "baseMeaning": "तुम्हारी बुराइयाँ / गुनाह",
+        "teacherNote": "سَيِّئَاتِكُمْ का अर्थ तुम्हारी बुराइयाँ या गुनाह है। इस आयत में बड़े गुनाहों से बचने के मुकाबले छोटी बुराइयों को मिटाने का भाव लिया गया है।"
+      }
+    },
+    {
+      "ref": "4:32",
+      "position": 3,
+      "arabic": "مَا",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "जो, क्या या नहीं",
+        "contextMeaning": "जिस चीज़ उसकी",
+        "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+      },
+      "after": {
+        "baseMeaning": "जो / जिस चीज़ को",
+        "contextMeaning": "जिस चीज़ … उसकी",
+        "teacherNote": "مَا यहाँ उस चीज़ का संबंध जोड़ता है जो अल्लाह ने दी है। हिंदी में जिस चीज़ और आगे उसकी उसी चीज़ की ओर लौटते हैं; ये वाक्य में अलग-अलग जगह आते हैं।"
+      }
+    },
+    {
+      "ref": "4:34",
+      "position": 35,
+      "arabic": "سَبِيلًا",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "कोई बहाना",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: कोई बहाना।"
+      },
+      "after": {
+        "baseMeaning": "कोई रास्ता / उपाय",
+        "teacherNote": "سَبِيلًا का मूल अर्थ रास्ता या उपाय है। यहाँ उनके खिलाफ कार्रवाई या ज़्यादती का रास्ता खोजने से मना किया गया है; बहाना इसी प्रसंग का सहज हिंदी भाव है।"
+      }
+    },
+    {
+      "ref": "4:35",
+      "position": 8,
+      "arabic": "أَهْلِهِۦ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "पति के घर",
+        "contextMeaning": "पति के घर",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: पति के घर।"
+      },
+      "after": {
+        "baseMeaning": "उसका परिवार",
+        "contextMeaning": "पति के परिवार",
+        "teacherNote": "أَهْلِهِ में परिवार और उसका जुड़ा है। यहाँ पति के परिवार के लोग मुराद हैं, मकान नहीं; उनमें से एक मध्यस्थ चुना जाता है।"
+      }
+    },
+    {
+      "ref": "4:35",
+      "position": 11,
+      "arabic": "أَهْلِهَآ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "पत्नी के घर",
+        "contextMeaning": "पत्नी के घर",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: पत्नी के घर।"
+      },
+      "after": {
+        "baseMeaning": "उसका परिवार",
+        "contextMeaning": "पत्नी के परिवार",
+        "teacherNote": "أَهْلِهَا में परिवार और उसका जुड़ा है। यहाँ पत्नी के परिवार के लोग मुराद हैं, मकान नहीं; उनमें से एक मध्यस्थ चुना जाता है।"
+      }
+    },
+    {
+      "ref": "4:42",
+      "position": 3,
+      "arabic": "ٱلَّذِينَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "जो लोग",
+        "teacherNote": "الَّذِينَ संबंध बताने वाला जो लोग है। अगले كَفَرُوا के साथ यहाँ इनकार करने वाले लोग बनता है; इनकार की क्रिया अगले शब्द में है।"
+      },
+      "after": {
+        "contextMeaning": "वे लोग जिन्होंने",
+        "teacherNote": "الَّذِينَ एक ही समूह को बताता है। इनकार करना और रसूल की बात न मानना, दोनों आगे की क्रियाएँ उन्हीं लोगों का वर्णन करती हैं।"
+      }
+    },
+    {
+      "ref": "4:42",
+      "position": 4,
+      "arabic": "كَفَرُوا۟",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उन्होंने इनकार किया",
+        "teacherNote": "كَفَرُوا का अलग अर्थ उन्होंने इनकार किया है। पिछले जो लोग वाले शब्द के साथ पूरा पद इनकार करने वाले बनता है।"
+      },
+      "after": {
+        "contextMeaning": "इनकार किया",
+        "teacherNote": "كَفَرُوا इनकार करने की क्रिया है। पिछले الَّذِينَ के साथ वे लोग जिन्होंने इनकार किया बनता है; अगली नाफ़रमानी भी उन्हीं लोगों की है।"
+      }
+    },
+    {
+      "ref": "4:42",
+      "position": 5,
+      "arabic": "وَعَصَوُا۟",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "और बात न मानने वाले",
+        "teacherNote": "وَعَصَوْا में और के साथ उन्होंने बात नहीं मानी की क्रिया है। पहले الَّذِينَ के साथ पूरा वर्णन उन लोगों का है जिन्होंने रसूल की बात नहीं मानी; सहज हिंदी में बात न मानने वाले कहा गया है।"
+      },
+      "after": {
+        "contextMeaning": "और बात नहीं मानी",
+        "teacherNote": "وَعَصَوْا में और के साथ उन्होंने बात नहीं मानी है। यह पहले बताए उन्हीं लोगों की दूसरी क्रिया है, किसी अलग समूह का नाम नहीं।"
+      }
+    },
+    {
+      "ref": "4:43",
+      "position": 33,
+      "arabic": "لَٰمَسْتُمُ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "तुमने शारीरिक संबंध बनाया हो",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तुमने शारीरिक संबंध बनाया हो।"
+      },
+      "after": {
+        "baseMeaning": "तुमने छुआ हो",
+        "teacherNote": "لَامَسْتُمُ का शाब्दिक अर्थ तुमने छुआ है। इस आयत में कुछ व्याख्याकार इसे शारीरिक संबंध का संकेत मानते हैं और कुछ शारीरिक स्पर्श का अर्थ लेते हैं। यहाँ तर्जुमे में शारीरिक संबंध वाली व्याख्या अपनाई गई है।"
+      }
+    },
+    {
+      "ref": "4:43",
+      "position": 38,
+      "arabic": "فَتَيَمَّمُوا۟",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तो सहारा लो।"
+      },
+      "after": {
+        "teacherNote": "فَتَيَمَّمُوا का भाव तो सहारा लो या रुख करो है। यहाँ पानी न मिलने की बताई हुई हालत में साफ़ मिट्टी से तयम्मुम की सहूलत दी गई है; पानी का न मिलना अपने आप में आसानी नहीं कहा गया।"
+      }
+    },
+    {
+      "ref": "4:46",
+      "position": 13,
+      "arabic": "مُسْمَعٍ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यह सुनाए जाने वाला निष्क्रिय रूप है। पिछले غَيْرَ का नकार मिलाकर यहाँ तुम्हें कुछ सुनना न नसीब हो की अपमानजनक बात बनती है।"
+      },
+      "after": {
+        "teacherNote": "यह सुनाए जाने वाला निष्क्रिय रूप है। पिछले غَيْرَ का नकार मिलाकर यहाँ तुम्हें कुछ सुनना नसीब न हो की अपमानजनक बात बनती है।"
+      }
+    },
+    {
+      "ref": "4:46",
+      "position": 38,
+      "arabic": "قَلِيلًا",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यह थोड़े का शब्द है। पूरे नकार और अपवाद वाले समूह में बहुत कम ईमान लाने की बात है।"
+      },
+      "after": {
+        "teacherNote": "قَلِيلًا का अर्थ थोड़ा या कम है। यहाँ पूरे नकार और अपवाद के साथ बहुत कम ईमान लाने का अर्थ लिया गया है। एक प्रचलित व्याख्या यह भी है कि उनमें से थोड़े ही लोग ईमान लाते हैं।"
+      }
+    },
+    {
+      "ref": "4:51",
+      "position": 10,
+      "arabic": "بِٱلْجِبْتِ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "मूर्तियों पर",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: मूर्तियों पर।"
+      },
+      "after": {
+        "baseMeaning": "जिब्त पर / झूठे पूज्यों पर",
+        "teacherNote": "الْجِبْتِ की व्याख्या मूर्तियों, जादू और ऐसे झूठे सहारों से की गई है। यहाँ तर्जुमे में मूर्तियों का अर्थ चुना गया है; शब्द का दायरा केवल पत्थर की मूर्ति तक सीमित नहीं है।"
+      }
+    },
+    {
+      "ref": "4:51",
+      "position": 11,
+      "arabic": "وَٱلطَّٰغُوتِ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और शैतानी ताकतों पर।"
+      },
+      "after": {
+        "teacherNote": "الطَّاغُوتِ अल्लाह के मुकाबले मानी जाने वाली सरकश सत्ता या झूठे पूज्य का भाव देता है। यहाँ शैतानी ताकतों वाला संदर्भ-अर्थ लिया गया है; शुरू का وَ और जोड़ता है।"
+      }
+    },
+    {
+      "ref": "4:51",
+      "position": 15,
+      "arabic": "هَٰٓؤُلَآءِ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "इनका",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: इनका।"
+      },
+      "after": {
+        "baseMeaning": "ये लोग",
+        "teacherNote": "هَٰؤُلَاءِ कई लोगों की ओर इशारा करने वाला ये लोग है। पूरे अरबी वाक्य में उनके रास्ते की तुलना है; सहज हिंदी में इनका रास्ता कहा गया है। अकेले इस शब्द का मूल अर्थ इनका नहीं है।"
+      }
+    },
+    {
+      "ref": "4:54",
+      "position": 4,
+      "arabic": "عَلَىٰ",
+      "changedFields": [
+        "contextMeaning"
+      ],
+      "before": {
+        "contextMeaning": "इस बात पर"
+      },
+      "after": {
+        "contextMeaning": "पर"
+      }
+    },
+    {
+      "ref": "4:54",
+      "position": 5,
+      "arabic": "مَآ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "कि",
+        "teacherNote": "مَا यहाँ जो कुछ का संबंध बताता है। बात उस चीज़ की है जो अल्लाह ने लोगों को दी। हिंदी में इस बात पर कि कहकर वही संबंध सहज ढंग से व्यक्त हुआ है।"
+      },
+      "after": {
+        "contextMeaning": "उस चीज़ … जो",
+        "teacherNote": "مَا यहाँ उस चीज़ का संबंध जोड़ता है जो अल्लाह ने लोगों को दी है। हिंदी में उस चीज़ और जो वाक्य में अलग-अलग जगह हैं और उसी नेमत को बताते हैं।"
+      }
+    },
+    {
+      "ref": "4:54",
+      "position": 6,
+      "arabic": "ءَاتَىٰهُمُ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उन्हें दिया है",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उन्हें दिया है।"
+      },
+      "after": {
+        "contextMeaning": "उन्हें दी है",
+        "teacherNote": "آتَاهُمْ देने की क्रिया है और इसमें उन्हें का सर्वनाम जुड़ा है। हिंदी में चीज़ के साथ दी है कहा गया है; दी गई नेमत का संबंध पिछले مَا से है।"
+      }
+    },
+    {
+      "ref": "4:58",
+      "position": 13,
+      "arabic": "أَن",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "फैसला करने का काम",
+        "teacherNote": "أَنْ आगे फ़ैसला करने की क्रिया को हुक्म का विषय बनाता है। दूसरा फैसला करो दोनों शब्दों से जुड़ा है; जब का हिंदी साथी तो पहले के وَإِذَا से जुड़ता है।"
+      },
+      "after": {
+        "contextMeaning": "कि / … करना",
+        "teacherNote": "أَنْ आगे की क्रिया को जोड़ता है। यहाँ फ़ैसला करना अगले تَحْكُمُوا के साथ बनता है; अकेले أَنْ फ़ैसला करने की क्रिया नहीं बताता। साझा हिंदी हाइलाइट पूरा पद दिखाता है।"
+      }
+    },
+    {
+      "ref": "4:59",
+      "position": 15,
+      "arabic": "فَرُدُّوهُ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तो उसे लौटाओ।"
+      },
+      "after": {
+        "teacherNote": "فَرُدُّوهُ का अर्थ तो उसे लौटाओ है। विवाद को अल्लाह और रसूल की ओर लौटाने का भाव है कि उसका समाधान अल्लाह की किताब और रसूल की शिक्षा से खोजो; शिक्षा को मतभेद की वजह नहीं बताया गया।"
+      }
+    },
+    {
+      "ref": "4:62",
+      "position": 12,
+      "arabic": "إِنْ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "कुछ और नहीं",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: कुछ और नहीं।"
+      },
+      "after": {
+        "baseMeaning": "नहीं",
+        "teacherNote": "إِنْ यहाँ अगर की शर्त नहीं, नकार है। आगे إِلَّا के साथ पूरा भाव है कि हम केवल भलाई और मेल चाहते थे; कुछ और नहीं पूरे वाक्य से बनता है।"
+      }
+    },
+    {
+      "ref": "4:63",
+      "position": 14,
+      "arabic": "أَنفُسِهِمْ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "उनके दिल",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उनके दिल।"
+      },
+      "after": {
+        "baseMeaning": "उनकी अपनी जानें / वे स्वयं",
+        "teacherNote": "أَنْفُسِهِمْ में नफ़्स का बहुवचन और उनका संबंध है; इसका मूल भाव वे स्वयं है। पहले قُلُوبِهِمْ दिलों का शब्द था। यहाँ पूरी बात का भाव ऐसी नसीहत है जो उनके भीतर गहरा असर करे; हिंदी में दिल तक पहुँच जाए कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:65",
+      "position": 14,
+      "arabic": "أَنفُسِهِمْ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "अपने दिल",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: अपने दिल।"
+      },
+      "after": {
+        "baseMeaning": "उनकी अपनी जानें / वे स्वयं",
+        "teacherNote": "أَنْفُسِهِمْ का मूल भाव वे स्वयं है। فِي أَنْفُسِهِمْ में अपने भीतर की बात है; हिंदी में अपने दिल में कहा गया है। इसे दिलों वाले अलग अरबी शब्द قُلُوب का शाब्दिक अर्थ न समझें।"
+      }
+    },
+    {
+      "ref": "4:66",
+      "position": 25,
+      "arabic": "لَّهُمْ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उनके लिए",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उनके लिए।"
+      },
+      "after": {
+        "contextMeaning": "उनके लिए … उन्हें",
+        "teacherNote": "لَهُمْ उन्हीं लोगों के लिए है जिनकी बात हो रही है। यहाँ सीख पर अमल करना उनके लिए बेहतर और उन्हें अधिक मज़बूत करने वाला बताया गया है; हिंदी में उनके लिए और उन्हें दो अलग जगह आए हैं।"
+      }
+    },
+    {
+      "ref": "4:66",
+      "position": 26,
+      "arabic": "وَأَشَدَّ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "और ज़्यादा",
+        "contextMeaning": "और ज़्यादा",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और ज़्यादा।"
+      },
+      "after": {
+        "baseMeaning": "और अधिक",
+        "contextMeaning": "और … ज़्यादा",
+        "teacherNote": "وَأَشَدَّ में और के साथ अधिक का तुलनात्मक भाव है। आगे تَثْبِيتًا से अधिक दृढ़ करने की बात पूरी होती है।"
+      }
+    },
+    {
+      "ref": "4:66",
+      "position": 27,
+      "arabic": "تَثْبِيتًا",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "मजबूत बनाने वाला होता",
+        "teacherNote": "تَثْبِيتًا दृढ़ या मज़बूत बनाने की संज्ञा है। पिछले وَأَشَدَّ के साथ ज़्यादा मज़बूती देने वाला होने की बात है।"
+      },
+      "after": {
+        "contextMeaning": "मज़बूत बनाता",
+        "teacherNote": "تَثْبِيتًا दृढ़ करने या मज़बूती देने की संज्ञा है। पिछले وَأَشَدَّ के साथ पूरे वाक्य का भाव है कि सीख पर अमल करना उन्हें ज़्यादा मज़बूत बनाता।"
+      }
+    },
+    {
+      "ref": "4:74",
+      "position": 5,
+      "arabic": "ٱلَّذِينَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "वे जो",
+        "teacherNote": "यह बताता है कि किन लोगों की बात हो रही है। वाक्य में जो, जिन्होंने या जिन्हें बन सकता है।"
+      },
+      "after": {
+        "contextMeaning": "वे … जो",
+        "teacherNote": "الَّذِينَ यहाँ उन लोगों की पहचान बताता है। हिंदी में वे लड़ें जो… की बनावट में वे और जो अलग जगह आते हैं और एक ही समूह की ओर लौटते हैं।"
+      }
+    },
+    {
+      "ref": "4:78",
+      "position": 26,
+      "arabic": "كُلٌّ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यह पूरी गिनती को शामिल करता है। किसी को अलग नहीं छोड़ता।"
+      },
+      "after": {
+        "teacherNote": "كُلٌّ का अर्थ सब है। यहाँ बताई गई भलाई और बुराई, दोनों अल्लाह के अधिकार से बाहर नहीं हैं; कोई भी घटना उसकी सत्ता से बाहर नहीं है।"
+      }
+    },
+    {
+      "ref": "4:79",
+      "position": 12,
+      "arabic": "نَّفْسِكَ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "तुम्हारी अपनी तरफ़",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तुम्हारी अपनी तरफ़।"
+      },
+      "after": {
+        "baseMeaning": "तुम स्वयं",
+        "teacherNote": "نَفْسِكَ का मूल अर्थ तुम स्वयं है। पिछले فَمِن के साथ पूरा भाव तुम्हारी अपनी तरफ़ से है; तरफ़ अलग से इस संज्ञा का अर्थ नहीं है।"
+      }
+    },
+    {
+      "ref": "4:81",
+      "position": 7,
+      "arabic": "بَيَّتَ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यहाँ इस शब्द का मतलब है: रात में योजना बनाता है।"
+      },
+      "after": {
+        "teacherNote": "بَيَّتَ रात में योजना बनाने की क्रिया है। यहाँ वे सामने बात मानने का दावा करते हैं और पीछे उससे अलग योजना बनाते हैं।"
+      }
+    },
+    {
+      "ref": "4:81",
+      "position": 13,
+      "arabic": "وَٱللَّهُ",
+      "changedFields": [
+        "contextMeaning"
+      ],
+      "before": {
+        "contextMeaning": "और अल्लाह"
+      },
+      "after": {
+        "contextMeaning": "और … अल्लाह"
+      }
+    },
+    {
+      "ref": "4:81",
+      "position": 15,
+      "arabic": "مَا",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "जो, क्या या नहीं",
+        "contextMeaning": "जो उसे",
+        "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+      },
+      "after": {
+        "baseMeaning": "जो",
+        "contextMeaning": "जो … उसे",
+        "teacherNote": "مَا यहाँ जो का संबंध बताता है। वे जो योजना बनाते हैं, अल्लाह उसे लिखता है: हिंदी के जो और उसे एक ही योजना की ओर लौटते हैं और अलग जगह आए हैं।"
+      }
+    },
+    {
+      "ref": "4:81",
+      "position": 16,
+      "arabic": "يُبَيِّتُونَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "वे रात में योजना बनाते हैं",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: वे रात में योजना बनाते हैं।"
+      },
+      "after": {
+        "contextMeaning": "वे रात में … योजना बनाते हैं",
+        "teacherNote": "يُبَيِّتُونَ में वे रात में योजना बनाते हैं की क्रिया है। हिंदी में बीच का जो दूसरी अरबी इकाई مَا का अर्थ देता है; योजना बनाने की क्रिया के हिस्से उसके दोनों ओर हैं।"
+      }
+    },
+    {
+      "ref": "4:84",
+      "position": 8,
+      "arabic": "نَفْسَكَ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "अपनी ज़िम्मेदारी",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: अपनी ज़िम्मेदारी।"
+      },
+      "after": {
+        "baseMeaning": "तुम स्वयं / अपने आप",
+        "teacherNote": "نَفْسَكَ का अर्थ तुम स्वयं या अपने आप है। यहाँ केवल अपने लिए जवाबदेह होने की बात لَا تُكَلَّفُ إِلَّا نَفْسَكَ के पूरे वाक्य से निकलती है; ज़िम्मेदारी इस अकेले शब्द का मूल अर्थ नहीं है।"
+      }
+    },
+    {
+      "ref": "4:84",
+      "position": 19,
+      "arabic": "أَشَدُّ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "कहीं ज़्यादा बढ़कर है",
+        "contextMeaning": "कहीं ज़्यादा बढ़कर है",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: कहीं ज़्यादा बढ़कर है।"
+      },
+      "after": {
+        "baseMeaning": "अधिक प्रबल",
+        "contextMeaning": "कहीं बढ़कर है",
+        "teacherNote": "أَشَدُّ अधिक प्रबल होने की तुलना बताता है। आगे بَأْسًا से ताक़त की बात स्पष्ट होती है: अल्लाह की ताक़त कहीं बढ़कर है।"
+      }
+    },
+    {
+      "ref": "4:88",
+      "position": 13,
+      "arabic": "مَنْ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उसे जिसे",
+        "teacherNote": "यह किसी की पहचान बताता है या उसके बारे में सवाल करता है।"
+      },
+      "after": {
+        "contextMeaning": "उसे … जिसे",
+        "teacherNote": "مَنْ यहाँ उस व्यक्ति की पहचान बताता है जिसे आगे वर्णित किया गया है। हिंदी में उसे और जिसे बीच के वाक्यांश के दोनों ओर आते हैं और एक ही व्यक्ति की ओर लौटते हैं।"
+      }
+    },
+    {
+      "ref": "4:90",
+      "position": 12,
+      "arabic": "صُدُورُهُمْ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "उनके दिल",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उनके दिल।"
+      },
+      "after": {
+        "baseMeaning": "उनके सीने",
+        "teacherNote": "صُدُورُهُمْ का शाब्दिक अर्थ उनके सीने है। सीने की तंगी यहाँ मन की झिझक और लड़ाई के लिए तैयार न होने का भाव बताती है; इसलिए पूरे हिंदी वाक्य में उनके दिल कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:92",
+      "position": 14,
+      "arabic": "رَقَبَةٍ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "गुलाम",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: गुलाम।"
+      },
+      "after": {
+        "baseMeaning": "गर्दन",
+        "teacherNote": "رَقَبَةٍ का शाब्दिक अर्थ गर्दन है। यहाँ गर्दन आज़ाद करना एक इंसान को गुलामी से मुक्त करने की अभिव्यक्ति है; तर्जुमे में इसी संदर्भ का अर्थ गुलाम दिया गया है।"
+      }
+    },
+    {
+      "ref": "4:92",
+      "position": 19,
+      "arabic": "أَهْلِهِۦٓ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "मारे गए के परिवार",
+        "contextMeaning": "मारे गए के परिवार",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: मारे गए के परिवार।"
+      },
+      "after": {
+        "baseMeaning": "उसका परिवार",
+        "contextMeaning": "मारे गए व्यक्ति के परिवार",
+        "teacherNote": "أَهْلِهِ में परिवार के साथ उसका सर्वनाम जुड़ा है। यहाँ यह मारे गए व्यक्ति के परिवार की ओर लौटता है।"
+      }
+    },
+    {
+      "ref": "4:92",
+      "position": 20,
+      "arabic": "إِلَّآ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "सिवाय / मगर",
+        "teacherNote": "إِلَّا अपवाद बताता है। यहाँ परिवार अपना मुआवज़ा छोड़ दे तो उसे देने से अपवाद है; पूरी हिंदी बनावट जब तक … न से कही गई है।"
+      },
+      "after": {
+        "contextMeaning": "सिवाय",
+        "teacherNote": "إِلَّا अपवाद बताता है। यहाँ मुआवज़ा देने की जिम्मेदारी से अपवाद तब है जब मारे गए व्यक्ति का परिवार खुद अपना हक़ माफ़ कर दे; यह किसी समय तक इंतज़ार करने का हुक्म नहीं है।"
+      }
+    },
+    {
+      "ref": "4:92",
+      "position": 21,
+      "arabic": "أَن",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "أَنْ अगले काम को जोड़ता है। यहाँ परिवार के मुआवज़ा छोड़ देने की बात है; पूरा वाक्य इस अकेले शब्द का अर्थ नहीं है।"
+      },
+      "after": {
+        "teacherNote": "أَنْ अगले काम को जोड़ता है। إِلَّا أَنْ يَصَّدَّقُوا का भाव है: सिवाय इसके कि परिवार अपना मुआवज़ा माफ़ कर दे।"
+      }
+    },
+    {
+      "ref": "4:92",
+      "position": 22,
+      "arabic": "يَصَّدَّقُوا۟",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "वे दान कर दें / अपना हक़ छोड़ दें",
+        "teacherNote": "يَصَّدَّقُوا का मूल भाव दान कर देना है। यहाँ मारे गए व्यक्ति के परिवार का अपना मुआवज़ा माफ़ कर देना मुराद है। नकार इस क्रिया में नहीं है; हिंदी में जब तक … न पूरी अपवाद-बनावट है।"
+      },
+      "after": {
+        "contextMeaning": "परिवार खुद अपना हक़ माफ़ कर दे",
+        "teacherNote": "يَصَّدَّقُوا का मूल भाव वे दान कर दें है। यहाँ कर्ता मारे गए व्यक्ति का परिवार है और मुराद अपने मुआवज़े का हक़ माफ़ कर देना है।"
+      }
+    },
+    {
+      "ref": "4:92",
+      "position": 32,
+      "arabic": "رَقَبَةٍ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "गुलाम",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: गुलाम।"
+      },
+      "after": {
+        "baseMeaning": "गर्दन",
+        "teacherNote": "رَقَبَةٍ का शाब्दिक अर्थ गर्दन है। यहाँ गर्दन आज़ाद करना एक इंसान को गुलामी से मुक्त करने की अभिव्यक्ति है; तर्जुमे में इसी संदर्भ का अर्थ गुलाम दिया गया है।"
+      }
+    },
+    {
+      "ref": "4:92",
+      "position": 46,
+      "arabic": "رَقَبَةٍ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "गुलाम",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: गुलाम।"
+      },
+      "after": {
+        "baseMeaning": "गर्दन",
+        "teacherNote": "رَقَبَةٍ का शाब्दिक अर्थ गर्दन है। यहाँ गर्दन आज़ाद करना एक इंसान को गुलामी से मुक्त करने की अभिव्यक्ति है; तर्जुमे में इसी संदर्भ का अर्थ गुलाम दिया गया है।"
+      }
+    },
+    {
+      "ref": "4:94",
+      "position": 13,
+      "arabic": "أَلْقَىٰٓ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "करे",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: करे।"
+      },
+      "after": {
+        "baseMeaning": "उसने पेश किया / डाला",
+        "teacherNote": "أَلْقَىٰ पेश करने या डालने की क्रिया है। यहाँ إِلَيْكُمُ السَّلَامَ के साथ तुम्हें सलाम पेश करने का भाव है; सहज हिंदी में जो तुम्हें सलाम करे कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:97",
+      "position": 23,
+      "arabic": "فَأُو۟لَٰٓئِكَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "तो ऐसे लोग",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तो ऐसे लोग।"
+      },
+      "after": {
+        "contextMeaning": "तो ऐसे लोगों",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तो ऐसे लोगों।"
+      }
+    },
+    {
+      "ref": "4:97",
+      "position": 24,
+      "arabic": "مَأْوَىٰهُمْ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उनका ठिकाना",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उनका ठिकाना।"
+      },
+      "after": {
+        "contextMeaning": "ऐसे लोगों का ठिकाना",
+        "teacherNote": "مَأْوَاهُمْ का अर्थ उनका ठिकाना है। هُمْ उन्हीं पहले बताए लोगों की ओर लौटता है; हिंदी में ऐसे लोगों का ठिकाना कहकर एक ही कर्ता रखा गया है।"
+      }
+    },
+    {
+      "ref": "4:99",
+      "position": 1,
+      "arabic": "فَأُو۟لَٰٓئِكَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "तो ऐसे लोग",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तो ऐसे लोग।"
+      },
+      "after": {
+        "contextMeaning": "तो … ऐसे लोगों",
+        "teacherNote": "فَأُولَٰئِكَ पिछले बताए सचमुच बेबस लोगों की ओर इशारा है। हिंदी में तो और ऐसे लोगों अलग स्थानों पर आए हैं।"
+      }
+    },
+    {
+      "ref": "4:99",
+      "position": 6,
+      "arabic": "عَنْهُمْ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उन्हें",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उन्हें।"
+      },
+      "after": {
+        "contextMeaning": "ऐसे लोगों को",
+        "teacherNote": "عَنْهُمْ का सर्वनाम उन्हीं बेबस लोगों की ओर लौटता है। माफ़ करने की क्रिया के साथ हिंदी में ऐसे लोगों को या उन्हें कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:104",
+      "position": 5,
+      "arabic": "ٱلْقَوْمِ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "दुश्मन का",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: दुश्मन का।"
+      },
+      "after": {
+        "baseMeaning": "लोग / क़ौम",
+        "teacherNote": "الْقَوْمِ का मूल अर्थ लोग या क़ौम है। यहाँ चल रही लड़ाई में विरोधी दल का ज़िक्र है, इसलिए पूरे हिंदी वाक्य में दुश्मन का पीछा कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:104",
+      "position": 16,
+      "arabic": "مَا",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "जो, क्या या नहीं",
+        "contextMeaning": "वह जो",
+        "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+      },
+      "after": {
+        "baseMeaning": "जो",
+        "contextMeaning": "वह … जो",
+        "teacherNote": "مَا यहाँ जो का संबंध बताता है। हिंदी में वह उम्मीद और जो वे नहीं रखते में वह और जो अलग जगह आए हैं और उसी उम्मीद की ओर लौटते हैं।"
+      }
+    },
+    {
+      "ref": "4:105",
+      "position": 9,
+      "arabic": "بِمَآ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "उस तरह जैसा",
+        "contextMeaning": "उस तरह जैसा",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उस तरह जैसा।"
+      },
+      "after": {
+        "baseMeaning": "उसके अनुसार जो",
+        "contextMeaning": "उस तरह … जैसा",
+        "teacherNote": "بِمَا में के अनुसार का संबंध और जो का भाव है। हिंदी में उस तरह और जैसा के बीच फ़ैसला करो आता है; दोनों मिलकर अल्लाह की दिखाई राह के अनुसार फ़ैसला करने की बात जोड़ते हैं।"
+      }
+    },
+    {
+      "ref": "4:107",
+      "position": 4,
+      "arabic": "ٱلَّذِينَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उनकी जो",
+        "teacherNote": "यह बताता है कि किन लोगों की बात हो रही है। वाक्य में जो, जिन्होंने या जिन्हें बन सकता है।"
+      },
+      "after": {
+        "contextMeaning": "उनकी … जो",
+        "teacherNote": "الَّذِينَ यहाँ जो लोग है। हिंदी में उनकी और जो अलग-अलग जगह आकर उन्हीं लोगों की पहचान जोड़ते हैं।"
+      }
+    },
+    {
+      "ref": "4:107",
+      "position": 6,
+      "arabic": "أَنفُسَهُمْ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "खुद अपने साथ",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: खुद अपने साथ।"
+      },
+      "after": {
+        "baseMeaning": "स्वयं को / अपने आप को",
+        "teacherNote": "أَنفُسَهُمْ का अर्थ स्वयं उन लोगों को है। बेईमानी की क्रिया के साथ हिंदी में खुद अपने साथ कहा गया है; अपने साथ बेईमानी करके वे अपना ही नुकसान करते हैं।"
+      }
+    },
+    {
+      "ref": "4:107",
+      "position": 11,
+      "arabic": "مَن",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उसे जो",
+        "teacherNote": "यह किसी की पहचान बताता है या उसके बारे में सवाल करता है।"
+      },
+      "after": {
+        "contextMeaning": "उसे … जो",
+        "teacherNote": "مَن यहाँ जो व्यक्ति है। हिंदी में उसे और जो अलग-अलग जगह उसी व्यक्ति को बताते हैं।"
+      }
+    },
+    {
+      "ref": "4:108",
+      "position": 9,
+      "arabic": "مَعَهُمْ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "उनके साथ होता है",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उनके साथ होता है।"
+      },
+      "after": {
+        "baseMeaning": "उनके साथ",
+        "teacherNote": "مَعَهُمْ का अपना अर्थ उनके साथ है। इस प्रसंग में अल्लाह उनके छिपे काम और मन की बातें भी जानता है; आयत उनसे कुछ छिपा सकने के भ्रम को दूर करती है।"
+      }
+    },
+    {
+      "ref": "4:108",
+      "position": 12,
+      "arabic": "مَا",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "ऐसी जो",
+        "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+      },
+      "after": {
+        "contextMeaning": "ऐसी … जो",
+        "teacherNote": "مَا यहाँ जो का संबंध जोड़ता है। हिंदी में ऐसी और जो अलग जगह हैं; बातों का अर्थ आगे के الْقَوْلِ से आता है।"
+      }
+    },
+    {
+      "ref": "4:108",
+      "position": 14,
+      "arabic": "يَرْضَىٰ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "उसे पसंद",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उसे पसंद।"
+      },
+      "after": {
+        "baseMeaning": "वह पसंद करता है",
+        "teacherNote": "يَرْضَىٰ पसंद करने या राज़ी होने की क्रिया है। यहाँ कर्ता अल्लाह है और पिछले لَا से नकार बनता है: जो उसे पसंद नहीं।"
+      }
+    },
+    {
+      "ref": "4:108",
+      "position": 19,
+      "arabic": "بِمَا",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "को",
+        "teacherNote": "بِمَا में जिस चीज़ को या जो कुछ का संबंध है। यहाँ लोगों के किए कामों को अल्लाह के घेरे हुए होने की बात है; को अकेला पूरा मूल अर्थ नहीं है।"
+      },
+      "after": {
+        "contextMeaning": "जो कुछ … उस सबको",
+        "teacherNote": "بِمَا यहाँ जो कुछ … उस सबको का संबंध बताता है। आगे की क्रिया से बात पूरी होती है: वे जो कुछ करते हैं।"
+      }
+    },
+    {
+      "ref": "4:108",
+      "position": 20,
+      "arabic": "يَعْمَلُونَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उनके किए कामों",
+        "teacherNote": "يَعْمَلُونَ का अपना अर्थ वे करते हैं है। पिछले بِمَا के साथ जो काम वे करते हैं का भाव बनता है; सहज हिंदी में उनके किए कामों कहा गया है।"
+      },
+      "after": {
+        "contextMeaning": "वे करते हैं",
+        "teacherNote": "يَعْمَلُونَ का अपना अर्थ वे करते हैं है। पिछले بِمَا के साथ उन लोगों के सभी कामों का उल्लेख है।"
+      }
+    },
+    {
+      "ref": "4:108",
+      "position": 21,
+      "arabic": "مُحِيطًا",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "पूरी तरह अपनी जानकारी में घेरे हुए",
+        "contextMeaning": "पूरी तरह अपनी जानकारी में घेरे हुए",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: पूरी तरह अपनी जानकारी में घेरे हुए।"
+      },
+      "after": {
+        "baseMeaning": "घेरे हुए",
+        "contextMeaning": "पूरी तरह जानता",
+        "teacherNote": "مُحِيطًا का शाब्दिक भाव चारों ओर से घेरे हुए है। यहाँ अल्लाह का ज्ञान उनके सभी कामों को समेटे हुए है; आसान हिंदी में पूरी तरह जानता कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:110",
+      "position": 6,
+      "arabic": "نَفْسَهُۥ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "अपने ऊपर",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: अपने ऊपर।"
+      },
+      "after": {
+        "baseMeaning": "स्वयं को / अपने आप को",
+        "teacherNote": "نَفْسَهُ का अर्थ स्वयं उस व्यक्ति को है। ज़ुल्म करने की क्रिया के साथ स्वाभाविक हिंदी अपने ऊपर ज़ुल्म करे बनती है।"
+      }
+    },
+    {
+      "ref": "4:111",
+      "position": 5,
+      "arabic": "يَكْسِبُهُۥ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "वह उसका बोझ लाता है",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: वह उसका बोझ लाता है।"
+      },
+      "after": {
+        "baseMeaning": "वह उसे कमाता है",
+        "teacherNote": "يَكْسِبُهُ में कमाने की क्रिया और उसे का सर्वनाम है। यहाँ अपने किए गुनाह का परिणाम अपने ऊपर लेने का भाव है, जिसे हिंदी में उसका बोझ लाता है कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:112",
+      "position": 7,
+      "arabic": "يَرْمِ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "इल्ज़ाम डाल दे",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: इल्ज़ाम डाल दे।"
+      },
+      "after": {
+        "baseMeaning": "वह फेंके / डाले",
+        "teacherNote": "يَرْمِ का मूल भाव फेंकना या डालना है। इस वाक्य में अपना अपराध किसी बेगुनाह पर डालने, यानी उसे दोषी ठहराने का अर्थ है।"
+      }
+    },
+    {
+      "ref": "4:113",
+      "position": 13,
+      "arabic": "إِلَّآ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "सिवा किसी को",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: सिवा किसी को।"
+      },
+      "after": {
+        "baseMeaning": "सिवाय",
+        "teacherNote": "إِلَّا अपवाद बताता है। पिछले नकार और अगले स्वयं वाले शब्द के साथ पूरा भाव है: वे अपने सिवा किसी को नहीं भटकाते। किसी को अकेले इस शब्द का अर्थ नहीं है।"
+      }
+    },
+    {
+      "ref": "4:113",
+      "position": 14,
+      "arabic": "أَنفُسَهُمْ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "खुद अपने",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: खुद अपने।"
+      },
+      "after": {
+        "baseMeaning": "स्वयं को / अपने आप को",
+        "teacherNote": "أَنفُسَهُمْ स्वयं उन लोगों को बताता है। यहाँ अपने आपको भटकाने का अर्थ है; हिंदी में पिछले सिवा के साथ खुद अपने सिवा कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:113",
+      "position": 25,
+      "arabic": "مَا",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "वह जो",
+        "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+      },
+      "after": {
+        "contextMeaning": "वह … जो",
+        "teacherNote": "مَا यहाँ जो का संबंध जोड़ता है। हिंदी में वह और जो अलग जगह आकर उसी सिखाई गई बात को बताते हैं।"
+      }
+    },
+    {
+      "ref": "4:114",
+      "position": 5,
+      "arabic": "مِّن",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यह शुरुआत, जगह या किसी समूह में से होने की बात जोड़ता है।"
+      },
+      "after": {
+        "teacherNote": "مِن यहाँ उनकी बातों में से एक हिस्से का संबंध है। हिंदी में बहुत-सी गुप्त बातों कहने से यही समझ आता है कि सभी बातों के बजाय उनमें से बहुत-सी बातों का ज़िक्र है।"
+      }
+    },
+    {
+      "ref": "4:114",
+      "position": 6,
+      "arabic": "نَّجْوَىٰهُمْ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "उनकी छिपकर की गई बातों",
+        "contextMeaning": "उनकी छिपकर की गई बातों",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उनकी छिपकर की गई बातों।"
+      },
+      "after": {
+        "baseMeaning": "उनकी गुप्त बातचीत",
+        "contextMeaning": "उनकी गुप्त बातों",
+        "teacherNote": "نَجْوَىٰهُمْ उनकी गुप्त या आपस में धीमे की गई बातचीत है। हुम से उनकी का संबंध जुड़ा है।"
+      }
+    },
+    {
+      "ref": "4:114",
+      "position": 8,
+      "arabic": "مَنْ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यह किसी की पहचान बताता है या उसके बारे में सवाल करता है।"
+      },
+      "after": {
+        "teacherNote": "مَنْ उस व्यक्ति को बताता है जो भलाई का निर्देश देता है। उसकी बात का उल्लेख पिछली गुप्त बातचीत से समझा जाता है; बात अकेले مَنْ का शब्दार्थ नहीं है।"
+      }
+    },
+    {
+      "ref": "4:115",
+      "position": 15,
+      "arabic": "مَا",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उसी ओर जिसे",
+        "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+      },
+      "after": {
+        "contextMeaning": "उसी ओर … जिसे",
+        "teacherNote": "مَا यहाँ जो/जिसे का संबंध है। हिंदी में उसी ओर और जिसे अलग जगह आकर उसके चुने हुए रास्ते को जोड़ते हैं।"
+      }
+    },
+    {
+      "ref": "4:116",
+      "position": 6,
+      "arabic": "يُشْرَكَ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यहाँ इस शब्द का मतलब है: कोई साझी बनाया जाए।"
+      },
+      "after": {
+        "teacherNote": "يُشْرَكَ का अर्थ किसी को साझी ठहराया जाना है। अगले بِهِ का इशारा अल्लाह की ओर है। तफ़सीर में यह चेतावनी उस व्यक्ति के बारे में है जो शिर्क पर बिना तौबा मरे; सच्ची तौबा का रास्ता खुला है।"
+      }
+    },
+    {
+      "ref": "4:116",
+      "position": 9,
+      "arabic": "مَا",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+      },
+      "after": {
+        "teacherNote": "مَا यहाँ जो कुछ का संबंध है। अगले इसके अलावा के साथ दूसरे गुनाहों की बात समझी जाती है; गुनाह इस छोटे शब्द का अलग शाब्दिक अर्थ नहीं है।"
+      }
+    },
+    {
+      "ref": "4:116",
+      "position": 16,
+      "arabic": "بِٱللَّهِ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "अल्लाह पर या अल्लाह से",
+        "teacherNote": "यहाँ अल्लाह के साथ रिश्ता बताने वाला छोटा शब्द भी जुड़ा है। सही रूप वाक्य से समझो।"
+      },
+      "after": {
+        "baseMeaning": "अल्लाह के साथ",
+        "teacherNote": "بِاللَّهِ में अल्लाह के साथ का संबंध है। यहाँ किसी को अल्लाह के साथ साझी ठहराने की बात है; हिंदी में अल्लाह का साझी बनाना कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:117",
+      "position": 5,
+      "arabic": "إِلَّآ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "के सिवा किसी को",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: के सिवा किसी को।"
+      },
+      "after": {
+        "baseMeaning": "सिवाय",
+        "teacherNote": "إِلَّا अपवाद बताता है। पहले के नकार के साथ पूरा वाक्य देवियों के सिवा किसी को नहीं पुकारते बनता है; किसी को अकेले इस शब्द का अलग अर्थ नहीं है।"
+      }
+    },
+    {
+      "ref": "4:117",
+      "position": 6,
+      "arabic": "إِنَٰثًا",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "देवियों",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: देवियों।"
+      },
+      "after": {
+        "baseMeaning": "स्त्रियाँ / मादाएँ",
+        "teacherNote": "إِنَاثًا का शाब्दिक अर्थ स्त्रियाँ या मादाएँ है। यहाँ स्त्री-नाम वाले पूज्यों का संदर्भ है, इसलिए तर्जुमे में देवियाँ कहा गया है; यह हर स्त्री के बारे में कथन नहीं है।"
+      }
+    },
+    {
+      "ref": "4:119",
+      "position": 5,
+      "arabic": "ءَاذَانَ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यहाँ इस शब्द का मतलब है: कान।"
+      },
+      "after": {
+        "teacherNote": "यह मवेशियों के कान हैं। इस प्रसंग में कुछ जानवरों को धार्मिक अंधविश्वास के तहत अलग चिह्नित करने के लिए उनके कान चीरने की प्रथा का उल्लेख है।"
+      }
+    },
+    {
+      "ref": "4:119",
+      "position": 9,
+      "arabic": "خَلْقَ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "बनाई रचना",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: बनाई रचना।"
+      },
+      "after": {
+        "baseMeaning": "रचना / सृष्टि",
+        "teacherNote": "خَلْقَ اللَّهِ का शाब्दिक अर्थ अल्लाह की रचना है। यहाँ शैतान की भटकाने वाली योजना का प्रसंग है। तफ़सीर में मवेशियों या शरीर में किए जाने वाले कुछ बदलावों और अल्लाह के दीन या दी हुई फ़ितरत को बदलने की व्याख्याएँ मिलती हैं।"
+      }
+    },
+    {
+      "ref": "4:121",
+      "position": 2,
+      "arabic": "مَأْوَىٰهُمْ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "उनका ठिकाना",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उनका ठिकाना।"
+      },
+      "after": {
+        "contextMeaning": "का ठिकाना",
+        "teacherNote": "مَأْوَىٰهُمْ में ठिकाना और उनका का सर्वनाम है। हिंदी में पिछले ऐसे लोगों के साथ ऐसे लोगों का ठिकाना बनता है; उन्हीं लोगों को फिर अलग कर्ता बनाकर दोहराने की ज़रूरत नहीं।"
+      }
+    },
+    {
+      "ref": "4:124",
+      "position": 1,
+      "arabic": "وَمَن",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "जो",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: जो।"
+      },
+      "after": {
+        "baseMeaning": "और जो",
+        "teacherNote": "وَمَنْ में और जोड़ता है, जबकि مَنْ का अर्थ जो है। हिंदी में मर्द हो या औरत को पहले रखने से वाक्य सहज बनता है; जो काम करने वाले व्यक्ति को बताता है।"
+      }
+    },
+    {
+      "ref": "4:124",
+      "position": 16,
+      "arabic": "نَقِيرًا",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "खजूर की गुठली के छोटे गड्ढे जितना भी",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: खजूर की गुठली के छोटे गड्ढे जितना भी।"
+      },
+      "after": {
+        "baseMeaning": "खजूर की गुठली का छोटा गड्ढा",
+        "teacherNote": "نَقِيرًا खजूर की गुठली के छोटे गड्ढे को कहते हैं। यहाँ यह बेहद छोटी मात्रा की मिसाल है: इतना भी हक़ नहीं मारा जाएगा।"
+      }
+    },
+    {
+      "ref": "4:125",
+      "position": 4,
+      "arabic": "مِّمَّنْ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "उससे जिसने",
+        "contextMeaning": "उससे जिसने",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उससे जिसने।"
+      },
+      "after": {
+        "baseMeaning": "उससे … जिसने",
+        "contextMeaning": "उससे … जिसने",
+        "teacherNote": "مِمَّنْ में उससे और जो व्यक्ति का संबंध है। हिंदी में उससे और जिसने अलग जगह आकर तुलना और व्यक्ति की पहचान को जोड़ते हैं।"
+      }
+    },
+    {
+      "ref": "4:125",
+      "position": 6,
+      "arabic": "وَجْهَهُۥ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "खुद को",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: खुद को।"
+      },
+      "after": {
+        "baseMeaning": "अपना चेहरा",
+        "teacherNote": "وَجْهَهُ का शाब्दिक अर्थ अपना चेहरा है। أَسْلَمَ وَجْهَهُ لِلَّهِ का पूरा मुहावरा स्वयं को अल्लाह के हवाले करने, यानी पूरे मन से समर्पित होने का भाव देता है।"
+      }
+    },
+    {
+      "ref": "4:125",
+      "position": 11,
+      "arabic": "مِلَّةَ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "रास्ते पर",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: रास्ते पर।"
+      },
+      "after": {
+        "baseMeaning": "दीन / धार्मिक परंपरा",
+        "teacherNote": "مِلَّةَ दीन या धार्मिक परंपरा है। यहाँ इब्राहीम के दीन की पैरवी की बात है; रास्ते पर चलना उसी का सहज हिंदी भाव है, कोई भौतिक सड़क नहीं।"
+      }
+    },
+    {
+      "ref": "4:127",
+      "position": 8,
+      "arabic": "وَمَا",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "और जो, वह",
+        "contextMeaning": "और जो, वह",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और जो, वह।"
+      },
+      "after": {
+        "baseMeaning": "और जो … वह",
+        "contextMeaning": "और जो … वह",
+        "teacherNote": "وَمَا में और के साथ जो का संबंध है। हिंदी में जो और वह अलग जगह आकर किताब में सुनाई जाने वाली बात को जोड़ते हैं।"
+      }
+    },
+    {
+      "ref": "4:127",
+      "position": 19,
+      "arabic": "مَا",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "वह जो",
+        "teacherNote": "इसका काम हर वाक्य में एक जैसा नहीं होता। यहाँ वाला अर्थ जुड़े हुए हिंदी हिस्से में देखो।"
+      },
+      "after": {
+        "contextMeaning": "वह … जो",
+        "teacherNote": "مَا यहाँ जो का संबंध जोड़ता है। हिंदी में वह और जो अलग स्थानों पर उन्हीं तय हक़ों की ओर इशारा करते हैं।"
+      }
+    },
+    {
+      "ref": "4:127",
+      "position": 22,
+      "arabic": "وَتَرْغَبُونَ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "इस बहुवचन क्रिया का कर्ता तुम है। उसी हिंदी वाक्य में पहले लिखा तुम, इस जुड़ी हुई क्रिया में भी लागू है।"
+      },
+      "after": {
+        "teacherNote": "इस बहुवचन क्रिया का कर्ता तुम है; पहले लिखा तुम यहाँ भी लागू है। यहाँ तर्जुमे में उनसे निकाह की चाह वाला अर्थ लिया गया है। तफ़सीर में यह स्थिति भी बताई गई है कि संरक्षक खुद निकाह नहीं चाहता, फिर भी माल के कारण उनका निकाह किसी और से रोकता है। दोनों स्थितियों में उनके हक़ और इंसाफ़ की रक्षा की बात है।"
+      }
+    },
+    {
+      "ref": "4:128",
+      "position": 19,
+      "arabic": "ٱلْأَنفُسُ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "इंसान के मन में",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: इंसान के मन में।"
+      },
+      "after": {
+        "baseMeaning": "मन / स्वयं व्यक्ति",
+        "teacherNote": "الْأَنفُسُ नफ़्स का बहुवचन है और स्वयं व्यक्तियों या उनके मन का अर्थ देता है। पूरी बनावट में इंसानी मन में उस प्रवृत्ति के मौजूद होने की बात है।"
+      }
+    },
+    {
+      "ref": "4:128",
+      "position": 20,
+      "arabic": "ٱلشُّحَّ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "अपना हिस्सा न छोड़ने की चाह",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: अपना हिस्सा न छोड़ने की चाह।"
+      },
+      "after": {
+        "baseMeaning": "लोभ / कंजूसी",
+        "teacherNote": "الشُّحَّ लोभ और छोड़ने में कंजूसी को कहते हैं। यहाँ सुलह के प्रसंग में अपना हिस्सा न छोड़ने की चाह कहकर इस स्वार्थी प्रवृत्ति को समझाया गया है।"
+      }
+    },
+    {
+      "ref": "4:129",
+      "position": 6,
+      "arabic": "ٱلنِّسَآءِ",
+      "changedFields": [
+        "baseMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "बीवियों",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: बीवियों।"
+      },
+      "after": {
+        "baseMeaning": "औरतें / स्त्रियाँ",
+        "teacherNote": "النِّسَاءِ औरतों का शब्द है। इस आयत में वैवाहिक संबंध का प्रसंग है, इसलिए हिंदी में बीवियों कहा गया है।"
+      }
+    },
+    {
+      "ref": "4:134",
+      "position": 8,
+      "arabic": "ثَوَابُ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "दोनों का इनाम है",
+        "contextMeaning": "दोनों का इनाम है",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: दोनों का इनाम है।"
+      },
+      "after": {
+        "baseMeaning": "इनाम",
+        "contextMeaning": "इनाम",
+        "teacherNote": "ثَوَابُ का अपना अर्थ इनाम है। दोनों का अर्थ अगले दुनिया और आख़िरत के जोड़े से बनता है; इस अकेले शब्द में दोनों नहीं है।"
+      }
+    },
+    {
+      "ref": "4:134",
+      "position": 9,
+      "arabic": "ٱلدُّنْيَا",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यह हमारी अभी की ज़िंदगी और उसके सामान की बात करता है।"
+      },
+      "after": {
+        "teacherNote": "दुनिया इस जीवन को कहते हैं। आगे आख़िरत के साथ दुनिया और आख़िरत, दोनों का जोड़ा है; हिंदी का दोनों का इन दोनों शब्दों से साझा जुड़ा है।"
+      }
+    },
+    {
+      "ref": "4:134",
+      "position": 10,
+      "arabic": "وَٱلْـَٔاخِرَةِ",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और आख़िरत।"
+      },
+      "after": {
+        "teacherNote": "وَالْآخِرَةِ में और के साथ आख़िरत है। पिछले दुनिया के साथ बने जोड़े से हिंदी का दोनों का पूरा अर्थ आता है।"
+      }
+    },
+    {
+      "ref": "4:139",
+      "position": 1,
+      "arabic": "ٱلَّذِينَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "वे जो",
+        "teacherNote": "यह बताता है कि किन लोगों की बात हो रही है। वाक्य में जो, जिन्होंने या जिन्हें बन सकता है।"
+      },
+      "after": {
+        "contextMeaning": "ये वही लोग हैं जो",
+        "teacherNote": "الَّذِينَ का अर्थ जो लोग है। यहाँ पिछली आयतों में बताए गए लोगों की पहचान आगे बढ़ रही है। हिंदी का ये वही लोग हैं इस संबंध को पूरा वाक्य बनाकर स्पष्ट करता है।"
+      }
+    },
+    {
+      "ref": "4:140",
+      "position": 12,
+      "arabic": "بِهَا",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "بِهَا में सर्वनाम पहले कही गई आयतों की ओर लौटता है। हिंदी में इनकार और मज़ाक दोनों का संबंध एक बार लिखे आयतों का से है।"
+      },
+      "after": {
+        "teacherNote": "بِهَا में सर्वनाम पहले कही गई आयतों की ओर लौटता है। इनकार के साथ आयतों का संबंध दिखाने वाला यह शब्द हिंदी के आयतों का से साझा जुड़ा है।"
+      }
+    },
+    {
+      "ref": "4:140",
+      "position": 13,
+      "arabic": "وَيُسْتَهْزَأُ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "और मज़ाक किया जा रहा है",
+        "contextMeaning": "और मज़ाक किया जा रहा है",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और मज़ाक किया जा रहा है।"
+      },
+      "after": {
+        "baseMeaning": "और मज़ाक उड़ाया जाता है",
+        "contextMeaning": "और मज़ाक उड़ाया जा रहा है",
+        "teacherNote": "وَيُسْتَهْزَأُ कर्मवाच्य है: मज़ाक उड़ाया जाता है। आगे بِهَا से पता चलता है कि मज़ाक उन्हीं आयतों का उड़ाया जा रहा है।"
+      }
+    },
+    {
+      "ref": "4:140",
+      "position": 14,
+      "arabic": "بِهَا",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "इन आयतों का",
+        "contextMeaning": "इन आयतों का",
+        "teacherNote": "यह بِهَا भी उन्हीं आयतों की ओर लौटता है जिनका मज़ाक किया जा रहा है।"
+      },
+      "after": {
+        "baseMeaning": "उनका",
+        "contextMeaning": "उनका",
+        "teacherNote": "यह بِهَا भी पहले बताई गई आयतों की ओर लौटता है। हिंदी में उनका उन्हीं आयतों का संबंध बताता है जिनका मज़ाक उड़ाया जा रहा है।"
+      }
+    },
+    {
+      "ref": "4:141",
+      "position": 1,
+      "arabic": "ٱلَّذِينَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "वे जो",
+        "teacherNote": "यह बताता है कि किन लोगों की बात हो रही है। वाक्य में जो, जिन्होंने या जिन्हें बन सकता है।"
+      },
+      "after": {
+        "contextMeaning": "ये वही लोग हैं जो",
+        "teacherNote": "الَّذِينَ का अर्थ जो लोग है। यहाँ पिछली आयतों में बताए गए लोगों की पहचान आगे बढ़ रही है। हिंदी का ये वही लोग हैं इस संबंध को पूरा वाक्य बनाकर स्पष्ट करता है।"
+      }
+    },
+    {
+      "ref": "4:142",
+      "position": 14,
+      "arabic": "ٱلنَّاسَ",
+      "changedFields": [
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "contextMeaning": "लोगों को",
+        "teacherNote": "यह इंसानों की बात है। कौन लोग हैं, यह आयत का बाकी हिस्सा बताता है।"
+      },
+      "after": {
+        "contextMeaning": "लोगों के सामने",
+        "teacherNote": "النَّاسَ लोगों को बताता है। दिखावा करने की क्रिया के साथ यहाँ लोगों के सामने अपनी इबादत दिखाने का भाव है।"
+      }
+    },
+    {
+      "ref": "4:145",
+      "position": 5,
+      "arabic": "ٱلْأَسْفَلِ",
+      "changedFields": [
+        "baseMeaning",
+        "contextMeaning",
+        "teacherNote"
+      ],
+      "before": {
+        "baseMeaning": "सबसे नीचे",
+        "contextMeaning": "सबसे नीचे",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: सबसे नीचे।"
+      },
+      "after": {
+        "baseMeaning": "सबसे निचले",
+        "contextMeaning": "सबसे निचले",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: सबसे निचले।"
+      }
+    },
+    {
+      "ref": "4:146",
+      "position": 5,
+      "arabic": "وَٱعْتَصَمُوا۟",
+      "changedFields": [
+        "teacherNote"
+      ],
+      "before": {
+        "teacherNote": "यहाँ इस शब्द का मतलब है: मज़बूती से थाम लें।"
+      },
+      "after": {
+        "teacherNote": "وَاعْتَصَمُوا में और के साथ मज़बूती से थामने का भाव है। अल्लाह को थामना यहाँ उस पर भरोसा और उसके बताए दीन का सहारा लेने का मुहावरा है।"
+      }
+    }
+  ],
+  "perVerse": {
+    "4:24": {
+      "words": 42,
+      "runtimeClauses": 6,
+      "groups": 4,
+      "explicitGroupedCards": 10,
+      "canonicalArabicAndPositionSha256": "2faa486ce1b5466664f2f5eb40dd8321f5685775d2372ba2804e2e31eb8df52b",
+      "sourceRowSha256": "32a7558417bbcb535a1d18fc61308fdd7f36c9a2d6112be12b996bd36e00991a",
+      "expandedRowSha256": "1b8d00cac32f1c6c6830ca62616ac64b31a8678e5e8f57991243121a05fdaac6",
+      "runtimeRowSha256": "b8831791da2cdad163042812b4ddcdc9a423a18ac411e003706791fc8849b750",
+      "actualCardSha256": "800ade9a6368f0df558fe1fc6b2b5d5c81148a509896d917c55e03b0febe83bf"
+    },
+    "4:25": {
+      "words": 58,
+      "runtimeClauses": 9,
+      "groups": 4,
+      "explicitGroupedCards": 9,
+      "canonicalArabicAndPositionSha256": "c407c49fa8796297ad2da37d47b491261353c767f75fd2b1a0237dccdd508752",
+      "sourceRowSha256": "3338c167a8ed94eefc5ec345701beb246d3c51c00997683122925f6dec3352d0",
+      "expandedRowSha256": "6348d91d3958c3ae5b53adaac6fc1075304b800fe9ec193e78a575a8df1dcd31",
+      "runtimeRowSha256": "76a16bafcabca281bc0951635ab0016cc6075facd0b79e54eb4b10e8d89ba987",
+      "actualCardSha256": "382fa61216e45a4b9c30b848c52be4e3e79da349051406b8df71ccfbefae5093"
+    },
+    "4:26": {
+      "words": 14,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "bd0f649290d3a48a567f69be2fa2eb16e85767cd44919c84b5123cafffcee5b2",
+      "sourceRowSha256": "67045bf84d4c5ec51dea0b82f216c37ead7ed9c057549e4c7fa4e255486395f4",
+      "expandedRowSha256": "f136403691de0cb818791d89e51016a58feccbeaa7d2207384d644e966d3250c",
+      "runtimeRowSha256": "489e1e5904df5ca898f8f000eff580e406c8a6ab7e537f7f47f27cc2da883996",
+      "actualCardSha256": "8bf0fb23669801140f1c61cf84a92e67278a6cad6136acadca7ee6726464dda3"
+    },
+    "4:27": {
+      "words": 13,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "8f5ea22749bc4148aab0b780c51de9476a2168a37c91805816068bda88e4484b",
+      "sourceRowSha256": "53f4081119e530f5f4c33638420bc9ccc8f3e4147b988a46653e2b153a87a13a",
+      "expandedRowSha256": "3af7343a6c1f1d88b2b3b3a3f54d092497e817cb72f61955a96b0762762b84d0",
+      "runtimeRowSha256": "d2c3844329f8c061ddf961d3fd579e72a8ad93bedc16dc4902f6de5b5fd72a14",
+      "actualCardSha256": "28efbc410292a02199444e1110ce04252e78150d9f0a06de15342417f524b076"
+    },
+    "4:28": {
+      "words": 8,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "5714460bc56288f07f0834f2ae5f39ad9cbc8528de185b0d951e94f7c15a1aff",
+      "sourceRowSha256": "485bbb990724ceb547208447f0d3a295d438ea9e508c9c9d652747dea4d9f379",
+      "expandedRowSha256": "a49c749ef57c0acd6830e0b9d5a4171d85ba35f68f08b16046829e0db9d4bc79",
+      "runtimeRowSha256": "28a223487c697df4ea198f63cc0b610e09d792f415f4b19fea217f5d6961a59a",
+      "actualCardSha256": "df565ba3b50b643058caa28e03415685b391d9179bb9049a2e618000261a132e"
+    },
+    "4:29": {
+      "words": 23,
+      "runtimeClauses": 5,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "e6a11710493a9fcaee182462b71390e1a9a257ff154f83b515ee3219f4a646eb",
+      "sourceRowSha256": "f9f32367a8b512f14d8bd10ffc4ae1000ac74d0dd9bf0e1141b81dfb2c0b3da2",
+      "expandedRowSha256": "604ea50bb22d072e7db0192feb9a103dba12ce29d2d46e02746f9cc6dc7f3078",
+      "runtimeRowSha256": "439db4f26633c96c7b0d26aadfbfbf9acee79041cddfbc2eec32d851e749c04b",
+      "actualCardSha256": "16ffc83927de84d09afea2d03590e13e6ad48913c853ffcacea671680a30da1e"
+    },
+    "4:30": {
+      "words": 13,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "b79b4383b777dedf09659b7901f727a2e6f417aef6f030eca5687bd69552b3e3",
+      "sourceRowSha256": "f102d590b186b1b7c9436cde4b3fc12dc0b75efa9c39203621b99f1cf96730d8",
+      "expandedRowSha256": "e53e49d0f3d503e4623f5ed3ddda33a8647e86b192263a2cc023bda7ac54e9a1",
+      "runtimeRowSha256": "72f7ab1f1f236b9d3e9c1810aaddc707a0d5243de458e47d7ecde9f5fec67327",
+      "actualCardSha256": "d1f2f1c9cec7cdd86935e6ee6078556c0886e15eae25541eda836d87135ec169"
+    },
+    "4:31": {
+      "words": 12,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "3c56ea36f2ba2dffdd4219dfc67cbbdc9407cb7a183cb9402f03644cfedfadf9",
+      "sourceRowSha256": "a5720bf5d7bd01d3e825e827851e23b07ff145ddbb211627fca2842432c275c8",
+      "expandedRowSha256": "4996dc94b3c127befb613bd165c967e7c33121df74a81926538ade0afaa74a44",
+      "runtimeRowSha256": "5436f4fc3ef8179d7b05e6bd67790e65781d13fa355f2ef918f7b3b76de94e15",
+      "actualCardSha256": "a6d153f5db394037e09c9dc01cea5af7e1fccb15fa652ff32ba84bcb7945ba44"
+    },
+    "4:32": {
+      "words": 27,
+      "runtimeClauses": 4,
+      "groups": 3,
+      "explicitGroupedCards": 6,
+      "canonicalArabicAndPositionSha256": "ab33b8228784776d888bd0c2ac277c3e84d8065a70b6d13b1907104b7dc03dea",
+      "sourceRowSha256": "5b9c861f505aad88debbe1e9de172d8e9aa97463e26aab6dfe9acd1deb6ec91f",
+      "expandedRowSha256": "51291022cc308d4c8cb272d715335e4cd9a2bfcdeef57a976bf9be0fe8af30b0",
+      "runtimeRowSha256": "9325c27f38462315bc63dd7363a38400d29dfebda12576f341bdb91532b68be2",
+      "actualCardSha256": "9be0fef547a609bd59794ada53f2beeca5816b01c2552036c447a917bfaeb285"
+    },
+    "4:33": {
+      "words": 19,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "d6ad9ac57237b54dd309d6de29b26dfabc377755ec7fe18269a46ec349ad3c57",
+      "sourceRowSha256": "03e2534978b038b992c3ef6600978c4884f4ea155933e7789bb673d90f1ffcea",
+      "expandedRowSha256": "2c36efd20fbfbaa7f5fd32133503ca503f2c6c3c5e395199b3a98f942f1aa8f7",
+      "runtimeRowSha256": "36eb5a48920205688f7672a65a133d935fb41d45434ae9525ae27f045b22a9de",
+      "actualCardSha256": "97d58d889551fa152efb4a06de249a4b9e2e71a9ec876ffec1eeb6a47ca89748"
+    },
+    "4:34": {
+      "words": 40,
+      "runtimeClauses": 5,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "c0032aa403e7f872166f4ee41299854c4e8b301b99becc314b03c74b6cd64ec3",
+      "sourceRowSha256": "f30f069e961f9fd9cda350389514db7dbc4b749211689bea47597e7f7fe23063",
+      "expandedRowSha256": "f85cb254fca13cae13bfe293cb87416568080e3303177c78ba44a44d22a75328",
+      "runtimeRowSha256": "6e8e77bc5588a5c598736783ff66cddddde224e7cae251e1240d0d206ba2f5fd",
+      "actualCardSha256": "9b69c628550dbb3560f81acf6bdc83b45cf731bc67464bdd8b8c1108a1883e90"
+    },
+    "4:35": {
+      "words": 22,
+      "runtimeClauses": 3,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "fbbccbb5bbed3fbc52be7459171718b0330161478cc220d53ea82dc8999f83f2",
+      "sourceRowSha256": "329d7ca5ea4bbe588627e9edc8bd94f79e5c5a16ec3c95838d9b2d4756e75d94",
+      "expandedRowSha256": "fbb341f844762ace563fc743025e468ffaa0c8ba8db63735749e66f084c7dbf9",
+      "runtimeRowSha256": "6ecb5a3f09d2c761c6b3820844a5cd9f3b4e6c34a7bdefe880c50b6bb0559331",
+      "actualCardSha256": "cfe64d7c04974f3ba9ab38dc25b09818f64720898dc063aa72918bdbf2abd39c"
+    },
+    "4:36": {
+      "words": 32,
+      "runtimeClauses": 3,
+      "groups": 6,
+      "explicitGroupedCards": 14,
+      "canonicalArabicAndPositionSha256": "6e7b6993a013a5d6c22b24b0a82152639a672adf07b8e765d550e40c72e9f593",
+      "sourceRowSha256": "7a30c563d7b0b3b8f24a870ac0182d0e436d0fb3570fe6d40523b23275578ce0",
+      "expandedRowSha256": "3bb6f384de6750884febca2121fd7e84bd920008a2e05b20596ff2839caa5716",
+      "runtimeRowSha256": "32f21173b0cf803cdac120c8a8d8bea2e61028b14ca2a3f9aa237ae3ec4ee02d",
+      "actualCardSha256": "1449e827d25d12283b40d5f2e6f6c2d8dfb212c19a599a98f7d8dac534c9e644"
+    },
+    "4:37": {
+      "words": 15,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "b7208e18981c8627c8dd0edacbce6f6f31d3fed210b7c51b83167c633291eb3a",
+      "sourceRowSha256": "5a0d15803e9aa2e59a3888284e79abe57ac81113ac274d5f8b6cecb87066ee3f",
+      "expandedRowSha256": "af5d96912c8abb0f69b7df4a5dda8c723dee44b9fcfe45062887173b7cdef4de",
+      "runtimeRowSha256": "356b6ef2512c78dc15c823e00f7dd0eaf63e607249b6fc0ae9197718f56066c6",
+      "actualCardSha256": "cc5598526dd43cc5d4243f1ceda6d2d79e5ede104bc77b7376e72020d3f38785"
+    },
+    "4:38": {
+      "words": 18,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "1528387acb98fff0af4909a85fa150f3a96ebf642252980231753963d55940cd",
+      "sourceRowSha256": "d3063fed00b814d9056794a29790eb0ce1366a8d7a9966bdbf8854f14e32ae20",
+      "expandedRowSha256": "e97034b11b9bde3b670dd1099debae0e8916646e84695592c1be0ce42b42a60e",
+      "runtimeRowSha256": "08f1a4e13b6f3cc49ba0e05dd46fd69bb156b43a28595d0128acb67e3976b129",
+      "actualCardSha256": "e7b615654e78eadbce7badab2edbd71253da6efb75cde5379ce74c22e250a58a"
+    },
+    "4:39": {
+      "words": 15,
+      "runtimeClauses": 2,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "68d52bdfbeacac905642e69b12b0f476fee3d12c37b913eada70e0c80f73b24b",
+      "sourceRowSha256": "468de7b996a3018b9c2d2a9b426391829e7eaec39e77a56a1cbfbd0421d90c88",
+      "expandedRowSha256": "e30914b069e1b5c0217d6e486d22f07dd557ece18c052e17be566821b0482e6a",
+      "runtimeRowSha256": "e380a9940cd6ae62274a579c6706037dd3ce2b5b7ea5b19d7396bc6ecfc37ea8",
+      "actualCardSha256": "fe3735a8dbcba9ba98fd43ff004eaf9eca9429535797dc29c3f020cc8a243020"
+    },
+    "4:40": {
+      "words": 15,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "460417c049ebedcfad06f87aaa1ec25a6b7b1fd87292cdea7a79c757dd9fc3ef",
+      "sourceRowSha256": "9f46ef496cc90250adc99c20720211faee3f782c4dbb2430e63692a7ffa92770",
+      "expandedRowSha256": "5d2636975918f64a39fde351773f420b34d32a9e1ff89fabc85664258e4c09d0",
+      "runtimeRowSha256": "fe0387e74ec08a53c6886b12a4f72a008369f98c9ba68bef28cbf3c24d91cc14",
+      "actualCardSha256": "7f05d606bc5fcacd123fef34b9eb7315bf91b7d02812bd872d1d7f284039b5c5"
+    },
+    "4:41": {
+      "words": 12,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "7520160bae1a5657618373dd92c977cd8c4d1332cf70ae8d5780a07a0e47dd27",
+      "sourceRowSha256": "88e9c7167268bbf52cbaf67bcf0db4e349d02fbb39bd98f18ad79e4201f69953",
+      "expandedRowSha256": "aed50eb3e0b03fe3ff0e1e264d6f0fd1489f69ab51629a5d5fb8f663ad20bb02",
+      "runtimeRowSha256": "c4d78f8b01ccdea867ed330dc8dcb2ea8a7647384ef7549425700efeecf04b9e",
+      "actualCardSha256": "f5bd2377f2949853b6fbdb6ccee5cf8849b0ccc87571726b83e52e81310b2bed"
+    },
+    "4:42": {
+      "words": 14,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "d3845d19f7faba6e0e8ddfb38c8814f84a76eecf7edf692d1982f2fa5f410c8a",
+      "sourceRowSha256": "822040940a306ad9ca5d0e95fba7b37e5e7fca8db5ac6905db5f614d036f0289",
+      "expandedRowSha256": "aab971b3e9c0bb60dfb32d103b37beb0a8aba7eab48f0a68754f86b81df462ba",
+      "runtimeRowSha256": "a2eee67f3e6d994cf3e2a43dac85f4967af47942d9b66bb401c36b175a973a80",
+      "actualCardSha256": "26edc325bcf7c6fd4b978e7dbfc0080c4f5329f1ed9881b2379b0f9d41d55ffc"
+    },
+    "4:43": {
+      "words": 48,
+      "runtimeClauses": 6,
+      "groups": 3,
+      "explicitGroupedCards": 6,
+      "canonicalArabicAndPositionSha256": "e028c5af6432c921ac49aa2776797844183f1927329864228819c88be87d3e97",
+      "sourceRowSha256": "b8d1edad7f932bf0202d9c055cc36b1d9fef218045791b40ce4e03fb2760457e",
+      "expandedRowSha256": "e709c9befe84dde8cc5cd33bf17ded63e54599f4efe752b4ef465448e12a818f",
+      "runtimeRowSha256": "2cfad40478dcf76ee843eeb1fea00d9e7e42f0520d6f9b3198b74a14c9edcae1",
+      "actualCardSha256": "24ab6617886aee451bdd94d167f28877a52b370aca46ea7eedf2d2a2cd88fb27"
+    },
+    "4:44": {
+      "words": 14,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "6c9e5984e8b442ef3d5284f2c161eab2ded90c43cf576e5f904748dc855f978b",
+      "sourceRowSha256": "6afd9add1832b3af700c7991505e45be89fef7d0a05075e41201adfcf7f5a712",
+      "expandedRowSha256": "64ca15dc22518263a522bedcedcb7e3d03788a8ddedb4852d85991380242d9f0",
+      "runtimeRowSha256": "5b3c41adc505aa293c53de57b3a014a978efa21d9536e3be0bbbe217242103c5",
+      "actualCardSha256": "aa7b2e310511f2f68efbc913a23dc1a54a9380ef47e2cfa850cef317583ad443"
+    },
+    "4:45": {
+      "words": 9,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "2acbbffe3d4c1cc586e05dec3516f9c973e7dbb4e8c1c6725739378ee0358cf3",
+      "sourceRowSha256": "29edc570dcab4f88922343d9783d7147937c1e5c2e1fc03f6b4a52ee87b81f09",
+      "expandedRowSha256": "b8a0f09d37b7ce7e670170107feee892d0584241a4a1d8d9455c4854abd364c5",
+      "runtimeRowSha256": "c86039b5e50b2ce974ce310bd2321856cf8366dbbd2fed01119891cb6017919b",
+      "actualCardSha256": "251752c34e1c790bb2a5ef0197b154b2ff0cb2de31a0f7aa3ca2b7ffd602448c"
+    },
+    "4:46": {
+      "words": 38,
+      "runtimeClauses": 7,
+      "groups": 3,
+      "explicitGroupedCards": 8,
+      "canonicalArabicAndPositionSha256": "b4abde7d4429827b67c1af6978e4c1948e446eb29da55acf7ea13054e2d99124",
+      "sourceRowSha256": "e5376d0305e8d86502fe5dcf5ffa1c60d134f62337c315a41b38807be4ab75e5",
+      "expandedRowSha256": "a000f3b3607134ecba645d0a3b8c7bd3e2ea92614b2d42bd4c87aa937ed230df",
+      "runtimeRowSha256": "ab98426d78c03a656ef48fa6bc3ae48d6283f4986ba4a033efe177c20061cb0e",
+      "actualCardSha256": "be353a5f499b2e4cfe46698724461350a9d7448327089ac2760a6e0fa5d0ac59"
+    },
+    "4:47": {
+      "words": 28,
+      "runtimeClauses": 4,
+      "groups": 2,
+      "explicitGroupedCards": 5,
+      "canonicalArabicAndPositionSha256": "32787e533006b33e3b92ae3bd290d72b91ad6c885f2ab06212cfdf14e538b300",
+      "sourceRowSha256": "309c4fc463567beb98b0456af60dc87b9b4c9dcca06f875f4244336039b7c0b9",
+      "expandedRowSha256": "429bff56642ed3323d34e9d0ca24eee3fc7e9bd7424d91895bd301e20aa08ad8",
+      "runtimeRowSha256": "dfc153b5749e226409c95f4cb28d1887ca6034ef8689f85a090608404ffbb30b",
+      "actualCardSha256": "e41f8b802bf5bb4239d2b2fb1a7ae60be07e394b3d682e23b6b06508220e821f"
+    },
+    "4:48": {
+      "words": 20,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 3,
+      "canonicalArabicAndPositionSha256": "c387200e6059a70e7c3b4b1202e1c78706d9711a28bec7d3ab1474c189aba15c",
+      "sourceRowSha256": "a55513008b8743f39f2744b4254a9949db351d7d928fb8594b09ae0c67f229ba",
+      "expandedRowSha256": "d5cb50890020276566bc4f1d5abf09e8894a5e6c7e922fa22a328dfde81fd0ef",
+      "runtimeRowSha256": "c54d87c7cbb89da3971b9748207bf46dbe5d22fcef508a18f92fb4efd0fc0cf0",
+      "actualCardSha256": "81e70bc6c004c83c674cb3afa769fdbabaf252b39b9b37c738507c8a33e30b19"
+    },
+    "4:49": {
+      "words": 14,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "5ee8f1ef7dcf2f3ed12a0072ea7fcfff4012a73f6306e0bac8e6a433c05c9a03",
+      "sourceRowSha256": "e4eb37989785d0002c78e4514a1eaf8be364a425d98ce6b9c67f0b7384fb7d36",
+      "expandedRowSha256": "8ded86cf199c5caf32813bbaec21a7d2cdc8aa6b9dbcb7103501f72e6d5b3267",
+      "runtimeRowSha256": "3a4da4d01e3779e03c54db7945c1830ea0815d5ea1be34913c2d50913fa68a60",
+      "actualCardSha256": "de73ba525be7fee51c92c91487ead16b7e2625c300fc164e65f4222adbc82b42"
+    },
+    "4:50": {
+      "words": 10,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "531a58752d96c1746571a7270c555b29c6495d6a4c9530d61557476b03776949",
+      "sourceRowSha256": "a9bb61175da8c39dbcb51d88eaa22c5936c4a8fec7df703313141811641776c3",
+      "expandedRowSha256": "5d5086892cbb8ae8a756116e232d9de3f55d1d6b699e7fbcbad1bcf41e603833",
+      "runtimeRowSha256": "035e7778a2ca7788e75112028053d965bbdb3cbaa3b2f669e7b5cd5e06641858",
+      "actualCardSha256": "14368875ffab5ddfab6a8c7310c5426a6764b71a5a12fd2338f3d7ce09aa286e"
+    },
+    "4:51": {
+      "words": 20,
+      "runtimeClauses": 3,
+      "groups": 3,
+      "explicitGroupedCards": 6,
+      "canonicalArabicAndPositionSha256": "781d4039d999c973e61e9302b1a8452705b6b4b20916aca563b8f32817067c9b",
+      "sourceRowSha256": "e2b17a3edaa0ec4db017c87d0258d668e02f244ac08198e05987350645d2fb85",
+      "expandedRowSha256": "cebcf809031fec3c5640e55c727de81d76b6cc3cc7acbff97f62d6e4ee1469c3",
+      "runtimeRowSha256": "9693e87b9310cf44873afabe3659b8eb7cc3e25573adf83d1b1d52d4d644234e",
+      "actualCardSha256": "871508cd0b48f384a99fdbb15e204cb2fc4a222459603afadea3d0dd38477e5d"
+    },
+    "4:52": {
+      "words": 11,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "441c067402cd8da6d26d8cab9ccd994c6e68d037d1223da9786c7ceef0b6668a",
+      "sourceRowSha256": "0bb71e13641590e295936aab847a6e6595e5f6d4103c4096cc5e8b782b9c3f6d",
+      "expandedRowSha256": "8a4c0fe54a788fcb73b2dbd5d9c1a6243ab81afb19b67b62ab3bfb245d304e02",
+      "runtimeRowSha256": "3faa94a5193b3d67a1e07462c525d81b6da17fcffcc55297ff29ddb01dd970af",
+      "actualCardSha256": "434d86c8031e890df7fe395a86db8ff68e3c3e41f47ff75a4429356bb7e32685"
+    },
+    "4:53": {
+      "words": 10,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "ff382977bbf38460cc434b264ff91211555a890c853cfa0960fb7316e65297fa",
+      "sourceRowSha256": "e698c918a929cd73e8b04e4ab43737023ba0915f24707de503cc0811b792b490",
+      "expandedRowSha256": "b478ca09af2c9f0287446094c21abea77c1a9dbf345ea4458d741acdd075e848",
+      "runtimeRowSha256": "22366de70f662a31c881c01bd47c855b864e1f59f013dfc77d595e491c9a5c54",
+      "actualCardSha256": "cdc001deb5ee68c77bff4f832a209fe5c7b75bd4f36f8dff0079707d4f9cf348"
+    },
+    "4:54": {
+      "words": 18,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "37be1d76433183dd57ae681c8321a742bb0f0ed49b083fe9642ec2c522ce2e15",
+      "sourceRowSha256": "fcd402b702f1755c5a3a22cb7054a3b10cd06b6d970ecc22cf97dd5423f30240",
+      "expandedRowSha256": "140b94ce89ac18020887cb88f6b1f77a0aea184b921a31d055822d47a5c4ad1f",
+      "runtimeRowSha256": "aabaa18aa468a5f975ffb6d4af799aba7124bebdfd5d86f14f153c784498d6a2",
+      "actualCardSha256": "ae92add0918832270a81acea5304a1d4e0664a25b9d58e72730d70dcd11657bb"
+    },
+    "4:55": {
+      "words": 11,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "4efdc3a2f68526b286a3648f138b8e7d4436817702df84778f351f1f30b7e8c7",
+      "sourceRowSha256": "eab9f2915f326fea9bda56fabe55027090b3c381f7a61593d3685834a0f662f2",
+      "expandedRowSha256": "4c71165221bf3a8f54492b552933b21748f7ab3b70995cd9858da6f6ef163c8f",
+      "runtimeRowSha256": "46ee911686a493a0cbe0b3b89bb2eca6ccda0c08a6626792ab1963f61054a76a",
+      "actualCardSha256": "72fdc9a6689fba669ed13341bc385083b24fe9e90af98c7836657a789f4a1262"
+    },
+    "4:56": {
+      "words": 20,
+      "runtimeClauses": 3,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "f71b522017f54b72b9b33cbdffa8e66171d5e9ad9869528187bf5ab7dafd15da",
+      "sourceRowSha256": "ef27d316d73e25c32455769d03376608b03af4c52a9965e112f87f14da8e8f4f",
+      "expandedRowSha256": "38a7e4aed71da152bbd96b0b8f635f3de8934fc6861d584bdb7d9a6f217a821b",
+      "runtimeRowSha256": "adf86e876971c46be24d1154817620b244c3aead580dc3026c6e8337b55d2286",
+      "actualCardSha256": "7d6c4b63eb265ac0e9cef272c4f79dd911c4c5034d3660570559d734d6e4912e"
+    },
+    "4:57": {
+      "words": 20,
+      "runtimeClauses": 3,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "3ad20301300d14daffae317f7df162b5bf0887e6ed66250c7a64e8afc1410115",
+      "sourceRowSha256": "9332eab52c8af6964ee3f8ab315bbcdebac782c9fda8e3476cbf9c0dd0b7ec09",
+      "expandedRowSha256": "0be831c8ab66c113756d1f901c2b6973184afbc489d45805fc95d844b704a670",
+      "runtimeRowSha256": "a92859d3136ea4f09aabdf6e90131ed9a643df95f561d19e882266889d40908b",
+      "actualCardSha256": "427f4ddcf943c0aab4ea356cddcc1cbaec99e3cf00a2845d86696ea4d6aa28e1"
+    },
+    "4:58": {
+      "words": 25,
+      "runtimeClauses": 4,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "918802b9ed6219a55e1103c7855149496a061ca1f16c843f11b683eafc4e14bb",
+      "sourceRowSha256": "0d67c29d3333cf4827b6e7294af3eef4f85d638ef4377a5c9f206dc662234599",
+      "expandedRowSha256": "7758ca6f8040514c657a702b274a3ebcb1f610afe9e6de9fa463d40a2233bab4",
+      "runtimeRowSha256": "a6ef2ca7c71231e9ae0e5e54e58db6365e1a28a3eaa374452c13366ddde678e0",
+      "actualCardSha256": "3abc8cbe4e706a5e545c9f32a37c86ab3c5ee93a28844a34a0ef184fc57c71d4"
+    },
+    "4:59": {
+      "words": 28,
+      "runtimeClauses": 4,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "ea266f74e930b15b5cfaf469df06bb4616d00131083ed62097d1a68ef9af9368",
+      "sourceRowSha256": "ae06fdb7c62196cf53087c2300493f1ecf21bf834a1a471978fc8fa8870c126b",
+      "expandedRowSha256": "914c710b0397c9af51562150e2ee97deef8dfde4253ce699f3109a4ec9225fe0",
+      "runtimeRowSha256": "3ac2a20bd908a6ff9e52a8a62240a6e7c9a2ea698983e05cf25087743d2393d0",
+      "actualCardSha256": "c8ad8fc99bfd25ddaea8b06afe53d32e9bf3ce4559fb3d125e15984a2564da72"
+    },
+    "4:60": {
+      "words": 30,
+      "runtimeClauses": 3,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "d4d414723cb3d79f12a11944c1364f582d61be72bf25e436637cd30514b9c873",
+      "sourceRowSha256": "9b5258ad6a6dd70a78981e049844e350f8826066ca33c0a158318c05f7d7b2d8",
+      "expandedRowSha256": "e44c545b03d1d26623a9e70286eaa5a140b55f356fbd19dfcde1efb038a2da09",
+      "runtimeRowSha256": "f461c7d0a4a462feca40cff1d0d99a5d6fc0a559093d9f9f811342a3ac3c2714",
+      "actualCardSha256": "1bba997e32a64fea5b3bb3f97dad3d9e6e477fce654a9e8eb657d6d060545361"
+    },
+    "4:61": {
+      "words": 15,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "56dbdb856d3632be62cbff03cda7b0ae90f7113b700bddf7afeb31c103072410",
+      "sourceRowSha256": "68d08fea46a482ec8ec77a7ef8c98e78706433fe1e78e8b373d21bfc943e1072",
+      "expandedRowSha256": "ffd7c1a97c51a8b43c62fdfa6db2a5f62ca9c22c5e5b5c1cacb550b7d9fa4109",
+      "runtimeRowSha256": "b71d3c4a2af90a42bb87343cbe8aa0d161fe768cac41a155b2507a27b8c70b15",
+      "actualCardSha256": "fe0c10f1b48b4f35c33ea153832b5f134464c8821f8a5f4f635c967e33aeba72"
+    },
+    "4:62": {
+      "words": 16,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "b60f9566d166c21c7bc24e2865e2d05ca50188938f115a9c0cf929f426fe2ac4",
+      "sourceRowSha256": "515d7501ede727285c9240f074405f44e8f9a6164977be1f201c8efd7b4a3056",
+      "expandedRowSha256": "fa9727fcde24ee86bababd2f79204c540159b87797c3d0ace4edab00b8174b20",
+      "runtimeRowSha256": "844b5bb9621aeeecc7c72db362b0f1b50d2654deb1cc0b88c5fd5a49fe7e9c66",
+      "actualCardSha256": "67b0e860990fbee119ef6a4dc91035526dd38e4b40022d96be2d8d647e8e07c8"
+    },
+    "4:63": {
+      "words": 16,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "9fa7a6fa76e82c34367e2be4a6eb7d84296887384d91a4df99b86afd5dd575bd",
+      "sourceRowSha256": "ef4c81e3898ee2bce161fbfa7d35bfb4094fc9d220b5a1a0140309992f861238",
+      "expandedRowSha256": "27cd5761b0c655e964752e1c71fb0befefee87664607d01cc00143c2ac4dd804",
+      "runtimeRowSha256": "d856f0975579f4f2cc0ddbfa2b23e6e10942e7f928ead0caa8b2c22c9389a5c5",
+      "actualCardSha256": "8899b68d73ef9d4391274b24f9551f8ba928857875244ffc207741201162e2d0"
+    },
+    "4:64": {
+      "words": 23,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "35f0d333678c81a5e8cd4b2d5b1dbc8094c77810371c46a599424c79e1a1cf18",
+      "sourceRowSha256": "d8246e9904696f06a984e71cd684b948bd5879351fa6000923bd9f6b09c32698",
+      "expandedRowSha256": "2809506a5f39762a9d81c8b3d36d41b699b3c9a001ead0825179ad78b55621f4",
+      "runtimeRowSha256": "69341c15087b3954a7ba94a8c17857bdf217c10be93b67cf1aa30c4d1b91079f",
+      "actualCardSha256": "7892b98eecd4e330bd7117f998ffccc6cb3ff6ec1e134c508fd543476cc62ce0"
+    },
+    "4:65": {
+      "words": 19,
+      "runtimeClauses": 3,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "a92f552a21af13cf5163600e0bbd4968c287eedbdaa0abb3b9f9bd8f88fccb51",
+      "sourceRowSha256": "c50ee55d0ee645206dbfaf7d092f52c77d17c76fdd8a260bf43f99f44a34b705",
+      "expandedRowSha256": "eb60bdbbd58d205e32ce201edc8ca3c9651b8c3117162c9844a412ae912d8e2b",
+      "runtimeRowSha256": "d7a70878c92309583cdfbeb95e2d6a0a55ca694b5fa87282f9606bbc4baef9e7",
+      "actualCardSha256": "b842f1902ab851c5e5e56f6ff15d9f834ef58f1ae126cfc9750ee5786f118102"
+    },
+    "4:66": {
+      "words": 27,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "42b229fed606a35b93ac82d5f06cc299c56e7ba6784fb6d8072bf5debeb764a2",
+      "sourceRowSha256": "b4ef677d8e1c9c9e6cc5d6819955c0d8967b4fdf8a03cf8d24e43ba392c930ec",
+      "expandedRowSha256": "a5eda53fc615174807b67314011f67ccd87d2696c78c8dff29edd15f803ee236",
+      "runtimeRowSha256": "9f19fadb4c0af68f125212e2d84ab4665e7f2a21cb2ff2cc6af011e502cdcc45",
+      "actualCardSha256": "20f87f42bdfc91cae180b6d136066a33c0d727f5540bdf34af735577068b837b"
+    },
+    "4:67": {
+      "words": 6,
+      "runtimeClauses": 1,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "c0a22f117e09617e3192fb3ac3061153026c4a1e3e7d0b00f86d4a02d3d226bc",
+      "sourceRowSha256": "3049e26950cbb95c94a0f4790bd33349866f0582b858a0e591341391a1035248",
+      "expandedRowSha256": "b29f2088565c95d34ddbdd61adeb33017f4f5c6ba8490cb14de9cecf8dc606b6",
+      "runtimeRowSha256": "74aad85f552a7c8e7d426ad544770c5a3b0ff3bdeecbd4f7b8242e575ad7c497",
+      "actualCardSha256": "ba0c439a67a6d222170b18e4e93af4e49651cb12deb89d01bdcbf3b2ddf38d60"
+    },
+    "4:68": {
+      "words": 3,
+      "runtimeClauses": 1,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "061f7f0592bd2c0dd701d8b5d36bec1da6930cb793e9007cbe7e9dd8ebb4ee32",
+      "sourceRowSha256": "54017ca07590b2ee464a0f6373349db5225ca228cd5e5ce500d19b1f76844670",
+      "expandedRowSha256": "97d671f21bfed488b4b19dd7880ed8ef40ff7b8dfa61d35d45a442c32306d255",
+      "runtimeRowSha256": "e897ba46b16ef57841eacf76c4b70fd5f35784c34ed2b5b1bf32d113c6a6f5f0",
+      "actualCardSha256": "9f25c1d63665a700989c48b8101b9b840c61ee0378992e5c773eb08c49815f0e"
+    },
+    "4:69": {
+      "words": 18,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "897517a58082d1ad8b217ce9bac1246c6bc17e649d08bc1bd56393681aa7e7de",
+      "sourceRowSha256": "ce6d357a925954e7a7f8ea6e764cc3c63c5b78c01b7b773a338b69196332e625",
+      "expandedRowSha256": "fabf387b02c8405364d555f3bb23f1c816a395ba16957f3dc4b4080400da77a2",
+      "runtimeRowSha256": "0eb03fe80034f6d541813c1360a95d80b516c7ca7ec62cab9ce3de3c5ac32d78",
+      "actualCardSha256": "8a8dd57644ad886f10c6f37141b10457bda86198e7325931aa904c3d3dca2ca2"
+    },
+    "4:70": {
+      "words": 7,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "3087b515348e8035bbfe645d4b230d277ab4b667427b19d4ae452ffeaf3556ea",
+      "sourceRowSha256": "14f494ec2cec4eecff658f5e534c672f7bf071bb5b82bdef3010a0c21e733b31",
+      "expandedRowSha256": "818e108f365ab21cb7e34e62504c8d861cfd42a6ec67e8a695081f796a6d3c18",
+      "runtimeRowSha256": "ede04eae0c5c3b560ddce1a6a3c142b4f0ea2f10c3371d9d0a1ee0eed40a05ab",
+      "actualCardSha256": "b75c94ad096df50ee4e7df87fa20db61316a05fdd08281b5c631d859beaf67e7"
+    },
+    "4:71": {
+      "words": 10,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "6616f81b790642d73fb55b0076812fdeffe40df01d30397f1bbb1917760380c9",
+      "sourceRowSha256": "fa1b43bb1ce33e2bc019111caee8e9c938d4eeba57414fffb90cfc18e505e91d",
+      "expandedRowSha256": "1637905909ec8116d3b23a2dcb5f135aebf16c08847a065a645bcef787fd6073",
+      "runtimeRowSha256": "caefe04e00b430501d1a4392028747bb3f26f20cb0812e2c188643f1c2511523",
+      "actualCardSha256": "c9efd394c5ccff2f22d72fd374eaa8d00beccedbeb3e448b082d946a5c78be4a"
+    },
+    "4:72": {
+      "words": 17,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "4f8ba366343488e50a0f36a7e24ecd240e47e96e86d184bad3be0f4104cd2280",
+      "sourceRowSha256": "b9bdeed4c60fd7dfba0d471be9268821ea34914de1babbb8f9b5bf894f512770",
+      "expandedRowSha256": "00dcfa3a3e72fbeb1f1de44581657cfe8b0faa4d46bdaf3572d8f72004239e76",
+      "runtimeRowSha256": "49ec2171f7499bae55bf57612ff2cf700198a8c2e65b2f8383aff600a0fa4f12",
+      "actualCardSha256": "829dd11fa2e7a271bdfe6203ca62288fc50df194d6bb63cb05ae4481038b04b1"
+    },
+    "4:73": {
+      "words": 18,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "f3e75388644217170017e650dc257019a346df7ca500101439cf5b69ead7ebfd",
+      "sourceRowSha256": "285c17a2dc3ac6489672b22d77c2b03ea4449d506e42b95c6da2c9f699158dba",
+      "expandedRowSha256": "3890bf4d08228e345a4d9392181aa4a71f1aba83f2319788ac35075ecad31302",
+      "runtimeRowSha256": "1c41c1ed1dd179abd28c7358942f0fd3dadb06a56ff4e6ba33af88e567620f52",
+      "actualCardSha256": "ffb65f9d98efb6c0ff3a9b2e9a12cc8104f9c92dc6a8baf02909a9eb7aae6876"
+    },
+    "4:74": {
+      "words": 21,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "418e1180cad0b9840330cae370be6f6e9ffca50efff078d56d595300b96c51d7",
+      "sourceRowSha256": "d9a7d208908799bf860afab0043a7eda65ade0538dd2cea4fde7ab76242e547c",
+      "expandedRowSha256": "e5cfb46b9cf261e9fd4c7a5bfab039c24732f9d671312a36bdb0e50aa9aa5f26",
+      "runtimeRowSha256": "7614418cb9f1f8054319820d9eca0f7460f84fc71fbc0fb2163e0af1ff040272",
+      "actualCardSha256": "e1bfbfbf1707396238a246dbf6a2b55da14fe673deab096ba02000aba17793a7"
+    },
+    "4:75": {
+      "words": 31,
+      "runtimeClauses": 4,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "91eeaa7d09c65b6bf3c0cc0c24c62046b90a56903b04b20534b639746f74a526",
+      "sourceRowSha256": "31c40348c19c12b2a087030528daa00cbd533612ef609eedaaedc827432be411",
+      "expandedRowSha256": "813b8afef8d87efcdd7391c4ab35f15b7fa4d678a1ba070687c0651376dcb21e",
+      "runtimeRowSha256": "2f7589b4b701c43ee545a1d5af058b45dd560bb4c2f1494b35042a9c22eee37c",
+      "actualCardSha256": "dab723d13dc19c7927539e38f387bfa284986e2182f30229bbcd628f42e2a8a7"
+    },
+    "4:76": {
+      "words": 20,
+      "runtimeClauses": 3,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "b7cd9f8b83c01e268d75062fe46036b96024142c05324d13191b7108c9153165",
+      "sourceRowSha256": "64be46ddc7bcb72827d3a8da96b0feea6aaa39c9b68bc4af017131ec942e7719",
+      "expandedRowSha256": "e18520f9c3a35da5fbb15848d714fb08c09a305e87faa9a2bfd7b54b843d2de3",
+      "runtimeRowSha256": "fa221850af975ad24757b1b434d6a6c18a0c77a3589e98634691119e47d6d2fb",
+      "actualCardSha256": "7054635853aa5c754ca5884c0bd204b5f4faced8ab029bb9757d7cd0b34f275d"
+    },
+    "4:77": {
+      "words": 48,
+      "runtimeClauses": 7,
+      "groups": 2,
+      "explicitGroupedCards": 5,
+      "canonicalArabicAndPositionSha256": "225c49622a2b0b05b42171b793c3bac09f5ca260480b3bc176be2c79c517818d",
+      "sourceRowSha256": "5abdee335d2b037377f39490ebac74a9f26367e8b7694c5889bfd8602afc9b2c",
+      "expandedRowSha256": "41755484b9c395a23ee9de89f008d74cf3fbdaf8f29c60dcf7b889469dc4b73f",
+      "runtimeRowSha256": "254d77296a175851126794c748f9be6b18f7004fe75350271f7eed03cec88385",
+      "actualCardSha256": "8cf3df0f126cc4abacb5d8d11d02247067588396d81c45b4b6b10d89ddc479a2"
+    },
+    "4:78": {
+      "words": 36,
+      "runtimeClauses": 5,
+      "groups": 4,
+      "explicitGroupedCards": 9,
+      "canonicalArabicAndPositionSha256": "c18a0d5e16a84ef68948dba53bbcffeddd01ae6a54430ed01929370d5b761639",
+      "sourceRowSha256": "147922072e5e97c0580c8ec511e52b1b6aa86aaee86558feaa071d7835a396b3",
+      "expandedRowSha256": "232f3ee680e5c3c2d50c296918db5382c34d1b47f16eac11942148c2a7072bcb",
+      "runtimeRowSha256": "827b75bf88f202e5c333aaf793f6f913efe0caccc14d9ea33beb160d6b927caa",
+      "actualCardSha256": "63027e1ad6b6013d08d92bd6d413b067d0377da8e25e937a9b0fecf02f7b79d1"
+    },
+    "4:79": {
+      "words": 18,
+      "runtimeClauses": 3,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "1264ecf3c8be41183ce254a8388bce4df6454a02a5317d53cc47a6c26644f21c",
+      "sourceRowSha256": "42257dc5674fb7c4431d1bfc40f810149134815cdfb742a3153d5ff5690dbd9e",
+      "expandedRowSha256": "d40076360daed2d43366394ba657d6977b6be9d69751be4932973ab412b32509",
+      "runtimeRowSha256": "f7054d63d928ff0f79677558dd58a114a39c6d19da14372cb7f9b05d83a1db44",
+      "actualCardSha256": "f2d4a20e12fead98132d88b99f8d4b960b9955831a4c24f2019ca6e14abbfed2"
+    },
+    "4:80": {
+      "words": 12,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "29d63d46a826b5dfb4b290f35830c8aa442007fb487cf97a35ff3e86252a4187",
+      "sourceRowSha256": "180a76726f62b41fe8840c6f633e9d8b1864ae1861b438fd03dfe37df1bac617",
+      "expandedRowSha256": "e71fc6cc9ab4043da3a5691cbcec892fabbc53eccf4bd1fc195f19445495a348",
+      "runtimeRowSha256": "036fbf816166b5cef4eb875803e93ddf5ddb91938976d0433ec2d3fdb7d661a9",
+      "actualCardSha256": "e9b5b9bdd513c3fffe2a7cf8631aa27547b625a3ec45590ea32049f433aa0406"
+    },
+    "4:81": {
+      "words": 24,
+      "runtimeClauses": 5,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "cae2d749d58a56aaea4920f99f23c7719335cd96ae5808d8ac3723aafdc294d3",
+      "sourceRowSha256": "f73b87a02d4a677b6223ba973116a4ba956f170398249619dc72d8a397bf928e",
+      "expandedRowSha256": "022dcd76ccdf7e1e94d6c5031a182cce0ced9b419b0fc91bd1bc9651f71fb21c",
+      "runtimeRowSha256": "6e4e037564730193f76550a415b7dbe4c126a05e35a532183781c910f978e5ea",
+      "actualCardSha256": "204cc032322ab27c412d207b2f1596128f6dc11e987f51aac32bb76f29d04194"
+    },
+    "4:82": {
+      "words": 13,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "5c15949c0e6cbaaca68d2cf52fd495b1442a1b9709a749cbe916d69633b82755",
+      "sourceRowSha256": "f6444233eb9b08c8ffb46d31c88f34070832ee5cf64c8aacee6e4e6986d25a6f",
+      "expandedRowSha256": "f3893a6e4511be9b83f8961dce2a0bc4edf980e8901c1814c076ca0fb8003b66",
+      "runtimeRowSha256": "457ce42ecdaeb29fa871556cba7c0ccdeeb5068d65ad38c612c6520462d107f9",
+      "actualCardSha256": "7cbcd40e75ba60619a49ae2ee8bbe508f683a0c3ef3d8b1bcaa4e6189cf6b62f"
+    },
+    "4:83": {
+      "words": 30,
+      "runtimeClauses": 3,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "c2a4cd9be22339924fc74bc250f9f384d8ae02f68a1192275629d79e2393d7ca",
+      "sourceRowSha256": "94fff4870c39dd98defe37720bf18e811eb7764d4697a180c6a987378ae07cd7",
+      "expandedRowSha256": "181cbd236e72e8828ad30af9bc58f136dfb34170fab5e397e43f18b3768bac41",
+      "runtimeRowSha256": "1a470620d5d8d591cf0394e4437fec8d0ed2d7142a7611f4be7c5a65e2dac9b8",
+      "actualCardSha256": "95a1acc2b113c65182f6ec0bd28ac67ebc9bda33c3585ef508a63fc2af61ffc9"
+    },
+    "4:84": {
+      "words": 22,
+      "runtimeClauses": 5,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "163dedaced43568c1e7950a4252cba5018b0bd579be024452d9e87153ee2d9a4",
+      "sourceRowSha256": "6569160f0cca435cfe8e460fffd8860e2f8691b38c050d9d7029d31ccb8af5df",
+      "expandedRowSha256": "b7b7ff732566de3c256cd6dca227a5ca60813263d2110cc8295f1110e222c159",
+      "runtimeRowSha256": "5893167f38121a66872b8d0c5033a26caff54cbebec9d385566ed1e8bd478291",
+      "actualCardSha256": "c9d8978d60f2384521c36732912089a56640034e75678984901398872996f857"
+    },
+    "4:85": {
+      "words": 22,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "9cfdaa10025fed5339b60ba141570950af0ec3080341ef5c5c91cdf47b43abf0",
+      "sourceRowSha256": "0a992dcecef90ce27d6bc780de812c45f8eff824bf40c7e8844c29abff7b933d",
+      "expandedRowSha256": "ae5d601f9736f2d4d0c4b9fd47d220a51964baa612ba94801173de70da220ffc",
+      "runtimeRowSha256": "aa17645c52d1f680d30b5e0dcf5ce6a4df89a50b013f951159cfc8d42780200d",
+      "actualCardSha256": "03bcbdb347caa791f2ea3a4d4cbaa9ba53ca81b745779ebcae22d6be3b52eaec"
+    },
+    "4:86": {
+      "words": 15,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "e8eeeb22bbc6a8629cdfd526c83295cb14c790f3768fb5bcf05991d9284a6760",
+      "sourceRowSha256": "6377d539a4c26f54fe89727287fbcc397b45c255726684555bd16b3cb6c59b4e",
+      "expandedRowSha256": "f46487360edbd3e0380e11523d0eb5491c47be323d142bd666487c9a13f4dc4c",
+      "runtimeRowSha256": "8d014fc916650d4616b174ef7e98f59a9efbb5756d3f3677d726e6c1e4b10932",
+      "actualCardSha256": "8ba76c99e08a3069195fa8b38fef9c5e4fefaff9923df9eab2ed8e5d1ad8ec3a"
+    },
+    "4:87": {
+      "words": 17,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "1012f0f5cdc4b47c0c6fbcb5387c23bb6da7eea4fb255123e3241d6ca0b30842",
+      "sourceRowSha256": "82177469879b6a202dca56f28112170b313cb026f7e617d3a5d0acc1e098d3b9",
+      "expandedRowSha256": "611e310349265d11a0563678329a10fefda1fdd5b2b08b0bccc16b9b591f0f27",
+      "runtimeRowSha256": "c24e5fc6a665b4bdd73fbaf2d98d7fbbfcb1f7534788a2777182db7cd3da3163",
+      "actualCardSha256": "c740e5dd949a27724102841c15d2543ffcfc6e21fde1f63057eb531a6822cef9"
+    },
+    "4:88": {
+      "words": 22,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "eaf89f7920411ba541180c704b4a1e5e09ea160fd3481d69a5e512fd77f2aaa7",
+      "sourceRowSha256": "15b9262945e15ad4ccf08d9c87d1d595997d4967db0df24ebd78098acf4a2162",
+      "expandedRowSha256": "15fa0e82354f241588bca5dbb40ccb1ac1dc3afe4d09043ff041c54e0670cd3f",
+      "runtimeRowSha256": "f18b94ce424e9d8edd719c6acc9ac07961d076bcd8a9497475269d133cb54e82",
+      "actualCardSha256": "c87ec5ce8eb27b0ac24c3e9e2d2abb4edffa6464dc696c4cbc27640b5ca720e4"
+    },
+    "4:89": {
+      "words": 28,
+      "runtimeClauses": 4,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "a4a90ec1cfcd4302bd42135f1b1747bcc7197b6289949b3815365b7061742224",
+      "sourceRowSha256": "a3a385ad90de88d1335ac9d6b29ddf8790999bfa3c9b76e3fe0fcf6a1a7ba392",
+      "expandedRowSha256": "d295ab521c6445265ed31d054620f63fc522130e46fb1cb4de358c570600da16",
+      "runtimeRowSha256": "b931ba053f072e68f511838acfeece172501f09a43aadb4340b7dedddd7b7795",
+      "actualCardSha256": "98ba94446c18072c05be613e6b3803855cf6917d2938c449bcb5a3c80927c205"
+    },
+    "4:90": {
+      "words": 36,
+      "runtimeClauses": 4,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "0762b2ab2f637d5e6f730c112386473030c2639cd6a0c24f9258a8f0eb7a01b2",
+      "sourceRowSha256": "8e59465743fef25bf5d614a2ae113e898ebde97bbaa25fff0635c1a31e809b79",
+      "expandedRowSha256": "7619275041e5b091d104eb514f5a02a791c8b30cb56c13545f00ce4211048266",
+      "runtimeRowSha256": "b5c447bc94e5b16abeb7af0584516d28ca3282bb44b9130dc54c01cb4e3d1275",
+      "actualCardSha256": "b875f7f012b006c4008f58fcff3682af4ce5c4ca3096200afa4a6ae744dc7323"
+    },
+    "4:91": {
+      "words": 32,
+      "runtimeClauses": 4,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "b6739e9b6983584f80da0d40ee76adef2b06221d6d2d4989ce4e7fe614659f42",
+      "sourceRowSha256": "3b60cc4fa57165bb71d75a6f30ed97caeae6053da41d3696dd1f6bfa746bb113",
+      "expandedRowSha256": "d65b924413d9a95173991894daba3811fc82e152023be7015fe6fd93c02976a8",
+      "runtimeRowSha256": "3470386d4d41fa681d9e5f3c6fb35b990ff768a08030f7ef8063ad24777d0432",
+      "actualCardSha256": "1dd6da9b63659e9497aef318b61c48512d396bc0d0c3ca5b88e8ad99c7a8ad95"
+    },
+    "4:92": {
+      "words": 60,
+      "runtimeClauses": 7,
+      "groups": 2,
+      "explicitGroupedCards": 6,
+      "canonicalArabicAndPositionSha256": "951405646dd5cb3233239535b9c686f39522806c0a4308cc903d88a5753790ce",
+      "sourceRowSha256": "78fca151f9c3b7798c6f030ca2158ff158ffed773724d649cf0042d06de0fea8",
+      "expandedRowSha256": "2bdda9c3e9d3f18aa991efa823cc6848a5b018f91e39c58163cab4407f0c848c",
+      "runtimeRowSha256": "994e20c8facb1eb1c612c074b1c0f8243958276e14195862676c73bacdeacf5b",
+      "actualCardSha256": "5bf8956bb52b4b308bec45b79d22f450aad2c2c818a5ba8fe42f6f79d4321ddf"
+    },
+    "4:93": {
+      "words": 16,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "4091936bd45eef498aad38ecd343660de9f9049e7698759e27b1c5ddb78add26",
+      "sourceRowSha256": "c24ba2ba629e549cdec76d35fd180cf79c1af2967b71406da21e32ed9433d7f4",
+      "expandedRowSha256": "a63ca3f64ad1308b545b0d59086f28f557f27ec04844de15215c1ce1c60a8ff5",
+      "runtimeRowSha256": "ad9320437dd329d5d9f06309d87af3b066c02f75b2b5cd23c91e3c14da968e97",
+      "actualCardSha256": "55ca9011c6bec57a93c264d66144cf50043be8c8600fb48de9ae8fd52dde543b"
+    },
+    "4:94": {
+      "words": 39,
+      "runtimeClauses": 7,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "490aff840c0df1c443a971f6d0deaed65fb01de43480576c883d2b706c8b727d",
+      "sourceRowSha256": "546fc7462c586a89f65f193d885fad82b3afcbe7a9514a527ac175df30c49211",
+      "expandedRowSha256": "1473531ea4da967c5bb31f85f719fa928da4356e1f784402ed8b4c764fa5a68e",
+      "runtimeRowSha256": "239efaf481a11593378a9961b3e83893906a51fbd1ae911bb4118361754488d4",
+      "actualCardSha256": "89996f05592c45079a959a5b269d979bf3093d9a9c762142dfa17ef90a99dd2e"
+    },
+    "4:95": {
+      "words": 33,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 3,
+      "canonicalArabicAndPositionSha256": "d500369c704b3733ba2a15e55b7c0e153a5f90e51ae5c446b1bd9550d213e0df",
+      "sourceRowSha256": "fd4ac24dd7affac689554dc49726254040c69b5900f081eb2373ad1eb482d3a5",
+      "expandedRowSha256": "329deb59974fa3bf5f9ef7bf9766395b0fe4225e6e28552f80bc77a04c8ca55a",
+      "runtimeRowSha256": "d8b4960b5b2181ebf77899931209fa81adf453419be3e3a3f47f964b954840a7",
+      "actualCardSha256": "225c57a41b94af2b552a11377228b9452442d97ca00553544bfeabdd631956b5"
+    },
+    "4:96": {
+      "words": 8,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "ca31880cf2f8f451db143e4adbc4632243c3ad2f257c8955a7b0550cd3647d6a",
+      "sourceRowSha256": "fcb1cfd0b33d0284aeb52c9e133a9ca16adb57b6914fc147369f57c51afcf60b",
+      "expandedRowSha256": "7c3099ece4aa4958203148d636af3d8da00f9db991b2aefe7a28c9a19a4165c0",
+      "runtimeRowSha256": "0839c183ce19e1840bbdbe5c32c042c0d3561d28a419b245949a5d93ca78b6eb",
+      "actualCardSha256": "80ff6f50ba8240a274fe50c11b5b132b8032b692daeee236b1ea8a25412b1fe5"
+    },
+    "4:97": {
+      "words": 27,
+      "runtimeClauses": 4,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "ef4256efce6bec1cc08fdf559cb4757bcb30d92c9c4f5dc248287163814f29aa",
+      "sourceRowSha256": "ed114758679cf70b6ca57057d59498c34ef84a5198cd9ff50720571ebbe7ac90",
+      "expandedRowSha256": "e6141051e9b8036f21c23a81d2ac46306a3e92ce78d693990ef6a6b4c77de942",
+      "runtimeRowSha256": "14270d61a9e97b70a9d3a17373c520ce57b127c37a2e52eaeeaa6775bf62ba59",
+      "actualCardSha256": "df11061a09d09fab3cc03473c427342a54ee15e20b8211a1d5087aaaec59cb11"
+    },
+    "4:98": {
+      "words": 12,
+      "runtimeClauses": 1,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "685ea7aefa20f9a9976e66c94f4b90487476222246f67181b703821baa2b2258",
+      "sourceRowSha256": "64fdc66cb9b69350222859e012177116dbfa7f59541cc93cc1ff83f180c85a6b",
+      "expandedRowSha256": "0f1922d8d8547d6c80fd192c67014ddec9dd3f714004d2c96f678247208bf7c2",
+      "runtimeRowSha256": "b443bc4981b56d459abb6c7ec111ea00fcaed6d0e302003f65b42229ba5f71f6",
+      "actualCardSha256": "5579484f4a6378d0fb64fe209f0bc45585865fe4af2d93860bdaf2ff258b22be"
+    },
+    "4:99": {
+      "words": 10,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "fb762fddbca90ec9a776dc0a23f316af0d58c791869201110234b59d528974d1",
+      "sourceRowSha256": "b04b8ac4f73ca3089882b99da88ef9ffc3b0f169481494c176294218f7ac23ef",
+      "expandedRowSha256": "2df4d371bb9a5ea53cd106c71dd5f517f7645db20ec64b61015a40c054c06d96",
+      "runtimeRowSha256": "d224d67baeda940abb902198f10add3c21d887872ecfc0017c93b9186236b6fa",
+      "actualCardSha256": "724606dcb21f52c2ed1a8224e4925e4f87f4cb58880facaf7d256661a4c2bde0"
+    },
+    "4:100": {
+      "words": 31,
+      "runtimeClauses": 3,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "2ad4362fc40ec851038029a8fc0155404f13a55d4a53047879e6690b4e4c731b",
+      "sourceRowSha256": "8dca5be9264377377ec3402ffacae32d8727d2fd11f652e65aeea7f1fdee3949",
+      "expandedRowSha256": "35956e1a0b34138be429deac5bb3997409d6180c5861b97a43340abc414fd0e6",
+      "runtimeRowSha256": "c4f22c48d8924f39da5e064550140c324856acbadb6760b79161f3cc061a3003",
+      "actualCardSha256": "b29fb7ff86ff13f4b95a457375e907c5fc2ac18eb0cfc124e041b478b071c2e0"
+    },
+    "4:101": {
+      "words": 23,
+      "runtimeClauses": 2,
+      "groups": 2,
+      "explicitGroupedCards": 5,
+      "canonicalArabicAndPositionSha256": "09288a8677711989a0fae4a7ab3ba88c80faa1925e321f0893e5b2ea6117fdb2",
+      "sourceRowSha256": "59daef8cedf9f2dd0e8c0c2f1d33620b7d4fbad3aadf421bb3a6e11d01f42683",
+      "expandedRowSha256": "f240ad374054ec13531c225d3b630bba846d1a017f8f2d1933d776e415b147fe",
+      "runtimeRowSha256": "88ecf9951ebc2e621b831e31495baf0a02d7ca690268d7e259ad3e31b9c4b517",
+      "actualCardSha256": "c5c60bad9925ac992590655db623aa106effaff50211666fbff4b1f7928b0f16"
+    },
+    "4:102": {
+      "words": 62,
+      "runtimeClauses": 7,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "8c0e2dd4ee3411e13deafcd73fc0148a476870bfed44870a546775b82335ba80",
+      "sourceRowSha256": "f676a5ac4a53395015aefe1a58b788430ad6a12e88b00f0ec6deb2616a140ef3",
+      "expandedRowSha256": "470ea3cf3006aa6f600a60b55c8913ba7b8d8a9a8f7824d2dc322123062ff1c1",
+      "runtimeRowSha256": "061b54589f8f0d5d44718c49d7e485de258b0afb118ef19d1a3be754cc66dfd2",
+      "actualCardSha256": "426677a8c223d0a221b9065f09ea0c67eb4a607a0279d11a8c90ad216b20799d"
+    },
+    "4:103": {
+      "words": 20,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "432a0ab1c0d8d9cb07f0b7c21716fbfc9c553780b5d946c33b9a6dd7e423b26b",
+      "sourceRowSha256": "9bd0c2508c852806273740a725302909693b76282e5414ce862752dbdfb24fb8",
+      "expandedRowSha256": "82fb4bbf6fa152acd095f81979e6a81a91eb04df77740134180493b45201cd93",
+      "runtimeRowSha256": "f6bf07318daa66cd05333df071529fe1a2a342d8d29258ea155b921429e22576",
+      "actualCardSha256": "5554f82d2c0e862f02a3dfa6689b3af685828bd33f8dcb3a0f36e85483764bec"
+    },
+    "4:104": {
+      "words": 22,
+      "runtimeClauses": 4,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "c9124fccd301eb90f138a8e0a0edf654e11ab3bc585ef59d69b65e5898e889a6",
+      "sourceRowSha256": "6744f0d5f7a75cd32ddd324e7e7a4fd32e480697bc866ecf808b85f992a35fef",
+      "expandedRowSha256": "0e13c4e126f3aff740764b0dfee28e746f64e377a2300f1c566ac8f40991387a",
+      "runtimeRowSha256": "a26bcb51156caea26c0c9148fc91537204ad2b1e182baeb8506c65df10a353c5",
+      "actualCardSha256": "4ae6169f87314e3767953745cab7e7202853a943675a95092c8ffdfbe2605e1a"
+    },
+    "4:105": {
+      "words": 15,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "862afb6efafa042294eeb3d29d3f2a327fc872e56d2954b74d773566178cd99b",
+      "sourceRowSha256": "d419b9af8449048b2bbd371e944cc0fe2a8dc09db6bf270abd95a29dbeef7816",
+      "expandedRowSha256": "e6a92a2688ac645acfee3f67b374379fedf0bd94b21e5823b00f20f69f9ce55e",
+      "runtimeRowSha256": "73fe36f3b2c1261d7398cf49786eb6b9cdc28a5e4f395b31a42561daf324a14d",
+      "actualCardSha256": "e1767b81aa39bce36419112d7b638980f3125d0743645cf5fdb55f8ceda4fd1f"
+    },
+    "4:106": {
+      "words": 7,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "7f2b3790647a7e1e2742b231ab992e0648659090f9d3d9c185af15190e83b184",
+      "sourceRowSha256": "1d2005f4482c4dcc88b7ed2c066adc2707cca76d3850b09c330f765118235f7a",
+      "expandedRowSha256": "499e2326bb0643d31f224ded1c9c1ab62c214d00ac38844f6f2fcc07bd072ab2",
+      "runtimeRowSha256": "e4297b0a520d3665d8a886c63d2bcc0ce6426eac8152d6d4339916f735846424",
+      "actualCardSha256": "e3674d590e408b8d9a0d17c2dd1dfdbde4faa1f92cfac4ba1b1fa7a05462c146"
+    },
+    "4:107": {
+      "words": 14,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "56b36a473c72cf31f7a61a895121004a37ff29ae6e219b16fec4bda0e2ca4d88",
+      "sourceRowSha256": "5f3979f1fdedde80605d4b2d96ada4760c4095869323215266e93fbe149de54d",
+      "expandedRowSha256": "36b818fa6b4f23ad0b1699ce330f3085f65fa5afae970cf2bd6e3e747cbd6dec",
+      "runtimeRowSha256": "427c225701218c696ce1ecc9b134ffdad2176e04655e30d2302030d6c803240e",
+      "actualCardSha256": "d55a16937364e5d3f9bbfd380707a988949d5a0c6ae014b1054a1d06af6db27a"
+    },
+    "4:108": {
+      "words": 21,
+      "runtimeClauses": 3,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "edcf1435009ca9346f01c23b3c14a6f02a7dd74fee6e92de7d271b49f52b6ee8",
+      "sourceRowSha256": "ce0601797ba7c8a62769e68d1ffb23cdb269eca9617ef22d1ae01d57d4e216d1",
+      "expandedRowSha256": "bb8721fe0c93a7d1ea1e44cfdf5b81f2b91de04ef72e870ce66116e82665dd8f",
+      "runtimeRowSha256": "61849710f3799abfe30faefff1e99ff39c0d8729c418349b809cbc81ac249789",
+      "actualCardSha256": "338babddcace65453d286a67dbe5133d36beec8b0f18e14ba6a95b4086125ee5"
+    },
+    "4:109": {
+      "words": 18,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "05038bf51afadec817a82cd5151dc80d5c9ca22e2ada6528e9a33a04c62ead81",
+      "sourceRowSha256": "3f323afca8ba19687b7b90134a902fec29bfb5bd203d98d04725d776ff484e9f",
+      "expandedRowSha256": "a66a1b0f1b919f29bf38d76628a6f23241c0f5b00e9b5d7f5226e93b9172b892",
+      "runtimeRowSha256": "2bdae4cc3d2f8b4331c3e36e217f42544bdb5bf2efadd1c22db877f956817c2d",
+      "actualCardSha256": "16a5de348a5ff5ec6e4a67c9eb0d0646e9615e5c56b9df1867a102d1ee4d5081"
+    },
+    "4:110": {
+      "words": 13,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "a4c9f2ecf0751fa22276c7598988f8738026711aec7d357224aa51e8876911b0",
+      "sourceRowSha256": "ea183fffbe93ce4514548a9c4ed35d28d8ca4b4e79516859c0710155204e3df2",
+      "expandedRowSha256": "235eed117b5f433fa78fb1f9c10bacf32ed52c62a4c8c9ae07a6d1743537fe2d",
+      "runtimeRowSha256": "1a87824c4c31f61fdadf72a6a596497b64323263e0cd30fd85b681bf4048a516",
+      "actualCardSha256": "3692ce77b2d7e6d86e7a9c2d09d3010eb0f960c6098184e96046032a3ed2f421"
+    },
+    "4:111": {
+      "words": 11,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "4c1de50bcc7706ef5ef80e0c9391e9948e08c7c2917d144e1c9ce84d5605261f",
+      "sourceRowSha256": "ca2ed7cb2753dddc8faddacb37c6a4d2e1e1515de493d34deff9e8306e969c04",
+      "expandedRowSha256": "fb5db0681a5cc1c90568d4167f9b12607d54c63f464c0cebf1c1926e0ef84fcf",
+      "runtimeRowSha256": "2698edb6782b0971c114ab43450dc88a909907ee8928e922b922124fe02d9037",
+      "actualCardSha256": "b8573704742c19e59e7ce55d2392cb7b0dc31951dd82e256adca65236978d517"
+    },
+    "4:112": {
+      "words": 14,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "4acb6145bee84c597f50b1b145f59d0884dde0015f0eb58e92fc16fcfead557b",
+      "sourceRowSha256": "4198bf2a2c09bdfab6cd9fb1b4227841f91c62cceee018c8d6a8c93eabf9cc97",
+      "expandedRowSha256": "556e866a16e0f8a4230aed65c37c770827210eeba488f9c5e8fec2c088309e8c",
+      "runtimeRowSha256": "8b8ba163284142f80abed97c94e1f2312a60a776e0ded58864970e5334119fd1",
+      "actualCardSha256": "1cdc02cb00dcdfd132b485bb2e8a3e5f634cf226c30251f963a93f84b5a24627"
+    },
+    "4:113": {
+      "words": 33,
+      "runtimeClauses": 4,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "f1d7ae93ff8c9ac082e7ba57b0ea598245563f7cd353084feb6b37567a8c5e82",
+      "sourceRowSha256": "2e577e4e80caa15e7a2ca9a4248c16fbce0a1d9468fd4b767d21c7602fe41bf5",
+      "expandedRowSha256": "8a2de9bcac1f63371921a0cc56795f9d6247ee066b37c67951728254349cfe68",
+      "runtimeRowSha256": "d8c9a5d081bad3be7ea5163633b7b118f209fe8625a2b7e6b54c5e6c45bab9c5",
+      "actualCardSha256": "2f80a216b865b97fb497aea895849d6cb1525a98e954d54d1c64ad1a88beb14c"
+    },
+    "4:114": {
+      "words": 26,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "376ca9b78c08ac4f952b017f863ee0159b04df8686d01fcce7e7c38bbdc345ae",
+      "sourceRowSha256": "dd4914f3509ad6b35f848055c353fa59afd2e810049d47384f9423cdee94863a",
+      "expandedRowSha256": "2617995d6185514686f7a094af2bd8713cbda4368b0a66eed32e17c84672165f",
+      "runtimeRowSha256": "f43c36618ae7e96d966494047201866639a60b12058be81769e9a39b8a383e69",
+      "actualCardSha256": "405e506505d5fd1b0474f6fdc0be04d2962aa1d3a89fa26c17e9eca9de10c7f9"
+    },
+    "4:115": {
+      "words": 20,
+      "runtimeClauses": 3,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "6f2ec06e35a0a86083814f34d194601d3811beb38e2944418212955100ca3ff5",
+      "sourceRowSha256": "e14ac38bf3b1e5066708135b9498a46e45d8e68a4ac4075c8c488b0fb5553481",
+      "expandedRowSha256": "dae5236d8f7ea2b5a68d4f3104c9a42b86c78fcb1ef1ac3cbf8f4715c63b4ee1",
+      "runtimeRowSha256": "c5e013df1d364530cd87bb33b97590ba371f44340bf35a89b52ebb72e8e070f9",
+      "actualCardSha256": "71673f643932c49b1f4175801ca1d8f2a424e2419fd545a9a1249ac2707c13d6"
+    },
+    "4:116": {
+      "words": 20,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "af9e2f9830edb876f1feb89a1cf9d64768b5333cc8addb3c6cd6b1c0f45e2d25",
+      "sourceRowSha256": "fde7335becde2931fcad8b3361ff3e0a2e7b2b077dbc9e7b5f2922ff18bd7d2a",
+      "expandedRowSha256": "9d1a397446715eb076c39c4b5fd6d935b21d7d19ee167b8194dd6471ea204dc5",
+      "runtimeRowSha256": "f01c9e1c760d7bea6e044230ca55e838e586f5adb611db19bb8801032f1ac149",
+      "actualCardSha256": "dd0c675d031b8234f7feabc8e04256ddb29e21da491d00ff22dd06aa00bf8032"
+    },
+    "4:117": {
+      "words": 11,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "511586b378bc4b8b78c7984dffe022bd5b81769cbb8884b6af882f36bf7c769b",
+      "sourceRowSha256": "6b196e70fc073ad3aee3bdeebf49b2be1084ad4ec0101758495f25d66c8fa34d",
+      "expandedRowSha256": "b8d7a4959c6544766527b1a99371d4bce6524ae2ce36f21625d72aeb486d1d0d",
+      "runtimeRowSha256": "76f896eb2f4adeaab06669c45ede8fcd57ab711f5fd4a5670769c76d69749b44",
+      "actualCardSha256": "ee0331c0fd145089b89563c5a19105186d5f614b99a21d8363a3c151d8d43a34"
+    },
+    "4:118": {
+      "words": 8,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "5064e90d3ac21e24958cd4f328b75e9df8971c28f88a24e1893d2d52b92dbed2",
+      "sourceRowSha256": "9515786d98c2647dbdf8f3e93715c2bd427e12b6368b4613a263e9fe621b1577",
+      "expandedRowSha256": "3a99ec08ac1f7b71f56006edf04f85eb9fc5ac3a34b5c78243d964b207883a9f",
+      "runtimeRowSha256": "e1f677ffdc31e2943101172647835ed0b0fdf07fb68ae9f2b988da034be65e51",
+      "actualCardSha256": "666f482cc3f90ca43e357d443af9e0f72394e7a003cd55ccb04eea7f6ba9820a"
+    },
+    "4:119": {
+      "words": 21,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "b2e81e46a7561da0ca243730eff8bc759168a104ba5730d6694b9565cf4eadbe",
+      "sourceRowSha256": "8d8fb08fa5024545a5233506fe6a0bbbef12843bfd1814241ea709e9c4b8af1f",
+      "expandedRowSha256": "9d784287e2e003b6e3114b95f732a09066d78cf237973c7a7669ce267dd53e93",
+      "runtimeRowSha256": "5e5d6ed852b997a79c97fe1ace6d3d253ec1e5101ac2c7885502332c4d7f0073",
+      "actualCardSha256": "39ef3e36e8d0203b195795d5afdfce7e909d1bdf19277146008add1be870634d"
+    },
+    "4:120": {
+      "words": 7,
+      "runtimeClauses": 1,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "4145350ea2e4170f7b3e30adece3f7c2d80445d3573606ed4839399e2e4b5033",
+      "sourceRowSha256": "942c07d1332a3a356715789e812a44b2e360e31e1281e1fe5efffe99d9f5c801",
+      "expandedRowSha256": "d08d26c969a415653b6a58c5830a32c2f84417a2655ca1e9ce2da0315bf03982",
+      "runtimeRowSha256": "d92289e9c9e21a81522caf1eb8336dd34895e03f78c2434ea825f62d8fd874db",
+      "actualCardSha256": "ec56892f872c3e81a12c3011aa07e33884c8c6af2ae3026b153690aa6e7fa28a"
+    },
+    "4:121": {
+      "words": 7,
+      "runtimeClauses": 1,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "8338169b4a2cdc1c33c2c69cd7acc25480ebe0a38365e865405eb4729aa4ae3f",
+      "sourceRowSha256": "bbfcc7eb8ecb74396efe5a859050ae37a52d344f68d4546aac824aa6bbff79e3",
+      "expandedRowSha256": "fb3ea7ef156e7a5ce94ce6fca79fc602c86adcfba7baa033839ae2b28239f534",
+      "runtimeRowSha256": "941729c156996404e488618173d7761428e29e70cc1732e074ea0860b26fbebb",
+      "actualCardSha256": "b146183f1feeab21f36dc3e264e977ccba0260fc21cbb180199f52b128a75b21"
+    },
+    "4:122": {
+      "words": 21,
+      "runtimeClauses": 4,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "14006f0ba03aa55c14acfedcadb826ab363cc1fa781c40f3ad281fde53c52739",
+      "sourceRowSha256": "4916ce710e90ca4c34e9961734c5a68fbac6409216fd14fff5b034ca0f3f8d47",
+      "expandedRowSha256": "85000532490069de31916047148586e9ad0a5382aefdac9d4a5ba7cd78cde0e7",
+      "runtimeRowSha256": "ee69ec1b0e705e554a38502861339df690d9e106e1cc557a703a6f710690d0cc",
+      "actualCardSha256": "a4f32d3b933f884c7f5dd4dee59f01869ca512c23d48acf9bb3361bb7a0bc4b3"
+    },
+    "4:123": {
+      "words": 20,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "811d315bb801bf2a15b59cd9dd54dd73aa9bb260e4d88700876cf98b35ea6128",
+      "sourceRowSha256": "1d9b994ed97d51733d8b7debd13dce0a81ae512bc72f82867c549d54c2538409",
+      "expandedRowSha256": "c1da5120110506702feb8a9499dbea0b9ae0db18b55357d904d0dfdf5f541fa5",
+      "runtimeRowSha256": "633f0a2ae43a208e9f0107312c0401d0e3d6576374a18f521febdac7be98b7af",
+      "actualCardSha256": "81f3c91aab0855254c5098bb03aebf9f03cc2b48fc71fd6204a2941e27c92846"
+    },
+    "4:124": {
+      "words": 16,
+      "runtimeClauses": 2,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "24d98ffc17a3a522f038a244e03b3cd320fbd9762f1fd7e704b3d05d8a3e9d7f",
+      "sourceRowSha256": "6e48aab93e71b8b6c0be5983d132f6daf292de21915cc1178a55f01a403e596b",
+      "expandedRowSha256": "c223bc3fede433e916515d7af6c725d5a283d69f5c13e666ea9aa18cd611691a",
+      "runtimeRowSha256": "b7b49400548d5a3234884adcba72b6a60fd5f9970f90a2af0c8a6c0fa272ddc9",
+      "actualCardSha256": "d6b3e8830e64315151f9d356af0ea6533aa66a55c27da0cb641cc2d0176e00a0"
+    },
+    "4:125": {
+      "words": 17,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "9e4b8c90d2d2a9f1194671dcfb07f2920b52ba65bbae3460396936cf128452f2",
+      "sourceRowSha256": "5dad989d4d65969acf079d58ea3d4b87bc48e59c4a43aa8710c599df6719e07f",
+      "expandedRowSha256": "60d8f163cb1e26a436ff098f69e55bb46b2202106402b4bfe8156d0aeb04d6a0",
+      "runtimeRowSha256": "c2a1a5c4be305b92b92b411340bdac35947eaf1a38ad19eeb64d7666ed17a301",
+      "actualCardSha256": "3199ed5c377367137859d2161c1ffe5428866e7aacbdff66ef4a0bcf69441c39"
+    },
+    "4:126": {
+      "words": 12,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "137bc1f2f5742a849943b299565e2f3f35921a6c39d9d1b37edf6e68f1afa9d1",
+      "sourceRowSha256": "9a97c533979e7d16840e5fe7334b94a6087f531d3051b0ce61bbce76e2b5ef94",
+      "expandedRowSha256": "02e55a31b472c5ec5171469f91e83bf63a1b87285af0d749229ae05067dc67e6",
+      "runtimeRowSha256": "8c0139bbe2e11c6119be0ac46a39620f5d94a7ba23206e616eed0afca89854a9",
+      "actualCardSha256": "d4017778910f7b456c6e1ad489e85dad076fca1341691c05bd180dd6bb3d508b"
+    },
+    "4:127": {
+      "words": 40,
+      "runtimeClauses": 6,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "1354d68ca03f252ad02df94bd1e810b91f8c56913140741065566d17a9507eb8",
+      "sourceRowSha256": "2db53daed0a7142f8490911da81582a6b5cc665457a8d9d2e00473f76058d98b",
+      "expandedRowSha256": "ac67d9f107827d3004017384a60157e99d5b3cecd71270aed29556d1c75c99ea",
+      "runtimeRowSha256": "c001addb39884eedb5ef51f77a84fe466af92c82c896fe0889e0ef9882c08cd0",
+      "actualCardSha256": "5f1435661c8205597d42380ae13b7d6fa2ae31bdbb557163abbcf2f4452fa38b"
+    },
+    "4:128": {
+      "words": 29,
+      "runtimeClauses": 4,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "5d35624b615181b182fef3c938c822e97147a78acbde27bd4dcb51fecb4e960b",
+      "sourceRowSha256": "6718d9f397a83a56df5a59762143488da96273b6c53635c7a2c1860bac703cd7",
+      "expandedRowSha256": "ec56beaa81dbae002e1fba154fa7a9943a2ef2a5ec5104e7518d34c182b00f81",
+      "runtimeRowSha256": "e807f904199f0519e6ac1e02c3e18d95ce777c9cf9268d2b4f5e297370d62804",
+      "actualCardSha256": "9ab139cae2fd5d43d9ee830216a947bbfe350aa6d0c75facdc4127eba6d47845"
+    },
+    "4:129": {
+      "words": 22,
+      "runtimeClauses": 3,
+      "groups": 2,
+      "explicitGroupedCards": 4,
+      "canonicalArabicAndPositionSha256": "e008c3615d74758953ab2b390bafe5465cc96c41d65690432df5aacf29156564",
+      "sourceRowSha256": "f56f354177d53d6f08b7ae3ccf88cd827851026a02ac2cca8ec5586e621faef3",
+      "expandedRowSha256": "076a95eee030746cea30d0f8780d28397036bb16569682e83b78de0cb52cc786",
+      "runtimeRowSha256": "90586cf5700ade4343416956d940571eb830c474c510b7407fc1a0c152282dc2",
+      "actualCardSha256": "48d9c9bbef7d3d2e43c70502b76c88b4ca83ef3cae26bd7e014b71773aefcc03"
+    },
+    "4:130": {
+      "words": 11,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "fdbbd60a7be531ad27846787f275dfcadbaf37b6b1f47f819a7d6e46ddd343a2",
+      "sourceRowSha256": "d80335e80dfd81ccce8343829e59db06ad0a66c444ba72e73a209d8287c3c342",
+      "expandedRowSha256": "5c4c1a3352301a241866489915d5abcf0dd39887c5049a865b59bacefef0a5e1",
+      "runtimeRowSha256": "cfaea8be369afe2b87561f0140257a2106f9acc25adcfe8bc3dc0eb574245e0e",
+      "actualCardSha256": "57beb38b99f4a5c0423a08822439a2db6af8a78909db561b6e0b374bd87c1ad6"
+    },
+    "4:131": {
+      "words": 32,
+      "runtimeClauses": 4,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "1daa39278101ba6d098f776f79df7f33d7d29e23dc741fa8bd84cab5f15a976c",
+      "sourceRowSha256": "780f7462180dcc2315eeb856ef228625df3898ad640111cf8d07778707e6e36d",
+      "expandedRowSha256": "3ee2b80a6df1265bad42ca2c480f21c38f9c4ea731c905a22f122d25e48cc050",
+      "runtimeRowSha256": "4a4c44bd2dbcfb8108d9a32c538db7670b48c5e2d0eefe68b12950eb733bb413",
+      "actualCardSha256": "9cd661d2a683d612d97b3d474e6635353a989c4dd2e1472608d7b5209aae7692"
+    },
+    "4:132": {
+      "words": 10,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "1acf9d5b6d8a38ccf146727386992dc58ef2751c6fd978bca586f110a148aa78",
+      "sourceRowSha256": "8ebd09d7db36b9d1ee2d7f752947604e98fd810b4a681e62cb6e10950ecb230b",
+      "expandedRowSha256": "9945db3a9d47344673baf088e937e4760fc34520b102440bf00f1104907e2e01",
+      "runtimeRowSha256": "7be3a50da421f166f4b3317ae91f805592d31335909b4c132f2cfd41271d71e3",
+      "actualCardSha256": "761ad0543cf79cfa610671bde8a8a11e4761a94e53a0b563524b07f656cd8ceb"
+    },
+    "4:133": {
+      "words": 12,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "839263f80bd531bfe66157f61ef9c0665b3576e2cff33163d266c94f27d9c5ce",
+      "sourceRowSha256": "74633f3bc3a0ab667033e516aadc5521f203bed9011b855e8feaab905e97e130",
+      "expandedRowSha256": "af28ee2059da223f30db883047ed9599e7697bfd516b08a99d2b38222d7154d2",
+      "runtimeRowSha256": "587e4e981783a8f59af65bad8d65f1523d309c8f9135cd4bb05e1cf3edce9169",
+      "actualCardSha256": "e3048d0d21a75e159e234cf8ab3bc02cb855dea965fd68d6ed27f26d5ad234b1"
+    },
+    "4:134": {
+      "words": 14,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "fc66e61db5de16ee11486a61b0e10d3aa2f9aa13fa34cdf0f99f2c6147913a3e",
+      "sourceRowSha256": "dd2b4ba793de95a9c24b2f53af8d6bfde81a00cd88e077f71782923fc8d61acc",
+      "expandedRowSha256": "b8724096f1f45eaa3268d2e44b344c5b679731fe28e9402942e1e7b888636b4b",
+      "runtimeRowSha256": "fff8e51868293c8aaf3b5c137ac02380afbf2d5290a8e9bf2cfc05cf36e5bddd",
+      "actualCardSha256": "60b4ca4e284114e0b22596a709c8f350639678cd7dc76d53ffb83ffe98f31057"
+    },
+    "4:135": {
+      "words": 37,
+      "runtimeClauses": 5,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "eb2c4ad56d6bc3f75adab215286f58907557e0c95b50fe274d93749550cec72a",
+      "sourceRowSha256": "19e04bfbb34af350d7537771e22dcd8493910e900ef847140409efc1da4d9e7f",
+      "expandedRowSha256": "cbe53c5d73fb23f736c3b59cd6b489a35d5adcb8e68216ea4dfbf5baaaefbd12",
+      "runtimeRowSha256": "4b7e2b1ae764c84da9568b35d6d69448384dc24b3bae9b05f35dfa684cf0dd5e",
+      "actualCardSha256": "35eca8e5358f116af6b58325a56b41159a09180f4fc7aed036b82a64b123f822"
+    },
+    "4:136": {
+      "words": 28,
+      "runtimeClauses": 3,
+      "groups": 3,
+      "explicitGroupedCards": 6,
+      "canonicalArabicAndPositionSha256": "a097bf8a141fc56e682f998bb6aa90eec913ec6fdb90b72fae2f1bac1a7a66e1",
+      "sourceRowSha256": "756ebf9212791d62fb9aab8281320e153434a069376e55bee0709d02eb21b3be",
+      "expandedRowSha256": "4e02bca5065f1cf56a627fd2b8e9ca5fa7d7d476cef9bd197705a3ec75be37dc",
+      "runtimeRowSha256": "a928789aad9da22e773c11046cc0098a08c6fdb46676f454aaf1499f71bf2fc5",
+      "actualCardSha256": "bcdff203f946770a9efaf29d27aa251a8b0afed032a33c4e60cc22b8d7a6770d"
+    },
+    "4:137": {
+      "words": 20,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "ca1dfa015257435c4e468cc18e2992d0c16dd0b20a404e3bf237ec13dd3ae2c1",
+      "sourceRowSha256": "db2a1939cc86a5df08fe8fbaf44236d611a53161a461b83143f3f63976970f79",
+      "expandedRowSha256": "c321e962dec7cc26ed3934bef165a301ca91b631b654cd0c46875599d57c600f",
+      "runtimeRowSha256": "9ef44787826510c85e6637f2df6afd0d17c22dd00c6b171e53012f07103ccbeb",
+      "actualCardSha256": "99e66ae9af5d3308c9bf93761d63ae25c9e1c6a3acd30c2dc4b0ee749e4c8308"
+    },
+    "4:138": {
+      "words": 6,
+      "runtimeClauses": 1,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "c46aa8029301cecab310a090d97fa7b494a405fbee9d81f4f4de29a829c44f77",
+      "sourceRowSha256": "58badee12872ef7128a2cf003e020857a2d29e9bf3f1772c6489ec1c850cef6b",
+      "expandedRowSha256": "ca20eb349a2096315f545b54bcdc4a82d9ffa3aa03bae2ad4140ebdcf809a567",
+      "runtimeRowSha256": "272690fa7c347de8ff7d8b27f6e34d656039bcc18b709483a8dbf39c10842896",
+      "actualCardSha256": "000f1df6f08d05b4b389fbd6d424d30a24ed68995a94bb5e9d05f06469dd56d1"
+    },
+    "4:139": {
+      "words": 14,
+      "runtimeClauses": 3,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "baf4565c166888283aec46848015fea4e90c7b1bdd23d852025392529e48a309",
+      "sourceRowSha256": "88d1d6b749e7be947bc3596db09d8ac4e9eb2daa52ee2ca4da02267ef39480d0",
+      "expandedRowSha256": "0203076c77c9763f184baa62377128831428613f1437226f708258c2a2bb6063",
+      "runtimeRowSha256": "80530fde829c2de0aceb47ab7d0304fccaeb0dc4460669a53bfb9360701e6af5",
+      "actualCardSha256": "c123dc41298dbbf212e63f85f114f632db2907c45ca45c383f8c388ebb168f5e"
+    },
+    "4:140": {
+      "words": 33,
+      "runtimeClauses": 3,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "21b1d4b7a540db123b2efaaa68f52ee07b65306f54684b925cece40f7165b591",
+      "sourceRowSha256": "68ca7cd60f40462c086b96e8323bb8aadd41d432194e1525b30a9de57801097c",
+      "expandedRowSha256": "f26a5f6f311b6120220a2b2dd4786cd22a52b12fa4ba58695a72de68adbd55ce",
+      "runtimeRowSha256": "81ed4ed7a2ce21043a42f5b6ca4b0e22454788b719b40ba52703c62fe75ad5c3",
+      "actualCardSha256": "37b0e3fa5182d0f6a88c633919e84f6e1c8315331dc5b0ddb6293710a53d1e96"
+    },
+    "4:141": {
+      "words": 36,
+      "runtimeClauses": 5,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "de0153ff90293c032270f6d2b63f8bb8e041ebbd15d42cea14c628cce34ec11b",
+      "sourceRowSha256": "28101a84f0e53164fc37c8bcde791dc5f44925c38ad55515b2bcf0cc43f73e5b",
+      "expandedRowSha256": "e5d34db7597ee81e5fc19bd9f285a89dd42994e7d56425a6f905c2252742ba4f",
+      "runtimeRowSha256": "60df21cb207d7a0b7a081bbee235d0bbe17dd9674a3b28061b70b5eeb08706b1",
+      "actualCardSha256": "bed7cb7d3bdb7db3ed8b82ed61e4cb5274707a10ade04e9153147a608ce009f6"
+    },
+    "4:142": {
+      "words": 19,
+      "runtimeClauses": 2,
+      "groups": 1,
+      "explicitGroupedCards": 2,
+      "canonicalArabicAndPositionSha256": "8d2c7fd4c06afeb4a24dce04738d492c3501558e90c559f72ceab9a131296271",
+      "sourceRowSha256": "f6cd76000798fd5fee1f45c224a7242ead75656324fbfe86bbabb0ea16260503",
+      "expandedRowSha256": "23e657a959ce961f85e4ffe15b8b00ac8eb37f11f37fc3c9d47cf2b529bb8a09",
+      "runtimeRowSha256": "6ba4c19d01b304f40f306ace61f44c15e98ebaad74b074e6a43eb5b3a5960201",
+      "actualCardSha256": "c4f6a06be704753a6313b5670bf79ef77d75e1940ec6bf4b3b2b4876f26f257f"
+    },
+    "4:143": {
+      "words": 16,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "c8b0ab00ce9f6e26f36729a17f39c5b7067908dbbd82ace8535a02bea5351486",
+      "sourceRowSha256": "c83d962b46f7ad5101acf5af2bdecb873804c7700512a85e11976c72338b9d7f",
+      "expandedRowSha256": "4309d0764c2a5978572627b866c4ae4f1116413d76eb7ff08b3348c857c353b6",
+      "runtimeRowSha256": "e144a816f0a7b2c4e411cff705bc326e5fa044174d4dc0d4300ba1fb8f49210b",
+      "actualCardSha256": "16d83fd03eb2c58f0bb5a5656b2ba45c9d4444608090208d49bc2227a8f5c92c"
+    },
+    "4:144": {
+      "words": 17,
+      "runtimeClauses": 3,
+      "groups": 3,
+      "explicitGroupedCards": 6,
+      "canonicalArabicAndPositionSha256": "8e80bda50963584e4810456c41fc95a567ac8817da5cc2777403c82255c0a5c6",
+      "sourceRowSha256": "e272faf48de8776dd7d9edacab22493341a4f1c627df276bd958f441db11349c",
+      "expandedRowSha256": "1f0fec06eb26e8a98b2e55a2a2d1de23c8becfb08140b626193201193fc0cda7",
+      "runtimeRowSha256": "5a13677384af8d09eab124834a0aa93a96182bdf0b8ec2168d5fe269885f12d0",
+      "actualCardSha256": "3433bd4c61cba071f106c30a13f5033f908636002998bf6aebe63378afcea574"
+    },
+    "4:145": {
+      "words": 11,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "e2297b7ee75cb2e73539adf5396ad066484c6b509f2a6ff4051090328cc94d22",
+      "sourceRowSha256": "f2dda593a19ab27fd3b94bd3cbf7d214701a01aa383514ddba45e2e6d3b38f71",
+      "expandedRowSha256": "0bd0126a6cfc07bb5a176021c4c4eb513f0bcf8054a5b7ff10e6fc5e43005733",
+      "runtimeRowSha256": "6adb9368219bc8c89f8672d78d488a7a91c147689c29751dbe662cb0f7d875a9",
+      "actualCardSha256": "96708484eebe68d19268c72a3067b06810fc8c115e70f7aa5e17bf2ef253fc28"
+    },
+    "4:146": {
+      "words": 18,
+      "runtimeClauses": 3,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "f8317f48b09425e973c4dc2e8f684b4d1960bbe1d00fb7c00445493fc768e2c1",
+      "sourceRowSha256": "f8f6d42ae05040eb44c6ec417a1bb8f380bdebfc5230f6fa6c0ca2bc63a6d3c8",
+      "expandedRowSha256": "902dee281abf5f46e6ac9813f6c3f322ef5cee8a53afe3f9648599a7f66c37c3",
+      "runtimeRowSha256": "bf7ef0c26345a4f1be85b999177073924e0da2bf6be6e5c83f45b2ff86f01383",
+      "actualCardSha256": "4aa3a4ec5c8476101337a21589fbfe3d4d92508722ef59a68a6604bc59cad66b"
+    },
+    "4:147": {
+      "words": 11,
+      "runtimeClauses": 2,
+      "groups": 0,
+      "explicitGroupedCards": 0,
+      "canonicalArabicAndPositionSha256": "186bbe5895d8e056ef094121ec4295c4eb46a85106a6263ede99a9b28204a4d8",
+      "sourceRowSha256": "cbecb2d9b47bc0ef3f67549a7abe4a94744bff647942cb29afc90009561fd6e1",
+      "expandedRowSha256": "7fcfe7d87bf87a30d15a5c398e96102d41f38a85536322ebe794ba3bc5d80878",
+      "runtimeRowSha256": "7a08c9c4719ea77103a13cde23c5eb2b7a354e4ac5ec0667cdfd428b86e94178",
+      "actualCardSha256": "b4b17b24d0ba0b66567893b3d69c752d60e8ed52224e2c43071f3a0bb7587a5a"
+    }
+  },
+  "archiveEvidence": [
+    {
+      "path": "source-vault/data-quran/LICENSE",
+      "baselineBlob": "7383ebbb079fbf0847d02d5a426fc83f41fc19e7",
+      "currentBlob": "7383ebbb079fbf0847d02d5a426fc83f41fc19e7",
+      "byteIdentical": true,
+      "currentSha256": "d3917f6ca30ba6e97fd92cc43183dc01f32dd3717a81cc1858140e8793d7506e"
+    },
+    {
+      "path": "source-vault/data-quran/README.md",
+      "baselineBlob": "8e24d8103017a4499e10394a18eff7cf09c47a7d",
+      "currentBlob": "8e24d8103017a4499e10394a18eff7cf09c47a7d",
+      "byteIdentical": true,
+      "currentSha256": "3b4c3dd2ca695fcf3aeb9afe22c8f415516506527100cde06655f7d6d8fdb20c"
+    },
+    {
+      "path": "source-vault/data-quran/source/tanzil.md",
+      "baselineBlob": "dec1f483b96f596a5441d6ff6792572ad14b87bd",
+      "currentBlob": "dec1f483b96f596a5441d6ff6792572ad14b87bd",
+      "byteIdentical": true,
+      "currentSha256": "4fb07ba66f9a0cf210302938750788f0eab3c325d473b356574733efec4a7c24"
+    },
+    {
+      "path": "source-vault/data-quran/word-text/uthmani-qurancom.json",
+      "baselineBlob": "63ffb58bac423fefd5e33da99917dd41b5368142",
+      "currentBlob": "63ffb58bac423fefd5e33da99917dd41b5368142",
+      "byteIdentical": true,
+      "currentSha256": "c80daa2598285477d9333d7e387372c388b3649b67c668c664921c6a62decfa9"
+    },
+    {
+      "path": "source-vault/data-quran/word-translation/en-qurancom.json",
+      "baselineBlob": "3bbde74069b5fa2dabc898a039f3d5f4d26190d0",
+      "currentBlob": "3bbde74069b5fa2dabc898a039f3d5f4d26190d0",
+      "byteIdentical": true,
+      "currentSha256": "75a4ae131a27b17d3951d04f141f4226d6c5525b63b3d373d25e41a31282160c"
+    },
+    {
+      "path": "source-vault/data-quran/word-translation/hi-qurancom.json",
+      "baselineBlob": "20279d12c29023141cde246c4db1154a5e0cdf01",
+      "currentBlob": "20279d12c29023141cde246c4db1154a5e0cdf01",
+      "byteIdentical": true,
+      "currentSha256": "6b2666642f6a27f846ec500e8707decc6b8a6e5cf2a73a4b04e79efa1bf869c6"
+    },
+    {
+      "path": "source-vault/data-quran/word-translation/ur-qurancom.json",
+      "baselineBlob": "153dd6ece1863063e1d3980b0546548477cd5bbe",
+      "currentBlob": "153dd6ece1863063e1d3980b0546548477cd5bbe",
+      "byteIdentical": true,
+      "currentSha256": "b468b2be6738a1810bdabf2f2f398620ddf511a84bb46a52d02476ec799c9815"
+    },
+    {
+      "path": "source-vault/data-quran/word-transliteration/en-qurancom.json",
+      "baselineBlob": "9e996b87bc281c0f2fde1331749e86e80dd0d42e",
+      "currentBlob": "9e996b87bc281c0f2fde1331749e86e80dd0d42e",
+      "byteIdentical": true,
+      "currentSha256": "7abac36775ed6aac08a647ca7b38ee13f99cf50724b084ae76275e46dd597981"
+    },
+    {
+      "path": "source-vault/data-quran/word/word.json",
+      "baselineBlob": "0f97841a7d929919dc170ed93c9e33a1d265f27b",
+      "currentBlob": "0f97841a7d929919dc170ed93c9e33a1d265f27b",
+      "byteIdentical": true,
+      "currentSha256": "9bddb997654aa860d64ea166f675b02589650a356922684a1fefe2c557acbc14"
+    },
+    {
+      "path": "source-vault/tanzil/LICENSE_SOURCE.html",
+      "baselineBlob": "48bf83506921f1ce1b8e3a0d3dde5d2d4770c5f7",
+      "currentBlob": "48bf83506921f1ce1b8e3a0d3dde5d2d4770c5f7",
+      "byteIdentical": true,
+      "currentSha256": "1ef7fbb0454f64ed4cceb838337808969711155f36147d1b357fc083336f4c68"
+    },
+    {
+      "path": "source-vault/tanzil/provenance.json",
+      "baselineBlob": "f008b8c2d5d4c471c96fcd0be22940783a5c8f32",
+      "currentBlob": "f008b8c2d5d4c471c96fcd0be22940783a5c8f32",
+      "byteIdentical": true,
+      "currentSha256": "3b314dae8f814320d2c4a7c949c194649268d7d92c261ced338cbdbcb3e7643d"
+    },
+    {
+      "path": "source-vault/tanzil/quran-data.js",
+      "baselineBlob": "d97a1f10ae125557b64f76877ef64499338512b5",
+      "currentBlob": "d97a1f10ae125557b64f76877ef64499338512b5",
+      "byteIdentical": true,
+      "currentSha256": "aaf95d1dee4e7fa66f6d1fc6d08ecabdda334b424772ad128788bb06b6f6d66e"
+    },
+    {
+      "path": "source-vault/tanzil/quran-uthmani.txt",
+      "baselineBlob": "15968180ffffa45f0556fa6c81fa8c99a2a70bc8",
+      "currentBlob": "15968180ffffa45f0556fa6c81fa8c99a2a70bc8",
+      "byteIdentical": true,
+      "currentSha256": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f"
+    },
+    {
+      "path": "source-vault/translations/README.md",
+      "baselineBlob": "0d3a0ff4cc49a16220540ab37bec55187b347c8c",
+      "currentBlob": "0d3a0ff4cc49a16220540ab37bec55187b347c8c",
+      "byteIdentical": true,
+      "currentSha256": "833ccdd3d4cd8ce1b7fe9af70b15bcedd97918c99761f6273282ca44b62ac462"
+    },
+    {
+      "path": "source-vault/translations/catalogue.json",
+      "baselineBlob": "77f4e5dd640e9e55e605c22f8abadef02b568230",
+      "currentBlob": "77f4e5dd640e9e55e605c22f8abadef02b568230",
+      "byteIdentical": true,
+      "currentSha256": "37a001d4be7612999f2cba5d6c5bab43fa0fdb1e0591acab26f10309e901e342"
+    },
+    {
+      "path": "source-vault/translations/english_rwwad.json",
+      "baselineBlob": "fcdb34dcebf4373b658b902379ce218c4041fd08",
+      "currentBlob": "fcdb34dcebf4373b658b902379ce218c4041fd08",
+      "byteIdentical": true,
+      "currentSha256": "d5b599f24bc48b9759e9737afb1cb84aebc68070aa618e3afdf553857b1c7763"
+    },
+    {
+      "path": "source-vault/translations/english_saheeh.json",
+      "baselineBlob": "c80e9148b8069fd9ebd29049f175cca5f21bb277",
+      "currentBlob": "c80e9148b8069fd9ebd29049f175cca5f21bb277",
+      "byteIdentical": true,
+      "currentSha256": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439"
+    },
+    {
+      "path": "source-vault/translations/hindi_omari.json",
+      "baselineBlob": "a73cefc745239c46b8e895f570a0acc84d6d6728",
+      "currentBlob": "a73cefc745239c46b8e895f570a0acc84d6d6728",
+      "byteIdentical": true,
+      "currentSha256": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a"
+    },
+    {
+      "path": "source-vault/translations/manifest.json",
+      "baselineBlob": "fd11a6e4084b8110f1339c76aa9c2d45d7a85051",
+      "currentBlob": "fd11a6e4084b8110f1339c76aa9c2d45d7a85051",
+      "byteIdentical": true,
+      "currentSha256": "01b43bc1879f49e25170c0932422b6d9b47b7065a5408ba1e7f499974ad739a6"
+    },
+    {
+      "path": "source-vault/translations/urdu_jalandhari.json",
+      "baselineBlob": "9354c7435e59ea5de99b43a25a181ff4a004dfee",
+      "currentBlob": "9354c7435e59ea5de99b43a25a181ff4a004dfee",
+      "byteIdentical": true,
+      "currentSha256": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9"
+    },
+    {
+      "path": "source-vault/translations/urdu_junagarhi.json",
+      "baselineBlob": "33f75838b1ffafb4fdf12d66ca8f9e77d8793f18",
+      "currentBlob": "33f75838b1ffafb4fdf12d66ca8f9e77d8793f18",
+      "byteIdentical": true,
+      "currentSha256": "2741c0001abbe8a588bb70698383a7d7599af105f4e85a6013265978a2ee307d"
+    }
+  ],
+  "trackedChangesAtVerification": [
+    "app/src/main/assets/easy-hindi/004.json",
+    "app/src/main/assets/easy-hindi/manifest.json",
+    "data/easy-hindi/004.json",
+    "data/easy-hindi/manifest.json",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/literal-cases.json",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/note-cases.json",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/reverse-cases.json",
+    "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/literal-cases.json",
+    "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/meaning-cases.json",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+    "source-vault/easy-hindi/surah-004.json",
+    "tools/build_easy_hindi.py"
+  ],
+  "limitations": [
+    "Technical checks compare canonical lexical tokens; separate waqf/paragraph markers are not counted as Arabic words.",
+    "No phone/native interaction test performed by this verifier.",
+    "No human scholarly certification claimed."
+  ]
+}
