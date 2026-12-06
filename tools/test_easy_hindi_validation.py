@@ -835,5 +835,151 @@ class LearningMeaningRegression(unittest.TestCase):
                             self.assertEqual(note, self.token(ref, first)['teacherNote'])
 
 
+class JuzTwentyThreeAndFourGate(unittest.TestCase):
+    """Reviewed content expectations, independent of native hit-test implementation."""
+
+    AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-23-24-review'
+
+    @staticmethod
+    def coordinate(ref):
+        return tuple(map(int, ref.split(':')))
+
+    @staticmethod
+    def visible(character):
+        return unicodedata.category(character)[0] in 'LMN'
+
+    def test_final_juz_boundaries_and_complete_word_notes(self):
+        metadata = (ROOT / 'source-vault/tanzil/quran-data.js').read_text()
+        block = metadata.split('QuranData.Juz = [', 1)[1].split('];', 1)[0]
+        starts = [tuple(map(int, pair)) for pair in re.findall(r'\[(\d+),\s*(\d+)\]', block)]
+        self.assertEqual(starts[22:25], [(36,28),(39,32),(41,47)])
+        totals = [0] * 2
+        for surah in range(36, 42):
+            rows = json.loads((ROOT / f'source-vault/easy-hindi/surah-{surah:03}.json').read_text())
+            for row in rows:
+                ref = self.coordinate(row['ref'])
+                if not starts[22] <= ref < starts[24]:
+                    continue
+                juz = next(j for j in range(23, 25) if starts[j-1] <= ref < starts[j])
+                totals[juz-23] += 1
+                for clause in row['clauses']:
+                    for part in clause['hindi']:
+                        with self.subTest(ref=row['ref'], hindi=part[1]):
+                            if any(map(self.visible, part[1])):
+                                self.assertNotEqual(part[0], 0, 'Meaningful Hindi has no reviewed Arabic owner')
+                    for first, last, *_ in clause['links']:
+                        if first == last:
+                            continue
+                        for word in range(first, last + 1):
+                            with self.subTest(ref=row['ref'], word=word):
+                                sense = row.get('wordMeanings', {}).get(str(word), {})
+                                for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
+                                    self.assertTrue(sense.get(key, '').strip(), key)
+        self.assertEqual(totals, [357,175])
+
+    def test_final_juz_independently_reviewed_literal_selections(self):
+        cases = json.loads((self.AUDIT / 'literal-cases.json').read_text())
+        self.assertTrue(cases)
+        cache = {}
+        for case in cases:
+            surah, number = self.coordinate(case['ref'])
+            if surah not in cache:
+                cache = {surah: json.loads((ROOT / f'app/src/main/assets/easy-hindi/{surah:03}.json').read_text())['verses']}
+            row = cache[surah][str(number)]
+            text = row['fullAyahEasy']
+            expected = set()
+            for piece in case['pieces']:
+                anchor, fragment = piece['anchor'], piece['text']
+                self.assertEqual(text.count(anchor), 1, (case, 'anchor must identify one occurrence'))
+                self.assertEqual(anchor.count(fragment), 1, (case, 'fragment must identify one occurrence'))
+                start = text.index(anchor) + anchor.index(fragment)
+                expected.update(i for i in range(start, start + len(fragment)) if self.visible(text[i]))
+            actual = set()
+            offset = 0
+            reconstructed = []
+            for clause in row['clauses']:
+                if reconstructed:
+                    offset += 1
+                groups = {link[0]: set(range(link[0], link[1] + 1)) for link in clause['links']}
+                for part in clause['hindi']:
+                    owners = set(groups.get(part[0], set()))
+                    for shared in part[2] if len(part) == 3 else []:
+                        owners.update(groups[shared])
+                    if case['word'] in owners:
+                        actual.update(offset+i for i, char in enumerate(part[1]) if self.visible(char))
+                    offset += len(part[1])
+                reconstructed.append(''.join(part[1] for part in clause['hindi']))
+            with self.subTest(ref=case['ref'], word=case['word']):
+                self.assertEqual(' '.join(reconstructed), text)
+                self.assertEqual(actual, expected)
+
+    def test_final_juz_reviewed_meanings_reach_runtime_and_export(self):
+        cases = json.loads((self.AUDIT / 'note-cases.json').read_text())
+        self.assertTrue(cases)
+        for case in cases:
+            surah, number = self.coordinate(case['ref'])
+            pack = json.loads((ROOT / f'app/src/main/assets/easy-hindi/{surah:03}.json').read_text())
+            export = json.loads((ROOT / f'data/easy-hindi/{surah:03}.json').read_text())
+            row = pack['verses'][str(number)]
+            candidates = [(c, l) for c in row['clauses'] for l in c['links']
+                          if l[0] <= case['word'] <= l[1]]
+            self.assertEqual(len(candidates), 1)
+            clause, link = candidates[0]
+            if link[0] == link[1]:
+                actual = {'baseMeaning':link[4], 'contextMeaning':link[2], 'teacherNote':link[3]}
+            else:
+                actual = clause['wordMeanings'][str(case['word'])]
+            exported = next(r for r in export if r['ref'] == case['ref'])
+            token = next(t for c in exported['clauses'] for t in c['arTokens'] if t['id'] == f'w{case["word"]}')
+            with self.subTest(ref=case['ref'], word=case['word']):
+                self.assertEqual(actual['baseMeaning'], case['base'])
+                self.assertEqual(actual['contextMeaning'], case['context'])
+                self.assertIn(case['noteContains'], actual['teacherNote'])
+                for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
+                    self.assertEqual(actual[key], token[key])
+
+    def test_final_juz_independently_reviewed_reverse_owners(self):
+        # Shared highlight membership does not establish the primary Arabic word
+        # selected by a Hindi touch. These targets are separately authored.
+        cases = json.loads((self.AUDIT / 'reverse-cases.json').read_text())
+        self.assertTrue(cases)
+        opening = json.loads((ROOT / 'app/src/main/assets/fatiha-hindi.json').read_text())
+        opening_text = ''.join(part[1] for clause in opening['verses']['1']
+                               for part in clause['hindi'])
+        cache = {}
+        for case in cases:
+            surah, number = self.coordinate(case['ref'])
+            if surah not in cache:
+                cache = {surah: json.loads((ROOT / f'app/src/main/assets/easy-hindi/{surah:03}.json').read_text())['verses']}
+            row = cache[surah][str(number)]
+            full = row['fullAyahEasy']
+            anchor, fragment = case['anchor'], case['text']
+            self.assertEqual(full.count(anchor), 1, (case, 'unique anchor'))
+            # The reader prefixes Bismillah in the same TextView as the first ayah.
+            # A body-only unique phrase can therefore still identify two tap targets.
+            rendered = opening_text + '\n\n' + full if number == 1 and surah not in (1, 9) else full
+            self.assertEqual(rendered.count(anchor), 1,
+                             (case, 'unique anchor including opening Bismillah'))
+            self.assertEqual(sum(''.join(part[1] for part in clause['hindi']).count(anchor)
+                                 for clause in row['clauses']), 1,
+                             (case, 'anchor survives expanded clause separators'))
+            self.assertEqual(anchor.count(fragment), 1, (case, 'unique fragment'))
+            start = full.index(anchor) + anchor.index(fragment)
+            wanted = {i for i in range(start, start + len(fragment)) if self.visible(full[i])}
+            self.assertTrue(wanted, case)
+            owners = {}
+            offset = 0
+            for ci, clause in enumerate(row['clauses']):
+                if ci:
+                    offset += 1
+                for part in clause['hindi']:
+                    for i, char in enumerate(part[1]):
+                        if self.visible(char):
+                            owners[offset + i] = part[0]
+                    offset += len(part[1])
+            with self.subTest(ref=case['ref'], word=case['word'], text=fragment):
+                self.assertEqual({owners[i] for i in wanted}, {case['word']})
+
+
 if __name__ == '__main__':
     unittest.main()
