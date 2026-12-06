@@ -855,14 +855,14 @@ public class ReaderHitTest {
                 o(2,33,15,p("आसमानों"),p("ज़मीन की", "की")),
                 o(2,33,21,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो")),
                 o(2,33,22,p("तुम सामने लाते", "तुम"),p("छिपाते रहे हो")),
-                o(2,37,9,p("वह ही")),
+                o(2,37,9,p("वही")),
                 o(2,40,12,p("और सिर्फ़ मुझसे")),
                 o(2,40,13,p("सिर्फ़ मुझसे डरो", "मुझसे डरो")),
                 o(2,41,18,p("सिर्फ़ मुझसे डरो", "मुझसे डरो")),
                 o(2,49,9,p("वे तुम्हें", "वे"),p("क़त्ल करते थे")),
                 o(2,49,11,p("वे तुम्हें", "वे"),p("और तुम्हारी औरतों", "और"),p("ज़िंदा छोड़ देते थे")),
                 o(2,50,5,p("जब हमने तुम्हारे", "हमने"),p("और तुम्हें बचा लिया")),
-                o(2,54,24,p("वह ही")),
+                o(2,54,24,p("वही")),
                 o(2,55,5,p("हम अल्लाह को", "हम"),p("मानेंगे")),
                 o(2,57,4,p("और हमने तुम पर", "हमने"),p("और तुम्हारे लिए", "और"),p("उतारीं")),
                 o(2,57,18,p("नुक़सान करते थे")),
@@ -924,6 +924,23 @@ public class ReaderHitTest {
                 o(2,139,14,p("सिर्फ़ उसी के लिए अपना दीन रखते हैं")),
                 o(2,141,15,p("वे जो करते थे", "वे"),p("करते थे"))
         ));
+    }
+
+    @Test public void reviewedParaOneAndTwoWordBoundariesAtBothWidths() throws Exception {
+        List<PhraseOracle> cases = List.of(
+                o(1,4,1,p("वह"),p("का मालिक है")),
+                o(2,57,6,p("मन्न नाम का मीठा खाना")),
+                o(2,79,21,p("और जो वे कमाते", "और"),p("कमाते हैं, उसकी वजह से उनके लिए तबाही है", "तबाही है")),
+                o(2,105,6,p("किताब वालों", "वालों")), o(2,105,7,p("किताब वालों", "किताब")),
+                o(2,144,13,p("मस्जिदे-हराम", "मस्जिदे")), o(2,144,14,p("मस्जिदे-हराम", "हराम")),
+                o(2,148,7,p("जहाँ भी", "जहाँ")), o(2,148,8,p("जहाँ भी", "भी")),
+                o(2,202,4,p("के बदले")),
+                o(2,213,18,p("वे अलग-अलग थे")), o(2,213,19,p("जिन बातों पर", "पर")),
+                o(2,233,38,p("रज़ामंदी")), o(2,233,39,p("आपसी")),
+                o(2,235,5,p("तुम इशारे में कहो")), o(2,235,6,p("जो बात", "बात")),
+                o(2,235,4,p("जो बात"),p("उसमें")), o(2,235,8,p("शादी के प्रस्ताव"))
+        );
+        for (int width : new int[]{360, 510}) verifyLiteralPhrases(cases, width);
     }
 
     @Test public void productionTapAndLinkedSpansForEveryJuzOneWord() throws Exception {
@@ -2800,9 +2817,9 @@ public class ReaderHitTest {
                     int collapsedTouches = verifyHindiTouches(linked, body, opening, words, width,
                             thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz17through20 || juz21or22 || juz23or24 || exhaustiveHindi, hindiSelection);
                     hindiTouches += collapsedTouches;
-                    if (exhaustiveHindi) {
+                    if (exhaustiveHindi || firstJuzOnly || secondJuzOnly) {
                         assertEquals("Every Hindi target also works with expanded reading clauses " + ayah.id,
-                                collapsedTouches, verifyHindiTouches(linked, body, opening, words, width, true, true, hindiSelection));
+                                collapsedTouches, verifyHindiTouches(linked, body, opening, words, width, exhaustiveHindi, true, hindiSelection));
                     }
                 }
                 TextView note = (TextView) privateField(linked, "note");
@@ -2837,7 +2854,7 @@ public class ReaderHitTest {
                     assertArabicUnderlinedWords(text, specific != null ? List.of(word)
                             : words.subList(passageOffset + expectedLink.firstWord - 1,
                                     passageOffset + expectedLink.lastWord));
-                    if (juz23or24 && expectedLink.firstWord != expectedLink.lastWord) {
+                    if ((firstJuzOnly || secondJuzOnly || juz23or24) && expectedLink.firstWord != expectedLink.lastWord) {
                         assertNotNull("Every Arabic phrase member keeps its own meaning " + word.id, specific);
                         assertFalse("Phrase member base meaning " + word.id, specific.baseMeaning.isBlank());
                         assertFalse("Phrase member context meaning " + word.id, specific.contextMeaning.isBlank());
@@ -2881,8 +2898,8 @@ public class ReaderHitTest {
                 }
             }
         }
-        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5361, hindiTouches);
-        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5504, hindiTouches);
+        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5367, hindiTouches);
+        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5507, hindiTouches);
         if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5720, hindiTouches);
         if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5531, hindiTouches);
         if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5393, hindiTouches);
