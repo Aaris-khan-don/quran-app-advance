@@ -1,0 +1,16 @@
+{
+  "scope": ["54:1 opening", "55:1 opening"],
+  "method": "Independently inspected both raw Tanzil first-ayah lines, the four-word opening template, source/display offset logic and separate opening/body reader identity construction.",
+  "prefixArabic": ["بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَٰنِ", "ٱلرَّحِيمِ"],
+  "conclusion": "Both openings use the normal four-word prefix with exact canonical spelling preserved. Name-with-bi, Allah in the possessive relation, abundant mercy and merciful description each have separate Hindi links and meaningful popups in the shared Fatiha opening source. The punctuation-only spans are harmless.",
+  "importantDistinction": "At 55:1 the actual ayah word ٱلرَّحْمَٰنُ is nominative and is distinct from the opening's genitive ٱلرَّحْمَٰنِ. Opening and body identifiers and offsets must stay separate, even when lexical normalization makes their consonants alike.",
+  "inspectedPaths": [
+    "app/src/main/assets/fatiha-hindi.json: verses.1 only",
+    "QuranText.java: source-preserving opening display separator and exact source-word offsets",
+    "LinkedAyahTranslation.java: separate opening :B: and body :W: identities",
+    "MainActivity.java: first-ayah opening-clause reuse",
+    "tools/build_content.py: four-prefix-word splitting and canonical-prefix checks"
+  ],
+  "sharedTemplateFollowup": "The final Hindi है in the second mercy description currently selects opening word4. Its possible shared predicate contribution to word3 was reported to root; root explicitly deferred the shared-template decision to the final opening review for juz29–30. No shared opening source was mutated by reviewer A.",
+  "nativeValidation": "API35 360/510 px opening tap checks are the parent/technical reviewer's gate; this artifact records the independent source and language review only."
+}

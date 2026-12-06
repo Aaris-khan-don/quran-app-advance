@@ -503,10 +503,17 @@ public class ReaderHitTest {
                 // must not absorb the neighboring past auxiliary.
                 o(46,16,17,p("उनसे किया जाता था","था")),
                 o(46,16,18,p("सच्चा वादा","वादा"),p("उनसे किया जाता था","उनसे किया जाता")),
-                o(52,14,6,p("जिसे तुम झुठलाते थे")),
+                // The relative and its preposition share जिसे; كُنتُم alone
+                // owns थे, while the imperfect verb keeps तुम झुठलाते.
+                o(52,14,6,p("तुम झुठलाते थे","तुम झुठलाते")),
+                o(52,14,3,p("जिसे तुम झुठलाते","जिसे")),
+                o(52,14,5,p("जिसे तुम झुठलाते","जिसे")),
+                o(52,14,4,p("तुम झुठलाते थे","तुम"),p("तुम झुठलाते थे","थे")),
                 o(58,22,25,p("जिनके दिलों")),
                 o(58,22,34,p("जिनके नीचे")),
-                o(62,8,18,p("तुम करते थे")),
+                // Keep the separate past auxiliary with كُنتُمْ here too.
+                o(62,8,18,p("जो तुम करते थे","तुम करते")),
+                o(62,8,17,p("जो तुम करते थे","तुम"),p("जो तुम करते थे","थे")),
                 o(65,7,15,p("बोझ डालता है")),
                 o(69,33,4,p("ईमान नहीं रखता था")),
                 o(74,45,2,p("और हम","हम"),p("बेबुनियाद बातों में"),p("साथ पड़ते थे","पड़ते थे")),
@@ -2057,7 +2064,7 @@ public class ReaderHitTest {
     }
 
     @Test public void juzTwentyOneAndTwentyTwoUsePreciseHindiTouchesWithinTanzilBoundaries() throws Exception {
-        for (int[] ref : new int[][] {{29, 45, 1}, {29, 46, 1}, {31, 1, 1}, {32, 30, 1}, {33, 30, 1}, {33, 31, 1}, {36, 27, 1}, {36, 28, 1}, {39, 32, 1}, {41, 46, 1}, {41, 47, 1}, {51, 30, 1}, {51, 31, 0}}) {
+        for (int[] ref : new int[][] {{29, 45, 1}, {29, 46, 1}, {31, 1, 1}, {32, 30, 1}, {33, 30, 1}, {33, 31, 1}, {36, 27, 1}, {36, 28, 1}, {39, 32, 1}, {41, 46, 1}, {41, 47, 1}, {51, 30, 1}, {51, 31, 1}}) {
             Ayah ayah = ayah(ref[0], ref[1]);
             QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, 510);
             assertEquals("Juz 21/22 touch scope at " + ayah.id, ref[2] == 1, view.useHindiWordTouches);
@@ -2322,7 +2329,7 @@ public class ReaderHitTest {
     @Test public void juzTwentyFiveAndSixHindiTouchScopeKeepsBothBoundaries() throws Exception {
         for (int width : new int[] {360, 510}) {
             for (int[] ref : new int[][] {{41,46,1}, {41,47,1}, {45,37,1}, {46,1,1},
-                    {50,45,1}, {51,1,1}, {51,30,1}, {51,31,0}, {51,60,0}, {52,1,0}}) {
+                    {50,45,1}, {51,1,1}, {51,30,1}, {51,31,1}, {51,60,1}, {52,1,1}}) {
                 Ayah ayah = ayah(ref[0], ref[1]);
                 QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, width);
                 assertEquals("Reviewed Hindi touch scope " + ayah.id + " at " + width,
@@ -2643,6 +2650,41 @@ public class ReaderHitTest {
                 o(33, 41, 5, p("अल्लाह को")), o(34, 16, 4, p("सैलाब")),
                 o(34, 16, 5, p("बाँध का")), o(35, 20, 2, p("अँधेरे")),
                 o(35, 21, 2, p("छाँव")), o(36, 15, 11, p("कुछ"))));
+    }
+
+    @Test public void juzTwentySevenAndTwentyEightBidirectionalWordTaps() throws Exception {
+        verifyTanzilJuz(27, 399, 2528, 24);
+        verifyTanzilJuz(28, 137, 2618, 36);
+    }
+
+    @Test public void juzTwentySevenAndEightReviewedLiteralTargetsStayExactAtBothWidths() throws Exception {
+        verifyReviewedLiteralTargets("juz-27-28-focused-audit-2026-12-06", 27, 28);
+    }
+
+    @Test public void juzTwentySevenAndEightIndependentHindiReverseTargetsAtBothWidths() throws Exception {
+        verifyReviewedReverseTargets("juz-27-28-focused-audit-2026-12-06", 27, 28);
+    }
+
+    @Test public void juzTwentySevenAndEightReviewedWordMeaningsAreVisibleAtBothWidths() throws Exception {
+        verifyReviewedWordMeanings("juz-27-28-focused-audit-2026-12-06", 27, 28);
+    }
+
+    @Test public void juzTwentySevenAndEightHindiTouchScopeKeepsBothBoundaries() throws Exception {
+        for (int width : new int[] {360, 510}) {
+            for (int[] ref : new int[][] {{41,46,1}, {41,47,1}, {46,1,1},
+                    {51,30,1}, {51,31,1}, {57,29,1}, {58,1,1},
+                    {66,12,1}, {67,1,0}, {114,6,0}}) {
+                Ayah ayah = ayah(ref[0], ref[1]);
+                QuranText view = reader(ayah, words(ayah), (word, owner) -> {}, width);
+                assertEquals("Juz 27/28 preserves the reviewed touch scope " + ayah.id + " at " + width,
+                        ref[2] == 1, view.useHindiWordTouches);
+            }
+        }
+    }
+
+    @Test public void juzTwentySevenAndEightOpeningBismillahKeepsFourExactWordMeanings() throws Exception {
+        // Surah 51 begins in Juz 26; only the fifteen openings 52–66 belong here.
+        verifyOpeningBismillah(52, 66);
     }
 
     @Test public void productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord() throws Exception {

@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-06",
+  "baselineCommit": "f49386ad019a487387e4cddd29b719ac575ecdcf",
+  "recoveredPrHead": "24a4e91ffd8b066b89b2d0d5870e8a35e9d3bb1b",
+  "pr": "https://github.com/sundamunda299-rok/quran-app-advance/pull/115",
+  "runtime": "Robolectric Android API 35 native text/graphics, production reader classes, actual offline assets and bundled AmiriQuran.ttf; widths 360/510, collapsed/expanded; real MotionEvent taps/holds with fresh callback and painted selection assertions.",
+  "data": {
+    "builder": "PASS: 6,229 authored + 7 accepted Fatiha ayahs",
+    "authoredStructuralValidator": "PASS: 6,229 authored ayahs, zero pending clauses",
+    "pythonTests": 73,
+    "pythonResult": "PASS",
+    "allReviewedRuntimeExportWordParity": "PASS: 5,146 body words"
+  },
+  "focusedNative": [
+    {
+      "juz": 27,
+      "ayahs": 399,
+      "bodyWords": 2528,
+      "openingWords": 24,
+      "hindiTargetsPerWidth": 5758,
+      "widths": [
+        360,
+        510
+      ],
+      "collapsedAndExpanded": "PASS"
+    },
+    {
+      "juz": 28,
+      "ayahs": 137,
+      "bodyWords": 2618,
+      "openingWords": 36,
+      "hindiTargetsPerWidth": 5831,
+      "widths": [
+        360,
+        510
+      ],
+      "collapsedAndExpanded": "PASS"
+    }
+  ],
+  "independentNative": {
+    "literalCases": 1784,
+    "reverseCases": 1421,
+    "freshReverseTapHoldChecksPerWidth": 6632,
+    "baseContextNoteCases": 941,
+    "bothWidths": "PASS"
+  },
+  "openings": {
+    "surahs": [
+      52,
+      66
+    ],
+    "openingCount": 15,
+    "widthLayoutInstances": 60,
+    "arabicTaps": 240,
+    "freshHindiTapHoldChecks": 1020,
+    "sharedJoHaiChecks": 240,
+    "result": "PASS"
+  },
+  "fullSuite": {
+    "methodCount": 87,
+    "resultLocation": "Commit-bound reader-taps checks in PR 115, then the merged main push run.",
+    "localCheckpoint": "All focused Juz 27/28 traversals, independent fixtures and 15 openings passed; the entire 87-method process was still running when this immutable input snapshot was recorded."
+  },
+  "requiredGitHubGates": {
+    "workflow": ".github/workflows/verify-offline-content.yml",
+    "jobs": [
+      "reader-taps",
+      "verify"
+    ],
+    "packaging": [
+      ":app:assembleDebug",
+      ":app:assembleRelease",
+      ":core:lint :app:lintDebug :app:lintRelease",
+      ":app:bundleRelease"
+    ],
+    "mergePolicy": "Require success at the exact final PR head, merge with a head lease, then verify the resulting main push. Final SHA and run links are recorded in PR 115."
+  },
+  "localCheckpointLogSha256": {
+    "q2728-resumed-build.log": "02bb376c41fb20c53f99e7e20b8a81ec51b4699569a3dfc16b220e683948bab3",
+    "q2728-resumed-validate.log": "83a763016447ebd9db13721eb327f517cc0111a68e4d0936fb7981449ca32a0e",
+    "q2728-resumed-data-tests.log": "0f2d9964241fae8b9b5cd70921eb8983bd61c3d97e15311a6f9cf4c2d5f182b2",
+    "q2728-native-checkpoint.log": "7233b3a2b460ce581e3d79bc9a124327725706fcd55aea9d4caf83c6f44e8dbe"
+  },
+  "snapshotNote": "These are observed local checkpoints and required immutable-commit gates. GitHub final results are recorded in PR metadata, avoiding a self-referential post-CI source commit."
+}

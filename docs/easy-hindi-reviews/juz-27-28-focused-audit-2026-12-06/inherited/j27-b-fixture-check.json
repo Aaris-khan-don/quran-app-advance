@@ -1,0 +1,53 @@
+{
+  "juz": 27,
+  "reviewer": "semantic_b",
+  "status": "PASS",
+  "scope": [
+    "56:1–56:96",
+    "57:1–57:29"
+  ],
+  "sourceSha256": {
+    "56": "a3f46a7cb07b1eadb4bab90dd4932f340325a1529021f3761807c0610970a8e0",
+    "57": "a831f7962d451c3a3abfaec81dc6ae0ab5d984bf24007b873709b44cf7eef851"
+  },
+  "literalCases": 262,
+  "noteCases": 120,
+  "primaryReverseCases": 206,
+  "observedCommands": [
+    {
+      "command": "python3 /tmp/quran-review/check_manual_fixtures.py 27 b",
+      "exitCode": 0,
+      "errors": []
+    },
+    {
+      "command": "python3 /tmp/quran-review/check27b_reverse.py",
+      "exitCode": 0,
+      "errors": []
+    }
+  ],
+  "reverseAnchorViews": [
+    "source",
+    "enriched/refined",
+    "expanded"
+  ],
+  "authorship": {
+    "56": {
+      "reviewer": "semantic_b",
+      "literalCases": 130,
+      "noteCases": 81,
+      "reverseCases": 99
+    },
+    "57": {
+      "reviewer": "audit_design",
+      "literalCases": 132,
+      "noteCases": 39,
+      "reverseCases": 107
+    }
+  },
+  "fixtureSha256": {
+    "literal": "2a95296838f1ffbed8f35d62f8cc745e15a0af01be41fbf3a6e11c72ef52779c",
+    "notes": "85e5a9cc5e0d1dd18abb7bb2066a8575fa205f0337f840c101c4e8392d25ed43",
+    "reverse": "ad0d4605a28178777cd905827b349a9a25702481c9c29f3fd8c31f6ff6381e2d"
+  },
+  "sourceWritesAfterFreeze": false
+}

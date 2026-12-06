@@ -1,0 +1,891 @@
+{
+  "reviewer": "Independent static reviewer A",
+  "baselineMain": "f49386ad019a487387e4cddd29b719ac575ecdcf",
+  "status": "PASS_STATIC_CODE_DATA_AND_SCOPE",
+  "method": "Read-only diff review and byte/object/JSON comparison. No checkout, index mutation, build, generator or test runner was executed. Canonical and source/runtime/export comparisons were bounded to one para and one surah at a time.",
+  "issues": [],
+  "productionRoute": {
+    "range": "surahs 1–66 inclusive",
+    "endsAt": "66:12",
+    "firstExcluded": "67:1",
+    "prior25And26RemainEnabled": true,
+    "exactExpressionMatched": true,
+    "onlyProductionJavaChanged": true
+  },
+  "sourceScope": {
+    "unchangedOutsideTargetSurahFiles": 97,
+    "outsideAllByteIdentical": true,
+    "changedTargetSurahs": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "surah51First30RawRowsByteIdentical": true,
+    "surah51First30RawRowDifferences": [],
+    "outsideSourceHashes": {
+      "source-vault/easy-hindi/surah-002.json": {
+        "sameAsMain": true,
+        "sha256": "259180318bfe6b9747c6b01e15e1e7a8aebff9df570fc0928f99ef5f66a2bc9e"
+      },
+      "source-vault/easy-hindi/surah-003.json": {
+        "sameAsMain": true,
+        "sha256": "7927d335ebb6291f5215295b3c0b2ba907db81fc65f1bf2adc9f5ef81d9998a0"
+      },
+      "source-vault/easy-hindi/surah-004.json": {
+        "sameAsMain": true,
+        "sha256": "5efe6f804799b9f4f70c384f2797b9bffe49a3013c6276c1cce371702521565e"
+      },
+      "source-vault/easy-hindi/surah-005.json": {
+        "sameAsMain": true,
+        "sha256": "ff61d29080ac72fa5949c883d5164a077146f025aac660b058c7171f2030bad3"
+      },
+      "source-vault/easy-hindi/surah-006.json": {
+        "sameAsMain": true,
+        "sha256": "b7ceb32183a1fd15c7c5ade7c645b935d3d9f0676918c886e26d7518689dd39e"
+      },
+      "source-vault/easy-hindi/surah-007.json": {
+        "sameAsMain": true,
+        "sha256": "eaa2d4bba1d976b0b1d73310f5bad3f07636e73328f3d283cbf704e9a99b557f"
+      },
+      "source-vault/easy-hindi/surah-008.json": {
+        "sameAsMain": true,
+        "sha256": "d2d858483a2892eb8687813904949913a07c20eded19b4e3998330cc458df9ba"
+      },
+      "source-vault/easy-hindi/surah-009.json": {
+        "sameAsMain": true,
+        "sha256": "34ed5c7f76c3cbdc3a2ec1ee9924085cea466f21d174a354e23ba2088de75684"
+      },
+      "source-vault/easy-hindi/surah-010.json": {
+        "sameAsMain": true,
+        "sha256": "49beaaf76c40157fbe4ae1784e77aae35fc7dde3969bff79b5c3ba86685e00de"
+      },
+      "source-vault/easy-hindi/surah-011.json": {
+        "sameAsMain": true,
+        "sha256": "aa820cd21df1a805c1c57c86c959b4ed9395aa1352308dab2daab3c67bf39fc2"
+      },
+      "source-vault/easy-hindi/surah-012.json": {
+        "sameAsMain": true,
+        "sha256": "083928460e5be371affcfa0bbf8c7affd181169f28616fee2c4fe8d08e45bdc8"
+      },
+      "source-vault/easy-hindi/surah-013.json": {
+        "sameAsMain": true,
+        "sha256": "178c0791ee8ca78b4afcb2e742409cbc351d530fea70fc524abfad4c7f3486c9"
+      },
+      "source-vault/easy-hindi/surah-014.json": {
+        "sameAsMain": true,
+        "sha256": "7397e73a62551c64ffed7d5f7baa6682900253451aba5382453d7c97ee7845cf"
+      },
+      "source-vault/easy-hindi/surah-015.json": {
+        "sameAsMain": true,
+        "sha256": "a58cd4b95755c2807cbe111a446d49bf61c31961959bc2c9d50a7a982264401a"
+      },
+      "source-vault/easy-hindi/surah-016.json": {
+        "sameAsMain": true,
+        "sha256": "ff06652a01c3bd735841b633201237cc605143a84e7ade15162914ba1a3c08d5"
+      },
+      "source-vault/easy-hindi/surah-017.json": {
+        "sameAsMain": true,
+        "sha256": "9afab483b34820f82ed23e344d83062c224224b7816b07785715aeb73e5e087b"
+      },
+      "source-vault/easy-hindi/surah-018.json": {
+        "sameAsMain": true,
+        "sha256": "5a65616bdea2ec781a47c8efed4d5d21d38b27ef480d4ac4e98ed4105ba0c360"
+      },
+      "source-vault/easy-hindi/surah-019.json": {
+        "sameAsMain": true,
+        "sha256": "cc7df819799c4017169d4481fea2ec149d65fe77accee0a288a1e287bc0c1e38"
+      },
+      "source-vault/easy-hindi/surah-020.json": {
+        "sameAsMain": true,
+        "sha256": "fe1d749af83c6f7b6010cc14344852b03b66670052a76eb457afe46d8fc6de82"
+      },
+      "source-vault/easy-hindi/surah-021.json": {
+        "sameAsMain": true,
+        "sha256": "69f9b2d5c3f052ab251bac7151e6f49a0640a4e3f836bbab22392171731496a4"
+      },
+      "source-vault/easy-hindi/surah-022.json": {
+        "sameAsMain": true,
+        "sha256": "f842defed3f027f0d38a2487252aacd6233466f15fb636eb86551c498f73644c"
+      },
+      "source-vault/easy-hindi/surah-023.json": {
+        "sameAsMain": true,
+        "sha256": "00d70cb0c51731764a0b6a4d14a40781ed82f42d76ba0181cda2c8a581e73543"
+      },
+      "source-vault/easy-hindi/surah-024.json": {
+        "sameAsMain": true,
+        "sha256": "70297fd1bbc9d1f91c3ebef3089988a8c578eae5d72aeaf6d8210c3ca2ce2e44"
+      },
+      "source-vault/easy-hindi/surah-025.json": {
+        "sameAsMain": true,
+        "sha256": "ea8d5a3d57c400dd7bee625fc8dc6335a40f5bd91262fcb0d74247fb31be2207"
+      },
+      "source-vault/easy-hindi/surah-026.json": {
+        "sameAsMain": true,
+        "sha256": "9920b6a3a7b908f64ac1e453076d6634249a7d7053fbc900233592ad13ca33d4"
+      },
+      "source-vault/easy-hindi/surah-027.json": {
+        "sameAsMain": true,
+        "sha256": "b2d6fa09b8fde9cb3b45f573d78fdbc012b65f2c9e792dcfc54969fefc463439"
+      },
+      "source-vault/easy-hindi/surah-028.json": {
+        "sameAsMain": true,
+        "sha256": "df53dd04e32d185dc3df4c9eb8adf9cd3efb03eb9354e438355edbc992eff17a"
+      },
+      "source-vault/easy-hindi/surah-029.json": {
+        "sameAsMain": true,
+        "sha256": "aafd78ae640f08f07953e21a70cbbc60f56ab3e5eb643c318d22efb064e310dd"
+      },
+      "source-vault/easy-hindi/surah-030.json": {
+        "sameAsMain": true,
+        "sha256": "9c92c85706f43b56cbcb68e7d5f72df0f0a73d67636dc17894f45addbafc7114"
+      },
+      "source-vault/easy-hindi/surah-031.json": {
+        "sameAsMain": true,
+        "sha256": "e90e1013293a10c68d59ac8090b14ecd980b9c43372bc5ab3d18abbbdfb6dee5"
+      },
+      "source-vault/easy-hindi/surah-032.json": {
+        "sameAsMain": true,
+        "sha256": "25050ef0bce9da48dd8905606e112637e56d884f8eac5158388aeebd645ef99c"
+      },
+      "source-vault/easy-hindi/surah-033.json": {
+        "sameAsMain": true,
+        "sha256": "8f3f7dadc1b4b3902e3e47e6c5df149e5d8c55c8eff9aa0ffb7ff5fac4d38db3"
+      },
+      "source-vault/easy-hindi/surah-034.json": {
+        "sameAsMain": true,
+        "sha256": "79628ed6ca4033934148ebf027798b268d2718392e0e88b32bbea94703e6f0af"
+      },
+      "source-vault/easy-hindi/surah-035.json": {
+        "sameAsMain": true,
+        "sha256": "2646eed7081ed1b2fdc80aa8ab60488d6fe04a5458b122ee5dc7081b84daa397"
+      },
+      "source-vault/easy-hindi/surah-036.json": {
+        "sameAsMain": true,
+        "sha256": "563046343d2e2c67778d62656475b68d85a54a6245f36214f8ef49b7d4ef3589"
+      },
+      "source-vault/easy-hindi/surah-037.json": {
+        "sameAsMain": true,
+        "sha256": "f07fdce692505040785fcaad3d61c37e8422f310515bb8ecc64f8c3a0def5a75"
+      },
+      "source-vault/easy-hindi/surah-038.json": {
+        "sameAsMain": true,
+        "sha256": "6047aed0cbde3ddae95c0ea57fcab3ea9f9520ab04078a38c075c4da0df91091"
+      },
+      "source-vault/easy-hindi/surah-039.json": {
+        "sameAsMain": true,
+        "sha256": "380068f6f4792c5a26d033c780445a42bacff54df11372963e3e7ff5dd53e595"
+      },
+      "source-vault/easy-hindi/surah-040.json": {
+        "sameAsMain": true,
+        "sha256": "a51189d51207c8a21ee5758637bbe823335b9dec13e028364cd77a942c1d3816"
+      },
+      "source-vault/easy-hindi/surah-041.json": {
+        "sameAsMain": true,
+        "sha256": "43f963d8f618be719cd4f5f0a090ad00210b7fd7baa75e55b26e13d82e5d7324"
+      },
+      "source-vault/easy-hindi/surah-042.json": {
+        "sameAsMain": true,
+        "sha256": "e600113f6196ea25353cc07916c41d3f9d8e8e6b70432b5c4252c4d337232d6e"
+      },
+      "source-vault/easy-hindi/surah-043.json": {
+        "sameAsMain": true,
+        "sha256": "f30b419c834935458029085fe17793a4b2cc2285685927c61ab4a3f1bbfd9004"
+      },
+      "source-vault/easy-hindi/surah-044.json": {
+        "sameAsMain": true,
+        "sha256": "bb9a563839feeba3de76079b2609cf42c605127c4954a568fbfe5e5ab42e418a"
+      },
+      "source-vault/easy-hindi/surah-045.json": {
+        "sameAsMain": true,
+        "sha256": "c17022e9e79e9cf13a2976b48d80e31ed24320aed31cf41c21b984535f773eaa"
+      },
+      "source-vault/easy-hindi/surah-046.json": {
+        "sameAsMain": true,
+        "sha256": "62c9888bf1addb04aac01e1d6e837abaaea315089809fd8069229b6541535010"
+      },
+      "source-vault/easy-hindi/surah-047.json": {
+        "sameAsMain": true,
+        "sha256": "ed7641ac8fb4e5ab151a42eac316fb02492e369ef6eedb59113f05cd3268c432"
+      },
+      "source-vault/easy-hindi/surah-048.json": {
+        "sameAsMain": true,
+        "sha256": "5421d09d2647cf0c61adce15d1374d4135e3d77a213df29ed4dbd621c008be6e"
+      },
+      "source-vault/easy-hindi/surah-049.json": {
+        "sameAsMain": true,
+        "sha256": "cd54afeeae0cfc065705e20cde3eee45877aff3fef662ca6f8dcb5869f43d1bc"
+      },
+      "source-vault/easy-hindi/surah-050.json": {
+        "sameAsMain": true,
+        "sha256": "18f96558b19f292b10f84407cfbc9056e82ea4dff61bd8f4652002ad7f000aa0"
+      },
+      "source-vault/easy-hindi/surah-067.json": {
+        "sameAsMain": true,
+        "sha256": "20d7c206fd7061a1a1427a997d7365582a82c1ac05c231244ce5e2c94fbbbfb8"
+      },
+      "source-vault/easy-hindi/surah-068.json": {
+        "sameAsMain": true,
+        "sha256": "bb3a5759e7694b162b23cc7081276086817400864fa29b65ea48281eaa510871"
+      },
+      "source-vault/easy-hindi/surah-069.json": {
+        "sameAsMain": true,
+        "sha256": "052b2c586bbca0a918912c5b47b307f175c8220aba2fa78c8975e0736d904fb2"
+      },
+      "source-vault/easy-hindi/surah-070.json": {
+        "sameAsMain": true,
+        "sha256": "45b8e5e7dd165f3bfce5bbc309f1f5f4be205183e74a5d147fa76b1843f600b7"
+      },
+      "source-vault/easy-hindi/surah-071.json": {
+        "sameAsMain": true,
+        "sha256": "c85ae4c22bfa4971edf1fe6b2fc6dc248596f463a6789b71849c9c3d9122f7dc"
+      },
+      "source-vault/easy-hindi/surah-072.json": {
+        "sameAsMain": true,
+        "sha256": "eac88813d9003e1e3344dc7548dd7fde512cda9df50e80a9a1bb4bad027ff28f"
+      },
+      "source-vault/easy-hindi/surah-073.json": {
+        "sameAsMain": true,
+        "sha256": "2baa0861767969aaa5b9de2f97aed3aede22e0d4a8be00ab308f26eabbf8747f"
+      },
+      "source-vault/easy-hindi/surah-074.json": {
+        "sameAsMain": true,
+        "sha256": "c87fb425e49d13bc121f8d0d6d8e9191c296b0e9cf746146eb9db766c5a3f26e"
+      },
+      "source-vault/easy-hindi/surah-075.json": {
+        "sameAsMain": true,
+        "sha256": "593bc26b1482542059ac516f418c924e026f9fb1a81e041c27e29dc3bc4663d0"
+      },
+      "source-vault/easy-hindi/surah-076.json": {
+        "sameAsMain": true,
+        "sha256": "b330533a2ed022a968c0e0d82c4ced03d5258d82a04943e496ad702e93a09888"
+      },
+      "source-vault/easy-hindi/surah-077.json": {
+        "sameAsMain": true,
+        "sha256": "ab0cf74548fc66441fa9708a13b45951d1afb3e7d2be93e9bfcbaf99ec277af6"
+      },
+      "source-vault/easy-hindi/surah-078.json": {
+        "sameAsMain": true,
+        "sha256": "fe9b8492bb2a0fc17fb97b02fd5930f3b35cd1ce5cc2a59f4503bb8a9e5949bb"
+      },
+      "source-vault/easy-hindi/surah-079.json": {
+        "sameAsMain": true,
+        "sha256": "218412bf18498172d01dedd74c66dc1a0b41fc574da05b6573c7bdbd18938b3a"
+      },
+      "source-vault/easy-hindi/surah-080.json": {
+        "sameAsMain": true,
+        "sha256": "116d451425e879546a3e55af06b83a1954595e6c93396cbc9514856e5448b039"
+      },
+      "source-vault/easy-hindi/surah-081.json": {
+        "sameAsMain": true,
+        "sha256": "2ffab6b04fb1c8f447dbaf0c4d209d762a9c568497ae1c45bf6c2549f417334a"
+      },
+      "source-vault/easy-hindi/surah-082.json": {
+        "sameAsMain": true,
+        "sha256": "06b0afdff2c44b3a696441da19dfb709060cdf64497661c923ce7655abd233be"
+      },
+      "source-vault/easy-hindi/surah-083.json": {
+        "sameAsMain": true,
+        "sha256": "e89717144e81e3fca8b94e015a674e5878e9b7995c5ccbd709228629ecbb4010"
+      },
+      "source-vault/easy-hindi/surah-084.json": {
+        "sameAsMain": true,
+        "sha256": "735545c3e703467a29f50a15b2ac710ada5407bd0861a16ce58b5cf5a93edd44"
+      },
+      "source-vault/easy-hindi/surah-085.json": {
+        "sameAsMain": true,
+        "sha256": "eb347e3b028498c1da5a874fd03c06ecee0dc6d24ad48284625f04302ad5cfe9"
+      },
+      "source-vault/easy-hindi/surah-086.json": {
+        "sameAsMain": true,
+        "sha256": "056818ff088939b3ae1c26685cbd4cd659c598a12436a0d0f4c7329c180ca663"
+      },
+      "source-vault/easy-hindi/surah-087.json": {
+        "sameAsMain": true,
+        "sha256": "ad08f4d12f3bfcbe2064bf06b0a009e39adecc9f60730c18f68c72fdd0412c66"
+      },
+      "source-vault/easy-hindi/surah-088.json": {
+        "sameAsMain": true,
+        "sha256": "d143561eb5edd311219d3d9763c2181ef46355f6aa44cb6660045ecfb8569426"
+      },
+      "source-vault/easy-hindi/surah-089.json": {
+        "sameAsMain": true,
+        "sha256": "14761fbb03aa9cd0877e1c5ad9b693ce4692708f5bb87b22df4faf375e6c0672"
+      },
+      "source-vault/easy-hindi/surah-090.json": {
+        "sameAsMain": true,
+        "sha256": "f48cde73dcde5df43eaba82a5baa9f421b70c0999edbda768ba02b8cf353fc88"
+      },
+      "source-vault/easy-hindi/surah-091.json": {
+        "sameAsMain": true,
+        "sha256": "6f7bf7be364d001d6628edcb03c305c7dc3a3af1da115e30feae00768e9643ae"
+      },
+      "source-vault/easy-hindi/surah-092.json": {
+        "sameAsMain": true,
+        "sha256": "5f42eddcfb7dd1738e03ba33f6961f32406edfebe92856ac9467b3346e31cc36"
+      },
+      "source-vault/easy-hindi/surah-093.json": {
+        "sameAsMain": true,
+        "sha256": "0ddb46507c3095863e294cf61c9ea581312d5c6d7929d367b776064442e510fa"
+      },
+      "source-vault/easy-hindi/surah-094.json": {
+        "sameAsMain": true,
+        "sha256": "47793b0bd4acc51465f71be4d4bff7a7b2ae9f8e9653bf6a172ce4f137ec246b"
+      },
+      "source-vault/easy-hindi/surah-095.json": {
+        "sameAsMain": true,
+        "sha256": "38c11b8604937693a4a8fc97027011224550dde4066d0bd46aa7e79b9099d7d6"
+      },
+      "source-vault/easy-hindi/surah-096.json": {
+        "sameAsMain": true,
+        "sha256": "c90daaf5794ad37392b158d2f510584c5cdb0cd565e655427c9722564e71218f"
+      },
+      "source-vault/easy-hindi/surah-097.json": {
+        "sameAsMain": true,
+        "sha256": "da533a338fc639c8ac737aeb3359d88f16bc89820c0eaa7d89864085e79ccbde"
+      },
+      "source-vault/easy-hindi/surah-098.json": {
+        "sameAsMain": true,
+        "sha256": "31a78c5207a52926524a066d879ec50b3785a59cf8f1ed339f78d62652c4f8e1"
+      },
+      "source-vault/easy-hindi/surah-099.json": {
+        "sameAsMain": true,
+        "sha256": "55c8913edd9a49d12ad7d3466060fd1c27ca4283eed1c5b4a65486555ae986d3"
+      },
+      "source-vault/easy-hindi/surah-100.json": {
+        "sameAsMain": true,
+        "sha256": "ab476bccb99704234d6a7b79398f028f654b7883d947693baf4b2f67554d56b3"
+      },
+      "source-vault/easy-hindi/surah-101.json": {
+        "sameAsMain": true,
+        "sha256": "9fe629b2f977591465e0f97e021e7b4ce9df4b87123f45cfd569f3a336d82369"
+      },
+      "source-vault/easy-hindi/surah-102.json": {
+        "sameAsMain": true,
+        "sha256": "e4f1ed6f094f08d328a7372dfca522becd0ce02a4aacf6e25cd5fea2e894d2cb"
+      },
+      "source-vault/easy-hindi/surah-103.json": {
+        "sameAsMain": true,
+        "sha256": "9c79b2efecef42b7a8998e37ef96c223ecb39a9c18802e3e59a9efb96d1ddc82"
+      },
+      "source-vault/easy-hindi/surah-104.json": {
+        "sameAsMain": true,
+        "sha256": "24f11f989cf167c77fa4ea7506a135c31b630bf50b49e1f79d35a8f68ef29520"
+      },
+      "source-vault/easy-hindi/surah-105.json": {
+        "sameAsMain": true,
+        "sha256": "408ef0c1e3dcae113c8be4935d24b7964d6aa83c4dbd784f8ed315a57c8e049b"
+      },
+      "source-vault/easy-hindi/surah-106.json": {
+        "sameAsMain": true,
+        "sha256": "017086bb6382ab358f733a16d03c3fbb23fde52408721227d557b3acc45f011d"
+      },
+      "source-vault/easy-hindi/surah-107.json": {
+        "sameAsMain": true,
+        "sha256": "5c89793181cd1585f1058ddf30e021fc7ada36a10262d130f6609156ff6d02c1"
+      },
+      "source-vault/easy-hindi/surah-108.json": {
+        "sameAsMain": true,
+        "sha256": "38522236fbef97ab2080329b6f34bc21b32baf5a381a86cd66a1cda810d07fe6"
+      },
+      "source-vault/easy-hindi/surah-109.json": {
+        "sameAsMain": true,
+        "sha256": "5cd591da0604d787321f5a2372c6aa8576889c018641e827d0f730a62c868218"
+      },
+      "source-vault/easy-hindi/surah-110.json": {
+        "sameAsMain": true,
+        "sha256": "92e7120b8e3de5fe186c170ba74ae64c93cd704ea4bffd7a90f47c3e6879cdba"
+      },
+      "source-vault/easy-hindi/surah-111.json": {
+        "sameAsMain": true,
+        "sha256": "0c0c890572ac6b5a2a0f553ede53fdbe840ee8900213ce1f20f709b99a672d99"
+      },
+      "source-vault/easy-hindi/surah-112.json": {
+        "sameAsMain": true,
+        "sha256": "727a64cbad19d09b6bd423b92356930831499bd5136403c21b43c8d82d4db87c"
+      },
+      "source-vault/easy-hindi/surah-113.json": {
+        "sameAsMain": true,
+        "sha256": "ff639ab35c8a1ebc3e256b5a6a910224a3bb86083fb8641935a8b806a3cf827a"
+      },
+      "source-vault/easy-hindi/surah-114.json": {
+        "sameAsMain": true,
+        "sha256": "1d44d12825da0113ce19b44bad9daa37b3b06ea5402fdc1b0599215f2137d09b"
+      }
+    }
+  },
+  "priorGeneratedRows": {
+    "app/src/main/assets/easy-hindi/051.json": {
+      "rowsCompared": 30,
+      "differences": []
+    },
+    "data/easy-hindi/051.json": {
+      "rowsCompared": 30,
+      "differences": []
+    }
+  },
+  "priorAssetsAnd25_26AuditBytePreservation": {
+    "filesCompared": 217,
+    "allIdentical": true,
+    "files": {
+      "app/src/main/assets/easy-hindi/002.json": true,
+      "app/src/main/assets/easy-hindi/003.json": true,
+      "app/src/main/assets/easy-hindi/004.json": true,
+      "app/src/main/assets/easy-hindi/005.json": true,
+      "app/src/main/assets/easy-hindi/006.json": true,
+      "app/src/main/assets/easy-hindi/007.json": true,
+      "app/src/main/assets/easy-hindi/008.json": true,
+      "app/src/main/assets/easy-hindi/009.json": true,
+      "app/src/main/assets/easy-hindi/010.json": true,
+      "app/src/main/assets/easy-hindi/011.json": true,
+      "app/src/main/assets/easy-hindi/012.json": true,
+      "app/src/main/assets/easy-hindi/013.json": true,
+      "app/src/main/assets/easy-hindi/014.json": true,
+      "app/src/main/assets/easy-hindi/015.json": true,
+      "app/src/main/assets/easy-hindi/016.json": true,
+      "app/src/main/assets/easy-hindi/017.json": true,
+      "app/src/main/assets/easy-hindi/018.json": true,
+      "app/src/main/assets/easy-hindi/019.json": true,
+      "app/src/main/assets/easy-hindi/020.json": true,
+      "app/src/main/assets/easy-hindi/021.json": true,
+      "app/src/main/assets/easy-hindi/022.json": true,
+      "app/src/main/assets/easy-hindi/023.json": true,
+      "app/src/main/assets/easy-hindi/024.json": true,
+      "app/src/main/assets/easy-hindi/025.json": true,
+      "app/src/main/assets/easy-hindi/026.json": true,
+      "app/src/main/assets/easy-hindi/027.json": true,
+      "app/src/main/assets/easy-hindi/028.json": true,
+      "app/src/main/assets/easy-hindi/029.json": true,
+      "app/src/main/assets/easy-hindi/030.json": true,
+      "app/src/main/assets/easy-hindi/031.json": true,
+      "app/src/main/assets/easy-hindi/032.json": true,
+      "app/src/main/assets/easy-hindi/033.json": true,
+      "app/src/main/assets/easy-hindi/034.json": true,
+      "app/src/main/assets/easy-hindi/035.json": true,
+      "app/src/main/assets/easy-hindi/036.json": true,
+      "app/src/main/assets/easy-hindi/037.json": true,
+      "app/src/main/assets/easy-hindi/038.json": true,
+      "app/src/main/assets/easy-hindi/039.json": true,
+      "app/src/main/assets/easy-hindi/040.json": true,
+      "app/src/main/assets/easy-hindi/041.json": true,
+      "app/src/main/assets/easy-hindi/042.json": true,
+      "app/src/main/assets/easy-hindi/043.json": true,
+      "app/src/main/assets/easy-hindi/044.json": true,
+      "app/src/main/assets/easy-hindi/045.json": true,
+      "app/src/main/assets/easy-hindi/046.json": true,
+      "app/src/main/assets/easy-hindi/047.json": true,
+      "app/src/main/assets/easy-hindi/048.json": true,
+      "app/src/main/assets/easy-hindi/049.json": true,
+      "app/src/main/assets/easy-hindi/050.json": true,
+      "app/src/main/assets/easy-hindi/067.json": true,
+      "app/src/main/assets/easy-hindi/068.json": true,
+      "app/src/main/assets/easy-hindi/069.json": true,
+      "app/src/main/assets/easy-hindi/070.json": true,
+      "app/src/main/assets/easy-hindi/071.json": true,
+      "app/src/main/assets/easy-hindi/072.json": true,
+      "app/src/main/assets/easy-hindi/073.json": true,
+      "app/src/main/assets/easy-hindi/074.json": true,
+      "app/src/main/assets/easy-hindi/075.json": true,
+      "app/src/main/assets/easy-hindi/076.json": true,
+      "app/src/main/assets/easy-hindi/077.json": true,
+      "app/src/main/assets/easy-hindi/078.json": true,
+      "app/src/main/assets/easy-hindi/079.json": true,
+      "app/src/main/assets/easy-hindi/080.json": true,
+      "app/src/main/assets/easy-hindi/081.json": true,
+      "app/src/main/assets/easy-hindi/082.json": true,
+      "app/src/main/assets/easy-hindi/083.json": true,
+      "app/src/main/assets/easy-hindi/084.json": true,
+      "app/src/main/assets/easy-hindi/085.json": true,
+      "app/src/main/assets/easy-hindi/086.json": true,
+      "app/src/main/assets/easy-hindi/087.json": true,
+      "app/src/main/assets/easy-hindi/088.json": true,
+      "app/src/main/assets/easy-hindi/089.json": true,
+      "app/src/main/assets/easy-hindi/090.json": true,
+      "app/src/main/assets/easy-hindi/091.json": true,
+      "app/src/main/assets/easy-hindi/092.json": true,
+      "app/src/main/assets/easy-hindi/093.json": true,
+      "app/src/main/assets/easy-hindi/094.json": true,
+      "app/src/main/assets/easy-hindi/095.json": true,
+      "app/src/main/assets/easy-hindi/096.json": true,
+      "app/src/main/assets/easy-hindi/097.json": true,
+      "app/src/main/assets/easy-hindi/098.json": true,
+      "app/src/main/assets/easy-hindi/099.json": true,
+      "app/src/main/assets/easy-hindi/100.json": true,
+      "app/src/main/assets/easy-hindi/101.json": true,
+      "app/src/main/assets/easy-hindi/102.json": true,
+      "app/src/main/assets/easy-hindi/103.json": true,
+      "app/src/main/assets/easy-hindi/104.json": true,
+      "app/src/main/assets/easy-hindi/105.json": true,
+      "app/src/main/assets/easy-hindi/106.json": true,
+      "app/src/main/assets/easy-hindi/107.json": true,
+      "app/src/main/assets/easy-hindi/108.json": true,
+      "app/src/main/assets/easy-hindi/109.json": true,
+      "app/src/main/assets/easy-hindi/110.json": true,
+      "app/src/main/assets/easy-hindi/111.json": true,
+      "app/src/main/assets/easy-hindi/112.json": true,
+      "app/src/main/assets/easy-hindi/113.json": true,
+      "app/src/main/assets/easy-hindi/114.json": true,
+      "data/easy-hindi/001.json": true,
+      "data/easy-hindi/002.json": true,
+      "data/easy-hindi/003.json": true,
+      "data/easy-hindi/004.json": true,
+      "data/easy-hindi/005.json": true,
+      "data/easy-hindi/006.json": true,
+      "data/easy-hindi/007.json": true,
+      "data/easy-hindi/008.json": true,
+      "data/easy-hindi/009.json": true,
+      "data/easy-hindi/010.json": true,
+      "data/easy-hindi/011.json": true,
+      "data/easy-hindi/012.json": true,
+      "data/easy-hindi/013.json": true,
+      "data/easy-hindi/014.json": true,
+      "data/easy-hindi/015.json": true,
+      "data/easy-hindi/016.json": true,
+      "data/easy-hindi/017.json": true,
+      "data/easy-hindi/018.json": true,
+      "data/easy-hindi/019.json": true,
+      "data/easy-hindi/020.json": true,
+      "data/easy-hindi/021.json": true,
+      "data/easy-hindi/022.json": true,
+      "data/easy-hindi/023.json": true,
+      "data/easy-hindi/024.json": true,
+      "data/easy-hindi/025.json": true,
+      "data/easy-hindi/026.json": true,
+      "data/easy-hindi/027.json": true,
+      "data/easy-hindi/028.json": true,
+      "data/easy-hindi/029.json": true,
+      "data/easy-hindi/030.json": true,
+      "data/easy-hindi/031.json": true,
+      "data/easy-hindi/032.json": true,
+      "data/easy-hindi/033.json": true,
+      "data/easy-hindi/034.json": true,
+      "data/easy-hindi/035.json": true,
+      "data/easy-hindi/036.json": true,
+      "data/easy-hindi/037.json": true,
+      "data/easy-hindi/038.json": true,
+      "data/easy-hindi/039.json": true,
+      "data/easy-hindi/040.json": true,
+      "data/easy-hindi/041.json": true,
+      "data/easy-hindi/042.json": true,
+      "data/easy-hindi/043.json": true,
+      "data/easy-hindi/044.json": true,
+      "data/easy-hindi/045.json": true,
+      "data/easy-hindi/046.json": true,
+      "data/easy-hindi/047.json": true,
+      "data/easy-hindi/048.json": true,
+      "data/easy-hindi/049.json": true,
+      "data/easy-hindi/050.json": true,
+      "data/easy-hindi/067.json": true,
+      "data/easy-hindi/068.json": true,
+      "data/easy-hindi/069.json": true,
+      "data/easy-hindi/070.json": true,
+      "data/easy-hindi/071.json": true,
+      "data/easy-hindi/072.json": true,
+      "data/easy-hindi/073.json": true,
+      "data/easy-hindi/074.json": true,
+      "data/easy-hindi/075.json": true,
+      "data/easy-hindi/076.json": true,
+      "data/easy-hindi/077.json": true,
+      "data/easy-hindi/078.json": true,
+      "data/easy-hindi/079.json": true,
+      "data/easy-hindi/080.json": true,
+      "data/easy-hindi/081.json": true,
+      "data/easy-hindi/082.json": true,
+      "data/easy-hindi/083.json": true,
+      "data/easy-hindi/084.json": true,
+      "data/easy-hindi/085.json": true,
+      "data/easy-hindi/086.json": true,
+      "data/easy-hindi/087.json": true,
+      "data/easy-hindi/088.json": true,
+      "data/easy-hindi/089.json": true,
+      "data/easy-hindi/090.json": true,
+      "data/easy-hindi/091.json": true,
+      "data/easy-hindi/092.json": true,
+      "data/easy-hindi/093.json": true,
+      "data/easy-hindi/094.json": true,
+      "data/easy-hindi/095.json": true,
+      "data/easy-hindi/096.json": true,
+      "data/easy-hindi/097.json": true,
+      "data/easy-hindi/098.json": true,
+      "data/easy-hindi/099.json": true,
+      "data/easy-hindi/100.json": true,
+      "data/easy-hindi/101.json": true,
+      "data/easy-hindi/102.json": true,
+      "data/easy-hindi/103.json": true,
+      "data/easy-hindi/104.json": true,
+      "data/easy-hindi/105.json": true,
+      "data/easy-hindi/106.json": true,
+      "data/easy-hindi/107.json": true,
+      "data/easy-hindi/108.json": true,
+      "data/easy-hindi/109.json": true,
+      "data/easy-hindi/110.json": true,
+      "data/easy-hindi/111.json": true,
+      "data/easy-hindi/112.json": true,
+      "data/easy-hindi/113.json": true,
+      "data/easy-hindi/114.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/README.md": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/base-cases.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j25-a-review.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j25-b-review.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j25-c-review.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-a-review.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-b-cross-review-a.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-b-cross-review-c.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-b-review.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-c-cross-review-b.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-c-cross-review-root.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-c-review.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-c-technical-review.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/j26-root-review.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/literal-cases.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/note-cases.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/quran-final-scope.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/reverse-cases.json": true,
+      "docs/easy-hindi-reviews/juz-25-26-review/verification.json": true,
+      "app/src/main/assets/fatiha-hindi.json": true,
+      "source-vault/tanzil/quran-data.js": true,
+      "source-vault/tanzil/quran-uthmani.txt": true
+    }
+  },
+  "nativeTestReview": {
+    "before": 81,
+    "after": 87,
+    "removed": [],
+    "added": [
+      "juzTwentySevenAndEightHindiTouchScopeKeepsBothBoundaries",
+      "juzTwentySevenAndEightIndependentHindiReverseTargetsAtBothWidths",
+      "juzTwentySevenAndEightOpeningBismillahKeepsFourExactWordMeanings",
+      "juzTwentySevenAndEightReviewedLiteralTargetsStayExactAtBothWidths",
+      "juzTwentySevenAndEightReviewedWordMeaningsAreVisibleAtBothWidths",
+      "juzTwentySevenAndTwentyEightBidirectionalWordTaps"
+    ],
+    "changedExisting": [
+      "juzTwentyFiveAndSixHindiTouchScopeKeepsBothBoundaries",
+      "juzTwentyOneAndTwentyTwoUsePreciseHindiTouchesWithinTanzilBoundaries",
+      "juzTwentyToThirtyKeepsCompleteHindiMeanings"
+    ],
+    "unchangedExisting": 78,
+    "api35": true,
+    "nativeGraphics": true,
+    "reviewedGuarantees": [
+      "Tanzil boundary-driven 399+137 ayahs and 2528+2618 body words; both 360 and 510 px.",
+      "Exhaustive traversal requires visible Hindi ownership, nonempty base/context/notes for every Arabic word, exact selected spans and exact Arabic IDs.",
+      "All meaningful Hindi targets are traversed in collapsed and expanded layouts; a fresh callback with the correct primary owner is required after every gesture.",
+      "Independent reverse fixtures define expected word IDs directly, and tap/hold plus both layouts are checked separately.",
+      "Independent literal fixtures compare the full selected visible-character set.",
+      "Independent note fixtures verify displayed base/context/note values.",
+      "All fifteen 52–66 openings have four Bismillah words, exact shared/nonshared highlights, both widths/layouts and fresh reverse callbacks."
+    ]
+  },
+  "pythonGateReview": "The six inherited/new 27–28 gates preserve prior test classes and add source-aware full-row regeneration comparison in memory, canonical scope totals, every source override, every runtime/export popup and exact Hindi ownership. The new gate asserts 1784 literal / 941 note / 1421 reverse cases and all remain within the Tanzil boundaries.",
+  "observedExistingPythonRun": {
+    "log": "/tmp/q2728-resumed-data-tests.log",
+    "tests": 73,
+    "pass": true,
+    "structuralValidation": {
+      "check": "STRUCTURE_ONLY_NOT_SCHOLARLY_APPROVAL",
+      "ayahs": 6229,
+      "expectedAyahs": 6229,
+      "missingAyahs": 0,
+      "clauses": 9348,
+      "groups": 75825,
+      "pendingClauses": 0,
+      "readyForStructuralRelease": true
+    },
+    "rerunByReviewer": false
+  },
+  "manifestReview": {
+    "app/src/main/assets/easy-hindi/manifest.json": {
+      "version": "1.3.21",
+      "prior25And26MetadataExact": true,
+      "allEarlierMetadataPreserved": true,
+      "allEarlierStatusMarkersPreserved": true,
+      "removedMetadataKeys": [],
+      "latestAudit": {
+        "date": "2026-12-06",
+        "juzRange": [
+          27,
+          28
+        ],
+        "firstRef": "51:31",
+        "lastRef": "66:12",
+        "ayahCount": 536,
+        "wordCount": 5146,
+        "openingWordCount": 60,
+        "method": "CONTINUED_VERSE_AND_WORD_REVIEW_WITH_INPUT_HASH_CONTINUITY_AND_BIDIRECTIONAL_NATIVE_ANDROID_TAPS",
+        "comparisonSources": [
+          "Tanzil Uthmani 1.1",
+          "Tanzil ur.jalandhry",
+          "Archived QuranEnc Hindi Al-Omari and English Saheeh",
+          "Quranic Arabic Corpus and original Arabic tafsir (targeted checks)"
+        ],
+        "independentReviewOfLatestChanges": true,
+        "report": "docs/easy-hindi-reviews/juz-27-28-focused-audit-2026-12-06/README.md"
+      },
+      "sha256": "19208b089a407ba841c9b21fee224aa534117b0237000f0a80f7435ca03c9578"
+    },
+    "data/easy-hindi/manifest.json": {
+      "version": "1.3.21",
+      "prior25And26MetadataExact": true,
+      "allEarlierMetadataPreserved": true,
+      "allEarlierStatusMarkersPreserved": true,
+      "removedMetadataKeys": [],
+      "latestAudit": {
+        "date": "2026-12-06",
+        "juzRange": [
+          27,
+          28
+        ],
+        "firstRef": "51:31",
+        "lastRef": "66:12",
+        "ayahCount": 536,
+        "wordCount": 5146,
+        "openingWordCount": 60,
+        "method": "CONTINUED_VERSE_AND_WORD_REVIEW_WITH_INPUT_HASH_CONTINUITY_AND_BIDIRECTIONAL_NATIVE_ANDROID_TAPS",
+        "comparisonSources": [
+          "Tanzil Uthmani 1.1",
+          "Tanzil ur.jalandhry",
+          "Archived QuranEnc Hindi Al-Omari and English Saheeh",
+          "Quranic Arabic Corpus and original Arabic tafsir (targeted checks)"
+        ],
+        "independentReviewOfLatestChanges": true,
+        "report": "docs/easy-hindi-reviews/juz-27-28-focused-audit-2026-12-06/README.md"
+      },
+      "sha256": "19208b089a407ba841c9b21fee224aa534117b0237000f0a80f7435ca03c9578"
+    }
+  },
+  "sourceRuntimeExportComparison": {
+    "paras": [
+      {
+        "start": "51:31",
+        "stopExclusive": "58:1",
+        "ayahs": 399,
+        "bodyWords": 2528,
+        "openingWords": 24,
+        "comparedRows": 399
+      },
+      {
+        "start": "58:1",
+        "stopExclusive": "67:1",
+        "ayahs": 137,
+        "bodyWords": 2618,
+        "openingWords": 36,
+        "comparedRows": 137
+      }
+    ],
+    "ayahs": 536,
+    "bodyWords": 5146,
+    "phraseGroups": 0,
+    "unownedMeaningfulCharacters": 0,
+    "explicitSourceMeaningFieldsCompared": 6003,
+    "errors": [],
+    "checks": "Full Hindi, summaries, exact primary/shared character owners, every canonical Arabic token, all runtime/export base/context/notes, all explicit source word meanings, and final manifest source/runtime SHA-256 values agree."
+  },
+  "fixtures": {
+    "literal-cases.json": {
+      "count": 1784,
+      "expectedCount": 1784,
+      "refs": 458,
+      "outOfScope": [],
+      "sha256": "9c1d368b18a9bca79cbac648ff815a6b38ed6f7331f62c93591a14db79fa8b76"
+    },
+    "note-cases.json": {
+      "count": 941,
+      "expectedCount": 941,
+      "refs": 368,
+      "outOfScope": [],
+      "sha256": "943105ad5f375c90d5ee1f41e8459a9c2b2eb14a4c8576b505fd10f6f42b13ee"
+    },
+    "reverse-cases.json": {
+      "count": 1421,
+      "expectedCount": 1421,
+      "refs": 412,
+      "outOfScope": [],
+      "sha256": "fdf1995a82d10ce5c2f384bba25124915f0324d566740fefaed60d85a9db2058"
+    }
+  },
+  "workflowPathFilters": {
+    "push": true,
+    "pull_request": true
+  },
+  "inputSha256": {
+    "app/src/main/java/com/aaris/quran/QuranText.java": "e8e93620ab965005c49d7b1a346d0baa34e8d532c2b358ae84d1433850794fd5",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "eb452c30ae0ee4e510389b0da2c3d3306d26e00706456067e24ce481093a38a5",
+    ".github/workflows/verify-offline-content.yml": "1354d0f7d0826fed301e3cbff806229744644e7ff7a8004fbc9d6c782b9b12f3",
+    "tools/build_easy_hindi.py": "99211abf7a56274b9e4e4fc86595f91385b7864e1784cd730f21a07fd09004d7",
+    "tools/test_easy_hindi_validation.py": "feada96d1e606d4ccaa0ca7d02e54e5a257843340b58b49ba8ab36760d2a69f7",
+    "source-vault/tanzil/quran-data.js": "aaf95d1dee4e7fa66f6d1fc6d08ecabdda334b424772ad128788bb06b6f6d66e",
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f"
+  },
+  "sourceSha256": {
+    "source-vault/easy-hindi/surah-051.json": "253c0b6a5ae09054da68349b944d7c95fd1d8c82ba614e17dd21694364e1b6b6",
+    "source-vault/easy-hindi/surah-052.json": "ece13ecb0fb4973be008bad898f553825f8c91507d9abdd81553c79c565bd7b9",
+    "source-vault/easy-hindi/surah-053.json": "83c131325abc605e05cf7a3bf73267b76fb1c9629bea944f6360d1263e408965",
+    "source-vault/easy-hindi/surah-054.json": "956ce369e3be2321f32a97b66ea3f89bb1530727a0498b967892f491eccba19b",
+    "source-vault/easy-hindi/surah-055.json": "843ec668cf2c4e88401a4b90a9bbf156892d12cb24b6251de0f28c64be928c56",
+    "source-vault/easy-hindi/surah-056.json": "751002ebd259b7fa59b1333a5c93983c181eee116413f7ef3cdae5ec26a81923",
+    "source-vault/easy-hindi/surah-057.json": "a831f7962d451c3a3abfaec81dc6ae0ab5d984bf24007b873709b44cf7eef851",
+    "source-vault/easy-hindi/surah-058.json": "3a61a912944bcf47d7ec086388273992d0d86ebba4d07955c1ad47fabfeaf5a2",
+    "source-vault/easy-hindi/surah-059.json": "90bde65f76b415d6cacdcec38502bd8f7f6051cfe35b30e713135222c7d17bc9",
+    "source-vault/easy-hindi/surah-060.json": "a275c40c19dfd0d45e248926cb10a659f8b0e832ff815e11acfb5b50125b38e8",
+    "source-vault/easy-hindi/surah-061.json": "0ab1f8b7716bf2644f3f194a8c89af0ffab8f13b2ba04c914fb3575deff1d331",
+    "source-vault/easy-hindi/surah-062.json": "07ebb5d57249b048402ca102bf8ff014d2edd6cecb2cd6151c7c39855d4629e7",
+    "source-vault/easy-hindi/surah-063.json": "64c56c581cd4c983c5903599bf5885b99de9306ebe409a6ea23a7afbfd30c5be",
+    "source-vault/easy-hindi/surah-064.json": "2e83d804ade0a72aea6f2efbd9ede088ee5b08728d861e71b4d4f74e5a5114d7",
+    "source-vault/easy-hindi/surah-065.json": "511f040c7492d2d64b798d89ba0053641199b2581dfff91c6e8ca6999324afaa",
+    "source-vault/easy-hindi/surah-066.json": "d5fc3704593a754f3bd348c874145aeb70324750ab177b41ea69b05f84e55414"
+  },
+  "runtimeSha256": {
+    "app/src/main/assets/easy-hindi/051.json": "f992e6f2108034b01266a272d5e2de47d4c35f0fed81566b681c94ba8306a635",
+    "app/src/main/assets/easy-hindi/052.json": "c1f3ae7c36b7e93ff1332051d4b7c3c10fb7702f775cd735ea1db3bdf5b188e8",
+    "app/src/main/assets/easy-hindi/053.json": "cb7a456f1044d12c8a53672581d41b17034f416295901c7948305a642d01f831",
+    "app/src/main/assets/easy-hindi/054.json": "7b92d7079ed4682f6c0033cc4f55a4f752836637bbb19803bb58289cf2575156",
+    "app/src/main/assets/easy-hindi/055.json": "52179eead05afaa620e8b5e0ce15a56efbae420f0c3e8f6b1b49fb9d294b7b21",
+    "app/src/main/assets/easy-hindi/056.json": "f492fabb731d56e0359bb9ecdb9f0453b47e4b0ac24c289c68196aa418ac3f5c",
+    "app/src/main/assets/easy-hindi/057.json": "748c6d65be0253e87365af8bed112bb6e2ca75f390a1dbc0b41622708da6e365",
+    "app/src/main/assets/easy-hindi/058.json": "98612bf66d782228d2dda72a899910257a737d1fed6ca2b75b3ab15a4f70a167",
+    "app/src/main/assets/easy-hindi/059.json": "ca974dba239fe29841331d836046981891620b8373c990fc969a015ef60bb0e7",
+    "app/src/main/assets/easy-hindi/060.json": "cf252f309f46d70336cceefbeb89773b4c92599416a5a569d76d35efbfe3e164",
+    "app/src/main/assets/easy-hindi/061.json": "db21a539c86add52675b01d8515186f0ac0a1da8c37567c1bd049cfd6a7775ba",
+    "app/src/main/assets/easy-hindi/062.json": "777c4f4221a7f26d7881dadce46fb0da0abff37ff6b3f5fb1322ea2a29c4e93b",
+    "app/src/main/assets/easy-hindi/063.json": "b6fec44025d61220755e5045150196a66f8c50275ec9efdbece319d787c2da4e",
+    "app/src/main/assets/easy-hindi/064.json": "034277d4e88d3ac9d42d84f112d475d68be9ab30e41a2c25b57abba1ae9ded56",
+    "app/src/main/assets/easy-hindi/065.json": "78eeec8ec1d0438daa843aa8db5bd0c3109b02030677bcc97c977bd5eadc13fd",
+    "app/src/main/assets/easy-hindi/066.json": "809bccad48f7454c7a824ee1797c1d63f513421ba9034322b95c80490d35ac75"
+  },
+  "exportSha256": {
+    "data/easy-hindi/051.json": "80642d4b9d381a5d619cb15df312a3201fe76634bae324ff27f2cbb71a89eaf6",
+    "data/easy-hindi/052.json": "ad0494e574a4ad87409d4b8bf7be64e62c3c95b564d282c60af0cf58593a4fea",
+    "data/easy-hindi/053.json": "a9c4307b04764ff0552cf9a1fb93c7e41a3f535bbcea348ec6edc929192105f3",
+    "data/easy-hindi/054.json": "d902cb7a2807e5c523e37ef6f15c6729eb4fbc2e8511bd76a2c6be335fe77c2f",
+    "data/easy-hindi/055.json": "d42b76ca61ef63d4fea49e0a311a2269d495aa54efde3c585151fd4efc61fec4",
+    "data/easy-hindi/056.json": "6889df8b939c932e8434fcbc23f6b18a21fab83fb9779f09b35698533c98efad",
+    "data/easy-hindi/057.json": "2a0083baa7391afcb47c1a4106baac42c85bb48a2de9dcfe6782c20e0b3c91f7",
+    "data/easy-hindi/058.json": "243e6cc35e9219541ad5f5cbc40d9cd7325eb564c5ebae31d2b46903d980934b",
+    "data/easy-hindi/059.json": "528e412e3a2c730c8d8e8051e799cfe339b80d01be4d220207cc2afb9f294d23",
+    "data/easy-hindi/060.json": "7c8489cf2ba55cea41da75b39a8a7b4f74b1765b928202b6d527001adfd98530",
+    "data/easy-hindi/061.json": "c43c047f0b2861d1dfabb867ec20837e648ef41ad3125aa76cfd1609925d7c3c",
+    "data/easy-hindi/062.json": "519b0fdbab91c54c0be539489bb4e2f1ae5734186e1ec042da0a6a91dcdddc1c",
+    "data/easy-hindi/063.json": "3eb172987241e18cb033bce29ee1726a1bb58925d9b71921470fabdf69976823",
+    "data/easy-hindi/064.json": "64475ceda9d2f97b4046a367d5d0d1e6b7c80bdd7709b1509987d4461b9d1b18",
+    "data/easy-hindi/065.json": "b74683f53d33612e93268f251e2b78967d87d2b8eb558619f30f6761cf1203f2",
+    "data/easy-hindi/066.json": "18a839ddc6ca9c930532c11714f9f3ec60500d34ce1d59e61e93d8b321be4546"
+  },
+  "integrationStateAtInspection": {
+    "unmergedIndexPaths": [],
+    "readmeExists": false,
+    "note": "Parent is completing merge staging and final review documentation. These are integration tasks, not defects in the reviewed working-file data. Native full-suite and GitHub final gates remain owned by the parent; this static receipt does not claim their completion."
+  }
+}
