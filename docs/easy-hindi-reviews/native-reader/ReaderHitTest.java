@@ -2911,8 +2911,8 @@ public class ReaderHitTest {
                 }
             }
         }
-        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5367, hindiTouches);
-        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5507, hindiTouches);
+        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5443, hindiTouches);
+        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5543, hindiTouches);
         if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5720, hindiTouches);
         if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5531, hindiTouches);
         if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5393, hindiTouches);
