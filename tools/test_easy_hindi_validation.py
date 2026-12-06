@@ -194,7 +194,8 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertIn('भटकने का अर्थ अगली क्रिया में है', target[3])
         self.assertEqual(clause['wordMeanings']['15']['baseMeaning'], 'तो बेशक')
         self.assertIn('वह वाला सर्वनाम', clause['wordMeanings']['15']['teacherNote'])
-        self.assertNotIn('teacherNote', clause['wordMeanings']['16'])
+        self.assertEqual(clause['wordMeanings']['16']['contextMeaning'], 'भटक गया')
+        self.assertIn('भटक गया', clause['wordMeanings']['16']['teacherNote'])
 
     def test_juz_ten_has_word_meanings_and_no_unselectable_hindi_words(self):
         assets = ROOT / 'app/src/main/assets/easy-hindi'
@@ -740,8 +741,13 @@ class LearningMeaningRegression(unittest.TestCase):
         else:
             self.assertLessEqual(first, partner)
             self.assertGreaterEqual(last, partner)
-            self.assertEqual(token.get('meaningScope'), 'aligned_phrase')
-            self.assertEqual(token['contextMeaning'], token['groupMeaning'])
+            if token.get('meaningScope') == 'word':
+                self.assertEqual(token['baseMeaningScope'], 'word')
+                self.assertRegex(token['contextMeaning'], sense)
+                self.assertNotEqual(token['contextMeaning'], token['groupMeaning'])
+            else:
+                self.assertEqual(token.get('meaningScope'), 'aligned_phrase')
+                self.assertEqual(token['contextMeaning'], token['groupMeaning'])
             if token['baseMeaningScope'] == 'word':
                 self.assertRegex(token['baseMeaning'], sense)
             else:
