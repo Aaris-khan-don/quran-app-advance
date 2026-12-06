@@ -110,6 +110,18 @@ def fatiha_export(canonical):
             clause.setdefault('connector', None)
         row = {'ref': f'1:{number}', 'teacherSummary': FATIHA_SUMMARIES[number-1],
                'fullAyahEasy': ' '.join(c['clauseHindi'] for c in clauses), 'clauses': clauses}
+        # Fatiha is authored directly in the compact runtime format. Its fifth
+        # link field is the reviewed base meaning, just as in the other surahs.
+        # Carry it into the expanded export before enrichment removes compact
+        # fields; otherwise the export silently substitutes a generic lexicon.
+        word_meanings = {}
+        for clause in clauses:
+            word_meanings.update(copy.deepcopy(clause.get('wordMeanings', {})))
+            for link in clause['links']:
+                if link[0] == link[1] and len(link) >= 5:
+                    word_meanings.setdefault(str(link[0]), {})['baseMeaning'] = link[4]
+        if word_meanings:
+            row['wordMeanings'] = word_meanings
         enrich(row, canonical[row['ref']])
         check_row(row, canonical)
         item = expanded(row, canonical[row['ref']])
@@ -143,11 +155,19 @@ def main():
     canonical = canonical_words(ROOT)
     staged = []
     manifest = {
-        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.22',
+        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.23',
         'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': AYAH_COUNT,
         'newAyahCount': AUTHORED_AYAH_COUNT, 'surahRange': [SURAHS[0], SURAHS[-1]],
         'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_01_10_WORD_NOTE_FIXES_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_20_30_FULL_WORD_AND_NOTE_REVIEW_COMPLETED; JUZ_10_20_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_01_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_03_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_04_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_05_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_06_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_07_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_08_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; SURAH_31_FULL_WORD_TAP_REVIEW_COMPLETED; SURAH_32_FULL_WORD_TAP_REVIEW_COMPLETED; JUZ_13_14_FOCUSED_READER_REVIEW_COMPLETED; JUZ_15_16_FOCUSED_READER_REVIEW_COMPLETED; JUZ_17_20_FOCUSED_READER_REVIEW_COMPLETED; JUZ_25_26_FOCUSED_READER_REVIEW_COMPLETED; JUZ_27_28_FOCUSED_READER_REVIEW_COMPLETED; JUZ_29_30_FOCUSED_READER_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
         'latestAudit': {
+            'date': '2026-12-06', 'juzRange': [1, 2],
+            'status': 'IN_PROGRESS',
+            'firstRef': '1:1', 'lastRef': '2:252', 'ayahCount': 259,
+            'wordCount': 5101, 'openingWordCount': 4,
+            'method': 'THREE_SEQUENTIAL_CONTENT_REVIEW_PASSES_AND_TARGETED_NATIVE_READER_REGRESSIONS',
+            'report': 'docs/easy-hindi-reviews/juz-01-02-final-audit-2026-12-06/README.md'
+        },
+        'priorFocusedJuzTwentyNineThirtyAudit': {
             'date': '2026-12-06', 'juzRange': [29, 30],
             'firstRef': '67:1', 'lastRef': '114:6', 'ayahCount': 995,
             'wordCount': 4969, 'openingWordCount': 192,

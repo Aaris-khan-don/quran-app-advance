@@ -17,6 +17,7 @@ on:
       - 'source-vault/easy-hindi/**'
       - 'app/src/main/assets/easy-hindi/**'
       - 'docs/easy-hindi-reviews/native-reader/**'
+      - 'docs/easy-hindi-reviews/juz-01-02-final-audit-2026-12-06/**'
       - 'docs/easy-hindi-reviews/juz-23-24-review/**'
       - 'docs/easy-hindi-reviews/juz-25-26-review/**'
       - 'docs/easy-hindi-reviews/juz-29-30-review/**'
@@ -48,6 +49,7 @@ on:
       - 'source-vault/easy-hindi/**'
       - 'app/src/main/assets/easy-hindi/**'
       - 'docs/easy-hindi-reviews/native-reader/**'
+      - 'docs/easy-hindi-reviews/juz-01-02-final-audit-2026-12-06/**'
       - 'docs/easy-hindi-reviews/juz-23-24-review/**'
       - 'docs/easy-hindi-reviews/juz-25-26-review/**'
       - 'docs/easy-hindi-reviews/juz-29-30-review/**'
@@ -93,6 +95,7 @@ jobs:
         run: |
           set -euo pipefail
           work="$RUNNER_TEMP/native-reader"
+          python3 tools/build_content.py
           python3 docs/easy-hindi-reviews/native-reader/prepare.py --repo "$PWD" --workdir "$work"
           mvn -B --no-transfer-progress -f "$work/pom.xml" -Daaris.repo="$PWD" \
             -Dtest=ReaderHitTest test
@@ -154,6 +157,7 @@ jobs:
           python3 tools/build_content.py
           python3 tools/validate_easy_hindi.py
           python3 tools/test_easy_hindi_validation.py
+          python3 docs/easy-hindi-reviews/juz-01-02-final-audit-2026-12-06/verify.py
           python3 tools/prepare_open_hadith_data.py
           python3 tools/build_hadith.py --source build/generated/hadith-source
           ANDROID_JAR="${ANDROID_HOME:-}/platforms/android-35/android.jar"

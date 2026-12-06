@@ -6,6 +6,14 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.23 resolves the recovered **Para 1–2** Hindi audit across
+**1:1–7 and 2:1–252**: 259 ayahs and 5,101 Arabic body words. It corrects
+267 runtime word cards across 140 Baqarah ayahs and five Fatiha base meanings,
+twelve reverse Hindi targets, four full paragraphs and one summary. Hindi word
+details and Recall use the reviewed individual meanings; grouped selections
+retain every member. Imported source phrases keep their complete Arabic scope
+and attribution. [Final readings, changes and verification](easy-hindi-reviews/juz-01-02-final-audit-2026-12-06/README.md).
+
 Version 1.3.22 covers 995 ayahs in Juz 29 and 30, from 67:1 to 114:6. See the [word meanings, translation changes and exact tap checks](easy-hindi-reviews/juz-29-30-review/README.md).
 
 Version 1.3.21 completes the interrupted **Juz 27–28** review, **51:31–66:12**:
@@ -107,6 +115,11 @@ reading clauses, with connectors emphasized. Tap shows the teaching note.
 Long-press keeps the selection visible. A phrase is highlighted as a phrase
 when it has a single Hindi equivalent. A separately authored meaning or note
 for an individual word appears when that Arabic word is tapped.
+Opening details for a Hindi group retains all its Arabic members and their
+individual meanings. Recall and private notes open for a member only after
+that member is selected. Hindi details, word lists and Recall use the same
+reviewed Aaris word meaning with its attribution; imported source phrases are
+shown separately with their full Arabic range.
 
 Hindi order is independent of Arabic order. Repeated Hindi spans can point to
 one Arabic source group. Supplied connective grammar, punctuation and explicitly
@@ -128,7 +141,7 @@ behavior.
 | --- | --- |
 | `source-vault/easy-hindi/surah-002.json` through `surah-114.json` | Editable original Hindi, source ranges, manually authored alignments, summaries, glossary notes, and documented interpretation choices. One ayah per line. |
 | `app/src/main/assets/easy-hindi/002.json` through `114.json` | Compact Android runtime files, generated from the editable data. |
-| `app/src/main/assets/fatiha-hindi.json` | Existing accepted Al-Fatihah runtime asset, unchanged by this expansion. |
+| `app/src/main/assets/fatiha-hindi.json` | Al-Fatihah runtime asset, including its reviewed Hindi links, base meanings and notes. |
 | `data/easy-hindi/001.json` through `114.json` | Expanded JSON with canonical Arabic, Hindi tokens, link IDs, colors, base/context meanings, and teaching notes. |
 | `data/easy-hindi/manifest.json` | Coverage, source/runtime SHA-256 values, edition identity, and review status. |
 | `docs/easy-hindi-reviews/` | Dated source, language, and integration review records. |

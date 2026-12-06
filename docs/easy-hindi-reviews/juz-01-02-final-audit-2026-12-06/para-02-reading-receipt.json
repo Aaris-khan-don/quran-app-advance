@@ -1,0 +1,359 @@
+{
+  "scope": {
+    "firstRef": "2:142",
+    "lastRef": "2:252",
+    "ayahCount": 111,
+    "arabicWordCount": 2579,
+    "clauseCount": 381,
+    "hiSegmentCount": 2946
+  },
+  "reviewStatus": "COMPLETE_THREE_FINAL_FULL_READS_ON_UNCHANGED_CONTENT_AFTER_ALL_FIXES",
+  "priorChecklist": {
+    "count": 95,
+    "kinds": {
+      "word": 87,
+      "tap": 5,
+      "prohibition_note": 3
+    },
+    "resolved": 95
+  },
+  "changes": {
+    "authoredAyahs": 67,
+    "uniqueWordOrNoteRecords": 146,
+    "reversePrimaryTapChanges": 7,
+    "fullParagraphRefs": [
+      "2:196",
+      "2:210"
+    ],
+    "teacherSummaryRefs": [
+      "2:236"
+    ]
+  },
+  "finalSemanticScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+  "finalSourceWholeFileSha256AtRead": "229fe77a01cd805dfc00d8c88eab93fc02d55d7500af5acc026d9ae736721036",
+  "finalExportWholeFileSha256AtRead": "cddd28fa43f91c2313bc16cc1cbdf2677fdb08cb18a677f669e3a6dbdbed507a",
+  "additionalDiscoveryReads": [
+    "complete original paragraph/card/tap read against archived source translations",
+    "complete post-initial-fix card read that produced delta2–delta4; final three passes started after those fixes and delta5 summary"
+  ],
+  "targetedFinalNoteRereads": 3,
+  "actualShippedScopeMatchesPinnedFinal": true,
+  "candidateSourceRowsMatchIntegratedSource": true,
+  "nativeAndroidExecutionPerformed": false,
+  "primaryReferences": [
+    "source-vault/translations/hindi_omari.json",
+    "source-vault/translations/english_saheeh.json",
+    "source-vault/translations/urdu_jalandhari.json",
+    "https://corpus.quran.com/treebank.jsp?chapter=2&verse=204&token=17",
+    "https://corpus.quran.com/grammar.jsp?chapter=2&verse=236",
+    "https://corpus.quran.com/grammar.jsp?chapter=2&verse=159",
+    "https://corpus.quran.com/grammar.jsp?chapter=2&verse=181",
+    "https://corpus.quran.com/grammar.jsp?chapter=2&verse=185",
+    "https://corpus.quran.com/grammar.jsp?chapter=2&verse=209",
+    "https://corpus.quran.com/grammar.jsp?chapter=2&verse=211",
+    "https://corpus.quran.com/grammar.jsp?chapter=2&verse=213"
+  ],
+  "independentPeerReview": {
+    "agent": "/root/para1_content",
+    "coverage": "All 146 unique changed word/card records across 67 ayahs; all seven changed tap targets; changed full paragraphs 2:196 and 2:210; teacher summary 2:236",
+    "sources": "Full Arabic, archived Saheeh, current Hindi paragraphs and notes; archived Omari for changed paragraphs/summary",
+    "finalDelta7Present": true,
+    "concreteErrorsFound": []
+  },
+  "scopeHashRecipe": {
+    "source": "data/easy-hindi/002.json rows [141:252], retaining every field and key order",
+    "algorithm": "SHA-256 of (json.dumps(rows, ensure_ascii=False, indent=2) + newline).encode(UTF-8); no key sorting"
+  },
+  "workSessionIntermediates": "Candidate and delta JSON files were temporary integration inputs; their accepted changes are fully recorded in changes.json.",
+  "initialFocusedPasses": [
+    {
+      "pass": "final1",
+      "firstRef": "2:142",
+      "lastRef": "2:252",
+      "ayahCount": 111,
+      "wordCount": 2579,
+      "clauseCount": 381,
+      "sha256": "1e28b8d8c5ec26cf535198e9046086037dd82072b9992970ed713ced82274d71",
+      "sourceSha256": "435a76eb6b356ad472cdac4d453a297b050c430a538f77c70c278eea8cccd659",
+      "exportSha256": "db45d3f49590fd26b8c43e00344abea9e63d2ba14dea76eb7f9a0aa6f1c0b347",
+      "status": "completed",
+      "fieldsRead": [
+        "fullAyahEasy",
+        "all Arabic tokens",
+        "baseMeaning",
+        "contextMeaning"
+      ],
+      "batches": [
+        [
+          142,
+          153
+        ],
+        [
+          154,
+          169
+        ],
+        [
+          170,
+          181
+        ],
+        [
+          182,
+          193
+        ],
+        [
+          194,
+          205
+        ],
+        [
+          206,
+          219
+        ],
+        [
+          220,
+          229
+        ],
+        [
+          230,
+          237
+        ],
+        [
+          238,
+          252
+        ]
+      ],
+      "reviewedFieldsSha256": "f63b7c3b938d8d350fc6f39a62bafc4d3aa4a2cf0d443deba4bd5b9ef4bc1c12",
+      "finalExportFieldsSha256": "f63b7c3b938d8d350fc6f39a62bafc4d3aa4a2cf0d443deba4bd5b9ef4bc1c12",
+      "issuesFound": [],
+      "note": "Actual sequential semantic reading. The snapshot already contains the final 2:236 summary. Later note-only refinements do not change the cards or paragraph fields reviewed here.",
+      "finalScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+      "projectionSerialization": "JSON UTF-8, ensure_ascii=False, sort_keys=True, compact separators; ref/fullAyahEasy/clauseId/all token id,text,baseMeaning,contextMeaning"
+    },
+    {
+      "pass": "final2",
+      "firstRef": "2:142",
+      "lastRef": "2:252",
+      "ayahCount": 111,
+      "wordCount": 2579,
+      "clauseCount": 381,
+      "sha256": "1e28b8d8c5ec26cf535198e9046086037dd82072b9992970ed713ced82274d71",
+      "sourceSha256": "435a76eb6b356ad472cdac4d453a297b050c430a538f77c70c278eea8cccd659",
+      "exportSha256": "db45d3f49590fd26b8c43e00344abea9e63d2ba14dea76eb7f9a0aa6f1c0b347",
+      "status": "completed_with_four_note_refinements_reread_three_times",
+      "fieldsRead": [
+        "fullAyahEasy",
+        "teacherSummary",
+        "all clauses and connectors",
+        "groupMeaning",
+        "all Arabic token teacherNote"
+      ],
+      "batches": [
+        [
+          142,
+          146
+        ],
+        [
+          147,
+          158
+        ],
+        [
+          159,
+          165
+        ],
+        [
+          166,
+          174
+        ],
+        [
+          175,
+          184
+        ],
+        [
+          185,
+          191
+        ],
+        [
+          192,
+          199
+        ],
+        [
+          200,
+          210
+        ],
+        [
+          211,
+          219
+        ],
+        [
+          214,
+          216
+        ],
+        [
+          220,
+          226
+        ],
+        [
+          227,
+          232
+        ],
+        [
+          233,
+          236
+        ],
+        [
+          237,
+          245
+        ],
+        [
+          246,
+          247
+        ],
+        [
+          248,
+          249
+        ],
+        [
+          250,
+          252
+        ]
+      ],
+      "issuesFound": [
+        "2:161 w8 pronoun wording could imply dual; corrected in the final authored data",
+        "2:185 w5 quoted Hindi words clarify note",
+        "2:210 w16 stale active-voice wording in note",
+        "2:236 w10 negative coordination explained"
+      ],
+      "note": "Actual full sequential semantic reading of every note, summary and group. Four teacherNote-only refinements were integrated and the affected final clauses/paragraphs were then actually read in three separate tool outputs. All other final row fields were verified identical to the full-read snapshot.",
+      "finalScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+      "finalNoteRereads": {
+        "passes": 3,
+        "refs": [
+          "2:161",
+          "2:185",
+          "2:210",
+          "2:236"
+        ],
+        "fieldsRead": [
+          "complete final paragraph",
+          "teacherSummary",
+          "all Arabic/base/context/notes in affected clause",
+          "exact Hindi primary/shared ownership in affected clause"
+        ],
+        "changes": [
+          {
+            "ref": "2:161",
+            "wordId": "w8",
+            "field": "teacherNote",
+            "finalValue": "इस शब्द में “उन” और “पर” जुड़े हैं। सर्वनाम कई लोगों के लिए है; आगे बताई लानत उन्हीं लोगों पर है।"
+          },
+          {
+            "ref": "2:185",
+            "wordId": "w5",
+            "field": "teacherNote",
+            "finalValue": "यह रमज़ान के महीने की ओर लौटने वाला सर्वनाम है। हिंदी में “जिस” के बाद आने वाला “में” इसी से जुड़ा है।"
+          },
+          {
+            "ref": "2:210",
+            "wordId": "w16",
+            "field": "teacherNote",
+            "finalValue": "تُرْجَعُ का रूप लौटाए जाने का है। सभी मामलों का अंतिम लौटना अल्लाह ही की ओर है। हिंदी में “लौटाए जाते हैं” इसी रूप को बताता है।"
+          },
+          {
+            "ref": "2:236",
+            "wordId": "w10",
+            "field": "teacherNote",
+            "finalValue": "أَوْ का मूल अर्थ “या” है। यहाँ पहले आए لَمْ का नकार दोनों बातों पर लागू है: शारीरिक संबंध न बने हों और महर भी तय न हुआ हो। इसलिए पूरे हिंदी वाक्य में “और न” पढ़ा गया है।"
+          }
+        ],
+        "issuesRemaining": []
+      }
+    },
+    {
+      "pass": "final3",
+      "firstRef": "2:142",
+      "lastRef": "2:252",
+      "ayahCount": 111,
+      "wordCount": 2579,
+      "clauseCount": 381,
+      "sha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+      "sourceSha256": "229fe77a01cd805dfc00d8c88eab93fc02d55d7500af5acc026d9ae736721036",
+      "exportSha256": "cddd28fa43f91c2313bc16cc1cbdf2677fdb08cb18a677f669e3a6dbdbed507a",
+      "status": "completed",
+      "finalScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+      "fieldsRead": [
+        "every exact Hindi segment (reconstructs all full paragraphs)",
+        "all Arabic words with positions",
+        "primary linkId",
+        "sharedLinkIds and sharedWordIds",
+        "group span ownership"
+      ],
+      "batches": [
+        [
+          142,
+          153
+        ],
+        [
+          154,
+          169
+        ],
+        [
+          170,
+          181
+        ],
+        [
+          182,
+          193
+        ],
+        [
+          194,
+          205
+        ],
+        [
+          206,
+          219
+        ],
+        [
+          220,
+          229
+        ],
+        [
+          230,
+          237
+        ],
+        [
+          238,
+          252
+        ]
+      ],
+      "issuesFound": [],
+      "reviewedFieldsSha256": "49a3e0cc7c7393dc74d561c731995658a00340bd12305fb136a8d6ca6097a3c0",
+      "hiSegmentCount": 2946,
+      "linkedHiSegmentCount": 2919,
+      "sharedHiSegmentCount": 30,
+      "note": "Actual sequential semantic ownership review. The ownership rendering displayed every exact Hindi segment once alongside all numbered Arabic tokens; paragraph text was reconstructed from those segments instead of redundantly printed. All punctuation-only unlinked segments were included."
+    }
+  ],
+  "finalFullReadingPasses": [
+    {
+      "reviewer": "para2_content",
+      "pass": 1,
+      "status": "complete",
+      "receipt": "para-02-final-full-readings.json",
+      "finalScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2"
+    },
+    {
+      "reviewer": "para2_content",
+      "pass": 2,
+      "status": "complete",
+      "receipt": "para-02-final-full-readings.json",
+      "finalScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2"
+    },
+    {
+      "reviewer": "para1_content",
+      "pass": 3,
+      "status": "complete",
+      "receipt": "para-02-final-independent-reading.json",
+      "finalScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2"
+    }
+  ],
+  "finalFullReadingExplanation": "Three complete final sequential reads of every paragraph, summary, individual word meaning/note, runtime clause/group note and Hindi primary/shared owner, after the last four note fixes. Earlier discovery/focused reads are retained as history and excluded from this final-three count. No content changed during the final reads."
+}

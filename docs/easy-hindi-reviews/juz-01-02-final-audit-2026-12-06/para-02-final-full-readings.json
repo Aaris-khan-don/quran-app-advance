@@ -1,0 +1,342 @@
+{
+  "scope": [
+    "2:142",
+    "2:252"
+  ],
+  "finalSnapshotSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+  "runtimeSnapshotSha256": "f0ef0e601e58d82f8713da76eba9cfe73ae7b00a1a8cb4ce1f8e9d1f982ae227",
+  "passes": [
+    {
+      "pass": 1,
+      "status": "complete",
+      "actualReadThrough": "2:252",
+      "actualBatches": [
+        [
+          142,
+          147
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          148,
+          152
+        ],
+        [
+          153,
+          158
+        ],
+        [
+          159,
+          163
+        ],
+        [
+          164,
+          166
+        ],
+        [
+          167,
+          171
+        ],
+        [
+          172,
+          175
+        ],
+        [
+          176,
+          177
+        ],
+        [
+          178,
+          181
+        ],
+        [
+          182,
+          184
+        ],
+        [
+          185,
+          186
+        ],
+        [
+          187,
+          188
+        ],
+        [
+          189,
+          193
+        ],
+        [
+          194,
+          196
+        ],
+        [
+          197,
+          200
+        ],
+        [
+          201,
+          206
+        ],
+        [
+          207,
+          211
+        ],
+        [
+          212,
+          214
+        ],
+        [
+          215,
+          217
+        ],
+        [
+          218,
+          220
+        ],
+        [
+          221,
+          223
+        ],
+        [
+          224,
+          228
+        ],
+        [
+          229,
+          230
+        ],
+        [
+          231,
+          232
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          234,
+          236
+        ],
+        [
+          237,
+          242
+        ],
+        [
+          243,
+          245
+        ],
+        [
+          246,
+          247
+        ],
+        [
+          248,
+          249
+        ],
+        [
+          250,
+          252
+        ]
+      ],
+      "truncationRepair": "Initial 142–147 output omitted part of 143–144; both ayahs were reread fully. An initial attempted 215–217 output was entirely unavailable due to context truncation and was not counted; 215–217 was read again in a successful full output.",
+      "concreteIssuesFound": [],
+      "finishedAtUtc": "2026-12-06T08:17:53.402890+00:00",
+      "snapshotSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+      "runtimeSnapshotSha256": "f0ef0e601e58d82f8713da76eba9cfe73ae7b00a1a8cb4ce1f8e9d1f982ae227"
+    },
+    {
+      "pass": 2,
+      "status": "complete",
+      "actualReadThrough": "2:252",
+      "actualBatches": [
+        [
+          142,
+          144
+        ],
+        [
+          145,
+          147
+        ],
+        [
+          148,
+          152
+        ],
+        [
+          153,
+          158
+        ],
+        [
+          159,
+          163
+        ],
+        [
+          164,
+          166
+        ],
+        [
+          167,
+          171
+        ],
+        [
+          172,
+          175
+        ],
+        [
+          176,
+          177
+        ],
+        [
+          178,
+          181
+        ],
+        [
+          182,
+          184
+        ],
+        [
+          185,
+          186
+        ],
+        [
+          187,
+          188
+        ],
+        [
+          189,
+          193
+        ],
+        [
+          194,
+          196
+        ],
+        [
+          197,
+          200
+        ],
+        [
+          201,
+          206
+        ],
+        [
+          207,
+          211
+        ],
+        [
+          212,
+          214
+        ],
+        [
+          215,
+          217
+        ],
+        [
+          218,
+          220
+        ],
+        [
+          221,
+          223
+        ],
+        [
+          224,
+          228
+        ],
+        [
+          229,
+          230
+        ],
+        [
+          231,
+          232
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          234,
+          236
+        ],
+        [
+          237,
+          242
+        ],
+        [
+          243,
+          245
+        ],
+        [
+          246,
+          247
+        ],
+        [
+          248,
+          249
+        ],
+        [
+          250,
+          252
+        ]
+      ],
+      "snapshotSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+      "runtimeSnapshotSha256": "f0ef0e601e58d82f8713da76eba9cfe73ae7b00a1a8cb4ce1f8e9d1f982ae227",
+      "concreteIssuesFound": [],
+      "finishedAtUtc": "2026-12-06T08:20:55.265246+00:00",
+      "truncationRepair": "An initial attempted 248–249 output was entirely unavailable due to context truncation and was not counted. Both ayahs were subsequently read from a successful full output before 250–252."
+    }
+  ],
+  "fieldsReadEachPass": [
+    "fullAyahEasy",
+    "teacherSummary",
+    "clauses.connector",
+    "runtime clauses.note",
+    "all group spans, meaning and notes",
+    "every Arabic token text, baseMeaning, contextMeaning, teacherNote",
+    "every exact Hindi segment with primary/shared link and word ownership"
+  ],
+  "coverageEachCompletePass": {
+    "ayahs": 111,
+    "arabicWords": 2579,
+    "clauses": 381,
+    "hindiSegments": 2946
+  },
+  "finalThreeComposition": "Two complete full-field sequential rereads by para2_content plus one independent complete full-field sequential reread by para1_content, all on identical final rows after all four last note refinements. Earlier focused or discovery passes excluded.",
+  "status": "complete",
+  "reviewer": "para2_content",
+  "completedStrictFullPassesByThisReviewer": 2,
+  "independentThirdPass": {
+    "reviewer": "para1_content",
+    "receiptPath": "para-02-final-independent-reading.json",
+    "status": "complete",
+    "finalScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+    "runtimeScopeSha256": "9e31f135921c51f5e2f0053d1b863617772fb17b2c25dc48e3f884dba3e623ca",
+    "coverage": {
+      "ayahs": 111,
+      "arabicWords": 2579,
+      "clauses": 381,
+      "hindiSegments": 2946,
+      "linkedHindiSegments": 2919,
+      "sharedHindiSegments": 30,
+      "multiwordGroups": 65,
+      "groupMemberWords": 131
+    },
+    "findings": []
+  },
+  "finalConsistencyCheck": {
+    "actualExportEqualsFrozenSnapshot": true,
+    "actualRuntimeEqualsFrozenSnapshot": true,
+    "exportSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+    "runtimeSnapshotFileSha256": "f0ef0e601e58d82f8713da76eba9cfe73ae7b00a1a8cb4ce1f8e9d1f982ae227",
+    "runtimeCanonicalScopeSha256": "9e31f135921c51f5e2f0053d1b863617772fb17b2c25dc48e3f884dba3e623ca",
+    "canonicalRuntimeHashMatchesIndependentReceipt": true,
+    "checkedAtUtc": "2026-12-06T08:20:55.265286+00:00"
+  },
+  "contentEditsDuringStrictFinalPasses": 0,
+  "nativeExecutionPerformed": false,
+  "limitations": "These are actual full-field sequential semantic/data reviews, not Android execution. No unavailable or truncated display counted as read. Mechanical snapshot equality is recorded separately from semantic rereading. The independent full third pass is documented in its separate receipt.",
+  "exportSnapshotSha256Recipe": "Read data/easy-hindi/002.json as JSON; select list slice [141:252]; serialize json.dumps(rows, ensure_ascii=False, indent=2) plus one newline; UTF-8 encode; SHA-256. Preserve original key insertion order.",
+  "runtimeCanonicalScopeSha256Recipe": "Read app/src/main/assets/easy-hindi/002.json['verses']; select {str(a): verses[str(a)] for a in range(142,253)}; serialize json.dumps(scope, ensure_ascii=False, sort_keys=True, separators=(',', ':')); UTF-8 encode; SHA-256.",
+  "runtimeSnapshotSha256Recipe": "Read app/src/main/assets/easy-hindi/002.json verses; select dict keys 142 through 252 in numeric insertion order; json.dumps(scope, ensure_ascii=False, indent=2, sort_keys=False) plus one newline; UTF-8 encode; SHA-256."
+}

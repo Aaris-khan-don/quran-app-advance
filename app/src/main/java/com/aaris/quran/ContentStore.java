@@ -20,17 +20,34 @@ final class ContentStore implements AutoCloseable {
     static final class Word {
         final String id,ayahId,arabic,surface,en,hi,ur,transliteration,source,state;
         final int position,start,end;
-        Word(Cursor c){id=c.getString(0);ayahId=c.getString(1);position=c.getInt(2);start=c.getInt(3);end=c.getInt(4);
+        final ReadingAlignment.WordMeaning authoredHindi;
+        Word(Cursor c){this(c,null);}
+        Word(Cursor c,EasyHindiStore meanings){id=c.getString(0);ayahId=c.getString(1);position=c.getInt(2);start=c.getInt(3);end=c.getInt(4);
             arabic=c.getString(5);surface=c.getString(6);en=c.getString(7);hi=c.getString(8);ur=c.getString(9);
-            transliteration=c.getString(10);source=c.getString(11);state=c.getString(12);}
-        String gloss(String lang){String result="hi".equals(lang)?hi:"ur".equals(lang)?ur:en;return result==null?"No aligned source meaning is available for this word yet.":result;}
-        boolean hasGloss(String lang){
+            transliteration=c.getString(10);source=c.getString(11);state=c.getString(12);
+            authoredHindi=meanings==null?null:meanings.wordMeaning(id,ayahId,position);}
+        private static boolean usable(String value){return value!=null&&!value.trim().isEmpty()&&!value.trim().matches("\\[\\[[A-Z_ ]+\\]\\]");}
+        boolean usesAuthoredHindi(String lang){return "hi".equals(lang)&&authoredHindi!=null&&usable(authoredHindi.contextMeaning);}
+        String sourceGloss(String lang){
             String result="hi".equals(lang)?hi:"ur".equals(lang)?ur:en;
             boolean textAligned="SOURCE_ALIGNED".equals(state)||"SOURCE_ALIGNED_TEXT_ONLY".equals(state);
-            return textAligned&&result!=null&&!result.trim().isEmpty();
+            return textAligned&&usable(result)?result:null;
         }
+        String gloss(String lang){
+            if(usesAuthoredHindi(lang))return authoredHindi.contextMeaning;
+            String result=sourceGloss(lang);
+            return result!=null?result:"hi".equals(lang)?"इस शब्द का अलग हिंदी अर्थ अभी उपलब्ध नहीं है।":"ur".equals(lang)?"اس لفظ کا الگ معنی ابھی دستیاب نہیں ہے۔":"An individual meaning is not available for this word yet.";
+        }
+        boolean hasGloss(String lang){return usesAuthoredHindi(lang)||sourceGloss(lang)!=null;}
+        String glossAttribution(String lang){return usesAuthoredHindi(lang)?"आसान हिंदी · Aaris":"hi".equals(lang)?"मूल स्रोत · Data Quran / Quran.com":"Source · Data Quran / Quran.com";}
+    }
+    static final class SourceGlossSpan {
+        final int firstWord,lastWord;
+        final String arabic,gloss,source;
+        SourceGlossSpan(Cursor c){firstWord=c.getInt(0);lastWord=c.getInt(1);arabic=c.getString(2);gloss=c.getString(3);source=c.getString(4);}
     }
     private final SQLiteDatabase db;
+    private final EasyHindiStore authoredHindi;
     final List<Surah> surahs=new ArrayList<>();
     private final int[] surahStarts=new int[115];
     private static final int PAGE_CACHE_LIMIT=24,AYAH_CACHE_LIMIT=128,WORD_CACHE_LIMIT=192;
@@ -41,7 +58,7 @@ final class ContentStore implements AutoCloseable {
     final int unmappedAyahCount,audioDeferredTextAlignedWords;
     ContentStore(Context context) throws Exception {
         JSONObject manifest=new JSONObject(asset(context,"content-manifest.json"));
-        if(manifest.optInt("schema_version",-1)!=1||manifest.optInt("surahs",-1)!=114||manifest.optInt("ayahs",-1)!=6236)
+        if(manifest.optInt("schema_version",-1)!=2||manifest.optInt("surahs",-1)!=114||manifest.optInt("ayahs",-1)!=6236)
             throw new IOException("Invalid Quran content manifest");
         if(!PINNED_QURAN_SHA256.equals(manifest.optString("quran_source_sha256")))
             throw new IOException("Quran source identity mismatch");
@@ -66,7 +83,7 @@ final class ContentStore implements AutoCloseable {
         SQLiteDatabase opened=SQLiteDatabase.openDatabase(target.getAbsolutePath(),null,SQLiteDatabase.OPEN_READONLY);
         try{
             try(Cursor c=opened.rawQuery("PRAGMA quick_check",null)){if(!c.moveToFirst()||!"ok".equals(c.getString(0)))throw new IOException("Content integrity check failed");}
-            try(Cursor c=opened.rawQuery("PRAGMA user_version",null)){if(!c.moveToFirst()||c.getInt(0)!=1)throw new IOException("Quran schema mismatch");}
+            try(Cursor c=opened.rawQuery("PRAGMA user_version",null)){if(!c.moveToFirst()||c.getInt(0)!=2)throw new IOException("Quran schema mismatch");}
             try(Cursor c=opened.rawQuery("SELECT count(*) FROM ayah",null)){if(!c.moveToFirst()||c.getInt(0)!=6236)throw new IOException("Incomplete Quran ayah content");}
             int expectedWords=manifest.optInt("words",-1);
             try(Cursor c=opened.rawQuery("SELECT count(*) FROM word",null)){if(!c.moveToFirst()||expectedWords<1||c.getInt(0)!=expectedWords)throw new IOException("Incomplete Quran word content");}
@@ -80,6 +97,7 @@ final class ContentStore implements AutoCloseable {
             if(surahs.size()!=114||expectedSurahId!=115||ayahSum!=6236)throw new IOException("Incomplete Quran surah metadata");
         }catch(Exception invalid){opened.close();throw invalid;}
         db=opened;
+        authoredHindi=new EasyHindiStore(context);
         cleanupOldPacks(folder,target);
     }
     private static void cleanupOldPacks(File folder,File keep){
@@ -132,7 +150,7 @@ final class ContentStore implements AutoCloseable {
     List<Word> words(String ayahId) {
         if(ayahId==null)return Collections.emptyList();List<Word> cached=wordCache.get(ayahId);if(cached!=null)return cached;
         List<Word> list=new ArrayList<>();
-        try(Cursor c=db.rawQuery("SELECT * FROM word WHERE ayah_id=? ORDER BY start_cp",new String[]{ayahId})){while(c.moveToNext())list.add(new Word(c));}
+        try(Cursor c=db.rawQuery("SELECT * FROM word WHERE ayah_id=? ORDER BY start_cp",new String[]{ayahId})){while(c.moveToNext())list.add(new Word(c,authoredHindi));}
         List<Word> result=Collections.unmodifiableList(list);wordCache.put(ayahId,result);return result;
     }
     Map<String,List<Word>> words(List<Ayah> ayahs) {
@@ -148,7 +166,7 @@ final class ContentStore implements AutoCloseable {
         String marks=String.join(",",Collections.nCopies(missing.size(),"?"));
         try(Cursor c=db.rawQuery("SELECT * FROM word WHERE ayah_id IN ("+marks+") ORDER BY ayah_id,start_cp",missing.toArray(new String[0]))){
             while(c.moveToNext()){
-                Word word=new Word(c);List<Word> list=out.get(word.ayahId);if(list!=null)list.add(word);
+                Word word=new Word(c,authoredHindi);List<Word> list=out.get(word.ayahId);if(list!=null)list.add(word);
             }
         }
         for(String id:missing){
@@ -156,7 +174,16 @@ final class ContentStore implements AutoCloseable {
         }
         return out;
     }
-    Word word(String id){try(Cursor c=db.rawQuery("SELECT * FROM word WHERE id=?",new String[]{id})){return c.moveToFirst()?new Word(c):null;}}
+    Word word(String id){try(Cursor c=db.rawQuery("SELECT * FROM word WHERE id=?",new String[]{id})){return c.moveToFirst()?new Word(c,authoredHindi):null;}}
+    List<SourceGlossSpan> sourceGlossSpans(Word word,String language){
+        if(word==null||word.position<1)return Collections.emptyList();
+        List<SourceGlossSpan> spans=new ArrayList<>();
+        try(Cursor c=db.rawQuery("SELECT first_word,last_word,arabic,gloss,source FROM source_gloss_span WHERE ayah_id=? AND language=? AND first_word<=? AND last_word>=? ORDER BY first_word,last_word",
+                new String[]{word.ayahId,language,Integer.toString(word.position),Integer.toString(word.position)})){
+            while(c.moveToNext())spans.add(new SourceGlossSpan(c));
+        }
+        return Collections.unmodifiableList(spans);
+    }
     Ayah contextFor(String id) {
         RecallTarget target=RecallTarget.parse(id);return target==null?null:ayah(target.ayahId);
     }
@@ -204,8 +231,9 @@ final class ContentStore implements AutoCloseable {
     int occurrences(String surface) {try(Cursor c=db.rawQuery("SELECT count(*) FROM word WHERE surface_key=? AND position>0",new String[]{surface})){return c.moveToFirst()?c.getInt(0):0;}}
     List<Word> related(Word w) {
         List<Word> result=new ArrayList<>();
+        if(w==null||w.en==null||w.en.trim().isEmpty())return result;
         // Same gloss/surface helps choose another context, never transfers a mastery score.
-        try(Cursor c=db.rawQuery("SELECT * FROM word WHERE surface_key=? AND gloss_en=? AND ayah_id<>? ORDER BY id LIMIT 4",new String[]{w.surface,w.en,w.ayahId})){while(c.moveToNext())result.add(new Word(c));}
+        try(Cursor c=db.rawQuery("SELECT * FROM word WHERE surface_key=? AND gloss_en=? AND ayah_id<>? ORDER BY id LIMIT 4",new String[]{w.surface,w.en,w.ayahId})){while(c.moveToNext())result.add(new Word(c,authoredHindi));}
         return result;
     }
     SearchEngine buildSearch(TranslationStore translations) {

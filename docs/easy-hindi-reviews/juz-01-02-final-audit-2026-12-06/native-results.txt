@@ -1,0 +1,54 @@
+Native reader regression verification — Para 1 and Para 2
+Result: PASS — 10 tests, 0 failures, 0 errors, 0 skipped
+Surefire execution time: 78.079 seconds
+Toolchain: Java 21.0.13.1; Maven 3.9.12; Robolectric 4.16.1; Android API 35; native graphics
+
+Reproduction command (set AARIS_REPO to the checkout and AARIS_NATIVE_WORK to an empty temporary directory):
+python3 tools/build_content.py
+python3 docs/easy-hindi-reviews/native-reader/prepare.py --repo "$AARIS_REPO" --workdir "$AARIS_NATIVE_WORK"
+mvn -f "$AARIS_NATIVE_WORK/pom.xml" -B -q "-Daaris.repo=$AARIS_REPO" "-Dtest=ReaderHitTest#productionTapAndLinkedSpansForEveryJuzOneWord+productionTapAndLinkedSpansForEveryJuzOneWordAtNarrowWidth+productionTapsForEveryJuzTwoWord+reviewedJuzOneLiteralTargetsKeepCompleteContext+reviewedParaOneAndTwoWordBoundariesAtBothWidths+reviewedJuzTwoPhrasesSelectTheirHindiWords+placeholdersAndPhraseScopedSourceCannotBecomeIndividualRecallAnswers+groupDetailsKeepFullHindiSelectionAndExactArabicMembers+reviewedHindiDetailsAndRecallShareAuthoredMeaningsAndScopedSources+paraOneAndTwoReportedReverseTargetsKeepPrimaryAndSharedWords" test
+
+Executed methods:
+PASS reviewedHindiDetailsAndRecallShareAuthoredMeaningsAndScopedSources (10.046 s)
+PASS paraOneAndTwoReportedReverseTargetsKeepPrimaryAndSharedWords (3.819 s)
+PASS productionTapAndLinkedSpansForEveryJuzOneWordAtNarrowWidth (18.485 s)
+PASS reviewedParaOneAndTwoWordBoundariesAtBothWidths (2.924 s)
+PASS productionTapsForEveryJuzTwoWord (25.798 s)
+PASS productionTapAndLinkedSpansForEveryJuzOneWord (11.312 s)
+PASS reviewedJuzTwoPhrasesSelectTheirHindiWords (1.497 s)
+PASS reviewedJuzOneLiteralTargetsKeepCompleteContext (1.684 s)
+PASS placeholdersAndPhraseScopedSourceCannotBecomeIndividualRecallAnswers (0.018 s)
+PASS groupDetailsKeepFullHindiSelectionAndExactArabicMembers (1.654 s)
+
+Observed scope summaries:
+Verified 5,101 authored Hindi word meanings, 28 explicitly scoped Hindi source phrases, source typo preservation, and 2:181 details without shifted identities.
+Independent Para 1/2 reverse targets: 12 literal repairs, 96 real taps/holds at both widths and layouts, with shared owners retained.
+Native Android reader at 360 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,445 Hindi touch targets, and 163 group member meanings
+Independent literal phrase oracles at 360 px checked: 35
+Independent literal phrase oracles at 510 px checked: 35
+Native Android reader at 510 px checked 111 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,547 Hindi touch targets, and 131 group member meanings
+Native Android reader at 360 px checked 111 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,547 Hindi touch targets, and 131 group member meanings
+Native Android reader at 510 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,445 Hindi touch targets, and 163 group member meanings
+Independent literal phrase oracles at 510 px checked: 17
+Independent literal phrase oracles at 510 px checked: 89
+Group details: 12 real Hindi holds across both widths/layouts; 24 exact Arabic member actions; stale selection cleared.
+Complete Para 1/2 group-detail traversal: 144 groups and 294 retained member identities.
+
+Negative controls (expected failures, isolated from the final candidate):
+original_reverse_target_assets: expected FAIL, observed FAIL; 1 test, 1 assertion failure, 0 errors.
+The original 2:9 Hindi ही target is word 5; the independent reviewed target is word 7.
+Independent primary target Q:2:9:W:7 at 360 hold=false expanded=false expected same:<com.aaris.quran.ContentStore$Word@INSTANCE> was not:<com.aaris.quran.ContentStore$Word@INSTANCE>
+first_member_only_group_callback: expected FAIL, observed FAIL; 1 test, 1 assertion failure, 0 errors.
+The 2:22 fruit phrase must retain words 14 and 15; the negative control retained only one.
+The complete source phrase survives Understand More expected:<2> but was:<1>
+
+Retained aggregate fixture refresh:
+Para 1: 5,443 → 5,445 (2:14 -1; 2:83 +3).
+Para 2: 5,543 → 5,547 (2:196 +1; 2:210 +3).
+The complete ten-method final rerun passed with every production/source/asset input unchanged.
+
+Input integrity: all 42 SHA-256 records stayed unchanged during the successful run; prepared Java and executed test source match the checkout.
+Full checksums and individual timings: native-verification.json.
+Surefire XML is preserved with environment properties removed: native-surefire.xml.
+
+Scope: native Android rendering in Robolectric at 360 and 510 pixels; collapsed and expanded Hindi layouts. This is not a physical-device, emulator-installation or APK-release verification.

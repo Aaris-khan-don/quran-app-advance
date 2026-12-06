@@ -3,12 +3,14 @@
     "surahs": 114,
     "ayahs": 6236,
     "words": 77881,
-    "source_aligned_words": 77781,
+    "source_aligned_words": 77795,
     "audio_alignment_words": 77326,
-    "audio_deferred_text_aligned_words": 7,
-    "unmapped_ayah_count": 7,
-    "backup_quran_verified_ayahs": 6229,
-    "backup_quran_unverified_ayahs": 7
+    "audio_deferred_text_aligned_words": 21,
+    "unmapped_ayah_count": 6,
+    "backup_quran_verified_ayahs": 6230,
+    "backup_quran_unverified_ayahs": 6,
+    "source_gloss_spans": 30,
+    "reviewed_source_alignment_ayahs": 1
   },
   "backup_source": {
     "name": "Data Quran mirror of Quran.com Uthmani word text",
@@ -17,12 +19,6 @@
     "policy": "SECOND_SOURCE_VERIFICATION_ONLY; TANZIL_REMAINS_CANONICAL"
   },
   "unmapped": [
-    {
-      "ayah": "Q:2:181",
-      "source_words": 14,
-      "gloss_words": 13,
-      "reason": "word count or Arabic parity mismatch; no body gloss attached"
-    },
     {
       "ayah": "Q:5:52",
       "source_words": 28,
@@ -60,5 +56,348 @@
       "reason": "word count or Arabic parity mismatch; no body gloss attached"
     }
   ],
-  "policy": "Fail closed per ayah; never shift word mappings after a mismatch. The Quran.com/Data-Quran word text is a second-source verification lane only and never overwrites canonical Tanzil display text. Text-aligned words excluded from the pinned audio v1 identity remain explicitly marked until replacement audio containers are published."
+  "word_gloss_review": {
+    "schema": 1,
+    "reviewScope": "1:1\u20137; 2:1\u2013252",
+    "sourceCommit": "023b2f59edcf5cea0f4218a50039c6e6fc7154bc",
+    "policy": "Preserve archived source bytes. Explicitly scope reviewed phrase glosses; never remove negation or assign a phrase to one word.",
+    "alignments": [
+      {
+        "ref": "2:181",
+        "canonicalWords": [
+          "\u0641\u064e\u0645\u064e\u0646\u06e2",
+          "\u0628\u064e\u062f\u0651\u064e\u0644\u064e\u0647\u064f\u06e5",
+          "\u0628\u064e\u0639\u0652\u062f\u064e",
+          "\u0645\u064e\u0627",
+          "\u0633\u064e\u0645\u0650\u0639\u064e\u0647\u064f\u06e5",
+          "\u0641\u064e\u0625\u0650\u0646\u0651\u064e\u0645\u064e\u0627\u0653",
+          "\u0625\u0650\u062b\u0652\u0645\u064f\u0647\u064f\u06e5",
+          "\u0639\u064e\u0644\u064e\u0649",
+          "\u0671\u0644\u0651\u064e\u0630\u0650\u064a\u0646\u064e",
+          "\u064a\u064f\u0628\u064e\u062f\u0651\u0650\u0644\u064f\u0648\u0646\u064e\u0647\u064f\u06e5\u0653",
+          "\u0625\u0650\u0646\u0651\u064e",
+          "\u0671\u0644\u0644\u0651\u064e\u0647\u064e",
+          "\u0633\u064e\u0645\u0650\u064a\u0639\u064c",
+          "\u0639\u064e\u0644\u0650\u064a\u0645\u064c"
+        ],
+        "sourceWordCount": 13,
+        "spans": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            14
+          ]
+        ],
+        "reason": "The source joins \u0628\u064e\u0639\u0652\u062f\u064e \u0645\u064e\u0627; Tanzil keeps two canonical words. All 13 source spans must match the full 14-word canonical sequence."
+      }
+    ],
+    "phrases": [
+      {
+        "ref": "2:6",
+        "language": "hi",
+        "firstWord": 10,
+        "lastWord": 11,
+        "sourceWord": 11,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064f\u0624\u0652\u0645\u0650\u0646\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0908\u092e\u093e\u0928 \u0932\u093e\u0910\u0902\u0917\u0947"
+      },
+      {
+        "ref": "2:12",
+        "language": "hi",
+        "firstWord": 6,
+        "lastWord": 7,
+        "sourceWord": 7,
+        "arabic": "\u0644\u0651\u064e\u0627 \u064a\u064e\u0634\u0652\u0639\u064f\u0631\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0936\u090a\u0930 \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:13",
+        "language": "hi",
+        "firstWord": 18,
+        "lastWord": 19,
+        "sourceWord": 19,
+        "arabic": "\u0644\u0651\u064e\u0627 \u064a\u064e\u0639\u0652\u0644\u064e\u0645\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0907\u0932\u094d\u092e \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:17",
+        "language": "hi",
+        "firstWord": 16,
+        "lastWord": 17,
+        "sourceWord": 17,
+        "arabic": "\u0644\u0651\u064e\u0627 \u064a\u064f\u0628\u0652\u0635\u0650\u0631\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0926\u0947\u0916 \u092a\u093e\u0924\u0947"
+      },
+      {
+        "ref": "2:18",
+        "language": "hi",
+        "firstWord": 5,
+        "lastWord": 6,
+        "sourceWord": 6,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0631\u0652\u062c\u0650\u0639\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0932\u094c\u091f\u0924\u0947"
+      },
+      {
+        "ref": "2:26",
+        "language": "hi",
+        "firstWord": 3,
+        "lastWord": 4,
+        "sourceWord": 4,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0633\u0652\u062a\u064e\u062d\u0652\u0649\u0650\u06e6\u0653",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0939\u092f\u093e \u092b\u093c\u0930\u092e\u093e\u0924\u093e/\u0936\u0930\u094d\u092e\u093e\u0924\u093e"
+      },
+      {
+        "ref": "2:78",
+        "language": "hi",
+        "firstWord": 3,
+        "lastWord": 4,
+        "sourceWord": 4,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0639\u0652\u0644\u064e\u0645\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0907\u0932\u094d\u092e \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:80",
+        "language": "hi",
+        "firstWord": 22,
+        "lastWord": 23,
+        "sourceWord": 23,
+        "arabic": "\u0644\u064e\u0627 \u062a\u064e\u0639\u0652\u0644\u064e\u0645\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0924\u0941\u092e \u0907\u0932\u094d\u092e \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:87",
+        "language": "hi",
+        "firstWord": 21,
+        "lastWord": 22,
+        "sourceWord": 22,
+        "arabic": "\u0644\u064e\u0627 \u062a\u064e\u0647\u0652\u0648\u064e\u0649\u0670\u0653",
+        "gloss": "\u0928\u0939\u0940\u0902 \u091a\u093e\u0939\u0924\u0947 \u0925\u0947"
+      },
+      {
+        "ref": "2:100",
+        "language": "hi",
+        "firstWord": 9,
+        "lastWord": 10,
+        "sourceWord": 10,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064f\u0624\u0652\u0645\u0650\u0646\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0908\u092e\u093e\u0928 \u0932\u093e\u0924\u0947"
+      },
+      {
+        "ref": "2:101",
+        "language": "hi",
+        "firstWord": 21,
+        "lastWord": 22,
+        "sourceWord": 22,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0639\u0652\u0644\u064e\u0645\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0907\u0932\u094d\u092e \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:113",
+        "language": "hi",
+        "firstWord": 19,
+        "lastWord": 20,
+        "sourceWord": 20,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0639\u0652\u0644\u064e\u0645\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0907\u0932\u094d\u092e \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:118",
+        "language": "hi",
+        "firstWord": 3,
+        "lastWord": 4,
+        "sourceWord": 4,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0639\u0652\u0644\u064e\u0645\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0907\u0932\u094d\u092e \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:123",
+        "language": "hi",
+        "firstWord": 3,
+        "lastWord": 4,
+        "sourceWord": 4,
+        "arabic": "\u0644\u0651\u064e\u0627 \u062a\u064e\u062c\u0652\u0632\u0650\u0649",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0915\u093e\u092e \u0906\u090f\u0917\u093e"
+      },
+      {
+        "ref": "2:124",
+        "language": "hi",
+        "firstWord": 16,
+        "lastWord": 17,
+        "sourceWord": 17,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0646\u064e\u0627\u0644\u064f",
+        "gloss": "\u0928\u0939\u0940\u0902 \u092a\u0939\u0941\u0901\u091a\u0947\u0917\u093e"
+      },
+      {
+        "ref": "2:136",
+        "language": "hi",
+        "firstWord": 24,
+        "lastWord": 25,
+        "sourceWord": 25,
+        "arabic": "\u0644\u064e\u0627 \u0646\u064f\u0641\u064e\u0631\u0651\u0650\u0642\u064f",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0939\u092e \u092b\u093c\u0930\u094d\u0915\u093c \u0915\u0930\u0924\u0947"
+      },
+      {
+        "ref": "2:154",
+        "language": "hi",
+        "firstWord": 12,
+        "lastWord": 13,
+        "sourceWord": 13,
+        "arabic": "\u0644\u0651\u064e\u0627 \u062a\u064e\u0634\u0652\u0639\u064f\u0631\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0924\u0941\u092e \u0936\u090a\u0930 \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:171",
+        "language": "hi",
+        "firstWord": 8,
+        "lastWord": 9,
+        "sourceWord": 9,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0633\u0652\u0645\u064e\u0639\u064f",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0938\u0941\u0928\u0924\u093e"
+      },
+      {
+        "ref": "2:171",
+        "language": "hi",
+        "firstWord": 17,
+        "lastWord": 18,
+        "sourceWord": 18,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0639\u0652\u0642\u0650\u0644\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0905\u0915\u093c\u094d\u0932 \u0930\u0916\u0924\u0947"
+      },
+      {
+        "ref": "2:190",
+        "language": "hi",
+        "firstWord": 11,
+        "lastWord": 12,
+        "sourceWord": 12,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064f\u062d\u0650\u0628\u0651\u064f",
+        "gloss": "\u0928\u0939\u0940\u0902 \u092a\u0938\u0902\u0926 \u0915\u0930\u0924\u093e"
+      },
+      {
+        "ref": "2:205",
+        "language": "hi",
+        "firstWord": 12,
+        "lastWord": 13,
+        "sourceWord": 13,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064f\u062d\u0650\u0628\u0651\u064f",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u092a\u0938\u0902\u0926 \u0915\u0930\u0924\u093e"
+      },
+      {
+        "ref": "2:216",
+        "language": "hi",
+        "firstWord": 24,
+        "lastWord": 25,
+        "sourceWord": 25,
+        "arabic": "\u0644\u064e\u0627 \u062a\u064e\u0639\u0652\u0644\u064e\u0645\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u091c\u093e\u0928\u0924\u0947"
+      },
+      {
+        "ref": "2:225",
+        "language": "hi",
+        "firstWord": 1,
+        "lastWord": 2,
+        "sourceWord": 2,
+        "arabic": "\u0644\u0651\u064e\u0627 \u064a\u064f\u0624\u064e\u0627\u062e\u0650\u0630\u064f\u0643\u064f\u0645\u064f",
+        "gloss": "\u0928\u0939\u0940\u0902 \u092e\u0941\u0906\u0916\u093c\u094d\u091c\u093c\u093e \u0915\u0930\u0947\u0917\u093e \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u093e"
+      },
+      {
+        "ref": "2:232",
+        "language": "hi",
+        "firstWord": 32,
+        "lastWord": 33,
+        "sourceWord": 33,
+        "arabic": "\u0644\u064e\u0627 \u062a\u064e\u0639\u0652\u0644\u064e\u0645\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0924\u0941\u092e \u091c\u093e\u0928\u0924\u0947"
+      },
+      {
+        "ref": "2:236",
+        "language": "hi",
+        "firstWord": 1,
+        "lastWord": 2,
+        "sourceWord": 2,
+        "arabic": "\u0644\u0651\u064e\u0627 \u062c\u064f\u0646\u064e\u0627\u062d\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0915\u094b\u0908 \u0917\u0941\u0928\u093e\u0939"
+      },
+      {
+        "ref": "2:243",
+        "language": "hi",
+        "firstWord": 27,
+        "lastWord": 28,
+        "sourceWord": 28,
+        "arabic": "\u0644\u064e\u0627 \u064a\u064e\u0634\u0652\u0643\u064f\u0631\u064f\u0648\u0646\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0935\u094b \u0936\u0941\u0915\u094d\u0930 \u0915\u0930\u0924\u0947"
+      },
+      {
+        "ref": "2:249",
+        "language": "hi",
+        "firstWord": 37,
+        "lastWord": 38,
+        "sourceWord": 38,
+        "arabic": "\u0644\u064e\u0627 \u0637\u064e\u0627\u0642\u064e\u0629\u064e",
+        "gloss": "\u0928\u0939\u0940\u0902 \u0915\u094b\u0908 \u0924\u093e\u0915\u093c\u0924"
+      }
+    ],
+    "withheld": [
+      {
+        "ref": "2:181",
+        "language": "ur",
+        "words": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "reason": "The archived Urdu values at these source keys are displaced: e.g. the key for \u0633\u064e\u0645\u0650\u0639\u064e\u0647\u064f\u06e5 contains \u062a\u0648 \u0628\u06cc\u0634\u06a9. No reliable individual Urdu value is attached; authored Hindi and aligned English remain available."
+      }
+    ]
+  },
+  "policy": "Fail closed per ayah; never infer shifted word mappings. Explicit reviewed spans must cover and match the complete canonical Arabic sequence. Source phrase glosses remain separate from individual word meanings. The Quran.com/Data-Quran word text is a second-source verification lane only and never overwrites canonical Tanzil display text. Text-aligned words excluded from the pinned audio v1 identity remain explicitly marked until replacement audio containers are published."
 }

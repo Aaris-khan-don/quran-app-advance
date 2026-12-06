@@ -1,0 +1,162 @@
+{
+  "status": "complete",
+  "reviewer": "para1_content",
+  "scope": "2:142–252",
+  "finalScopeSha256": "f912ca2ae06e8cf5d9e306b79b7b40ef45bf2dd399bfee7fd3127daac4d0cff2",
+  "completeSequentialReadBatches": [
+    [
+      142,
+      144
+    ],
+    [
+      145,
+      148
+    ],
+    [
+      149,
+      154
+    ],
+    [
+      155,
+      162
+    ],
+    [
+      163,
+      167
+    ],
+    [
+      168,
+      172
+    ],
+    [
+      173,
+      176
+    ],
+    [
+      177,
+      179
+    ],
+    [
+      180,
+      184
+    ],
+    [
+      185,
+      186
+    ],
+    [
+      187,
+      188
+    ],
+    [
+      189,
+      193
+    ],
+    [
+      194,
+      196
+    ],
+    [
+      197,
+      200
+    ],
+    [
+      201,
+      207
+    ],
+    [
+      208,
+      212
+    ],
+    [
+      213,
+      214
+    ],
+    [
+      215,
+      217
+    ],
+    [
+      218,
+      220
+    ],
+    [
+      221,
+      223
+    ],
+    [
+      224,
+      228
+    ],
+    [
+      229,
+      230
+    ],
+    [
+      231,
+      232
+    ],
+    [
+      233,
+      234
+    ],
+    [
+      235,
+      237
+    ],
+    [
+      238,
+      243
+    ],
+    [
+      244,
+      246
+    ],
+    [
+      247,
+      248
+    ],
+    [
+      249,
+      252
+    ]
+  ],
+  "fieldsRead": [
+    "fullAyahEasy",
+    "teacherSummary",
+    "all Arabic token text, baseMeaning, contextMeaning, teacherNote",
+    "all runtime clause notes and connectors",
+    "all multiword group ranges, meanings and notes",
+    "every exact Hindi segment including punctuation and whitespace-only segments with primary/shared link and group membership"
+  ],
+  "rendering": "All fields read from actual shipped expanded/runtime assets. Lossless display: = means identical base/context; T1(C) expands exactly to यहाँ इस शब्द का मतलब है: {C}।; T2(C) expands exactly to यहाँ इस शब्द का भाव है “{C}”।; N# refers to its exact full note first displayed in the same batch. No field dropped; note dictionaries reset each batch. Group gA_B has all consecutive members A through B; shared word IDs printed separately when they differ from shared links.",
+  "truncatedBatchesCounted": 0,
+  "findings": [],
+  "nativeExecutionPerformed": false,
+  "coverage": {
+    "ayahs": 111,
+    "arabicWords": 2579,
+    "clauses": 381,
+    "hindiSegments": 2946,
+    "linkedHindiSegments": 2919,
+    "sharedHindiSegments": 30,
+    "multiwordGroups": 65,
+    "groupMemberWords": 131
+  },
+  "scopeSha256Recipe": "Read data/easy-hindi/002.json as JSON; select list slice [141:252]; serialize json.dumps(rows, ensure_ascii=False, indent=2) plus one newline; UTF-8 encode; SHA-256. Preserve original key insertion order.",
+  "runtimeScopeSha256": "9e31f135921c51f5e2f0053d1b863617772fb17b2c25dc48e3f884dba3e623ca",
+  "runtimeScopeSha256Recipe": "Read app/src/main/assets/easy-hindi/002.json['verses']; select {str(a): verses[str(a)] for a in range(142,253)}; serialize json.dumps(scope, ensure_ascii=False, sort_keys=True, separators=(',', ':')); UTF-8 encode; SHA-256.",
+  "finalScopeHashCheckedAtEveryBatch": true,
+  "failedDisplayAttemptsNotCounted": [
+    {
+      "batch": [
+        244,
+        246
+      ],
+      "reason": "Initial attempt was wholly context-truncated; it was excluded and the entire batch was displayed and read again after compaction."
+    }
+  ],
+  "result": "One complete independent sequential reread after all four final note edits. All 111 ayahs and 2579 Arabic words with full requested fields were read; no concrete new semantic or tap-ownership error found. This is one of the strict final three reads, separate from the earlier changed-content-only peer review.",
+  "limitations": "Review of generated content and ownership data; no physical Android device or native execution performed by this reviewer. Lossless exact-repeat note aliases were expanded using the displayed same-batch note definitions; no truncated output counted as read.",
+  "finalExportAndRuntimeEqualFrozenReviewedSnapshots": true
+}

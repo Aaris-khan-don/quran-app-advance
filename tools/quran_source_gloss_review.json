@@ -1,0 +1,343 @@
+{
+  "schema": 1,
+  "reviewScope": "1:1–7; 2:1–252",
+  "sourceCommit": "023b2f59edcf5cea0f4218a50039c6e6fc7154bc",
+  "policy": "Preserve archived source bytes. Explicitly scope reviewed phrase glosses; never remove negation or assign a phrase to one word.",
+  "alignments": [
+    {
+      "ref": "2:181",
+      "canonicalWords": [
+        "فَمَنۢ",
+        "بَدَّلَهُۥ",
+        "بَعْدَ",
+        "مَا",
+        "سَمِعَهُۥ",
+        "فَإِنَّمَآ",
+        "إِثْمُهُۥ",
+        "عَلَى",
+        "ٱلَّذِينَ",
+        "يُبَدِّلُونَهُۥٓ",
+        "إِنَّ",
+        "ٱللَّهَ",
+        "سَمِيعٌ",
+        "عَلِيمٌ"
+      ],
+      "sourceWordCount": 13,
+      "spans": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ]
+      ],
+      "reason": "The source joins بَعْدَ مَا; Tanzil keeps two canonical words. All 13 source spans must match the full 14-word canonical sequence."
+    }
+  ],
+  "phrases": [
+    {
+      "ref": "2:6",
+      "language": "hi",
+      "firstWord": 10,
+      "lastWord": 11,
+      "sourceWord": 11,
+      "arabic": "لَا يُؤْمِنُونَ",
+      "gloss": "नहीं वो ईमान लाऐंगे"
+    },
+    {
+      "ref": "2:12",
+      "language": "hi",
+      "firstWord": 6,
+      "lastWord": 7,
+      "sourceWord": 7,
+      "arabic": "لَّا يَشْعُرُونَ",
+      "gloss": "नहीं वो शऊर रखते"
+    },
+    {
+      "ref": "2:13",
+      "language": "hi",
+      "firstWord": 18,
+      "lastWord": 19,
+      "sourceWord": 19,
+      "arabic": "لَّا يَعْلَمُونَ",
+      "gloss": "नहीं वो इल्म रखते"
+    },
+    {
+      "ref": "2:17",
+      "language": "hi",
+      "firstWord": 16,
+      "lastWord": 17,
+      "sourceWord": 17,
+      "arabic": "لَّا يُبْصِرُونَ",
+      "gloss": "नहीं वो देख पाते"
+    },
+    {
+      "ref": "2:18",
+      "language": "hi",
+      "firstWord": 5,
+      "lastWord": 6,
+      "sourceWord": 6,
+      "arabic": "لَا يَرْجِعُونَ",
+      "gloss": "नहीं वो लौटते"
+    },
+    {
+      "ref": "2:26",
+      "language": "hi",
+      "firstWord": 3,
+      "lastWord": 4,
+      "sourceWord": 4,
+      "arabic": "لَا يَسْتَحْىِۦٓ",
+      "gloss": "नहीं हया फ़रमाता/शर्माता"
+    },
+    {
+      "ref": "2:78",
+      "language": "hi",
+      "firstWord": 3,
+      "lastWord": 4,
+      "sourceWord": 4,
+      "arabic": "لَا يَعْلَمُونَ",
+      "gloss": "नहीं वो इल्म रखते"
+    },
+    {
+      "ref": "2:80",
+      "language": "hi",
+      "firstWord": 22,
+      "lastWord": 23,
+      "sourceWord": 23,
+      "arabic": "لَا تَعْلَمُونَ",
+      "gloss": "नहीं तुम इल्म रखते"
+    },
+    {
+      "ref": "2:87",
+      "language": "hi",
+      "firstWord": 21,
+      "lastWord": 22,
+      "sourceWord": 22,
+      "arabic": "لَا تَهْوَىٰٓ",
+      "gloss": "नहीं चाहते थे"
+    },
+    {
+      "ref": "2:100",
+      "language": "hi",
+      "firstWord": 9,
+      "lastWord": 10,
+      "sourceWord": 10,
+      "arabic": "لَا يُؤْمِنُونَ",
+      "gloss": "नहीं वो ईमान लाते"
+    },
+    {
+      "ref": "2:101",
+      "language": "hi",
+      "firstWord": 21,
+      "lastWord": 22,
+      "sourceWord": 22,
+      "arabic": "لَا يَعْلَمُونَ",
+      "gloss": "नहीं वो इल्म रखते"
+    },
+    {
+      "ref": "2:113",
+      "language": "hi",
+      "firstWord": 19,
+      "lastWord": 20,
+      "sourceWord": 20,
+      "arabic": "لَا يَعْلَمُونَ",
+      "gloss": "नहीं इल्म रखते"
+    },
+    {
+      "ref": "2:118",
+      "language": "hi",
+      "firstWord": 3,
+      "lastWord": 4,
+      "sourceWord": 4,
+      "arabic": "لَا يَعْلَمُونَ",
+      "gloss": "नहीं इल्म रखते"
+    },
+    {
+      "ref": "2:123",
+      "language": "hi",
+      "firstWord": 3,
+      "lastWord": 4,
+      "sourceWord": 4,
+      "arabic": "لَّا تَجْزِى",
+      "gloss": "नहीं काम आएगा"
+    },
+    {
+      "ref": "2:124",
+      "language": "hi",
+      "firstWord": 16,
+      "lastWord": 17,
+      "sourceWord": 17,
+      "arabic": "لَا يَنَالُ",
+      "gloss": "नहीं पहुँचेगा"
+    },
+    {
+      "ref": "2:136",
+      "language": "hi",
+      "firstWord": 24,
+      "lastWord": 25,
+      "sourceWord": 25,
+      "arabic": "لَا نُفَرِّقُ",
+      "gloss": "नहीं हम फ़र्क़ करते"
+    },
+    {
+      "ref": "2:154",
+      "language": "hi",
+      "firstWord": 12,
+      "lastWord": 13,
+      "sourceWord": 13,
+      "arabic": "لَّا تَشْعُرُونَ",
+      "gloss": "नहीं तुम शऊर रखते"
+    },
+    {
+      "ref": "2:171",
+      "language": "hi",
+      "firstWord": 8,
+      "lastWord": 9,
+      "sourceWord": 9,
+      "arabic": "لَا يَسْمَعُ",
+      "gloss": "नहीं सुनता"
+    },
+    {
+      "ref": "2:171",
+      "language": "hi",
+      "firstWord": 17,
+      "lastWord": 18,
+      "sourceWord": 18,
+      "arabic": "لَا يَعْقِلُونَ",
+      "gloss": "नहीं वो अक़्ल रखते"
+    },
+    {
+      "ref": "2:190",
+      "language": "hi",
+      "firstWord": 11,
+      "lastWord": 12,
+      "sourceWord": 12,
+      "arabic": "لَا يُحِبُّ",
+      "gloss": "नहीं पसंद करता"
+    },
+    {
+      "ref": "2:205",
+      "language": "hi",
+      "firstWord": 12,
+      "lastWord": 13,
+      "sourceWord": 13,
+      "arabic": "لَا يُحِبُّ",
+      "gloss": "नहीं वो पसंद करता"
+    },
+    {
+      "ref": "2:216",
+      "language": "hi",
+      "firstWord": 24,
+      "lastWord": 25,
+      "sourceWord": 25,
+      "arabic": "لَا تَعْلَمُونَ",
+      "gloss": "नहीं जानते"
+    },
+    {
+      "ref": "2:225",
+      "language": "hi",
+      "firstWord": 1,
+      "lastWord": 2,
+      "sourceWord": 2,
+      "arabic": "لَّا يُؤَاخِذُكُمُ",
+      "gloss": "नहीं मुआख़्ज़ा करेगा तुम्हारा"
+    },
+    {
+      "ref": "2:232",
+      "language": "hi",
+      "firstWord": 32,
+      "lastWord": 33,
+      "sourceWord": 33,
+      "arabic": "لَا تَعْلَمُونَ",
+      "gloss": "नहीं तुम जानते"
+    },
+    {
+      "ref": "2:236",
+      "language": "hi",
+      "firstWord": 1,
+      "lastWord": 2,
+      "sourceWord": 2,
+      "arabic": "لَّا جُنَاحَ",
+      "gloss": "नहीं कोई गुनाह"
+    },
+    {
+      "ref": "2:243",
+      "language": "hi",
+      "firstWord": 27,
+      "lastWord": 28,
+      "sourceWord": 28,
+      "arabic": "لَا يَشْكُرُونَ",
+      "gloss": "नहीं वो शुक्र करते"
+    },
+    {
+      "ref": "2:249",
+      "language": "hi",
+      "firstWord": 37,
+      "lastWord": 38,
+      "sourceWord": 38,
+      "arabic": "لَا طَاقَةَ",
+      "gloss": "नहीं कोई ताक़त"
+    }
+  ],
+  "withheld": [
+    {
+      "ref": "2:181",
+      "language": "ur",
+      "words": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "reason": "The archived Urdu values at these source keys are displaced: e.g. the key for سَمِعَهُۥ contains تو بیشک. No reliable individual Urdu value is attached; authored Hindi and aligned English remain available."
+    }
+  ]
+}

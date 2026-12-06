@@ -1083,7 +1083,7 @@ public final class MainActivity extends Activity {
         int count=0;for(ContentStore.Word word:content.words(a.id))if(word.hasGloss(language)){
             if(count++==8)break;LinearLayout row=Glass.row(this);pad(row,8,10);TextView ar=arabic(word.arabic,30);row.addView(ar,new LinearLayout.LayoutParams(0,-2,1));
             Recall.State memory=savedStates.get(word.id);String gloss=word.gloss(language);boolean remembered=memory!=null&&memory.active;
-            TextView meaning=text(this,gloss+(remembered?" ✓":"  +"),15,INK);row.addView(meaning,new LinearLayout.LayoutParams(0,-2,1));
+            LinearLayout definition=column(this);TextView meaning=text(this,gloss+(remembered?" ✓":"  +"),15,INK);definition.addView(meaning);caption(definition,word.glossAttribution(language));row.addView(definition,new LinearLayout.LayoutParams(0,-2,1));
             row.setContentDescription(word.arabic+". "+gloss+(remembered?". Remembered":". Add to memory"));
             row.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);enroll(word.id,word.ayahId);meaning.setText(gloss+" ✓");row.setContentDescription(word.arabic+". "+gloss+". Remembered");});Glass.motion(row);
             page.addView(row);gap(page,8);
@@ -1414,7 +1414,7 @@ public final class MainActivity extends Activity {
             verse.setLongClickable(true);verse.setOnLongClickListener(ayahLongPress);readerVerses.put(a.id,verse);panel.addView(verse,new LinearLayout.LayoutParams(-1,-2));
             LinkedAyahTranslation aligned=linkedFatiha?LinkedAyahTranslation.create(this,verse,words,
                 fatihaAlignment.verse(a.number),a.number==1?opening:Collections.emptyList(),
-                appearance,highContrast,this::selectLinkedWord,this::wordDetails):null;
+                appearance,highContrast,this::selectLinkedWord,this::linkedWordDetails):null;
             if(aligned!=null){
                 panel.setOnClickListener(v->{
                     if(activeLinkedTranslation!=null&&activeLinkedTranslation.hasSelection()){hidePeek();return;}
@@ -2085,7 +2085,10 @@ public final class MainActivity extends Activity {
         if(activeLinkedTranslation!=owner){hidePeek();activeLinkedTranslation=owner;}
         if(owner.select(word,fromArabic,hold)){
             if(fromArabic&&!hold)playWordAudio(word,false);
-            learning.event(word.id,hold?Recall.Kind.DEEP:Recall.Kind.PEEK,word.ayahId);
+            LinkedAyahTranslation.DetailsSelection selected=owner.detailsSelection();
+            String target=selected!=null&&selected.words.size()>1&&selected.words.get(0).position>0
+                ?RecallTarget.phrase(word.ayahId,selected.words.get(0).position,selected.words.get(selected.words.size()-1).position):word.id;
+            learning.event(target,hold?Recall.Kind.DEEP:Recall.Kind.PEEK,word.ayahId);
         }
     }
     private void hidePeek(){
@@ -2109,7 +2112,7 @@ public final class MainActivity extends Activity {
         if(word.transliteration!=null){gap(peek,4);caption(peek,word.transliteration);}
         gap(peek,10);LinearLayout actions=row(this);actions.addView(button("Understand More",()->wordDetails(word)),new LinearLayout.LayoutParams(0,-2,1));
         if(word.hasGloss(language)){TextView remember=button("Remember This",()->enroll(word.id,word.ayahId));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(0,-2,1);p.setMarginStart(dp(this,8));actions.addView(remember,p);}peek.addView(actions);
-        TextView source=text(this,"Source word meaning · "+word.ayahId.replace("Q:",""),10,MUTED);peek.addView(source);
+        TextView source=text(this,word.glossAttribution(language)+" · "+word.ayahId.replace("Q:",""),10,MUTED);peek.addView(source);
         Rect line=owner.wordLines(word);int[] viewport=new int[2],surface=new int[2];
         if(line==null||readerScroll==null){wordDetails(word);return;}
         readerScroll.getLocationInWindow(viewport);overlay.getLocationInWindow(surface);
@@ -2263,14 +2266,58 @@ public final class MainActivity extends Activity {
         }
         return inside;
     }
-    private void wordDetails(ContentStore.Word word){
+    private void linkedWordDetails(LinkedAyahTranslation.DetailsSelection selection){
+        if(selection.words.isEmpty())return;
+        if(selection.words.size()==1){wordDetails(selection.words.get(0),"hi");return;}
+        hidePeek();
+        LinearLayout page=sheet("शब्द-समूह का अर्थ");
+        StringBuilder phrase=new StringBuilder();
+        for(ContentStore.Word member:selection.words){if(phrase.length()>0)phrase.append(' ');phrase.append(member.arabic);}
+        page.addView(arabic(phrase.toString(),36));gap(page,10);
+        page.addView(text(this,selection.contextMeaning,22,INK));caption(page,"आसान हिंदी · Aaris");
+        if(!selection.teacherNote.isEmpty()){gap(page,12);page.addView(text(this,selection.teacherNote,16,INK));}
+        gap(page,16);caption(page,"हर शब्द का अपना अर्थ देखें। Recall और निजी नोट के लिए नीचे शब्द चुनें।");
+        for(ContentStore.Word member:selection.words){
+            gap(page,10);
+            LinearLayout item=column(this);pad(item,12,10);
+            item.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));
+            item.addView(arabic(member.arabic,30));
+            item.addView(text(this,member.gloss("hi"),18,INK));
+            caption(item,"शब्द "+member.position+" · "+member.glossAttribution("hi"));
+            item.setFocusable(true);
+            item.setContentDescription("शब्द "+member.position+". "+member.arabic+". "+member.gloss("hi")+". इस शब्द का विवरण खोलें");
+            item.setOnClickListener(v->wordDetails(member,"hi"));
+            page.addView(item);
+        }
+    }
+    private void wordDetails(ContentStore.Word word){wordDetails(word,language);}
+    private void wordDetails(ContentStore.Word word,String meaningLanguage){
         learning.event(word.id,Recall.Kind.DEEP,word.ayahId);hidePeek();
-        LinearLayout page=sheet("Word meaning");page.addView(arabic(word.arabic,40));gap(page,10);
-        page.addView(text(this,word.gloss(language),22,INK));if(word.transliteration!=null)caption(page,word.transliteration);
-        gap(page,16);caption(page,"Source meaning for this word in this ayah. Other contexts may differ.");
-        gap(page,16);caption(page,"Quran "+word.ayahId.replace("Q:","")+" · Word "+word.position+"\nSource: Data Quran / Quran.com");
+        boolean hindi="hi".equals(meaningLanguage);
+        LinearLayout page=sheet(hindi?"शब्द का अर्थ":"Word meaning");page.addView(arabic(word.arabic,40));gap(page,10);
+        page.addView(text(this,word.gloss(meaningLanguage),22,INK));caption(page,word.glossAttribution(meaningLanguage));
+        if(word.transliteration!=null)caption(page,word.transliteration);
+        if(word.usesAuthoredHindi(meaningLanguage)){
+            ReadingAlignment.WordMeaning authored=word.authoredHindi;
+            if(!authored.baseMeaning.isEmpty()&&!authored.baseMeaning.equals(authored.contextMeaning)){
+                gap(page,10);page.addView(text(this,"आम अर्थ: "+authored.baseMeaning,17,INK));
+            }
+            if(!authored.teacherNote.isEmpty()){gap(page,10);page.addView(text(this,authored.teacherNote,16,INK));}
+        }
+        for(ContentStore.SourceGlossSpan span:content.sourceGlossSpans(word,meaningLanguage)){
+            gap(page,12);caption(page,(hindi?"पूरे पद का स्रोतार्थ · शब्द ":"Source phrase meaning · Words ")+span.firstWord+"–"+span.lastWord);
+            page.addView(arabic(span.arabic,28));page.addView(text(this,span.gloss,18,INK));
+            caption(page,"Data Quran / Quran.com");
+        }
+        gap(page,16);caption(page,"Quran "+word.ayahId.replace("Q:","")+" · "+(word.id.contains(":B:")?"Opening word "+word.id.substring(word.id.lastIndexOf(':')+1):"Word "+word.position));
         if(word.hasGloss(language)) {
-            gap(page,16);page.addView(button("Add word to Recall",()->enroll(word.id,word.ayahId)));
+            String recallLabel="Add word to Recall"+(meaningLanguage.equals(language)?"":" · "+languageName(language));
+            gap(page,16);page.addView(button(recallLabel,()->enroll(word.id,word.ayahId)));
+            if(!meaningLanguage.equals(language))caption(page,"Recall की चुनी हुई भाषा: "+languageName(language)+"।");
+        }else if(!meaningLanguage.equals(language)){
+            gap(page,12);caption(page,"Recall की चुनी हुई भाषा "+languageName(language)+" में इस शब्द का अलग अर्थ उपलब्ध नहीं है।");
+        }
+        if(word.hasGloss(meaningLanguage)) {
             int count=content.occurrences(word.surface);gap(page,16);page.addView(label("OTHER CONTEXTS"));caption(page,"Found in "+count+" places. Recall progress stays separate for each context.");
             for(ContentStore.Word other:content.related(word)) {
                 gap(page,8);page.addView(button("Open "+other.ayahId.replace("Q:",""),()->{if(activeDialog!=null)activeDialog.dismiss();Ayah a=content.ayah(other.ayahId);open(a.surah,a.number);}));
@@ -2279,6 +2326,11 @@ public final class MainActivity extends Activity {
         gap(page,16);page.addView(button("My note",()->editNote(word.id)));gap(page,12);
     }
     private void enroll(String target,String context){
+        RecallTarget identity=RecallTarget.parse(target);
+        if(identity!=null&&(identity.kind==RecallTarget.Kind.WORD||identity.kind==RecallTarget.Kind.PREFATORY_WORD)){
+            ContentStore.Word word=content.word(target);
+            if(word==null||!word.hasGloss(language)){toast("No individual meaning is available in "+languageName(language));return;}
+        }
         Recall.State existing=learning.states(Collections.singleton(target)).get(target);
         if(existing==null||!existing.active)learning.event(target,Recall.Kind.ENROLL,context);
         toast("Saved to Recall");
@@ -2478,9 +2530,9 @@ public final class MainActivity extends Activity {
     }
     private void wordList(Ayah a){
         LinearLayout page=sheet("Word by word · "+a.surah+":"+a.number);
-        caption(page,"Source word meanings only; this is not a full translation or tafsir.");gap(page,12);
+        caption(page,"hi".equals(language)?"हर शब्द के साथ उसके अर्थ का स्रोत दिया है। पूरी आयत का अर्थ अनुवाद में पढ़ें।":"Each word meaning names its source. Read the ayah translation for the complete sentence.");gap(page,12);
         for(ContentStore.Word word:content.words(a.id)) {
-            LinearLayout row=Glass.row(this);pad(row,8,10);row.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));TextView ar=arabic(word.arabic,28);row.addView(ar,new LinearLayout.LayoutParams(0,-2,1));String meaning=word.gloss(language);TextView gloss=text(this,meaning,16,INK);row.addView(gloss,new LinearLayout.LayoutParams(0,-2,1));row.setContentDescription(word.arabic+". "+meaning+". Open word details");row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);wordDetails(word);});Glass.motion(row);page.addView(row);
+            LinearLayout row=Glass.row(this);pad(row,8,10);row.setBackground(Glass.touch(this,Surface.Kind.BUTTON,highContrast));TextView ar=arabic(word.arabic,28);row.addView(ar,new LinearLayout.LayoutParams(0,-2,1));String meaning=word.gloss(language);LinearLayout definition=column(this);definition.addView(text(this,meaning,16,INK));caption(definition,word.glossAttribution(language));row.addView(definition,new LinearLayout.LayoutParams(0,-2,1));row.setContentDescription(word.arabic+". "+meaning+". "+word.glossAttribution(language)+". Open word details");row.setFocusable(true);row.setOnClickListener(v->{v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);wordDetails(word);});Glass.motion(row);page.addView(row);
         }
     }
     private void editNote(String target){
@@ -2588,7 +2640,7 @@ public final class MainActivity extends Activity {
         RecallTarget identity=RecallTarget.parse(target);if(identity==null)return;
         if(identity.kind==RecallTarget.Kind.TRANSITION){reviewTransition(content.transition(target));return;}
         ContentStore.Word word=content.word(target);Ayah a=content.contextFor(target);String source=content.recallText(target);
-        if(a==null||source==null)return;if(word!=null&&!word.hasGloss(language)){toast("No source meaning is available yet");return;}
+        if(a==null||source==null)return;if(word!=null&&!word.hasGloss(language)){toast("hi".equals(language)?"इस शब्द का अलग हिंदी अर्थ अभी उपलब्ध नहीं है।":"An individual meaning is not available yet");return;}
         Recall.State state=learning.states(Collections.singleton(target)).get(target);if(state==null||!state.active){enroll(target,a.id);state=learning.states(Collections.singleton(target)).get(target);}
         boolean phrase=identity.kind==RecallTarget.Kind.PHRASE;
         LinearLayout page=sheet(phrase?"Practice passage":"Recall");caption(page,content.surah(a.surah).name+" · Ayah "+a.number+(phrase?" · Selected passage":""));gap(page,12);
@@ -2603,7 +2655,7 @@ public final class MainActivity extends Activity {
             if(answer.getVisibility()==View.VISIBLE)return;
             v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);
             learning.event(target,Recall.Kind.REVEAL,a.id);answer.setVisibility(View.VISIBLE);reveal.setVisibility(View.GONE);
-            if(word==null)answer.addView(arabic(source,arabicSize));else{answer.addView(text(this,word.gloss(language),24,INK));gap(answer,12);answer.addView(arabic(a.arabic,23));}
+            if(word==null)answer.addView(arabic(source,arabicSize));else{answer.addView(text(this,word.gloss(language),24,INK));caption(answer,word.glossAttribution(language));gap(answer,12);answer.addView(arabic(a.arabic,23));}
             recallRatings(answer,target,a.id);
         });
     }
@@ -2888,8 +2940,8 @@ public final class MainActivity extends Activity {
     }
     private void sources(){
         LinearLayout page=sheet("Sources & integrity");caption(page,content.sources());gap(page,16);
-        String alignmentStatus=content.unmappedAyahCount==0?"All ayahs have source-aligned word records.":"Word-level meanings are withheld for "+content.unmappedAyahCount+" ayahs where alignment could not be verified.";
-        caption(page,"Quran: 114 surahs / 6,236 ayahs. Original text checksum verified. Meanings: imported source word glosses; independent scholarly review is still pending. "+alignmentStatus);gap(page,12);
+        String alignmentStatus=content.unmappedAyahCount==0?"All ayahs have source-aligned word or phrase records.":"Imported word meanings are withheld for "+content.unmappedAyahCount+" ayahs where source alignment could not be verified.";
+        caption(page,"Quran: 114 surahs / 6,236 ayahs. Original text checksum verified. Word meanings identify authored Aaris Hindi or the imported source; source phrase meanings keep their full Arabic scope. Independent scholarly review is still pending. "+alignmentStatus);gap(page,12);
         if(content.audioDeferredTextAlignedWords>0){caption(page,content.audioDeferredTextAlignedWords+" source-aligned words are intentionally excluded from the pinned word-audio v1 identity until replacement audio is published.");gap(page,12);}
         if(app.wordAudio!=null){
             final QuranAudioStore audioStore=app.wordAudio;

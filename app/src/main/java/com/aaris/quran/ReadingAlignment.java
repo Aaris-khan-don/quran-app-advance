@@ -51,9 +51,13 @@ final class ReadingAlignment {
         final String baseMeaning, contextMeaning, teacherNote;
 
         WordMeaning(JSONObject row) {
-            baseMeaning = row.optString("baseMeaning");
-            contextMeaning = row.optString("contextMeaning");
-            teacherNote = row.optString("teacherNote");
+            this(row.optString("baseMeaning"), row.optString("contextMeaning"), row.optString("teacherNote"));
+        }
+
+        WordMeaning(String baseMeaning, String contextMeaning, String teacherNote) {
+            this.baseMeaning = baseMeaning;
+            this.contextMeaning = contextMeaning;
+            this.teacherNote = teacherNote;
         }
     }
 
@@ -91,6 +95,20 @@ final class ReadingAlignment {
 
     List<Clause> verse(int number) {
         return verses.getOrDefault(number, Collections.emptyList());
+    }
+
+    /** A phrase gloss is never substituted for an individual member's meaning. */
+    WordMeaning wordMeaning(int number, int position) {
+        for (Clause clause : verse(number)) {
+            WordMeaning specific = clause.wordMeanings.get(position);
+            if (specific != null) return specific;
+            for (Link link : clause.links) {
+                if (link.firstWord == position && link.lastWord == position) {
+                    return new WordMeaning(link.baseMeaning, link.gloss, link.teacherNote);
+                }
+            }
+        }
+        return null;
     }
 
     String text(int number) { return texts.get(number); }

@@ -170,7 +170,7 @@ public final class AmbientRecallService extends Service {
         reveal.setOnClickListener(v->{
             if(answer.getVisibility()==View.VISIBLE)return;
             app.learning.event(shownTarget,Recall.Kind.REVEAL,ayah.id);answer.setVisibility(View.VISIBLE);reveal.setVisibility(View.GONE);hint.setVisibility(View.GONE);
-            if(word!=null){TextView meaning=text(windowContext,word.gloss(app.learning.get("language","hi")),24,INK);meaning.setGravity(Gravity.CENTER);pad(meaning,0,12);answer.addView(meaning);}
+            if(word!=null){String meaningLanguage=app.learning.get("language","hi");TextView meaning=text(windowContext,word.gloss(meaningLanguage),24,INK);meaning.setGravity(Gravity.CENTER);pad(meaning,0,12);answer.addView(meaning);TextView attribution=text(windowContext,word.glossAttribution(meaningLanguage),12,MUTED);attribution.setGravity(Gravity.CENTER);answer.addView(attribution);}
             else {if(edge!=null){TextView ref=text(windowContext,edge.to.surah+":"+edge.to.number+" · Next ayah opening",12,GOLD);answer.addView(ref);}answer.addView(arabic(original,28));}
             TextView question=text(windowContext,"How much did you remember before revealing?",12,MUTED);question.setGravity(Gravity.CENTER);pad(question,0,14);answer.addView(question);
             String eventId=UUID.randomUUID().toString();boolean[] rated={false};

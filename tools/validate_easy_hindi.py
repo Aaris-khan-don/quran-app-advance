@@ -271,6 +271,20 @@ def check_runtime_pack(root=ROOT):
             if surah==1:
                 paragraph=' '.join(''.join(segment[1] for segment in c['hindi']) for c in fatiha[number])
                 require(paragraph==item['fullAyahEasy'],ref,'Fatiha paragraph changed')
+                require(len(fatiha[number])==len(item['clauses']),ref,'Fatiha clause count differs')
+                for source_clause, expanded_clause in zip(fatiha[number], item['clauses']):
+                    tokens={token['id']:token for token in expanded_clause['arTokens']}
+                    for link in source_clause['links']:
+                        first,last,gloss=link[:3]
+                        for position in range(first,last+1):
+                            custom=source_clause.get('wordMeanings',{}).get(str(position),{})
+                            token=tokens[f'w{position}']
+                            require(token['baseMeaning']==custom.get('baseMeaning',link[4] if len(link)>4 else gloss),
+                                    ref,'Fatiha runtime/export base meaning differs')
+                            require(token['contextMeaning']==custom.get('contextMeaning',gloss),
+                                    ref,'Fatiha runtime/export context meaning differs')
+                            require(token['teacherNote']==custom.get('teacherNote',link[3] if len(link)>3 else source_clause['note']),
+                                    ref,'Fatiha runtime/export teacher note differs')
                 continue
             runtime_row=rows[number]
             require(runtime_row['wordCount']==len(canonical[ref]),ref,'runtime word count differs')

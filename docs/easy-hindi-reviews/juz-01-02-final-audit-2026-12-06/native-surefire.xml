@@ -1,0 +1,42 @@
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.aaris.quran.ReaderHitTest" time="78.079" tests="10" errors="0" skipped="0" failures="0">
+  <testcase name="reviewedHindiDetailsAndRecallShareAuthoredMeaningsAndScopedSources" classname="com.aaris.quran.ReaderHitTest" time="10.046">
+    <system-out>Verified 5,101 authored Hindi word meanings, 28 explicitly scoped Hindi source phrases, source typo preservation, and 2:181 details without shifted identities.
+</system-out>
+  </testcase>
+  <testcase name="paraOneAndTwoReportedReverseTargetsKeepPrimaryAndSharedWords" classname="com.aaris.quran.ReaderHitTest" time="3.819">
+    <system-out>Independent Para 1/2 reverse targets: 12 literal repairs, 96 real taps/holds at both widths and layouts, with shared owners retained.
+</system-out>
+  </testcase>
+  <testcase name="productionTapAndLinkedSpansForEveryJuzOneWordAtNarrowWidth" classname="com.aaris.quran.ReaderHitTest" time="18.485">
+    <system-out>Native Android reader at 360 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,445 Hindi touch targets, and 163 group member meanings
+</system-out>
+  </testcase>
+  <testcase name="reviewedParaOneAndTwoWordBoundariesAtBothWidths" classname="com.aaris.quran.ReaderHitTest" time="2.924">
+    <system-out>Independent literal phrase oracles at 360 px checked: 35
+Independent literal phrase oracles at 510 px checked: 35
+</system-out>
+  </testcase>
+  <testcase name="productionTapsForEveryJuzTwoWord" classname="com.aaris.quran.ReaderHitTest" time="25.798">
+    <system-out>Native Android reader at 510 px checked 111 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,547 Hindi touch targets, and 131 group member meanings
+Native Android reader at 360 px checked 111 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,547 Hindi touch targets, and 131 group member meanings
+</system-out>
+  </testcase>
+  <testcase name="productionTapAndLinkedSpansForEveryJuzOneWord" classname="com.aaris.quran.ReaderHitTest" time="11.312">
+    <system-out>Native Android reader at 510 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,445 Hindi touch targets, and 163 group member meanings
+</system-out>
+  </testcase>
+  <testcase name="reviewedJuzTwoPhrasesSelectTheirHindiWords" classname="com.aaris.quran.ReaderHitTest" time="1.497">
+    <system-out>Independent literal phrase oracles at 510 px checked: 17
+</system-out>
+  </testcase>
+  <testcase name="reviewedJuzOneLiteralTargetsKeepCompleteContext" classname="com.aaris.quran.ReaderHitTest" time="1.684">
+    <system-out>Independent literal phrase oracles at 510 px checked: 89
+</system-out>
+  </testcase>
+  <testcase name="placeholdersAndPhraseScopedSourceCannotBecomeIndividualRecallAnswers" classname="com.aaris.quran.ReaderHitTest" time="0.018" />
+  <testcase name="groupDetailsKeepFullHindiSelectionAndExactArabicMembers" classname="com.aaris.quran.ReaderHitTest" time="1.654">
+    <system-out>Group details: 12 real Hindi holds across both widths/layouts; 24 exact Arabic member actions; stale selection cleared.
+Complete Para 1/2 group-detail traversal: 144 groups and 294 retained member identities.
+</system-out>
+  </testcase>
+</testsuite>
