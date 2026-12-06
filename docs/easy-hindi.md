@@ -6,6 +6,18 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.20 completes the focused **Juz 23–30** review, **36:28–114:6**:
+2,504 ayahs, 20,543 Arabic body words and 312 opening words. It improves 2,142
+ayahs, including 476 complete Hindi text changes. Every ayah and word was read
+within its juz; the final two juz also have complete independent second readings.
+Individual meanings, idiom notes, primary/shared Hindi owners and the four-word
+Bismillah links were refined. The 98:5 popup now correctly explains uprightness
+instead of resurrection, and the precise Hindi glyph route covers all surahs.
+All 66 Hindi tests and a fresh 82-method API 35 native reader suite pass, including
+both 360/510 px widths, both Hindi layouts for Juz 23–30 and the prior Juz 1–22
+regressions. The final run preserves exact input and executed-source hashes.
+[Complete review, per-juz counts and verification evidence](easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md).
+
 Version 1.3.19 completes the focused **Juz 17–20** review, **21:1–29:45**:
 902 ayahs, 10,249 Arabic body words and 36 opening words. It improves 651 ayahs,
 including 131 complete Hindi sentences, and removes all 172 substantive

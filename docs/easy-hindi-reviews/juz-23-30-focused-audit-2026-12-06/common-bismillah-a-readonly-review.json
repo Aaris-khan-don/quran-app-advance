@@ -1,0 +1,207 @@
+{
+  "scope": "Read-only independent review of the existing common Bismillah template (Fatiha 1:1) and its parser/render/export paths; no Juz 29 or 30 source read.",
+  "status": "APPROVED: Hindi segment splitting/sharing only; all four existing popup glosses, bases, contextual meanings and notes may remain unchanged.",
+  "sourcePath": "/tmp/quran-app-advance/app/src/main/assets/fatiha-hindi.json",
+  "sourceSha256": "ab48be4060cb1cfa3418b30808b141e29782da67f1a6a89f8ce395b92c35366f",
+  "fullHindi": "अल्लाह के नाम से, जो बहुत मेहरबान, बेहद रहम करने वाला है।",
+  "primarySources": [
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=1&verse=1",
+      "actuallyRead": true,
+      "conclusion": "Bismi comprises a prefixed preposition and a genitive noun; Allah is the genitive proper noun in the construction. Al-Rahman and al-Rahim are two genitive adjectives. The grammatical analysis explains an understood beginning; there is no separately written Arabic relative pronoun or copula corresponding to Hindi jo or hai."
+    },
+    {
+      "url": "https://corpus.quran.com/wordbyword.jsp?chapter=1&verse=1",
+      "actuallyRead": true,
+      "conclusion": "All four words of 1:1 were checked: bi+ism, Allah, the genitive masculine singular adjective Rahman, and the genitive masculine singular adjective Rahim."
+    }
+  ],
+  "wordReview": [
+    {
+      "word": 1,
+      "arabic": "بِسْمِ",
+      "base": "नाम से",
+      "context": "नाम से",
+      "note": "यहाँ अल्लाह का नाम लेकर शुरुआत करने की बात है।",
+      "judgment": "Sound. Naam represents ism and se the prefixed bi. Beginning is the understood construction, already disclosed by the note. Keep both Hindi pieces exclusively owned by word 1."
+    },
+    {
+      "word": 2,
+      "arabic": "ٱللَّهِ",
+      "base": "अल्लाह",
+      "context": "अल्लाह",
+      "note": "अल्लाह ही का नाम लेकर शुरू किया जा रहा है।",
+      "judgment": "Sound. Keep Allah ke exclusively owned by word 2: ke expresses the genitive name-of-Allah relation, not the prefixed bi in word 1. The note identifies whose name is invoked; no mandatory change to its ordinary Hindi emphasis is needed."
+    },
+    {
+      "word": 3,
+      "arabic": "ٱلرَّحْمَٰنِ",
+      "base": "बहुत मेहरबान",
+      "context": "बहुत मेहरबान",
+      "note": "यह अल्लाह की बहुत बड़ी मेहरबानी बताता है।",
+      "judgment": "Sound intensive mercy description. Keep its own lexical phrase separate from word 4. Shared Hindi jo and hai unpack the jointly qualified description; they need not be appended to its lexical/contextual popup."
+    },
+    {
+      "word": 4,
+      "arabic": "ٱلرَّحِيمِ",
+      "base": "बेहद रहम करने वाला",
+      "context": "बेहद रहम करने वाला",
+      "note": "यह अल्लाह के बेहद रहम करने की बात है।",
+      "judgment": "Sound mercy description. Keep its own lexical phrase separate from word 3. Neither existing note invents an exclusive worldly/afterlife or believer/nonbeliever distribution."
+    }
+  ],
+  "approvedHindiSegmentsProposalOnly": [
+    [
+      2,
+      "अल्लाह के"
+    ],
+    [
+      1,
+      " नाम से"
+    ],
+    [
+      0,
+      ", "
+    ],
+    [
+      3,
+      "जो ",
+      [
+        4
+      ]
+    ],
+    [
+      3,
+      "बहुत मेहरबान"
+    ],
+    [
+      0,
+      ", "
+    ],
+    [
+      4,
+      "बेहद रहम करने वाला "
+    ],
+    [
+      4,
+      "है",
+      [
+        3
+      ]
+    ],
+    [
+      0,
+      "।"
+    ]
+  ],
+  "independentExpectedForwardFragments": [
+    {
+      "word": 1,
+      "pieces": [
+        "नाम से"
+      ]
+    },
+    {
+      "word": 2,
+      "pieces": [
+        "अल्लाह के"
+      ]
+    },
+    {
+      "word": 3,
+      "pieces": [
+        "जो",
+        "बहुत मेहरबान",
+        "है"
+      ]
+    },
+    {
+      "word": 4,
+      "pieces": [
+        "जो",
+        "बेहद रहम करने वाला",
+        "है"
+      ]
+    }
+  ],
+  "independentExpectedReversePrimary": [
+    {
+      "text": "अल्लाह",
+      "word": 2
+    },
+    {
+      "text": "के",
+      "word": 2
+    },
+    {
+      "text": "नाम",
+      "word": 1
+    },
+    {
+      "text": "से",
+      "word": 1
+    },
+    {
+      "text": "जो",
+      "word": 3
+    },
+    {
+      "text": "बहुत",
+      "word": 3
+    },
+    {
+      "text": "मेहरबान",
+      "word": 3
+    },
+    {
+      "text": "बेहद",
+      "word": 4
+    },
+    {
+      "text": "रहम",
+      "word": 4
+    },
+    {
+      "text": "करने",
+      "word": 4
+    },
+    {
+      "text": "वाला",
+      "word": 4
+    },
+    {
+      "text": "है",
+      "word": 4
+    }
+  ],
+  "sharedGrammarJudgment": "Approve jo primary 3/shared 4 and hai primary 4/shared 3. Both Arabic adjectives jointly support Hindi relative-predicate unpacking. Neither Hindi grammar word corresponds to an additional written Arabic token. The particular primary owner is a consistent UI/editorial convention, not uniquely forced by Arabic grammar. This differs from rows containing an actual kana auxiliary, which owns its corresponding visible Hindi auxiliary alone.",
+  "readerCodeReview": {
+    "paths": [
+      "app/src/main/java/com/aaris/quran/ReadingAlignment.java",
+      "app/src/main/java/com/aaris/quran/LinkedAyahTranslation.java"
+    ],
+    "conclusion": "The parser preserves a primary target plus independent shared owners. Every Hindi segment receives its own HindiSpan; draw/update checks owners separately and reverse click chooses the primary target. Noncontiguous jo and hai can therefore highlight without swallowing the other adjective phrase. Actual 360/510 geometry and native event assertions remain for the later special pass.",
+    "avoid": "Do not share whole mercy phrases, Allah ke, naam se, or intervening punctuation. Do not replace separate spans with a min-to-max combined highlight."
+  },
+  "nonBlockingFutureBaseExportCaveat": {
+    "appliesToCurrentSegmentOnlyPlan": false,
+    "condition": "Only relevant if a future change separates contextual gloss from literal base using an optional fifth compact-link field or tries to add single-word clause.wordMeanings.",
+    "observed": "ReadingAlignment reads an optional fifth link field as base, but easy_hindi_notes.enrich rebuilds links with four fields. build_easy_hindi.fatiha_export does not promote that fifth field into row-level custom meanings before enrich, so an added distinct base could be silently lost in expanded export. Single-word clause.wordMeanings entries are not an alternative in the raw Android template: readClause loads that map only for retained multiword groups and rejects leftover entries. validate_easy_hindi currently compares the Fatiha paragraph but skips the detailed runtime/export per-token meaning comparison used for other surahs.",
+    "paths": [
+      "tools/easy_hindi_notes.py:enrich",
+      "tools/build_easy_hindi.py:fatiha_export",
+      "tools/build_easy_hindi.py:expanded",
+      "tools/validate_easy_hindi.py:surah==1 branch",
+      "app/src/main/java/com/aaris/quran/ReadingAlignment.java:readClause"
+    ],
+    "recommendation": "Keep existing four gloss/base/context/note values for the agreed segment-only correction. If later changing separate bases, add a deliberate export adapter and independent parity coverage; do not assume Android acceptance establishes export parity."
+  },
+  "mutations": {
+    "source": false,
+    "commonTemplate": false,
+    "tests": false,
+    "generatedAssets": false,
+    "scratchReceiptOnly": true
+  },
+  "verificationLimits": "This is linguistic and read-only implementation review, not a claim of passing new native geometry tests. No Juz 29/30 opening/source data was opened."
+}

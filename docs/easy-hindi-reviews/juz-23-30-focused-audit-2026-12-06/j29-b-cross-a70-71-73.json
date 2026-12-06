@@ -1,0 +1,1177 @@
+{
+  "reviewer": "semantic_b",
+  "primaryReviewer": "audit_design",
+  "juz": 29,
+  "scope": [
+    "70:1–70:44",
+    "71:1–71:28",
+    "73:1–73:20"
+  ],
+  "ayahsRead": 92,
+  "arabicBodyWordsRead": 642,
+  "countsBySurah": {
+    "70": {
+      "ayahs": 44,
+      "bodyWords": 217
+    },
+    "71": {
+      "ayahs": 28,
+      "bodyWords": 226
+    },
+    "73": {
+      "ayahs": 20,
+      "bodyWords": 199
+    }
+  },
+  "method": "Every listed ayah and every Arabic word were manually read with the full Hindi, teacherSummary, clause notes, all primary/shared Hindi ownership, and actual refine/enrich/expanded base/context/teacherNote payloads. Small source/effective batches were used. Ambiguous meanings and every named interpretation encountered were checked against the directly opened primary pages listed here. This receipt assembles already authored per-ayah conclusions; scripts did not perform semantic approval.",
+  "readBatches": {
+    "70": [
+      "1–8",
+      "9–16",
+      "17–24",
+      "25–32",
+      "33–36",
+      "37–40",
+      "41–44"
+    ],
+    "71": [
+      "1–4",
+      "5–9",
+      "10–14",
+      "15–20",
+      "21–24",
+      "25–28"
+    ],
+    "73": [
+      "1–5",
+      "6–9",
+      "10–14",
+      "15–19",
+      "20 overview then words1–15/16–19/20–30/31–48/49–60/61–78"
+    ]
+  },
+  "finalTargetedRereads": [
+    "70:30 all10 popups after author/root note-only हुम updates",
+    "71:6 W2",
+    "71:9 W6",
+    "71:13 full source/all6 actual popups",
+    "71:25 W2",
+    "73:7 full source/all6 actual popups",
+    "73:10 full source/all7 actual popups",
+    "73:16 full source/all6 actual popups"
+  ],
+  "sourceReadOnlyForThisReviewer": true,
+  "sourceSha256": {
+    "70": "ba03d2c90ec8fe6fbf705826ba2c8fcb57b48de075bb55302e3f4a5945d18fc8",
+    "71": "9e063b2bd918307a35ebb8671bb06d41e10a725079123e4d46d5e20ec1056494",
+    "73": "7edafe4d6ee5f6e5d6559e8912905874762e9a28c123fca3b5a8cbba3fa19a90"
+  },
+  "findings": [
+    {
+      "ref": "71:6",
+      "kind": "learner-note pronoun clarity",
+      "resolution": "RESOLVED. W2 third-person suffix explicitly हुम; final note manually re-read."
+    },
+    {
+      "ref": "71:9",
+      "kind": "learner-note wording",
+      "resolution": "RESOLVED. W6 explains the same people addressed publicly/privately, removing ambiguous अलग लक्ष्य language; final note manually re-read."
+    },
+    {
+      "ref": "71:13",
+      "kind": "precise interrogative/predicate/circumstantial ownership",
+      "resolution": "RESOLVED. क्या→1; तुम्हें/हुआ है→2; कि/मानते→4; नहीं→3. Direct QAC grammar and 74:49 convention support refinement; Hindi prose unchanged. Final source and all6 effective popups manually re-read."
+    },
+    {
+      "ref": "71:25",
+      "kind": "learner-note pronoun clarity",
+      "resolution": "RESOLVED. W2 third-person suffix explicitly हुम; final note manually re-read."
+    },
+    {
+      "ref": "73:7",
+      "kind": "consistent relation-predicate ownership",
+      "resolution": "RESOLVED. तुम्हें/रहता है→2लक; कामकाज→5सब्हन. Original Hindi meaning accepted; owner convention refined. Final source and all6 effective popups manually re-read."
+    },
+    {
+      "ref": "73:10",
+      "kind": "verbal-noun versus finite-command selection",
+      "resolution": "RESOLVED. अलग primary6/shared5; हो जाओ→5 only. W6 base/context अलग होना. Main unchanged; final source and all7 effective popups manually re-read."
+    },
+    {
+      "ref": "73:16",
+      "kind": "verbal-noun versus finite-perfective selection",
+      "resolution": "RESOLVED. पकड़ primary5/shared4; लिया→4 only. W5 context पकड़. Main unchanged; final source and all6 effective popups manually re-read."
+    }
+  ],
+  "unresolvedFindings": [],
+  "acceptedWithoutMutation": [
+    "70:30 final historically specific ownership idiom and all individual constituent meanings; Tabari explicitly identifies female enslaved referents, QAC supports the exception relation.",
+    "73:6 contextual noun-to-verb असर डालता है6 and comparative ज़्यादा5 accepted after grammar/source review; no forced copula change.",
+    "73:20 all78 words/6clauses/actualpopups accepted; exact selected recitation, coordinated future, repeated quantity relatives, debt idiom and emphatic hūwa directly checked."
+  ],
+  "sources": [
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya4.html",
+      "refs": [
+        "70:4"
+      ],
+      "use": "रूह और day के multiple interpretations, exact50000 wording; read entire relevant discussion.",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya8.html",
+      "refs": [
+        "70:8"
+      ],
+      "use": "मुह्ल का oil-sediment interpretation checked against qualified molten-metal main.",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.com/ur/al-maarij/4/translations/ur-fatah-muhammad-jalandhari",
+      "refs": [
+        "70:3",
+        "70:4",
+        "70:8",
+        "70:9",
+        "70:16"
+      ],
+      "use": "Exact main4 and contextual3/8/9/16 directly verify named translation attributions.",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya16.html",
+      "refs": [
+        "70:16"
+      ],
+      "use": "शवा के शरीर/सिरकीखाल और बाहरी अंग वाले विकल्प.",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=70&verse=14",
+      "refs": [
+        "70:14"
+      ],
+      "use": "मन का पिछली फ़सीला से coordination, जमीअन का हाल और युन्जीहि का यफ़्तदी से coordination सीधे पढ़े; समझा ransom-subject स्वतंत्र contextual inference है, QAC के स्पष्ट शब्दों का दावा नहीं।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura70-aya30.html",
+      "refs": [
+        "70:30"
+      ],
+      "use": "Direct explicit female-slavery referent and exception context, considered as translation of the text.",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=70&verse=30",
+      "refs": [
+        "70:30"
+      ],
+      "use": "Direct omitted preservation expression and relation of ala to it.",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.com/ur/al-maarij/25/translations/ur-fatah-muhammad-jalandhari",
+      "refs": [
+        "70:25",
+        "70:28",
+        "70:30"
+      ],
+      "use": "Direct named translation25and context28/30; validates note attribution, not used to copy Hindi.",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura70-aya36.html",
+      "refs": [
+        "70:36"
+      ],
+      "use": "मुह्तिईन का सामने तेजी से आना; notes की बग़वी-attribution प्रत्यक्ष पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura70-aya36.html",
+      "refs": [
+        "70:36"
+      ],
+      "use": "टकटकी, उद्देश्यपूर्वक आना और तेजी के रिपोर्ट किए अर्थ सीधे पढ़े।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya36.html",
+      "refs": [
+        "70:36"
+      ],
+      "use": "मुह्तिईन के दूर भागने/बिखरने वाले वैकल्पिक अर्थ की named attribution सीधे पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya39.html",
+      "refs": [
+        "70:39"
+      ],
+      "use": "मिम्मा यालमून का शुरुआती वीर्य से पैदाइश वाला contextual संकेत।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya40.html",
+      "refs": [
+        "70:40"
+      ],
+      "use": "क़सम से पहले ला का पुनरुत्थान-इनकार के खंडन से संबंध।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura70-aya43.html",
+      "refs": [
+        "70:43"
+      ],
+      "use": "दो damma वाले नुसुब का idols और दूसरी पढ़त का निशान/खड़ी वस्तु; यूफ़िदून की तेजी।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya43.html",
+      "refs": [
+        "70:43"
+      ],
+      "use": "नुसुब मूर्ति और निशान/लक्ष्य दोनों व्याख्याओं की प्रत्यक्ष तुलना।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura71-aya4.html",
+      "refs": [
+        "71:4"
+      ],
+      "use": "मिन को सिला मानकर सीधे गुनाह, और पहले के कुछ गुनाह का विकल्प; दोनों named note claims सत्यापित।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.com/ur/nuh/4/translations/ur-fatah-muhammad-jalandhari",
+      "refs": [
+        "71:4"
+      ],
+      "use": "जालंधरी का मुख्य गुनाह माफ़ करने और काश तुम जानते अर्थ प्रत्यक्ष पढ़ा।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura71-aya7.html",
+      "refs": [
+        "71:7"
+      ],
+      "use": "कपड़ों से सिर ढककर न सुनना और पहचान छिपाना दोनों reported explanations प्रत्यक्ष पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari",
+      "refs": [
+        "71:11",
+        "71:13",
+        "71:14",
+        "71:15",
+        "71:16",
+        "71:17",
+        "71:18",
+        "71:19",
+        "71:20"
+      ],
+      "use": "मुख्य11 में बारिश का अर्थ तथा खुले संदर्भ13–20 की translation सीधे पढ़ी; named claim11 पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura71-aya13.html",
+      "refs": [
+        "71:13"
+      ],
+      "use": "वक़ार बड़ाई और उसको उचित मान न देने/पकड़ न डरने की contextual व्याख्या सीधे पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura71-aya14.html",
+      "refs": [
+        "71:14"
+      ],
+      "use": "अत्वार के गर्भ में क्रमिक पैदाइश-पड़ावों की named व्याख्या सीधे पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=71&verse=13",
+      "refs": [
+        "71:13"
+      ],
+      "use": "मा interrogative subject, लकुम predicate, ला तरजून circumstantial clause; इसी explicit analysis से owner refinement का स्वतंत्र प्रस्ताव निकाला।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=71&verse=25",
+      "refs": [
+        "71:25"
+      ],
+      "use": "मिम्मा का मिन+ज़ाइदा मा; डुबोने वाली क्रिया और मिनदून का संबंध सीधे grammar में पढ़ा।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura71-aya27.html",
+      "refs": [
+        "71:27"
+      ],
+      "use": "नूह का लंबे अनुभव के आधार पर फ़ाजिर/कफ़्फ़ार औलाद वाला कथन सीधे पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya5.html",
+      "refs": [
+        "73:5"
+      ],
+      "use": "भारी संदेश में अमल की जिम्मेदारी और वह्य उतरने की कठिनाई, दोनों named senses सीधे पढ़े।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya6.html",
+      "refs": [
+        "73:6"
+      ],
+      "use": "नाशिअत के रात में उठना/रात के समय और दिल-ज़बान की एकाग्रता के अर्थ सीधे पढ़े।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya7.html",
+      "refs": [
+        "73:7"
+      ],
+      "use": "दिन में जरूरी काम और फुर्सत/आराम दोनों व्याख्याएँ पढ़ीं; विधि-संबंधी अतिरिक्त नियम नहीं निकाले।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya8.html",
+      "refs": [
+        "73:8"
+      ],
+      "use": "तबत्तल का दूसरी उलझनें छोड़ मन लगाकर केवल अल्लाह की इबादत करना सीधे पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=73&verse=6",
+      "refs": [
+        "73:6"
+      ],
+      "use": "हीय-अशद्द clause predicate और वत्अन tamyiz; Hindi noun-to-verb contextual expression पर स्वतंत्र निर्णय लिया।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=73&verse=7",
+      "refs": [
+        "73:7"
+      ],
+      "use": "फ़िन्नहार का relation to understood existence of predicate; लक के संबंध-विधेय का वही grammatical आधार।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.com/ur/al-muzzammil/7/translations/ur-fatah-muhammad-jalandhari",
+      "refs": [
+        "73:6",
+        "73:7"
+      ],
+      "use": "सफल7page के contextual6 में नफ़्स वाला named translation और मुख्य7 में दिन का कामकाज स्वयं पढ़े; failed direct6 page proof नहीं है।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya17.html",
+      "refs": [
+        "73:17"
+      ],
+      "use": "यौमन को बचने या इनकार से जोड़ने के दो विकल्प, पहले की प्राथमिकता सीधे पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya18.html",
+      "refs": [
+        "73:18"
+      ],
+      "use": "बिहि का दिन की सख्ती/भयानकता की ओर लौटना तथा वादे का निश्चित पूरा होना।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura73-aya18.html",
+      "refs": [
+        "73:18"
+      ],
+      "use": "आसमान का उस दिन से फटना और वादा अल्लाह का होना सीधे पढ़े।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya20.html",
+      "refs": [
+        "73:20"
+      ],
+      "use": "अलग रात-अवधियाँ, निभाने की कठिनाई, यात्रा में कमाई/व्यापार, आसान क़ियाम और भलाई में क़र्ज़/प्रतिदान का संदर्भ सीधे पढ़ा।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=73&verse=20",
+      "refs": [
+        "73:20"
+      ],
+      "use": "निस्फ़ का अदना से coordination, जमात का subject, तीन समूहों का सयकून, खोजने का हाल, min-khayr वर्ग-वर्णन और हुवा का तौकीद स्पष्ट grammar से पुष्ट।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.com/ur/al-muzzammil/20/translations/ur-fatah-muhammad-jalandhari",
+      "refs": [
+        "73:20"
+      ],
+      "use": "सीधे20के translation में फ़ज़्ल के लिए معاش/rizq वाला अर्थ स्वयं पढ़ा; रात/मोहलत/क़र्ज़ के contextual स्वरूप भी तुलना किए।",
+      "readBy": "semantic_b"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura73-aya20.html",
+      "refs": [
+        "73:20"
+      ],
+      "use": "चुनी accusative अवधि-reading और रात का ठीक हिसाब/उसे निभाना, फ़ताब की कठिनाई से आसानी, दोनों सीधे संबंधित अंश पढ़े।",
+      "readBy": "semantic_b"
+    }
+  ],
+  "attributionQueries": "73:6 exact Jalandhari page was inaccessible, so its actual contextual verse6 was read on the successful7 page; failed URLs are not evidence. 70:14 QAC explicitly supports relative/hal/coordination; understood ransom-subject is separately identified as contextual inference, not a direct QAC quote.",
+  "fixtureWork": "No duplicate fixtures were requested for these92 secondary rows. Source author A owns their independently authored fixtures. The separate72 review already supplies its independent75literal/76notes/73reverse fixtures.",
+  "prior72Coherence": {
+    "receipt": "/tmp/quran-review/j29-b-cross-a72.json",
+    "all28FinalRowsMatchCurrentSource": true,
+    "sourceSha256": "ea8310c1bf2bce9b24a7f33e6abd0d9edd664d3553f9e42da2f42a03f22cdebf",
+    "combinedSecondaryAyahs": 120,
+    "combinedSecondaryArabicBodyWords": 927
+  },
+  "sourceAndFixturesFrozenByParent": true,
+  "nativeOrBuildClaim": false,
+  "status": "SECONDARY_COMPLETE",
+  "ayahs": [
+    {
+      "ref": "70:1",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद, पूरा हिंदी और actual popups पढ़े। साइल माँगने वाला कर्ता है, ने उसी पर; बि-अज़ाब माँग का विषय जोड़ता है, साधन नहीं। वाक़िअ की निश्चित आने वाली बात सही; सार भी उसी कथन तक सीमित है।",
+      "finalRowSha256": "d90fb37c67a918f8ea163a813d6794bb26b2433ca89459856c22e69c13f2ec98",
+      "sources": []
+    },
+    {
+      "ref": "70:2",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद/notes पढ़े। पिछले अज़ाब का लहु हिंदी जिसे में लौटता है; कोई दाफ़िअ की अनिश्चित संज्ञा और नहींहै वास्तविक लैस का पूरा नकार है। पिछले/अगले आयत से continuation सही।",
+      "finalRowSha256": "1edf7829fd572fa37790d37270890bc604d704df5a089fb70e9b484360e086c0",
+      "sources": []
+    },
+    {
+      "ref": "70:3",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद पढ़े; सफल जालंधरी4पृष्ठ के context3में ऊँचे दर्जों का attribution स्वयं देखा। मिन स्रोत, ज़ी गुण का वाला और मआरिज का चढ़ने के रास्ते/दर्जे का qualified मूल सही।",
+      "finalRowSha256": "a39de3e8241a066b5aa363f9cf00d765edabec0ca89d171c7bf2ce683dc8ce38",
+      "sources": [
+        "https://quran.com/ur/al-maarij/4/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "70:4",
+      "arabicBodyWords": 11,
+      "conclusion": "सभी11पद और IbnKathir4 के कई रूह/day readings प्रत्यक्ष पढ़े। जालंधरी4 का रूहअमीन attribution पुष्ट। मुख्य संख्या50000, अलगपचास/हज़ार/साल, फ़ीका में, वास्तविककानका है और मिक़दारहु का समय-माप सही। नोट दूसरी व्याख्याएँ स्वीकार करता है, एक अनपढ़ा वैज्ञानिक दावा नहीं जोड़ता।",
+      "finalRowSha256": "bbb8c0ed4849a458ddfdc9b3d7fc7f553d9e0b56a044ec84ef1dd63d7373ff76",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya4.html",
+        "https://quran.com/ur/al-maarij/4/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "70:5",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े। आदेश फ़ास्बिर और उसी मूल की संज्ञा सब्रन का साझा सब्र ठीक, जमीलन का गुण अच्छेढंगसे अपने शब्द पर। दो अलग धैर्य-कार्य का अर्थ नहीं निकाला गया।",
+      "finalRowSha256": "06461c0cd26870c4d06dd55ecb984fc225cebf2c1a3aeb79b54191fa55b0e89c",
+      "sources": []
+    },
+    {
+      "ref": "70:6",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े। देखने का समझने वाला अर्थ इस अज़ाब/दिन की धारणा है; वे इन्नहुम और यरौनहु दोनों से साझा, कर्म उसे और दूर अलग सही। सार उसी दिन को लौटता है।",
+      "finalRowSha256": "54840892cdd14f9cd5631adc85f647584b4c545a15840db923eab3168e0f2f37",
+      "sources": []
+    },
+    {
+      "ref": "70:7",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद और दोनों वास्तविक popups पढ़े। वनराहु में वाव,हम,उसे और देखने का काम तथा क़रीब का अलग गुण पूरा है; सार अल्लाह वाले प्रथमपुरुष को सही खोलता है।",
+      "finalRowSha256": "2b4ebf438323da338122f3303a09bae1c57558a1270a476e3b704bdc3f4f4601",
+      "sources": []
+    },
+    {
+      "ref": "70:8",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और IbnKathir8 पढ़े; वह तेल की तलछट वाला अर्थ देता है, जबकि जालंधरी4केcontext8में पिघलाताँबा प्रत्यक्ष है। मुख्य पिघलीधातु चुनी qualified reading है, गलत attribution नहीं। यौम का जिसदिन, तकून का होजाएगा और तुलना का काफ़ अलग सही।",
+      "finalRowSha256": "31c0feb8e4580d2b680fd6d79e923a706e14b466386e333242ff1443e77cef96",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya8.html",
+        "https://quran.com/ur/al-maarij/4/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "70:9",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े; कइह्न का तुलना/रंगीनऊन वाला अर्थ और तकून का होगा अलग सही। जालंधरी4context9में रंगीनऊन पुष्ट; नया आकार/रंग-व्याख्या नहीं गढ़ी गई।",
+      "finalRowSha256": "f7285ae245db08a1bd74f4953b0bf07f47c134f5e08d6070eded6574ee5a5162",
+      "sources": [
+        "https://quran.com/ur/al-maarij/4/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "70:10",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद/actualpopups पढ़े। दोनों हमीम अलग कर्ता/कर्म हैं; पहलेकोई और दूसरेकिसीका उसी distinction पर। हाल अरबी पूछने की क्रिया का सहज हिंदी विस्तार, नकार वाला अगला समय आदेश नहीं।",
+      "finalRowSha256": "211228351ada527c23c99ea8b7f8d41310bfdc25ff2e480d5daa44cbbc7d8fc7",
+      "sources": []
+    },
+    {
+      "ref": "70:11",
+      "arabicBodyWords": 9,
+      "conclusion": "सभी9पद पढ़े। passiveयुबसरूनहुम के दो व्यक्ति-पक्ष पिछले मित्रों को लौटते हैं। चाह/लौकाकाश, इफ्तिदा का बदला देकर खुद को छुड़ाना, मिन का अज़ाबसे और बिबनीहि का बदलेमें अपनेबेटों का योगदान अलग सही। सार अभी इच्छा ही बताता है।",
+      "finalRowSha256": "99a054da038948275da8799db5908d6f217bf77bcde9305299a6f7128094bc98",
+      "sources": []
+    },
+    {
+      "ref": "70:12",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद पढ़े। पत्नी/भाई के अलग प्रत्यय और दोनों वाव सुरक्षित हैं; को पिछली छुड़ानेकीइच्छा से जारी कर्मरचना है। साहिबा का संगिनी मूल और यहाँ पत्नी का context सही।",
+      "finalRowSha256": "6cd7e101b5e8d0665faad61301459988f58c35337b4da80809f9506e6e298548",
+      "sources": []
+    },
+    {
+      "ref": "70:13",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े। फ़सीला सिर्फ़ पत्नीबच्चे नहीं बल्कि सहारा देने वाला कुनबा है; relativeअल्लती और तुवीहि का उसे अलग सही। दुनिया की पिछली शरण को देताथा कहना आयतों के भविष्यदृश्य में उचित, सार से मेल।",
+      "finalRowSha256": "20c22400dadd032ee78c7c98fed7f3e2655b02b0d6f2918c84a9ba4005b3bdd2",
+      "sources": []
+    },
+    {
+      "ref": "70:14",
+      "arabicBodyWords": 6,
+      "conclusion": "सभी6पद और QAC14 पढ़े। मन के जो/उनको, सब का अलग जमीअन, फ़ी के अस्तित्ववाक्य का हैं और युन्जीहि का समझा यहबदला देना सही। यह कथन अभी गुनहगारकीइच्छा में है, वास्तविक बचाव का दावा नहीं।",
+      "finalRowSha256": "353a21105c4ee3332f23f29889e8a467c9d157412dc12777b8754a2af041bf59",
+      "sources": [
+        "https://corpus.quran.com/grammar.jsp?chapter=70&verse=14"
+      ]
+    },
+    {
+      "ref": "70:15",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े। कल्ला उस ransomइच्छा का खंडन, इन्नहा आग को लौटता है। लज़ा के आग/नाम दोनोंभाव और उसका nominalहै सही, सार भी खंडन बचाता है।",
+      "finalRowSha256": "7a1f66c39a14a2b520095995c7c087e0a9cb67191397171a867ada0f01044737",
+      "sources": []
+    },
+    {
+      "ref": "70:16",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद तथा IbnKathir16 प्रत्यक्ष पढ़े। शवा के सिरकीखाल/शरीरकीखाल/बाहरीअंग जैसे विकल्प वास्तव में दर्ज हैं; जालंधरी4context16में खाल उधेड़ने का attribution भी प्रत्यक्ष। लाम उधेड़ने के लक्ष्य से जुड़ा है, main और summary सही।",
+      "finalRowSha256": "e573d63602cfdc19e804778514743e28f11c603599e848f6c311cdb8c85cdef2",
+      "sources": [
+        "https://quran.com/ur/al-maarij/4/translations/ur-fatah-muhammad-jalandhari",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya16.html"
+      ]
+    },
+    {
+      "ref": "70:17",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद/notes पढ़े। मन के उसे/जिसने उसी व्यक्ति को लौटते हैं; बुलाने वाली पिछली आग है। अदबर और तवल्ला के अलग पीठफेरने/मुँहमोड़ने के व्यवहार और वाव अलग सही, सार उसी प्रसंग का है।",
+      "finalRowSha256": "fa959bc5584bde46a1cf98fe416cb5c739a8ffde943b2611ef93eb661e024ab1",
+      "sources": []
+    },
+    {
+      "ref": "70:18",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद और actualnotes पढ़े। माल दोनों क्रियाओं का संदर्भ से समझा कर्म है, अरबी में अलग नाम होने का दावा नहीं। जअमअ जमा करने और औआ समेटकर रोक रखने के अलग मूल सुरक्षित हैं।",
+      "finalRowSha256": "f796c0a9f11cc7639d4abfe9efa7d1c898381fe5a3497a4679ac849c2585228d",
+      "sources": []
+    },
+    {
+      "ref": "70:19",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद पढ़े। ख़ुलिक कर्मवाच्य बना रहा, हलूअ की बेचैनी/अधीरता अगली दो आयतों में खुलती है। मुख्य और सार बादके नमाज़ी-अपवाद का संदर्भ सुरक्षित रखते हैं।",
+      "finalRowSha256": "6d61aa54c43c2f5ff32e5697d977586cf0356b85d4a53e3ce6f2121a0ce1666c",
+      "sources": []
+    },
+    {
+      "ref": "70:20",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद पढ़े। मस्स के छूने का तकलीफ़पहुँचना, शर्र बाहरी तकलीफ़ और जज़ूअ की घबराहट अलग हैं; इज़ा के जब/तो दोनों जुड़े हैं। भविष्य/सामान्यस्वभाव के संदर्भ में घटना को habitualHindi कहना उचित।",
+      "finalRowSha256": "fdad705f026e5b7912398cfd2d009f670b6297b8f79d0fe37d54da05c6057b01",
+      "sources": []
+    },
+    {
+      "ref": "70:21",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद पढ़े। पिछलेतकलीफ़केविपरीत ख़ैर मिलनेवालीभलाई, मस्स का मिलना और मनूअ का रोकना सही। हाथरोकना पूरा हिंदीमुहावरा उसीगुणसेजुड़ता है, अलगअरबीहाथ नहीं गढ़ा गया।",
+      "finalRowSha256": "696b3a26fd8e6b447d8c6be0f275536cd3a3cf3d5c24448baefb973e6fe2a6e0",
+      "sources": []
+    },
+    {
+      "ref": "70:22",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद पढ़े। इल्ला पिछले बताए स्वभाव का अपवाद है, केवलनमाज़कानामबिना आगेगुणोंसेकाटकर नहीं समझाया गया। सार/मुख्य अगलीविशेषताओं के लिए खुले हैं।",
+      "finalRowSha256": "a41bb27f3408698ec6d8355c841d4f1e9b4ff81c4f0ee86cda00724cee4db28d",
+      "sources": []
+    },
+    {
+      "ref": "70:23",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद पढ़े। अल्लज़ीन/हुम का जो साझा, उनकीनमाज़→अपनी, अला का पर और दाइमून का नियमितता वाला predicate सही। लगातारकीअतिशयोक्ति को हरपलरुकनानहीं वाली व्याख्या से स्पष्ट किया।",
+      "finalRowSha256": "ae0317626c0984fda9528ae7d2259066858adcae13d9eb966542b525eb4a6d0e",
+      "sources": []
+    },
+    {
+      "ref": "70:24",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद पढ़े। माल के वास्तविक हम और अल्लज़ीन का जिन साझा, स्वामित्व का के मालमें, फ़ी का मेंहै, अनिश्चितहक़ का एक और मालूम का तय अलग सही। इसक्रम में कोईनयादर/नियम नहीं जोड़ा।",
+      "finalRowSha256": "413c77fbb27f67cfde75e525f6883141f1d40da787035ed9db93a4ad775c846b",
+      "sources": []
+    },
+    {
+      "ref": "70:25",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद और जालंधरी25प्रत्यक्षपृष्ठ पढ़े। मुख्य महरूम का ज़रूरतका माल नपानेवाला व्यापकअर्थ है; noteका न माँगने वाला attribution पुष्ट। पहला वास्तविकलाम दोनोंलोगोंके लिए लागू, दूसरेकेलिए में उसलामऔरमहरूमका साझा उचित।",
+      "finalRowSha256": "aa5e3f669326b0cebe922a4aca42c58d634c08835b8fbe96c3279d0c3c527ca9",
+      "sources": [
+        "https://quran.com/ur/al-maarij/25/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "70:26",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद पढ़े। युसद्दिकून सचमानना, बि-यौम का दिनको और दीन का हिसाब/प्रतिदान अलग सही। दीनकोयहाँसामान्यधर्म का अनुचित अर्थ नहीं लगाया गया।",
+      "finalRowSha256": "799bd452dcbd407571764243b1cc79c2f940b40d56cf5adb8ec2c50a414822fa",
+      "sources": []
+    },
+    {
+      "ref": "70:27",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पद पढ़े। relativeऔरदोहराया हुम का जो साझा है, परवाव केवलपहलेमें; वास्तविकमिन का से और रब्बिहिमकीस्वामित्वभूमिका सही। मुश्फिकून का डर/चिंता वाला अर्थसंदर्भ से मेलखाता है।",
+      "finalRowSha256": "17a8cbe6e07c98660e30e16f61c20167f04e344a3832656c4e40be4a8a33a324",
+      "sources": []
+    },
+    {
+      "ref": "70:28",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद पढ़े। ग़ैर का केवलनकार और मामून का सुरक्षित/बेख़ौफ़होसकना अलग हैं। हिंदीअज़ाबसे का कारकउसीनामसे तथा समझाहोनाकथनमामूनमें; mainऔरsummaryअर्थस्वीकार।",
+      "finalRowSha256": "a6673c7915d05a639038a22ffdd24c5acca6ad3d5030643a98718544a25a09b8",
+      "sources": [
+        "https://quran.com/ur/al-maarij/25/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "70:29",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद पढ़े। जो में relative/हुम दोहराव और लिफुरूजिहिम में लाम/स्वामित्वकेदो योगदान स्पष्ट। हाफ़िज़ून का नाम-आधारितpredicate तथा अगलीसीमाका context सही।",
+      "finalRowSha256": "e07fa4e839c37b41c6c6a74b2a6eb982ed98e2d564cb8cbbe231d200af1f28c4",
+      "sources": []
+    },
+    {
+      "ref": "70:30",
+      "arabicBodyWords": 10,
+      "conclusion": "सभी10पद,हरpopup,सार और अंतिमसुधारा मुख्यपाठ पढ़े; Tabari30में إمائهم तथा QAC30का omittedहिफ़ाज़त-संबंध सीधे जाँचा। ऐतिहासिक ग़ुलामऔरतोंका स्पष्ट नाम सही; अकेलेमा का अर्थग़ुलामऔरतेंनहीं, बल्कि मा/मलकत/दाएँहाथोंकेसमूहमुहावरेका साझा। दोनोंकेसाथअला2से; ऐमानहुंकेदाएँहाथोंकामूल, मलकतकीक्रिया और नहींग़ैर/हैंमलूमीन अलगसही। नएनियम/समर्थननहींजोड़े। A/root के note-only हुम प्रत्यय सुधार के बाद सभी दस वास्तविक popups फिर पढ़े; तीसरे-पुरुष सर्वनाम और हिंदी प्रथम-पुरुष हम का भ्रम अब हटता है, अर्थ/owners अपरिवर्तित।",
+      "finalRowSha256": "e34a4b57bac8209e6663277d4d0ee66876780bc42a9adf64690a0c472f88e012",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura70-aya30.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=70&verse=30",
+        "https://quran.com/ur/al-maarij/25/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "70:31",
+      "arabicBodyWords": 7,
+      "conclusion": "सातोंपद पढ़े। वराअ केकेअलावा औरज़ालिक केइसको अलगकरकेHindipostpositionसहीहै। फ़उलाइका/हुम का वे साझा, लोग केवल5औरही6; सीमा-पार करनेका nominalहैं7।",
+      "finalRowSha256": "1f6cb0c9fc799b1b10bba23d319aabe880dce9cca71a4fd5c37ac4a58a7b5356",
+      "sources": []
+    },
+    {
+      "ref": "70:32",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचोंपद पढ़े। relative/humका साझा जो, दो वास्तविकस्वामित्वप्रत्यय और लामसेजुड़ीअमानत/वादा कीसमन्वितसूचीका साझा का सही। राऊनका ख़यालरखना निभाने/संभालनेका अर्थ है, मात्रसोचनानहीं।",
+      "finalRowSha256": "2a882396e5f468f42fa0921af3d7bac18f1566f7adbbaf47aafa8ab5ed8d7764",
+      "sources": []
+    },
+    {
+      "ref": "70:33",
+      "arabicBodyWords": 4,
+      "conclusion": "स्रोत, चार अरबी शब्द और चार वास्तविक popups स्वतंत्र पढ़े। अल्लज़ीन/हम का जो साझा, और केवल वाव का; बि-शहादातिहिम में अपनी गवाहियों पर पूरा संबंध और क़ाइमून में गवाही पर टिकने का विधेय सही है। सारांश भी वही कर्म रखता है।",
+      "finalRowSha256": "7799220a385d04a552765b82ee0a1814b41b6eebe9959519755cdae23bd07d2a",
+      "sources": []
+    },
+    {
+      "ref": "70:34",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पदों के actual base/context/note, हिंदी और सारांश पढ़े। जो के दोनों सर्वनाम-योगदान हैं; अला का की हिफ़ाज़त करने की हिंदी रचना का संबंध है, अपना केवल सलातिहिम का। युहाफ़िज़ून की निरंतर देखभाल नमाज़ के संदर्भ में सही है।",
+      "finalRowSha256": "5feae191213fb75e2ac12869abb630d7141320d92b92dd77b45a5a4a18b3d940",
+      "sources": []
+    },
+    {
+      "ref": "70:35",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों शब्द/वास्तविक popups पढ़े। उलाइका की उन्हीं गुणवान लोगों की पहचान, फ़ी का अलग में, जन्नात का बहुवचन और मुकरमून का passive सम्मान-प्राप्ति भविष्य सही; सारांश में नया दावा नहीं है।",
+      "finalRowSha256": "80aa0109dba29dbf283452fe7b8856dbe7b9cfbacd80e2958096b2fe06207933",
+      "sources": []
+    },
+    {
+      "ref": "70:36",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द, सभी वास्तविक popups और सारांश पढ़े। फ़मालि में सवाल/लाम और हिंदी कि की व्याख्या स्पष्ट, अल्लज़ीन वालों और कफ़रू इनकार करने अलग। मुह्तिईन की आगे तेजी से आने वाली मुख्य पढ़ाई बग़वी से, टकटकी/तेज़ी तबरी से और दूर जाने का इब्न कसीर विकल्प तीन सीधे खुले स्रोतों से पुष्ट; किसी एक को अकेला अर्थ नहीं कहा।",
+      "finalRowSha256": "4a9c74fa37cf191850e4ccfb9178ddad143587c95af7c92a9a9c0b68dfb3018a",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura70-aya36.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura70-aya36.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya36.html"
+      ]
+    },
+    {
+      "ref": "70:37",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्दों का स्रोत/effective अर्थ पढ़ा। दाएँ के से और वअन के और तथा दूसरे से अलग सही; इज़ीन का अलग-अलग झुंडों में हाल पिछले प्रश्न को पूरा करता है। सारांश मुख्य चुनी हुई आने की व्याख्या के अनुरूप है।",
+      "finalRowSha256": "83ef922ffe862d859bf975372bf1eea7339872bd49fe00aac2e639cbb1ccabf0",
+      "sources": []
+    },
+    {
+      "ref": "70:38",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों अरबी शब्द और actual meanings पढ़े। सवाल-उम्मीद एक क्रिया, कुल्ल हर, इम्रि व्यक्ति, मिन्हुम उनमें से अलग हैं। अन कि, युद्खल passive दाख़िल किया जाएगा और जन्नत में जगह का कारक सही; नईम का सुख-समृद्धि वाला अर्थ नेमतों की के संदर्भ में स्पष्ट है।",
+      "finalRowSha256": "a47c3a6f3e0462fd41853d7f4871316c23ac362bfd544aeb7796d64f3f448230",
+      "sources": []
+    },
+    {
+      "ref": "70:39",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द और सभी notes पढ़े। कल्ला पिछली अनुचित उम्मीद का खंडन है; इन्ना/ख़लक़नाहुम में हमने साझा और बेशक अलग। मिम्मा में मिन का से/मा का जिसे अलग भाव समझाए हैं; वीर्य की इब्न कसीर-नामित व्याख्या सीधे खोली और पुष्ट की, मुख्य अनिर्दिष्ट चीज़ को नहीं बदला।",
+      "finalRowSha256": "0869eebc057a51e6c1abafe476c60d02c427ae104d2fe1668b037d1787aa811d",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya39.html"
+      ]
+    },
+    {
+      "ref": "70:40",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों पद और actual popups पढ़े। फ़ला का तो और सकारात्मक क़सम का ज़ोर केवल क़सम-अंश पर साझा, उक़सिमु का मैं अलग। इब्न कसीर का पूर्व पुनरुत्थान-इनकार का खंडन सीधे पुष्ट है। बिरब्बि में क़सम का बि, पूरब/पश्चिम का साझा के, इन्ना का कि-बेशक-हम और ल-क़ादिरून का ज़रूर सही हैं।",
+      "finalRowSha256": "110e2e7b4fc3c90bb1a70d9525e738f89512ac6e5636863ff0860321e8a7cbc9",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya40.html"
+      ]
+    },
+    {
+      "ref": "70:41",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों पद, सभी popups/summary पढ़े। अला-अन का संयुक्त कि पहले ताक़त रखने को काम से जोड़ता है; बदले जाने का समझा कर्म और ख़ैरन में लोग के ellipsis साफ़ हैं। नह्नु का हमें और मा का नहीं अलग, बिमसबूक़ीन का passive मात न खा सकना तथा emphatic बि सही हैं।",
+      "finalRowSha256": "98ed839bb7e92f4b2374892dfcafb51d76750f88767fca41ccf5d8098dca11ff",
+      "sources": []
+    },
+    {
+      "ref": "70:42",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों शब्द और actual notes पढ़े। छोड़ने के बाद बेकार झुठलाने वाली बातचीत और खेल का क्रम, हत्ता की समय-सीमा, युलाक़ू का वे मिलें तथा यौमहम का अपना उस दिन से स्वाभाविक और सटीक हैं। अलग relative जिसका और passive वादा किया जाता है सही; सारांश नयी घटना नहीं जोड़ता।",
+      "finalRowSha256": "3cee301ab929c618cb90c17257b466e680c5ac0f73d3307e202f9c3a03a06479",
+      "sources": []
+    },
+    {
+      "ref": "70:43",
+      "arabicBodyWords": 9,
+      "conclusion": "नौ शब्दों/actual popups/summary पढ़े। क़ब्रों से का मिन, तेज़ी से का हाल, कअन्नहुम/यूफ़िदून का साझा वे तथा इला की की ओर अलग हैं। दिए नुसुब में दो उ की ध्वनि और पूजा-मूर्ति वाली पढ़त सीधे बग़वी/इब्न कसीर से पुष्ट; अन्य निशान/लक्ष्य की व्याख्या को स्पष्ट विकल्प ही रखा गया है।",
+      "finalRowSha256": "86eb558904b5b6593799d1c639787c421e9178542fef1a5103711d49916acda3",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura70-aya43.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura70-aya43.html"
+      ]
+    },
+    {
+      "ref": "70:44",
+      "arabicBodyWords": 9,
+      "conclusion": "नौ पदों के सभी effective notes पढ़े। झुकी हुई का आने वाला होंगी, उनकी नज़रें अलग, ज़िल्लत का बेइज़्ज़ती और तरहक़हम का उन्हें ढकना सही हैं। अंतिम दिन है nominal predicate है; कानू का था अकेला, उनसे में कानू/यूअदून का साझा बहुवचन और वादा किया जाता केवल passive क्रिया का है।",
+      "finalRowSha256": "1e96437946caed4ddff39192265b5205cabf42d0a619eefea9a969feaad6f235",
+      "sources": []
+    },
+    {
+      "ref": "71:1",
+      "arabicBodyWords": 14,
+      "conclusion": "चौदहों शब्द, source, हर वास्तविक popup और सारांश पढ़ा। इन्ना/अर्सलना में हमने साझा है; नूह को कर्म और क़ौम की ओर का इला साफ़। आदेश जोड़ने वाला पहला अन कि है, दूसरे अन का nominal आने क्रिया से साझा; मिन से/क़ब्ल पहले अलग और यअतियहुम में उनके पास सटीक हैं।",
+      "finalRowSha256": "037ca55b4e98fabf3c6383eb1d4101d22df1f8f3610c88087cbf8a78aabbbb48",
+      "sources": []
+    },
+    {
+      "ref": "71:2",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों शब्द और वास्तविक notes पढ़े। क़ाल का सम्मानवाचक उन्होंने नूह की ओर, याक़ौमि में मेरी, इन्नी में मैं, लकुम में तुम्हारे लिए ठीक हैं। नज़ीर का हूँ उसी nominal predicate से; मुबीन का साफ़ बताने का गुण हिंदी ढंग के रूप में स्वाभाविक है।",
+      "finalRowSha256": "1e723188aec2130208f1e57829006263c125e1d615fabe69cdba75da0703071a",
+      "sources": []
+    },
+    {
+      "ref": "71:3",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द/वास्तविक popups पढ़े। अन पिछली चेतावनी का विषय खोलता है। इबादत का कर्म अल्लाह की, वत्तक़ूहु में उसका सर्वनाम और वअतीऊन में बोलते नूह की मेरी अलग हैं; summary का स्पष्ट नूह उसी संदर्भ को बताता है।",
+      "finalRowSha256": "352ddc3fad6e0f4333478528b1e14e4e9d4e8c40bdc3fc218ee8763f584b6494",
+      "sources": []
+    },
+    {
+      "ref": "71:4",
+      "arabicBodyWords": 18,
+      "conclusion": "अठारहों पद, source/effective popups/summary पढ़े। implicit अल्लाह दोनों क्रियाओं का साझा कर्ता, लकुम/ज़ुनूबकुम का तुम्हारे साझा और min का noun-primary संबंध सही। बग़वी के सीधे/कुछ पहले गुनाह दोनों अर्थ तथा जालंधरी का सीधा मुख्य अर्थ प्रत्यक्ष खोला। एक केवल अजल, तय मुसम्मा, जब-तो इज़ा; लौ का काश और कुन्तुम का होते अकेला, तुम दोनों क्रियाओं में साझा हैं।",
+      "finalRowSha256": "9d1ca0bc996d7546cbc5019d9c714a2594b4fc04db54d7cf16c680609dfe698a",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura71-aya4.html",
+        "https://quran.com/ur/nuh/4/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "71:5",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों शब्द और actual popups पढ़े। रब्बि में मेरे, इन्नी/दअव्तु में मैंने साझा; क़ौमी का अपनी reflexive और बुलाने का को उसी noun का केस है। रात/और दिन अलग temporal अंश और सारांश उसी दावत का है।",
+      "finalRowSha256": "aaeec8656edb00cea80c1c15554423dccbdc5a5ebef2dcb9810d20d1395b28c3",
+      "sources": []
+    },
+    {
+      "ref": "71:6",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द और actual popups पढ़े। लम/इल्ला का restrictive ही साझा, दुआई यहाँ लोगों को बुलाना है न ईश-प्रार्थना, यज़िदहुम में प्रभाव/उनका और फ़िरारन में भागना अलग हैं। मुख्य/owners सही। suffix-note में अरबी हुम को हिंदी हम से अलग लिखने का छोटा स्पष्टता सुझाव A को भेजा; source नहीं बदला। अंतिम W2 note फिर पढ़ा: हुम प्रत्यय स्पष्ट है; छोटा note finding resolved।",
+      "finalRowSha256": "fde0ff5948d36a81c05801c84dff5000c646f2f4cd8091012ad4e4f4c357b1a4",
+      "sources": []
+    },
+    {
+      "ref": "71:7",
+      "arabicBodyWords": 14,
+      "conclusion": "चौदहों पदों का पूरा source/effective पठन किया। कुल्लमा का habitual जब भी/तो, लितग़फ़िर का purpose और लहुम का लाभार्थी ठीक। चार बहुवचन क्रियाओं का वे साझा, अपनी उँगलियाँ/कान/कपड़े अपने noun-suffix के हैं। इस्तिकबार क्रिया/मसदर में घमंड साझा और खूब केवल जोर। इब्न कसीर के छिपाने/सिर ढकने दोनों अर्थ सीधे पढ़कर पुष्टि की।",
+      "finalRowSha256": "2d4997850e7da51efa5700d9d271c3053f11c53779e95f3c0ef28296e76c9805",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura71-aya7.html"
+      ]
+    },
+    {
+      "ref": "71:8",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों अरबी शब्द और सभी actual meanings पढ़े। थुम्मा का फिर, इन्नी/दअव्तुहुम का मैंने साझा, उन्हें केवल क्रिया का object और जिहारन का सार्वजनिक खुले तौर पर बुलाने का ढंग सही; summary भी अर्थसंगत है।",
+      "finalRowSha256": "3031a834b2d69646b4cfd66bcb1122c6cc4efb24cd5309512e6d31fa463353f0",
+      "sources": []
+    },
+    {
+      "ref": "71:9",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों शब्द/वास्तविक popups और सारांश पढ़े। मैंने दोनों first-person क्रियाओं से साझा; दोनों लहुम के उन्हें अपने कथन से अलग जुड़े हैं। असरर्तु/इसरारन में चुपके से साझा और वाव का additive और/भी अर्थ ठीक। W6 के अलग लक्ष्य वाली अस्पष्ट भाषा के स्थान पर उन्हीं लोगों/दो अलग ढंग की साफ़ व्याख्या A को सुझाई; main/owners accepted। अंतिम W6 note फिर पढ़ा: दोनों लहुम के वही लोग/दो कहने के ढंग साफ़ हैं; finding resolved।",
+      "finalRowSha256": "3c07025f4eed7931c491ae769c910dbdfa789d7edfcd5ecab1d554cc5d06453a",
+      "sources": []
+    },
+    {
+      "ref": "71:10",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों शब्द, स्रोत/actual popups/summary पढ़े। रब्बकुम का अपने रब से माफ़ी माँगने का कर्म संबंध सही है। इन्नहु का वह और ग़फ़्फ़ार का बहुत माफ़ करने का गुण अलग; कान का स्थायी गुण वाला है केवल कान से है। उद्धरण-चिह्न का शून्य punctuation है।",
+      "finalRowSha256": "bdb79577274d77826a88d5a2055470636c24ae2d4cc5a7fa0b302ad49967c616",
+      "sources": []
+    },
+    {
+      "ref": "71:11",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों शब्द और सभी actual notes पढ़े। युर्सिल का भेजना प्रसंग में बरसाना, समा का आसमान से बारिश की metonymy, अलैकुम तुम पर और मिदरार ख़ूब बरसने का गुण सही हैं। जालंधरी के प्रत्यक्ष पन्ने में लगातार बारिश का अर्थ पुष्टि करता है।",
+      "finalRowSha256": "0c592a91ac79a521570f44ac7a4718e4942283da39d9746ba8c9d69f3c8e11d4",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "71:12",
+      "arabicBodyWords": 9,
+      "conclusion": "नौ पदों/actual popups/summary पढ़े। बि-अम्वाल के साधन-संबंध का से वबनीन के साथ साझा है, और दोनों noun अलग; दोनों यजअल/लकुम और उनके बाग़/नहरों के object अपने स्थान पर सही हैं। अन्हार के नदी/नहर range का popup स्पष्ट है।",
+      "finalRowSha256": "8e67b5f9e15bde344faa1ebab003655ee2a046b50d1e25f102cb4c2d31b0332e",
+      "sources": []
+    },
+    {
+      "ref": "71:13",
+      "arabicBodyWords": 6,
+      "conclusion": "छह पदों, हर actual meaning/summary पढ़ा। तरजून का literal उम्मीद रखना और बड़ाई का उचित मान रखने का contextual भाव इब्न कसीर से सीधे पुष्ट है। QAC में मा مبتدأ/लकुम خبر/ला तरजून हाल मिलने पर 74:49 समानता से क्या को1, तुम्हें/हुआ है को2, कि/मानते को4 करने का owner refinement A/root को भेजा; मुख्य अनुवाद सही है। अंतिम source और सभी छह effective popups दोबारा पढ़े: क्या1, तुम्हें/हुआहै2, कि/मानते4, नहीं3 सही; A/root द्वारा लागू refinement resolved, मूल हिंदी वही।",
+      "finalRowSha256": "c2dd39e0b070d74b768d71569392b75a9496ad9e45be6e952532fcd7062a6ac0",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura71-aya13.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=71&verse=13"
+      ]
+    },
+    {
+      "ref": "71:14",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों शब्द और सभी actual popups पढ़े। वक़द का concessive हालाँकि तथा निश्चितता, ख़लक़कुम का उसने/तुम्हें और अत्वार का अलग पड़ावों से गुज़ारना सही है। गर्भ के पड़ाव वाली named IbnKathir व्याख्या प्रत्यक्ष पढ़ी; कोई नया वैज्ञानिक दावा नहीं जोड़ा गया।",
+      "finalRowSha256": "70dc4e2ed1919830c13c0620f757ebb652b2b5df59e3fa43e295d0cb3ac92d56",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura71-aya14.html"
+      ]
+    },
+    {
+      "ref": "71:15",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों शब्द/source/effective/summary पढ़े। अलम का प्रश्न/नकार अलग, तरौ का तुमने देखा और कैफ़ का हिंदी कि-कैसे संबंध ठीक। खलका, explicit अल्लाहने, सात, आसमान और तिबाक़न का परतों वाला एककेऊपरएक अलग-सटीक हैं।",
+      "finalRowSha256": "ed27cd9f459d2bae06635fd324b6711daa0f17659d02ab2b704722c1eb60454f",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "71:16",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों शब्द और actual popups पढ़े। दोनों जअल के बनाया अलग, चाँद/सूरज पर अपने object को, फ़ीहिन्न का पूर्व आसमानों का उनमें और नूर/सिराज का रोशनी/चिराग़ भेद सही है। नोट में निहित आधुनिक वैज्ञानिक निष्कर्ष नहीं हैं।",
+      "finalRowSha256": "f5d56475ff2ca1cd2f48ca022df7dfd27e597143d8a0311ad4760be8f8f853f1",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "71:17",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पदों के source/effective meanings पढ़े। अल्लाहने explicit विषय, अनबतकुम में तुम्हें और उगाकर पैदा करना, मिन स्रोत-से, ज़मीन अलग। अनबत/नबातन का साझा उगाकर उसी क्रिया का masdar ज़ोर है, दूसरा स्वतंत्र पैदा करने का काम नहीं; summary वही है।",
+      "finalRowSha256": "3e172c1f8d77041babcfaac1d0b3b36b210a3e1a44dc53ec908066e24c86d557",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "71:18",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पदों/actual popups पढ़े। फिर, तुम्हें लौटाना और फ़ीहा का उसी ज़मीन में अर्थ पिछले17से जुड़ा है। युख़रिजकुम/इख़राजन में बाहर निकाल साझा, और/तुम्हें/खड़ा करेगा केवल क्रिया के हैं; मृत्यु के बाद बाहर लाने का संदर्भ note में स्पष्ट है।",
+      "finalRowSha256": "ceb1f14ed37d517471f81b8b936aed9a1a10ef2f1723d53ee1464bb7f8a5f259",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "71:19",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द और actual meanings/summary पढ़े। explicit अल्लाहने, जअल बनाया, लकुम तुम्हारेलिए और ज़मीनको अलग हैं। बिसात का रहने/चलने की बिछी हुई जगह का भाव अगले20से जुड़ा है; main को किसी अतिरिक्त भू-आकृति दावे में नहीं बदला गया।",
+      "finalRowSha256": "872bb9814f9a9aaefdf98cb70f1fe1aa7cc53cdc139bcaaa715b9affc96cb624",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "71:20",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों शब्द/actual popups पढ़े। लितस्लुकू का purpose-ताकि और चलना, मिन्हा में उसी ज़मीन का उसके और सुबुल का रास्तोंपर object-case ठीक। फ़िजाजन का चौड़े/खुले अर्थ चलने वाले चौड़े रास्ते बताता है; summary में नया विषय नहीं।",
+      "finalRowSha256": "6879fad5f1a057ad7ca92e7769eb8270ef33073bb7fc500049b06d6fbb1d49a6",
+      "sources": [
+        "https://quran.com/ur/nuh/11/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "71:21",
+      "arabicBodyWords": 13,
+      "conclusion": "तेरहों शब्द, पूरा source/effective/summary पढ़ा। नूहने explicit, असौनी में मेरीनाफ़रमानी और इन्नहुम/असौनी में उन्होंने साझा हैं। इत्तबअू का दूसरे subject वे बिना ने उचित। मन/मालुहु/वलदुहु में जिन साझा और दोनों possessions का का साझा; लम/इल्ला का ही, यज़िदहु का उन्हीं मालिकों के लिए नुकसान बढ़ना स्पष्ट है।",
+      "finalRowSha256": "4c2946b1814e02482d4d76692dafc2a0d8798bbcfd1a69e3ef66e945f4a8f75e",
+      "sources": []
+    },
+    {
+      "ref": "71:22",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद/actual popups पढ़े। मकरू/मकरन में चाल साझा, उन्होंने/और/चली क्रिया के अपने अंश, कुब्बारन का बहुतबड़ी emphatic गुण अलग है। summary मूल कथन ही है।",
+      "finalRowSha256": "980798a37b7df381e6d11417054ed23e0916136f762f02441c70d0bc132f9504",
+      "sources": []
+    },
+    {
+      "ref": "71:23",
+      "arabicBodyWords": 13,
+      "conclusion": "तेरहों पदों और सभी actual notes पढ़े। दोनों तज़रुन्न में ज़ोर का हरगिज़ अलग, हर ला/वला का न अपने scope में; अंतिम वला यग़ूस/यऊक़/नस्र के तीन न को सही जोड़ता है। पाँचों मूर्तिनाम lexical साधारण क्रियाओं से अलग, noun के को case और सूची के coordinated वाव स्पष्ट हैं।",
+      "finalRowSha256": "6ef7abf527159a6850e5a651803750cce756fe4a653bf5ace134d78f329ee677",
+      "sources": []
+    },
+    {
+      "ref": "71:24",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों पद/actual popups पढ़े। वक़द की निश्चितता, अज़ल्लू का लोगों को भटकाना, कसीरन बहुतों अलग। दूसरे भाग में नूह की दुआ के नकार/अपवाद का साझा ही और तज़िद का बढ़ा, ज़ालिमोंकी का संबंध, ज़लाल का गुमराही सही हैं; summary दुआ को वक्ता से जोड़ता है।",
+      "finalRowSha256": "2d72742a8f08217c96724c1a4d47a880dd064f0a7fe6b5f6a7835f94ffeb7787",
+      "sources": []
+    },
+    {
+      "ref": "71:25",
+      "arabicBodyWords": 12,
+      "conclusion": "बारहों शब्द और सभी source/effective notes पढ़े। मिम्मा में causal मिन और nonrelative अतिरिक्त मा को QAC सीधे पुष्टि करता है। दोनों passive क्रियाओं का वे साझा, आगमें जगह-case, अगले उन्होंने/पाया अलग; मिनदून का के/सिवा अलग और अंसार का नकार में कोईमददगार सही। W2 suffix हम को हुम लिखने का note clarity A को भेजा। अंतिम W2 का हुम प्रत्यय वाला note दोबारा पढ़ा; अस्पष्टता resolved।",
+      "finalRowSha256": "cb6b023bb12c96c378a6bee121abff69e07c1272af73d0c4e3ecd00037e5b887",
+      "sources": [
+        "https://corpus.quran.com/grammar.jsp?chapter=71&verse=25"
+      ]
+    },
+    {
+      "ref": "71:26",
+      "arabicBodyWords": 10,
+      "conclusion": "दसों शब्द/actual popups/summary पढ़े। explicit नूह की रब्बि-पुकार और दुआ, ला का न, तज़र छोड़, अला-पर तथा मिन का वर्ग मेंसे अलग हैं। दैयार का बसनेवाला नकार में एकभी अर्थ खोलता है; summary इसी दुआ का वर्णन है, पाठक के लिए निर्देश नहीं जोड़ता।",
+      "finalRowSha256": "4239a1e2ff97a52796f6ef2700d5014f039d636bf9533005cc5555f54021cb4a",
+      "sources": []
+    },
+    {
+      "ref": "71:27",
+      "arabicBodyWords": 10,
+      "conclusion": "दसों पदों के actual meanings पढ़े। इन्नक/तज़रहुम का तू साझा, इन का अगर-तो, इबादक तेरेबंदोंको सही। यलिदू का औलाद elliptic object note में स्पष्ट, ला/इल्ला का restrictive ही, फ़ाजिर/कफ़्फ़ार में कर्म की बुराई व बहुत इनकार का भेद सही। IbnKathir का लंबे अनुभव वाला नामित संदर्भ सीधे पुष्ट किया।",
+      "finalRowSha256": "df3e71823af8f82e79ae200fa60e123ea134bbd56f034476c2cdac5d8f9945b4",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura71-aya27.html"
+      ]
+    },
+    {
+      "ref": "71:28",
+      "arabicBodyWords": 15,
+      "conclusion": "पंद्रहों शब्दों/source/effective/summary पढ़े। ली/वालिदय्य/वलिमन के अलग लाभार्थी, दख़ल का आए, घरमें का case और मोमिनन का हाल सही हैं। अंतिम ईमानवाले मर्द/औरत में को वास्तविक लाम9primary+10shared है। नूह की आख़िरी दुआ में ला/इल्ला का ही, तबाही का noun और बढ़ा का verb अलग हैं; summary सभी दुआ-पात्रों का सही उल्लेख करता है।",
+      "finalRowSha256": "af6f81c945b8ef57b9b8e1e9c5752a9264063f5ec017d2f00f99a36fb95db296",
+      "sources": []
+    },
+    {
+      "ref": "73:1",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों अरबी पद, source/effective meanings और summary पढ़े। याअय्युहा की पुकार और मुज़्ज़म्मिल का अपने कपड़े में लिपटा नबी होना अलग-सटीक हैं; लिपटने वाले हिंदी संबोधन का रूप है।",
+      "finalRowSha256": "b202f9733e5cdabe32dc20c6c8c9dc722208a0381c55a4878b5b536a4fc624ee",
+      "sources": []
+    },
+    {
+      "ref": "73:2",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद/actual popups पढ़े। क़ुम नमाज़ के लिए रात को खड़े रहने का आदेश है; अल्लैल का temporal को, इल्ला की छूट और क़लीलन का समय वाला थोड़ीदेर अलग हैं। अगली आयतों में अवधि खुलने की note सही है।",
+      "finalRowSha256": "d878a472729727620f4df943dc5a2d2916f63c9d16902ae9e3d3ef4ffc161f68",
+      "sources": []
+    },
+    {
+      "ref": "73:3",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्दों/actual meanings पढ़े। निस्फ़हु पिछली रात का आधा हिस्सा, औ विकल्प, उन्क़ुस घटाने का आदेश, मिन्हु पहले आधे की तुलना और क़लीलन थोड़ा सही हैं। summary वही आधी या कम अवधि रखता है।",
+      "finalRowSha256": "87b33e0d5c13a61fa87700a2ecd55cfb9e676baabf3445028bb05a6a99d871db",
+      "sources": []
+    },
+    {
+      "ref": "73:4",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पद/actual popups पढ़े। दूसरे विकल्प में अला का उससे मात्रा की तुलना है। रत्तिल/तर्तीलन में साफ़-ठहरकर पढ़ने का साझा ढंग, पर और/पढ़ो केवल क्रिया और क़ुरआनको अपना कर्म हैं।",
+      "finalRowSha256": "12cf4fbdfba44d72ba218903a76af7e4357bc8ad4f1c68eb6ee3d8b0fcb7aa65",
+      "sources": []
+    },
+    {
+      "ref": "73:5",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द/source/effective/summary पढ़े। इन्ना/सनुल्क़ी में हम साझा, भविष्य का स, अलैक तुमपर और एक केवल क़ौलन का है। भारी संदेश के अमल की जिम्मेदारी तथा वह्य उतरने की कठिनाई दोनों named IbnKathir readings सीधे पुष्ट कीं।",
+      "finalRowSha256": "d8a2fcb64876c64006a307edc975aa524290572a676df40d827e96e1a7ecac6b",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya5.html"
+      ]
+    },
+    {
+      "ref": "73:6",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों पदों और वास्तविक popups पढ़े। नाशिअत का उठना/रात के समय दोनों, हिया का उसी विषय को उभारना, अशद्द का अधिकता और वत्अन का contextual असर डालना सटीक है। QAC ने हीय-अशद्द predicate/वत्अन tamyiz बताया; Hindi noun-to-verb असर डालता है6 और comparative ज़्यादा5 अलग स्वीकार किया, कोई अनावश्यक परिवर्तन नहीं। IbnKathir की दिल/ज़बान/पढ़ने की एकाग्रता सीधे पढ़ी; Jalandhari का नफ़्स वाला अर्थ सफल7page के context6 में स्वयं पुष्ट किया।",
+      "finalRowSha256": "83023e183dde1d877a4631843e92fbd96c9ad5e634cd0af85f9975ddc8598c44",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya6.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=73&verse=6",
+        "https://quran.com/ur/al-muzzammil/7/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "73:7",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पदों और actual meanings पढ़े। कामकाज वाला मुख्य अर्थ तथा दिन की फुर्सत का qualified दूसरा अर्थ IbnKathir सीधे पुष्ट हैं। लक के संबंध-विधेय को consistent रखकर तुम्हें/रहता है2 तथा केवल कामकाज5 का refinement A को सुझाया; A/root ने स्वीकार किया। अंतिम source और सभी छह actual popups फिर पढ़कर स्वीकार किए; prose unchanged।",
+      "finalRowSha256": "49bad5549e6b474ccc8cc54762653f72e9663981887867d16b1aa54d17fc85e8",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya7.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=73&verse=7",
+        "https://quran.com/ur/al-muzzammil/7/translations/ur-fatah-muhammad-jalandhari"
+      ]
+    },
+    {
+      "ref": "73:8",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों शब्द/source/effective/summary पढ़े। रब्बिक का अपना रबका, इस्म नाम और याद करो अलग हैं। तबत्तल/तब्तीलन में पूरीतरह साझा और लगजाओ का आदेश क्रिया पर; इलैहि उसीकीओर साफ़ है। IbnKathir में दूसरी उलझनें छोड़कर इबादत की named interpretation सीधे पुष्ट।",
+      "finalRowSha256": "2b410e754343e12e43baaffd9cfdbe95744131d4746c15e1d443900fce05d8fc",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya8.html"
+      ]
+    },
+    {
+      "ref": "73:9",
+      "arabicBodyWords": 9,
+      "conclusion": "नौ पदों/actual popups पढ़े। रब्बु का पिछले रब का समझा वह और nominal है सही; दो दिशाओं का साझा का, लाइलाह में नकार और माबूद के लिए contextual explanation, इल्ला/हुवा सिवा/उसके अलग। वकील का भरोसे का काम सँभालने वाला अदालत-पेशा नहीं; summary सही है।",
+      "finalRowSha256": "9553d026be7138ce9bf3a1ea5c000905876163e5a6514c4b954b777390d48bdf",
+      "sources": []
+    },
+    {
+      "ref": "73:10",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों शब्द/source/effective/summary पढ़े। जो/उस मा से, पर अला से, औरउनसे क्रिया से सही। मसदर हज्रन के साथ पूरे imperative अलगहो जाओ की जगह केवल अलग6primary+5shared और होजाओ5 करने का refinement A ने अपनाया। अंतिम सातों actual popups फिर पढ़े: मसदर का base/context अलगहोना, आदेश अलग वास्तविक verb का; main unchanged।",
+      "finalRowSha256": "d960db7768a4c32ed3dc1c89bd345ce8adc387e626cf1e341baa103b3821a39c",
+      "sources": []
+    },
+    {
+      "ref": "73:11",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पदों/source/effective/summary पढ़े। ज़रनी/मुकज़्ज़िबीन का मुझे-और-उन्हें छोड़ने वाला idiom हिंदी उनसेनिपटनेदो से सही खुलता है, दोनों constituent bases सुरक्षित हैं। ऊली का जो...वालेहैं, नअ्मा सुखसुविधा, मह्हिलहुं की मोहलत और क़लीलन थोड़ी अलग हैं।",
+      "finalRowSha256": "61d34000d6206cca5877153d2b44793bf2a3aa8c9e68367dde0e189dfda15d44",
+      "sources": []
+    },
+    {
+      "ref": "73:12",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद/actual meanings पढ़े। लदैना में हमारेपास के साथ मौजूदगी का हैं उसी संबंध-विधेय का है; अंकाल बेड़ियाँ और वजहीम दूसरी सज़ा अलग हैं। यही relation-predicate convention73:7 के सुधार का भी आधार है।",
+      "finalRowSha256": "1cb41353a42feccbc04f888f5c2849b265ff331ac8070e9981c6f1e00951f0bc",
+      "sources": []
+    },
+    {
+      "ref": "73:13",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द/actual popups/summary पढ़े। पिछले हमारेपास का list-continuation है; खाना तथा अज़ाब का साझा final हैं इसी आयत के दो items का understood कथन पूरा करता है। ज़ा वाला का ऐसाजो रूप, ग़ुस्सा का गलेमेंअटकना तथा दर्दनाक गुण अपने अलग पद हैं।",
+      "finalRowSha256": "eb5480d1c50d929b4160257e6ba98e3bb01f732c25766558325b0586b203b0fa",
+      "sources": []
+    },
+    {
+      "ref": "73:14",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों शब्द/source/effective/summary पढ़े। यौम का पिछले सज़ा-दिन से संबंध, तरजुफ़ के संयुक्त ज़मीन/पहाड़ subjects, दूसरे पहाड़ और काना का निश्चित भविष्य वाला होजाएँगे अलग हैं। कसीबन रेतकाढेर और महीलन का ढीला-बिखरता वर्णन सटीक है।",
+      "finalRowSha256": "799c3b644c5a1b7d2bb5bfb0d58b5628ea11d4b2208fff7b8c8f908d70135333",
+      "sources": []
+    },
+    {
+      "ref": "73:15",
+      "arabicBodyWords": 11,
+      "conclusion": "ग्यारहों पद/actual popups पढ़े। पहले इन्ना/अर्सलना में हमने साझा, वर्तमान भेजाहै और पुराने फ़िरऔन प्रसंग के भेजाथा का संदर्भभेद सही है। दो अलग रसूल के एक, शाहितन की भूमिका गवाहबनाकर, अलैकुम तुमपर और इला कीओर अलग हैं।",
+      "finalRowSha256": "7c30a53c1b149f19d7319ab1ff16ab2a0502bf466e81ec4d50d542c5ae57905f",
+      "sources": []
+    },
+    {
+      "ref": "73:16",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पदों/source/effective/summary पढ़े। फ़िरऔनने विषय, रसूलकी कर्म और नाफ़रमानी अलग; भारी पकड़ की वबील शुरुआत का व conjunction नहीं। मसदर अख़्ज़न में केवल पकड़5primary+4shared, finite लिया4 करने का refinement A ने स्वीकार किया। अंतिम सभी छह actual popups फिर पढ़े; मुख्य वाक्य अपरिवर्तित है।",
+      "finalRowSha256": "c1cdc511bf7e21b39805086fffa46a23bce945f8f22279ca1359bf85af373e31",
+      "sources": []
+    },
+    {
+      "ref": "73:17",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों शब्दों/actual meanings पढ़े। इन् शर्त और फ़कैफ़ के तोकैसे, कफ़र्तुम/तत्तक़ून का साझा तुम, दिनसे का बचने वाला संबंध और यजअल का बिना अलग relative शब्द वाला जो-वर्णन सही हैं। IbnKathir के दोनों day-attachment readings तथा पहले को प्राथमिक बताने वाला note सीधे पुष्ट। बच्चों/सफ़ेदबालोंवाले सही plural हैं।",
+      "finalRowSha256": "535e63de66d03da1c4da098c0cbb994f71c38aa4ea24cf5e6b320b7a106d2a11",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya17.html"
+      ]
+    },
+    {
+      "ref": "73:18",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पदों/source/effective/summary पढ़े। मुनफ़तिर का फटजाएगा और बिहि का पिछले दिन के कारण वाला उससे सीधे IbnKathir/Tabari से पुष्ट हैं। वा्दहु में अल्लाहका स्पष्ट संदर्भ Tabari से समर्थित है; कान का निश्चितता वाला है केवल4 और मफ़ऊल का पूरा होकररहना अलग है।",
+      "finalRowSha256": "8e39e63ebb7bbd76c96bc2b6e2234a1037563c73618dba72e4cb6719999d0476",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya18.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura73-aya18.html"
+      ]
+    },
+    {
+      "ref": "73:19",
+      "arabicBodyWords": 9,
+      "conclusion": "नौ शब्द/actual popups पढ़े। इन्ना ज़ोर, हाज़िहि यह, तज़किरा का नसीहतहै nominal predicate अलग। फ़मन-शाअ की शर्त में अपनाले वाला इच्छित मार्ग, इला वास्तविक कीओर और रब्बिहि का reflexive अपनेरब सही; summary कोई नया बंधन नहीं जोड़ती।",
+      "finalRowSha256": "37eac4e6c5bf31c06d099d65025e425c553798f8a69c568ffd0e10e8615b78e1",
+      "sources": []
+    },
+    {
+      "ref": "73:20",
+      "arabicBodyWords": 78,
+      "conclusion": "इस लंबी आयत के सभी78 अरबी शब्द, पूरा हिंदी वाक्य/summary और छह source clauses (1–15,16–19,20–30,31–48,49–60,61–78) सहित प्रत्येक effective base/context/teacherNote स्वतंत्र पढ़ा। सही accusative निस्फ़/सुलुस reading में दो-तिहाई सेकम/आधा/तिहाई अवधियाँ और अलग मौकों का कभी QAC/IbnKathir से पुष्ट; साथियों का coordinated subject तक़ूमु से जुड़ता है। रात/दिन का साझा की और लंबाई-तय verb सही। हिसाब निभाने की कठिनाई तथा मेहरबानी की आसानी Qurtubi/IbnKathir से प्रत्यक्ष पुष्ट। तीनों समूहों के होंगे केवल सयकून33, यात्रा वाला दरब-फ़िल-अर्ज़, तलाश की हालत और फ़ज़्ल में रोज़ी का अर्थ Jalandhari/IbnKathir से पुष्ट। दोनों अलग जितना/उतना अपने मा27/50 और दूसरा मिन्हु क़ुरआन को लौटता है। क़र्ज़ verb/संज्ञा का shared क़र्ज़ और देना केवल57; अच्छा ख़र्च का idiom बिना अल्लाह को जरूरतमंद कहे स्पष्ट। अंतिम मिनख़ैर का classifying संबंध noun-primary65, तजिदूहु/हुवा की उसे पर तौकीद69 सीधे QAC से पुष्ट, बेहतर/बड़ा-इनाम तुलना तथा दोनों अंतिम गुणों का साझा है सही। कोई नया source blocker नहीं।",
+      "finalRowSha256": "4e6597ede8f4e258138863eae5d46e7940d5ea687933fa25b7be4e040b3dade2",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura73-aya20.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=73&verse=20",
+        "https://quran.com/ur/al-muzzammil/20/translations/ur-fatah-muhammad-jalandhari",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura73-aya20.html"
+      ]
+    }
+  ]
+}

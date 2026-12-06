@@ -1,0 +1,145 @@
+{
+  "reviewer": "root",
+  "scope": "Seven existing Juz30 targets in juzTwentyToThirtyKeepsCompleteHindiMeanings",
+  "status": "ACTUAL_READING_COMPLETE_NO_SOURCE_CHANGE_NEEDED",
+  "changedLegacyTargets": 4,
+  "unchangedLegacyTargets": 3,
+  "sourceOrFixtureMutation": false,
+  "preExistingIndependentFixtureEvidence": "All root78–82 handmade fixtures and B90–114 fixtures were authored before the failing full78 run and remain unchanged. Native legacy expectations must be reconciled with the independently reviewed Arabic grammar, not by changing source to fit a broad obsolete group.",
+  "reviews": [
+    {
+      "ref": "78:27",
+      "word": 4,
+      "decision": "REPLACE_LEGACY_GROUP_EXPECTATION",
+      "reason": "Yarjuna4 supplies plural subject and hoping; la3 alone supplies nahin and kanu2 supplies the past auxiliary the. Keep the shared ve with both verbs and inna1.",
+      "pieces": [
+        {
+          "anchor": "बेशक वे हिसाब की",
+          "text": "वे"
+        },
+        {
+          "anchor": "उम्मीद नहीं रखते",
+          "text": "उम्मीद"
+        },
+        {
+          "anchor": "उम्मीद नहीं रखते",
+          "text": "रखते"
+        }
+      ],
+      "partners": [
+        2,
+        3
+      ],
+      "sourceRowSha256": "dcf201f33ada137543809fb9a90384fd58f5513fd65450db61118873827c6720",
+      "actualFullSourceEveryEffectivePopupRead": true
+    },
+    {
+      "ref": "78:35",
+      "word": 6,
+      "decision": "KEEP",
+      "reason": "Kidhdhaba6 owns exactly jhooth; the independent negative conjunction is word5 and was not included in this existing expectation.",
+      "pieces": [
+        {
+          "anchor": "झूठ",
+          "text": "झूठ"
+        }
+      ],
+      "sourceRowSha256": "a4ea0915f97a2d58ba7fa238656dd2ebd3c4c0e6ad68d9ff40d6ea0624a4bd20",
+      "actualFullSourceEveryEffectivePopupRead": true
+    },
+    {
+      "ref": "98:1",
+      "word": 9,
+      "decision": "REPLACE_LEGACY_GROUP_EXPECTATION",
+      "reason": "Munfakkina9 is the affirmative departing predicate, here leaving unbelief. Relative3 supplies jin-hone/ve, lam1 the negation and yakun2 the auxiliary. QAC explicitly identifies munfakkina as khabar kana. All four contributions stay tested separately.",
+      "pieces": [
+        {
+          "anchor": "अपना इनकार छोड़ने वाले",
+          "text": "अपना इनकार छोड़ने वाले"
+        }
+      ],
+      "partners": [
+        1,
+        2,
+        3
+      ],
+      "freshPrimaryUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=98&verse=1"
+      ],
+      "sourceRowSha256": "9e75c5441a6b7408191041c28725a04e78d1370a249ac7d26df222d8131caa28",
+      "actualFullSourceEveryEffectivePopupRead": true
+    },
+    {
+      "ref": "101:4",
+      "word": 4,
+      "decision": "KEEP",
+      "reason": "Ka supplies the comparison and farash the small flying insects. The separate dispersed adjective5 is already excluded from this existing target.",
+      "pieces": [
+        {
+          "anchor": "उड़ने वाले छोटे कीड़ों जैसे",
+          "text": "उड़ने वाले छोटे कीड़ों जैसे"
+        }
+      ],
+      "sourceRowSha256": "8fc2ed383110240a855949b388e162d6d6c8f774fa1f7ba294eb940a5eb63845",
+      "actualFullSourceEveryEffectivePopupRead": true
+    },
+    {
+      "ref": "104:5",
+      "word": 4,
+      "decision": "KEEP",
+      "reason": "Al-hutama is the crushing fire named in the passage; the supplied fire clarifies that referent. The question/copula remains with ma3 and is not in this existing target.",
+      "pieces": [
+        {
+          "anchor": "चूर कर देने वाली आग",
+          "text": "चूर कर देने वाली आग"
+        }
+      ],
+      "sourceRowSha256": "c6283802165d980582d8a63c366e4979486dd671fe1f0fa0d04d2cf55fb96c2c",
+      "actualFullSourceEveryEffectivePopupRead": true
+    },
+    {
+      "ref": "109:2",
+      "word": 2,
+      "decision": "REPLACE_LEGACY_GROUP_EXPECTATION",
+      "reason": "Abudu2 includes first-person subject and worship, while la1 alone supplies negation. Read current whole source/effective popups; original main sentence is unchanged.",
+      "pieces": [
+        {
+          "anchor": "मैं इबादत नहीं करता",
+          "text": "मैं इबादत"
+        },
+        {
+          "anchor": "मैं इबादत नहीं करता",
+          "text": "करता"
+        }
+      ],
+      "partners": [
+        1
+      ],
+      "freshPrimaryUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=109&verse=2"
+      ],
+      "sourceRowSha256": "812e9f1de0afd5be00fcc92998d0c68ff437a01548138b36b1c7993b8088a5d7",
+      "actualFullSourceEveryEffectivePopupRead": true
+    },
+    {
+      "ref": "112:3",
+      "word": 4,
+      "decision": "REPLACE_LEGACY_GROUP_EXPECTATION",
+      "reason": "Yulad4 is passive being born and its implicit subject; wa-lam3 separately contributes and not. Preserve that negative conjunction as its own witness rather than include it in the passive verb.",
+      "pieces": [
+        {
+          "anchor": "और न वह जन्मा",
+          "text": "वह जन्मा"
+        }
+      ],
+      "partners": [
+        3
+      ],
+      "freshPrimaryUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=112&verse=3"
+      ],
+      "sourceRowSha256": "512bdc7320f2c276807f6093346689df597dd162e39fe7ff027c669fb7355379",
+      "actualFullSourceEveryEffectivePopupRead": true
+    }
+  ]
+}

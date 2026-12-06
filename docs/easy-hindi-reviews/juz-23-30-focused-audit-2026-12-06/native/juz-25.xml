@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.aaris.quran.ReaderHitTest" time="34.819" tests="3" errors="0" skipped="0" failures="0">
+  <testcase name="productionTapsForEveryJuzTwentyFiveWord" classname="com.aaris.quran.ReaderHitTest" time="28.45">
+    <system-out>Starting para 25 at 360 px: 41:47 through 45:37
+Native Android reader at 360 px checked 246 ayahs, 2,668 exact Arabic body touch targets, 16 opening touch targets, 5,747 Hindi touch targets, and 4 group member meanings
+All 5,747 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 25 at 510 px: 41:47 through 45:37
+Native Android reader at 510 px checked 246 ayahs, 2,668 exact Arabic body touch targets, 16 opening touch targets, 5,747 Hindi touch targets, and 4 group member meanings
+All 5,747 Hindi targets also passed expanded-clause taps at 510 px
+</system-out>
+  </testcase>
+  <testcase name="remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths" classname="com.aaris.quran.ReaderHitTest" time="4.002">
+    <system-out>Independent visible base/context/note cases at both widths: 179
+</system-out>
+  </testcase>
+  <testcase name="remainingJuzIndependentHindiReverseTargetsAtBothWidths" classname="com.aaris.quran.ReaderHitTest" time="1.716">
+    <system-out>Independent Juz23–30 reverse fixtures at 360 px: 29 cases, 136 fresh tap/hold checks in both layouts
+Independent Juz23–30 reverse fixtures at 510 px: 29 cases, 136 fresh tap/hold checks in both layouts
+</system-out>
+  </testcase>
+</testsuite>

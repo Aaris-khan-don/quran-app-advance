@@ -1,0 +1,29 @@
+{
+  "baselineCommit": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "stage": "Reader route fix checked on frozen baseline runtime data; content audit still in progress",
+  "api": 35,
+  "widths": [
+    360,
+    510
+  ],
+  "negativeControl": {
+    "method": "juzTwentyThreeShortHindiTapAndHoldKeepExactTarget",
+    "expectedArabicID": "Q:36:28:W:9",
+    "actualArabicID": "Q:36:28:W:10",
+    "hindi": "से in आसमान से",
+    "oldQuranTextSha256": "62dec3334aa5e84b8998bd4cf4fe9e06f37d47ab72be36e9c6973d9bfc7a28fd"
+  },
+  "positiveControl": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "methods": [
+      "juzTwentyThreeShortHindiTapAndHoldKeepExactTarget",
+      "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths"
+    ],
+    "shortSurahOpenings": 48,
+    "quranTextSha256": "5d0ea6b8cc091636d61a18c5c9450ee8c9a1cf304a18cc00865da961f2df78fb",
+    "testSourceSha256": "18553f5a5e9a40dcbcbf1d383b30ac3335c471fc214b9666c9fcf6f3f8e4c03f"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scope": ["60:1 opening", "61:1 opening", "62:1 opening"],
+  "openingWordsReviewed": 12,
+  "method": "Actually read each of the three raw Tanzil first-ayah lines, all four opening template links and Hindi pieces, and the relevant source-offset and opening/body identity construction in QuranText.java and LinkedAyahTranslation.java.",
+  "observations": [
+    {"ref":"60:1", "prefix":["بِسْمِ","ٱللَّهِ","ٱلرَّحْمَٰنِ","ٱلرَّحِيمِ"], "firstBodyWord":"يَٰٓأَيُّهَا", "conclusion":"Normal four-word prefix precedes the separate vocative; its indices must not shift the 48 body words."},
+    {"ref":"61:1", "prefix":["بِسْمِ","ٱللَّهِ","ٱلرَّحْمَٰنِ","ٱلرَّحِيمِ"], "firstBodyWord":"سَبَّحَ", "conclusion":"Normal four-word prefix precedes the perfect praise verb; exact source diacritics and body identity remain distinct."},
+    {"ref":"62:1", "prefix":["بِسْمِ","ٱللَّهِ","ٱلرَّحْمَٰنِ","ٱلرَّحِيمِ"], "firstBodyWord":"يُسَبِّحُ", "conclusion":"Normal four-word prefix precedes the present praise verb; same opening does not erase the body tense difference from61:1."}
+  ],
+  "templateRead": [
+    {"word":1,"meaning":"नाम से","hindi":"नाम से","conclusion":"Bi belongs to the name word and explains से; no separate nearest-word inference."},
+    {"word":2,"meaning":"अल्लाह","hindi":"अल्लाह के","conclusion":"Allah is the genitive possessor of the name, so के belongs here."},
+    {"word":3,"meaning":"बहुत मेहरबान","hindi":"जो बहुत मेहरबान","conclusion":"The first mercy attribute is independently linked and has its own meaningful note."},
+    {"word":4,"meaning":"बेहद रहम करने वाला","hindi":"बेहद रहम करने वाला है","conclusion":"The second mercy attribute is independently linked and has its own meaningful note."}
+  ],
+  "sourceIntegrity":"QuranText replaces only the fourth separator with a display newline; source spelling, offsets and :B: versus :W: identities stay distinct. Only punctuation is unlinked in this template.",
+  "deferredSharedTemplateReview":"Parent explicitly reserves the global opening-template decision for the special juz29–30 opening pass. Final है currently selects word4 alone; जो currently selects word3 alone. Both may merit shared attribute-subject/predicate ownership and were reported to parent. No shared template mutation was made.",
+  "nativeStatus":"This records source/language review only; API35 360/510px actual touch coverage is the parent/technical gate."
+}

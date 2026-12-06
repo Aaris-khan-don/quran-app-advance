@@ -1,0 +1,3258 @@
+{
+  "reviewer": "semantic_b",
+  "juz": 29,
+  "scope": [
+    "74:1–74:56",
+    "75:1–75:40",
+    "76:1–76:31",
+    "77:1–77:50"
+  ],
+  "totalAyahs": 177,
+  "arabicWords": 843,
+  "initialCommit": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "method": "All 177 assigned ayahs, every 843 Arabic body word and every effective base/context/teacher-note popup were actually manually read in sequential current-juz batches. Full Hindi, grammatical argument/case ownership, individual lexical meanings, idiom contributions, understood subjects, shared pronouns and predicates were reviewed. Named primary Arabic tafsir and QAC pages were opened for uncertainty. Per-ayah conclusions below were authored during those actual readings; this script only assembles saved conclusions with reproducible hashes, counts and independently authored fixture receipts. It does not create semantic approvals. Juz30 source was not opened.",
+  "readingBatches": {
+    "74": [
+      "1–12",
+      "13–24",
+      "25–31",
+      "32–44",
+      "45–56"
+    ],
+    "75": [
+      "1–12",
+      "13–24",
+      "25–32",
+      "33–40"
+    ],
+    "76": [
+      "1–7",
+      "8–14",
+      "15–21",
+      "22–26",
+      "27–31"
+    ],
+    "77": [
+      "1–8",
+      "9–18",
+      "19–28",
+      "29–38",
+      "39–50"
+    ]
+  },
+  "finalFocusedRereads": [
+    "All final source rows re-read while manually authoring literal/note/reverse expectations.",
+    "77:29 and77:43: root independently agreed that तुम is shared between kana and the second-person lexical verb; थे remains exclusively kana. Both final source and exact expectations re-read.",
+    "77:15/19/24/28/34/37/40/45/47/49: each repeated warning read in its preceding context; final है belongs to the lam predicate, with distinct context notes.",
+    "All four current opening prefixes and their shared jo/hai ownership re-read."
+  ],
+  "sourceSha256": {
+    "74": "0205489a4d5c5bed7128b752187bf91264426b06bc8127db7fac08b2fcc1358d",
+    "75": "63e668d1ed53cc8c5c952f845b44f0a1a5329ab6055fa078101524205b995bbf",
+    "76": "d14d6b492aad0a10c52317c446c00beea036e4cfaded49daaf62e90d8f2d20cc",
+    "77": "06f97cd3d2720a1987a5aba8742fc31655c0cfc59938fc840eee860b7b129112"
+  },
+  "sourceStableForParentFreeze": true,
+  "sourceFrozenByParent": true,
+  "stats": [
+    {
+      "surah": 74,
+      "ayahs": 56,
+      "arabicBodyWords": 255,
+      "changedAyahs": 56,
+      "changedTranslations": 2,
+      "changedTranslationRefs": [
+        "74:10",
+        "74:38"
+      ]
+    },
+    {
+      "surah": 75,
+      "ayahs": 40,
+      "arabicBodyWords": 164,
+      "changedAyahs": 40,
+      "changedTranslations": 8,
+      "changedTranslationRefs": [
+        "75:2",
+        "75:4",
+        "75:12",
+        "75:20",
+        "75:26",
+        "75:27",
+        "75:36",
+        "75:37"
+      ]
+    },
+    {
+      "surah": 76,
+      "ayahs": 31,
+      "arabicBodyWords": 243,
+      "changedAyahs": 31,
+      "changedTranslations": 5,
+      "changedTranslationRefs": [
+        "76:1",
+        "76:10",
+        "76:15",
+        "76:26",
+        "76:27"
+      ]
+    },
+    {
+      "surah": 77,
+      "ayahs": 50,
+      "arabicBodyWords": 181,
+      "changedAyahs": 50,
+      "changedTranslations": 3,
+      "changedTranslationRefs": [
+        "77:16",
+        "77:23",
+        "77:38"
+      ]
+    }
+  ],
+  "changedAyahs": 177,
+  "changedTranslations": 18,
+  "translationChanges": [
+    {
+      "ref": "74:10",
+      "before": "इनकार करने वालों पर आसान नहीं होगा।",
+      "after": "इनकार करने वालों के लिए आसान नहीं होगा।"
+    },
+    {
+      "ref": "74:38",
+      "before": "हर जान अपने कमाए कामों के बदले गिरवी है,",
+      "after": "हर इंसान अपने किए हुए कामों के बदले गिरवी है,"
+    },
+    {
+      "ref": "75:2",
+      "before": "और मैं अपने आपको मलामत करने वाले नफ़्स की क़सम खाता हूँ।",
+      "after": "और मैं अपने आपको बार-बार टोकने वाले मन की क़सम खाता हूँ।"
+    },
+    {
+      "ref": "75:4",
+      "before": "क्यों नहीं! हम ताक़त रखते हैं कि उसकी उँगलियों की पोरें ठीक कर दें।",
+      "after": "क्यों नहीं! हम उसकी उँगलियों की पोरें ठीक बनाने की ताक़त रखते हैं।"
+    },
+    {
+      "ref": "75:12",
+      "before": "उस दिन तुम्हारे रब के पास ठिकाना है।",
+      "after": "उस दिन तुम्हारे रब के पास ठिकाना होगा।"
+    },
+    {
+      "ref": "75:20",
+      "before": "हरगिज़ नहीं! बल्कि तुम जल्दी मिलने वाली ज़िंदगी से प्यार करते हो,",
+      "after": "हरगिज़ नहीं! बल्कि तुम दुनिया की इस ज़िंदगी से प्यार करते हो,"
+    },
+    {
+      "ref": "75:26",
+      "before": "हरगिज़ नहीं! जब जान गले की हड्डियों तक पहुँच जाएगी,",
+      "after": "हरगिज़ नहीं! जब जान गले के नीचे की हड्डियों तक पहुँच जाएगी,"
+    },
+    {
+      "ref": "75:27",
+      "before": "और कहा जाएगा, “दम करने वाला कौन है?”",
+      "after": "और कहा जाएगा, “इलाज करने वाला कौन है?”"
+    },
+    {
+      "ref": "75:36",
+      "before": "क्या इंसान समझता है कि यूँ ही छोड़ दिया जाएगा?",
+      "after": "क्या इंसान समझता है कि उसे यूँ ही छोड़ दिया जाएगा?"
+    },
+    {
+      "ref": "75:37",
+      "before": "क्या बहाए जाने वाले वीर्य में से एक बूँद नहीं था?",
+      "after": "क्या वह बहाए जाने वाले वीर्य में से एक बूँद नहीं था?"
+    },
+    {
+      "ref": "76:1",
+      "before": "क्या इंसान पर ज़माने में से एक ऐसा वक़्त आया है जब वह ज़िक्र के लायक़ कोई चीज़ नहीं था?",
+      "after": "क्या इंसान पर ज़माने का एक ऐसा वक़्त गुज़रा है जब वह ज़िक्र के लायक़ कोई चीज़ नहीं था?"
+    },
+    {
+      "ref": "76:10",
+      "before": "बेशक हम अपने रब से चेहरे उदास कर देने वाले, बहुत सख़्त दिन का डर रखते हैं।”",
+      "after": "बेशक हमें अपने रब से चेहरे उदास कर देने वाले, बहुत सख़्त दिन का डर है।”"
+    },
+    {
+      "ref": "76:15",
+      "before": "और उनके पास चाँदी के बर्तन और प्याले फिराए जाएँगे, शीशे के होंगे,",
+      "after": "और उनके पास चाँदी के बर्तन और प्याले फिराए जाएँगे, जो शीशे के होंगे,"
+    },
+    {
+      "ref": "76:26",
+      "before": "और रात के कुछ हिस्से में उसे सज्दा करो और लंबी रात तक उसकी पाकी बयान करो।",
+      "after": "और रात के कुछ हिस्से में उसे सज्दा करो और रात में देर तक उसकी पाकी बयान करो।"
+    },
+    {
+      "ref": "76:27",
+      "before": "बेशक ये लोग जल्दी मिलने वाली ज़िंदगी से प्यार करते हैं और भारी दिन अपने पीछे छोड़ देते हैं।",
+      "after": "बेशक ये लोग दुनिया की इस ज़िंदगी से प्यार करते हैं और भारी दिन अपने पीछे छोड़ देते हैं।"
+    },
+    {
+      "ref": "77:16",
+      "before": "क्या हमने पहले लोगों को हलाक नहीं किया?",
+      "after": "क्या हमने पहले के लोगों को तबाह नहीं किया?"
+    },
+    {
+      "ref": "77:23",
+      "before": "तो हमने नाप तय किया, तो क्या ही अच्छे तय करने वाले हैं।",
+      "after": "तो हमने नाप तय किया; हम कितने अच्छे तय करने वाले हैं!"
+    },
+    {
+      "ref": "77:38",
+      "before": "यह फ़ैसले का दिन है। हमने तुम्हें और पहले लोगों को इकट्ठा कर दिया है।",
+      "after": "यह फ़ैसले का दिन है। हमने तुम्हें और पहले के लोगों को इकट्ठा कर दिया है।"
+    }
+  ],
+  "openingBismillah": {
+    "surahs": [
+      74,
+      75,
+      76,
+      77
+    ],
+    "canonicalOpeningWordsPerSurah": 4,
+    "totalOpeningWords": 16,
+    "canonicalWordsBySurah": {
+      "74": [
+        "بِسْمِ",
+        "ٱللَّهِ",
+        "ٱلرَّحْمَٰنِ",
+        "ٱلرَّحِيمِ"
+      ],
+      "75": [
+        "بِسْمِ",
+        "ٱللَّهِ",
+        "ٱلرَّحْمَٰنِ",
+        "ٱلرَّحِيمِ"
+      ],
+      "76": [
+        "بِسْمِ",
+        "ٱللَّهِ",
+        "ٱلرَّحْمَٰنِ",
+        "ٱلرَّحِيمِ"
+      ],
+      "77": [
+        "بِسْمِ",
+        "ٱللَّهِ",
+        "ٱلرَّحْمَٰنِ",
+        "ٱلرَّحِيمِ"
+      ]
+    },
+    "sharedOpeningSource": "app/src/main/assets/fatiha-hindi.json",
+    "sharedOpeningSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91",
+    "actualReview": "चारों सूरहों के canonical शुरुआती चार पद अलग पढ़े। वर्तमान साझा opening के सभी चार अर्थ/नोट और प्रत्येक हिंदी खंड फिर पढ़ा: बि-इस्म का नाम से, अल्लाह के का नाम-संबंध, रहमान और रहीम के दो अलग विशेषण; जो primary3/shared4 और है primary4/shared3 दोनों विशेषणों का संयुक्त हिंदी कथन हैं। केवल विराम-चिह्न बिना अरबी लिंक हैं।",
+    "expectedPrimarySelections": [
+      {
+        "word": 1,
+        "pieces": [
+          "नाम से"
+        ]
+      },
+      {
+        "word": 2,
+        "pieces": [
+          "अल्लाह के"
+        ]
+      },
+      {
+        "word": 3,
+        "pieces": [
+          "जो",
+          "बहुत मेहरबान"
+        ],
+        "sharedPieces": [
+          "है"
+        ]
+      },
+      {
+        "word": 4,
+        "pieces": [
+          "बेहद रहम करने वाला",
+          "है"
+        ],
+        "sharedPieces": [
+          "जो"
+        ]
+      }
+    ],
+    "openingAwareReverseAnchorPreflight": "PASS; all 291 independent reverse cases checked in source/refined/expanded against clause-local text and opening-prefixed first ayah where applicable.",
+    "nativeTapOrWidthPassClaim": false,
+    "globalImplementationOwner": "root/reader; semantic_b did not mutate shared opening implementation."
+  },
+  "sources": [
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya4.html",
+      "ref": "74:4",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya5.html",
+      "ref": "74:5",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya6.html",
+      "ref": "74:6",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya11.html",
+      "ref": "74:11",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya13.html",
+      "ref": "74:13",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya17.html",
+      "ref": "74:17",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya18.html",
+      "ref": "74:18",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya19.html",
+      "ref": "74:19",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya20.html",
+      "ref": "74:20",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya21.html",
+      "ref": "74:21",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya22.html",
+      "ref": "74:22",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya24.html",
+      "ref": "74:24",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya28.html",
+      "ref": "74:28",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya29.html",
+      "ref": "74:29",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya30.html",
+      "ref": "74:30",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya31.html",
+      "ref": "74:31",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya35.html",
+      "ref": "74:35",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya37.html",
+      "ref": "74:37",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya38.html",
+      "ref": "74:38",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya39.html",
+      "ref": "74:39",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya45.html",
+      "ref": "74:45",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya47.html",
+      "ref": "74:47",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya51.html",
+      "ref": "74:51",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya52.html",
+      "ref": "74:52",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya53.html",
+      "ref": "74:53",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya54.html",
+      "ref": "74:54",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya56.html",
+      "ref": "74:56",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura74-aya32.html",
+      "ref": "74:32",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura74-aya54.html",
+      "ref": "74:54",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura74-aya54.html",
+      "ref": "74:54",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura74-aya54.html",
+      "ref": "74:54",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura74-aya54.html",
+      "ref": "74:54",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya1.html",
+      "ref": "75:1",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya2.html",
+      "ref": "75:2",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya4.html",
+      "ref": "75:4",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya5.html",
+      "ref": "75:5",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya7.html",
+      "ref": "75:7",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya11.html",
+      "ref": "75:11",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya12.html",
+      "ref": "75:12",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya14.html",
+      "ref": "75:14",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya16.html",
+      "ref": "75:16",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya17.html",
+      "ref": "75:17",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya18.html",
+      "ref": "75:18",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya19.html",
+      "ref": "75:19",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya20.html",
+      "ref": "75:20",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya21.html",
+      "ref": "75:21",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya22.html",
+      "ref": "75:22",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya25.html",
+      "ref": "75:25",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya26.html",
+      "ref": "75:26",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya27.html",
+      "ref": "75:27",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya29.html",
+      "ref": "75:29",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya30.html",
+      "ref": "75:30",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya33.html",
+      "ref": "75:33",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya36.html",
+      "ref": "75:36",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya38.html",
+      "ref": "75:38",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura75-aya1.html",
+      "ref": "75:1",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura75-aya25.html",
+      "ref": "75:25",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura75-aya34.html",
+      "ref": "75:34",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura75-aya4.html",
+      "ref": "75:4",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura75-aya28.html",
+      "ref": "75:28",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=74&verse=9",
+      "ref": "74:9",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=74&verse=11",
+      "ref": "74:11",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=74&verse=27",
+      "ref": "74:27",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=74&verse=30",
+      "ref": "74:30",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=74&verse=31",
+      "ref": "74:31",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=74&verse=35",
+      "ref": "74:35",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=74&verse=36",
+      "ref": "74:36",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=74&verse=49",
+      "ref": "74:49",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=75&verse=4",
+      "ref": "75:4",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=75&verse=12",
+      "ref": "75:12",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=75&verse=14",
+      "ref": "75:14",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=75&verse=30",
+      "ref": "75:30",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=75&verse=34",
+      "ref": "75:34",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=75&verse=35",
+      "ref": "75:35",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=75&verse=40",
+      "ref": "75:40",
+      "readBy": "semantic_b",
+      "kind": "QAC grammatical analysis; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya1.html",
+      "ref": "76:1",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya2.html",
+      "ref": "76:2",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya3.html",
+      "ref": "76:3",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya5.html",
+      "ref": "76:5",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya6.html",
+      "ref": "76:6",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya7.html",
+      "ref": "76:7",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya8.html",
+      "ref": "76:8",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya9.html",
+      "ref": "76:9",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya10.html",
+      "ref": "76:10",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya13.html",
+      "ref": "76:13",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya14.html",
+      "ref": "76:14",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya15.html",
+      "ref": "76:15",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya16.html",
+      "ref": "76:16",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya17.html",
+      "ref": "76:17",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya18.html",
+      "ref": "76:18",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya19.html",
+      "ref": "76:19",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya21.html",
+      "ref": "76:21",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya24.html",
+      "ref": "76:24",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya26.html",
+      "ref": "76:26",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya27.html",
+      "ref": "76:27",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya28.html",
+      "ref": "76:28",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya30.html",
+      "ref": "76:30",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya31.html",
+      "ref": "76:31",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura76-aya23.html",
+      "ref": "76:23",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura76-aya26.html",
+      "ref": "76:26",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura76-aya23.html",
+      "ref": "76:23",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura76-aya23.html",
+      "ref": "76:23",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; specific use recorded in per-ayah conclusion"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=76&verse=1",
+      "ref": "76:1",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=76&verse=2",
+      "ref": "76:2",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=76&verse=10",
+      "ref": "76:10",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=76&verse=15",
+      "ref": "76:15",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=76&verse=18",
+      "ref": "76:18",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=76&verse=21",
+      "ref": "76:21",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=76&verse=28",
+      "ref": "76:28",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=76&verse=31",
+      "ref": "76:31",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya1.html",
+      "ref": "77:1",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya2.html",
+      "ref": "77:2",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya3.html",
+      "ref": "77:3",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya4.html",
+      "ref": "77:4",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya5.html",
+      "ref": "77:5",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya6.html",
+      "ref": "77:6",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya8.html",
+      "ref": "77:8",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya9.html",
+      "ref": "77:9",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya10.html",
+      "ref": "77:10",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya11.html",
+      "ref": "77:11",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya12.html",
+      "ref": "77:12",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya17.html",
+      "ref": "77:17",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya21.html",
+      "ref": "77:21",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya22.html",
+      "ref": "77:22",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya25.html",
+      "ref": "77:25",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya26.html",
+      "ref": "77:26",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya27.html",
+      "ref": "77:27",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya30.html",
+      "ref": "77:30",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya31.html",
+      "ref": "77:31",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya32.html",
+      "ref": "77:32",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya33.html",
+      "ref": "77:33",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya35.html",
+      "ref": "77:35",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya36.html",
+      "ref": "77:36",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya39.html",
+      "ref": "77:39",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya41.html",
+      "ref": "77:41",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya46.html",
+      "ref": "77:46",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya48.html",
+      "ref": "77:48",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya50.html",
+      "ref": "77:50",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya1.html",
+      "ref": "77:1",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya2.html",
+      "ref": "77:2",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya3.html",
+      "ref": "77:3",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya4.html",
+      "ref": "77:4",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya6.html",
+      "ref": "77:6",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya23.html",
+      "ref": "77:23",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya33.html",
+      "ref": "77:33",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura77-aya6.html",
+      "ref": "77:6",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura77-aya15.html",
+      "ref": "77:15",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura77-aya23.html",
+      "ref": "77:23",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura77-aya33.html",
+      "ref": "77:33",
+      "readBy": "semantic_b",
+      "kind": "primary Arabic tafsir; actual content read and applied only as recorded"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=77&verse=7",
+      "ref": "77:7",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=77&verse=23",
+      "ref": "77:23",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=77&verse=42",
+      "ref": "77:42",
+      "readBy": "semantic_b",
+      "kind": "primary grammatical analysis; actual content read"
+    }
+  ],
+  "primarySourcesCount": 152,
+  "fixtureValidation": {
+    "literalCases": 318,
+    "popupCases": 296,
+    "primaryReverseCases": 291,
+    "allThreeFamiliesIndependentlyCoverAll177Ayahs": true,
+    "views": [
+      "source",
+      "refined",
+      "expanded"
+    ],
+    "status": "PASS",
+    "receipt": "/tmp/quran-review/j29-b-fixture-check.json",
+    "reverseReceipt": "/tmp/quran-review/j29-b-reverse-anchor-check.json",
+    "unlinkedMeaningfulHindi": 0,
+    "singleGlossCustomContextMismatches": 0,
+    "remainingMultiwordGroups": 0,
+    "anchorLessons": "Each reverse anchor is unique including the opening prefix and entirely inside one clause in all three views. Fixture-only ambiguous substrings were narrowed after explicit diagnosis; Arabic expected owner and source were not changed to make a fixture pass.",
+    "expectedSelectionOrigin": "Manually authored in fixture29b_74.py, fixture29b_75.py, fixture29b_76.py and fixture29b_77.py; no extraction of actual selected text to construct expectations."
+  },
+  "nativeOrBuildClaim": false,
+  "pendingIndependentWork": "Parent-owned native/build consolidation remains pending. Root has declared all Juz29 source/fixtures frozen after complete secondary review. semantic_b completed full read-only secondary of A70/71/73:92ayahs/642words,38directsources,7resolved refinements,zero unresolved; see j29-b-cross-a70-71-73.json. Its separate A72 review covers28ayahs/285words,26directsources,4resolved refinements,zero unresolved; all28 final row hashes remain coherent. Thus all120 secondary rows/927words have actual manual conclusions. The independently authored A72 fixtures75literal/76notes/73reverse passed source/refined/expanded and opening-aware unique clause-local anchors. Juz30 remains unopened.",
+  "ayahs": [
+    {
+      "ref": "74:1",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद और वास्तविक popups पढ़े; संबोधन तथा कपड़ा ओढ़े व्यक्ति का अपना मूल अर्थ स्पष्ट किया। canonical शुरुआती बिस्मिल्लाह के चार पद भी अलग पढ़े।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a8a837296ad59b4aefd42d03a12813232c7285cd1d4b73b4ea71e8d5eb2a8934",
+      "finalRowSha256": "6c83a2f90ec88ff5e1d6341bea814ef216667430d9bf50457068d8077b40fe2b"
+    },
+    {
+      "ref": "74:2",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों आदेश पढ़े; उठना और फ़ा सहित चेतावनी देना अलग सही लक्ष्य हैं। फ़ा के क्रम का note दिया, हिंदी अपरिवर्तित।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "e374b4e96ba1303951c69ec7f560c4b106d21ea7fa87df503b30869ea68c2e25",
+      "finalRowSha256": "8e2e7e7e430392e000dbb637b1c57c8ba66de03ffa381a1563e947e5037c9507"
+    },
+    {
+      "ref": "74:3",
+      "arabicBodyWords": 2,
+      "conclusion": "आगे रखे रब्बक कर्म और तकबीर का आदेश पढ़ा; अरबी रब को बनाम हिंदी रब की का कारक अंतर, प्रत्यय और फ़ा स्पष्ट किए।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "8e5e4d5141cc80b30e984f35a8bfceb99862c8bd7a82c18a4b73970992c73e70",
+      "finalRowSha256": "3ff8269453c852d62896df2d3af4a838d2338a2ce2cb23117211af5cadab2c5c"
+    },
+    {
+      "ref": "74:4",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों शब्द/notes और इब्न कसीर की कपड़े तथा आचरण वाली व्याख्याएँ पढ़ीं। प्रत्यक्ष कपड़ा-पवित्रता वाला हिंदी अर्थ रखा, वैकल्पिक प्रसंग qualified note में बताया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya4.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "50ecc42ec5e9787d9261ea38948162ad0403a9de3744050442da223aa225aa38",
+      "finalRowSha256": "93881c60fe7fc0796e922cc9fc3994f41b108bef9b0b9de853a67f9342c56d07"
+    },
+    {
+      "ref": "74:5",
+      "arabicBodyWords": 2,
+      "conclusion": "रुज्ज़ और हज्र दोनों पद पढ़े; इब्न कसीर में मूर्ति/नाफ़रमानी दोनों संदर्भ जाँचे। पुराने translator-attribution की जगह सीधे जाँचे primary अर्थ का note दिया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya5.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a099242e3c9b881506024444956218754b066b7efe659ef1e914acc1acb6a445",
+      "finalRowSha256": "56eead027f1e4d730be23f60661df7a1e36f1e3a78fb50be89eb689999d3f4b1"
+    },
+    {
+      "ref": "74:6",
+      "arabicBodyWords": 3,
+      "conclusion": "जोड़क-नकार, देने की क्रिया और अधिक चाहने की हालत पढ़ी। इब्न कसीर की चार व्याख्याओं में मुख्य प्रत्युपकार वाली व्याख्या जाँची; देने और ज़्यादा की चाह के अलग मूल अर्थ तथा qualified alternative बनाए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya6.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "fc3f2cbb05ce9669c24038db5cf21f0cb74c07eef88731d4c3cfc684abb8d6e3",
+      "finalRowSha256": "ac541b13bf192b76fe7145779b4e49318f029bdc3a9e9fbd29166d76bc3e9485"
+    },
+    {
+      "ref": "74:7",
+      "arabicBodyWords": 2,
+      "conclusion": "लाम वाला रब का उद्देश्य और सब्र के आदेश/फ़ा का संबंध पढ़ा। हिंदी सही रखकर मूल प्रत्यय और उद्देश्य का note दिया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "27b90376fac656e62c09ce2322f2258277f75fa87c18ce7ac58fa80b308ae781",
+      "finalRowSha256": "fd66f67143e98695804667aaaa30a65946fcf78faede30f143f2b7e8cd4d74f6"
+    },
+    {
+      "ref": "74:8",
+      "arabicBodyWords": 4,
+      "conclusion": "तो-जब, कर्मवाच्य नुक़िर, फ़ी और नाक़ूर चारों अलग पढ़े। आने वाली घटना में अरबी perfect का हिंदी भविष्य तथा सूर का अर्थ स्पष्ट किए; कोई कर्ता अनुमान नहीं जोड़ा। Root के स्वतंत्र पठन में मिली हिंदी लिंग-संगति अगली दो आयतों note में सही की; मुख्य पाठ/owners अपरिवर्तित।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "cf4f0cbea04735f92bdf36c402ff7c6e8a31622fa38333eb0d6b2a2d6717f2f3",
+      "finalRowSha256": "89dbab0ead54f7bfe66e80844343126a165df6781ea0bcb8ed66bd0d18a0e5d2"
+    },
+    {
+      "ref": "74:9",
+      "arabicBodyWords": 4,
+      "conclusion": "इशारा, यौमइज़, दूसरे यौम और असीर पढ़े; QAC में यौमइज़ का पहले संकेत से संबंध और असीर का दिन-विशेषण देखा। मूल दिन को होगा से अलग तथा समय का पिछली घटना वाला संदर्भ स्पष्ट किया।",
+      "sourceUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=74&verse=9"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "120b2b979d5036fcc22721ccd3b3a3a00ac025cada041d85692e102ff3d008a1",
+      "finalRowSha256": "1a0888aa274525ecba769c1fdb30e3ad815920bbf077bd75b2e188809b7e3744"
+    },
+    {
+      "ref": "74:10",
+      "arabicBodyWords": 4,
+      "conclusion": "पिछली आयत से चलता अला, इनकारी लोग और ग़ैर-यसीर पढ़ा। सहज हिंदी के लिए पर को के लिए किया; नकार और उसके लिए वाले संदर्भ का व्यक्तिगत अर्थ सही रखा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "339182f430b55ca94eabc546186c35a9a4ca0d4943c613553203c6978c8dd4a2",
+      "finalRowSha256": "4bbc2beb7ac14f4b359af21fd2e3b39d02d81ff3ceda81ca348aac43dde537c2"
+    },
+    {
+      "ref": "74:11",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद, QAC में मन का याय से संयोजन तथा वहीद की कर्म वाली हालत, और इब्न कसीर का अकेले जन्म वाला संदर्भ पढ़ा। बड़ा1–2समूह तोड़ा; मुझे/निपटने दो1 और उससे/जिसे2 किए, मुहावरे में से को अकेले वाव का सार्वभौम अर्थ नहीं बताया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya11.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=74&verse=11"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "48890c4a0042019ac33e2f007c34c3967a5a5795037c7ac79417dfc26d67c4e9",
+      "finalRowSha256": "acccbe39a5a4e36cd3276d7d5efab17b22a2fcbbb227e4cf96e6d92c42dd4712"
+    },
+    {
+      "ref": "74:12",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और पिछली आयत का समझा प्रथम पुरुष कर्ता पढ़ा। जअल्तु/लहु/माल/मम्दूद अलग सही; देने, प्राप्तकर्ता और प्रचुरता के अपने मूल अर्थ रखे।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "283f49d946f7f591b265c2207fa8ab0cc0605c1774f26cdf39a2944979662cb3",
+      "finalRowSha256": "462f79e6979e5f9ec50d76a61cfc579ac3a8efba22d19fa3753c029ecfa58d66"
+    },
+    {
+      "ref": "74:13",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद और इब्न कसीर पढ़े; शुहूद को उपस्थित बेटों का भाव रखा, गवाही का गलत सामान्य अर्थ नहीं लगाया। पिछली दिया वाली सूची से continuation सही है।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya13.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "9768f1d57b5b0a1f92b40c573a50ccbf9fa9e252859cf406273db7788a967797",
+      "finalRowSha256": "9d2c107730a35c90346fe1c0f4ec8e3ac65f7410d4ed6aa57f010b64c744aa4d"
+    },
+    {
+      "ref": "74:14",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद में क्रिया और उसी मूल की पुष्टिकारक तम्हीद अलग पढ़े। ख़ूब3 और आसानी3+1 साझा किए; व्यक्तिगत मूल में संज्ञा/क्रिया का अंतर और समझा कर्ता बताया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "fc5924a9e8e6e7334d57c3ea7b3ff0e5a90ea03385eab9b7559fb358255ef253",
+      "finalRowSha256": "cee2956f0e89e0afd9dda63dd2fb56070da9de6ab704cd32fed0513e84ea5614"
+    },
+    {
+      "ref": "74:15",
+      "arabicBodyWords": 4,
+      "conclusion": "सुम्म, यत्मअ, अन और अज़ीद के क्रम/लालच/उपवाक्य/प्रथमपुरुष अलग पढ़े। हिंदी सही रही; वही लालची व्यक्ति और बढ़ाने वाले बोलने वाले का अलग संदर्भ स्पष्ट किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "3abe1e338f947589a0556ac41898bae5076576cbfe3f8504928b31939ab0651a",
+      "finalRowSha256": "a383de388a8c8d1d4d6a0454ab3382cfecbf60fde3f48e5bf3257eb04896ae72"
+    },
+    {
+      "ref": "74:16",
+      "arabicBodyWords": 5,
+      "conclusion": "कल्ला का पिछली लालसा से खंडन, इन्नहु, कान, आयतों का लाम और अनीद पढ़े। रहा है कान से, विरोध का का लाम से और हमारी ना से सही है; मूल/नोट स्पष्ट किए।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "e63e9849360eae092cd8eb4f5fbdd3be365322dc8bdcc8df938a49da98d0ab3d",
+      "finalRowSha256": "815fc9fca01d126aff35863164ddf68985a6e026b99e3a1155d4bea756ad290a"
+    },
+    {
+      "ref": "74:17",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद और इब्न कसीर की कठिन अज़ाब/चढ़ाई व्याख्याएँ पढ़ीं। मूल क्रिया के बोझ डालने, भविष्य, प्रथमपुरुष तथा कर्म और सऊद की तस्वीर को अलग स्पष्ट किया; अनपढ़ा translator-attribution हटाया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya17.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "04bd36ab8e2d12076f9f3444113205d7a7939eedb2ceb13763ee48588c04986a",
+      "finalRowSha256": "7b57ee01efa0734fb9bed15f68448ef39775720175cbab0fbff1fc538f6a07b6"
+    },
+    {
+      "ref": "74:18",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद और primary प्रसंग पढ़ा; सोचना व योजना बनाना अलग हैं, इन्नहु का वह हिंदी perfect में उसने है। योजना को मात्रा/क़दर का अनुचित अर्थ नहीं दिया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya18.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "055b46c2c3ae65364487b68204fb55b590925fcc645cbeac4da03cd94a19bef8",
+      "finalRowSha256": "284d107127e194c862e66ce8308b1063132f21946b0ff6dbd9b66ec256df33a7"
+    },
+    {
+      "ref": "74:19",
+      "arabicBodyWords": 3,
+      "conclusion": "निंदा वाला कर्मवाच्य, rhetorical कैफ़ और योजना की क्रिया सभी पढ़े। इब्न कसीर से बददुआ पुष्ट; मुख्य हिंदी/owners रखकर घटना के साधारण भूतकाल से अंतर स्पष्ट किया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya19.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "362aa75ad205bf9e806c569305ba0e36194c99a949741c9a4a47bb4d98058cb8",
+      "finalRowSha256": "e883fdfc50eef65bdbaaca25bf7a7ac20c25c4e2806074443f3cc79857fe0268"
+    },
+    {
+      "ref": "74:20",
+      "arabicBodyWords": 4,
+      "conclusion": "पूरे दोहराव के चारों शब्द अलग पढ़े। पहली निंदा से फ़र्क सुम्म की स्वतंत्र जोड़ने वाली भूमिका है; इस क़ुतिल और कैफ़ के अपने context notes दिए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya20.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "b0e37ab60a4600c25fa11a311e4dbea6b88d8f35b16af82b73a638eed48b9864",
+      "finalRowSha256": "798470404a64d595024db2a2342be645bae87498b29331388e15d3e29f4275ed"
+    },
+    {
+      "ref": "74:21",
+      "arabicBodyWords": 2,
+      "conclusion": "सुम्म और नज़र दोनों पढ़े; इब्न कसीर के फिर देखना/विचार करना वाला संदर्भ जाँचा। मुख्य देखा सहज और सही रखा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya21.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "c3b832330bd60f49f035600d5353b863700fc6c6080ebbd959af9cb3fc00fd3b",
+      "finalRowSha256": "fdf0797e08bc140b659dbf270310554f6ee0347092d1d77111362aee6803c9be"
+    },
+    {
+      "ref": "74:22",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद तथा primary चेहरे के दोनों अलग भाव पढ़े। अबस का माथा/भौंह सिकोड़ना और बसरा का नाखुश मुँह बनाना अलग सही रखा, एक क्रिया में नहीं मिलाया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya22.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "7a9adc98b4a3bc19fa09b461dc1a04cd5683213643fa41ae3ea8b3b98fb23a6d",
+      "finalRowSha256": "5f9e7f55c47859a45c9e20de1404e133111eca437e71702ca58dafee1eb1855d"
+    },
+    {
+      "ref": "74:23",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े; पीछे मुड़ना और अपने को बड़ा समझना अलग घटनाएँ हैं। कथन के संदर्भ में पीठ फेरने का मुहावरा और घमंड का भाव स्पष्ट किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "85cfbb70e29afd4e8f5983c4d7383ee7e5e8ac12ee32c575d680e6d1ee3d0983",
+      "finalRowSha256": "255d576a1abe804780cacaced16c8c315d21f95c5a35e1e4e1ed3aa6c532ecbf"
+    },
+    {
+      "ref": "74:24",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पद, वास्तविक समूह popups और इब्न कसीर का नक़्ल का अर्थ पढ़ा।2–4समूह खोलकर यह3, तो बस4+2 किया; शून्य जो को वर्णनात्मक युअसर6 से जोड़ा। जादू आरोप का संज्ञा-विधेय है और quoted statement अगले आयत तक चलता है।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya24.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a9177594d428f46950826b17c1605039a293c4c8a3a19101818785e981af1213",
+      "finalRowSha256": "1ccb23373af2656266a0d786fc8dd83c95fd67e37bcfe58570d7f1bbe7f7771a"
+    },
+    {
+      "ref": "74:25",
+      "arabicBodyWords": 5,
+      "conclusion": "सभी पाँच पद पढ़े; नकार-अपवाद का1–3समूह खोलकर यह2/सिर्फ़3+1 किया। इंसान की का संबंध, कथन का है और पिछले आरोप का बंद उद्धरण सही रखा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "18db14fa7f55c8d6099a1ca2ededc010135e9a3d5813136c1120f5848261920f",
+      "finalRowSha256": "7a30f5109f6e51a84d80eeb4e92a21fc610eff85dca3e731c921aee214287abd"
+    },
+    {
+      "ref": "74:26",
+      "arabicBodyWords": 2,
+      "conclusion": "भविष्य/प्रथमपुरुष/कर्म वाली जलाने की क्रिया तथा सक़र का नाम अलग पढ़ा। झोंक दूँगा और सक़र में का अर्थ/owner सही हैं।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "02fcae6421fe9d9a475534e6fd31a89b436c398d734c92fcdfe73e84e10dc072",
+      "finalRowSha256": "5285444909375e654fa68ad9616cff2bcffceeff7e1a0b0d628d13ceb96a4354"
+    },
+    {
+      "ref": "74:27",
+      "arabicBodyWords": 4,
+      "conclusion": "दोनों अलग मा और अद्राका की causative रचना पढ़ी; QAC में दूसरे सवाल का ज्ञान-क्रिया का कर्म होना देखा। शून्य कि उसी ज्ञान-विषय को जोड़ने वाले2से जोड़ा; सवाल वाले मा के वास्तविक अर्थ दिए।",
+      "sourceUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=74&verse=27"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "df9b52b4da50365b32338d8e0e987a230c106b448b069efddfc074b66465fa7d",
+      "finalRowSha256": "bb5f7848efa199ad0b1774530e2aac973a958470c8fcd7675ab862ddf2cc6544"
+    },
+    {
+      "ref": "74:28",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और इब्न कसीर का आग द्वारा शरीर को खा जाने वाला संदर्भ पढ़ा। दोनों नकार/स्त्री क्रियाएँ अलग रखीं और नकार को निषेध-आदेश से अलग किया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya28.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "9e7def670b309d8defc115f874c177d2aae1bfbe83c0df27560fc257e4dc118d",
+      "finalRowSha256": "f6d884fbb365105bccf2e8cf54a3237b6d9ff498e131768b21f3552f199fbd43"
+    },
+    {
+      "ref": "74:29",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद और इब्न कसीर की त्वचा-व्याख्या पढ़ी। बशर का यहाँ खाल होना तथा उसकी लाम से को और लव्वाहा की तीव्रता स्पष्ट की; मुख्य संक्षिप्त वर्णन सही रखा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya29.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "7c9d26b3905da204756296e85205e0aa6d3677c7c8eea8c48cacb4a89b7ae52c",
+      "finalRowSha256": "d99d9656c2d1c74f3eacad91ba776713ba556478ba89f24dfb00c83166a899d6"
+    },
+    {
+      "ref": "74:30",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद, QAC में संयुक्त उन्नीस का subject और इब्न कसीर में रखवालों का संदर्भ पढ़ा। नौ2/दस3 के अपने मूल रखते हुए उन्नीस पहरेदार दोनों से साझा; पहरेदार समझी गिनी हुई संज्ञा, हैं स्थान-विधेय अलैहा1पर।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya30.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=74&verse=30"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "28e1310e6b2d4bf59348c5025fa397a11684cc0c0949ed981da4a002a3706221",
+      "finalRowSha256": "4de049fab6b329d29b5d231be2b078b63e046b22eb0fba01c172623022b90559"
+    },
+    {
+      "ref": "74:31",
+      "arabicBodyWords": 57,
+      "conclusion": "सभी57पद, हर actual popup और पाँचों source clauses गहराई से पढ़े; Ibn Kathir/QAC में पहरेदार, संख्या की परीक्षा, उद्देश्यों/प्रतिक्रियाओं और अपवाद/आग की नसीहत का संदर्भ जाँचा। आग के4/पहरेदार3, दूसरी नकार-अपवाद-क्रिया-गिनती तथा वाले/इनकार समूह अलग; वे15 संबंधवाचक को लौटता, जिनके29+31 दोनों वास्तविक योगदान, है30 स्थानीय विधेय। उसके52/सिवा51 अलग; शून्य कोई नकार47पर; अंतिम यह54/ही55+53/नसीहत है56। हर हटाए समूह का अपना base/context/note दिया, मुख्य तर्जुमा नहीं बदला। Root की पूर्ण secondary पढ़ाई के बाद केवल teacherNote में सर्वनाम/ध्वनि/हिंदी व्याख्या साफ़ की; मुख्य/base/context/owners यथावत हैं।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya31.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=74&verse=31"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "eba5f59a77260753148e9bda019c2680b1c4ccdc1e8ebef848f0ca3680e55908",
+      "finalRowSha256": "804834ad57debfc42a5da8a78ae549779e30671ca8ac7e7c110c761c8fe521c0"
+    },
+    {
+      "ref": "74:32",
+      "arabicBodyWords": 2,
+      "conclusion": "कल्ला और वाव-क़मर पढ़े; क़ुर्तुबी में खंडन तथा क़सम-पुष्टि दोनों व्याख्याएँ प्रत्यक्ष देखीं। मुख्य खंडन सही रखा, अनपढ़े translator-attribution की जगह उस primary मतभेद का note दिया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura74-aya32.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "40dfafb78af516f5bdeb30ea828a10361aa65d2e297120193ab30d67d9899dae",
+      "finalRowSha256": "5c6355958f15c39f1d40616a2621ec82bef7f112732a6b6dd1c25d12a03a93a9"
+    },
+    {
+      "ref": "74:33",
+      "arabicBodyWords": 3,
+      "conclusion": "क़सम का जारी वाव, इज़ और अदबर तीनों पढ़े। रात के बीतने का रूपक/काल तथा पिछले क़सम शब्द के समझे होने का अर्थ स्पष्ट किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "ef7576a3aaa8bde31537ed229b32486f1e43e526e00303defdb53f7746435546",
+      "finalRowSha256": "cc7641fa373a9ed539b5086de43ab0378c42df9bae6823f59400ccbd88fa4161"
+    },
+    {
+      "ref": "74:34",
+      "arabicBodyWords": 3,
+      "conclusion": "सुबह की क़सम, इज़ा और अस्फ़र तीनों पढ़े। रात से अलग उजाला फैलने की क्रिया सही है, उसी को उसका निजी base/context दिया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "513d9596530d98a00a52972c102544e8e97231cb0ccf00af78845b110e21e82c",
+      "finalRowSha256": "5a3f42e5efca395bb8102bc3b090a23835884c7c72cc9ca7a9ba5fce35905da7"
+    },
+    {
+      "ref": "74:35",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद, स्त्री हा, लाम का ज़ोर और इह्दा-कुबर पढ़े; QAC में क़सम का उत्तर और इब्न कसीर में बड़ी आफ़तों का आग-संदर्भ देखा। बेशक1+2 साझा, में से genitive समूह3पर, एक है2पर किया; तर्जुमा वही।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya35.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=74&verse=35"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a619e7ab89e9bf1ab4f7b2e4b09c2ebcc28aac4a6b7c08f7becad184b0c64f15",
+      "finalRowSha256": "131b769ffb94d43fdca6fed6f961423e88ae6654586e3404ca6c0fc52041f564"
+    },
+    {
+      "ref": "74:36",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद और QAC में पिछली इह्दा की हालत वाला नज़ीर पढ़ा। चेतावनी तथा किसके लिए की लाम अलग सही रखीं, संदर्भ पिछली आग से जोड़ा।",
+      "sourceUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=74&verse=36"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "30e1be9900e6d45ff598c9d9ce2f2a1fae16b7724f42b0702b48b9d1bef3bef1",
+      "finalRowSha256": "d90dee901d7cbeff28add544305afb33a2abcf97f658d974dcc43d890e4f6044"
+    },
+    {
+      "ref": "74:37",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों पद और इब्न कसीर का चेतावनी स्वीकार/पीछे रहने वाला संदर्भ पढ़ा। अन-यतक़द्दम समूह खोला; आगे5/बढ़ना5+4, पीछे7/रहना7+4। दोनों क्रियाएँ अन के दायरे में हैं, उसका अपना अर्थ गति नहीं बताया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya37.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "88a5776320f16e507d73e94f313bf6f299aa5748e372c820ed44ea39afc3dc84",
+      "finalRowSha256": "a93d0bdf666f138a09b25869c93628bcb511d21b66ff5277af24a4a120feacac"
+    },
+    {
+      "ref": "74:38",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद, कसबत की स्त्री-क्रिया और गिरवी रूपक पढ़े; इब्न कसीर में अपने कर्मों से पकड़े रहने की व्याख्या जाँची। कमाए कामों को सहज किए हुए कामों और जान को इंसान किया; बिमा3 का कामों के बदले और कसबत4 का अपने किए हुए अलग किए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya38.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "ae51d91fd452c77d2105aac877070b22b761e38f7c1bbb78d34b782e06122459",
+      "finalRowSha256": "2ad0bdb5a0e54935a3aafd558773f2aba4f8c776b5fe332716133d80f5c8c8dc"
+    },
+    {
+      "ref": "74:39",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद और पिछले सार्वभौम कथन का अपवाद पढ़ा। साथियों/वाले और दाहिने हाथ का अपना अर्थ अलग है; अगली जन्नत की आयत से उनका समूह स्पष्ट रहता है।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya39.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "f9acdcbfda3caa08c9ce491367a7c8feb5ba140b13fb6d4499d9549dd2d42705",
+      "finalRowSha256": "ecf26f8be70bacdd2de4b8dc6dbe358a6a7f7cb6eeb95788b92e04847258a9e4"
+    },
+    {
+      "ref": "74:40",
+      "arabicBodyWords": 3,
+      "conclusion": "फ़ी, बहुवचन जन्नात और पूछने की क्रिया पढ़ी। पिछली आयत का कर्ता और अगली आयत का विषय समझकर आने वाले दृश्य का पूछते होंगे अर्थ सही रखा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "943de968eeb899bec362857fa41aebc8bace179c5b488362d8b4501e5ec8936b",
+      "finalRowSha256": "6fddc327ac58e09123f880a9651291eee141d9526f5de5f1063b43597ac15ddd"
+    },
+    {
+      "ref": "74:41",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों छोटे पद अलग पढ़े; अन का पूछने के विषय वाला संबंध और मुजरिमों की संज्ञा सही है, दिशा या दूरी का अर्थ नहीं।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "741dfa71a8fccd91d2f0229c6839063bca18b4210f7e9838140ec3c3a5725a5c",
+      "finalRowSha256": "7c8e141192b700dbb605af07b41cd7d145e08fc45d318f610e27e8d95f5f2b9f"
+    },
+    {
+      "ref": "74:42",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और अलग प्रश्न-कर्म-स्थान-नाम पढ़े। मा का सही सवालिया अर्थ दिया, कुम बहुवचन और सलक का दाख़िल करने का भाव स्पष्ट किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "29c6816814b6eb0ea3e76f6b3086b1d5d976ab8457638af845ffbd7a0fb27260",
+      "finalRowSha256": "2c3d1afecc53948c195f3f96d1251c11ae8062f3ef757ca5685d4c27bdabfe7c"
+    },
+    {
+      "ref": "74:43",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद पढ़े; भविष्य के दृश्य में क़ालू का पक्का past, लम के साथ नकु का बीता नकार और समूह की मिन अलग किए। हम/थे3 व नमाज़ वालों5 का सटीक ownership बना रहा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "d7e320a9a66864ba30e1649590ccc759642ad486523a7b4844cd23d574e3c779",
+      "finalRowSha256": "ca32ddbbf5456c3ed2a402f41805000df80c5f94622b040df923afd90f3623db"
+    },
+    {
+      "ref": "74:44",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और पिछले हम का continuation पढ़ा। थे केवल नकु2, खिलाने की क्रिया3, ग़रीब के कर्म का को4 और नकार1 अलग सही हैं; अपने मूल/नोट साफ़ किए।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "79d9476fd1a81cca178c762839405c0ff59d48f177f1f07fb6a5ef03ff1c0bb4",
+      "finalRowSha256": "3eb246cfdfea91ebcad0ca0488a0dbde80f544a57892264391978d62b012d2f6"
+    },
+    {
+      "ref": "74:45",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद, shared spans और इब्न कसीर का बिना जाने बातों में पड़ने वाला संदर्भ पढ़ा। बेबुनियाद बातों में2+4 और हम1+2 सही; थे से गलत2sharing हटाकर केवल कुन्‍ना1 किया और popup से भी भूतकाल हटाया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya45.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "1218bcd2abc9272503a7ef89e98965efaa42c2d0237fedae5baa40a21ae194c4",
+      "finalRowSha256": "19e8921bf6a9ccadf23fcdf4d171efd02ab32410f2799667c1252e8bebeae983"
+    },
+    {
+      "ref": "74:46",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद पढ़े; बीते-काल का थे केवल कुन्‍ना1 किया, हम दोनों प्रथमपुरुष क्रियाओं का साझा रहा। बि-यौम का दिन/को और दीन का बदले के अर्थ अलग स्पष्ट किए।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a5ab7063da17c3ba0befb9d33de4de3b4d742c39ab08898bc6c482f05ebe6eb8",
+      "finalRowSha256": "bfa243613f29d361f5604c51d3f6393e6a103d36ca6a4ba08ab95d44c3997352"
+    },
+    {
+      "ref": "74:47",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद और इब्न कसीर से यक़ीन का मौत-संदर्भ सीधे जाँचा। पुराने translator-attribution की जगह पढ़े primary का note, स्त्री हिंदी मौत के कारण आ गई तथा ना में हमारे पास स्पष्ट किए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya47.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "31d6dc1216b6c324e8cb76a852daa1c87693df33f0e8192c1d597356fc6b5ef7",
+      "finalRowSha256": "11283539277c80b139236eb0992b5f7b4f405ad2c83a010196acf03bc17e5a83"
+    },
+    {
+      "ref": "74:48",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद में नकार, सिफ़ारिश कर्ता, उनका कर्म और सिफ़ारिश वालों का genitive पढ़ा। सही मुख्य हिंदी/owners रखे, अलग noun और क्रिया के मूल अर्थ स्पष्ट किए।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5a0168487b32bdd72926e37b84a6c2d357dd6b0395fcbf861179fe09be1ff6cf",
+      "finalRowSha256": "5aadb5d70c6cbdccd7f1326feb71e0360858ccef4cd10d85b8680c2974764615"
+    },
+    {
+      "ref": "74:49",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद और QAC का मा subject, लहुम predicate तथा मुअरिज़ीन की हालत पढ़ी। क्या1, हुआ है2 और शून्य कि→5 करके पूरे क्या मामला है मुहावरे तथा हर व्यक्तिगत योगदान को स्पष्ट किया। Root के स्वतंत्र पठन के बाद लहुम note की दोहरी है-भाषा और अन note की implementation भाषा को साफ़ अर्थ-व्याख्या किया; मुख्य/base/context/owners नहीं बदले।",
+      "sourceUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=74&verse=49"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "cb52bbb3e652f6a7f8d683fa407abe861ac66b03b3d7f71a50b50e98eb3b1ec5",
+      "finalRowSha256": "99db4e1be4a1c8ad3b98ddb0d489eb527389748a8f09d377842581efe9b16ca7"
+    },
+    {
+      "ref": "74:50",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद और गधों की उपमा का संदर्भ पढ़ा। कअन्न के साथ सर्वनाम, संज्ञा-विधेय और बिदकने की अवस्था अलग सही हैं; मुख्य उपमा अपरिवर्तित। Root की पूर्ण secondary पढ़ाई के बाद केवल teacherNote में सर्वनाम/ध्वनि/हिंदी व्याख्या साफ़ की; मुख्य/base/context/owners यथावत हैं।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "0964fcdfbbe92ae282a5b2be9586add9818444ccd44dccf270bb6c76a276f9cf",
+      "finalRowSha256": "1e5585afb0830f21db88a1a5dadffcb7d48f49c5bac3065e60c5019d66f53e28"
+    },
+    {
+      "ref": "74:51",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद, स्त्री singular के गधों वाले plural संदर्भ तथा इब्न कसीर के शेर/शिकारी दोनों अर्थ पढ़े। शून्य जो वर्णनात्मक फ़र्रत1पर, से मिन2पर; दोनों interpretations qualified note में।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya51.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "fabefcc072794216e97d8eab60b1bfd8f3d6116ae68c86778f3882d112ef020a",
+      "finalRowSha256": "9e7c1779f05fb3d8167653082d3b4637779f66b83210e76bd5e0c5d9c2bcf935"
+    },
+    {
+      "ref": "74:52",
+      "arabicBodyWords": 9,
+      "conclusion": "नौ पद, हर/व्यक्ति/मिनहुम, अन और passiveयुअता सभी पढ़े। इब्न कसीर में अपने ऊपर अलग संदेश उतरने की माँग जाँची; पन्नों और खुले होने का प्रसंग स्पष्ट, मुख्य owners सही।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya52.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "3faed2fb6cf45671a202afa51a7e3a8e23fbab560977356d5e315f142ffd9470",
+      "finalRowSha256": "60a215f81e57b4d5655b48c1df9a491f800e8427b90b1ffee0392c38f423868f"
+    },
+    {
+      "ref": "74:53",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँच पद पढ़े और इब्न कसीर में आख़िरत को न मानने का कारण जाँचा। कल्ला का पिछली माँग से खंडन और आख़िरत का डरने का कर्म है; हिंदी से को काल्पनिक मिन नहीं दिया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya53.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a314c92673b8341eee093f5dd774dfe35677e1ffb78906777ffa88b5dc9b9ebd",
+      "finalRowSha256": "93b092293fa6323a8f835daffc098824c428f2a7c0d36675330652e3633b9c4d"
+    },
+    {
+      "ref": "74:54",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े; इब्न कसीर/क़ुर्तुबी/बग़वी के सचमुच और तबरी के आरोप-खंडन को सीधे खोला, सअदी में सर्वनाम का नसीहत-संदर्भ देखा। समर्थित खंडन वाला मौजूदा तर्जुमा रखा और वैकल्पिक ज़ोर स्पष्ट किया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya54.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura74-aya54.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura74-aya54.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura74-aya54.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura74-aya54.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "ec032037ed5a397bf9450f67804bfde9d3f9ee46df9c7f5b777a2ae68bbcc9e0",
+      "finalRowSha256": "006e5c2ea3a4e1a41d05a78cc8dad79d91fc0d61e71ffa3c73b890adf46b6eea"
+    },
+    {
+      "ref": "74:55",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद की इच्छा-शर्त तथा ज़करहू के प्रत्यय को पढ़ा। क़ुरआन को याद करके नसीहत लेने का मुख्य अर्थ सही, पूर्ण क्रिया का इस शर्त में निर्देश वाला हिंदी रूप स्पष्ट।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "7e98b2ad138cf8e982e5ca595c76c947b0b69a933fbf7657c7911f12d7503b73",
+      "finalRowSha256": "989d10200623cbe2d421b36a49763f3e8b330a24d22a6a20d209e3029ac8707b"
+    },
+    {
+      "ref": "74:56",
+      "arabicBodyWords": 11,
+      "conclusion": "सभी11पद और इब्न कसीर का अह्लुत्तक़वा/मग़फ़िरा संबंध पढ़ा। तीनों बड़े समूह खोले; तभी3+1, जब4, repeated वही/जिससे7, है/चाहिए8, डरना9 और माफ़ी देने का11/हक़10 अलग किए। हर पद का अपना base/context/note है; मुख्य हिंदी अपरिवर्तित।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya56.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "51f86619cda74a94e4f267bb31581b457ac81ff73d0809d1fef4783f2b251143",
+      "finalRowSha256": "f1a96400d61c6fe525ce02850a6c87777364c7d322c049c4a074a06718d8eee8"
+    },
+    {
+      "ref": "75:1",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद/actual popups और चार opening शब्द पढ़े। Ibn Kathir तथा Qurtubi में सकारात्मक क़सम, ला के खंडन/ज़ोर की व्याख्याएँ जाँचीं। समूह खोला: मैं2, क़सम खाता हूँ2+1; बि-यौम3की और क़ियामत4के अलग। ला का मूल नकार note से छिपाया नहीं।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya1.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura75-aya1.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "994ec40fcf3735589181d00c41db03724624641c404ec4e9cbe4bcd286e84819",
+      "finalRowSha256": "0310cd5b312bf74da4136e8215519d3a188c9ae2569464949f743361c0fb64dd"
+    },
+    {
+      "ref": "75:2",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और Ibn Kathir में अपने किए/छूटे काम पर दोष-पछतावे की व्याख्याएँ पढ़ीं। कठिन मलामत/नफ़्स को अपने आपको बार-बार टोकने वाले मन किया, intensive भाव बढ़ाया नहीं बल्कि लव्वामा से स्पष्ट किया। और1/मैं2/क़सम2+1 अलग; बि-नफ़्स व विशेषण के अपने मूल दिए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya2.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "14b5d1c41be45b8648afbbf75d683cd9f9fb4e2f94916d66f7ebe1f369d14beb",
+      "finalRowSha256": "743e9e0b5e48a2e8c4713e01e40eb1f2d47c3726c73940364575ca8243a903dc"
+    },
+    {
+      "ref": "75:3",
+      "arabicBodyWords": 5,
+      "conclusion": "प्रश्न-क्रिया, इंसान, अन-लन, हम इकट्ठा करें और उसकी हड्डियाँ सभी पढ़े। नकार इंसान की समझ का उद्धृत विषय है; अगला बला खंडन करेगा। मुख्य हिंदी सही रही, compound और लिंग-संबंध समझाए।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "6d070fd6e6046070ad5ed10b1ab4f8e8473ba3ec24b86bb2ce07fc9803ad4518",
+      "finalRowSha256": "46be30983276846e0d04ad90abdac1046cf7e4843afb52e69d70d1d9682e4d65"
+    },
+    {
+      "ref": "75:4",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पद, QAC में समझे हुए नज्मअ का क़ादिरीन और अन-नुसव्वी का क्षमता-विषय, Ibn Kathir/Saadi में पोरों का अर्थ पढ़ा। हिंदी को ठीक बनाने की ताक़त वाला सहज क्रम दिया; हम2+5, बनाने5+4, की3 और ताक़त2 अलग किए। उँगलियों की वैज्ञानिक/अतिरिक्त विशेषता नहीं जोड़ी; reported समान करने का विकल्प note में है।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya4.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura75-aya4.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=75&verse=4"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "76a562948bdfb6d8bdc8668ce3e8ddbad5b194ed525be27e32cecba3d021ae1a",
+      "finalRowSha256": "5ee27fe970aa1c660d67afef8aa09cd0f7c1d801a1ec818ed5d0d6254ce0baf0"
+    },
+    {
+      "ref": "75:5",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद और Ibn Kathir की जारी पाप/भविष्य के हिसाब को झुठलाने की व्याख्याएँ पढ़ीं। अमामहु का दिशा और सर्वनाम सहित अपना मूल दिया; मुख्य आगे भी नाफ़रमानी वाला अर्थ समर्थित रखा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya5.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "85304a8df1c67484d2b4631ef95beca00cfee5efc96f24f91995db511a103237",
+      "finalRowSha256": "79a8d177f5b3f42920ddf6fc55c0ab386e73461b460ebad4eb4f3de15973abbe"
+    },
+    {
+      "ref": "75:6",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद पढ़े; प्रश्न पूछने की क्रिया और समय के अय्यान को अलग रखा। कब है में है समय-विधेय से है, दिन से गलत नहीं जोड़ा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "ca20af4b4e14c740764b7d04a334bc39b7f02fea36f973165534439e2ca773ea",
+      "finalRowSha256": "3a83319f31e1fa9da6cbac948bb9d374b76e44a3d9f11bca9a70907ad12f9bce"
+    },
+    {
+      "ref": "75:7",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद और supplied बरिक की कसरा सहित Ibn Kathir का भय/चकराई नज़र वाला अर्थ पढ़ा। चुँधियाना रखा, केवल तेज़ प्रकाश का भ्रम हटाने वाला प्रसंग दिया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya7.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "4b3eb65511ec199b6f4569db30130e8319c2526e6da65b93bb27de09bc529dd5",
+      "finalRowSha256": "8d9f6fbd18def169c0dbcb5601bd63076565bb4d1c7509c5a4a7f8a31ae4e89c"
+    },
+    {
+      "ref": "75:8",
+      "arabicBodyWords": 2,
+      "conclusion": "वाव सहित चाँद की रोशनी मिटने की क्रिया और चाँद का नाम अलग पढ़ा। भविष्य के दृश्य और अरबी के पूरे हुए रूप का अंतर स्पष्ट किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "d84b4a1c6a36c69be8d390c8be02829117fae5ee658c4d7cef6638443eab5802",
+      "finalRowSha256": "0928d4b75cc60dd6356d6dd8ec3e415cbc5f614a7e49cb863ec8d496aebaef8c"
+    },
+    {
+      "ref": "75:9",
+      "arabicBodyWords": 3,
+      "conclusion": "कर्मवाच्य जुमिअ और दो जुड़े खगोलीय नाम पढ़े। हिंदी plural इकट्ठे किए जाएँगे सही है, अरबी कर्ता के रूप में कोई नया नाम नहीं जोड़ा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "913a1177b2e9288136f90d88f672ad6a6bfa365a3791186dab34ea4d6444e24c",
+      "finalRowSha256": "b2e6d2ab8c62990100f8cd3088d7a6d615c36109b3c4be6598794538e6ec1cee"
+    },
+    {
+      "ref": "75:10",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँच पद और मफ़र का बचकर भागने का स्थान पढ़ा। उस दिन का समय, इंसान का बोलना और कहाँ का स्थान-विधेय अलग सही रखा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "94fb327acffb78cdd754fab39bee38a054e5b988c5b0a79d5a80b0d8678956c2",
+      "finalRowSha256": "02c8cdd90e1419f8165baee1f5cccfabe9d8f8e8173fad23898f925f2193760e"
+    },
+    {
+      "ref": "75:11",
+      "arabicBodyWords": 3,
+      "conclusion": "तीन पद और Ibn Kathir में बचने की जगह न होना पढ़ा। वज़र को पनाह रखा; कोई3+2 से अनिश्चित संज्ञा और ला का सार्वभौम नकार दोनों दिखाए, नकार को आदेश मत नहीं समझाया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya11.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5b33cb2d634b481ba92ca90e07391ec16bacf60e4b2106c2250b869bbf3be561",
+      "finalRowSha256": "d533cc81729b511945978564ac521b361adcaed3b4a494f879e43998b119e47f"
+    },
+    {
+      "ref": "75:12",
+      "arabicBodyWords": 4,
+      "conclusion": "चार पद, Ibn Kathir में मरजअ/मसीर और QAC में इला-रब्बक का आगे आया predicate पढ़ा। आने वाले दिन के लिए है को होगा किया और वास्तविक पहुँच-विधेय1पर रखा; मुस्तक़र4का अपना संज्ञा-मूल अलग हुआ।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya12.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=75&verse=12"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "6e99f86e4ae25bf94af35b470ab86322e4fac92a02c3640c6cc19f488d4ce624",
+      "finalRowSha256": "7ccc16763d9d234899b0e4a1840ea9789264d711cdd9277d86bf1a671dbaa387"
+    },
+    {
+      "ref": "75:13",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पद पढ़े; passive खबर का प्राप्तकर्ता इंसान और बिमा का विषय सही हैं। उसने5+6 दोनों coordinated क्रियाओं का साझा किया; आगे/पीछे कामों की तस्वीर और दोनों verbs के अपने मूल दिए।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "6f05fd6a50dc2433eb5636f2ce75797af863dccef0fd0f74ade33cd3e92f1dd2",
+      "finalRowSha256": "e921bae3951785c1e54343cd147f8d22fd4ff64acfd521c497b7f04547c80d55"
+    },
+    {
+      "ref": "75:14",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद, Ibn Kathir की अपने कामों का साक्षी/जानकार और QAC की बसीरा में intensiveता पढ़ी। अला के विरुद्ध संबंध, नफ़्सिहि का पूरा अपना-आप और बसीरा का स्वयं-गवाही वाला predicate स्पष्ट किया; मुख्य तर्जुमा/owners रखे।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya14.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=75&verse=14"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "8cb51ebb3d9de7ad0cc95cce4edfb19314ff653358d0286f7c9b647dc5ecda99",
+      "finalRowSha256": "d819744ea2e934e21d70acd17ba8f41a071743d3ce87079ade190b43d12ed35a"
+    },
+    {
+      "ref": "75:15",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद, concessiveवलौ और अल्क़ा का बहाने पेश करने वाला मुहावरा पढ़ा। बहानों के plural/हु और अतीत-रूप के इस शर्त में करे बनने का अंतर स्पष्ट किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "b148c6f4c5290564d3efd498f92ed3b243366d36bcc61b733d97d40564df70e6",
+      "finalRowSha256": "769579f98d5c6bdda66f45fd5257391aff9c59f31d0585fb64ab4bb170bd7fd2"
+    },
+    {
+      "ref": "75:16",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पद और Ibn Kathir का वह्य सुनने/याद करने का प्रसंग पढ़ा। शून्य याद को जल्दी याद करने के वास्तविक समझे उद्देश्य5से जोड़ा, दोनों बिही के अलग संदर्भ बताए; source wording वही।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya16.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "0636be2ec098f4fa44941beddafeec54a0ab8ac707327daf616a5d6a52682af6",
+      "finalRowSha256": "4efa5ab1e700b45e9d7ff9a1636c978c72f8dd979c72522ebca06b5873c209a9"
+    },
+    {
+      "ref": "75:17",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और Ibn Kathir का सीने में जमा/नबी का पढ़ना पढ़ा। दोनों हू का एक हिंदी उसे3+4 साझा किया; क़ुरआनहु को यहां अपना verbal-noun अर्थ और पढ़वा देने का संदर्भ दिया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya17.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "dc24bb7871822cd46d88c0bf0afcd527b2676fd046cbb60a6b0eabb8f7cbc001",
+      "finalRowSha256": "dd5eceaa2e44d97080e75e5e519958fe5f918d5e2cdf17e96bb5d058f5812869"
+    },
+    {
+      "ref": "75:18",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और Ibn Kathir का स्पष्ट सुनना फिर वैसा पढ़ना पढ़ा।3–4group खोला; पहले शून्य उसे4, सुनो और फिर3। उसी तरह4+3 और पढ़ो3+4 पूरे पालन/पाठ के वास्तविक संयुक्त भाव हैं; दोनों व्यक्तिगत मूल और explanatory contribution अलग बताए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya18.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "ac6f4ffa40868d3790ec5bc89f858602f65232fe8fc11deb7fd1f19de2aa224d",
+      "finalRowSha256": "a24c249abae59303651413d5083ba67981f4c25824c17b1f896e5064ec6b621c"
+    },
+    {
+      "ref": "75:19",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और Ibn Kathir का याद/पाठ के बाद अर्थ खोलना पढ़ा। अलैना की ज़िम्मेदारी तथा बयानहु की स्पष्टता और सर्वनाम अलग हैं; मुख्य हिंदी सही रही।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya19.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "2125a9a05c4401ad487891e3180ce63a2e458ecb5c5c0043d4559c9e579ecdf3",
+      "finalRowSha256": "5fa6cfdac69a53b155b11b5cb8d6f3ac506769b85a2dc13219d20c74918ab7e5"
+    },
+    {
+      "ref": "75:20",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और Ibn Kathir20–21 का वर्तमान दुनिया से लगाव पढ़ा। अस्पष्ट जल्दी मिलने वाली ज़िंदगी को दुनिया की इस ज़िंदगी किया; आजिला का तत्काल मिलने वाला lexical अर्थ popup में पूरा रखा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya20.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "fcdd3574452531167f71883b0947392fe588ba574bdd36ade495c4048939dae6",
+      "finalRowSha256": "75468b8a4c40661b9788bf9933b990b2f82f2bbe23e5405a6338d6742a168da0"
+    },
+    {
+      "ref": "75:21",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों पद पूरे पढ़े; तुम पिछले वाक्य से समझा और आख़िरत directobject है। उसका को उसी संज्ञा से सही, मुख्य continuation रखा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya21.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "7b58872775b0c852880397a1b54d85f37129868fe3120e792e1473ed059e8031",
+      "finalRowSha256": "787494d2eee219a8893636c63b567459c21fa9f6b00e3ecf1c1fda2def34eb08"
+    },
+    {
+      "ref": "75:22",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद और Ibn Kathir की रौनक/खुशी वाली नदारा पढ़ी। कुछ indefinite चेहरे का एक वर्ग और होगा adjectivepredicate का हिस्सा है; नादिरा/नाज़िरा के अलग अरबी अक्षर व अर्थ साफ़ किए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya22.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "01b9d35809328c1b031456e2f33ace92fe8c551539c7c5f41f7a77d48fc018de",
+      "finalRowSha256": "af7ded78a7ae7a032c782c767578f923d095699627bf5ff1fa7319e54d04a981"
+    },
+    {
+      "ref": "75:23",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद मूल अरबी सहित पढ़े; इला की दिशा, रब्बिहा का पहले चेहरे-वर्ग को लौटता suffix और नाज़िरा का देखना अलग सही हैं। literal रब की ओर देखने का तर्जुमा सुरक्षित, अतिरिक्त doctrinal दावा नहीं जोड़ा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "33024ccfbd5b109f2e1b747dd89ee45ff51b0fb0ab280afd2d0c802ce36d96f5",
+      "finalRowSha256": "5ae3ce4821d7dcd6765cc5d5d1c138c3691f55fde40fd20073035d1eb24c9120"
+    },
+    {
+      "ref": "75:24",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद में दूसरे समूह के चेहरे, उसी दिन का समय और बासिरा की चिंता/उदासी पढ़ी। हिंदी adjectivepredicate होगा सही; अगली आयत का भय-संदर्भ note में स्पष्ट किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "9437e3b0cb3a8558ed768bead54c46dcf9a3c4b9651ff6e7768b84521b0c525b",
+      "finalRowSha256": "34334b08a5e3de24a11c0f0c2e9468134f5ff9b8a54510ccf5b1a8a555423ad3"
+    },
+    {
+      "ref": "75:25",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों पद, चेहरे-वर्ग का स्त्री प्रत्यय और passive क्रिया पढ़े। Ibn Kathir/Qurtubi में जान लेना तथा फ़ाक़िरा की कमरतोड़ आफ़त का मुहावरा देखा; हर मूल और plural हिंदी की भूमिका स्पष्ट की।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya25.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura75-aya25.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "09713cfce457bf642b37cf58284fe01a8871b00266b4b43ef2e44e4964a1607d",
+      "finalRowSha256": "3dcd9812af260d10afe7d1d34927feb8c569958b87b22cdbc4bfb63bf1540989"
+    },
+    {
+      "ref": "75:26",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और Ibn Kathir के कल्ला/समझी रूह/तराक़ी का संदर्भ पढ़ा। शून्य जान3के समझे स्त्री-कर्ता से जोड़ी; गले की हड्डियों को अधिक सही गले के नीचे की हड्डियों किया, मूल हंसलियाँ सुरक्षित। A की पूरी secondary पढ़ाई के बाद पुरानी clause.note वर्तमान सटीक सारांश से मिलाई; मूल तर्जुमा/owners यथावत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya26.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "bcd66254c288f1f73b52a0a5dd6c562974eab171b16527353ba2f13958dbe93c",
+      "finalRowSha256": "f988fdf4a3e7685c6cae714b3028a0e06bc717a1f5da2717fef31c27dcadcb30"
+    },
+    {
+      "ref": "75:27",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद, passive क़ील और Ibn Kathir के दम/चिकित्सा तथा रूह ऊपर चढ़ाने के दोनों अर्थ पढ़े। मुख्य दम करने वाला को सहज इलाज करने वाला किया, मूल दम और अन्य qualified reading note में रखे। A की पूरी secondary पढ़ाई के बाद पुरानी clause.note वर्तमान सटीक सारांश से मिलाई; मूल तर्जुमा/owners यथावत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya27.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "04d1d6af36fc485522bf815c2419239c05c307577e1fb62d95e956076098f470",
+      "finalRowSha256": "d369d09bfca2f60d8128120cae5f06a362444d6dfec0ac672a9e4ad21287c2ec"
+    },
+    {
+      "ref": "75:28",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े; Ibn Kathir का इस अलग पृष्ठ पर व्याख्या-पाठ नहीं था, इसलिए उस खाली पृष्ठ से प्रमाण नहीं लिया। Saadi में दुनिया से जुदाई का अर्थ सीधे पढ़ा; कर्ता/भविष्य और अन्नहु का संकेत अलग स्पष्ट किया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura75-aya28.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "f136abbe04d5423321df4581833fc09c4051dad96d5442c0dcb77b5c05166f22",
+      "finalRowSha256": "84e712c2c588e8cce9944ff6410de2af4ddb4d1a336f9f7681b44d7d36fbb41a"
+    },
+    {
+      "ref": "75:29",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद और Ibn Kathir की वास्तविक पिंडलियाँ तथा दो सख़्तियाँ मिलना दोनों readings पढ़ीं। main literal छवि रखी, अनपढ़ा translator attribution हटाया, दूसरी बि-साक का से उसी बि पर स्पष्ट किया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya29.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "3f814f045c4ec6c460d4e2ecdfd68f4d8f96c179aa7ba7b4225cb0bf43ee6c5a",
+      "finalRowSha256": "56bb9c67bcec1c78e507df1c46be954955de7bdac79ccf67c7dbfdb007ad570c"
+    },
+    {
+      "ref": "75:30",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद और Ibn Kathir में वापसी/मआब, QAC में जब की पिछली श्रृंखला का परिणाम पढ़ा।12जैसी आगे आई इला-रब्बक दिशा का है1 किया; मसाक4का noun-action मूल अलग, मुख्य तर्जुमा वही।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya30.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=75&verse=30"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "134635c43f9a83e773fac81e482eb84e3ba465f180d3d86ac73b52d60a29a226",
+      "finalRowSha256": "32ef3378e18fd50f91ba02933daa0ea4d313bab5b8fa7022c4b63989b4a3b36e"
+    },
+    {
+      "ref": "75:31",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों पद के दो past नकार और दो काम पढ़े। एक उसने2+4दोनों actual क्रियाओं का साझा कर्ता किया; सच मानना और नमाज़ अलग अर्थ/टैप बने रहे। A की पूरी secondary पढ़ाई के बाद वला का actual popup बीते काम के नकार तक स्पष्ट किया; इसे मनाही न सिखाने वाला base/note रखा, मुख्य/context/owners यथावत।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "6a01086c6539e075f2260ea98304b2667421b8868c96a738310bdd6d18dea058",
+      "finalRowSha256": "58b1ee3f0f2c2a1bed146d13d2511b2c48a6c28156d369e6a12aafc3357eacaf"
+    },
+    {
+      "ref": "75:32",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद पढ़े; वलाकिन पिछले नकार का बल्कि वाला सुधार और दोनों उलटे व्यवहार सही हैं। अपना मूल/समझा कर्ता साफ़ किया, हिंदी अपरिवर्तित।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "40c2984a953dfbfd3ae260e19c45607fde947743338648c3d1052469d444c630",
+      "finalRowSha256": "2dd8197cf60b87308c6eca37c8e4b2d6889d5eb0876dc6e2a1e62990e0a49808"
+    },
+    {
+      "ref": "75:33",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँच पद, परिवार के हु और चलने की हालत पढ़ी; Ibn Kathir का इतराना/अकड़ना प्रत्यक्ष जाँचा। घर वालों का अपना संबंध और यतमत्ता की क्रिया साफ़ की, तर्जुमा वही।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya33.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "c837ed9e71eae3d6f339358cb0165c92de20d06b78b3aa3050a3b7093c260c88",
+      "finalRowSha256": "eea462421761e89c047674f96996cedff706e1424628298c1ccb9837e7bdefda"
+    },
+    {
+      "ref": "75:34",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों पद और Qurtubi की धमकी/निकट तबाही/धिक्कार व्याख्याएँ पढ़ीं। QAC में लका का predicate देख कर है2पर किया; औला का functional अर्थ स्वतंत्र रखा, पुराने translator attribution को पढ़े स्रोत से बदला।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura75-aya34.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=75&verse=34"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "84307f70732dc353518a1a9cfa3d9184a5e2e10c5f85ff66321a7a1163547bed",
+      "finalRowSha256": "f626a5520d2591aa9ba9474c99e406b61e9754625795922bb47102d99358d4f2"
+    },
+    {
+      "ref": "75:35",
+      "arabicBodyWords": 4,
+      "conclusion": "पूरी दोहराई चार-पद आयत अलग पढ़ी; QAC में पहले वाक्य से जुड़ी पुनरावृत्ति पुष्ट। है3के लका से, दोनों अलग औला और फ़ा/सुम्म के अपने योगदान सही किए।",
+      "sourceUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=75&verse=35"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "c8d7d9c77c9861a3293eddfa9648afea4e2b41606115616518164c0c52a07249",
+      "finalRowSha256": "11705c1371b73d474b5f9377e2a1f0138e4430f41fb33460c2293e23bb76a2d5"
+    },
+    {
+      "ref": "75:36",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँच पद और Ibn Kathir में दोनों हिदायत/हिसाब-विहीन छोड़ने की व्याख्याएँ पढ़ीं। passiveयुत्रक के समझे इंसान को स्पष्ट उसे4से जोड़ा; यूँ ही की व्यक्तिगत संदर्भ-व्याख्या दी।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya36.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "f3a26a3679be5cc207d70882655342660c8dca161f38ab21886629f59b20fc20",
+      "finalRowSha256": "08f826b9d3fc2c29a64c0d598f9ea3daaf74f39b210ccb3579b0959dabeb42a9"
+    },
+    {
+      "ref": "75:37",
+      "arabicBodyWords": 6,
+      "conclusion": "छह पद और अतीत के प्रश्न/यकु, अनिश्चित बूँद, मिन तथा passiveयुम्ना पढ़े। मुख्य हिंदी में समझा वह2स्पष्ट किया; बहाए जाने वाले का मूल passive अर्थ और बूँद का स्रोत अलग साफ़ किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "7da7bfeca8481616d2eb3a5e94b76d1cea98fb5c54f8c1e0936aa23944ea6c85",
+      "finalRowSha256": "bce6a8fe5179ff4af5b7682f583fb9d08ac7c6716c37e0e3cb7908c2655bd0c3"
+    },
+    {
+      "ref": "75:38",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँच पद, बदलता समझा कर्ता और Ibn Kathir का आकार देने वाला प्रसंग पढ़ा। QAC38पर अलग grammarपाठ नहीं था, इसलिए उससे कोई विश्लेषण नहीं दावा किया। शून्य अल्लाह ने उसे4+5दोनों actual क्रियाओं के समझे कर्ता/कर्म से जोड़ा; learnernote में केवल अलक़ा का अर्थ रखा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura75-aya38.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a8762d35679b8b6c57f296b04c3b55b1cf47c9fb796c7d13f8b72722044e80ff",
+      "finalRowSha256": "69056079b9e62cc9fcf258df1833e68f39d9c0c617165b0a9bc413f04084d7ed"
+    },
+    {
+      "ref": "75:39",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँच पद पढ़े; मिन्हु का source-सर्वनाम और ज़ौजैन का dual प्रकार आगे मर्द/औरत में खुलता है। दो प्रकार को दो जोड़ियाँ नहीं बताया; मुख्य तर्जुमा/owners सही।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "12a9589341219caf699ad8bbbd14d803bde304f508dd5f9b058f76ca803271f4",
+      "finalRowSha256": "0a1aab1afbc079f98a4b52c27a77fb1617d2365a3be080b505f505bd549584f5"
+    },
+    {
+      "ref": "75:40",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों पद और QAC में बिक़ादिर का पुष्टिकारक बि तथा अन-युह्यी का क्षमता-विषय पढ़ा।4–6समूह खोला: ज़िंदा6, करने6+5, की4; वह2पिछले निर्माता का इशारा, मुर्दों को7वास्तविक कर्म। मुख्य तर्जुमा सुरक्षित।",
+      "sourceUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=75&verse=40"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "504e42cd15867a6298ea9e645cbd234cfaa226f1f34cd0251a2bb70384e52411",
+      "finalRowSha256": "72558fb9cc34bae530bc9a03f0de67c6d94585171c71b67a4c5e57369883e28e"
+    },
+    {
+      "ref": "76:1",
+      "arabicBodyWords": 11,
+      "conclusion": "सभी11पद/actual popups और QAC में हीन की adjectiveclause तथा समझे फीहि का संबंध पढ़ा; Ibn Kathir में पूर्व-अवस्था का प्रसंग देखा। ज़माने में से...आया को सहज ज़माने का...गुज़रा किया; शून्य जब5+9से समय/अवस्था की वास्तविक कड़ी में, मज़कूर का अपना passive मूल स्पष्ट।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya1.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=76&verse=1"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "a4f4ce5d30c805a99d6fa3e8230dde40fa4c2f362bb020f9070f07cc9ce68313",
+      "finalRowSha256": "39d78deb42c0e3c8ccf9757f29f0fefc46ff8f8ca190a5ecf4e226263c4932bc"
+    },
+    {
+      "ref": "76:2",
+      "arabicBodyWords": 10,
+      "conclusion": "दसों पद, QAC में अम्शाज का pluralविशेषण और नब्तलीहि की creatorहाल, Ibn Kathir में मिश्रण/आज़माइश पढ़ी। एक6से हटाकर अनिश्चित नुत्फ़ा5को दिया; नब्तलीहि का स्वयं का हम-उसे और उद्देश्य वाले हिंदी विस्तार का note बनाया। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya2.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=76&verse=2"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a6763be36c5e52adb103816bd9e99cff75571d332acaa5572ec1f197c8dd1638",
+      "finalRowSha256": "5242862b74afe81198611d1c81b44ebb1d5777fea994d7866b4aee881452d7a0"
+    },
+    {
+      "ref": "76:3",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों पद और Ibn Kathir में राह स्पष्ट करके बताने और दोनों हालों का संबंध पढ़ा। हदैनाहु का context केवल उसे दिखाया, अलग सबील रास्ता; साझा हो5+7दोनों विकल्पों से। व्यक्तिगत इम्मा/वइम्मा/शाकिर/कफ़ूर अर्थ दिए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya3.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "2783ba458659c8d0cf4bb438c3a2e498673821ff2885d12bb7189cc0ac1d09bb",
+      "finalRowSha256": "712737ac6e2d60d14a8d65e710d0162968677dcca90054172c93fe9489da3e2a"
+    },
+    {
+      "ref": "76:4",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों पद, तैयार करने की क्रिया और तीन अलग वस्तुएँ पढ़ीं। लाम वाले पाने वालों, गले की बेड़ियों और भड़कती आग के individual popups सही किए; मुख्य सूची और अलग वाव सुरक्षित।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5a03ae2461faf741cb9e79d12c38bca541614bd071b33ad6e7676d26778e5e98",
+      "finalRowSha256": "7ebdb320cca3775e7c4716084f8992914ecd5f84eb98b46d1a58ae0ee32bcaf0"
+    },
+    {
+      "ref": "76:5",
+      "arabicBodyWords": 8,
+      "conclusion": "आठों पद और Ibn Kathir का जन्नत-पेय संदर्भ पढ़ा।6–7समूह खोला: जिसमें/मिला7, होगा6; मिजाज के मिश्रण और हा के प्याले की ओर लौटने को स्पष्ट किया। काफ़ूर का नाम व main वही।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya5.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "28d5cd69c1c8a2fbc1b62ef6f6c0c87143f5b4d06bfad31ebd0c5ce0a4383a1b",
+      "finalRowSha256": "0edcfe036df168896cbe0e49b5fa79cc2d5701cc26b7e1b998b663f0d947af0a"
+    },
+    {
+      "ref": "76:6",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों पद और Ibn Kathir में चश्मा, बि में पीकर तृप्ति तथा जहाँ चाहें धारें बहाने का अर्थ पढ़ा।6–7समूह खोला; उसकी/लेंगे6, धारें7+6, बहा6+7से verbऔरemphaticverbalnounके सटीक योगदान, अपने अलग मूल दिए।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya6.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "fc27deb89c36c52d9a67dde6b2b340977cf39eaf6d643e89271939aa192007ec",
+      "finalRowSha256": "b9351da605bb1f3921fe90c4213bd711208c3e0a3d3bef2a21d552548900accd"
+    },
+    {
+      "ref": "76:7",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों पद और Ibn Kathir में मन्नत, डर व फैली कठिनता का संदर्भ पढ़ा। बि-नज़र, directobjectदिनसे, कानहोगी, शर्रुहु का suffix और मुस्ततीर की व्यापकता सभी अलग सही; कोई अतिरिक्त नियम नहीं जोड़ा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya7.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "8d9080ad63c19f8a14c1c3370f70f254ca68abf1b079584d337134d15e78b21b",
+      "finalRowSha256": "2a59d8a3418ce25ca4654f9d667ead1e1f74fbd368b5da14851fa8c16e918004"
+    },
+    {
+      "ref": "76:8",
+      "arabicBodyWords": 7,
+      "conclusion": "अला/हुब्बिहि का संयुक्त span अलग: खुद चाहने4, पर भी3। इब्न कसीर8 में खाने की चाह मुख्य और अल्लाह की मुहब्बत वैकल्पिक; बिना जाँची attribution हटाई। ग़रीब/यतीम/क़ैदी तीनों का को7+5/6।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya8.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "344e68d1e1c15828e748a7889c4cbecfada721e9b95a4dfc9db2ca3cdef8e26c",
+      "finalRowSha256": "8ea48ebdfd8ed530b808287a3c72ec62a8b7beafda26498c36ed2219bdd46598"
+    },
+    {
+      "ref": "76:9",
+      "arabicBodyWords": 10,
+      "conclusion": "सभी10शब्द और वास्तविक popups पढ़े; वज्ह का रज़ामंदी मुहावरा Ibn Kathir9 से सत्यापित। पहले हम2 अब चाहने6 का भी कर्ता; दो कुम/मिन, इनकार और प्रतिदान/शुक्रिया अलग।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya9.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "d8a1710eae041d0217505e5cf0dd8f6ed6f65dc0200b7a1ca483af2127723d69",
+      "finalRowSha256": "80e57bb11deca71ca86e9556287a1a758c34a48d3170fafe6e2ce0e30e424963"
+    },
+    {
+      "ref": "76:10",
+      "arabicBodyWords": 7,
+      "conclusion": "अरबी क्रिया नख़ाफ़ु को रोज़मर्रा हमें डर है बनावट में रखा; इन्ना1 का हम→हमें, दिन5 का का nominal Hindi relation। अबूस की चेहरे वाली उपमा और क़म्तरीर की सख़्ती Ibn Kathir/QAC से पढ़ी।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya10.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=76&verse=10"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "b81a7c01e28ce9cb5d1bc59ff473f9105c6e48e23dac8a57f2e8d6b0856cab26",
+      "finalRowSha256": "6b6701839e636853b619b82cee26a6b0bf8284b7ae3bdc7e8888ec95b172e2b3"
+    },
+    {
+      "ref": "76:11",
+      "arabicBodyWords": 8,
+      "conclusion": "दो अलग हम-object1/6, दिन5 की genitive और शर्र3 का बचाने वाला से सही। पूर्णकाल क्रिया का निश्चित भविष्य, चेहरे की चमक और खुशी स्पष्ट individual notes में। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत। अंतिम note-पुनर्पठन में हुम/अम्साल का अर्थ बताने वाला हिंदी वाक्य और सहज किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "6db020a26bea0e71bb598a628d1f35137f1044e4925648f3119dcafaa679b90c",
+      "finalRowSha256": "b39d5c7de8efb44840ccf8edaff716565b093cfdc03e34292d75c2d38f2c43d8"
+    },
+    {
+      "ref": "76:12",
+      "arabicBodyWords": 5,
+      "conclusion": "बिमा/सब़रू खोले; उनके3, सब्र3+2, के2, बदले2+1। प्रत्येक का अपना मूल अर्थ; मा की nominalized घटना और जज़ा का प्रतिदान, बिना पूरा group popup। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत। अंतिम note-पुनर्पठन में हुम/अम्साल का अर्थ बताने वाला हिंदी वाक्य और सहज किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "e69a7b0caabfc574a7b92740c8be1e45cb03a1309d7a1982248dffc38c91e86c",
+      "finalRowSha256": "872792f0f4334aea201d5a0c49d64bc709197b2a8dddaf9eace362764c6ca25c"
+    },
+    {
+      "ref": "76:13",
+      "arabicBodyWords": 10,
+      "conclusion": "दसों शब्द पढ़े; दो फ़ीहा2/7 अपनी जगह, अला3 और दोनों negations अलग। शम्स का literal सूरज तथा यहां तकलीफदेह धूप, अराइक सज्जित तख्त Ibn Kathir13 से समर्थित।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya13.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "0ea87df098ff72251d293249ec42fda98ff76d6d9b51a7d4a9744b1db7ce2b39",
+      "finalRowSha256": "9614e63a82cedd2504c730288bb0f53fa0896f8a6367d6271012975acc83d774"
+    },
+    {
+      "ref": "76:14",
+      "arabicBodyWords": 6,
+      "conclusion": "तज़लील6 का गलत केवल खूब मूल अर्थ सुधरा: झुकाना/पहुँच में करना। खूब6 और झुका4+6 actual emphatic verbal noun; passive4 और दोनों हा suffix3/5 साफ़। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya14.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a20447ffacce76301ea250de3efa84b14539ddb154cb26b29245a70ded4aa84d",
+      "finalRowSha256": "b5e2ecd4f0e8f04c8a2eef6fec747e3c7482adc7c75298ad2358daac03b9a2ff"
+    },
+    {
+      "ref": "76:15",
+      "arabicBodyWords": 8,
+      "conclusion": "कानत का प्यालों को बताने वाला relative clause QAC15 से देखा; मुख्य में जो जोड़ा, जो/होंगे7। बिआनिया3 का passive संबंध और मिन4 का material के साफ़। अक्वाब बनाम क़वारीर अलग अर्थ। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya15.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=76&verse=15"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "21f1dfdfc66c965146f7d15ab77867ea7f3a1814170fd22ad8bce61f529783b3",
+      "finalRowSha256": "722431a44aa7536bd31770f6d1b42d8c8709e03be1e01614a0b82a0fa93a4108"
+    },
+    {
+      "ref": "76:16",
+      "arabicBodyWords": 5,
+      "conclusion": "दोनों क़वारीर15/16 का दोहराव और चाँदी/शीशे की पारदर्शिता Ibn Kathir16 से पढ़ी। तक़दीर5 का गलत केवल बिलकुल ठीक base बदला; नाप4+5 और जोर5, material के2।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya16.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "e0adc763744b02942f68da7454519acc6e409e77c474f2de43817bbd4e9d983c",
+      "finalRowSha256": "4207f07f78ed4d7514556ab0050fdbbd3a264e9ee4dbc37a4b474fce0b68e709"
+    },
+    {
+      "ref": "76:17",
+      "arabicBodyWords": 6,
+      "conclusion": "मिजाजुहा/कान group अलग: जिसमें/मिला5, होगा4। अदरक6 का बिना सत्यापित translator-attribution हटाया; passiveपिलाना1 तथा फ़ीहा2 अलग।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya17.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "164a554f79ac2bb6d27b2ab8c2784f33ab2b2300c5280c332bd0a8e13af0c37a",
+      "finalRowSha256": "d5fc5cb7a0a0b552392de97f751b0c60efc766dc1cba6f97939e4906d9dc95b9"
+    },
+    {
+      "ref": "76:18",
+      "arabicBodyWords": 4,
+      "conclusion": "ऐन स्रोत है, पिछली ज़ंजबील का बदली विवरण QAC18 में। पहले है को गलत तुसम्मा3 से हटाकर locative फ़ीहा2; जिसे/कहा जाता है3, सलसबील4 proper name।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya18.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=76&verse=18"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "590463150ec80ee0a6825cf805ed56f31189ffed1eabb9970e9d7cb45321b3ba",
+      "finalRowSha256": "a826cde6a4ca9f2c1099e800700fa07e4f275dd707e1f3edc4a3551ff293b130"
+    },
+    {
+      "ref": "76:19",
+      "arabicBodyWords": 9,
+      "conclusion": "इज़ा5 के नतीजे का बिना लिंक तो जोड़ा। तुम उन्हें6+7 दोनों perfect-in-conditional verbs के pronouns। मखल्लदून उम्र/अवस्था स्थिर और बिखरे मोती की उपमा Ibn Kathir19 से पढ़ी। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya19.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "2a060da16f1f96b98e81da629d100090323275d5f4fb3f76b069cf38af32ce2f",
+      "finalRowSha256": "75cacbb787bd77397b09fa1f07fe8a31932e5c7f45a4cb4092a40312757d08b6"
+    },
+    {
+      "ref": "76:20",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों शब्द और वास्तविक notes पढ़े: थम्मा3 स्थान है, सुम्मा नहीं; दोनों रअैता2/4 के अलग देखोगे। नइम आराम और मुल्क विस्तार वाली बादशाहत के individual अर्थ साफ़।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "479a2ba6db65ca0ec0b5ba566f9f62154db051be51dee6f908fc71c723b9f852",
+      "finalRowSha256": "15f059a3ca87d2564e96810c476ea715f2f828c8e5deb598c2d8ae0186f1c62f"
+    },
+    {
+      "ref": "76:21",
+      "arabicBodyWords": 13,
+      "conclusion": "बड़ा2–5group खोला: थियाब2, सुन्दुस3, ख़ुद्र4, इस्तबरक़5 अलग। QAC21 के locativepredicate अनुसार होंगे1; दोहराए कपड़े2/दूसरा+5। मिन8 material, दो अलग पिलाना/पहनाना, तहूर cleansing nuance Ibn Kathir21 से। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत। अंतिम note-पुनर्पठन में हुम/अम्साल का अर्थ बताने वाला हिंदी वाक्य और सहज किया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya21.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=76&verse=21"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "7c0522e1c7f8b13aca1fe56b6e32a4ad54d92d19f53a5d6ba79e14d8d8aab561",
+      "finalRowSha256": "6d370f656c995f99469ace41a778b9d1f4a8c48caad38ad213aa05ce1116150d"
+    },
+    {
+      "ref": "76:22",
+      "arabicBodyWords": 8,
+      "conclusion": "दो कान3/6 के अलग है, कोशिश7 का कुम और हिंदी का की, मशकूर8 passiveappreciation सभी पढ़े। मूलकाल और जन्नत में कही जाने वाली presentHindi साफ़ की, prose unchanged।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "99797ee9e9703f56a7172d7401f394aca4007df830f64a21677d43cf3c76d614",
+      "finalRowSha256": "644c0144093ddc5891e43b71a7720cbe190f4ae8d31aa7b168d5f704eeb517de"
+    },
+    {
+      "ref": "76:23",
+      "arabicBodyWords": 6,
+      "conclusion": "इन्ना का भूला हम1 अब नह्नु2 के हमने में साझा। तंजील6 का केवल धीरे-धीरे मूल अर्थ गलत था; उतारना मूल और उतारा3+6। Qurtubi/Baghawi23 में आयत-दर-आयत अर्थ सीधे पढ़ा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura76-aya23.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura76-aya23.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura76-aya23.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "edaf08e10b6bc8105217e32366ea6d7c22a065274d8d8bcf37172e5b35068861",
+      "finalRowSha256": "2acf77952a2483b1d7884f5ef25cb202eeed3b37b36349d683c14f4a7dd139d8"
+    },
+    {
+      "ref": "76:24",
+      "arabicBodyWords": 9,
+      "conclusion": "गुनहगार7/कफूर9 की साझा किसी और की; पहले नाशुक्रे पर गलत बात अब आज्ञा-मानने की क्रिया5 पर। औ8 दोनों पर लागू मनाही, minhum6 असली partitive, लि-हुक्म2 अलग। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya24.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "17ee45f0922c5f02c377ef38187dc7afa1bffd22a2682b039b09b9b0edb90363",
+      "finalRowSha256": "b7f047d2ea7da722c8129f6ff64b9eec9e1e91c13e73ef89019818e5b6523ea3"
+    },
+    {
+      "ref": "76:25",
+      "arabicBodyWords": 5,
+      "conclusion": "सभी5शब्द/actualpopups पढ़े: नाम2, रब्बिक3 का का, सुबह4 और शाम5 अलग समय। दोनों वाव अपने क्रिया/समय से; ज़िक्र का अर्थ साफ़, किसी अतिरिक्त नमाज़-विधि का आरोप नहीं।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5c7ed2797499c01e816914be0c2f8d1ea8057f11cecdefbf2fe1c31394ddbd03",
+      "finalRowSha256": "de7fab301250bc41f56c2231668833037363398d54751c3aac2cb28f39bf170c"
+    },
+    {
+      "ref": "76:26",
+      "arabicBodyWords": 7,
+      "conclusion": "लंबी रात तक से रात में देर तक सहज और अवधि-अनुरूप हिंदी। लैलन6 temporalमें और तवील7 देरतक अलग; min1 रात का हिस्सा, लहु4 समर्पण, दोनों आदेशों के notes सटीक। पुरानी clause.note भी वर्तमान सटीक teacherSummary से एकसमान की।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya26.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura76-aya26.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "0b87246f7f342b0198828dbc2124e8df64f503ac9e24b6cf02e6092b454def44",
+      "finalRowSha256": "34d8c1dfc043f682e37ea1bd7fa6c1d063af614ced0c6e20a76c249e019ca323"
+    },
+    {
+      "ref": "76:27",
+      "arabicBodyWords": 8,
+      "conclusion": "आजिला को75:20 की तरह दुनिया की इस ज़िंदगी से स्पष्ट किया; मूल जल्दी/पास वाला बना। वरा और यज़रून का पीछे छोड़ना आने वाले दिन की अनदेखी है, बीता दिन नहीं—Ibn Kathir27 संदर्भ। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत। पुरानी clause.note भी वर्तमान सटीक teacherSummary से एकसमान की।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya27.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "b9f0a9d8ff86418dd7df2d3bc3cdeb8099936b5ccdc7615adbbdb62aa6f678e1",
+      "finalRowSha256": "8b1311bf8272c11a3087e5fee4b66ab0440d4799cd510818e7e45f62a4a4c389"
+    },
+    {
+      "ref": "76:28",
+      "arabicBodyWords": 9,
+      "conclusion": "7–9group अलग: हम6+7; उनकी8, जगह7+9, उन्हीं जैसे दूसरे लोग8, ले7+9, आएँगे7। अस्र-body और तब्दील verbalnoun के अलग मूल; Ibn Kathir28 दोनों readings पढ़कर चुनी replacement reading रखी, बिना जाँची attribution हटाई। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत। अंतिम note-पुनर्पठन में हुम/अम्साल का अर्थ बताने वाला हिंदी वाक्य और सहज किया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya28.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=76&verse=28"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "a3d2b6990d6a3d4f079e86068ff6a07ee1b9aded846667b1f3bfa2b5388003b6",
+      "finalRowSha256": "b1dbc8294b5f3ca2feb5076f1eff736b2cd884f7db9796df11579f195caa776c"
+    },
+    {
+      "ref": "76:29",
+      "arabicBodyWords": 9,
+      "conclusion": "हर9शब्द पढ़ा: तज़्किरा3 nominalpredicate, conditionalमन4/चाहे5, रास्ता अपनाना6, इला7 वास्तविक direction और रब्बिहि8 का उसी व्यक्ति का pronoun। Prose सही बरकरार।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "cc46fc6a8ac2bd9331cf2dddf3ce58339b1aaeb31c4b1451801aef3c2b5bcdb9",
+      "finalRowSha256": "7489135075e63c1d1521701dd02876bb100d70116a6a3d97eb50824c1084bd50"
+    },
+    {
+      "ref": "76:30",
+      "arabicBodyWords": 11,
+      "conclusion": "नकार/इल्ला group खुला: और1, तुम/चाहसकतेहो2, तभी3+1, जब4। हर शब्द का वास्तविक मूल और पूरे restriction का note; कान9 अकेला है, दोनों divineattributes10/11 अलग।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya30.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "b0a100b77fe4ea2cf8e9ebfd55e213c76b55adb5f13b4dc6f7c5bf38db819375",
+      "finalRowSha256": "e564dc937f3bd9ad5e7f46d29f5d111c88059c58a873de13064ace6c3711d18b"
+    },
+    {
+      "ref": "76:31",
+      "arabicBodyWords": 10,
+      "conclusion": "6–8group खुला: वज़्ज़ालिमीन6 noun, अअद्द7 उसने/तैयारकररखाहै, लहुम8 केलिए। Resumptiveहम8 का ज़ालिमों6+8 साझा; QAC31 में frontedobject/understoodpunishment और Ibn Kathir31 संदर्भ पढ़े। Root की पूरी secondary पढ़ाई के बाद केवल teacherNote में विराम/सर्वनाम हुम/मुख़ल्लदून ध्वनि की स्पष्टता सुधारी; मुख्य/base/context/owners यथावत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura76-aya31.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=76&verse=31"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5fcc7a9a95c1b7e981159933646c2a582cede13131775b12b603eb018ce2c099",
+      "finalRowSha256": "78a617ed9743a05fe0f47dbb2446ced1d8c8580915d17ae9e34bafdc9343ed55"
+    },
+    {
+      "ref": "77:1",
+      "arabicBodyWords": 2,
+      "conclusion": "दोनों शब्द और वास्तविक popups पढ़े। बिना लिंक हवाएँ अब interpretation-bearing मुरसलात1। Baghawi1 successionwinds तथा angels/bilmaruf alternative प्रत्यक्ष; unverifiedJalandhari हटाया, oathwaw को और नहीं कहा।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya1.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya1.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "70e0e907b890848c487e2b2b98dd7e60b7ec9ff35584e63abeba97a075413e56",
+      "finalRowSha256": "7f91c87f60b8da0ca6de49db0b2987d89b91a9160fb758a7de5b038101cbf8c9"
+    },
+    {
+      "ref": "77:2",
+      "arabicBodyWords": 2,
+      "conclusion": "हवाएँ0→आसिफात1। तेज़ बहने का activeparticiple1 और emphaticमसदर2 दोनों अपने असली rootmeaning; तेज़झोंकोंसे/चलने साझे, वाली1। Ibn Kathir/Baghawi2 हवाएँ सीधे पुष्ट।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya2.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya2.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5b785d140dbb1d13fe1711a4f1ad606fa935940aa88765a41c7f8649f973ab32",
+      "finalRowSha256": "9fd5316d9429d2801e3d6397411184a0d35fb78915af8c5321f9f7789b76b2d1"
+    },
+    {
+      "ref": "77:3",
+      "arabicBodyWords": 2,
+      "conclusion": "दो zeroभाव बादलोंको/हवाएँ selectedinterpretation नाशिरात1 से जोड़े; फैलाने1+2 और ख़ूब2। Ibn Kathir3 clouds/winds; Baghawi3 angels/books alternative भी note।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya3.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya3.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "d6bd6eb063685afdce400d8354c6aaafb78d5bbc2e469a07d47ed331cad9b936",
+      "finalRowSha256": "a7cf4b5f2c07debeb8fa5cb2d44b14599d6b7024112ae8ecb55ac94bb827d728"
+    },
+    {
+      "ref": "77:4",
+      "arabicBodyWords": 2,
+      "conclusion": "फ़रिश्तों0→फारिकात1, फ़र्क़2+1 और साफ़2। Ibn Kathir4 चयन और Baghawi4 आयतें/हवाएँ alternatives पढ़े; बिना सत्यापित attribution हटाई, हरwordactualbase अलग।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya4.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya4.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "06f34eafd8c932fe324c3653d99f1277ae6f7b797f756c7f4cf8e844d98cd0a9",
+      "finalRowSha256": "5566beaca325b4402bf9729f9cf1b179b7e00fcce6dca032657b9d16486b90e9"
+    },
+    {
+      "ref": "77:5",
+      "arabicBodyWords": 2,
+      "conclusion": "मुल्क़ियात active संदेश पहुँचाने वाले, ज़िक्र उसका object। Ibn Kathir5 प्रत्यक्ष पुष्टि; oathsequence और impliedangels note, कोई पूरेभाव का गलतnounpopup नहीं।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya5.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "1097ffda3fe1e48c759c0e83b53b9f4d2f3d6d14b4ad067c384a6190c8f6792a",
+      "finalRowSha256": "054ae038f916d09465952df540f3ecb5d9060d0086308300b221a103e1c8c0f5"
+    },
+    {
+      "ref": "77:6",
+      "arabicBodyWords": 3,
+      "conclusion": "उज़्र और नुज़्र दो nominalpurpose, केलिए3+1 दोनों का। मूल उज़्र/बहाना अलग, संदर्भ संदेश के बाद बहाना समाप्त होना; Qurtubi/Baghawi6 उद्देश्य और विकल्प वास्तविक पढ़े।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya6.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya6.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura77-aya6.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "3513f9fba5dd6eff0e155bf555a7945dbf8ec667f433eb4bc4a9ab606a2e229b",
+      "finalRowSha256": "4e8fba280217fd23637b5959caa01579d6c54dad2dd611eeab32c6be9945af1b"
+    },
+    {
+      "ref": "77:7",
+      "arabicBodyWords": 3,
+      "conclusion": "शून्य वह→मा1; यहाँ इन्न+relativeमा है, restrictiveinnama नहीं। QAC7 जवाबेकसम/innasubject/lamemphasis पढ़ा; तुआदून passive और लवाकिअ emphaticpredicate अलग।",
+      "sourceUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=77&verse=7"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "936d58cce132e23f7d60a1fa2ad37a6e99c978227392b16b4c4b1ec9007368f6",
+      "finalRowSha256": "3c405aa3d344c2b794e314df4d65577f2e9b2f6e4080e5bf40c367c50c1a8124"
+    },
+    {
+      "ref": "77:8",
+      "arabicBodyWords": 3,
+      "conclusion": "नुजूम2 का गलत चमक मूल हटाया; तारोंकी2, चमकमिटादीजाएगी3। Ibn Kathir8 प्रकाशचलेजाना स्पष्ट करता है; timecondition1 और passiveperfectfuture3 ठीक।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya8.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "4c3eb5e74c8653e61ee6f3a308165768735a69c51d19fee6fd379d1ba08344c0",
+      "finalRowSha256": "2e504614d71e63557450c19dbea618cdc43159c4104595b9f90f6c384199c728"
+    },
+    {
+      "ref": "77:9",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों शब्द पढ़े; इज़ा में आनेवाला समय, फ़ुरिजत passiveपूर्णरूप भविष्यभाव। Ibn Kathir9 आसमान का फटना पुष्ट; main/owners ठीक।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya9.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "7e5238b5feb1d3365d54770c7482eb804632a6df43bbc814a4b2f4364afec27a",
+      "finalRowSha256": "2f9a597bc3e2ffcc88dcc5ed1d7bf6079809c6c4bb219bd9a7e36a465a22d07f"
+    },
+    {
+      "ref": "77:10",
+      "arabicBodyWords": 3,
+      "conclusion": "इज़ा, जिबाल और नुसिफत तीनों actualpopups पढ़े; pluralmountains और passiveuprooting अलग। Ibn Kathir10 निशानमिटने का वर्णन, कोई वैज्ञानिक दावा नहीं।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya10.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "ce03461f7f8458052d41e5734b54599f4ef62f4d9b9dd0371c4637d31354d610",
+      "finalRowSha256": "a2f20b661dbe2cc600ea8daaf56d211ccbeaff59d956a34a7b659e188b8e9d6a"
+    },
+    {
+      "ref": "77:11",
+      "arabicBodyWords": 3,
+      "conclusion": "रसूल noun का केलिए हिंदी valency है, स्वतंत्रlamनहीं। उक़्क़ितत timeappointment व gathering दोनों Ibn Kathir11 में; unverifiedtranslatorattribution हटाई।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya11.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "384f850b1d6516287981d635f0ffe957d0a7bd032f866c01bf093c4ccb2267b2",
+      "finalRowSha256": "8378854bb1311feac902f9f6370a81e8551ecffe99eca7dcd46c54c96acaa249"
+    },
+    {
+      "ref": "77:12",
+      "arabicBodyWords": 3,
+      "conclusion": "लि-अय्य का किस/केलिए अलगस्थान वहीword1; day2 और passivepostponing3। Ibn Kathir12 के मुताबिक पिछली रसूलों की बात का दिन पूछता है; तर्जुमा संदर्भसंगत।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya12.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "654ad9d451dcad53c4f0947e4cca17d4115eef1c7fa7b872b24a42669290cdc4",
+      "finalRowSha256": "5ff7444d88a978984d50f1573da574ad8631113358f63b901a30c8d15053c36f"
+    },
+    {
+      "ref": "77:13",
+      "arabicBodyWords": 2,
+      "conclusion": "केलिए वास्तविकli1, dayभी1; फैसलेके2 genitive। दो शब्द अलग, पिछले प्रश्न का जानबूझकर संक्षिप्त उत्तर।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "86c15d2838f3595d21d1d0caac818811bbbf20820a2e1490cb0ca8c68158186e",
+      "finalRowSha256": "494b29a923b3e0bd6673a88b335d11aaae70b2a1842c0e85e94aa5072c9ed1a4"
+    },
+    {
+      "ref": "77:14",
+      "arabicBodyWords": 5,
+      "conclusion": "अद्रा2 के जाननेवाले complement से शून्य कि जोड़ा। पहलेमा1 rhetoricalwhat और दूसरेमा3 interrogativepredicateक्या/है को अलग actualbase/note।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "33eb171c59789f492ffd6595595ed26649fffb15dbb82d7dfea8d8c6c3965ad2",
+      "finalRowSha256": "5b65452af846c4ffa1c728efec7d4cfe75be5d38ad4e69c1d4214de299c0c41f"
+    },
+    {
+      "ref": "77:15",
+      "arabicBodyWords": 3,
+      "conclusion": "पहला refrain अपने फ़ैसलेवाले संदर्भ सहित पढ़ा। वैल1 नाम तबाही, यौम2 समय, lil-mukadhibin3 forpredicate; है3 किया। Qurtubi15 repeatedwarnings अर्थ पढ़ा; QAC15 inaccessible बतौरproof नहीं लिया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura77-aya15.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "c1c14b20ee048ba6bc21029d9604f28960516a5a2bcc51ab4bad91b83ac05a28",
+      "finalRowSha256": "6b6f688a1f5fd1da8d50e32071b9826da354201d388ce835f414d4628046052c"
+    },
+    {
+      "ref": "77:16",
+      "arabicBodyWords": 3,
+      "conclusion": "हलाक की जगह सहज तबाह और पहलेकेलोगों का स्पष्ट तर्जुमा। अलम1 pastnegativequestion, नुहलिक2 destruction और अव्वलीन3 objectका को अलग। Root की secondary पढ़ाई के बाद clause.note भी वर्तमान तबाह वाले सारांश से एकसमान किया।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "396f31fc36acc2fbe1be42e121b2e5f056f2b1d6bf1cc45b8ab054cd512e1186",
+      "finalRowSha256": "3707c24a3f9bcd6427cb8f8be5d638006f07d794bf449699124e7d8350ebc985"
+    },
+    {
+      "ref": "77:17",
+      "arabicBodyWords": 3,
+      "conclusion": "तीनों शब्द/प्रत्यय पढ़े: नुतबिउhum2 का हम पहले लोगों को, आखिरीन3 बादवालोंको। Ibn Kathir17 जैसेलोग, इसलिए literalपीछेलगाना previousdestruction का अंजाम, note स्पष्ट। Root की पूर्ण secondary पढ़ाई के बाद केवल teacherNote में सर्वनाम/ध्वनि/हिंदी व्याख्या साफ़ की; मुख्य/base/context/owners यथावत हैं।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya17.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "0cb2356986603b423ea9385cb0a06508dffdf01040851ba525850fa05d3beaa1",
+      "finalRowSha256": "c0628f6dbab70986ac018ad026499acaee9bd12f6f13ed8e4bb892f7d5574944"
+    },
+    {
+      "ref": "77:18",
+      "arabicBodyWords": 3,
+      "conclusion": "कज़ालिका1 priorfate की तरह, नफ़अलु2 हमकर्ता, बि-मुजरिमीन3 साथrelation। पहले/बादवाले संदर्भ से साधारण statement, no alteredprose।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "afe9c790ef0ebd8a870cc27f200f103b0729c1789698c7029ece606dfe84568a",
+      "finalRowSha256": "f17b220675de7c243e25468bcf00c1df76c9cb842b71fd28fc31357598f67df1"
+    },
+    {
+      "ref": "77:19",
+      "arabicBodyWords": 3,
+      "conclusion": "दूसरा refrain16–18 के former/latercriminalfate के बाद अलग पढ़ा। वैलnoun1/दिन2/forpredicate3 तथा है3; अपनी contextnote, uncheckedreuse नहीं।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5e448f6a99c95439b3c719d946090cd7708978fa9318c529ef38b0503054b3dd",
+      "finalRowSha256": "74231f740adb0fc11f354dffe123d9739be53ca18a1e49243cfcbaf27bcfacc3"
+    },
+    {
+      "ref": "77:20",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द पढ़े; कुम2 और actualमिन3 स्पष्ट। महीन5 weakhumbleorigin, moralimpurityनहीं; मा4 contextualfluidnote सत्यापितगर्भप्रसंग केअनुरूप। Root की पूर्ण secondary पढ़ाई के बाद केवल teacherNote में सर्वनाम/ध्वनि/हिंदी व्याख्या साफ़ की; मुख्य/base/context/owners यथावत हैं।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "adffdabe4740e252edc8d2033a0f8f43c0a6d25a4338b26601ca7cda40794404",
+      "finalRowSha256": "1a5674065423aff8af54efc70117c72da99a51bc2c3453ec714d127690ec6f6d"
+    },
+    {
+      "ref": "77:21",
+      "arabicBodyWords": 4,
+      "conclusion": "फ़जअलनाहु1 का हु पिछलेपानी को, क़रार3 जगह और मकीन4 सुरक्षित अलग। Ibn Kathir21 wombnote पुष्टि; defaultbase में छूटा हम लौटाया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya21.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "4669e082f9d035b5733ecd324bc7a71e8cff72a2c806802419d67d7027d5cf78",
+      "finalRowSha256": "8d206fddc6792777a71c4cb6581162282e7e09aceb0666fbab245c696af85d1f"
+    },
+    {
+      "ref": "77:22",
+      "arabicBodyWords": 3,
+      "conclusion": "गलत एक→मालूम3 हटाकर indefiniteक़दर2; तय3, समय2, तकइला1। मालूम का असली ज्ञात अर्थ और contextualfixedtime अलग note।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya22.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "c7bcdf98f6b01137f00f868e3ca9b380557f6356a1984ed785fb4909688ac3cf",
+      "finalRowSha256": "50d36b5d52404ca276e3844ec6a57956b3d863e1cfade4c6b1c1b00b0266a14e"
+    },
+    {
+      "ref": "77:23",
+      "arabicBodyWords": 3,
+      "conclusion": "Baghawi/Qurtubi23 actualvocalizationदोनोंmeaning देते हैं; चुना determine retained, unverified attributionहटी। QAC23 में understoodहम; naturalHindi हमकितनेअच्छे...। निअ्म2 praise-hैं, कादिरून3 agentnoun।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya23.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura77-aya23.html",
+        "https://corpus.quran.com/grammar.jsp?chapter=77&verse=23"
+      ],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "fe10bac23cfc28a0ffe51553cf3d362f7b584c9c1c9ef2cb29984e73e85df6ac",
+      "finalRowSha256": "0d2bb14eaea84f545ddbff277fead9cca7dfffb3f5eebe95f73dff9f9b47873e"
+    },
+    {
+      "ref": "77:24",
+      "arabicBodyWords": 3,
+      "conclusion": "तीसरा refrain20–23 creationandmeasure के बाद पूरा पढ़ा; है3forpredicate, वैल1noun। अपनीसंदर्भnote सेगर्भ/अवधिप्रसंग स्पष्ट।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "e5bb79d398795976509a5961fa285f8c16cdfaf1456014e059f0feceb4be6bde",
+      "finalRowSha256": "7edc1e801b90e0a915d619455e966de5da0fe583b0db7719044109919950ed48"
+    },
+    {
+      "ref": "77:25",
+      "arabicBodyWords": 4,
+      "conclusion": "किफात4 समेटने/jagahदेने का nominalquality, अलम1negativequestion, creation2 और earthobject3 अलग। Ibn Kathir25 जीवितऊपर/मृतभीतर context प्रत्यक्ष।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya25.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "fc0ade8fc6c743e19e9b852aa07114b23ff24fff8b191a3acd40d8c45c43c4ae",
+      "finalRowSha256": "9a1e60eb4dc416fadd62ca2f76b8d4d0415c26b74cbc9c5e51744fe502f0d593"
+    },
+    {
+      "ref": "77:26",
+      "arabicBodyWords": 2,
+      "conclusion": "यह पिछलीआयत के समेटने का continuation है; कोईबिनाअर्थ नया स्वतंत्रवाक्यनहीं। अंतिमको अब जीवित1 व मृत2 दोनों shared, अलगbases।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya26.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "799a019eeb5c34388e290d66f56098a32103cd90c49d0197689c59dc4767c97f",
+      "finalRowSha256": "a1632400b6e2540c0e66f0ca875d5030234e6d054ad7df499f1a5596e7faf228"
+    },
+    {
+      "ref": "77:27",
+      "arabicBodyWords": 7,
+      "conclusion": "सातों शब्द+actualpopups पढ़े; रवासी3 स्थिरपहाड़ और शामिखात4 ऊँचाई अलग; फ़ीहा2 earthreferent, अस्कैनाकुम5 firstperson/object; फ़ुरात7 potablefreshwater precise।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya27.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "7792d24cccf4d237755c68b93bfef998c55cbdf4dc9ff550318f6e8c17a705b7",
+      "finalRowSha256": "239d5ba25ff321ca0935f5161d0f553925df5dab947818a0c99e398db8833ab6"
+    },
+    {
+      "ref": "77:28",
+      "arabicBodyWords": 3,
+      "conclusion": "चौथा refrain25–27 earthshelter/mountains/waterके बाद अलग पढ़ा। है3forpredicate, noun/temporalविभाजन ठीक; contextualwarningnote अलग।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "995f300418ce57bb25bec21573c74e192deed4565b9fac94550c304556ac5295",
+      "finalRowSha256": "f4cd42fa0e41ce3a34a12f0917ecae1ee4c42d8bfcaa441c6a8e0d9b2e334578"
+    },
+    {
+      "ref": "77:29",
+      "arabicBodyWords": 6,
+      "conclusion": "3–5गलतgroup खोला। उसकी के उस3/कीओर2 अलग—कारककी अब actualइला। जिसे3+5 relative+resumptivebihi, तुम/थे4कुन्तुम, झुठलाते6;pastगलत6परनहीं। अंतिम स्वतंत्र जाँच में तुम का काना तथा lexical verb दोनों में मौजूद कर्ता साझा किया; थे केवल काना पर रखा। Root की पूर्ण secondary पढ़ाई के बाद केवल teacherNote में सर्वनाम/ध्वनि/हिंदी व्याख्या साफ़ की; मुख्य/base/context/owners यथावत हैं।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5e4c76910a59eb4ac1f275478a27f5cbab18a0234574fbdab3cbc2cb97fe19cc",
+      "finalRowSha256": "a07e50e9ec95bbf25dec20f123cf3736168a3514ae3bfa4b44ca5252732ce12a"
+    },
+    {
+      "ref": "77:30",
+      "arabicBodyWords": 6,
+      "conclusion": "छहों शब्द अलग: तीन5, शाखें6, possessiveज़ी4, धुआँसाया3, इला2। Ibn Kathir30 धुआँ/तीनbranches context प्रत्यक्ष; दोहराएचलो1 का नया specifiedobject।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya30.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5f4177910a9e85ef367b6c61edd38f74007621b06f9daaa7f775fdf7f8695de4",
+      "finalRowSha256": "f55cb8d77e71645a66408c7acd15de2f290aa11efe4d1c6ff0fe6f7c86949f82"
+    },
+    {
+      "ref": "77:31",
+      "arabicBodyWords": 6,
+      "conclusion": "दो negations1/3 अलग, ज़लील2 shadequality, युग्नी4 usefulness/protection और actualmin5से। Ibn Kathir31 लपटकीगर्मीसेबचाव नहीं पुष्ट; main सही।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya31.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "aebc87a1444cbe0c3e654ae992b203402978e951eb98168e02050603e69db111",
+      "finalRowSha256": "e3fd1110e0b9f054a5bb23af8d32504b68f2b580cd3f6553525bb575123849ce"
+    },
+    {
+      "ref": "77:32",
+      "arabicBodyWords": 4,
+      "conclusion": "innaha1firepronoun, tarmi2finiteverb, bisharar3projectilecomplement और ka-qasr4simile हरwordपढ़ा। Ibn Kathir32 fortress/trunks alternatives; बिना सत्यापित Jalandhari हटाया।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya32.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "d05130501381b89f5e38a33a5904476f846266593ff1977920dd82793c93db0f",
+      "finalRowSha256": "d1d1a8965c15b39a08e3f1a5e9008c674903dcc219c0bfb6dcace5fd9084530d"
+    },
+    {
+      "ref": "77:33",
+      "arabicBodyWords": 3,
+      "conclusion": "Baghawi33 पीला/आगरंग और black-yellowcamel alternative पढ़े;Ibn Kathir/Qurtubi33 रस्सी-समूह विकल्प अब सही जिमालत2note पर, रंग3परनहीं। hu1collectivesharar→Hindiवे, nounpredicateहों2।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya33.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura77-aya33.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura77-aya33.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "e9dbe88a78b1acb2e79dccca8bc52b7ebd2093743cf4a3e9d45ac7afc55a97e4",
+      "finalRowSha256": "7adeb810dd4ec58125d2c1d823192539b164c8ba59ffcefa17c5e889ef593f4f"
+    },
+    {
+      "ref": "77:34",
+      "arabicBodyWords": 3,
+      "conclusion": "पाँचवाँ refrain29–33 नरकदृश्यकेबाद अलगपढ़ा। है3forpredicate; वैल1औरदिन2अपनीexactभूमिकाएँ, संदर्भnoteअनूठा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "4f80b62c7650b8cff55c9e9e1cec228c5c105fcfc64b6a395927b3f259ab167e",
+      "finalRowSha256": "e4f0cf2d3301871f64763292701fe645fe13eb25278efdd2c74170f5329c7e06"
+    },
+    {
+      "ref": "77:35",
+      "arabicBodyWords": 4,
+      "conclusion": "शून्यजब अब dayeventconnection2+4, primaryयौम2। यन्तिकून4event और ला3अलग; Ibn Kathir35/36 अलगअवस्थाओं का संदर्भ बताता है, सारेक़ियामतदिनकेएकहीहालकाअतिरिक्तदावानहीं।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya35.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "4ac0a57f6824d27617db46f45545bb2efec98f937d38111e4f181796d4866498",
+      "finalRowSha256": "584e37000ceb8e2abc4fe4d2e42c413de475eba85ad6b049a5fa39b42899b12a"
+    },
+    {
+      "ref": "77:36",
+      "arabicBodyWords": 4,
+      "conclusion": "passivepermission2, लहुम3dative, फा4result-toexcuse अलग। negative1notimperative। Ibn Kathir36 इजाज़तनहोनेसेसफ़ाईनपेशकसकना औरदिनकेअलगscenesपढ़े। Root की पूर्ण secondary पढ़ाई के बाद केवल teacherNote में सर्वनाम/ध्वनि/हिंदी व्याख्या साफ़ की; मुख्य/base/context/owners यथावत हैं।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya36.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "8538c412a41864540a98d885004274cdb8492ddec1dd159c26d23c436934057f",
+      "finalRowSha256": "9a835a2a88a10741d2e471ce2e6fee84fd8e50c1a492000f0431d5e1ac1d9b6c"
+    },
+    {
+      "ref": "77:37",
+      "arabicBodyWords": 3,
+      "conclusion": "छठा refrain35–36 speech/permissionsceneकेबाद actualपढ़ा। है3, noun1/time2; संदर्भनोट उसीदृश्यकीwarning।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "55aed08c5f3f2d716183e805e2c216e4b3257d6bb4abca3f8e24058a8031a56c",
+      "finalRowSha256": "9aa348b524adb10f69ec74037e248c4121957bc7e593a7a724b2b99b37dd1a01"
+    },
+    {
+      "ref": "77:38",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द पढ़े: nominalday2है, decision3genitive, जमअनाकुम4हम/तुम्हें/verb। पहलेकेलोगों5स्पष्टHindi; finalको5केवलक्योंकितुम्हें4alreadyownaccusative। Root की पूर्ण secondary पढ़ाई के बाद केवल teacherNote में सर्वनाम/ध्वनि/हिंदी व्याख्या साफ़ की; मुख्य/base/context/owners यथावत हैं।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": true,
+      "initialRowSha256": "7573253f1a4bad78d5ce2fdc384d0d9d16e267c1067ec225aad1722ca4e8bed3",
+      "finalRowSha256": "2b867ecd533c0ed6cfe7948d852b8596a068e025a966f23a6d0b7d75be909a64"
+    },
+    {
+      "ref": "77:39",
+      "arabicBodyWords": 5,
+      "conclusion": "पाँचों शब्द actual पढ़े; कान2है, लकम3possessionतुम्हारेपास, कैद4indefकोई, फ़कीदून5imperativechallenge+firstpersonनी। Ibn Kathir39 चेतावनी का लहजा सीधे पुष्ट।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya39.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "109f74390549bfd428a8a4963446581d4df9cfc358ae3f88867939e84b7ece05",
+      "finalRowSha256": "eab8f29d9fd8e55caa66593597fe14ac36db391f51d1c30c84180c32e3be2a3b"
+    },
+    {
+      "ref": "77:40",
+      "arabicBodyWords": 3,
+      "conclusion": "सातवाँ refrain38–39 gathering/challengeकेबाद पढ़ा। Finalहै3forpredicate, वैल1noun, दिन2temporal;अपनाcontextnote।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "6a33a28ad85abf7a5aa38dca6f1acd8a13f1b620323e47cefa384d50eaffc892",
+      "finalRowSha256": "c545c349a34c6643c421fef4f5a17d98ff0c763e236a682687629643581637c5"
+    },
+    {
+      "ref": "77:41",
+      "arabicBodyWords": 5,
+      "conclusion": "मुत्तक़ीन2तक़वाfullmeaning, फ़ी3nominal-locationमेंहोंगे, shade4/springs5 अलग। Ibn Kathir41 actualइबादत/मना कामछोड़ना; nofakeفي-fountainonlylocation।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya41.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "fe4cd47f2305d2d48c365ac264abbd34f38e290c6375299a6c2c129e19949452",
+      "finalRowSha256": "db720c88363dd8a9a40705ee8ec7ec9f55327db519806418cb95878996663507"
+    },
+    {
+      "ref": "77:42",
+      "arabicBodyWords": 3,
+      "conclusion": "QAC42 में फवाकिहpreviousउयूनसेcoordinatedgenitive, इसलिए हिंदीमें पिछलेफ़ीकाellipsis1 पर स्पष्ट। मिम्मा2 का मिन/मा अलगbase, चाहेहुएफलोंसेselectionnote; यश्तहून3desire।",
+      "sourceUrls": [
+        "https://corpus.quran.com/grammar.jsp?chapter=77&verse=42"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "04be4dc2481f21d43ac75379371e861e86efc6c13ab780615f21401c41197125",
+      "finalRowSha256": "609d4f481e05eadd4c30ab9ac855b7345385f88e4bffb1660b78b7f6b1c00a14"
+    },
+    {
+      "ref": "77:43",
+      "arabicBodyWords": 6,
+      "conclusion": "गलत pastथे6share हटाया: तुम/थे5कुन्तुम, करते6तअमलून। बिमा4जो/उसकेबदले; हनीअन3 खाने-पीनेदोनोंकीसुखदअवस्था। हरwordindividualbasecontext, main unchanged। अंतिम स्वतंत्र जाँच में तुम का काना तथा lexical verb दोनों में मौजूद कर्ता साझा किया; थे केवल काना पर रखा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "774c9cdc8aa7b38226c55ce1928f265fc3e87d9543afdd4329594af1a4a4c4b1",
+      "finalRowSha256": "b8537fb74b5ac685838e56754883297e0675a405bd2cbd9cf06ec39ae0136ca4"
+    },
+    {
+      "ref": "77:44",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों शब्द पढ़े;explicitइन्ना1हम, कज़ालिका2priorreward, नजज़ी3recompense, मुहसिनीन4 का Hindiको objectदिशा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "5227d55228f4adb6f1ecc8466fd902e6f6bb7740009e4038d05585aecd0a67ce",
+      "finalRowSha256": "573b258d4e23fb5fd97da676be2881e4948fc06b11db3849e7c4ec60cffc1bc4"
+    },
+    {
+      "ref": "77:45",
+      "arabicBodyWords": 3,
+      "conclusion": "आठवाँ refrain41–44 paradiserewardकेबाद पढ़ा। है3सहीpredicate; warningnotesbenefitcontext, no uncheckedcloning।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "c63149e574ca98a90f8d96cdee8d2177d5ff692d8f59a2c7a0c79f7511799a1c",
+      "finalRowSha256": "751f14bce1ba7f7029108aa90d94107949701839f2442c4b8a34533aed950a01"
+    },
+    {
+      "ref": "77:46",
+      "arabicBodyWords": 5,
+      "conclusion": "Ibn Kathir46 क्षणिकदुनियामोहलतactualread। खाओ1 अब43सेअलगwarningcontextnote; तमत्तु2benefit, क़लील3shortduration, इन्नकुम4 और मुजरिमून5nominalहो।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya46.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "0c0d230866b377dab7da8f2a95387a6d10a5eef64c0a667fe2154374536375a2",
+      "finalRowSha256": "499035739209ca76f8c68cb964af3eb4db8a399b3f47ef27c278ed3001099727"
+    },
+    {
+      "ref": "77:47",
+      "arabicBodyWords": 3,
+      "conclusion": "नौवाँ refrain46 worldlybriefpleasureकेबाद अलगपढ़ा। है3forpredicate; अपना संदर्भ और समयnote, noun1सटीक।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "01e46a045b32a18258c1910f8f56118fec959293399c1603ee70b8e57424e3f3",
+      "finalRowSha256": "c1cc229fd7e0c5160fc8964f433bfdea67ef326761ca061bb774a8b274f3b61e"
+    },
+    {
+      "ref": "77:48",
+      "arabicBodyWords": 6,
+      "conclusion": "शून्यतो→इज़ा1, जब/तोएकconditionalrelation। passiveक़ील2habitualcontext, लहुम3Hindiउनसे(notमिन), इरकऊ4bowingworship, लै5negative और यरकऊन6response; Ibn Kathir48। Root की पूर्ण secondary पढ़ाई के बाद केवल teacherNote में सर्वनाम/ध्वनि/हिंदी व्याख्या साफ़ की; मुख्य/base/context/owners यथावत हैं।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya48.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "f8899fc17572a18db535ee52387ed79f2591778d73ea771e8230134430e3a681",
+      "finalRowSha256": "1d9acd0019394051cbacda55181a2352987549ab376063baa6ee6381488dad74"
+    },
+    {
+      "ref": "77:49",
+      "arabicBodyWords": 3,
+      "conclusion": "दसवाँ और आखिरीrefrain48refusal-to-bowकेबाद actual पढ़ा। है3forpredicate; contextपहलेकेनौrefrainसेअलगलेखा।",
+      "sourceUrls": [],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "460b6a88f004b6d65d6bddf95e507931d6054dc7309781f61a87bd0f8f5b6a2a",
+      "finalRowSha256": "f3a14ef40b316420d044e669ad5f34927167f535a601b7e2f74771e932582093"
+    },
+    {
+      "ref": "77:50",
+      "arabicBodyWords": 4,
+      "conclusion": "चारों शब्द पढ़े; फ़ा/बि/अय्य1तो-किस-पर, हदीस2genericstatement, बअदहु3QuranreferentIbnKathir50, युमिनून4finalrhetoricalfuturequestion। सभीsurah77body181wordsपूर्ण।",
+      "sourceUrls": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura77-aya50.html"
+      ],
+      "sourceChanged": true,
+      "translationChanged": false,
+      "initialRowSha256": "615f11b1b02cedab888050a54ccf17662f7c0460df66ab8925fd2193f4ed56ce",
+      "finalRowSha256": "ae99f66bfd9e14345ef7705f4b491f764de2af816ad2411218ab56996710d5fc"
+    }
+  ]
+}

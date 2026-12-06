@@ -1,0 +1,2801 @@
+{
+  "reviewer": "reader_tests",
+  "juz": 30,
+  "status": "COMPLETE independent secondary review of all assigned78–82 rows; final native Juz30 pending explicit freeze",
+  "mode": "independent read-only secondary Arabic/Hindi/context/primary-owner review",
+  "method": "Read each listed ayah and every Arabic word, Hindi target, summary and effective base/context/note in bounded batches. Compare recorded primary pages. Expected fixtures are handwritten; scripts only serialize and verify them.",
+  "effectivePopupPipelineOrder": [
+    "refine",
+    "enrich",
+    "expanded"
+  ],
+  "assignedScope": "78:1–40;79:1–46;80:1–42;81:1–29;82:1–19",
+  "assignedAyahs": 176,
+  "assignedArabicBodyWords": 669,
+  "completedBatches": [
+    {
+      "scope": "78:1–10",
+      "reviewedAyahs": 10,
+      "arabicWords": 28
+    },
+    {
+      "scope": "78:11–16",
+      "reviewedAyahs": 6,
+      "arabicWords": 21
+    },
+    {
+      "scope": "78:17–20",
+      "reviewedAyahs": 4,
+      "arabicWords": 19
+    },
+    {
+      "scope": "78:21–26",
+      "reviewedAyahs": 6,
+      "arabicWords": 20
+    },
+    {
+      "scope": "78:27–32",
+      "reviewedAyahs": 6,
+      "arabicWords": 22
+    },
+    {
+      "scope": "78:33–36",
+      "reviewedAyahs": 4,
+      "arabicWords": 15
+    },
+    {
+      "scope": "78:37–40",
+      "reviewedAyahs": 4,
+      "arabicWords": 48
+    },
+    {
+      "scope": "79:1–9",
+      "reviewedAyahs": 9,
+      "arabicWords": 20
+    },
+    {
+      "scope": "79:10–14",
+      "reviewedAyahs": 5,
+      "arabicWords": 21
+    },
+    {
+      "scope": "79:15–20",
+      "reviewedAyahs": 6,
+      "arabicWords": 28
+    },
+    {
+      "scope": "79:21–26",
+      "reviewedAyahs": 6,
+      "arabicWords": 22
+    },
+    {
+      "scope": "79:27–33",
+      "reviewedAyahs": 7,
+      "arabicWords": 26
+    },
+    {
+      "scope": "79:34–40",
+      "reviewedAyahs": 7,
+      "arabicWords": 32
+    },
+    {
+      "scope": "79:41–46",
+      "reviewedAyahs": 6,
+      "arabicWords": 30
+    },
+    {
+      "scope": "80:1–10",
+      "reviewedAyahs": 10,
+      "arabicWords": 32
+    },
+    {
+      "scope": "80:11–19",
+      "reviewedAyahs": 9,
+      "arabicWords": 27
+    },
+    {
+      "scope": "80:20–26",
+      "reviewedAyahs": 7,
+      "arabicWords": 27
+    },
+    {
+      "scope": "80:27–34",
+      "reviewedAyahs": 8,
+      "arabicWords": 22
+    },
+    {
+      "scope": "80:35–42",
+      "reviewedAyahs": 8,
+      "arabicWords": 25
+    },
+    {
+      "scope": "81:1–9",
+      "reviewedAyahs": 9,
+      "arabicWords": 27
+    },
+    {
+      "scope": "81:10–18",
+      "reviewedAyahs": 9,
+      "arabicWords": 27
+    },
+    {
+      "scope": "81:19–24",
+      "reviewedAyahs": 6,
+      "arabicWords": 25
+    },
+    {
+      "scope": "81:25–29",
+      "reviewedAyahs": 5,
+      "arabicWords": 25
+    },
+    {
+      "scope": "82:1–8",
+      "reviewedAyahs": 8,
+      "arabicWords": 33
+    },
+    {
+      "scope": "82:9–16",
+      "reviewedAyahs": 8,
+      "arabicWords": 27
+    },
+    {
+      "scope": "82:17–19",
+      "reviewedAyahs": 3,
+      "arabicWords": 20
+    }
+  ],
+  "rows": [
+    {
+      "ref": "78:1",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. QAC directly identifies amma as an plus interrogative ma with omitted alif. The complete Hindi topic question belongs to1; the reciprocal asking action and its plural subject belong to2. Ibn Kathir places the questioning in the resurrection-denial context. Actual four canonical Bismillah prefix words and the unchanged reviewed shared Hindi template were also read. No material error found.",
+      "rowSha256AtCapture": "3a218fbb59c790832e94dd814dbf7c7d2e3c67a7122153c02dba9774d90380ca",
+      "fullAyahEasyAtCapture": "किस बात के बारे में वे आपस में पूछ रहे हैं?",
+      "sources": [
+        "katheer78_1",
+        "qac78_1"
+      ]
+    },
+    {
+      "ref": "78:2",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. An1 owns the topic relation, while supplied Hindi us resumes the definite news noun2, not its great adjective3. Ibn Kathir directly records resurrection after death and the Quran interpretation; the note accurately distinguishes them. No material error found.",
+      "rowSha256AtCapture": "e3e7ac46ebf085f7ea6e31c51b3d24344a4317186c8b763a4304c9ec58da2fe8",
+      "fullAyahEasyAtCapture": "उस बड़ी ख़बर के बारे में,",
+      "sources": [
+        "katheer78_2"
+      ]
+    },
+    {
+      "ref": "78:3",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, Hindi targets, clause summary and effective popups read. Relative alladhi1 and the returning pronoun of fihi3 jointly give jis, primary1; the about-relation remains3. Separate hum2 supplies ve. Mukhtalifun4 is the differing-opinion predicate and naturally supplies its Hindi finite expression/auxiliary. Ibn Kathir explains the believing and rejecting positions. No material error found.",
+      "rowSha256AtCapture": "f101a322d825f9a028a819c53b1cc97d124afcfa5b94eb058ac8dcc0a46006e7",
+      "fullAyahEasyAtCapture": "जिस बारे में वे अलग-अलग राय रखते हैं।",
+      "sources": [
+        "katheer78_3"
+      ]
+    },
+    {
+      "ref": "78:4",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, Hindi targets, clause summary and effective popups read. Kalla1 rebukes denial and is punctuated separately from the future-knowledge warning2. Qurtubi explicitly records this rebuke reading and Ibn Kathir the warning context. The initial sa of2 supplies futurity, with the selected soon wording preserved. No material error found.",
+      "rowSha256AtCapture": "fa6e045d0ceb26bffe4933580f90f6747ceeec4f75cd7cbb6116ff5e58bf1b13",
+      "fullAyahEasyAtCapture": "हरगिज़ नहीं! वे जल्द जान लेंगे।",
+      "sources": [
+        "katheer78_4",
+        "qortubi78_4"
+      ]
+    },
+    {
+      "ref": "78:5",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. Thumma1 separately repeats/intensifies the warning; kalla2 and future knowledge3 retain distinct meanings. Ibn Kathir directly treats the repeated statement as emphatic warning, matching the note without inventing a separate chronology. No material error found.",
+      "rowSha256AtCapture": "0692a5e1f69cef12305b762b056d5aa715ebc5d2d009ede457b107f9715b242c",
+      "fullAyahEasyAtCapture": "फिर हरगिज़ नहीं! वे जल्द जान लेंगे।",
+      "sources": [
+        "katheer78_5"
+      ]
+    },
+    {
+      "ref": "78:6",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, Hindi targets, clause summary and effective popups read. Alam1 separately owns question and negation; najal2 owns the creating subject and Hindi past form under lam. Earth3 owns the object-case ko, while mihad4 is the resting/place-to-live metaphor. Ibn Kathir explicitly explains making earth suitable for creatures; no additional geometric or modern scientific claim is introduced. No material error found.",
+      "rowSha256AtCapture": "00ae86de35a302027da3e22df13c296e868882237356d375044e412e40a35149",
+      "fullAyahEasyAtCapture": "क्या हमने ज़मीन को बिछौना नहीं बनाया?",
+      "sources": [
+        "katheer78_6"
+      ]
+    },
+    {
+      "ref": "78:7",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, Hindi targets, clause summary and effective popups read. Coordinated mountains1 inherit the understood making from the previous question and own their Hindi object-case ko. Pegs2 remains the distinct metaphor, with a simple explanatory note. Ibn Kathir supplies the rooted/stabilizing explanation. No material error found.",
+      "rowSha256AtCapture": "23ca91765a4e1063229d1e296c62f4119cf3bee75512050eefe97a237caad8d9",
+      "fullAyahEasyAtCapture": "और पहाड़ों को खूँटियाँ?",
+      "sources": [
+        "katheer78_7"
+      ]
+    },
+    {
+      "ref": "78:8",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, Hindi targets, clause summary and effective popups read. Khalaqnakum1 owns the creating action, understood first-person subject and addressed object suffix, explicitly explained in its note. Azwaj2 separately gives in pairs. Ibn Kathir directly explains the male/female creation sense recorded in the note. No material error found.",
+      "rowSha256AtCapture": "ac44ba62115f9d23df898678e545c701f78117202cace310bbd427402cf3b3fc",
+      "fullAyahEasyAtCapture": "और तुम्हें जोड़ों में पैदा किया।",
+      "sources": [
+        "katheer78_8"
+      ]
+    },
+    {
+      "ref": "78:9",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. The ongoing making subject remains in1. Nawmakum2 separately owns sleep, the addressed possessive and Hindi ko. Subat3 gives cessation/rest; Ibn Kathir directly describes stopping activity to rest after daytime work, matching the note and simple main wording. No material error found.",
+      "rowSha256AtCapture": "a4b732782d45c2829afadd1a9ccf8dc0c079c820067569d6e8311e91e0c3f1c3",
+      "fullAyahEasyAtCapture": "और तुम्हारी नींद को आराम बनाया।",
+      "sources": [
+        "katheer78_9"
+      ]
+    },
+    {
+      "ref": "78:10",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. Making1 and the night object2 remain separate. Libas3 preserves clothing/garment in its literal base while the Hindi main naturally describes a covering curtain. Ibn Kathir directly explains darkness covering people; the note clearly bridges the clothing metaphor and contextual Hindi. No material error found.",
+      "rowSha256AtCapture": "f94b4779c18f382c2cf785e3abfb770771748784d7dc80a87bcc269294914522",
+      "fullAyahEasyAtCapture": "और रात को ढकने वाला पर्दा बनाया।",
+      "sources": [
+        "katheer78_10"
+      ]
+    },
+    {
+      "ref": "78:11",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. The creating subject continues from the previous benefits in1. Day2 independently owns the object-case ko. Maash3 supplies livelihood and the contextual time for earning; Ibn Kathir directly explains daytime movement, work and trade. No material error found.",
+      "rowSha256AtCapture": "598890d72e2d18bfb5e545267b60289710809184e3047e21230b493c8345aff1",
+      "fullAyahEasyAtCapture": "और दिन को रोज़ी कमाने का समय बनाया।",
+      "sources": [
+        "katheer78_11"
+      ]
+    },
+    {
+      "ref": "78:12",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, Hindi targets, clause summary and effective popups read. Banayna1 owns building with the understood first-person subject; fawqakum2 owns above and the addressed possessive. Seven3 includes the explicitly disclosed supplied counted noun skies, supported by Ibn Kathir; no separate Arabic sky noun is asserted. Shidad4 independently owns only the strength adjective. Both disjoint number/noun highlights and every primary Hindi target are coherent. No material error found.",
+      "rowSha256AtCapture": "a9252fdbe605bc6a671262a3b28a0cea219ce81e615922c705dcc08be8b191e5",
+      "fullAyahEasyAtCapture": "और तुम्हारे ऊपर सात मज़बूत आसमान बनाए।",
+      "sources": [
+        "katheer78_12"
+      ]
+    },
+    {
+      "ref": "78:13",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. Siraj2 preserves the lamp metaphor while the note identifies the sun, directly supported by Ibn Kathir. Wahhaj3 separately gives blazing/intense brightness; the full Qurtubi13 page directly records burning and shining senses, matching the attributed note. No material error found.",
+      "rowSha256AtCapture": "b952c6e3ebbed77a6bb1948c1d949407b1a6a567f272c3f14c416907f7f73424",
+      "fullAyahEasyAtCapture": "और तेज़ चमकता चिराग़ बनाया।",
+      "sources": [
+        "katheer78_13",
+        "qortubi78_13"
+      ]
+    },
+    {
+      "ref": "78:14",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, Hindi targets, clause summary and effective popups read. Anzalna1 is sending down; min2 independently supplies the source relation. The full Ibn Kathir14 page prefers clouds for mu sirat3 and also records rain-drawing winds; its ready-to-rain lexical discussion supports the distinct base. Thajjaj5 is repeated copious pouring, naturally a downpour, separate from water4. The qualified alternatives and strong continuous-rain Hindi accurately preserve these senses. No material error found.",
+      "rowSha256AtCapture": "2891c0b4b9e7fb5c4efb0c6951a992e56ee9a8c44a872d1eae88f8d495b9e43a",
+      "fullAyahEasyAtCapture": "और बरसने वाले बादलों से मूसलाधार पानी उतारा,",
+      "sources": [
+        "katheer78_14"
+      ]
+    },
+    {
+      "ref": "78:15",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, Hindi targets, clause summary and effective popups read. The purposive lam and first-person producing action belong to1, whose literal bring-out base is retained while the plant context naturally uses grow. Bihi2 separately identifies the preceding water as instrument. Habb3 is grain; wa-nabat4 adds green growing plants, supported directly by Ibn Kathir. No material error found.",
+      "rowSha256AtCapture": "956b9d7d5ca9c64a4bef8db1b3d12824735f3539fc4b23daeaa38cae0367a9fa",
+      "fullAyahEasyAtCapture": "ताकि हम उससे अनाज और हरियाली उगाएँ,",
+      "sources": [
+        "katheer78_15"
+      ]
+    },
+    {
+      "ref": "78:16",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, Hindi targets, clause summary and effective popups read. Gardens1 continues the earthly crop objects from the preceding water statement, avoiding an automatic afterlife-garden interpretation. Alfaf2 gives gathered/interwoven vegetation, naturally dense gardens. Ibn Kathir directly describes varied gardens gathered together and explains alfaf as assembled. The final plain note accurately connects the original sense and Hindi density adjective. No material error found.",
+      "rowSha256AtCapture": "08fa90322770bde8d3ec36f8ca297cfe4c170d6a416b6ccbe7a3fdf19b59167f",
+      "fullAyahEasyAtCapture": "और घने बाग़।",
+      "sources": [
+        "katheer78_16"
+      ]
+    },
+    {
+      "ref": "78:17",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, Hindi targets, clause summary and effective popups read. The natural Hindi time-of-the-day recasting preserves the appointed Judgment Day sense directly explained by Ibn Kathir. Yawm2 owns day plus ka, fasl3 owns judgment plus ke, and miqat5 owns the appointed time expression. Actual kana4 alone supplies hai, with a note explaining the continuing established decree rather than limiting the statement to the past. Exact local Jalandhari17 was also read. No material error found.",
+      "rowSha256AtCapture": "3b0f94bc8231092b3846675b06fcb00bd47e5366170b27beba8374f16a193421",
+      "fullAyahEasyAtCapture": "बेशक फ़ैसले के दिन का वक़्त तय है।",
+      "sources": [
+        "katheer78_17",
+        "localJalandhari78_17_20"
+      ]
+    },
+    {
+      "ref": "78:18",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six body words, Hindi targets, clause summary and effective popups read before and after the accepted minor fluency change. Existing jis din followed by to matched local Jalandhari but was less smooth in Hindi. Root accepted us din; QAC directly identifies yawm as apposition to the preceding Judgment Day, supporting this refer-back. The revised whole row and all popups were re-read. Passive blowing2, fi3 and the trumpet4 remain separate; resulting arrival5 owns to/tum/aaoge, while groups6 owns its own Hindi mein. No unresolved issue.",
+      "rowSha256AtCapture": "1354ca81404c0e7f9457d2886ce6cd31bc961433e9bb5cb3ecfd444330c46bdd",
+      "fullAyahEasyAtCapture": "उस दिन सूर में फूँक मारी जाएगी, तो तुम झुंडों में आओगे।",
+      "sources": [
+        "katheer78_18",
+        "qac78_18",
+        "localJalandhari78_17_20"
+      ]
+    },
+    {
+      "ref": "78:19",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, Hindi targets, clause summary and effective popups read. The passive opening1 is future in the described scene. Fakanat3 resumes the sky and naturally changes its becoming-gates predication into gates existing in it; the note expressly explains Hindi usmein and says there is no separate Arabic fi. Exact local Jalandhari19 independently shows the same supplied locative in parentheses. Abwab4 remains doors, and Ibn Kathir directly describes paths for angel descent. Masculine Hindi in the literal base follows aasman while Arabic feminine agreement remains contextual. No material error found.",
+      "rowSha256AtCapture": "050884219b87482dfb9942961b9b5bd1f944291a721ed760dca9775dd4b352c4",
+      "fullAyahEasyAtCapture": "और आसमान खोल दिया जाएगा, तो उसमें दरवाज़े हो जाएँगे।",
+      "sources": [
+        "katheer78_19",
+        "qac78_19",
+        "localJalandhari78_17_20"
+      ]
+    },
+    {
+      "ref": "78:20",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, Hindi targets, clause summary and effective popups read. The mountains are the passive moved subject, resumed in fakanat3 with natural Hindi plural ve. Sarab4 preserves mirage in the literal base and deceptive appearance in context; Ibn Kathir directly explains apparent substance becoming nothing. Exact local Jalandhari20 uses a sand paraphrase, but the current main/note accurately retain the Arabic mirage image rather than copying that narrower paraphrase. No material error found.",
+      "rowSha256AtCapture": "e1c72b47cf9fc49a2ea33aba4601077c83cd5b93a9999f1bccc0c06876fde949",
+      "fullAyahEasyAtCapture": "और पहाड़ चलाए जाएँगे, तो वे छलावा हो जाएँगे।",
+      "sources": [
+        "katheer78_20",
+        "localJalandhari78_17_20"
+      ]
+    },
+    {
+      "ref": "78:21",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, Hindi targets, clause summary and effective popups read. Mirsaad4 has the place-of-ambush lexical base, while the natural Hindi waiting-in-ambush idiom preserves that image. Ibn Kathir describes the prepared place, and the local exact Jalandhari uses the same ambush image. Actual kanat3 separately owns hai; the note correctly preserves the established condition. No material error found.",
+      "rowSha256AtCapture": "6b94f001242cf57e1ac5fdd3b0b5a736fdcf2a971d987d4c36326bb0f31d46e0",
+      "fullAyahEasyAtCapture": "बेशक जहन्नम घात लगाए है।",
+      "sources": [
+        "katheer78_21",
+        "localJalandhari78_21_26"
+      ]
+    },
+    {
+      "ref": "78:22",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, Hindi targets, clause summary and effective popups read. Li-taghin1 owns the recipient relation and transgressors; maab2 is the place of return/destination. Ibn Kathir directly identifies disobedient opponents of the messengers and explains the return-place noun. Each Hindi case/relationship remains on its actual Arabic expression. No material error found.",
+      "rowSha256AtCapture": "23ba90305774c26c554ab0da0995c712cf02e8aaed5e2fef0708ba283381c6b2",
+      "fullAyahEasyAtCapture": "हद पार करने वालों के लिए लौटने का ठिकाना।",
+      "sources": [
+        "katheer78_22",
+        "localJalandhari78_21_26"
+      ]
+    },
+    {
+      "ref": "78:23",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. Labithin1 is remaining people, naturally expressed as future remaining in this scene; fiha2 owns place and the Hell antecedent. Ahqab3 is successive long durations. The entire Ibn Kathir23 discussion was read, including differing proposed lengths and continuing successive epochs. The note appropriately avoids assigning a guaranteed fixed calendar duration or asserting an end from the noun alone. No material error found.",
+      "rowSha256AtCapture": "c5234b076930843c6cde384e0e213aab4467dadeed65cae5e1fe32adf928ea01",
+      "fullAyahEasyAtCapture": "उसमें लंबे अरसों तक रहेंगे।",
+      "sources": [
+        "katheer78_23",
+        "localJalandhari78_21_26"
+      ]
+    },
+    {
+      "ref": "78:24",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six body words, Hindi targets, clause summary and effective popups read. Initial la1 and later wa-la5 are distinct declarative negatives rather than prohibitions. Tasting/experiencing2 remains independent; fiha3 refers back to Hell. Bard4 selects relief-giving coolness, supported by Ibn Kathir. Sharab6 is a general drink, correctly distinguished in the note from the narrower Hindi alcohol homograph; indefinite koi belongs to6. No material error found.",
+      "rowSha256AtCapture": "1931d9ef7c2034b906946ec11e29c61d493824bcfc74ceda49487969c5c64464",
+      "fullAyahEasyAtCapture": "उसमें ठंडक न चखेंगे और न कोई पेय,",
+      "sources": [
+        "katheer78_24",
+        "localJalandhari78_21_26"
+      ]
+    },
+    {
+      "ref": "78:25",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read before and after the accepted ownership correction. QAC directly identifies the exception from the preceding drink noun. The final Hindi ke was originally primary3/shared2, but siva...ke is the whole discontinuous exception relation, parallel to reviewed69:36. Root accepted both siva and ke as primaryilla1 with no noun sharing; noun contexts/notes now retain only their own substances. All final source/effective popups were reread. Ibn Kathir explains boiling water and bodily foul fluid; exact local Jalandhari gives flowing pus, matching the qualified note. No unresolved issue.",
+      "rowSha256AtCapture": "b6796bd63051702452fed37ff3eded88b9c02f700e4113fd186ca02dfbc1c9c6",
+      "fullAyahEasyAtCapture": "सिवा खौलते पानी और बहती पीप के,",
+      "sources": [
+        "katheer78_25",
+        "qac78_25",
+        "localJalandhari78_21_26"
+      ]
+    },
+    {
+      "ref": "78:26",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, Hindi targets, clause summary and effective popups read. Jaza1 remains recompense; wifaq2 supplies matching/agreement and the contextual relation to their deeds, explicitly disclosed as understood rather than an extra Arabic deeds noun. Ibn Kathir directly explains recompense corresponding to their corrupt earthly deeds. The natural Hindi avoids an opaque bare complete-reward paraphrase while preserving the actual matching meaning. No material error found.",
+      "rowSha256AtCapture": "b9ad96bc578b715b763487421e53fb1d32f9759df6b5c1457ba018187a4428bb",
+      "fullAyahEasyAtCapture": "उनके कामों के ठीक मुताबिक बदला।",
+      "sources": [
+        "katheer78_26",
+        "localJalandhari78_21_26"
+      ]
+    },
+    {
+      "ref": "78:27",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, Hindi targets, clause summary and effective popups read before and after the accepted shared-subject correction. The one printed ve is primary1 for inna-hum and shared with actual plural subjects in kanu2 and yarjun4; each verb now exposes its own subject in the context meaning. Actual past tense remains2 and negation3, neither incorrectly inherited by the lexical verb4. QAC morphology directly identifies the plural subject pronouns in both verbs, and Ibn Kathir explains their denial of the coming account. Every final source/effective popup was reread. No unresolved issue.",
+      "rowSha256AtCapture": "dcf201f33ada137543809fb9a90384fd58f5513fd65450db61118873827c6720",
+      "fullAyahEasyAtCapture": "बेशक वे हिसाब की उम्मीद नहीं रखते थे,",
+      "sources": [
+        "katheer78_27",
+        "qacMorph78_31",
+        "localJalandhari78_27_32"
+      ]
+    },
+    {
+      "ref": "78:28",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. Denying1 is the action; bi-ayatina2 independently owns the denied object, relation and divine possessive. Kidhdhaban3 is the emphatic cognate verbal noun, not a separate liar noun; its base names denial while Hindi khub expresses the emphasis. Ibn Kathir directly explains the verbal noun and denial of revealed proofs. No material error found.",
+      "rowSha256AtCapture": "a67d4575293e426928200b2fae2a8a54e4eaa7f4fb629c029915e67a21cc12c5",
+      "fullAyahEasyAtCapture": "और हमारी आयतों को खूब झुठलाया।",
+      "sources": [
+        "katheer78_28",
+        "qacMorph78_31",
+        "localJalandhari78_27_32"
+      ]
+    },
+    {
+      "ref": "78:29",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, Hindi targets, clause summary and effective popups read. Wa-kulla1 retains universal inclusion, shay2 the thing, ahsaynahu3 enumeration/complete accounting with its speaker, and kitaban4 writing. The object-pronoun resumption is explicitly explained in note3; no extra Hindi use is needed in the natural object construction. Exact Jalandhari29 has likhkar, and Ibn Kathir explains recording all deeds, supporting the independent writing note. No material error found.",
+      "rowSha256AtCapture": "66135ab5c6727ece6402b9b7ca8bcb68a97be023ca089940c4dd9396516a19b5",
+      "fullAyahEasyAtCapture": "और हमने हर चीज़ लिखकर गिन रखी है।",
+      "sources": [
+        "katheer78_29",
+        "qacMorph78_31",
+        "localJalandhari78_27_32"
+      ]
+    },
+    {
+      "ref": "78:30",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, Hindi targets, quotation, clause summary and effective popups read. The imperative experience1 is separate from increasing3 and punishment5. Future negative lan2 with exceptive illa4 jointly restricts the increase to punishment, giving hi primary4/shared2; independent original bases and the combined explanation are retained. The second-person object suffix naturally becomes tumhara in the Hindi punishment-increase construction. Ibn Kathir directly explains the restriction and continued increase. No material error found.",
+      "rowSha256AtCapture": "95224d9d556f1e296a45fe5cc944a33050424d828444ed7bc501a681c72b9aaf",
+      "fullAyahEasyAtCapture": "“तो चखो! हम तुम्हारा अज़ाब ही बढ़ाएँगे।”",
+      "sources": [
+        "katheer78_30",
+        "qacMorph78_31",
+        "localJalandhari78_27_32"
+      ]
+    },
+    {
+      "ref": "78:31",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, Hindi targets, clause summary and effective popups read. The fronted li-mutttaqin phrase2 is the beneficiary predicate, so it consistently owns the inferred hai; mafaz3 remains the success/escape noun. Ibn Kathir directly records rescue from fire and a place of enjoyment. QAC morphology shows the prepositional phrase and accusative mafaz, but the separate QAC grammar page retrieved no analysis text; the predicate conclusion is independent Arabic analysis, not a falsely attributed explicit statement from that blank page. No material error found.",
+      "rowSha256AtCapture": "e2c2d70a729d8de693ef50803e42e50ec397196a27b01f7324584e239902456f",
+      "fullAyahEasyAtCapture": "बेशक अल्लाह से डरने वालों के लिए कामयाबी है,",
+      "sources": [
+        "katheer78_31",
+        "qacMorph78_31",
+        "localJalandhari78_27_32"
+      ]
+    },
+    {
+      "ref": "78:32",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, Hindi targets, clause summary and effective popups read. Hadaiq1 is the plural gardens; wa-anab2 separately supplies and plus grapes/grape produce. The list explains the preceding reward and is correctly distinguished from the earthly gardens of78:16 by context. Ibn Kathir directly describes the gardens and local Jalandhari gives the same concise list. No material error found.",
+      "rowSha256AtCapture": "ee71884e8375e68e48a858e2167fceafa39c686c61131dd399ab79d2ef74fadf",
+      "fullAyahEasyAtCapture": "बाग़ और अंगूर,",
+      "sources": [
+        "katheer78_32",
+        "localJalandhari78_27_32"
+      ]
+    },
+    {
+      "ref": "78:33",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. The feminine plural maturity-description noun1 supplies the women and physical description; atrab2 independently states equal age among them. Full Ibn Kathir33 and exact Jalandhari33 support the attributed descriptions. The note correctly avoids inventing a numerical age, and the disjoint noun highlight leaves hamumr exclusively on2. No material error found.",
+      "rowSha256AtCapture": "436093486dcef31105fefe5202f155abfc7f61831779c184ebf0384397f65750",
+      "fullAyahEasyAtCapture": "और उभरे हुए सीने वाली हमउम्र औरतें,",
+      "sources": [
+        "katheer78_33",
+        "localJalandhari78_33_36"
+      ]
+    },
+    {
+      "ref": "78:34",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read before and after a small accepted note clarification. Cup1 and full-to-the-brim adjective2 were correctly separate, but the old noun note vaguely assigned both descriptions to the next word. Root replaced it with a clear statement that cup is this word and fullness is the next. Final effective notes were reread. Ibn Kathir gives filled/abundant and exact Jalandhari uses overflowing cups, supporting the retained base/context distinction. No unresolved issue.",
+      "rowSha256AtCapture": "4d56887767e7d25823400ea7486137d2e02315febbccb8a0ddbb1f86ca151550",
+      "fullAyahEasyAtCapture": "और छलकता हुआ प्याला।",
+      "sources": [
+        "katheer78_34",
+        "localJalandhari78_33_36"
+      ]
+    },
+    {
+      "ref": "78:35",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six body words, all Hindi targets, clause summary and effective popups read. First la1 and later wa-la5 independently negate the two heard contents; neither is a prohibition. Hearing2 naturally expresses the future scene, fiha3 the Paradise setting, laghw4 useless talk, and kidhdhab6 falsehood/denial. Ibn Kathir directly explains the peaceful setting and absence of vain/false speech; exact Jalandhari has the same distinction. No material error found.",
+      "rowSha256AtCapture": "a4ea0915f97a2d58ba7fa238656dd2ebd3c4c0e6ad68d9ff40d6ea0624a4bd20",
+      "fullAyahEasyAtCapture": "उसमें बेकार बात न सुनेंगे और न झूठ।",
+      "sources": [
+        "katheer78_35",
+        "localJalandhari78_33_36"
+      ]
+    },
+    {
+      "ref": "78:36",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, all Hindi targets, clause summary and effective popups read. Jaza1 names the good recompense; min2 owns the complete Hindi source relation ki or se, while rabbika3 owns the Lord and addressed possessive. Ata4 names giving/the gift. Hisaban5 here means sufficient and abundant, directly explained by Ibn Kathir, rather than reckoning as in78:27. Exact Jalandhari also gives plentiful reward. Every source-marker and genitive target belongs to its correct expression. No material error found.",
+      "rowSha256AtCapture": "8003877a15de8e272789c677b312b5ba99899e8cb54473e5faea2765f0974f89",
+      "fullAyahEasyAtCapture": "तुम्हारे रब की ओर से बदला, भरपूर इनाम।",
+      "sources": [
+        "katheer78_36",
+        "localJalandhari78_33_36"
+      ]
+    },
+    {
+      "ref": "78:37",
+      "arabicWords": 10,
+      "status": "accepted",
+      "conclusion": "All ten body words, all Hindi targets, clause summary and effective popups read. The Lord noun continues the previous description. One Hindi un sabka resumes all three coordinated governed objects, primary4/shared2,3, without losing any object. Baynahuma5 owns the between relation, dual referent and inferred copula. The negative7 is separate from the possess/authority predicate8, minhu9 supplies the source/address relation, and khitaban10 alone supplies speech plus the Hindi linking ka. Ibn Kathir directly explains universal mercy and inability to initiate speech without permission. No material error found.",
+      "rowSha256AtCapture": "950463dc5b08c4205cf17d25e0586e3d9da40a2374643b3f29bb5c579fc82637",
+      "fullAyahEasyAtCapture": "आसमानों और ज़मीन और जो इन दोनों के बीच है, उन सबका रब, रहमान। वे उससे बात करने का अधिकार नहीं रखेंगे।",
+      "sources": [
+        "katheer78_37",
+        "localJalandhari78_37_40"
+      ]
+    },
+    {
+      "ref": "78:38",
+      "arabicWords": 14,
+      "status": "accepted",
+      "conclusion": "All fourteen body words, all Hindi targets, clause summary and effective popups read. The day refer-back, standing verb and coordinated subjects remain distinct; saffan5 owns its Hindi state-marking mein without an invented fi. Full Ibn Kathir records multiple Ruh interpretations; exact Jalandhari adds Amin, accurately qualified in note3. The exception relation8 shares only the bound uske form with person9, while recipient11 and relative9 jointly yield jise; primary reverse owners remain uske9 and jise11. Permission10, speaker13 and correct speech14 remain separate. QAC directly calls man relative and saffan a state description. No material error found.",
+      "rowSha256AtCapture": "4ca84e9370af3154d0974f55a645215f96021c5d644017b684e3e905df3fea9b",
+      "fullAyahEasyAtCapture": "उस दिन रूह और फ़रिश्ते कतार में खड़े होंगे। वे नहीं बोलेंगे, सिवा उसके जिसे रहमान इजाज़त दे और वह सही बात कहे।",
+      "sources": [
+        "katheer78_38",
+        "qac78_38",
+        "localJalandhari78_37_40"
+      ]
+    },
+    {
+      "ref": "78:39",
+      "arabicWords": 9,
+      "status": "accepted",
+      "conclusion": "All nine body words, all Hindi targets, clause summary and effective popups read. QAC explicitly identifies al-haqq3 as the predicate and al-yawm2 as apposition, supporting hai within the assured-occurrence expression3. Conditional person4, wishing5 and adopting6 are distinct. Ila7 owns the complete direction phrase, rabbihi8 the reflexive possessive, and maab9 preserves return-place as base while contextual path is explicitly supported by Ibn Kathir. Exact Jalandhari also retains return/destination. No material error found.",
+      "rowSha256AtCapture": "b591f838158b441cdca1b47ffb74ce664867528cbe9c9b7f1d6e985a00511c66",
+      "fullAyahEasyAtCapture": "वह दिन ज़रूर आने वाला है। तो जो चाहे, अपने रब की ओर लौटने का रास्ता अपना ले।",
+      "sources": [
+        "katheer78_39",
+        "qac78_39",
+        "localJalandhari78_37_40"
+      ]
+    },
+    {
+      "ref": "78:40",
+      "arabicWords": 15,
+      "status": "accepted",
+      "conclusion": "All fifteen body words, all Hindi targets, quotation, clause summary and effective popups read. The single hamne is primary1/shared2 for both speaker expressions, while warning recipients belong to2. Nearness4 has no invented date. Relative ma8 owns the discontinuous vah/jo, and the two hands10 plus sending-ahead9 preserve the disclosed image of previous deeds. Saying11 and denier12 remain separate. The quoted main is primary13/shared14 for wish-speaker and first-person kun-tu, while hota belongs only to14. Ibn Kathir directly explains the certain near day, presented deeds and dust wish. No material error found.",
+      "rowSha256AtCapture": "db9a3db0d3f018f9479fdaeceb6519f9b7d8f35599a08bc7b9b27d6daa2d696f",
+      "fullAyahEasyAtCapture": "बेशक हमने तुम्हें जल्द आने वाले अज़ाब की चेतावनी दे दी है। उस दिन इंसान वह देखेगा जो उसके दोनों हाथों ने आगे भेजा, और इनकार करने वाला कहेगा, “काश मैं मिट्टी होता!”",
+      "sources": [
+        "katheer78_40",
+        "localJalandhari78_37_40"
+      ]
+    },
+    {
+      "ref": "79:1",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Oath-wa and extracting-agent expression1 correctly own the supplied souls and angels, openly identified as the chosen interpretation rather than separate Arabic nouns. Ibn Kathir explicitly prefers that reading while recording alternatives. Full Qurtubi1 explains complete/intense pulling across interpretations, supporting the original drowning/depth base and natural full-force context of gharqan2. Exact Jalandhari also identifies angels. No material error found.",
+      "rowSha256AtCapture": "804cb7bae96a276d14ec29946ebbcd4ab33a655302f200faec24166405bba720",
+      "fullAyahEasyAtCapture": "पूरी ताक़त से जान खींचने वाले फ़रिश्तों की क़सम,",
+      "sources": [
+        "katheer79_1",
+        "qortubi79_1",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:2",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Agent1 owns continued oath and freeing/extracting; cognate action noun2 provides the easy manner in the chosen explanation. Ibn Kathir directly gives easy extraction and untying, while full Qurtubi2 records the lexical/form alternatives and gentle drawing explanation. Exact Jalandhari says easy opening. Every case marker is on its corresponding phrase. No material error found.",
+      "rowSha256AtCapture": "9ba3bdda4c72f8320ebd2ce9fdee54740b28072cb3fcfd44fb30a958ce8c78ab",
+      "fullAyahEasyAtCapture": "और आसानी से खोलकर निकालने वालों की,",
+      "sources": [
+        "katheer79_2",
+        "qortubi79_2",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:3",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. The agent noun1 already includes swimming/moving, and the cognate noun2 repeats that motion; the one printed tairte hue correctly belongs to both with primary2, while the continued oath/agents stay on1. Ibn Kathir records angels and other interpretations, accurately qualified rather than narrowed without disclosure. Exact Jalandhari retains the swimming image. No material error found.",
+      "rowSha256AtCapture": "b639169773f2f402578d21926315bc16142c11b3729aa10d391a738703ba8a0f",
+      "fullAyahEasyAtCapture": "और तैरते हुए चलने वालों की,",
+      "sources": [
+        "katheer79_3",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:4",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Fa and advancing/overtaking agents belong to1. The repeated verbal noun2 retains overtaking as base and expresses emphatic quick motion in context; exact Jalandhari uses leaping ahead, supporting that natural manner. Ibn Kathir records angels and alternate referents, as qualified in the note. No material error found.",
+      "rowSha256AtCapture": "ab521c05ca307edfcaec08d80a5fd62e88a2096d996df213dba58f0f2d35aa58",
+      "fullAyahEasyAtCapture": "फिर तेज़ी से आगे बढ़ने वालों की,",
+      "sources": [
+        "katheer79_4",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:5",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Governing/arranging agents1 carry the continuation and oath genitive ki; affairs2 independently owns kamon ka. The generic singular amr can encompass affairs, explicitly explained instead of falsely claiming an Arabic plural. Ibn Kathir directly identifies angels carrying out their Lord s command, and exact Jalandhari has plural affairs. No material error found.",
+      "rowSha256AtCapture": "102a522684bce61f3237c40d2a185edce95589b2968d6cda56fcc351182a7ca9",
+      "fullAyahEasyAtCapture": "फिर कामों का इंतज़ाम करने वालों की।",
+      "sources": [
+        "katheer79_5",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:6",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Yawm1 starts the coming scene after the oaths. The occurrence verb2 retains shaking as base while the natural Hindi event construction uses lagega; the actual shaking-event noun3 supplies bhukamp ka jhatka. Exact Jalandhari has the earthquake interpretation. Ibn Kathir explains the first trumpet blow and the following second one; the note openly distinguishes the chosen main interpretation from this alternative. No material error found.",
+      "rowSha256AtCapture": "e91029afe20ab0e04ca8370d5a5aa77455176cf25856dd60e00caba69f8ab24d",
+      "fullAyahEasyAtCapture": "जिस दिन भूकंप का झटका लगेगा,",
+      "sources": [
+        "katheer79_6",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:7",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Following1 carries the previous event object suffix and changes only Hindi grammatical gender to match masculine jhatka. Radifa2 names the following event independently. Exact Jalandhari has the subsequent earthquake, while Ibn Kathir gives the next trumpet blow; both source layers are accurately qualified. No material error found.",
+      "rowSha256AtCapture": "7b7bbb50265fb84960d1a678c9b7f98f9f27b0d6d11488e140a74e7eb9cb5348",
+      "fullAyahEasyAtCapture": "अगला झटका उसके पीछे आएगा।",
+      "sources": [
+        "katheer79_7",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:8",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Plural hearts1, that-day time2 and trembling/fearful predicate3 remain distinct. The inferred future auxiliary belongs with the condition predicate3. Ibn Kathir directly explains fear and exact Jalandhari describes hearts being afraid. No material error found.",
+      "rowSha256AtCapture": "f4ae36efae6121a1db961e9f7c89da3b1b8d0ba4371119138184e4306634ba1b",
+      "fullAyahEasyAtCapture": "उस दिन दिल काँप रहे होंगे।",
+      "sources": [
+        "katheer79_8",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:9",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Absaruha1 owns eyes/gazes and the possessive; the note correctly explains that the antecedent hearts stand for their human owners, directly stated by Ibn Kathir. Khashi a2 supplies the lowered fearful condition and its inferred future auxiliary. Exact Jalandhari also gives lowered eyes. No material error found.",
+      "rowSha256AtCapture": "aa60b7edc8665f6c2f2a778f3b9ff3d4b7123bf9bcddee5aee12d6dcb0ee8d1e",
+      "fullAyahEasyAtCapture": "उनकी नज़रें झुकी होंगी।",
+      "sources": [
+        "katheer79_9",
+        "localJalandhari79_1_9"
+      ]
+    },
+    {
+      "ref": "79:10",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, all Hindi targets, clause summary, cross-ayah quotation and effective popups read. Saying1 carries its plural speaker; interrogation/inna/first-person2 are separate from passive return3. The one zarur is primary3/shared2 for the lam and inna emphasis. Fi4 supplies the state relation, and hafira5 names the former path/state. Full Qurtubi10 directly explains return to former living condition and records the graves interpretation also found in Ibn Kathir. No material error found.",
+      "rowSha256AtCapture": "19d775bdf3e538fad64764f0a7d36520548b4a3825cc7e50bc5ba326758a44dc",
+      "fullAyahEasyAtCapture": "वे कहते हैं, “क्या हम पहली हालत में ज़रूर लौटा दिए जाएँगे? ",
+      "sources": [
+        "katheer79_10",
+        "qortubi79_10",
+        "localJalandhari79_10_14"
+      ]
+    },
+    {
+      "ref": "79:11",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. The temporal/question expression1 continues the earlier resurrection question. Past-form kun-na2 carries the first-person plural and naturally becomes future becoming inside the when-clause; it alone owns ho jaenge. Bones3 and rotten/hollow modifier4 stay separate. Ibn Kathir explicitly describes aged bones with air entering them, matching the qualified base and exact Jalandhari hollow-bones rendering. No material error found.",
+      "rowSha256AtCapture": "be90aea9c4d5b9acce2abce15258ec846deb0c34f0b8c21f661cdbfe8c1046d6",
+      "fullAyahEasyAtCapture": "क्या जब हम गली हुई हड्डियाँ हो जाएँगे?”",
+      "sources": [
+        "katheer79_11",
+        "localJalandhari79_10_14"
+      ]
+    },
+    {
+      "ref": "79:12",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, all Hindi targets, quoted assessment, clause summary and effective popups read. The narrative past saying1 is naturally reported with the present Hindi says, explicitly explained. The demonstrative2 points to the stated return, conditional-result idhan3 owns tab, return4 is the nominal predicate owning hoga, and losing5 is its adjective. The note correctly attributes the negative assessment to the deniers, directly supported by Ibn Kathir. No material error found.",
+      "rowSha256AtCapture": "fbd4f9c143cab6a10c473fd827a37698e6a2e7015c870a8bfb4a34c5bd1a4913",
+      "fullAyahEasyAtCapture": "वे कहते हैं, “तब यह घाटे वाला लौटना होगा।”",
+      "sources": [
+        "katheer79_12",
+        "localJalandhari79_10_14"
+      ]
+    },
+    {
+      "ref": "79:13",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. The restrictive compound1 owns to bas, hiya2 the event reference, zajra3 the strong call/rebuke and inferred copula, and wahida4 only its single number. Ibn Kathir directly explains one divine command/trumpet blow, and exact Jalandhari uses the retained rebuke wording. The original call meaning and contextual explanation stay visible separately. No material error found.",
+      "rowSha256AtCapture": "dcbf76359c08a16649f1a85cda7cbad20a050846f1b5b09f6fc21c1c7877e1fb",
+      "fullAyahEasyAtCapture": "तो बस वह एक डाँट होगी।",
+      "sources": [
+        "katheer79_13",
+        "localJalandhari79_10_14"
+      ]
+    },
+    {
+      "ref": "79:14",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Fa-idha1 is sudden-result rather than conditional if, hum2 names the raised people, and the bi-locative predicate3 owns the full open-ground location and inferred honge. Full Ibn Kathir14 explicitly chooses the upper open earth surface over recorded alternatives; exact Jalandhari has the assembly field. No material error found.",
+      "rowSha256AtCapture": "590acb284fb0d12a34b0ebd92874cc859df658a0bc14f3317e230d5fbe346323",
+      "fullAyahEasyAtCapture": "तो अचानक वे खुले मैदान में होंगे।",
+      "sources": [
+        "katheer79_14",
+        "localJalandhari79_10_14"
+      ]
+    },
+    {
+      "ref": "79:15",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Hal1 asks for attention; ataka2 carries arrival/reaching and its addressed object; hadith3 is the story/report rather than a technical collection label; Musa4 owns the genitive ka. The clearer reached-story Hindi preserves the original construction. Ibn Kathir explains asking whether the report was heard, and exact Jalandhari also has the story reaching the addressee. No material error found.",
+      "rowSha256AtCapture": "d0b491dba5e60ec020425e29828820296c154c57eac143b6c495021422cb2da1",
+      "fullAyahEasyAtCapture": "क्या मूसा का किस्सा तुम्हारे पास पहुँचा है?",
+      "sources": [
+        "katheer79_15",
+        "localJalandhari79_15_20"
+      ]
+    },
+    {
+      "ref": "79:16",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six body words, all Hindi targets, clause summary and effective popups read. Time1, calling2 and divine subject3 are distinct. The object and possessive refer to one Musa with natural Hindi honorific forms; ne belongs to the actual calling subject3. Bil-wadi4 owns the separated valley and mein, while sacred5 and proper valley name6 remain independent. Ibn Kathir explicitly selects the valley-name interpretation; QAC morphology independently confirms the passive sacred modifier. No material error found.",
+      "rowSha256AtCapture": "0c171ff784a91ad44f7a2475cb48a8aeaee97f7640c73a8bf213b0a9efc55d68",
+      "fullAyahEasyAtCapture": "जब उनके रब ने उन्हें पाक घाटी तुवा में पुकारा,",
+      "sources": [
+        "katheer79_16",
+        "qacMorph79_18",
+        "localJalandhari79_15_20"
+      ]
+    },
+    {
+      "ref": "79:17",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, all Hindi targets, clause summary and effective popups read. The command1 is directed to Musa, ila2 owns the whole ke pas direction, and Pharaoh3 is the destination. Inna-hu4 and transgressing5 share the one printed usne, primary4, while the finite predicate5 owns had par ki hai. Ibn Kathir describes the rebellion; QAC morphology confirms the imperative and following third-person verb. No material error found.",
+      "rowSha256AtCapture": "3116652c77c73c7c76449415d4c43ec13a07475ecd919e7707024c1ef3fb05ba",
+      "fullAyahEasyAtCapture": "“फ़िरऔन के पास जाओ, बेशक उसने हद पार की है।",
+      "sources": [
+        "katheer79_17",
+        "qacMorph79_18",
+        "localJalandhari79_15_20"
+      ]
+    },
+    {
+      "ref": "79:18",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six body words, all Hindi targets, nested quotation, clause summary and effective popups read before and after the accepted shared-subject refinement. The invitation idiom gives natural wanting in Hindi while each separate hal/laka/ila/an base is retained; chahta is primary3/shared4 and ki belongs only to5. The one printed tu now stays primary3 and is shared with the second-person finite tazakka6, whose final base/context/note were reread. QAC grammar successfully retrieved an omitted path/way nominal construction, and morphology explicitly identifies second-person subjunctive6. Desire wording is supported by exact Jalandhari and independent idiom analysis, not falsely attributed as a QAC lexical gloss. No unresolved issue.",
+      "rowSha256AtCapture": "8d4d40132b96788e1f279d0b44536ff48e3a061485ceaca1c7f66d3da47a3768",
+      "fullAyahEasyAtCapture": "तो कहो, ‘क्या तू चाहता है कि ख़ुद को पाक कर ले,",
+      "sources": [
+        "katheer79_18",
+        "qortubi79_18",
+        "qac79_18",
+        "qacMorph79_18",
+        "localJalandhari79_15_20"
+      ]
+    },
+    {
+      "ref": "79:19",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Guiding1 includes conjunction, first-person Musa and addressed Pharaoh object; ila2 independently owns the direction, rabbika3 the addressed possessive, and fatakhsha4 its result/purpose with second-person subject. Ibn Kathir explains guidance to worship and a submissive fearful heart. QAC morphology separately confirms both finite persons and the object suffix. No material error found.",
+      "rowSha256AtCapture": "44313af6947d03f636ad2e66ef865dc684a1dce3cd0596740a34ec27cbe71a52",
+      "fullAyahEasyAtCapture": "और मैं तुझे तेरे रब की ओर राह दिखाऊँ, ताकि तू डरे?’”",
+      "sources": [
+        "katheer79_19",
+        "qacMorph79_18",
+        "localJalandhari79_15_20"
+      ]
+    },
+    {
+      "ref": "79:20",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Showing1 includes respectful singular Musa as agent and Pharaoh as object, both explicitly explained. The sign noun2 remains separate from greatest adjective3. Ibn Kathir directly describes Musa displaying clear strong evidence for his message; exact Jalandhari agrees. No material error found.",
+      "rowSha256AtCapture": "4b66153d1f346d367b63333ef6bf6fc834308ea4f07a76969889daae6842fc09",
+      "fullAyahEasyAtCapture": "फिर उन्होंने उसे सबसे बड़ी निशानी दिखाई।",
+      "sources": [
+        "katheer79_20",
+        "qacMorph79_18",
+        "localJalandhari79_15_20"
+      ]
+    },
+    {
+      "ref": "79:21",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. One printed usne is correctly primary1/shared2 for Pharaoh as agent of both denying and disobeying. Each conjunction and action remains independently mapped; the second literal base explains not obeying while contextual Hindi uses nafarmani. Ibn Kathir directly distinguishes denying the truth and resisting the commanded obedience. No material error found.",
+      "rowSha256AtCapture": "d4b59ee00efa5271dec512ce15840994e6436666177a7a86b7f2328f24f4f8d6",
+      "fullAyahEasyAtCapture": "तो उसने झुठलाया और नाफ़रमानी की।",
+      "sources": [
+        "katheer79_21",
+        "qacMorph79_18",
+        "localJalandhari79_21_26"
+      ]
+    },
+    {
+      "ref": "79:22",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Thumma1 marks the next stage, adbara2 retains turning-away, and yas a3 the striving/movement. The one vah is primary2/shared3. The inferred purpose opposing Musa is openly disclosed under3 and directly supported by Ibn Kathir, who describes gathering magicians against the signs; exact Jalandhari likewise gives scheming. No unsupported separate Arabic Musa noun is claimed. No material error found.",
+      "rowSha256AtCapture": "82d79e165d666a35d259ffd8384d0fd2fee48124c11a61eaf9ab952f06dfc718",
+      "fullAyahEasyAtCapture": "फिर वह पीठ फेरकर मूसा का विरोध करने की कोशिश में लग गया।",
+      "sources": [
+        "katheer79_22",
+        "localJalandhari79_21_26"
+      ]
+    },
+    {
+      "ref": "79:23",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Gathering1 owns the contextual people and object ko, with an explicit note that no separate people noun occurs. Calling2 separately supplies the subsequent proclamation. Ibn Kathir identifies his people, and exact Jalandhari explicitly supplies people parenthetically. No material error found.",
+      "rowSha256AtCapture": "650a46acbe9b5e8750425b40d449e1fc584a71c010b8424251ddc7fcfdcc34ab",
+      "fullAyahEasyAtCapture": "फिर लोगों को इकट्ठा किया और पुकारा।",
+      "sources": [
+        "katheer79_23",
+        "localJalandhari79_21_26"
+      ]
+    },
+    {
+      "ref": "79:24",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, quoted claim, clause summary and effective popups read. Saying1 is Pharaoh s speech; ana2 is his first-person pronoun; rabbukum3 is the predicate owning tumhara and hun; highest4 is its separate degree adjective. Notes correctly identify the quoted statement as Pharaoh s false claim rather than the narrator s assertion. Ibn Kathir identifies the same speaker/claim. No material error found.",
+      "rowSha256AtCapture": "054b41d4d2aa7d1f2f846cc78e80ee4a2b8d0306bb9f3f39f630f47b743ddf58",
+      "fullAyahEasyAtCapture": "तो कहा, “मैं तुम्हारा सबसे ऊँचा रब हूँ।”",
+      "sources": [
+        "katheer79_24",
+        "localJalandhari79_21_26"
+      ]
+    },
+    {
+      "ref": "79:25",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, all Hindi targets, clause summary and effective popups read. Seizing1 preserves its literal base while natural Hindi uses giving-punishment, with the object suffix retained. Allah2 owns the subject marker ne. Nakal3 independently explains the deterrent/example-making punishment, directly supported by Ibn Kathir. Afterlife4 and first-life5 share only the common ki, primary5; their chosen world/afterlife sense and alternative two-claims reading are accurately qualified. Exact Jalandhari also has both lives. No material error found.",
+      "rowSha256AtCapture": "9194d882ac28b3dd24849462f68fbad0c564a810c4cad71c0bb40b102aa6db9e",
+      "fullAyahEasyAtCapture": "तो अल्लाह ने उसे आख़िरत और दुनिया की ऐसी सज़ा दी जो दूसरों के लिए सबक़ बन गई।",
+      "sources": [
+        "katheer79_25",
+        "localJalandhari79_21_26"
+      ]
+    },
+    {
+      "ref": "79:26",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six body words, all Hindi targets, clause summary and effective popups read. Inna1 and lam within4 share zarur primary4. Fi2 is the fronted existence/location predicate and owns the first hai, while the second hai belongs only to fearing6. Demonstrative3 identifies the just-told episode; liman5 independently owns both recipient and relative pieces. Ibn Kathir explains the responsive warned person, and exact Jalandhari gives the same episode/lesson relation. No material error found.",
+      "rowSha256AtCapture": "0e4bda7e37f53947bfeaca75185fed5829647aa51283abc9c1ea03bfcb518575",
+      "fullAyahEasyAtCapture": "बेशक इस में उसके लिए ज़रूर सबक़ है जो डरता है।",
+      "sources": [
+        "katheer79_26",
+        "localJalandhari79_21_26"
+      ]
+    },
+    {
+      "ref": "79:27",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six body words, all Hindi targets, clause summary and effective popups read. The addressed Arabic subject1 naturally becomes the Hindi object of creating; the case conversion is explicitly explained. Comparative predicate2 owns hai, creation3 remains its action/measure, and am4 separates alternatives. Sky5 includes the understood parallel creation relation, while banaha6 independently carries its builder and sky object. Ibn Kathir directly frames the comparison as a response to resurrection denial. No material error found.",
+      "rowSha256AtCapture": "61ab51c4bf46b3d31a5a3829b983409ffa6d847a1411ff7d5e0edd0bf539a91d",
+      "fullAyahEasyAtCapture": "क्या तुम्हें पैदा करना ज़्यादा मुश्किल है या आसमान को? उसने उसे बनाया।",
+      "sources": [
+        "katheer79_27",
+        "localJalandhari79_27_33"
+      ]
+    },
+    {
+      "ref": "79:28",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Raising1 agrees naturally with feminine Hindi chhat; samkaha2 preserves height/roof and its sky possessive; fasawwaha3 separately supplies making well formed/balanced. Exact Jalandhari uses roof and making even, while Ibn Kathir explains high well-formed construction. The notes add no unsupported modern scientific detail. No material error found.",
+      "rowSha256AtCapture": "952baabab71555f535439979ea5fb03188e6ca61a4ca45f15fd32cdb21828f2e",
+      "fullAyahEasyAtCapture": "उसकी छत ऊँची की, फिर उसे ठीक बनाया।",
+      "sources": [
+        "katheer79_28",
+        "localJalandhari79_27_33"
+      ]
+    },
+    {
+      "ref": "79:29",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Darkening1 and its night object2 remain separate, with Hindi gender following rat. Bringing forth3 retains its own action as samne le aya, while duha-ha4 remains the possessed daylight noun instead of being swallowed by a generic light-up verb. Ibn Kathir directly explains bright day and dark night; exact Jalandhari likewise distinguishes bringing out light. Both conjunctions and both possessives have correct targets. No material error found.",
+      "rowSha256AtCapture": "a3af6b9aeabcc9fd99540c12ca55eda21bf44ea351ba6fc4687a7d8a0f4a2212",
+      "fullAyahEasyAtCapture": "और उसकी रात अँधेरी की और उसके दिन का उजाला सामने ले आया।",
+      "sources": [
+        "katheer79_29",
+        "localJalandhari79_27_33"
+      ]
+    },
+    {
+      "ref": "79:30",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Earth1 is the object; baad2 owns the complete ke baad relation, while demonstrative3 alone supplies us. Dahaha4 preserves spreading/laying out with a note explaining the earth resumption. Ibn Kathir expressly links this description to water and pasture emerging, distinguishing spreading from the prior creation discussion. No modern scientific shape claim is introduced. No material error found.",
+      "rowSha256AtCapture": "0728db9cbf01d7ca6d5a426b4d1623d84e3a536a24b8b0b3f5f7c10f313e4650",
+      "fullAyahEasyAtCapture": "और ज़मीन को उस के बाद फैला दिया।",
+      "sources": [
+        "katheer79_30",
+        "localJalandhari79_27_33"
+      ]
+    },
+    {
+      "ref": "79:31",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Bringing out1 applies to both water and growing grazing produce. Minha2 independently owns the source relation and earth pronoun; water3 and conjunction-plus-pasture4 each retain their own possessive suffix. Mar a preserves both grazing place and edible vegetation, fitting the contextual chara. Ibn Kathir and exact Jalandhari directly connect the earth to water and pasture. No material error found.",
+      "rowSha256AtCapture": "0d7d0da16ade2f449a320424912ad2014468a87bde84d6def193c00a883dcabe",
+      "fullAyahEasyAtCapture": "उसमें से उसका पानी और उसका चारा निकाला।",
+      "sources": [
+        "katheer79_31",
+        "localJalandhari79_27_33"
+      ]
+    },
+    {
+      "ref": "79:32",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Mountains1 retains the conjunction/object relation, while arsaha2 alone supplies firm fixing and explains its resumptive mountain suffix. Ibn Kathir directly describes fixing them in their places. The literal base retains them without adding a redundant Hindi pronoun to the natural noun-object sentence. No material error found.",
+      "rowSha256AtCapture": "68e3e4b528602e7241fec393337f58572a0c3a44b04e14076eaead493557a34f",
+      "fullAyahEasyAtCapture": "और पहाड़ों को मज़बूती से जमा दिया।",
+      "sources": [
+        "katheer79_32",
+        "localJalandhari79_27_33"
+      ]
+    },
+    {
+      "ref": "79:33",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Mata1 is beneficial provision; lakum2 and wa-li-anamikum3 independently name its human and livestock recipients. The one liye correctly has primary3/shared2, but ke belongs only to the cattle-noun expression3 because personal tumhare liye needs no extra ke. Each lam and possessive is preserved in its base/note. Ibn Kathir directly describes these provisions serving people and their needed livestock. No material error found.",
+      "rowSha256AtCapture": "8dd267661b08bd03f6c594dfe4c20ecab27ab294d6bd5251c942f03e9b0c16d0",
+      "fullAyahEasyAtCapture": "तुम्हारे और तुम्हारे मवेशियों के लिए फ़ायदे का सामान।",
+      "sources": [
+        "katheer79_33",
+        "localJalandhari79_27_33"
+      ]
+    },
+    {
+      "ref": "79:34",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Fa-idha1 opens a future conditional scene; perfect coming2 has a past original base while naturally expressing the certain future event in context. Tamma3 carries the overwhelming calamity sense and kubra4 separately its greatest degree. Ibn Kathir directly identifies the Judgment Day and explains its surpassing other calamities. No material error found.",
+      "rowSha256AtCapture": "9b9d7f1caff172aaeb682400838c8902c45841dd25d6f07b4bb6c728f7517b3c",
+      "fullAyahEasyAtCapture": "तो जब सबसे बड़ी आफ़त आएगी,",
+      "sources": [
+        "katheer79_34",
+        "qacMorph79_35",
+        "localJalandhari79_34_40"
+      ]
+    },
+    {
+      "ref": "79:35",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, all Hindi targets, clause summary and effective popups read before and after the accepted combined-noun refinement. Time1, remembering2 and human subject3 remain distinct. The deeds noun kamon now stays primaryma4/sharedsa a5, while the Hindi object marker ko belongs only to4; final source and every popup were reread. QAC morphology calls ma relative, whereas its grammar page calls it a nominalizer. Both readings contribute a combined deeds object, now plainly qualified in the base/note instead of claiming one unanimous parse. Ibn Kathir directly includes all good and bad deeds. No unresolved issue.",
+      "rowSha256AtCapture": "a3ec583af822a005c4ab9d94a9eb953bbfd73226698d04b848f6c8cf9a482fd9",
+      "fullAyahEasyAtCapture": "जिस दिन इंसान अपने किए हुए कामों को याद करेगा,",
+      "sources": [
+        "katheer79_35",
+        "qac79_35",
+        "qacMorph79_35",
+        "localJalandhari79_34_40"
+      ]
+    },
+    {
+      "ref": "79:36",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. The passive burrizat1 is being made manifest, accurately rendered as clearly shown rather than merely opened. Hellfire2 remains the displayed subject; liman3 owns both jo and uske samne, while seeing4 remains its own predicate. Ibn Kathir explicitly says people see the manifested fire directly, and exact Jalandhari describes placing it before the viewer. No material error found.",
+      "rowSha256AtCapture": "aec8e2f809bc081863615eb875fc309cc34911cfdb4f1d2c00283b6ede287f94",
+      "fullAyahEasyAtCapture": "और जो देखता है, उसके सामने भड़कती आग साफ़ दिखा दी जाएगी।",
+      "sources": [
+        "katheer79_36",
+        "qacMorph79_35",
+        "localJalandhari79_34_40"
+      ]
+    },
+    {
+      "ref": "79:37",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Fa-amma1 opens a topic/contrast and the Hindi raha is expressly distinguished from a past staying verb. Man2 is the identified/conditional person, naturally vah jisne, not an interrogative who. Transgression3 preserves the original action, directly explained by Ibn Kathir. No material error found.",
+      "rowSha256AtCapture": "67d7e50bd25c95e969fa6709cebfef44acfd623ba769e3d1712f02a2499161fc",
+      "fullAyahEasyAtCapture": "तो रहा वह जिसने हद पार की,",
+      "sources": [
+        "katheer79_37",
+        "qacMorph79_35",
+        "localJalandhari79_34_40"
+      ]
+    },
+    {
+      "ref": "79:38",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Athara1 is preferring one thing over another, accurately expressed by giving greater importance. Life2 owns the object ko; dunya3 separately names the near/worldly adjective with its Hindi genitive. Ibn Kathir explicitly describes preferring worldly life over religious duty and the afterlife, matching the note. No material error found.",
+      "rowSha256AtCapture": "19286218a6f1bb81e21199ff70708d66082e612a208fc35a6331f898a93a5d46",
+      "fullAyahEasyAtCapture": "और दुनिया की ज़िंदगी को ज़्यादा अहमियत दी,",
+      "sources": [
+        "katheer79_38",
+        "qacMorph79_35",
+        "localJalandhari79_34_40"
+      ]
+    },
+    {
+      "ref": "79:39",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Result/emphasis1, Hellfire2, pronoun3 and abode4 remain distinct. QAC grammar explicitly describes hiya as a separating pronoun, supporting the retained pronoun base vah and emphatic Hindi hi without relabeling it as an Arabic particle. The nominal abode predicate4 alone owns hai. Ibn Kathir and exact Jalandhari identify the final abode. No material error found.",
+      "rowSha256AtCapture": "fc82f8bc050cea1621678bedb6a77aeb3f25c1e49adb2c7d71c7255e44808d10",
+      "fullAyahEasyAtCapture": "तो बेशक भड़कती आग ही ठिकाना है।",
+      "sources": [
+        "katheer79_39",
+        "qac79_39",
+        "qacMorph79_35",
+        "localJalandhari79_34_40"
+      ]
+    },
+    {
+      "ref": "79:40",
+      "arabicWords": 9,
+      "status": "accepted",
+      "conclusion": "All nine body words, all Hindi targets, clause summary and effective popups read. Wa-amma1 opens the contrasting person, and man2 owns vah jo. Fear3, standing4 and the Lord possessive5 are independently represented; Ibn Kathir directly explains standing before God for judgment. Restraining6, own self/mind7, distancing relation8 and contextual harmful desire9 are separate. The first Hindi se belongs to the feared standing expression4, while the second comes directly from an8; both apne forms have distinct noun owners. No material error found.",
+      "rowSha256AtCapture": "a38d77602656a525a30e04091fab143719b601f39d03331212e2cc09b76933a9",
+      "fullAyahEasyAtCapture": "और रहा वह जो अपने रब के सामने खड़े होने से डरा और अपने मन को बुरी चाह से रोका,",
+      "sources": [
+        "katheer79_40",
+        "localJalandhari79_34_40"
+      ]
+    },
+    {
+      "ref": "79:41",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. The result/emphasis, Paradise noun, resumed emphatic pronoun and abode predicate mirror the preceding contrasted outcome. Hiya3 retains the literal feminine pronoun and Hindi hi; hai stays on the abode noun4. Ibn Kathir and exact Jalandhari directly identify Paradise as the destination. No material error found.",
+      "rowSha256AtCapture": "9481058a4da83d95c560cbbb3ba918e55bd68cdd781788fecad350b1647c0316",
+      "fullAyahEasyAtCapture": "तो बेशक जन्नत ही ठिकाना है।",
+      "sources": [
+        "katheer79_41",
+        "localJalandhari79_41_46"
+      ]
+    },
+    {
+      "ref": "79:42",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, all Hindi targets, quotation, clause summary and effective popups read. Asking1 includes the addressed object; an2 supplies the topic relation; the Hour3 is explicitly the Judgment event rather than an ordinary clock. Ayyan4 alone asks when. Mursaha5 preserves settling/anchoring time as base and naturally becomes vah aaegi in the Hindi question. The directly opened Qurtubi42 explains its occurrence/standing and related time interpretations, supporting the attributed note. No material error found.",
+      "rowSha256AtCapture": "c1b03b0ec990eb42698f722be2bce7373eaa49fb9e0b51a96145463fb5d44607",
+      "fullAyahEasyAtCapture": "क़ियामत की घड़ी के बारे में तुमसे पूछते हैं, “वह कब आएगी?”",
+      "sources": [
+        "katheer79_42",
+        "qortubi79_42",
+        "localJalandhari79_41_46"
+      ]
+    },
+    {
+      "ref": "79:43",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Fima1 preserves its in-what interrogative base while the Hindi relation idiom naturally yields kya lena-dena. Anta2 becomes tumhara inside that idiom; min3 keeps its separate se. Dhikraha4 retains mention/recall and the Hour pronoun, with the supplied timing explicitly disclosed from the preceding when-question. QAC grammar directly distinguishes the fronted predicate and min-related phrase; Ibn Kathir explains the limit of the messenger s timing knowledge. No material error found.",
+      "rowSha256AtCapture": "392b0d4f8af4ea37dd257d062d38773b44c206565a7086980459718be0183c0c",
+      "fullAyahEasyAtCapture": "उसका वक़्त बताने से तुम्हारा क्या लेना-देना?",
+      "sources": [
+        "katheer79_43",
+        "qac79_43",
+        "localJalandhari79_41_46"
+      ]
+    },
+    {
+      "ref": "79:44",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Ila1 retains direction/limit as base and owns the fronted Hindi ke pas hai predicate. Rabbika2 owns the addressed Lord phrase. Muntahaha3 preserves final limit in its literal base while its contextual timing-knowledge interpretation is openly explained, directly supported by Ibn Kathir and the exact parenthetical Jalandhari rendering. QAC44 was read but only labels the sentence resumptive; the predicate ownership is independent analysis. No material error found.",
+      "rowSha256AtCapture": "2f4f1f99346f69b210b83c0d7a33f027f896fc907688acc3ec7f379ea1f74c93",
+      "fullAyahEasyAtCapture": "उसके आने के वक़्त की जानकारी तुम्हारे रब के पास है।",
+      "sources": [
+        "katheer79_44",
+        "qac79_44",
+        "localJalandhari79_41_46"
+      ]
+    },
+    {
+      "ref": "79:45",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five body words, all Hindi targets, clause summary, glossary note and effective popups read. Innama1 restricts the warning role, anta2 identifies the addressee, and active-participle3 supplies the warning predicate with ho. Man4 owns both usko and jo, while yakhshaha5 includes the feared Hour object. The note correctly distinguishes warning people from receptive fearers benefiting, directly supported by Ibn Kathir, without claiming nobody else receives warning. No material error found.",
+      "rowSha256AtCapture": "5389e1960e975fac99d50a2a4061b82ba1617043866c554e2a3613101fe01189",
+      "fullAyahEasyAtCapture": "तुम तो केवल उसको चेतावनी देने वाले हो जो उससे डरता है।",
+      "sources": [
+        "katheer79_45",
+        "localJalandhari79_41_46"
+      ]
+    },
+    {
+      "ref": "79:46",
+      "arabicWords": 9,
+      "status": "accepted",
+      "conclusion": "All nine body words, all Hindi targets, clause summary and effective popups read. The first printed ve belongs only to seeing3; the second stays primaryka-anna1/sharedstaying5 within the second clause. Lam4 and illa6 jointly yield bas/hi primary6, while past the is primary5/shared4 because lam shifts the finite verb into past negation. Both original negative/exceptive bases remain explicit. Ashiyya7 and duha9 are short-time alternatives with original day-part senses; full Qurtubi46 and QAC46 explain the latter possessive linking the day parts. Ibn Kathir describes perceived brevity, not a measured calendar duration. No material error found.",
+      "rowSha256AtCapture": "511f5c9e9125ba27bf6912f02d42f1cfe0e7563a211cc0480aa881b13d22ee4f",
+      "fullAyahEasyAtCapture": "जिस दिन वे उसे देखेंगे, मानो वे बस एक शाम या एक सुबह ही ठहरे थे।",
+      "sources": [
+        "katheer79_46",
+        "qortubi79_46",
+        "qac79_46",
+        "localJalandhari79_41_46"
+      ]
+    },
+    {
+      "ref": "80:1",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. One respectful Hindi unhone is primary1/shared2 for both original singular actions, frowning and turning away. The note expressly attributes the contextual identity and encounter to Jalandhari and Ibn Kathir rather than pretending those names are literal Arabic words; both exact sources were read and support the account. No material error found.",
+      "rowSha256AtCapture": "f451dfb01eac6ebd11ad54bd101cf4ff09a92ea37704ebe65db235b07ce376f5",
+      "fullAyahEasyAtCapture": "उन्होंने माथा सिकोड़ा और मुँह फेर लिया,",
+      "sources": [
+        "katheer80_1",
+        "localJalandhari80_1_5"
+      ]
+    },
+    {
+      "ref": "80:2",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary, glossary and effective popups read. An1 gives the causal relation. Jaahu2 owns coming and the respectful recipient pronoun; the following substantive adjective3 supplies the blind person with a plain physical-sight definition. Exact Jalandhari introduces a blind person, and Ibn Kathir identifies Ibn Umm Maktum in the episode. The case/reference distinction is clear. No material error found.",
+      "rowSha256AtCapture": "aaa05d7f11677ed8312de578a62e886b44000a1e889b740ccdda295cafe53631",
+      "fullAyahEasyAtCapture": "क्योंकि एक अंधा व्यक्ति उनके पास आया।",
+      "sources": [
+        "katheer80_2",
+        "localJalandhari80_1_5"
+      ]
+    },
+    {
+      "ref": "80:3",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Wa-ma1 is an interrogative, not a negative; yudrika2 preserves causative knowing as base and the addressee in natural Hindi. Laalla-hu3 expresses possibility and shares the one printed vah with finite purifying4. The purification is contextual self-improvement, directly explained by Ibn Kathir, without falsely guaranteeing the possible outcome. No material error found.",
+      "rowSha256AtCapture": "5a24d2c8a62623ac9912ee138fd10ee2ebbce59e4dbe00c89a5669209a9f9397",
+      "fullAyahEasyAtCapture": "और तुम्हें क्या मालूम, शायद वह पाक हो जाता,",
+      "sources": [
+        "katheer80_3",
+        "localJalandhari80_1_5"
+      ]
+    },
+    {
+      "ref": "80:4",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Alternative1, learning/recalling2, resulting benefit with object suffix3, and the actual reminder noun4 remain distinct. The two printed nasiihat occurrences have different primary owners: first2 as learning action and second4 as the benefit-giving noun. Ibn Kathir directly describes admonition restraining wrong acts, and exact Jalandhari has thinking followed by benefit from instruction. No material error found.",
+      "rowSha256AtCapture": "8ac2cbb177a398b98f92071ddf4af8d4edcc6a0c513dbbb0e58b9052138cfe58",
+      "fullAyahEasyAtCapture": "या नसीहत लेता, तो उसे नसीहत फ़ायदा देती।",
+      "sources": [
+        "katheer80_4",
+        "localJalandhari80_1_5"
+      ]
+    },
+    {
+      "ref": "80:5",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Amma1 opens the contrasting topic, man2 identifies the person, and istaghna3 is plainly expressed as perceived lack of need. The note separates Jalandhari s indifference wording from Ibn Kathir s rich-person context and explains the attitude toward needing instruction. This avoids presenting actual independence as an unqualified fact. No material error found.",
+      "rowSha256AtCapture": "8ee146000da5bc44a45037ac2cabcebe57c860cd4e64c8096dd670b456124829",
+      "fullAyahEasyAtCapture": "रहा वह जो समझता है कि उसे किसी की ज़रूरत नहीं,",
+      "sources": [
+        "katheer80_5",
+        "localJalandhari80_1_5"
+      ]
+    },
+    {
+      "ref": "80:6",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Fa-anta1 and the finite attention verb3 share the one printed tum, primary1. Lahu2 independently owns the full direction phrase and refers back to the preceding indifferent person. Ibn Kathir directly explains attending in hope of guidance. No material error found.",
+      "rowSha256AtCapture": "37be1ab354a6860101395722f330714291b63763f5a285a2e38131036c511faf",
+      "fullAyahEasyAtCapture": "तो तुम उसी की ओर ध्यान देते हो।",
+      "sources": [
+        "katheer80_6",
+        "localJalandhari80_6_10"
+      ]
+    },
+    {
+      "ref": "80:7",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Outer wa-ma1 owns aur and nahin; alayka2 owns the responsibility idiom, addressee, par and inferred hai. Fused an-la3 independently owns inner na and the nominalized relation ki. Purifying4 owns the person/action without swallowing either negative. QAC grammar explicitly identifies alayka as an understood predicate and an-la-yazzakka as the deferred nominal subject; Ibn Kathir directly explains non-responsibility for the other person s failure to purify. No material error found.",
+      "rowSha256AtCapture": "afcb6180373f45e1f104b42e0f6f87d5233f931ffbeec54760fc487796dce57f",
+      "fullAyahEasyAtCapture": "और उसके पाक न होने की ज़िम्मेदारी तुम पर नहीं है।",
+      "sources": [
+        "katheer80_7",
+        "qac80_7",
+        "localJalandhari80_6_10"
+      ]
+    },
+    {
+      "ref": "80:8",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. The contrasting topic1 and relative person2 are separate from coming-to-the-addressee3 and striving/rapid movement4. Exact Jalandhari uses running, while Ibn Kathir explains his purposeful coming; the note openly retains both the lexical movement/effort and the learning context. No material error found.",
+      "rowSha256AtCapture": "67e14ab6ce32f4fc2df98c0ffd652d092de8269712d9f4d02a9467eeba43ba37",
+      "fullAyahEasyAtCapture": "और रहा वह जो दौड़ता हुआ तुम्हारे पास आया,",
+      "sources": [
+        "katheer80_8",
+        "localJalandhari80_6_10"
+      ]
+    },
+    {
+      "ref": "80:9",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Wa-huwa1 introduces the accompanying state and shares the one printed vah with fearing2, primary1. The present predicate describes his state during the narrated approach, while the past summary recalls that historical episode. Ibn Kathir directly connects the fear to seeking guidance. No material error found.",
+      "rowSha256AtCapture": "49281fea721f39579e27df4726ea178d80b298b412b2aa63aa894fc0264ef179",
+      "fullAyahEasyAtCapture": "और वह डरता है,",
+      "sources": [
+        "katheer80_9",
+        "localJalandhari80_6_10"
+      ]
+    },
+    {
+      "ref": "80:10",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Fa-anta1 and finite distraction3 share tum, while anhu2 alone supplies the away-from relation and the learner object. Talahha retains being occupied with something else as base, accurately explaining turning attention away in this encounter. The full Ibn Kathir10 discussion was read and supports the note s lesson of attending to all learners. No material error found.",
+      "rowSha256AtCapture": "ab7259070859c3ec9ff6e2db40236b1e1b36103f38c457089fb5ac503837bcba",
+      "fullAyahEasyAtCapture": "तो तुम उससे ध्यान हटा लेते हो।",
+      "sources": [
+        "katheer80_10",
+        "localJalandhari80_6_10"
+      ]
+    },
+    {
+      "ref": "80:11",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Kalla1 rebukes the preceding conduct, inna-ha2 provides emphasis and the reminder referent, and tadkira3 is the nominal teaching predicate owning hai. Ibn Kathir directly records the surah, equal delivery of instruction and Quran interpretations, accurately qualified in the note. No material error found.",
+      "rowSha256AtCapture": "510581ae362636be2b40b4d5f3962acf6a4aa7c20e03e5bc8a1b65bd62dcfc45",
+      "fullAyahEasyAtCapture": "हरगिज़ नहीं! बेशक यह नसीहत है।",
+      "sources": [
+        "katheer80_11",
+        "localJalandhari80_11_16"
+      ]
+    },
+    {
+      "ref": "80:12",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Fa-man1 opens a condition, shaa2 retains past-form wanting as base but naturally gives conditional chahe, and dhakarahu3 supplies remembering plus its object. Exact Jalandhari supports the reminder reference, while Ibn Kathir expressly records remembering God or the revealed message. Both are qualified in the note without claiming a unique referent from gender alone. No material error found.",
+      "rowSha256AtCapture": "842a268bbf1f8cdf7b67f179b8e3aa897b7ccc3aec476e275a6105140e2c7591",
+      "fullAyahEasyAtCapture": "तो जो चाहे, इसे याद रखे।",
+      "sources": [
+        "katheer80_12",
+        "localJalandhari80_11_16"
+      ]
+    },
+    {
+      "ref": "80:13",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body words, all Hindi targets, clause summary and effective popups read. Fi1 independently owns the page-location relation; suhuf2 names written pages; mukarrama3 is passive honored status rather than pages honoring someone else. Ibn Kathir directly explains the surah/admonition and whole Quran in honored pages, matching the notes. No material error found.",
+      "rowSha256AtCapture": "cc664eadca85b86641e54dc64ddd5fbe15e4f256b4efd976f90b52259e826214",
+      "fullAyahEasyAtCapture": "इज़्ज़त वाले पन्नों में,",
+      "sources": [
+        "katheer80_13",
+        "localJalandhari80_11_16"
+      ]
+    },
+    {
+      "ref": "80:14",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Marfua1 retains raised/elevated original meaning and is correctly linked to the preceding pages; the corrected transliteration is present. Exact Jalandhari describes high placement, whereas Ibn Kathir gives high rank. Mutahhara2 is purified, not active purifying, and Ibn Kathir explicitly mentions freedom from impurity and additions/omissions. No material error found.",
+      "rowSha256AtCapture": "4207fad958c766318f147b9846fa10c5544cded7a664af86ab71392032424e3e",
+      "fullAyahEasyAtCapture": "ऊँचे, पाक किए हुए,",
+      "sources": [
+        "katheer80_14",
+        "localJalandhari80_11_16"
+      ]
+    },
+    {
+      "ref": "80:15",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Bi-aydi1 owns plural hands and mein, while safara2 owns the scribes/messengers and their possessive ke. Exact Jalandhari says writers; Baghawi directly explains angelic scribes and also angelic messengers; Ibn Kathir likewise records angels and mediation of revelation. These distinct lexical/source possibilities are plainly qualified. No material error found.",
+      "rowSha256AtCapture": "fe8b4da070cd13c6d7da6a42e65ac79c7757171f6a415411a6fa778c2e3d91cf",
+      "fullAyahEasyAtCapture": "लिखने वालों के हाथों में,",
+      "sources": [
+        "katheer80_15",
+        "baghawi80_15",
+        "localJalandhari80_11_16"
+      ]
+    },
+    {
+      "ref": "80:16",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both body words, all Hindi targets, clause summary and effective popups read. Kiram1 describes the honor/nobility of the preceding scribes or messengers; barara2 separately gives righteous conduct. Ibn Kathir distinguishes their honorable nature from good conduct/actions. Both short fragments fit the continuing description without an invented extra Arabic pronoun or copula. No material error found.",
+      "rowSha256AtCapture": "7a1f9fb3842706924f087e8f0790e2437403aabc571f8447f2d5805150d2246a",
+      "fullAyahEasyAtCapture": "इज़्ज़त वाले, नेक।",
+      "sources": [
+        "katheer80_16",
+        "localJalandhari80_11_16"
+      ]
+    },
+    {
+      "ref": "80:17",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Qutila1 keeps its passive past-form base but explicitly explains the optative rebuke/cursing use, rather than presenting an actual historical killing. Insan2 is qualified by Ibn Kathir s denier context. Ma3 is exclamatory, directly confirmed by QAC grammar, and akfarahu4 gives the ingratitude predicate following exact Jalandhari. Ibn Kathir s disbelief-degree and cause-question alternatives are accurately recorded. No material error found.",
+      "rowSha256AtCapture": "e6445492286e4861f5152100554c043b16dc113a73ffb49862ff8cfcc40962c2",
+      "fullAyahEasyAtCapture": "इंसान मारा जाए! कितना नाशुक्रा है!",
+      "sources": [
+        "katheer80_17",
+        "qac80_17",
+        "localJalandhari80_17_19"
+      ]
+    },
+    {
+      "ref": "80:18",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Min1 is only the creation-source relation, ayyi2 asks which, and shay3 names the thing. Khalaqahu4 correctly owns the supplied Allah agent and the human object suffix; the note expressly distinguishes both roles. Exact Jalandhari likewise supplies God parenthetically, and QAC attaches the source phrase to the creating verb. No material error found.",
+      "rowSha256AtCapture": "25cd680cf76fed8900ee28c9c11507b4d69f3300ac7aa21f9dab990f4602e28c",
+      "fullAyahEasyAtCapture": "किस चीज़ से अल्लाह ने उसे पैदा किया?",
+      "sources": [
+        "katheer80_18",
+        "qac80_18",
+        "localJalandhari80_17_19"
+      ]
+    },
+    {
+      "ref": "80:19",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four body words, all Hindi targets, clause summary and effective popups read. Min1 owns only se and nutfa2 the indefinite reproductive drop, whose literal base/note avoids a generic water interpretation. Creating3 carries the human object and continues the implied divine agent from18. Fa-qaddarahu4 retains measuring/determining and the human suffix. Directly opened Baghawi explains stages/body form, while Ibn Kathir explains lifespan/provision/deeds; the note accurately distinguishes these meanings. QAC relates the repeated creation statement to the previous question. No material error found.",
+      "rowSha256AtCapture": "130b57b60b8a902fe13163d506b984c7181bfd6bd46294978122ea663ff583b0",
+      "fullAyahEasyAtCapture": "एक बूँद से उसे पैदा किया, फिर उसका नाप तय किया।",
+      "sources": [
+        "katheer80_19",
+        "baghawi80_19",
+        "qac80_19",
+        "localJalandhari80_17_19"
+      ]
+    },
+    {
+      "ref": "80:20",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. QAC directly parses sabil as the fronted object of an omitted verb explained by yassarahu; the explicit suffix resumes the path, so rasta is correctly shared2+3. The Hindi human beneficiary uske liye belongs to3 with a note distinguishing contextual benefit from the actual suffix reference. Ibn Kathir records both childbirth passage and making the right path clear/easy, matching the qualified note. Exact Jalandhari also uses the beneficiary construction. No issue found.",
+      "rowSha256AtCapture": "bc524324b170f819cdb191a6813f151e5d8a7c6420262cb9ec4155593f5b609b",
+      "fullAyahEasyAtCapture": "फिर उसके लिए रास्ता आसान किया।",
+      "sources": [
+        "katheer80_20",
+        "qac80_20",
+        "localJalandhari80_20_26"
+      ]
+    },
+    {
+      "ref": "80:21",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read before and after one accepted sharing refinement. Both amatahu2 and fa-aqbarahu3 have the same human object suffix, so the single printed use is now primary2/shared3. Full Hindi and primary reverse owner remain unchanged; final3 context and note explicitly include that human. The final whole row and all three effective popups were reread. Ibn Kathir distinguishes providing a grave from personally performing burial, and exact Jalandhari supports the causal burial wording. No unresolved issue.",
+      "rowSha256AtCapture": "783135b3ba5c272968888d2efdc47bdd97c0fc3701f8408509aa9c9b79cc781b",
+      "fullAyahEasyAtCapture": "फिर उसे मौत दी, फिर क़ब्र में रखवाया।",
+      "sources": [
+        "katheer80_21",
+        "localJalandhari80_20_26"
+      ]
+    },
+    {
+      "ref": "80:22",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Thumma1 advances from burial to resurrection; idha2 supplies the coming-time construction. The perfect willing and raising verbs retain their literal bases but naturally take future Hindi here. Ansharahu4 separately includes the raised human object, directly supported by Ibn Kathir and exact Jalandhari. No issue found.",
+      "rowSha256AtCapture": "6a6dd316fbe98490fc407a5ab58d92d775e9fef34610a48a6176a71aff3bd5cd",
+      "fullAyahEasyAtCapture": "फिर जब चाहेगा, उसे ज़िंदा करके उठाएगा।",
+      "sources": [
+        "katheer80_22",
+        "localJalandhari80_20_26"
+      ]
+    },
+    {
+      "ref": "80:23",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five Arabic words, every Hindi target, summary and effective popup independently read. Kalla1 is a separately punctuated rebuke. Lamma2 owns both abhi tak and nahi; yaqdi3 owns only the fulfilling action and its human subject, never a duplicated negative. Relative ma4 owns vah/jiska. The supplied divine actor and commanded human object belong to amara-hu5 with an explicit contextual-actor note. Ibn Kathir directly attributes the chosen obligations reading to Tabari and separately offers another interpretation; the popup correctly attributes the chosen one rather than claiming unanimity. QAC only labels the not-yet clause resumptive; exact Jalandhari was also read. No issue found.",
+      "rowSha256AtCapture": "5da77ce207ffd26f9b98795aa86c9c610e9b1239e4519edd4a1121512faf8842",
+      "fullAyahEasyAtCapture": "हरगिज़ नहीं! अभी तक उसने वह पूरा नहीं किया जिसका अल्लाह ने उसे हुक्म दिया।",
+      "sources": [
+        "katheer80_23",
+        "qac80_23",
+        "localJalandhari80_20_26"
+      ]
+    },
+    {
+      "ref": "80:24",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Fa/imperative lam/looking remain on1, the explicit human subject on2, directional ki or onila3, and reflexive apne on the food noun suffix4. Ibn Kathir connects food growth to the resurrection argument, matching the instruction to consider its production. No issue found.",
+      "rowSha256AtCapture": "be85a9dc794f5a37ca89c0793ba0ce1b3908b603d0ddc91ad0c4654edec09d49",
+      "fullAyahEasyAtCapture": "तो इंसान अपने खाने की ओर नज़र डाले।",
+      "sources": [
+        "katheer80_24",
+        "localJalandhari80_20_26"
+      ]
+    },
+    {
+      "ref": "80:25",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Anna1 and sababna2 both carry the printed hamne, primary1/shared2; pouring belongs only to2, water to3 and the cognate verbal noun emphasis to4. The latter keeps pouring as its base instead of reducing its lexical meaning to khub. QAC directly treats anna sababna as a nominalized apposition to the previous food reference, and the note describes that continuation without losing the Jalandhari emphasis convention. Ibn Kathir explicitly explains rain descending from sky to earth. No issue found.",
+      "rowSha256AtCapture": "9a863a443314c427e82db78cea7d7d93a3783f79d12e8282dcd562dad3e8fce1",
+      "fullAyahEasyAtCapture": "बेशक हमने पानी ख़ूब बरसाया।",
+      "sources": [
+        "katheer80_25",
+        "qac80_25",
+        "localJalandhari80_20_26"
+      ]
+    },
+    {
+      "ref": "80:26",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Sequential thumma1, splitting verb2, earth object3 including ko, and cognate verbal noun4 remain distinct. Shaqqan retains splitting in its base while its contextual khub expresses emphasis. The unprinted first-person subject is explained within the verb note rather than borrowed from another ayah. Ibn Kathir directly describes plant emergence after water enters the earth. No issue found.",
+      "rowSha256AtCapture": "3c3f519bb3e3ce96496745519c38cf2a12f604aa230fd5639067560a258dfab8",
+      "fullAyahEasyAtCapture": "फिर ज़मीन को ख़ूब चीरा।",
+      "sources": [
+        "katheer80_26",
+        "localJalandhari80_20_26"
+      ]
+    },
+    {
+      "ref": "80:27",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Growing1 owns the result connector and action, fiha2 refers to the preceding earth, and habb3 denotes grain generally. The verb note preserves the first-person na even though Hindi continues the preceding subject implicitly. Ibn Kathir explicitly includes all kinds of grains. No issue found.",
+      "rowSha256AtCapture": "83e669f50158df8b40c42b475bed4d8f8f495989af8697b3d84338b3eb1f59b6",
+      "fullAyahEasyAtCapture": "फिर उसमें अनाज उगाया,",
+      "sources": [
+        "katheer80_27",
+        "localJalandhari80_27_34"
+      ]
+    },
+    {
+      "ref": "80:28",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Each conjunction stays on its own crop noun. Qadb2 preserves cut green vegetation in the base; Ibn Kathir directly gives fresh animal fodder while exact Jalandhari gives vegetables. The popup clearly attributes these alternatives and the main follows the first without merging it into the separate abb term later. No issue found.",
+      "rowSha256AtCapture": "d38ce30fcdfa8fdecab6ec077d3719bd9339b6d0c7efed99d726b5236555dcf9",
+      "fullAyahEasyAtCapture": "और अंगूर और हरा चारा,",
+      "sources": [
+        "katheer80_28",
+        "localJalandhari80_27_34"
+      ]
+    },
+    {
+      "ref": "80:29",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Olive1 and date palms2 retain their separate conjunctions. The palm noun correctly owns the Hindi ke ped expression, with edible fruit explained by the food context. Ibn Kathir directly discusses olive uses and date-fruit forms; exact Jalandhari was read. No issue found.",
+      "rowSha256AtCapture": "38823fef02d4cbb0e126485678927ecfac4d471d334928fb432b3b825a082950",
+      "fullAyahEasyAtCapture": "और ज़ैतून और खजूर के पेड़,",
+      "sources": [
+        "katheer80_29",
+        "localJalandhari80_27_34"
+      ]
+    },
+    {
+      "ref": "80:30",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. The gardens noun1 has disjoint aur/bagh highlights, while ghulban2 exclusively owns the density adjective. Its base and note preserve the thick, strong or tall-tree explanations actually recorded by Ibn Kathir, rather than assigning density to the noun alone. No issue found.",
+      "rowSha256AtCapture": "a890c8ba2f522a70849820ec76fbc9dcc3c33a8de8133e835ccec0b6aaec0064",
+      "fullAyahEasyAtCapture": "और घने बाग़,",
+      "sources": [
+        "katheer80_30",
+        "localJalandhari80_27_34"
+      ]
+    },
+    {
+      "ref": "80:31",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Fruit1 and grazing grass/fodder2 remain distinct. The entire Ibn Kathir page was read: it records grazing vegetation and cautions against specifying an exact unknown plant species, matching the qualified broad popup. No issue found.",
+      "rowSha256AtCapture": "0a642da566712a02907267ae3d4a28c305c12edca027acca6b1241eb7f91bdf4",
+      "fullAyahEasyAtCapture": "और फल और घास-चारा,",
+      "sources": [
+        "katheer80_31",
+        "localJalandhari80_27_34"
+      ]
+    },
+    {
+      "ref": "80:32",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Mata1 gives useful provision. The final liye is primary3/shared2 because both li relations use it, while ke belongs only to the cattle phrase3; lakum2 yields tumhare liye, not tumhare ke liye. Both possessives and conjunction are separately owned. This matches the independently reviewed79:33 convention and Ibn Kathir s humans-and-cattle benefit explanation. No issue found.",
+      "rowSha256AtCapture": "ed6e3e0cc7ccf2f3edac11e9347ec7a0262a759e1657d8dd76ec9ef3872b34dd",
+      "fullAyahEasyAtCapture": "तुम्हारे और तुम्हारे मवेशियों के लिए फ़ायदे का सामान।",
+      "sources": [
+        "katheer80_32",
+        "localJalandhari80_27_34"
+      ]
+    },
+    {
+      "ref": "80:33",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Fa-idha1 opens future time, jaat2 takes natural future Hindi despite its perfect Arabic base, and sakhkha3 preserves the deafening-cry sense. Ibn Kathir directly records Judgment Day and the trumpet blast alternatives quoted in the popup. No issue found.",
+      "rowSha256AtCapture": "18f0f44655168c402c3854e2a8c609087942f812b604cf8cd2990a51e26fb694",
+      "fullAyahEasyAtCapture": "तो जब कान फाड़ने वाली आवाज़ आएगी,",
+      "sources": [
+        "katheer80_33",
+        "localJalandhari80_27_34"
+      ]
+    },
+    {
+      "ref": "80:34",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five Arabic words, every Hindi target, summary and effective popup independently read. Yawm1 explains the preceding coming day; fleeing2 and the explicit human subject3 stay separate. Min4 exclusively owns se, while the brother suffix5 becomes the reflexive apne of that human. Ibn Kathir directly connects fleeing to the overwhelming event, and exact Jalandhari uses the same relation. No issue found.",
+      "rowSha256AtCapture": "8c278713c62f9a33cb278ec8df21751645da3c8ca915709ab1c19de563f31eec",
+      "fullAyahEasyAtCapture": "जिस दिन इंसान अपने भाई से भागेगा,",
+      "sources": [
+        "katheer80_34",
+        "localJalandhari80_27_34"
+      ]
+    },
+    {
+      "ref": "80:35",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Mother1 and father2 keep their own conjunction and reflexive relationship suffix. The single final se is primary2/shared1 because the preceding fleeing-from relation continues through both coordinated relatives; the notes explicitly explain inheritance from the preceding ayah rather than pretending a new min exists here. Ibn Kathir and exact Jalandhari support the closest-family sequence. No issue found.",
+      "rowSha256AtCapture": "dbd64a58eafd5a6c5db5b9cdbb0abf72567dddc14e8ba3d488595b33d21de8d3",
+      "fullAyahEasyAtCapture": "और अपनी माँ और अपने बाप से,",
+      "sources": [
+        "katheer80_35",
+        "localJalandhari80_35_42"
+      ]
+    },
+    {
+      "ref": "80:36",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Sahibati1 preserves female companion in its base and correctly uses wife in this family context; banihi2 explicitly preserves plural sons. The common final se is primary2/shared1 and each reflexive relationship remains its own word. Ibn Kathir directly treats wife and children in the fleeing passage. No issue found.",
+      "rowSha256AtCapture": "9a8fbd2e7cd40dd22626563a45de023187e9c4138da52cf529a9de9af42fd7c5",
+      "fullAyahEasyAtCapture": "और अपनी बीवी और अपने बेटों से।",
+      "sources": [
+        "katheer80_36",
+        "localJalandhari80_35_42"
+      ]
+    },
+    {
+      "ref": "80:37",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six Arabic words, every Hindi target, summary and effective popup independently read. Likulli1 supplies har, ke liye and the fronted nominal-existence hogi; imri2 is the human noun, minhum3 the group relation, yawmidh4 time, and shan5 the indefinite absorbing concern. The descriptive verbal clause yughnihi6 owns jo and the contextual keeping-someone-occupied effect. QAC directly identifies the descriptive clause, minhum attachment and existence relation of likulli; Ibn Kathir explains absorption away from others. The literal sufficing base and natural contextual Hindi are accurately distinguished. No issue found.",
+      "rowSha256AtCapture": "557f09e556a5aa770212e41b242c9ac2e189342d6da823b54906248022e32209",
+      "fullAyahEasyAtCapture": "उस दिन उनमें से हर आदमी के लिए एक ऐसी फ़िक्र होगी जो उसे दूसरों से बेख़बर कर देगी।",
+      "sources": [
+        "katheer80_37",
+        "qac80_37",
+        "localJalandhari80_35_42"
+      ]
+    },
+    {
+      "ref": "80:38",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Indefinite plural faces1 naturally gives kuch chehre, time2 remains separate, and musfira3 owns the whole shining predicate including honge. Ibn Kathir directly divides the people into two groups and explains these faces as illuminated. No issue found.",
+      "rowSha256AtCapture": "6ea2e8fa803030bd42a35fbb09325591bc7ec0f539923ac968f3585f1ccb2cd1",
+      "fullAyahEasyAtCapture": "उस दिन कुछ चेहरे चमक रहे होंगे।",
+      "sources": [
+        "katheer80_38",
+        "localJalandhari80_35_42"
+      ]
+    },
+    {
+      "ref": "80:39",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Laughing1 and rejoicing2 retain separate participial Hindi fragments and their own hue. Mustabshira keeps good-news joy in its base. Ibn Kathir explicitly describes the heart s joy becoming visible on the faces of the people of Paradise, matching the attributed note. No issue found.",
+      "rowSha256AtCapture": "ac8285f110ba37935ab07e4785bcecc9b5b48a1034496574cfc173f83dc71544",
+      "fullAyahEasyAtCapture": "हँसते हुए, ख़ुश होते हुए।",
+      "sources": [
+        "katheer80_39",
+        "localJalandhari80_35_42"
+      ]
+    },
+    {
+      "ref": "80:40",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. The natural Hindi locative recasting preserves the Arabic resumed face relation: chehron is primary1/shared3 because alayha carries the same face suffix. Ala-ha3 owns par and the nominal predicate hogi; dust4 remains separate from the following darkness. The conjunction and indefinite some remain1. Ibn Kathir and exact Jalandhari both support dust on the faces. No issue found.",
+      "rowSha256AtCapture": "2080aa751049123f7cf3eabfe06c9159af8080876095f50150b0ce2a9e0e8241",
+      "fullAyahEasyAtCapture": "और उस दिन कुछ चेहरों पर धूल होगी,",
+      "sources": [
+        "katheer80_40",
+        "localJalandhari80_35_42"
+      ]
+    },
+    {
+      "ref": "80:41",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. The covering verb1 owns the resumed faces object and future-condition Hindi, while qatara2 is the dark covering subject. Ibn Kathir directly records blackness covering the faces, matching the separate dust/darkness distinction in40/41. No issue found.",
+      "rowSha256AtCapture": "ccf8b0b73f0c2a2e1d4c185b904098b6200bb73e66c34928128085fd1ecef3b2",
+      "fullAyahEasyAtCapture": "कालिमा उन्हें ढक रही होगी।",
+      "sources": [
+        "katheer80_41",
+        "localJalandhari80_35_42"
+      ]
+    },
+    {
+      "ref": "80:42",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. QAC explicitly calls hum2 a separating pronoun and kafara3/fajara4 two predicates of ulaika1. Accordingly yahi log is primary1/shared2, while final hain is primary4/shared3 and never assigned as the lexical meaning of hum. Ibn Kathir distinguishes denial in their hearts from misconduct in their actions, matching the plain Hindi second predicate. No issue found.",
+      "rowSha256AtCapture": "1370ab3c840eff97edd777f5d12683ce107bb72f09eec8203698e8cd917b9641",
+      "fullAyahEasyAtCapture": "यही लोग इनकार करने वाले, बुरे काम करने वाले हैं।",
+      "sources": [
+        "katheer80_42",
+        "qac80_42",
+        "localJalandhari80_35_42"
+      ]
+    },
+    {
+      "ref": "81:1",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body Arabic words, every Hindi target, summary and effective popup independently read. Actual canonical four-word Bismillah prefix and all shared-template links/segments/notes were also read, with the tested unchanged template SHA verified. Idha1 opens the coming events; sun2 and passive wrapping3 remain distinct. The full Ibn Kathir page explicitly preserves gathering/wrapping and resulting loss of light. Exact Jalandhari matches the main. No issue found.",
+      "rowSha256AtCapture": "7cc1c7d1e65f01e203de14a38cc0b4048d510980f09979f4c33c47c821931953",
+      "fullAyahEasyAtCapture": "जब सूरज लपेट दिया जाएगा,",
+      "sources": [
+        "katheer81_1",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:2",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary, glossary and effective popup independently read. The smoother light-loss Hindi retains the directly read Jalandhari interpretation. Stars2 properly takes taron ki under this natural Hindi recasting, while inkadarat3 owns the light-loss event. Its base and note openly preserve dimming versus scattering/falling/changing alternatives actually present in Ibn Kathir. No scientific mechanism is invented. No issue found.",
+      "rowSha256AtCapture": "48f3cfd73110e1d2b27397121e1294b52a0eeb92f086b4d6297b03d2fe5d5b36",
+      "fullAyahEasyAtCapture": "और जब तारों की रोशनी चली जाएगी,",
+      "sources": [
+        "katheer81_2",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:3",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Wa-idha1, mountains2 and their passive displacement3 stay separate. Perfect Arabic has natural future Hindi within the time clause. Ibn Kathir directly explains removal from their places, supporting the popup. No issue found.",
+      "rowSha256AtCapture": "835716795215a7464790ec59ec9970fe31d0ef9181db6793169121c32d4c04c5",
+      "fullAyahEasyAtCapture": "और जब पहाड़ चलाए जाएँगे,",
+      "sources": [
+        "katheer81_3",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:4",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Ishar2 itself supplies the near-birth camel description; its literal ten-month pregnancy base is directly supported by Ibn Kathir. The precious-animal context explains why abandoning their care3 is striking. The case fragment ke qarib belongs within2 and does not leak onto the abandonment verb. Exact Jalandhari also chooses pregnant camels. No issue found.",
+      "rowSha256AtCapture": "4a029df1df92d4da5d8c169c103e0fbb0d9df4351316acf6fd28e987561c6340",
+      "fullAyahEasyAtCapture": "और जब बच्चा देने के क़रीब ऊँटनियाँ छोड़ दी जाएँगी,",
+      "sources": [
+        "katheer81_4",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:5",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Wild animals2 and passive gathering3 have separate meanings. Ibn Kathir directly records gathering and its preferred lexical reading, with other reported views not falsely treated as unanimous. The popup makes the selected ordinary gathering sense clear. No issue found.",
+      "rowSha256AtCapture": "af180546cd632c722a1418da9e485c96d63ccca0574e64c976739aa98f57fecb",
+      "fullAyahEasyAtCapture": "और जब जंगली जानवर इकट्ठे कर दिए जाएँगे,",
+      "sources": [
+        "katheer81_5",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:6",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and latest effective popup independently read after root s final attribution refinement. Main kindling agrees with exact Jalandhari. Ibn Kathir directly records kindling, drying and flowing/flooding; the full Qurtubi page separately explicitly records filling. The final note accurately distinguishes the source of that alternative, matching the two base senses without changing the main. No issue found.",
+      "rowSha256AtCapture": "94bdab29619ddee40e0edb61cbd94ab41b1ba0bc4f2a24cc21db0c29c68db1a1",
+      "fullAyahEasyAtCapture": "और जब समंदर भड़का दिए जाएँगे,",
+      "sources": [
+        "katheer81_6",
+        "qortubi81_6",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:7",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Nufus2 retains beings/souls in its base and the selected souls in context. The supplied bodies-and-with phrase belongs to the pairing verb3, with an explicit note saying it is not a separately written Arabic body noun. Exact Jalandhari parenthesizes this interpretation; Ibn Kathir records it while preferring pairing like-deed people. Both claims were directly verified. No issue found.",
+      "rowSha256AtCapture": "b4901c0f6dcb4f680cdf2491847ef06e6a461acafd377580177fea34c02961f6",
+      "fullAyahEasyAtCapture": "और जब रूहें बदनों से मिला दी जाएँगी,",
+      "sources": [
+        "katheer81_7",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:8",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Mawuda2 includes the girl buried alive and its Hindi asked-from case relation; questioning3 remains a separate passive action. The full Ibn Kathir page explains questioning the victim as a threat to the killer, matching the note rather than implying the girl s guilt. No issue found.",
+      "rowSha256AtCapture": "3b8c592db2ddaa0b65f3ee26a7a3c1f4b1da731ba4c97ad5e531c1e4976da4b6",
+      "fullAyahEasyAtCapture": "और जब ज़िंदा दफ़न की गई लड़की से पूछा जाएगा,",
+      "sources": [
+        "katheer81_8",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:9",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Bi-ayyi1 owns both the causal interrogation kis and par; dhanb2 is the queried offense, not an assertion of guilt. Qutilat3 has the feminine passive referent from the previous girl and correctly describes her earlier killing within the future questioning. Ibn Kathir directly explains rebuke of the wrongdoer, and exact Jalandhari was read. No issue found.",
+      "rowSha256AtCapture": "4e4be9f41262d61d1255ad46a27c936592af856194b602aedfe6e8329cdcc8fa",
+      "fullAyahEasyAtCapture": "“किस गुनाह पर उसे मारा गया?”",
+      "sources": [
+        "katheer81_9",
+        "localJalandhari81_1_9"
+      ]
+    },
+    {
+      "ref": "81:10",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Written pages2 and passive unfolding3 remain separate under wa-idha1. Ibn Kathir directly explains the recorded deeds opened to the person, matching the specific contextual popup and exact Jalandhari. No issue found.",
+      "rowSha256AtCapture": "3258248a4bd4c08dfdfef12b1dbf2e82dc978673959f0ee1453f4c67b6bcca4b",
+      "fullAyahEasyAtCapture": "और जब पन्ने खोल दिए जाएँगे,",
+      "sources": [
+        "katheer81_10",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:11",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Sky2 is separate from passive stripping/removal3. Ibn Kathir records drawing away, uncovering and disappearance, supporting the retained stripping image without a fabricated physical mechanism. Exact Jalandhari uses the skin-removal image more explicitly. No issue found.",
+      "rowSha256AtCapture": "77592b5ba6ab9c374831f02da34430f2291d79fc153b3eedf0b167da646ad6f4",
+      "fullAyahEasyAtCapture": "और जब आसमान उधेड़ दिया जाएगा,",
+      "sources": [
+        "katheer81_11",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:12",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Jahim2 owns the contextual Hell-fire noun phrase, including Hindi ki; suirat3 alone owns kindling and passive futurity. Ibn Kathir directly records heating and lighting, matching the base/context distinction. No issue found.",
+      "rowSha256AtCapture": "91818fbc821c55d49eba3b5cf84ff5b767b07b4070d31a39ae9333f7269f9785",
+      "fullAyahEasyAtCapture": "और जब जहन्नम की आग भड़का दी जाएगी,",
+      "sources": [
+        "katheer81_12",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:13",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. The garden/Paradise noun2 is independent of being brought near3. Ibn Kathir directly specifies bringing it close to its people, matching the explanatory note. Wa-idha1 still introduces the sequence of coming events. No issue found.",
+      "rowSha256AtCapture": "ebee2650c145af6d7ad5657794be1be168dc9eb639e5d411572c6de44066e0c6",
+      "fullAyahEasyAtCapture": "और जब जन्नत क़रीब लाई जाएगी,",
+      "sources": [
+        "katheer81_13",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:14",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. QAC explicitly calls alimat1 the conditional answer, and Ibn Kathir explicitly explains every soul then knowing its deeds; tab properly belongs to that result verb. Nafs2 naturally becomes har insan with masculine Hindi agreement explained. Ma3 supplies the indirect-question linkage ki/kya, while ahdarat4 owns the resumed subject and bringing. Exact Jalandhari agrees with the smoother full wording. No issue found.",
+      "rowSha256AtCapture": "a81a28ac358b41e64f4fcda6ad444dcc72d505577efce0db745b1d9ef9debbff",
+      "fullAyahEasyAtCapture": "तब हर इंसान जान लेगा कि वह क्या लेकर आया।",
+      "sources": [
+        "katheer81_14",
+        "qac81_14",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:15",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Qurtubi directly says the la is supplementary in this positive oath construction. Fala1 keeps the original negative particle in its base and contextual to, while uqsimu2 independently owns the first-person oath and auxiliary. Bilkhunnas3 owns the sworn relation and the explicitly supplied star interpretation. Full Ibn Kathir and Qurtubi pages actually record stars and wild-animal alternatives; the note accurately qualifies them. No issue found.",
+      "rowSha256AtCapture": "0d73c5918b11932071097478a29e0caf2f388879e9797ef4c6044c71bff4e32c",
+      "fullAyahEasyAtCapture": "तो मैं पीछे हटने वाले तारों की क़सम खाता हूँ,",
+      "sources": [
+        "katheer81_15",
+        "qortubi81_15",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:16",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Jawar1 gives movement and kunnas2 concealment/retreat into hiding. The selected star referent continues from15, while Ibn Kathir also records animal interpretations, accurately qualified in the note. Each Hindi wale belongs only to its own descriptor. No issue found.",
+      "rowSha256AtCapture": "e5efc9aea784ccd12e72a27ec5f081ea524a1673095483cd0fa391a39e420ed3",
+      "fullAyahEasyAtCapture": "चलने वाले, छिप जाने वाले।",
+      "sources": [
+        "katheer81_16",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:17",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. The oath waw/night word1 owns the supplied Hindi qasam and genitive relation, idha2 time, and asasa3 the departing night condition. Exact Jalandhari chooses departure. The entire Ibn Kathir page records both arrival and departure and explicitly prefers arrival; the popup accurately discloses that preference while retaining the legitimate selected departure reading. No issue found.",
+      "rowSha256AtCapture": "45b52db655b39a704bd1509a1bf0984e95fe70df5e57a43eabdeb3fa17124c21",
+      "fullAyahEasyAtCapture": "और रात की क़सम, जब वह जाने लगे,",
+      "sources": [
+        "katheer81_17",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:18",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Oath waw/morning1 supplies qasam, idha2 time and tanaffasa3 the dawn condition. Its literal breathing base is preserved while clear Hindi describes spreading light; the note openly connects this metaphor to Ibn Kathir s rising/appearing/light explanations. No unsupported extra noun is presented as literally written Arabic. No issue found.",
+      "rowSha256AtCapture": "ef8c2b14b13b3a9a89b37a6431220dc3732ae55992fc5e1b06da1e2b827494ed",
+      "fullAyahEasyAtCapture": "और सुबह की क़सम, जब उसकी रोशनी फैलने लगे।",
+      "sources": [
+        "katheer81_18",
+        "localJalandhari81_10_18"
+      ]
+    },
+    {
+      "ref": "81:19",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Inna-hu1 refers to the Quran with its own emphasis, la-qawl2 supplies the separate emphasis plus transmitted-message predicate including hai, rasul3 gives the messenger relationship, and karim4 his honor. Ibn Kathir explicitly glosses this as transmission by Jibril, not authorship by the messenger; exact Jalandhari agrees. The clear Hindi sandesh avoids opaque kalam without changing this distinction. No issue found.",
+      "rowSha256AtCapture": "a4fce303e4fedf3296ee72411be124a68d20f7eee5b1905aaef7fc2f6ae2f329",
+      "fullAyahEasyAtCapture": "बेशक यह ज़रूर इज़्ज़त वाले रसूल का पहुँचाया हुआ संदेश है,",
+      "sources": [
+        "katheer81_19",
+        "localJalandhari81_19_24"
+      ]
+    },
+    {
+      "ref": "81:20",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six Arabic words, every Hindi target, summary and effective popup independently read. First dhi1 pairs with strength2, while inda3 supplies ke pas, second dhi4 owns malik, and arsh5 its own genitive ke. Makin6 separately describes established high standing. Ibn Kathir directly explains Jibril s strength and elevated standing with Allah. The two Hindi wala and two ke occurrences each have the correct distinct primary owner. No issue found.",
+      "rowSha256AtCapture": "3ea5334f2868bbd7cf0146f74b623f21e78fc838cd34b8da6f01ecb626c1cbd6",
+      "fullAyahEasyAtCapture": "ताक़त वाला, अर्श के मालिक के पास ऊँचे दर्जे वाला,",
+      "sources": [
+        "katheer81_20",
+        "localJalandhari81_19_24"
+      ]
+    },
+    {
+      "ref": "81:21",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Muta1 is an obeyed figure and owns the whole natural passive descriptive clause. Thamma2 is locative there, explicitly distinguished from sequential thumma; amin3 is entrusted/trustworthy. Ibn Kathir directly explains Jibril s prestige and trustworthiness among the higher angels, matching the notes. No issue found.",
+      "rowSha256AtCapture": "b784ed316772a1a52ec1421e91055e79c9e982abf7037e290d3ba346d50a0ddd",
+      "fullAyahEasyAtCapture": "वहाँ जिसकी बात मानी जाती है, अमानतदार।",
+      "sources": [
+        "katheer81_21",
+        "localJalandhari81_19_24"
+      ]
+    },
+    {
+      "ref": "81:22",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Wa-ma1 alone owns aur and the denial; sahibukum2 owns the addressed possessive and honorific companion; bimajnun3 owns the predicate and Hindi hain. The emphatic attached bi is not mistranslated as an additional negative. Ibn Kathir and exact Jalandhari identify the companion as Muhammad and reject the allegation. No issue found.",
+      "rowSha256AtCapture": "fe2ba86078d5b289479ece388ab1587a2f6805dff53198faaad88de2dd74aad6",
+      "fullAyahEasyAtCapture": "और तुम्हारे साथी दीवाने नहीं हैं।",
+      "sources": [
+        "katheer81_22",
+        "localJalandhari81_19_24"
+      ]
+    },
+    {
+      "ref": "81:23",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Wa-laqad1 affirms the completed event; raa-hu2 contains the honorific seeing subject and seen object. Bi-lufuq3 supplies the disjoint sky-horizon locative phrase, while mubin4 modifies the horizon rather than the seer. Ibn Kathir directly explains Muhammad seeing Jibril and the clear horizon. The reordered Hindi resolves modifier attachment clearly. No issue found.",
+      "rowSha256AtCapture": "4298d38d13077db2da5b523128a8c065024d9d75656c3e621362a1f967fc2af3",
+      "fullAyahEasyAtCapture": "और यक़ीनन उन्होंने उसे आसमान के साफ़ दिखाई देने वाले किनारे पर देखा है।",
+      "sources": [
+        "katheer81_23",
+        "localJalandhari81_19_24"
+      ]
+    },
+    {
+      "ref": "81:24",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five Arabic words, every Hindi target, summary and effective popup independently read. Wa-ma1 alone negates; huwa2 refers to Muhammad here; ala3 independently supplies the Hindi matter-relation mein; ghayb4 is the unseen message; bidanin5 contains the stinginess predicate and contextual telling action. QAC directly calls bi supplementary in the predicate of ma. Ibn Kathir explicitly distinguishes the dad reading stingy from the alternate za reading accused/suspected, declares both transmitted readings valid, and explains full message dissemination. The note correctly presents the selected current Arabic reading and qualified alternative. No issue found.",
+      "rowSha256AtCapture": "def45b1ccca56318c7265ac980a8485fad92a984077a06fcebd467672e6973e4",
+      "fullAyahEasyAtCapture": "और वह ग़ैब की बात बताने में कंजूसी करने वाले नहीं हैं।",
+      "sources": [
+        "katheer81_24",
+        "qac81_24",
+        "localJalandhari81_19_24"
+      ]
+    },
+    {
+      "ref": "81:25",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five Arabic words, every Hindi target, summary and effective popup independently read. Huwa2 now resumes the Quran rather than the preceding human referent, as Ibn Kathir explicitly confirms. Wa-ma1 is the denial, biqawl3 the nominal statement predicate including hai, shaytan4 the genitive source, and rajim5 its rejection descriptor. No negative meaning leaks into qawl. No issue found.",
+      "rowSha256AtCapture": "d90a26c1b47c4a6f4fdf90be6e6062647d4ea649548a006bd6141147226c101c",
+      "fullAyahEasyAtCapture": "और यह धुत्कारे हुए शैतान की बात नहीं है।",
+      "sources": [
+        "katheer81_25",
+        "localJalandhari81_25_29"
+      ]
+    },
+    {
+      "ref": "81:26",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Fa-ayna1 owns the separated to/kahan question, and tadhhabun2 owns the addressed plural subject and going action. Ibn Kathir explains the rhetorical turning away from clear revelation, matching the contextual note without turning the verse into merely literal travel directions. No issue found.",
+      "rowSha256AtCapture": "ccdce1c2ae7fb160720a5cf1f4126883b0a5725704c3fad8f32b65a22e88a8dd",
+      "fullAyahEasyAtCapture": "तो तुम कहाँ जा रहे हो?",
+      "sources": [
+        "katheer81_26",
+        "localJalandhari81_25_29"
+      ]
+    },
+    {
+      "ref": "81:27",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five Arabic words, every Hindi target, summary and effective popup independently read. In1 is the negative particle, not emphatic inna; with illa3 it jointly supplies exclusive hi, primary3/shared1. Huwa2 supplies only yeh, dhikr4 the reminder predicate and hai, and lilalamin5 the universal beneficiary phrase. Both particles keep distinct literal bases and the full restriction note. Ibn Kathir explains admonition for all people. No issue found.",
+      "rowSha256AtCapture": "23bacda7684910ac6c494a7df362b2b7b25cd232add384b45b3e2dd99e5779aa",
+      "fullAyahEasyAtCapture": "यह सारे जहानों के लिए नसीहत ही है।",
+      "sources": [
+        "katheer81_27",
+        "localJalandhari81_25_29"
+      ]
+    },
+    {
+      "ref": "81:28",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five Arabic words, every Hindi target, summary and effective popup independently read. Liman1 supplies the beneficiary relative, shaa2 wanting, minkum3 the addressed partitive group. An4 nominalizes the desired act and shares only chalna, primary lexical verb5; straight-path content remains solely yastaqim5. QAC explicitly parses the nominalized clause as the object and liman as apposition to the preceding universal beneficiary. Ibn Kathir explains wanting guidance. No issue found.",
+      "rowSha256AtCapture": "012f7ef133fca981d72a6b30d0d9dfbedea736508d4ebccf7b9a83b32e0acf16",
+      "fullAyahEasyAtCapture": "तुममें से उसके लिए जो सीधी राह चलना चाहे।",
+      "sources": [
+        "katheer81_28",
+        "qac81_28",
+        "localJalandhari81_25_29"
+      ]
+    },
+    {
+      "ref": "81:29",
+      "arabicWords": 8,
+      "status": "accepted",
+      "conclusion": "All eight Arabic words, every Hindi target, summary and effective popup independently read. Ma1 plus illa3 jointly yield restrictive tabhi, primary3/shared1, while tashaun2 supplies the human wishing clause. An4 has literal ki and contextual jab only as part of the full dependency condition, explicitly not a lexical time adverb. Yashaa5 is divine willing, Allah6 its subject, rabb7 the appositional description, and alamin8 its genitive. QAC directly identifies restriction, nominalized clause with omitted bi, and rabb apposition; Ibn Kathir explains human will depending on divine will. No issue found.",
+      "rowSha256AtCapture": "4cff0152725a773d2326b029e4c0ad5e721c56f13ed3820327f63b8fb82ec224",
+      "fullAyahEasyAtCapture": "और तुम तभी चाह सकते हो जब सारे जहानों का रब अल्लाह चाहे।",
+      "sources": [
+        "katheer81_29",
+        "qac81_29",
+        "localJalandhari81_25_29"
+      ]
+    },
+    {
+      "ref": "82:1",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three body Arabic words, every Hindi target, summary and effective popup independently read. The canonical four-word Bismillah prefix was directly read and the previously read shared-template SHA remains exactly the tested value, completing all twenty assigned opening words. Idha1 opens future events, sky2 and splitting3 stay separate; Ibn Kathir directly glosses infatarat as splitting. No issue found.",
+      "rowSha256AtCapture": "62d93be8c771e6bf7515dae74926c57c7825494b26a4094d0a3245e971db548c",
+      "fullAyahEasyAtCapture": "जब आसमान फट जाएगा,",
+      "sources": [
+        "katheer82_1",
+        "localJalandhari82_1_8"
+      ]
+    },
+    {
+      "ref": "82:2",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Wa-idha1, stars2 and their scattering3 remain individually linked. Ibn Kathir directly explains their falling and exact Jalandhari agrees with the scattering/falling context. No modern astronomy mechanism is added. No issue found.",
+      "rowSha256AtCapture": "da0934056e30ade7b38e846dcf2956d449e8e331dd60614469504b79f5884a5e",
+      "fullAyahEasyAtCapture": "और जब तारे बिखर जाएँगे,",
+      "sources": [
+        "katheer82_2",
+        "localJalandhari82_1_8"
+      ]
+    },
+    {
+      "ref": "82:3",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. The smoother phutkar bahenge retains the flowing result while the verb base preserves passive causation, clearly explained in its note. Ibn Kathir and exact Jalandhari describe waters flowing into one another, supporting the main without conflating this verb with the kindling reading at81:6. No issue found.",
+      "rowSha256AtCapture": "4c49c718262df609f09c748dba752f0f4e1c1d7ea37b897cf9826facc697232a",
+      "fullAyahEasyAtCapture": "और जब समंदर फूटकर बहेंगे,",
+      "sources": [
+        "katheer82_3",
+        "localJalandhari82_1_8"
+      ]
+    },
+    {
+      "ref": "82:4",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Graves2 and passive upheaval/opening3 stay separate. Ibn Kathir directly explains movement/opening of the graves so those within emerge, matching the contextual popup. Exact Jalandhari uses uprooting as well. No issue found.",
+      "rowSha256AtCapture": "47382bc8cdd2abf527bcd72bce77a8018a4e4fae74d149bed7e478900973e34a",
+      "fullAyahEasyAtCapture": "और जब क़ब्रें उखाड़ दी जाएँगी,",
+      "sources": [
+        "katheer82_4",
+        "localJalandhari82_1_8"
+      ]
+    },
+    {
+      "ref": "82:5",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five Arabic words, every Hindi target, summary and effective popup independently read. QAC explicitly calls alimat1 the conditional answer, supporting supplied tab on1. Nafs2 naturally becomes har insan. Relative ma3 owns ki and both kya occurrences; the single usne is primary4/shared5 because both coordinated perfect verbs carry the same subject. Qaddamat4 and wa-akhkharat5 retain distinct sending-ahead/leave-behind meanings. Baghawi directly records deeds, lasting good/bad practices and bequeathed wealth alternatives matching the notes. No issue found.",
+      "rowSha256AtCapture": "1955a7843ffcdc84e6c6d29c0804d59c84720da3eb178f5c6e5157871bd484a8",
+      "fullAyahEasyAtCapture": "तब हर इंसान जान लेगा कि उसने क्या आगे भेजा और क्या पीछे छोड़ा।",
+      "sources": [
+        "katheer82_5",
+        "baghawi82_5",
+        "qac82_5",
+        "localJalandhari82_1_8"
+      ]
+    },
+    {
+      "ref": "82:6",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six Arabic words, every Hindi target, summary and effective popup independently read. Vocative1 and human2 stay distinct; interrogative ma3 is the causal agent and owns kis chiz ne, while gharra-ka4 carries the deceived addressee. Bi-rabbi-ka5 supplies the disjoint reflexive possessive and about-relation; karim6 separately describes generosity/honor. The full Ibn Kathir page explicitly rejects treating generosity as an excuse for misconduct, accurately reflected in the popup. No issue found.",
+      "rowSha256AtCapture": "17b3ae59b4d8ddb4e980d7a9804aaf676249c6372564f93a25b5543203f21f0a",
+      "fullAyahEasyAtCapture": "ऐ इंसान! अपने करम वाले रब के बारे में किस चीज़ ने तुझे धोखा दिया?",
+      "sources": [
+        "katheer82_6",
+        "localJalandhari82_1_8"
+      ]
+    },
+    {
+      "ref": "82:7",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Relative alladhi1 resumes the previous Lord; creation2, proper shaping3 and balanced proportion4 remain distinct acts, each with its own addressed suffix. Exact Jalandhari explains bodily members/proportion and Ibn Kathir directly describes upright balanced form, supporting the natural qad-kathi wording. No issue found.",
+      "rowSha256AtCapture": "4dc86f27ddc8616cf89165f22ce53a09c2aab636744fc2b36d8b10e94ea621aa",
+      "fullAyahEasyAtCapture": "जिसने तुझे पैदा किया, फिर तुझे ठीक बनाया, फिर तेरी कद-काठी ठीक रखी।",
+      "sources": [
+        "katheer82_7",
+        "localJalandhari82_1_8"
+      ]
+    },
+    {
+      "ref": "82:8",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six Arabic words, every Hindi target, summary and effective popup independently read. Fi1 owns mein and attaches to rakkabaka6; ayyi2 owns jis, sura3 rup, supplementary emphatic ma4 bhi, shaa5 wishing, and rakkaba-ka6 the assembled addressed person. QAC explicitly states fi attaches to rakkabaka and ma is supplementary; Qurtubi directly records that emphatic interpretation as one valid parse. The verb base/note preserve assembling bodily form while the main uses accessible bana diya. No issue found.",
+      "rowSha256AtCapture": "edf5e41cfd47702b5d92302b67d682dbbc90e4d450336fab16839b3ab76215aa",
+      "fullAyahEasyAtCapture": "जिस भी रूप में चाहा, तुझे बना दिया।",
+      "sources": [
+        "katheer82_8",
+        "qortubi82_8",
+        "qac82_8",
+        "localJalandhari82_1_8"
+      ]
+    },
+    {
+      "ref": "82:9",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Kalla1 separately rebukes previous heedlessness, bal2 redirects to the actual denial, tukadhdhibun3 owns the plural subject/action, and bi-din4 owns the clearer work-recompense object phrase including ke/ko. Ibn Kathir directly explains denial of return, recompense and accounting; the note correctly excludes an automatic generic religion gloss. No issue found.",
+      "rowSha256AtCapture": "5cf7d520ad5c9ce287af0f5f1488adc13390ec70f365d0e489b3e2d0e4754618",
+      "fullAyahEasyAtCapture": "हरगिज़ नहीं! बल्कि तुम कामों के बदले को झुठलाते हो।",
+      "sources": [
+        "katheer82_9",
+        "localJalandhari82_9_16"
+      ]
+    },
+    {
+      "ref": "82:10",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. QAC explicitly identifies circumstantial waw and emphatic lam; exact Jalandhari also uses halanki. Wa-inna1 owns halanki plus shared beshak, primary1/shared3 with the lam of lahafizin3. Alaykum2 owns tum par and the nominal-existence hain, while the watchers noun3 remains independent. Ibn Kathir explicitly identifies these watchers as angels. No issue found.",
+      "rowSha256AtCapture": "5484155b0eb6d3e774446cec9cb099b2a92d78aadfb31d104dae88b4c4499e8c",
+      "fullAyahEasyAtCapture": "हालाँकि तुम पर बेशक निगरानी रखने वाले हैं,",
+      "sources": [
+        "katheer82_10",
+        "qac82_10",
+        "localJalandhari82_9_16"
+      ]
+    },
+    {
+      "ref": "82:11",
+      "arabicWords": 2,
+      "status": "accepted",
+      "conclusion": "Both Arabic words, every Hindi target, summary and effective popup independently read. Kiram1 gives honor and katibin2 writing; each separate wale stays with its descriptor. Ibn Kathir directly explains recording the people s deeds. The main preserves the continued attribute phrase rather than adding an unprinted separate subject. No issue found.",
+      "rowSha256AtCapture": "0b3a99e2cf2aa599b8b3c9f04bd04dcfc99e805c0244c05dac486bd80cd4be81",
+      "fullAyahEasyAtCapture": "इज़्ज़त वाले, लिखने वाले।",
+      "sources": [
+        "katheer82_11",
+        "localJalandhari82_9_16"
+      ]
+    },
+    {
+      "ref": "82:12",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Yalamun1 supplies the knowing angels subject ve and its auxiliary; tafalun3 supplies the different addressed human subject tum and doing. Relative ma2 owns both jo and resumed object use. No subject, negative or case relation leaks between the two verbs. The recording context is directly supported by Ibn Kathir and exact Jalandhari. No issue found.",
+      "rowSha256AtCapture": "a0533103b2c925914c6a58132cf8804797ee40a1a554f694a60601871174421d",
+      "fullAyahEasyAtCapture": "जो तुम करते हो, उसे वे जानते हैं।",
+      "sources": [
+        "katheer82_12",
+        "localJalandhari82_9_16"
+      ]
+    },
+    {
+      "ref": "82:13",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Inna1 and the lam of lafi3 have distinct printed emphases; abrar2 is the righteous people, lafi3 owns disjoint zarur/men honge, and naim4 independently gives clear sukh-chain. Ibn Kathir describes the righteous as obeying Allah and their coming bliss, matching the notes. No issue found.",
+      "rowSha256AtCapture": "bd974e57e810e85cd925840e00901256d4256ecfd4d84ce6713f904364d0832b",
+      "fullAyahEasyAtCapture": "बेशक नेक लोग ज़रूर सुख-चैन में होंगे।",
+      "sources": [
+        "katheer82_13",
+        "localJalandhari82_9_16"
+      ]
+    },
+    {
+      "ref": "82:14",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Wa-inna1 introduces the contrast, fujjar2 is expressed in accessible Hindi as those who do wrong, lafi3 supplies the emphatic locative predicate including honge, and jahim4 remains the blazing-fire noun. Ibn Kathir directly explains their lasting fiery punishment. No issue found.",
+      "rowSha256AtCapture": "c667ec36664e6662c87f065d81932361626e1c688c13a8a63c47686c419618c4",
+      "fullAyahEasyAtCapture": "और बेशक बुरे काम करने वाले भड़कती आग में ज़रूर होंगे।",
+      "sources": [
+        "katheer82_14",
+        "localJalandhari82_9_16"
+      ]
+    },
+    {
+      "ref": "82:15",
+      "arabicWords": 3,
+      "status": "accepted",
+      "conclusion": "All three Arabic words, every Hindi target, summary and effective popup independently read. Yaslawna-ha1 owns burning/entering the previously named fire and the resumed object, yawm2 is the day, and din3 owns the recompense genitive ke. Ibn Kathir explicitly identifies accounting, recompense and resurrection day, consistent with exact Jalandhari. No issue found.",
+      "rowSha256AtCapture": "0f2774727c209ce396b49a6ad9b58ab129bcc8795199ce0073c9323bcb4d954d",
+      "fullAyahEasyAtCapture": "बदले के दिन उसमें जलेंगे।",
+      "sources": [
+        "katheer82_15",
+        "localJalandhari82_9_16"
+      ]
+    },
+    {
+      "ref": "82:16",
+      "arabicWords": 4,
+      "status": "accepted",
+      "conclusion": "All four Arabic words, every Hindi target, summary and effective popup independently read. Wa-ma1 alone negates, hum2 supplies the preceding wrongdoers, an-ha3 the away-from fire relation, and bighaibin4 the absent/not-present predicate expressed naturally as dur ho sakenge. Ibn Kathir directly explains inability to leave that punishment even briefly. The literal absence base remains clear while the negative stays a separate word. No issue found.",
+      "rowSha256AtCapture": "ac8d2f0711f34100aed5dd21b9f4264d7623ee1f6cc8d779ca828b4906da6169",
+      "fullAyahEasyAtCapture": "और वे उससे दूर नहीं हो सकेंगे।",
+      "sources": [
+        "katheer82_16",
+        "localJalandhari82_9_16"
+      ]
+    },
+    {
+      "ref": "82:17",
+      "arabicWords": 5,
+      "status": "accepted",
+      "conclusion": "All five Arabic words, every Hindi target, summary and effective popup independently read. The outer wa-ma1 question is separate from inner ma3; adra-ka2 owns the addressed knowing relation, day4 the noun and din5 its genitive. The Hindi indirect-question linkage ki plus natural kya hai unit is consistently assigned to inner ma3 with an explicit note that no separate Arabic copula is written. QAC explicitly calls yawm the Arabic predicate of interrogative ma and the inner clause an object of adraka; this is recorded as an Arabic/Hindi question-recasting distinction, not falsely cited as ma being the Arabic predicate. Ibn Kathir explains the rhetorical magnification. No issue found.",
+      "rowSha256AtCapture": "b687381788303b90fd72f4d9ef9bd1192b7617257e43a1433fb84c90945793e1",
+      "fullAyahEasyAtCapture": "और तुम्हें क्या मालूम कि बदले का दिन क्या है?",
+      "sources": [
+        "katheer82_17",
+        "qac82_17",
+        "localJalandhari82_17_19"
+      ]
+    },
+    {
+      "ref": "82:18",
+      "arabicWords": 6,
+      "status": "accepted",
+      "conclusion": "All six Arabic words, every Hindi target, summary and effective popup independently read. Thumma1 intensifies by repeating the question, as Ibn Kathir directly states. The shifted outer ma2, adra-ka3 and inner ma4 remain separately owned; inner ma4 has the same explicitly explained Hindi ki/kya-hai question unit as17. Day5 and recompense6 stay separate, with correct genitive ka. No negative reading is introduced. No issue found.",
+      "rowSha256AtCapture": "c2cc28a907bd5d2b97cde8b71068be0ba96420ac130a0b7ed6c7bf8bf4166e01",
+      "fullAyahEasyAtCapture": "फिर तुम्हें क्या मालूम कि बदले का दिन क्या है?",
+      "sources": [
+        "katheer82_18",
+        "localJalandhari82_17_19"
+      ]
+    },
+    {
+      "ref": "82:19",
+      "arabicWords": 9,
+      "status": "accepted",
+      "conclusion": "All nine Arabic words, every Hindi target, summary and effective popup independently read. Temporal yawm1 explains the previously asked day. La2 is denial rather than prohibition; tamlik3 preserves authority/possession in its base while its contextual kar sakega follows Ibn Kathir s ability to benefit or rescue another. First nafs4 is the agent, li-nafs5 the distinct beneficiary, and shay6 the anything object. Wa-amr7 gives command, yawmidh8 time and lillah9 the possessive nominal predicate including hoga. QAC explicitly identifies the final lillah predicate relation; Ibn Kathir clarifies divine command is already true today, with none contesting it on that day. No issue found.",
+      "rowSha256AtCapture": "eb390d8e5f31d90ad4264fe2b08e9080d52fbc1e4393a489c10191cd27ba792d",
+      "fullAyahEasyAtCapture": "जिस दिन कोई इंसान किसी दूसरे के लिए कुछ भी न कर सकेगा, और हुक्म उस दिन अल्लाह का होगा।",
+      "sources": [
+        "katheer82_19",
+        "qac82_19",
+        "localJalandhari82_17_19"
+      ]
+    }
+  ],
+  "sources": {
+    "katheer78_1": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya1.html",
+    "katheer78_2": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya2.html",
+    "katheer78_3": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya3.html",
+    "katheer78_4": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya4.html",
+    "katheer78_5": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya5.html",
+    "qac78_1": "https://corpus.quran.com/grammar.jsp?chapter=78&verse=1",
+    "qortubi78_4": "https://quran.ksu.edu.sa/tafseer/qortobi/sura78-aya4.html",
+    "katheer78_6": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya6.html",
+    "katheer78_7": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya7.html",
+    "katheer78_8": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya8.html",
+    "katheer78_9": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya9.html",
+    "katheer78_10": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya10.html",
+    "katheer78_11": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya11.html",
+    "katheer78_12": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya12.html",
+    "katheer78_13": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya13.html",
+    "katheer78_14": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya14.html",
+    "katheer78_15": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya15.html",
+    "katheer78_16": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya16.html",
+    "qortubi78_13": "https://quran.ksu.edu.sa/tafseer/qortobi/sura78-aya13.html",
+    "katheer78_17": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya17.html",
+    "katheer78_18": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya18.html",
+    "katheer78_19": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya19.html",
+    "katheer78_20": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya20.html",
+    "qac78_18": "https://corpus.quran.com/grammar.jsp?chapter=78&verse=18",
+    "qac78_19": "https://corpus.quran.com/grammar.jsp?chapter=78&verse=19",
+    "localJalandhari78_17_20": "source-vault/translations/urdu_jalandhari.json; selected78:17–20 records streamed with read_urdu.py",
+    "katheer78_21": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya21.html",
+    "katheer78_22": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya22.html",
+    "katheer78_23": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya23.html",
+    "katheer78_24": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya24.html",
+    "katheer78_25": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya25.html",
+    "katheer78_26": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya26.html",
+    "qac78_25": "https://corpus.quran.com/grammar.jsp?chapter=78&verse=25",
+    "localJalandhari78_21_26": "source-vault/translations/urdu_jalandhari.json; selected78:21–26 records streamed with read_urdu.py",
+    "katheer78_27": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya27.html",
+    "katheer78_28": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya28.html",
+    "katheer78_29": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya29.html",
+    "katheer78_30": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya30.html",
+    "katheer78_31": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya31.html",
+    "katheer78_32": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya32.html",
+    "qac78_31": "https://corpus.quran.com/grammar.jsp?chapter=78&verse=31",
+    "qacMorph78_31": "https://corpus.quran.com/wordbyword.jsp?chapter=78&verse=31",
+    "localJalandhari78_27_32": "source-vault/translations/urdu_jalandhari.json; selected78:27–32 records streamed with read_urdu.py",
+    "katheer78_33": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya33.html",
+    "katheer78_34": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya34.html",
+    "katheer78_35": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya35.html",
+    "katheer78_36": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya36.html",
+    "katheer78_37": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya37.html",
+    "katheer78_38": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya38.html",
+    "katheer78_39": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya39.html",
+    "katheer78_40": "https://quran.ksu.edu.sa/tafseer/katheer/sura78-aya40.html",
+    "qac78_38": "https://corpus.quran.com/grammar.jsp?chapter=78&verse=38",
+    "qac78_39": "https://corpus.quran.com/grammar.jsp?chapter=78&verse=39",
+    "localJalandhari78_33_36": "source-vault/translations/urdu_jalandhari.json; selected78:33–36 records streamed with read_urdu.py",
+    "localJalandhari78_37_40": "source-vault/translations/urdu_jalandhari.json; selected78:37–40 records streamed with read_urdu.py",
+    "katheer79_1": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya1.html",
+    "katheer79_2": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya2.html",
+    "katheer79_3": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya3.html",
+    "katheer79_4": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya4.html",
+    "katheer79_5": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya5.html",
+    "katheer79_6": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya6.html",
+    "katheer79_7": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya7.html",
+    "katheer79_8": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya8.html",
+    "katheer79_9": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya9.html",
+    "katheer79_10": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya10.html",
+    "katheer79_11": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya11.html",
+    "katheer79_12": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya12.html",
+    "katheer79_13": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya13.html",
+    "katheer79_14": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya14.html",
+    "qortubi79_1": "https://quran.ksu.edu.sa/tafseer/qortobi/sura79-aya1.html",
+    "qortubi79_2": "https://quran.ksu.edu.sa/tafseer/qortobi/sura79-aya2.html",
+    "qortubi79_10": "https://quran.ksu.edu.sa/tafseer/qortobi/sura79-aya10.html",
+    "localJalandhari79_1_9": "source-vault/translations/urdu_jalandhari.json; selected79:1–5 and79:6–9 records streamed with read_urdu.py",
+    "localJalandhari79_10_14": "source-vault/translations/urdu_jalandhari.json; selected79:10–14 records streamed with read_urdu.py",
+    "katheer79_15": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya15.html",
+    "katheer79_16": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya16.html",
+    "katheer79_17": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya17.html",
+    "katheer79_18": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya18.html",
+    "katheer79_19": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya19.html",
+    "katheer79_20": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya20.html",
+    "katheer79_21": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya21.html",
+    "katheer79_22": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya22.html",
+    "katheer79_23": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya23.html",
+    "katheer79_24": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya24.html",
+    "katheer79_25": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya25.html",
+    "katheer79_26": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya26.html",
+    "katheer79_27": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya27.html",
+    "katheer79_28": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya28.html",
+    "katheer79_29": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya29.html",
+    "katheer79_30": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya30.html",
+    "katheer79_31": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya31.html",
+    "katheer79_32": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya32.html",
+    "katheer79_33": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya33.html",
+    "qortubi79_18": "https://quran.ksu.edu.sa/tafseer/qortobi/sura79-aya18.html",
+    "qac79_18": "https://corpus.quran.com/grammar.jsp?chapter=79&verse=18",
+    "qacMorph79_18": "https://corpus.quran.com/wordbyword.jsp?chapter=79&verse=18",
+    "localJalandhari79_15_20": "source-vault/translations/urdu_jalandhari.json; selected79:15–20 records streamed with read_urdu.py",
+    "localJalandhari79_21_26": "source-vault/translations/urdu_jalandhari.json; selected79:21–26 records streamed with read_urdu.py",
+    "localJalandhari79_27_33": "source-vault/translations/urdu_jalandhari.json; selected79:27–33 records streamed with read_urdu.py",
+    "katheer79_34": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya34.html",
+    "katheer79_35": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya35.html",
+    "katheer79_36": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya36.html",
+    "katheer79_37": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya37.html",
+    "katheer79_38": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya38.html",
+    "katheer79_39": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya39.html",
+    "katheer79_40": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya40.html",
+    "katheer79_41": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya41.html",
+    "katheer79_42": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya42.html",
+    "katheer79_43": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya43.html",
+    "katheer79_44": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya44.html",
+    "katheer79_45": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya45.html",
+    "katheer79_46": "https://quran.ksu.edu.sa/tafseer/katheer/sura79-aya46.html",
+    "qac79_39": "https://corpus.quran.com/grammar.jsp?chapter=79&verse=39",
+    "qac79_35": "https://corpus.quran.com/grammar.jsp?chapter=79&verse=35",
+    "qacMorph79_35": "https://corpus.quran.com/wordbyword.jsp?chapter=79&verse=35",
+    "qac79_46": "https://corpus.quran.com/grammar.jsp?chapter=79&verse=46",
+    "qortubi79_46": "https://quran.ksu.edu.sa/tafseer/qortobi/sura79-aya46.html",
+    "qortubi79_42": "https://quran.ksu.edu.sa/tafseer/qortobi/sura79-aya42.html",
+    "qac79_43": "https://corpus.quran.com/grammar.jsp?chapter=79&verse=43",
+    "qac79_44": "https://corpus.quran.com/grammar.jsp?chapter=79&verse=44",
+    "localJalandhari79_34_40": "source-vault/translations/urdu_jalandhari.json; selected79:34–40 records streamed with read_urdu.py",
+    "localJalandhari79_41_46": "source-vault/translations/urdu_jalandhari.json; selected79:41–46 records streamed with read_urdu.py",
+    "katheer80_1": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya1.html",
+    "katheer80_2": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya2.html",
+    "katheer80_3": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya3.html",
+    "katheer80_4": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya4.html",
+    "katheer80_5": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya5.html",
+    "katheer80_6": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya6.html",
+    "katheer80_7": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya7.html",
+    "katheer80_8": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya8.html",
+    "katheer80_9": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya9.html",
+    "katheer80_10": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya10.html",
+    "qac80_7": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=7",
+    "localJalandhari80_1_5": "source-vault/translations/urdu_jalandhari.json; selected80:1–5 records streamed with read_urdu.py",
+    "localJalandhari80_6_10": "source-vault/translations/urdu_jalandhari.json; selected80:6–10 records streamed with read_urdu.py",
+    "katheer80_11": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya11.html",
+    "katheer80_12": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya12.html",
+    "katheer80_13": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya13.html",
+    "katheer80_14": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya14.html",
+    "katheer80_15": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya15.html",
+    "katheer80_16": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya16.html",
+    "katheer80_17": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya17.html",
+    "katheer80_18": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya18.html",
+    "katheer80_19": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya19.html",
+    "baghawi80_15": "https://quran.ksu.edu.sa/tafseer/baghawy/sura80-aya15.html",
+    "baghawi80_19": "https://quran.ksu.edu.sa/tafseer/baghawy/sura80-aya19.html",
+    "qac80_17": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=17",
+    "qac80_18": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=18",
+    "qac80_19": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=19",
+    "localJalandhari80_11_16": "source-vault/translations/urdu_jalandhari.json; selected80:11–16 records streamed with read_urdu.py",
+    "localJalandhari80_17_19": "source-vault/translations/urdu_jalandhari.json; selected80:17–19 records streamed with read_urdu.py",
+    "katheer80_20": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya20.html",
+    "katheer80_21": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya21.html",
+    "katheer80_22": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya22.html",
+    "katheer80_23": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya23.html",
+    "katheer80_24": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya24.html",
+    "katheer80_25": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya25.html",
+    "katheer80_26": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya26.html",
+    "katheer80_27": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya27.html",
+    "katheer80_28": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya28.html",
+    "katheer80_29": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya29.html",
+    "katheer80_30": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya30.html",
+    "katheer80_31": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya31.html",
+    "katheer80_32": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya32.html",
+    "katheer80_33": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya33.html",
+    "katheer80_34": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya34.html",
+    "qac80_20": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=20",
+    "qac80_23": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=23",
+    "qac80_25": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=25",
+    "localJalandhari80_20_26": "source-vault/translations/urdu_jalandhari.json; exact80:20–26 records streamed with read_urdu.py",
+    "localJalandhari80_27_34": "source-vault/translations/urdu_jalandhari.json; exact80:27–34 records streamed with read_urdu.py",
+    "katheer80_35": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya35.html",
+    "katheer80_36": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya36.html",
+    "katheer80_37": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya37.html",
+    "katheer80_38": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya38.html",
+    "katheer80_39": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya39.html",
+    "katheer80_40": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya40.html",
+    "katheer80_41": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya41.html",
+    "katheer80_42": "https://quran.ksu.edu.sa/tafseer/katheer/sura80-aya42.html",
+    "qac80_37": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=37",
+    "qac80_42": "https://corpus.quran.com/grammar.jsp?chapter=80&verse=42",
+    "localJalandhari80_35_42": "source-vault/translations/urdu_jalandhari.json; exact80:35–42 records streamed with read_urdu.py",
+    "katheer81_1": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya1.html",
+    "katheer81_2": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya2.html",
+    "katheer81_3": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya3.html",
+    "katheer81_4": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya4.html",
+    "katheer81_5": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya5.html",
+    "katheer81_6": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya6.html",
+    "katheer81_7": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya7.html",
+    "katheer81_8": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya8.html",
+    "katheer81_9": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya9.html",
+    "qortubi81_6": "https://quran.ksu.edu.sa/tafseer/qortobi/sura81-aya6.html",
+    "localJalandhari81_1_9": "source-vault/translations/urdu_jalandhari.json; exact81:1–9 records streamed with read_urdu.py",
+    "katheer81_10": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya10.html",
+    "katheer81_11": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya11.html",
+    "katheer81_12": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya12.html",
+    "katheer81_13": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya13.html",
+    "katheer81_14": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya14.html",
+    "katheer81_15": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya15.html",
+    "katheer81_16": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya16.html",
+    "katheer81_17": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya17.html",
+    "katheer81_18": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya18.html",
+    "qortubi81_15": "https://quran.ksu.edu.sa/tafseer/qortobi/sura81-aya15.html",
+    "qac81_14": "https://corpus.quran.com/grammar.jsp?chapter=81&verse=14",
+    "localJalandhari81_10_18": "source-vault/translations/urdu_jalandhari.json; exact81:10–18 records streamed with read_urdu.py",
+    "katheer81_19": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya19.html",
+    "katheer81_20": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya20.html",
+    "katheer81_21": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya21.html",
+    "katheer81_22": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya22.html",
+    "katheer81_23": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya23.html",
+    "katheer81_24": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya24.html",
+    "katheer81_25": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya25.html",
+    "katheer81_26": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya26.html",
+    "katheer81_27": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya27.html",
+    "katheer81_28": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya28.html",
+    "katheer81_29": "https://quran.ksu.edu.sa/tafseer/katheer/sura81-aya29.html",
+    "qac81_24": "https://corpus.quran.com/grammar.jsp?chapter=81&verse=24",
+    "qac81_28": "https://corpus.quran.com/grammar.jsp?chapter=81&verse=28",
+    "qac81_29": "https://corpus.quran.com/grammar.jsp?chapter=81&verse=29",
+    "localJalandhari81_19_24": "source-vault/translations/urdu_jalandhari.json; exact81:19–24 records streamed with read_urdu.py",
+    "localJalandhari81_25_29": "source-vault/translations/urdu_jalandhari.json; exact81:25–29 records streamed with read_urdu.py",
+    "katheer82_1": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya1.html",
+    "katheer82_2": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya2.html",
+    "katheer82_3": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya3.html",
+    "katheer82_4": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya4.html",
+    "katheer82_5": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya5.html",
+    "katheer82_6": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya6.html",
+    "katheer82_7": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya7.html",
+    "katheer82_8": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya8.html",
+    "baghawi82_5": "https://quran.ksu.edu.sa/tafseer/baghawy/sura82-aya5.html",
+    "qortubi82_8": "https://quran.ksu.edu.sa/tafseer/qortobi/sura82-aya8.html",
+    "qac82_5": "https://corpus.quran.com/grammar.jsp?chapter=82&verse=5",
+    "qac82_8": "https://corpus.quran.com/grammar.jsp?chapter=82&verse=8",
+    "localJalandhari82_1_8": "source-vault/translations/urdu_jalandhari.json; exact82:1–8 records streamed with read_urdu.py",
+    "katheer82_9": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya9.html",
+    "katheer82_10": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya10.html",
+    "katheer82_11": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya11.html",
+    "katheer82_12": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya12.html",
+    "katheer82_13": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya13.html",
+    "katheer82_14": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya14.html",
+    "katheer82_15": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya15.html",
+    "katheer82_16": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya16.html",
+    "katheer82_17": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya17.html",
+    "katheer82_18": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya18.html",
+    "katheer82_19": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya19.html",
+    "qac82_10": "https://corpus.quran.com/grammar.jsp?chapter=82&verse=10",
+    "qac82_17": "https://corpus.quran.com/grammar.jsp?chapter=82&verse=17",
+    "qac82_19": "https://corpus.quran.com/grammar.jsp?chapter=82&verse=19",
+    "localJalandhari82_9_16": "source-vault/translations/urdu_jalandhari.json; exact82:9–16 records streamed with read_urdu.py",
+    "localJalandhari82_17_19": "source-vault/translations/urdu_jalandhari.json; exact82:17–19 records streamed with read_urdu.py"
+  },
+  "findings": [
+    {
+      "ref": "78:18",
+      "kind": "minor Hindi fluency without changing the day reference",
+      "status": "accepted and applied by root; entire source row and all six effective popups independently reread",
+      "previous": "जिस दिन सूर में फूँक मारी जाएगी, तो तुम झुंडों में आओगे।",
+      "applied": "उस दिन सूर में फूँक मारी जाएगी, तो तुम झुंडों में आओगे।",
+      "word1": {
+        "base": "दिन",
+        "context": "उस दिन",
+        "note": "previously identified Judgment Day refer-back"
+      },
+      "otherWordOwnersUnchanged": true,
+      "primaryBasis": "QAC78:18 explicitly identifies yawm as apposition to the preceding Judgment Day; exact local Jalandhari supports the previous form, so this is a fluency refinement rather than a mistranslation correction."
+    },
+    {
+      "ref": "78:25",
+      "kind": "complete discontinuous Hindi exception relation on illa",
+      "status": "accepted and applied by root; final source and all three effective popups independently reread",
+      "previousFinalKe": {
+        "primary": 3,
+        "shared": [
+          2
+        ]
+      },
+      "appliedFinalKe": {
+        "primary": 1,
+        "shared": []
+      },
+      "appliedContexts": {
+        "1": "सिवा के",
+        "2": "खौलते पानी",
+        "3": "और बहती पीप"
+      },
+      "fullTranslationUnchanged": true,
+      "reason": "सिवा…के is one exception relation; both pieces belong to illa, consistent with reviewed69:36 के सिवा, rather than treating ke as Arabic noun genitive."
+    },
+    {
+      "ref": "78:27",
+      "kind": "shared explicit plural subject retained for both Arabic verbs",
+      "status": "accepted and applied by root; final source row and all five effective popups independently reread",
+      "appliedVe": {
+        "primary": 1,
+        "shared": [
+          2,
+          4
+        ]
+      },
+      "appliedContexts": {
+        "2": "वे थे",
+        "4": "वे उम्मीद रखते"
+      },
+      "fullTranslationUnchanged": true,
+      "reason": "Both kanu and yarjun carry their own plural subject pronouns, directly confirmed by QAC morphology. Negation3 and past-tense2 stay separate."
+    },
+    {
+      "ref": "78:34",
+      "kind": "clarify cup noun versus following fullness adjective in individual popup",
+      "status": "accepted and applied by root; both final effective popups independently reread",
+      "previous": "प्याला और उसका भरा होना अगले शब्द में अलग-अलग बताए गए हैं।",
+      "applied": "प्याला इस शब्द में है; उसका लबालब भरा होना अगले शब्द से है।",
+      "fullTranslationAndOwnersUnchanged": true
+    },
+    {
+      "ref": "79:18",
+      "kind": "share the invitation s printed addressed subject with its finite purification verb",
+      "status": "accepted and applied by root; final source and all six effective popups independently reread",
+      "appliedTu": {
+        "primary": 3,
+        "shared": [
+          6
+        ]
+      },
+      "appliedWord6": {
+        "base": "तू ख़ुद पाक हो",
+        "context": "तू ख़ुद को पाक कर ले"
+      },
+      "fullTranslationUnchanged": true,
+      "reason": "The second-person finite verb tazakka6 has the same addressed person already printed in the one invitation construction; QAC morphology explicitly confirms the person and mood."
+    },
+    {
+      "ref": "79:35",
+      "kind": "shared deeds noun from ma plus the working/striving verb",
+      "status": "accepted and applied by root; final source and all five effective popups independently reread",
+      "appliedKamon": {
+        "primary": 4,
+        "shared": [
+          5
+        ]
+      },
+      "appliedKo": {
+        "primary": 4,
+        "shared": []
+      },
+      "appliedWord4Base": "जो कुछ / करने की बात",
+      "appliedWord5Context": "अपने किए हुए कामों",
+      "fullTranslationUnchanged": true,
+      "reason": "The lexical work/deeds content comes from sa a5, while ma4 supplies the relative/nominal object construction. QAC grammar and morphology differ on the formal parse; the revised note openly accommodates both."
+    },
+    {
+      "ref": "80:21",
+      "kind": "share the single printed human object with both Arabic hu suffixes",
+      "status": "accepted and applied by root; final whole row and all three effective popups independently reread",
+      "appliedUse": {
+        "primary": 2,
+        "shared": [
+          3
+        ]
+      },
+      "appliedWord3Context": "उसे फिर क़ब्र में रखवाया",
+      "fullTranslationAndPrimaryOwnerUnchanged": true,
+      "reason": "The two conjoined verbs have the same object, explicitly encoded by hu on both amatahu and fa-aqbarahu; the one printed Hindi use serves both."
+    }
+  ],
+  "blockingSemanticOrPrimaryOwnerFindings": [],
+  "fixturePaths": {
+    "literal": "/tmp/quran-review/j30-root-literal.json",
+    "notes": "/tmp/quran-review/j30-root-notes.json",
+    "reverse": "/tmp/quran-review/j30-root-reverse.json"
+  },
+  "fixtureAuthoringScript": "/tmp/quran-review/root30_fixtures.py",
+  "fixtureCheckScript": "/tmp/quran-review/check_fixtures30root.py",
+  "independentFixtureVerification": {
+    "status": "PASS",
+    "scope": "78:1–10;78:11–16;78:17–20;78:21–26;78:27–32;78:33–36;78:37–40;79:1–9;79:10–14;79:15–20;79:21–26;79:27–33;79:34–40;79:41–46;80:1–10;80:11–19;80:20–26;80:27–34;80:35–42;81:1–9;81:10–18;81:19–24;81:25–29;82:1–8;82:9–16;82:17–19",
+    "reviewedRows": 176,
+    "literalCases": 669,
+    "noteCases": 669,
+    "reverseCases": 967,
+    "fixtureAyahs": 176,
+    "effectivePipelineOrder": [
+      "refine",
+      "enrich",
+      "expanded"
+    ],
+    "checks": [
+      "independently authored complete visible highlight sets",
+      "exact expanded individual base and context",
+      "semantic note substring",
+      "unique clause-local reverse anchor including prefatory Bismillah",
+      "independently authored primary owner for every target character",
+      "all completed secondary-reviewed row snapshots unchanged"
+    ],
+    "nativeTestsRun": false,
+    "errors": []
+  },
+  "openingReview": {
+    "reviewedSurahs": [
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "actualCanonicalWordsRead": 20,
+    "canonicalWords": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ],
+    "sharedTemplateSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91",
+    "sharedRelative": "जो primary3/shared4",
+    "sharedAuxiliary": "है primary4/shared3",
+    "actualExistingNativeEvidence": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/bismillah-shared-verification.json",
+    "scopeLimit": "Prior common-template native evidence, not a new Juz30 body run.",
+    "latestCanonicalRead": "82:1 prefixed four Arabic words directly read from streamed Tanzil row; all20assigned canonical opening words now read. Shared-template links/segments/notes previously reread at81 and identical tested SHA256 verified again at82."
+  },
+  "reviewedAyahs": 176,
+  "reviewedArabicBodyWords": 669,
+  "notYetReviewed": [],
+  "fixturePreflightCorrections": [
+    {
+      "ref": "78:22",
+      "kind": "independent expected-position anchor ambiguity",
+      "oldAnchor": "लौटने का ठिकाना",
+      "newAnchor": "लौटने का",
+      "text": "का",
+      "word": 2,
+      "reason": "Old anchor also contains का inside ठिकाना; only narrowed the fixture anchor. Expected text, primary owner and strict assertion unchanged.",
+      "failureEvidence": "/tmp/quran-review/j30-root-fixture-check-through26-first-attempt.json",
+      "appDataChanged": false
+    },
+    {
+      "ref": "78:35",
+      "kind": "independent fixture anchor substring ambiguity, not a source or owner bug",
+      "oldAnchor": "बात न सुनेंगे",
+      "newAnchor": "बात न",
+      "unchangedText": "न",
+      "unchangedWord": 1,
+      "why": "The old anchor contained a second न inside सुनेंगे; both exact forward and reverse fragment uniqueness correctly rejected it. Only the anchor was narrowed.",
+      "failureEvidence": "/tmp/quran-review/j30-root-fixture-check-through78-first-attempt.json",
+      "after": "Strict preflight PASS; every assertion and expected owner retained."
+    },
+    {
+      "ref": "79:5",
+      "kind": "independent fixture anchor substring ambiguity, not a source or owner bug",
+      "oldAnchor": "कामों का",
+      "newAnchor": "का इंतज़ाम",
+      "unchangedText": "का",
+      "unchangedWord": 2,
+      "why": "Old anchor also contained का at the start of कामों; only the anchor was changed to identify the already correct case marker uniquely.",
+      "failureEvidence": "/tmp/quran-review/j30-root-fixture-check-through79-14-first-attempt.json",
+      "after": "Strict preflight PASS; expected owner and all assertions unchanged."
+    }
+  ],
+  "sourceRetrievalObservations": [
+    {
+      "ref": "78:31",
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=78&verse=31",
+      "result": "The grammar page opened successfully but contained no i‘rab analysis text. It is not cited as an explicit predicate claim. The separate morphology page was read, and the fronted predicate/case conclusion is independent Arabic analysis."
+    },
+    {
+      "ref": "79:18",
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=79&verse=18",
+      "result": "This reviewer successfully opened grammar.jsp and read its omitted sabil/path nominal parse. Root had separately encountered errors on treebank retrieval; these are different source surfaces. The Hindi desire idiom is supported by exact Jalandhari and independent analysis, not attributed as the grammar page s lexical wording. The separate morphology page explicitly calls tazakka second-person masculine singular form-V imperfect subjunctive."
+    },
+    {
+      "ref": "82:17",
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=82&verse=17",
+      "result": "QAC explicitly calls yawm the Arabic predicate and interrogative ma its subject. The Hindi kya hai unit on inner ma is an explained question-recasting alignment convention, not a claim that QAC labels ma the predicate."
+    }
+  ],
+  "scopeCompletion": {
+    "surahs": [
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "ayahs": 176,
+    "bodyWords": 669,
+    "openingWords": 20,
+    "allRowsActuallyRead": true,
+    "allEffectiveIndividualPopupsActuallyRead": true,
+    "fullJuz30NativeTestsRun": false
+  },
+  "sourceReferenceCounts": {
+    "openedPrimaryWebUrls": 224,
+    "uniqueOpenedPrimaryWebUrls": 224,
+    "boundedLocalReferences": 26
+  }
+}

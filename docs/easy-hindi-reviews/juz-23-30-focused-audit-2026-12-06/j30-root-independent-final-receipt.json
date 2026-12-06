@@ -1,0 +1,101 @@
+{
+  "status": "COMPLETE secondary reading and independent fixture preflight PASS",
+  "scope": "78:1–40;79:1–46;80:1–42;81:1–29;82:1–19",
+  "reviewedAyahs": 176,
+  "reviewedArabicBodyWords": 669,
+  "reviewedCanonicalOpeningWords": 20,
+  "perSurah": {
+    "78": {
+      "ayahs": 40,
+      "bodyWords": 173,
+      "canonicalOpeningWords": 4,
+      "allRowsCapturedAfterActualReading": true
+    },
+    "79": {
+      "ayahs": 46,
+      "bodyWords": 179,
+      "canonicalOpeningWords": 4,
+      "allRowsCapturedAfterActualReading": true
+    },
+    "80": {
+      "ayahs": 42,
+      "bodyWords": 133,
+      "canonicalOpeningWords": 4,
+      "allRowsCapturedAfterActualReading": true
+    },
+    "81": {
+      "ayahs": 29,
+      "bodyWords": 104,
+      "canonicalOpeningWords": 4,
+      "allRowsCapturedAfterActualReading": true
+    },
+    "82": {
+      "ayahs": 19,
+      "bodyWords": 80,
+      "canonicalOpeningWords": 4,
+      "allRowsCapturedAfterActualReading": true
+    }
+  },
+  "literalCases": 669,
+  "individualPopupCases": 669,
+  "independentPrimaryReverseCases": 967,
+  "resolvedSecondaryFindings": 7,
+  "unresolvedFindings": 0,
+  "primarySources": {
+    "openedPrimaryWebUrls": 224,
+    "uniqueOpenedPrimaryWebUrls": 224,
+    "boundedLocalReferences": 26
+  },
+  "productionPipelineOrder": [
+    "refine",
+    "enrich",
+    "expanded"
+  ],
+  "actualManualReadingLedger": "/tmp/quran-review/j30-reader-cross-root.json",
+  "ledgerSha256": "8fe8dfcb9bc3196292021ccf6eb4e4e72138b29783fd64afb272df3ba468435e",
+  "fixtureCheck": {
+    "status": "PASS",
+    "scope": "78:1–10;78:11–16;78:17–20;78:21–26;78:27–32;78:33–36;78:37–40;79:1–9;79:10–14;79:15–20;79:21–26;79:27–33;79:34–40;79:41–46;80:1–10;80:11–19;80:20–26;80:27–34;80:35–42;81:1–9;81:10–18;81:19–24;81:25–29;82:1–8;82:9–16;82:17–19",
+    "reviewedRows": 176,
+    "literalCases": 669,
+    "noteCases": 669,
+    "reverseCases": 967,
+    "fixtureAyahs": 176,
+    "effectivePipelineOrder": [
+      "refine",
+      "enrich",
+      "expanded"
+    ],
+    "checks": [
+      "independently authored complete visible highlight sets",
+      "exact expanded individual base and context",
+      "semantic note substring",
+      "unique clause-local reverse anchor including prefatory Bismillah",
+      "independently authored primary owner for every target character",
+      "all completed secondary-reviewed row snapshots unchanged"
+    ],
+    "nativeTestsRun": false,
+    "errors": []
+  },
+  "currentSourceFileSha256": {
+    "/tmp/quran-app-advance/source-vault/easy-hindi/surah-078.json": "f22b8aaf44fdafa16b2f5483a6744cfd988ad9ae059c35389145108b7498e0b5",
+    "/tmp/quran-app-advance/source-vault/easy-hindi/surah-079.json": "63579570f54edcd677abcfc38582505c2d775f0ec32847ecb6f319cd850db204",
+    "/tmp/quran-app-advance/source-vault/easy-hindi/surah-080.json": "28e1142f99299b043dc9bfadd4484c3d47a03bbb061672c584f2c1347ade1d34",
+    "/tmp/quran-app-advance/source-vault/easy-hindi/surah-081.json": "ce8bd8a12534493bc4fb20e73db49261468282988eb28e8686b349ec566b2e74",
+    "/tmp/quran-app-advance/source-vault/easy-hindi/surah-082.json": "d7b97dfce2b2334280242c3858d12bb3f589a5343d410e691e38506f63ab1f1a"
+  },
+  "fixtureSha256": {
+    "/tmp/quran-review/j30-root-literal.json": "ff2d3c5e65a487b631933a6bb69773a9b5afa647852227d95e329b301f0a0456",
+    "/tmp/quran-review/j30-root-notes.json": "e9ddb3ff97db794cdeebf1e8f92661c116cdbd985ba1233097c9a85a9a7fa0d9",
+    "/tmp/quran-review/j30-root-reverse.json": "69ff1d7c1efa32be3fd19eb82e67ba4c2ffb2819e503e213d439f1d38e18985a"
+  },
+  "handAuthoringScriptSha256": "3e8c99a1a087985aebe260084e5a5b813156b12425fba25f35c6521e6d765db9",
+  "snapshotRecorderSha256": "82c56e40feb02db89766e738b40105c4b71307acdda8e91fd2e15e9cc7a3acb6",
+  "nativeTestsRunForJuz30": false,
+  "nativeStatus": "PENDING root final freeze and explicit run authorization",
+  "limits": [
+    "These are independent manually authored semantic oracles; scripts only check those expectations and unchanged row snapshots.",
+    "The 967 reverse cases are selected independently authored primary-owner expectations; whole-reader traversal belongs to the pending native run.",
+    "No claim of a new semantic review of prior juz1–22 or of testing every screen pixel."
+  ]
+}

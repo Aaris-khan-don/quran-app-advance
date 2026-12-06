@@ -1,0 +1,844 @@
+{
+  "status": "VERIFIED_IN_FINAL_FRESH_82_METHOD_RUN",
+  "snapshotBaseCommit": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+  "readerTestSourceSha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b",
+  "methodCount": 82,
+  "descriptions": "Behavioral scope descriptions independent of expected fixture content; all82 listed methods executed exactly once in the linked final fresh run with zero failures/errors/skips.",
+  "sdk": 35,
+  "priorScope": {
+    "juzRange": [
+      1,
+      22
+    ],
+    "dedicatedCompleteTraversalMethods": 19,
+    "ayahs": 3732,
+    "arabicBodyWordsPerWidth": 56890,
+    "openingWordsPerWidth": 136,
+    "currentlyLinkedHindiTokenTargetsPerWidthCollapsed": 122539,
+    "additionalExpandedHindiTargetsPerWidthInJuz17To20": 21485,
+    "meaningfulUnlinkedHindiSegmentsSkippedByLegacyScopes": 256,
+    "newSemanticAuditClaimed": false
+  },
+  "limits": [
+    "Coordinates are word/token-center taps plus specified boundary probes; not every glyph, pixel, font size or device.",
+    "Some legacy Hindi fragments remain unlinked; they are inventoried without claiming review or repair.",
+    "Data-consistency traversal is distinct from independent semantic review and authored literal regression."
+  ],
+  "methods": [
+    {
+      "method": "productionTapsForEveryJuzElevenAndTwelveWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        11,
+        12
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "regressionTapsForJuzSeventeenThroughTwenty",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "juzFourReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+      "kind": "focused_reviewed_meaning_or_literal_regression",
+      "description": "Selected previously reviewed exact Hindi selections or visible base/context/note expectations; this is focused regression coverage, not another complete semantic audit."
+    },
+    {
+      "method": "juzTwentyOneAndTwentyTwoSelectReviewedHindiWords",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "juzFiveAdjacentHindiPartsAndHoldKeepExactTargets",
+      "kind": "targeted_hindi_boundary_tap_and_hold",
+      "description": "Focused short or adjacent Hindi-fragment tap/hold regression, with exact Arabic ownership and layout/state assertions."
+    },
+    {
+      "method": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+      "kind": "focused_reviewed_meaning_or_literal_regression",
+      "description": "Selected previously reviewed exact Hindi selections or visible base/context/note expectations; this is focused regression coverage, not another complete semantic audit."
+    },
+    {
+      "method": "productionTapsForEveryJuzSixWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        6
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "productionTapAndLinkedSpansForEveryJuzOneWordAtNarrowWidth",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        1
+      ],
+      "widthsPx": [
+        360
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "surahSajdahKeepsNaturalIsmeinWithSeparateReverseTapTargets",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "juzFiveRoutingKeepsNeighboringRangesUnchanged",
+      "kind": "route_scope_assertion",
+      "description": "Checks configured Hindi hit-testing route on selected boundary references; this method alone is not a full touch traversal."
+    },
+    {
+      "method": "productionTapsForEveryJuzEightWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        8
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "reviewedJuzSixLiteralTargetsKeepCompleteContext",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "productionTapsForEveryJuzNineteenWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        19
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "productionTapsForEveryJuzFifteenAndSixteenWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        15,
+        16
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "productionTapAndLinkedSpansForEveryJuzTwentyToThirtyWordAtNarrowWidth",
+      "kind": "complete_arabic_traversal_only",
+      "description": "Additional full-scope Arabic body/opening taps and corresponding Hindi spans/notes. This broad method does not perform Hindi-to-Arabic touches.",
+      "juzRange": [
+        20,
+        30
+      ],
+      "widthsPx": [
+        360
+      ]
+    },
+    {
+      "method": "reviewedBaseMeaningsAndOriginalNotesStayVisible",
+      "kind": "focused_reviewed_meaning_or_literal_regression",
+      "description": "Selected previously reviewed exact Hindi selections or visible base/context/note expectations; this is focused regression coverage, not another complete semantic audit."
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentyEightWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        28
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+      "kind": "independent_reviewed_literal_regression",
+      "description": "Reviewer-authored exact Hindi character selections, with at least one case in every target juz. Case text is independent of runtime link decoding.",
+      "juzRange": [
+        23,
+        30
+      ],
+      "widthsPx": [
+        360,
+        510
+      ]
+    },
+    {
+      "method": "finalGlyphOfFirstFatihaWordSelectsTheWordAndWhitespaceDoesNot",
+      "kind": "targeted_glyph_boundary",
+      "description": "Focused final-glyph and neighboring whitespace behavior; not every glyph or every pixel in the Quran."
+    },
+    {
+      "method": "productionTapAndLinkedSpansForEveryJuzTenToTwentyBodyAndOpeningWord",
+      "kind": "complete_arabic_traversal_only",
+      "description": "Additional full-scope Arabic body/opening taps and corresponding Hindi spans/notes. This broad method does not perform Hindi-to-Arabic touches.",
+      "juzRange": [
+        10,
+        20
+      ],
+      "widthsPx": [
+        510
+      ]
+    },
+    {
+      "method": "productionTapAndLinkedSpansForEveryJuzTwentyToThirtyBodyAndOpeningWord",
+      "kind": "complete_arabic_traversal_only",
+      "description": "Additional full-scope Arabic body/opening taps and corresponding Hindi spans/notes. This broad method does not perform Hindi-to-Arabic touches.",
+      "juzRange": [
+        20,
+        30
+      ],
+      "widthsPx": [
+        510
+      ]
+    },
+    {
+      "method": "firstTenParasFollowupPhrasesHighlightOnlyTheirMeaning",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "productionTapsForEveryJuzTenWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        10
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "juzThreeAdjacentHindiPartsAndHoldKeepExactTargets",
+      "kind": "targeted_hindi_boundary_tap_and_hold",
+      "description": "Focused short or adjacent Hindi-fragment tap/hold regression, with exact Arabic ownership and layout/state assertions."
+    },
+    {
+      "method": "juzTenToTwentyFollowupKeepsCompletePredicatesAndSharedWords",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "reviewedJuzFourLiteralTargetsKeepCompleteContext",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "reviewedOpeningBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "kind": "independent_opening_four_word_meanings_and_taps",
+      "description": "All five openings in surahs37–41: exact independent four-word Hindi fragments, meanings and notes; every Hindi token and explicit shared jo/hai primary owners; tap/hold in both layouts at360/510px."
+    },
+    {
+      "method": "juzSevenSelectsPreciseHindiPhrases",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "juzTenSelectsPreciseHindiPhrases",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "productionTapsForEveryJuzThirtyWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        30
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "productionTapsForEveryJuzTwoWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        2
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "juzElevenAndTwelveSelectPreciseHindiPhrases",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "sharedExactFragmentsKeepArabicMeaningNotesAndHindiReverseTarget",
+      "kind": "targeted_phrase_member_and_shared_owner",
+      "description": "Focused grouped/shared-word behavior, individual word meanings or notes and exact highlighted member; not an exhaustive scope review."
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentyOneAndTwentyTwoWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        21,
+        22
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "juzTwentyOneAndTwentyTwoUsePreciseHindiTouchesWithinTanzilBoundaries",
+      "kind": "route_scope_assertion",
+      "description": "Checks configured Hindi hit-testing route on selected boundary references; this method alone is not a full touch traversal."
+    },
+    {
+      "method": "juzSixShortHindiWordTapAndHoldKeepExactTargets",
+      "kind": "targeted_hindi_boundary_tap_and_hold",
+      "description": "Focused short or adjacent Hindi-fragment tap/hold regression, with exact Arabic ownership and layout/state assertions."
+    },
+    {
+      "method": "juzNineSelectsPreciseHindiPhrases",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "arabicMemberNotesSurviveHindiSelectionAndKeepTheGroupNote",
+      "kind": "targeted_phrase_member_and_shared_owner",
+      "description": "Focused grouped/shared-word behavior, individual word meanings or notes and exact highlighted member; not an exhaustive scope review."
+    },
+    {
+      "method": "productionTapAndLinkedSpansForEveryJuzOneWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        1
+      ],
+      "widthsPx": [
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "surahSajdahGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline",
+      "kind": "targeted_phrase_member_and_shared_owner",
+      "description": "Focused grouped/shared-word behavior, individual word meanings or notes and exact highlighted member; not an exhaustive scope review."
+    },
+    {
+      "method": "reviewedJuzTenToTwentyPhrasesKeepCompleteMeanings",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "openingBismillahAndAyahBodyKeepTheirExactIdentities",
+      "kind": "targeted_opening_identity",
+      "description": "Focused opening/body word identity and separate line placement in2:1."
+    },
+    {
+      "method": "reviewedJuzTwoPhrasesSelectTheirHindiWords",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "juzTwentyThreeAndFourReviewedWordMeaningsAreVisibleAtBothWidths",
+      "kind": "independent_visible_base_context_note",
+      "description": "All83 preserved Juz23–24 note fixtures: visible nonempty individual base/context meaning and contextual note after actual Arabic taps at360/510px."
+    },
+    {
+      "method": "surahLuqmanKeepsNaturalIsmeinWithSeparateReverseTapTargets",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "juzTwentyThreeShortHindiTapAndHoldKeepExactTarget",
+      "kind": "targeted_hindi_boundary_tap_and_hold",
+      "description": "Focused short or adjacent Hindi-fragment tap/hold regression, with exact Arabic ownership and layout/state assertions."
+    },
+    {
+      "method": "juzSixReviewedBaseMeaningsAndNotesStayVisible",
+      "kind": "focused_reviewed_meaning_or_literal_regression",
+      "description": "Selected previously reviewed exact Hindi selections or visible base/context/note expectations; this is focused regression coverage, not another complete semantic audit."
+    },
+    {
+      "method": "productionTapsForEveryJuzFiveWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        5
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "juzSeventeenToTwentyTouchScopePreservesReviewedNeighboringParas",
+      "kind": "route_scope_assertion",
+      "description": "Checks configured Hindi hit-testing route on selected boundary references; this method alone is not a full touch traversal."
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentyWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        20
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentyFiveWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        25
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "productionTapsForEveryJuzThirteenAndFourteenWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        13,
+        14
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "juzThreeReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+      "kind": "focused_reviewed_meaning_or_literal_regression",
+      "description": "Selected previously reviewed exact Hindi selections or visible base/context/note expectations; this is focused regression coverage, not another complete semantic audit."
+    },
+    {
+      "method": "productionTapsForEveryJuzThreeWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        3
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "productionTapsForEveryJuzSevenWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        7
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "juzTwentyThreeAndFourIndependentHindiReverseTargetsAtBothWidths",
+      "kind": "independent_primary_reverse_owner",
+      "description": "Both preserved Juz23–24 reverse fixtures: independently authored primary Arabic identity, fresh callbacks, exact fragments and tap/hold in both Hindi layouts at360/510px."
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentyThreeWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        23
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "surahLuqmanGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline",
+      "kind": "targeted_phrase_member_and_shared_owner",
+      "description": "Focused grouped/shared-word behavior, individual word meanings or notes and exact highlighted member; not an exhaustive scope review."
+    },
+    {
+      "method": "malformedSharedOwnersAreRejectedByProductionParser",
+      "kind": "parser_validation",
+      "description": "Malformed shared-owner arrays must be rejected by the production parser; no UI coverage claim."
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentySevenWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        27
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "juzThirteenAndFourteenSelectPreciseHindiPhrases",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "productionTapsForEveryJuzNineWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        9
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "reviewedJuzOneLiteralTargetsKeepCompleteContext",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "reviewedLiteralPhraseOraclesRetainEveryMeaningWord",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord",
+      "kind": "complete_arabic_traversal_only",
+      "description": "Additional full-scope Arabic body/opening taps and corresponding Hindi spans/notes. This broad method does not perform Hindi-to-Arabic touches.",
+      "juzRange": [
+        1,
+        10
+      ],
+      "widthsPx": [
+        510
+      ]
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentyNineWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        29
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "productionTapsForEveryJuzFourWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        4
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": false
+    },
+    {
+      "method": "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths",
+      "kind": "independent_visible_meaning_note_regression",
+      "description": "Reviewer-authored base/context/note expectations must match the actual selected popup, including visible separate base meaning when different.",
+      "juzRange": [
+        23,
+        30
+      ],
+      "widthsPx": [
+        360,
+        510
+      ]
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentySixWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        26
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "productionTapsForEveryJuzTwentyFourWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        24
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "juzFourHindiBoundaryTapsAndHoldKeepExactTargets",
+      "kind": "targeted_hindi_boundary_tap_and_hold",
+      "description": "Focused short or adjacent Hindi-fragment tap/hold regression, with exact Arabic ownership and layout/state assertions."
+    },
+    {
+      "method": "productionTapsForEveryJuzSeventeenWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        17
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "reviewedJuzFiveLiteralTargetsKeepCompleteContext",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "kind": "all_short_surah_openings",
+      "description": "All48 surahs67–114: exact four opening Arabic IDs, unchanged meanings/notes and independently authored disjoint forward sets. Every primary Hindi token is tapped; previous first-token holds and the shared final copula hold are checked with fresh callbacks, clear state, exact Arabic/Hindi highlights and pin state. Jo remains primary3/shared4; hai remains primary4/shared3. Both widths and collapsed/expanded layouts.",
+      "surahRange": [
+        67,
+        114
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "layouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "widthLayoutInstances": 192,
+      "arabicTaps": 768,
+      "freshHindiTapHold": 3264,
+      "explicitJoHaiTapHold": 768,
+      "targetedVerification": "bismillah-shared-verification.json"
+    },
+    {
+      "method": "juzSeventeenToTwentyIndependentMeaningsAndHindiHolds",
+      "kind": "independent_reviewed_fixture_regression",
+      "description": "Selected reviewer-authored literal/base/context/note examples, reverse-primary expectations and tap/hold checks in collapsed/expanded layouts. Expectations are compared with rendered state.",
+      "juzRange": [
+        17,
+        20
+      ],
+      "widthsPx": [
+        360,
+        510
+      ]
+    },
+    {
+      "method": "juzTwentyThreeAndFourReviewedLiteralTargetsStayExactAtBothWidths",
+      "kind": "independent_reviewed_literal_selection",
+      "description": "All443 preserved Juz23–24 authored literal cases, scoped against Tanzil juz boundaries, with exact selected Hindi characters after actual Arabic taps at360/510px."
+    },
+    {
+      "method": "juzFifteenAndSixteenSelectPreciseHindiPhrases",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "productionTapsForEveryJuzEighteenWord",
+      "kind": "complete_arabic_and_linked_hindi_traversal",
+      "description": "Every canonical Arabic body/opening word is tapped and its exact ID, visibly underlined Arabic character positions, painted Hindi spans, popup meaning and note checked. Every linked Hindi token receives a fresh MotionEvent callback and exact Arabic/Hindi painted-selection assertions.",
+      "juz": [
+        18
+      ],
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "rejectsMeaningfulUnlinkedHindi": true
+    },
+    {
+      "method": "juzEightSelectsPreciseHindiPhrases",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "reviewedJuzThreeLiteralTargetsKeepCompleteContext",
+      "kind": "focused_reviewed_literal_regression",
+      "description": "Selected previously reviewed exact Hindi character/fragment expectations from authored literals; supplements the separate complete traversals."
+    },
+    {
+      "method": "juzFiveReviewedMeaningsStayVisibleOnTheirExactWords",
+      "kind": "focused_reviewed_meaning_or_literal_regression",
+      "description": "Selected previously reviewed exact Hindi selections or visible base/context/note expectations; this is focused regression coverage, not another complete semantic audit."
+    },
+    {
+      "method": "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+      "kind": "independent_primary_hindi_reverse_regression",
+      "description": "Reviewer-authored primary Arabic word IDs are checked through fresh Hindi tap/hold callbacks with cleared state in collapsed and expanded layouts. Expected IDs are never inferred from production span ownership. Includes opening Bismillah in first-ayah layouts.",
+      "juzRange": [
+        23,
+        30
+      ],
+      "widthsPx": [
+        360,
+        510
+      ]
+    }
+  ],
+  "traversalPaintingAssertions": "Every Hindi reverse token and Arabic forward target compare exact Arabic character positions plus exact selected Hindi fragments; legitimate phrase groups handled explicitly.",
+  "historicalPreIntegrationMap": "coverage-map-pre-integration78.json",
+  "finalRunEvidence": "final-reader-attempt-2-verification.json"
+}

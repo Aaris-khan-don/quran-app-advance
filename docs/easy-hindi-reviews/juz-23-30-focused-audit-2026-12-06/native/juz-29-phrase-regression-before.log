@@ -1,0 +1,14 @@
+.............E...............................................
+======================================================================
+ERROR: test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (__main__.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/quran-app-advance/tools/test_easy_hindi_validation.py", line 498, in test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word
+    self.assertEqual(token['meaningScope'], 'aligned_phrase')
+                     ~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'meaningScope'
+
+----------------------------------------------------------------------
+Ran 61 tests in 7.604s
+
+FAILED (errors=1)

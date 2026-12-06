@@ -1,0 +1,7831 @@
+{
+  "reviewer": "semantic_b",
+  "juz": 28,
+  "scope": [
+    "63:1–63:11",
+    "64:1–64:18",
+    "65:1–65:12",
+    "66:1–66:12"
+  ],
+  "check": "Independent primary targets and one unique clause-local anchor checked in source, enriched/refined and expanded data.",
+  "reverseCases": 216,
+  "sourceSha256": {
+    "63": "64c56c581cd4c983c5903599bf5885b99de9306ebe409a6ea23a7afbfd30c5be",
+    "64": "2e83d804ade0a72aea6f2efbd9ede088ee5b08728d861e71b4d4f74e5a5114d7",
+    "65": "9f92eeb50d7384f78c51832ddd0d8d09376db7b2cc24ee314acf60f6289a4524",
+    "66": "44b932179b4441e7f07fe430dd8d8549b72de6ad5e2aabb26cf0cbd3eeaa6542"
+  },
+  "status": "PASS",
+  "errors": [],
+  "cases": [
+    {
+      "caseIndex": 0,
+      "ref": "63:1",
+      "anchor": "कि आप ज़रूर",
+      "text": "कि",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 1,
+      "ref": "63:1",
+      "anchor": "कि आप ज़रूर",
+      "text": "ज़रूर",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 2,
+      "ref": "63:1",
+      "anchor": "अल्लाह के रसूल हैं",
+      "text": "हैं",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 3,
+      "ref": "63:1",
+      "anchor": "कि तुम ज़रूर",
+      "text": "ज़रूर",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 4,
+      "ref": "63:1",
+      "anchor": "कि मुनाफ़िक़ ज़रूर",
+      "text": "ज़रूर",
+      "word": 17,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 5,
+      "ref": "63:2",
+      "anchor": "अपनी क़समों को",
+      "text": "को",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 6,
+      "ref": "63:2",
+      "anchor": "वे जो करते थे",
+      "text": "वे",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 7,
+      "ref": "63:2",
+      "anchor": "वे जो करते थे",
+      "text": "थे",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 8,
+      "ref": "63:2",
+      "anchor": "वे जो करते थे",
+      "text": "करते",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 9,
+      "ref": "63:3",
+      "anchor": "वे ईमान लाए",
+      "text": "वे",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 10,
+      "ref": "63:3",
+      "anchor": "फिर उन्होंने इनकार किया",
+      "text": "उन्होंने",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 11,
+      "ref": "63:3",
+      "anchor": "उनके दिलों पर मुहर",
+      "text": "पर",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 12,
+      "ref": "63:3",
+      "anchor": "इसलिए वे समझते",
+      "text": "वे",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 13,
+      "ref": "63:4",
+      "anchor": "टेक लगाकर रखी हुई लकड़ियाँ",
+      "text": "टेक",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 14,
+      "ref": "63:4",
+      "anchor": "अपने ख़िलाफ़ समझते",
+      "text": "ख़िलाफ़",
+      "word": 15,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            12,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            12,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            12,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 15,
+      "ref": "63:4",
+      "anchor": "अल्लाह उन्हें बर्बाद करे",
+      "text": "बर्बाद",
+      "word": 19,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            12,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 5,
+          "wordRange": [
+            19,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 5,
+          "wordRange": [
+            19,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 16,
+      "ref": "63:4",
+      "anchor": "ये कैसे बहकाए जाते हैं",
+      "text": "कैसे",
+      "word": 21,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            12,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 6,
+          "wordRange": [
+            21,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 6,
+          "wordRange": [
+            21,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 17,
+      "ref": "63:5",
+      "anchor": "उनसे कहा जाता है",
+      "text": "उनसे",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 18,
+      "ref": "63:5",
+      "anchor": "तो वे अपने सिर",
+      "text": "तो",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 19,
+      "ref": "63:5",
+      "anchor": "जबकि वे घमंड",
+      "text": "जबकि",
+      "word": 13,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 20,
+      "ref": "63:6",
+      "anchor": "बराबर है कि तुम",
+      "text": "कि",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 21,
+      "ref": "63:6",
+      "anchor": "बराबर है कि तुम",
+      "text": "तुम",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 22,
+      "ref": "63:6",
+      "anchor": "माफ़ी न माँगो",
+      "text": "न",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 23,
+      "ref": "63:6",
+      "anchor": "माफ़ी न माँगो",
+      "text": "माँगो",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 24,
+      "ref": "63:6",
+      "anchor": "अल्लाह उन्हें हरगिज़",
+      "text": "उन्हें",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 25,
+      "ref": "63:7",
+      "anchor": "उन पर खर्च",
+      "text": "उन",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 26,
+      "ref": "63:7",
+      "anchor": "उन पर खर्च",
+      "text": "पर",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 27,
+      "ref": "63:7",
+      "anchor": "खर्च मत करो",
+      "text": "मत",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 28,
+      "ref": "63:7",
+      "anchor": "आसमानों और ज़मीन के ख़ज़ाने",
+      "text": "के",
+      "word": 16,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 29,
+      "ref": "63:7",
+      "anchor": "अल्लाह ही के हैं",
+      "text": "हैं",
+      "word": 13,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 30,
+      "ref": "63:8",
+      "anchor": "ज़लील को वहाँ से",
+      "text": "को",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 31,
+      "ref": "63:8",
+      "anchor": "वहाँ से ज़रूर",
+      "text": "से",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 32,
+      "ref": "63:8",
+      "anchor": "वहाँ से ज़रूर",
+      "text": "ज़रूर",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 33,
+      "ref": "63:8",
+      "anchor": "और ईमान वालों की है",
+      "text": "है",
+      "word": 13,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 34,
+      "ref": "63:9",
+      "anchor": "ऐ ईमान वालो",
+      "text": "ईमान",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 35,
+      "ref": "63:9",
+      "anchor": "ऐ ईमान वालो",
+      "text": "वालो",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 36,
+      "ref": "63:9",
+      "anchor": "याद से दूर न",
+      "text": "से",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 37,
+      "ref": "63:9",
+      "anchor": "दूर न कर दे",
+      "text": "न",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 38,
+      "ref": "63:9",
+      "anchor": "और न तुम्हारी औलाद",
+      "text": "न",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 39,
+      "ref": "63:10",
+      "anchor": "उसमें से खर्च करो",
+      "text": "उस",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 40,
+      "ref": "63:10",
+      "anchor": "उसमें से खर्च करो",
+      "text": "में",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 41,
+      "ref": "63:10",
+      "anchor": "उसमें से खर्च करो",
+      "text": "से",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 42,
+      "ref": "63:10",
+      "anchor": "इससे पहले कि",
+      "text": "इस",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 43,
+      "ref": "63:10",
+      "anchor": "इससे पहले कि",
+      "text": "से",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 44,
+      "ref": "63:10",
+      "anchor": "इससे पहले कि",
+      "text": "पहले",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 45,
+      "ref": "63:10",
+      "anchor": "इससे पहले कि",
+      "text": "कि",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 46,
+      "ref": "63:10",
+      "anchor": "थोड़े और वक़्त",
+      "text": "थोड़े",
+      "word": 17,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 47,
+      "ref": "63:10",
+      "anchor": "थोड़े और वक़्त",
+      "text": "और",
+      "word": 14,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 48,
+      "ref": "63:10",
+      "anchor": "तो मैं दान दूँ",
+      "text": "मैं",
+      "word": 18,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 49,
+      "ref": "63:10",
+      "anchor": "नेक लोगों में से हो",
+      "text": "में से",
+      "word": 20,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 50,
+      "ref": "63:11",
+      "anchor": "किसी जान को मोहलत",
+      "text": "को",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 51,
+      "ref": "63:11",
+      "anchor": "तुम जो करते हो उसकी",
+      "text": "तुम",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 52,
+      "ref": "63:11",
+      "anchor": "तुम जो करते हो उसकी",
+      "text": "जो",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 53,
+      "ref": "63:11",
+      "anchor": "तुम जो करते हो उसकी",
+      "text": "उसकी",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 54,
+      "ref": "64:1",
+      "anchor": "बादशाही उसी की है",
+      "text": "है",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 55,
+      "ref": "64:1",
+      "anchor": "उसी की तारीफ़ है",
+      "text": "है",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 56,
+      "ref": "64:1",
+      "anchor": "उसी की तारीफ़ है",
+      "text": "तारीफ़",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 57,
+      "ref": "64:2",
+      "anchor": "तुममें कोई इनकार",
+      "text": "कोई",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 58,
+      "ref": "64:2",
+      "anchor": "तुममें कोई ईमान",
+      "text": "कोई",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 59,
+      "ref": "64:2",
+      "anchor": "इनकार करने वाला है",
+      "text": "है",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 60,
+      "ref": "64:2",
+      "anchor": "तुम जो करते हो उसे",
+      "text": "उसे",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 61,
+      "ref": "64:3",
+      "anchor": "आसमानों और ज़मीन को",
+      "text": "को",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 62,
+      "ref": "64:3",
+      "anchor": "साथ उसने पैदा किया",
+      "text": "उसने",
+      "word": 1,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 63,
+      "ref": "64:4",
+      "anchor": "वह जानता है",
+      "text": "वह",
+      "word": 1,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 64,
+      "ref": "64:4",
+      "anchor": "जो तुम छिपाते",
+      "text": "तुम",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 65,
+      "ref": "64:4",
+      "anchor": "दिलों की बातें",
+      "text": "दिलों",
+      "word": 14,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 66,
+      "ref": "64:4",
+      "anchor": "दिलों की बातें",
+      "text": "बातें",
+      "word": 13,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 67,
+      "ref": "64:5",
+      "anchor": "जिन्होंने पहले इनकार",
+      "text": "पहले",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 68,
+      "ref": "64:6",
+      "anchor": "उनके पास आते थे",
+      "text": "आते",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 69,
+      "ref": "64:6",
+      "anchor": "उनके पास आते थे",
+      "text": "थे",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 70,
+      "ref": "64:6",
+      "anchor": "फिर उन्होंने इनकार किया",
+      "text": "उन्होंने",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 71,
+      "ref": "64:6",
+      "anchor": "अल्लाह उनका मोहताज नहीं था",
+      "text": "उनका",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 72,
+      "ref": "64:6",
+      "anchor": "हर तारीफ़ के लायक़ है",
+      "text": "है",
+      "word": 16,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            14,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            14,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 73,
+      "ref": "64:7",
+      "anchor": "जिन्होंने इनकार किया, उन्होंने दावा",
+      "text": "उन्होंने",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 74,
+      "ref": "64:7",
+      "anchor": "जो तुमने किया, वह तुम्हें",
+      "text": "वह",
+      "word": 13,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 75,
+      "ref": "64:7",
+      "anchor": "वह तुम्हें ज़रूर बताया जाएगा",
+      "text": "तुम्हें",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 76,
+      "ref": "64:7",
+      "anchor": "अल्लाह के लिए आसान",
+      "text": "के लिए",
+      "word": 16,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            15,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            15,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 77,
+      "ref": "64:8",
+      "anchor": "उस रोशनी पर ईमान",
+      "text": "पर",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 78,
+      "ref": "64:8",
+      "anchor": "उस रोशनी पर ईमान",
+      "text": "रोशनी",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 79,
+      "ref": "64:8",
+      "anchor": "जो हमने उतारी है",
+      "text": "उतारी",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 80,
+      "ref": "64:8",
+      "anchor": "तुम जो करते हो उसकी",
+      "text": "उसकी",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 81,
+      "ref": "64:9",
+      "anchor": "घाटे और फ़ायदे का दिन",
+      "text": "फ़ायदे",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 82,
+      "ref": "64:9",
+      "anchor": "वे उनमें हमेशा रहेंगे",
+      "text": "वे",
+      "word": 22,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            22,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            22,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 83,
+      "ref": "64:9",
+      "anchor": "वे उनमें हमेशा रहेंगे",
+      "text": "हमेशा",
+      "word": 24,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            22,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            22,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 84,
+      "ref": "64:9",
+      "anchor": "जिनके नीचे से नहरें",
+      "text": "से",
+      "word": 19,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            8,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 85,
+      "ref": "64:10",
+      "anchor": "लौटने की जगह है",
+      "text": "है",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 86,
+      "ref": "64:10",
+      "anchor": "लौटने की जगह है",
+      "text": "जगह",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 87,
+      "ref": "64:11",
+      "anchor": "कोई मुसीबत नहीं",
+      "text": "कोई",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 88,
+      "ref": "64:11",
+      "anchor": "कोई मुसीबत नहीं",
+      "text": "मुसीबत",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 89,
+      "ref": "64:11",
+      "anchor": "हर चीज़ को खूब",
+      "text": "को",
+      "word": 14,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            13,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            13,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 90,
+      "ref": "64:12",
+      "anchor": "रसूल का हुक्म",
+      "text": "का",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            4
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            4
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 91,
+      "ref": "64:12",
+      "anchor": "हमारे रसूल के ज़िम्मे",
+      "text": "के ज़िम्मे",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            5,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            5,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 92,
+      "ref": "64:13",
+      "anchor": "उसके सिवा कोई",
+      "text": "उसके",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 93,
+      "ref": "64:13",
+      "anchor": "उसके सिवा कोई",
+      "text": "सिवा",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 94,
+      "ref": "64:13",
+      "anchor": "माबूद नहीं है",
+      "text": "है",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 95,
+      "ref": "64:14",
+      "anchor": "ऐ ईमान वालो",
+      "text": "ईमान",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 96,
+      "ref": "64:14",
+      "anchor": "ऐ ईमान वालो",
+      "text": "वालो",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 97,
+      "ref": "64:14",
+      "anchor": "तुम्हारी बीवियों और औलाद",
+      "text": "तुम्हारी",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 98,
+      "ref": "64:14",
+      "anchor": "अगर तुम माफ़ करो",
+      "text": "तुम",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 99,
+      "ref": "64:14",
+      "anchor": "बात को जाने दो",
+      "text": "को",
+      "word": 13,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 100,
+      "ref": "64:14",
+      "anchor": "बहुत रहम करने वाला है",
+      "text": "है",
+      "word": 18,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 101,
+      "ref": "64:15",
+      "anchor": "बहुत बड़ा इनाम है",
+      "text": "इनाम",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            5,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            5,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 102,
+      "ref": "64:15",
+      "anchor": "बहुत बड़ा इनाम है",
+      "text": "है",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            5,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            5,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 103,
+      "ref": "64:16",
+      "anchor": "जितनी तुम्हारी ताक़त हो",
+      "text": "जितनी",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 104,
+      "ref": "64:16",
+      "anchor": "जितनी तुम्हारी ताक़त हो",
+      "text": "ताक़त",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 105,
+      "ref": "64:16",
+      "anchor": "कंजूसी और लालच से",
+      "text": "से",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            10,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            10,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 106,
+      "ref": "64:16",
+      "anchor": "बचा लिया जाए",
+      "text": "जाए",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            10,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            10,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 107,
+      "ref": "64:17",
+      "anchor": "अच्छा क़र्ज़ दो",
+      "text": "क़र्ज़",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 108,
+      "ref": "64:17",
+      "anchor": "वह उसे कई गुना",
+      "text": "वह",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 109,
+      "ref": "64:17",
+      "anchor": "बहुत सहन करने वाला है",
+      "text": "है",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            12
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 110,
+      "ref": "64:18",
+      "anchor": "और सामने के बारे",
+      "text": "के",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 111,
+      "ref": "64:18",
+      "anchor": "हिकमत वाला है",
+      "text": "है",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 112,
+      "ref": "65:1",
+      "anchor": "सिवाय इसके कि खुली",
+      "text": "कि",
+      "word": 20,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            13,
+            23
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            13,
+            23
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 113,
+      "ref": "65:1",
+      "anchor": "बेशर्मी का काम करें",
+      "text": "करें",
+      "word": 21,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            13,
+            23
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            13,
+            23
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 114,
+      "ref": "65:1",
+      "anchor": "तो उसने यक़ीनन",
+      "text": "उसने",
+      "word": 32,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            13,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 5,
+          "wordRange": [
+            27,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 5,
+          "wordRange": [
+            27,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 115,
+      "ref": "65:1",
+      "anchor": "कोई नई बात पैदा कर दे",
+      "text": "नई",
+      "word": 38,
+      "views": {
+        "source": {
+          "clauseIndex": 2,
+          "wordRange": [
+            34,
+            41
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 6,
+          "wordRange": [
+            34,
+            41
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 6,
+          "wordRange": [
+            34,
+            41
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 116,
+      "ref": "65:1",
+      "anchor": "कोई नई बात पैदा कर दे",
+      "text": "बात",
+      "word": 41,
+      "views": {
+        "source": {
+          "clauseIndex": 2,
+          "wordRange": [
+            34,
+            41
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 6,
+          "wordRange": [
+            34,
+            41
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 6,
+          "wordRange": [
+            34,
+            41
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 117,
+      "ref": "65:2",
+      "anchor": "दो इंसाफ़पसंद मर्दों को",
+      "text": "इंसाफ़पसंद",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            9,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 118,
+      "ref": "65:2",
+      "anchor": "जिससे उसे सीख",
+      "text": "जिससे",
+      "word": 18,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            16,
+            30
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            16,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            16,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 119,
+      "ref": "65:2",
+      "anchor": "दिन पर ईमान",
+      "text": "पर",
+      "word": 22,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            16,
+            30
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            16,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            16,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 120,
+      "ref": "65:2",
+      "anchor": "ईमान रखता हो",
+      "text": "हो",
+      "word": 20,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            16,
+            30
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            16,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            16,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 121,
+      "ref": "65:3",
+      "anchor": "जहाँ से उसे अंदाज़ा",
+      "text": " से ",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            5
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 122,
+      "ref": "65:3",
+      "anchor": "तो वह उसके लिए काफ़ी है",
+      "text": "वह",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 123,
+      "ref": "65:3",
+      "anchor": "तो वह उसके लिए काफ़ी है",
+      "text": "उसके लिए",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 124,
+      "ref": "65:3",
+      "anchor": "हर चीज़ के लिए एक माप",
+      "text": "के लिए",
+      "word": 19,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            16,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            16,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 125,
+      "ref": "65:4",
+      "anchor": "और गर्भवती औरतों की मुद्दत",
+      "text": "गर्भवती",
+      "word": 16,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            28
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 126,
+      "ref": "65:4",
+      "anchor": "औरतों की मुद्दत उनके बच्चे",
+      "text": "की",
+      "word": 17,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            28
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 127,
+      "ref": "65:4",
+      "anchor": "जन्म देने तक है",
+      "text": "देने",
+      "word": 19,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            28
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 128,
+      "ref": "65:4",
+      "anchor": "जन्म देने तक है",
+      "text": "तक",
+      "word": 17,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            28
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 129,
+      "ref": "65:4",
+      "anchor": "जन्म देने तक है",
+      "text": "है",
+      "word": 19,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            28
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            15,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 130,
+      "ref": "65:5",
+      "anchor": "बुराइयाँ वह दूर कर देगा",
+      "text": "वह",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 131,
+      "ref": "65:6",
+      "anchor": "वहीं उन्हें भी रहने",
+      "text": "वहीं",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 132,
+      "ref": "65:6",
+      "anchor": "अपनी हैसियत के मुताबिक़",
+      "text": "के मुताबिक़",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 133,
+      "ref": "65:6",
+      "anchor": "और उन्हें तंग करने के लिए",
+      "text": "उन्हें",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 134,
+      "ref": "65:6",
+      "anchor": "अगर वे गर्भवती हों",
+      "text": "हों",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            19
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            19
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 135,
+      "ref": "65:6",
+      "anchor": "अगर वे गर्भवती हों",
+      "text": "गर्भवती",
+      "word": 14,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            19
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            19
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 136,
+      "ref": "65:6",
+      "anchor": "जन्म न दें",
+      "text": " न ",
+      "word": 17,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            19
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            19
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 137,
+      "ref": "65:6",
+      "anchor": "और आपस में भले तरीके",
+      "text": "आपस में",
+      "word": 26,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            20,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            20,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 138,
+      "ref": "65:7",
+      "anchor": "और जिस पर उसकी रोज़ी",
+      "text": "जिस",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 139,
+      "ref": "65:7",
+      "anchor": "और जिस पर उसकी रोज़ी",
+      "text": "पर",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 140,
+      "ref": "65:7",
+      "anchor": "उसी में से वह खर्च करे",
+      "text": "वह",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            13
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 141,
+      "ref": "65:7",
+      "anchor": "किसी पर सिर्फ़ उतना",
+      "text": "सिर्फ़",
+      "word": 18,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            14,
+            25
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            14,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            14,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 142,
+      "ref": "65:8",
+      "anchor": "कितनी ही बस्तियों ने",
+      "text": "बस्तियों",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 143,
+      "ref": "65:8",
+      "anchor": "रसूलों के हुक्म",
+      "text": "के",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 144,
+      "ref": "65:8",
+      "anchor": "सख़्त हिसाब लिया",
+      "text": "हिसाब",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 145,
+      "ref": "65:8",
+      "anchor": "बुरी सज़ा दी",
+      "text": "सज़ा",
+      "word": 13,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 146,
+      "ref": "65:9",
+      "anchor": "घाटा हुआ",
+      "text": "हुआ",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 147,
+      "ref": "65:10",
+      "anchor": "ऐ अक़्ल वालो",
+      "text": "वालो",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            6,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 148,
+      "ref": "65:11",
+      "anchor": "और जिन्होंने नेक काम किए",
+      "text": "जिन्होंने",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 149,
+      "ref": "65:11",
+      "anchor": "करे, अल्लाह उसे ऐसी जन्नतों",
+      "text": "अल्लाह",
+      "word": 21,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            16,
+            34
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            16,
+            26
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            16,
+            26
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 150,
+      "ref": "65:11",
+      "anchor": "वे उनमें हमेशा रहेंगे",
+      "text": "हमेशा",
+      "word": 29,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            16,
+            34
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            27,
+            29
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            27,
+            29
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 151,
+      "ref": "65:12",
+      "anchor": "उन्हीं जैसी ज़मीनें",
+      "text": "ज़मीनें",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 152,
+      "ref": "65:12",
+      "anchor": "अल्लाह ने हर चीज़ को अपने इल्म",
+      "text": "को",
+      "word": 23,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            12,
+            25
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            12,
+            25
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            12,
+            25
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 153,
+      "ref": "66:1",
+      "anchor": "उसे अपने ऊपर क्यों",
+      "text": "ऊपर",
+      "word": 4,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            3,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            3,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 154,
+      "ref": "66:1",
+      "anchor": "बीवियों की खुशी चाहते",
+      "text": "खुशी",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            3,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            3,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 155,
+      "ref": "66:1",
+      "anchor": "बहुत माफ़ करने वाला, बेहद रहम करने वाला है",
+      "text": "है",
+      "word": 14,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            12,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            12,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      },
+      "openingAwareRecheck": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            14
+          ],
+          "primaryOwner": 14,
+          "oldAnchorOccurrencesWithOpening": 2,
+          "newAnchorOccurrencesWithOpening": 1
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            12,
+            14
+          ],
+          "primaryOwner": 14,
+          "oldAnchorOccurrencesWithOpening": 2,
+          "newAnchorOccurrencesWithOpening": 1
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            12,
+            14
+          ],
+          "primaryOwner": 14,
+          "oldAnchorOccurrencesWithOpening": 2,
+          "newAnchorOccurrencesWithOpening": 1
+        }
+      }
+    },
+    {
+      "caseIndex": 156,
+      "ref": "66:2",
+      "anchor": "तुम्हारी क़समों से छूटने",
+      "text": "से",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 157,
+      "ref": "66:2",
+      "anchor": "छूटने का तरीक़ा",
+      "text": "छूटने",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            6
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 158,
+      "ref": "66:2",
+      "anchor": "हिकमत वाला है",
+      "text": "है",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 159,
+      "ref": "66:3",
+      "anchor": "उसने वह बात आगे",
+      "text": "वह बात",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 160,
+      "ref": "66:3",
+      "anchor": "तो उसका कुछ हिस्सा",
+      "text": "तो",
+      "word": 14,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 161,
+      "ref": "66:3",
+      "anchor": "कुछ का ज़िक्र छोड़",
+      "text": "का",
+      "word": 17,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            18
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 162,
+      "ref": "66:3",
+      "anchor": "तो उसने कहा",
+      "text": "तो",
+      "word": 22,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            19,
+            29
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            19,
+            25
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            19,
+            25
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 163,
+      "ref": "66:3",
+      "anchor": "वाले ने मुझे",
+      "text": "ने",
+      "word": 29,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            19,
+            29
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            26,
+            29
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            26,
+            29
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 164,
+      "ref": "66:4",
+      "anchor": "तौबा करो, तो बेहतर है",
+      "text": "बेहतर",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 165,
+      "ref": "66:4",
+      "anchor": "दिल सचमुच सही रुख़",
+      "text": "सचमुच",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 166,
+      "ref": "66:4",
+      "anchor": "इनके अलावा फ़रिश्ते",
+      "text": "इनके",
+      "word": 20,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            15,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            15,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 167,
+      "ref": "66:4",
+      "anchor": "इनके अलावा फ़रिश्ते",
+      "text": "अलावा",
+      "word": 19,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            15,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            15,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 168,
+      "ref": "66:4",
+      "anchor": "फ़रिश्ते भी मददगार हैं",
+      "text": "मददगार",
+      "word": 21,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            15,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            15,
+            21
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 169,
+      "ref": "66:5",
+      "anchor": "तो हो सकता है कि",
+      "text": "तो",
+      "word": 1,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 170,
+      "ref": "66:5",
+      "anchor": "हो सकता है कि उनका",
+      "text": "कि",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 171,
+      "ref": "66:5",
+      "anchor": "बदले में उन्हें दे दे",
+      "text": "उन्हें",
+      "word": 6,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 172,
+      "ref": "66:5",
+      "anchor": "रोज़े रखने वाली",
+      "text": "रोज़े",
+      "word": 15,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 173,
+      "ref": "66:6",
+      "anchor": "ईमान लाने वालो",
+      "text": "ईमान",
+      "word": 3,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 174,
+      "ref": "66:6",
+      "anchor": "ईमान लाने वालो",
+      "text": "वालो",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 175,
+      "ref": "66:6",
+      "anchor": "इंसान और पत्थर हैं",
+      "text": "हैं",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            10
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 176,
+      "ref": "66:6",
+      "anchor": "ताक़तवर फ़रिश्ते हैं",
+      "text": "फ़रिश्ते",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 177,
+      "ref": "66:6",
+      "anchor": "ताक़तवर फ़रिश्ते हैं",
+      "text": "हैं",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            14
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 178,
+      "ref": "66:6",
+      "anchor": "वे उसमें नाफ़रमानी",
+      "text": "वे",
+      "word": 16,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            15,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            15,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 179,
+      "ref": "66:6",
+      "anchor": "वे उसमें नाफ़रमानी",
+      "text": "उसमें",
+      "word": 18,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            15,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            15,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 180,
+      "ref": "66:6",
+      "anchor": "जो हुक्म उन्हें मिलता",
+      "text": "उन्हें",
+      "word": 22,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            11,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            15,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            15,
+            22
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 181,
+      "ref": "66:7",
+      "anchor": "इनकार करने वालो",
+      "text": "वालो",
+      "word": 2,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            3
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 182,
+      "ref": "66:7",
+      "anchor": "काम तुम किया करते थे",
+      "text": "तुम",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            7,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            7,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 183,
+      "ref": "66:7",
+      "anchor": "काम तुम किया करते थे",
+      "text": "थे",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            7,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            7,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 184,
+      "ref": "66:7",
+      "anchor": "बस उसी का बदला",
+      "text": "उसी का",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            7,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            7,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 185,
+      "ref": "66:8",
+      "anchor": "सच्चे दिल से तौबा करो",
+      "text": "तौबा",
+      "word": 7,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            4,
+            8
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 186,
+      "ref": "66:8",
+      "anchor": "उम्मीद है कि तुम्हारा",
+      "text": "कि",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 187,
+      "ref": "66:8",
+      "anchor": "तुम्हारी बुराइयाँ दूर कर दे",
+      "text": "दूर",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            9,
+            20
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 188,
+      "ref": "66:8",
+      "anchor": "उनकी रोशनी उनके आगे",
+      "text": "रोशनी",
+      "word": 29,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            21,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 4,
+          "wordRange": [
+            29,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 4,
+          "wordRange": [
+            29,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 189,
+      "ref": "66:8",
+      "anchor": "उनकी रोशनी उनके आगे",
+      "text": "उनके",
+      "word": 32,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            21,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 4,
+          "wordRange": [
+            29,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 4,
+          "wordRange": [
+            29,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 190,
+      "ref": "66:8",
+      "anchor": "उनकी रोशनी उनके आगे",
+      "text": "आगे",
+      "word": 31,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            21,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 4,
+          "wordRange": [
+            29,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 4,
+          "wordRange": [
+            29,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 191,
+      "ref": "66:8",
+      "anchor": "उनकी दाहिनी ओर चल",
+      "text": "दाहिनी",
+      "word": 33,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            21,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 4,
+          "wordRange": [
+            29,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 4,
+          "wordRange": [
+            29,
+            33
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 192,
+      "ref": "66:8",
+      "anchor": "हमारी रोशनी पूरी कर",
+      "text": "हमारी",
+      "word": 38,
+      "views": {
+        "source": {
+          "clauseIndex": 2,
+          "wordRange": [
+            34,
+            45
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 6,
+          "wordRange": [
+            36,
+            40
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 6,
+          "wordRange": [
+            36,
+            40
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 193,
+      "ref": "66:8",
+      "anchor": "हमारी रोशनी पूरी कर",
+      "text": "पूरी",
+      "word": 36,
+      "views": {
+        "source": {
+          "clauseIndex": 2,
+          "wordRange": [
+            34,
+            45
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 6,
+          "wordRange": [
+            36,
+            40
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 6,
+          "wordRange": [
+            36,
+            40
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 194,
+      "ref": "66:8",
+      "anchor": "और हमें माफ़ कर",
+      "text": "हमें",
+      "word": 40,
+      "views": {
+        "source": {
+          "clauseIndex": 2,
+          "wordRange": [
+            34,
+            45
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 6,
+          "wordRange": [
+            36,
+            40
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 6,
+          "wordRange": [
+            36,
+            40
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 195,
+      "ref": "66:9",
+      "anchor": "मुनाफ़िकों के ख़िलाफ़",
+      "text": "के",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            3,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            3,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 196,
+      "ref": "66:9",
+      "anchor": "मुनाफ़िकों के ख़िलाफ़",
+      "text": "ख़िलाफ़",
+      "word": 5,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            3,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            3,
+            7
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 197,
+      "ref": "66:9",
+      "anchor": "बहुत बुरा ठिकाना है",
+      "text": "ठिकाना",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 198,
+      "ref": "66:9",
+      "anchor": "बहुत बुरा ठिकाना है",
+      "text": "है",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            8,
+            11
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 199,
+      "ref": "66:10",
+      "anchor": "लूत की बीवी की मिसाल",
+      "text": "बीवी",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 200,
+      "ref": "66:10",
+      "anchor": "बीवी की मिसाल",
+      "text": "की",
+      "word": 8,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            9
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 201,
+      "ref": "66:10",
+      "anchor": "बंदों के निकाह में थीं",
+      "text": "निकाह",
+      "word": 11,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            10,
+            15
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 202,
+      "ref": "66:10",
+      "anchor": "दोनों ने उनका भरोसा तोड़ा",
+      "text": "भरोसा",
+      "word": 16,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            16,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            16,
+            16
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 203,
+      "ref": "66:10",
+      "anchor": "वे दोनों पति अल्लाह",
+      "text": "पति",
+      "word": 18,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 204,
+      "ref": "66:10",
+      "anchor": "उन दोनों के लिए कुछ",
+      "text": "उन दोनों",
+      "word": 19,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 205,
+      "ref": "66:10",
+      "anchor": "तुम दोनों दाख़िल हो जाओ",
+      "text": "तुम दोनों",
+      "word": 24,
+      "views": {
+        "source": {
+          "clauseIndex": 1,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 3,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 3,
+          "wordRange": [
+            17,
+            27
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 206,
+      "ref": "66:11",
+      "anchor": "जन्नत में अपने पास",
+      "text": "में",
+      "word": 15,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 207,
+      "ref": "66:11",
+      "anchor": "जन्नत में अपने पास",
+      "text": "अपने",
+      "word": 13,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 208,
+      "ref": "66:11",
+      "anchor": "उसके काम से बचा",
+      "text": "से",
+      "word": 18,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 209,
+      "ref": "66:11",
+      "anchor": "ज़ालिम लोगों से बचा",
+      "text": "से",
+      "word": 22,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 2,
+          "wordRange": [
+            11,
+            24
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 210,
+      "ref": "66:12",
+      "anchor": "अपनी ओर से रूह",
+      "text": "अपनी",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 211,
+      "ref": "66:12",
+      "anchor": "अपनी ओर से रूह",
+      "text": "ओर",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 212,
+      "ref": "66:12",
+      "anchor": "अपनी ओर से रूह",
+      "text": "से",
+      "word": 9,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 213,
+      "ref": "66:12",
+      "anchor": "अपनी ओर से रूह",
+      "text": "रूह",
+      "word": 10,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 214,
+      "ref": "66:12",
+      "anchor": "उसकी किताबों को उसने",
+      "text": "को",
+      "word": 12,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    },
+    {
+      "caseIndex": 215,
+      "ref": "66:12",
+      "anchor": "हुक्म मानने वालों में से थी",
+      "text": "में से",
+      "word": 16,
+      "views": {
+        "source": {
+          "clauseIndex": 0,
+          "wordRange": [
+            1,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "refined": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        },
+        "expanded": {
+          "clauseIndex": 1,
+          "wordRange": [
+            7,
+            17
+          ],
+          "uniqueAnchor": true,
+          "primaryOwner": "PASS"
+        }
+      }
+    }
+  ],
+  "nativeFollowup": "Only66:1 identifying anchor extended after opening/body collision; target text and W14 unchanged. See native/juz-28-reverse-anchor-check.json."
+}

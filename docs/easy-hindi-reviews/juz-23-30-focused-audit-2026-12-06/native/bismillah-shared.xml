@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.aaris.quran.ReaderHitTest" time="16.432" tests="2" errors="0" skipped="0" failures="0">
+  <testcase name="juzThirteenAndFourteenSelectPreciseHindiPhrases" classname="com.aaris.quran.ReaderHitTest" time="7.687">
+    <system-out>Independent literal phrase oracles at 510 px checked: 39
+</system-out>
+  </testcase>
+  <testcase name="shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths" classname="com.aaris.quran.ReaderHitTest" time="8.141">
+    <system-out>Independent Bismillah checks: 48 surah openings, 192 width/layout instances, 768 Arabic taps, 3264 fresh Hindi tap/hold checks, 768 shared jo/hai checks; both widths and both layouts
+</system-out>
+  </testcase>
+</testsuite>

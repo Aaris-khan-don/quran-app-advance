@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.aaris.quran.ReaderHitTest" time="25.457" tests="2" errors="0" skipped="0" failures="0">
+  <testcase name="productionTapsForEveryJuzTwentyThreeWord" classname="com.aaris.quran.ReaderHitTest" time="23.368">
+    <system-out>Native Android reader at 360 px checked 357 ayahs, 2,628 exact Arabic body touch targets, 12 opening touch targets, 5,655 Hindi touch targets, and 63 group member meanings
+Native Android reader at 510 px checked 357 ayahs, 2,628 exact Arabic body touch targets, 12 opening touch targets, 5,655 Hindi touch targets, and 63 group member meanings
+</system-out>
+  </testcase>
+  <testcase name="remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths" classname="com.aaris.quran.ReaderHitTest" time="1.496">
+    <system-out>Independent visible base/context/note cases at both widths: 34
+</system-out>
+  </testcase>
+</testsuite>

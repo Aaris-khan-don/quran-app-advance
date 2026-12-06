@@ -1,0 +1,143 @@
+{
+  "status": "READ_ONLY_TECHNICAL_REVIEW_COMPLETE_INTEGRATION_REQUIRED",
+  "incomingPullRequest": 113,
+  "previousBase": "a3eca8bb56d9e4b74e98eca3863b1ba4926708d9",
+  "incomingMain": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+  "freezeHonored": "No working app/source/test/fixture/workflow file changed; no tests, builds, preparation or upload performed. Final78 session remains pre-integration evidence.",
+  "reviewedFiles": {
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": {
+      "incomingSha256": "d8f10b6480314761f566cbe889e69129378c45368d0d742f0d6762e74a00e153",
+      "workingSha256": "a6688a7bb75f13975d5f6915e1af66c9531893cfc362f88abd68c81841f67306"
+    },
+    "tools/test_easy_hindi_validation.py": {
+      "incomingSha256": "24b2180e629215d2edf47d18e51c076ed632100b8a59b01c008f521a6a0d1ca5",
+      "workingSha256": "c8d390dbb813fd725b860cbfa23a9fd87e70d40b4f308d0c27ffe8d4b423fda3"
+    },
+    "app/src/main/java/com/aaris/quran/QuranText.java": {
+      "incomingSha256": "52340851110a63b88f16b15603c001501f1c7c83afd85a27e9a971eb1132b209",
+      "workingSha256": "5d0ea6b8cc091636d61a18c5c9450ee8c9a1cf304a18cc00865da961f2df78fb"
+    },
+    "app/src/main/assets/fatiha-hindi.json": {
+      "incomingSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91",
+      "workingSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91"
+    },
+    ".github/workflows/verify-offline-content.yml": {
+      "incomingSha256": "f3376fd9a37705f47721ed8c3b0ae09f50929a8c92a289abb8d4076166f5642e",
+      "workingSha256": "c5bbd45f819a43078a78f604af3d4d0671ff6fa4bc14af568ce2f727b5a5e71c"
+    }
+  },
+  "currentIsAlreadyStrictCoverageSuperset": false,
+  "requiredPreservation": [
+    {
+      "item": "Expanded-clause literal anchors",
+      "file": "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+      "incomingChange": "verifyLiteralPhrases splits the authored anchor into prefix/fragment/suffix, quotes literal text, accepts one authored space as either one rendered space or two rendered newlines, and derives exact expected character offsets from the captured rendered fragment. New readerLiteral helper supplies the matcher. Missing/ambiguous anchors still fail.",
+      "currentGap": "Current working method uses indexOf on the complete literal authored anchor and lacks readerLiteral. It cannot match that anchor when a clause separator renders as two newlines.",
+      "action": "Adopt the incoming helper and changed matcher after the running freeze ends. Keep exact character-set and ambiguity assertions."
+    },
+    {
+      "item": "Five independently checked Bismillah openings",
+      "incomingMethod": "reviewedOpeningBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "incomingScope": {
+        "surahs": [
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "widthsPx": [
+          360,
+          510
+        ],
+        "layouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "instances": 20,
+        "arabicChecks": 80,
+        "hindiTapHoldChecks": 340,
+        "joHaiChecks": 80
+      },
+      "currentGap": "Our dedicated shortSurahBismillah method checks67–114 only. Generic23/24 traversal covers37–41 word taps but does not replace these independent literal/base/note/primary-owner tap-and-hold checks.",
+      "action": "Preserve the incoming method, or explicitly factor both exact opening ranges into shared implementation while retaining equivalent assertions and counts. Keep the48 short-surah openings."
+    },
+    {
+      "item": "Workflow trigger paths",
+      "action": "Keep both docs/easy-hindi-reviews/juz-23-24-review/** and docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/** in both push and pull_request paths."
+    }
+  ],
+  "alreadyPreservedOrBroader": {
+    "fatihaTemplate": "Incoming and current bytes are identical: only approved shared जो3+4 and है4+3 ownership. No merge resolution should revert them.",
+    "productionRoute": "Incoming extends precise Hindi touch route through41:46. Current extends it through114:6 and must remain broader for this task. No other incoming production Java fix exists.",
+    "routeBoundaryFixture": "Incoming explicitly adds39:32=true,41:46=true,41:47=false. Current has39:32=true and41:47=true plus later boundaries. Preserve current41:47=true; retaining41:46=true as an additional positive datum preserves the incoming boundary check without narrowing production scope.",
+    "exactPaintAssertions": "Incoming assertArabicUnderlinedWords helper and its forward/reverse traversal assertions are already identical in current working tests.",
+    "juz23And24Traversal": "Both incoming traversal methods and the36:28 short से tap/hold method are already present in current working tests.",
+    "traversalRequirements": "Current broadens incoming juz23or24 requirements for linked Hindi, visible Arabic meaning fragments and per-member group meanings to23–30.",
+    "fatihaLiteralAssertions": "Incoming extra shared forward fragments for1:1 words3/4 already match current hardcoded literal regression."
+  },
+  "methodInventory": {
+    "previousMainNative": 65,
+    "incomingMainNative": 72,
+    "currentWorkingNative": 78,
+    "nativeNameUnion": 82,
+    "incomingUniqueNames": [
+      "reviewedOpeningBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "juzTwentyThreeAndFourReviewedLiteralTargetsStayExactAtBothWidths",
+      "juzTwentyThreeAndFourIndependentHindiReverseTargetsAtBothWidths",
+      "juzTwentyThreeAndFourReviewedWordMeaningsAreVisibleAtBothWidths"
+    ],
+    "equivalentCurrentFixtureMethods": [
+      "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+      "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+      "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths"
+    ],
+    "incomingPython": 61,
+    "currentPython": 62,
+    "pythonAstComparison": "Incoming JuzTwentyThreeAndFourGate coordinate/visible and all three fixture test method bodies are AST-identical to current FinalEightJuzGate. The boundary/member-note method differs only by broader23–30 boundaries, iteration and expected totals. Incoming existing Alignment/Learning classes add no change; retain our leak-marker regression and precise71:4/73:10 regression refinements.",
+    "incomingPythonClassIsNeededForNewAssertions": false
+  },
+  "fixtureDependencyReview": {
+    "incomingDirectory": "docs/easy-hindi-reviews/juz-23-24-review",
+    "dependencyFiles": [
+      "literal-cases.json",
+      "note-cases.json",
+      "reverse-cases.json"
+    ],
+    "independentContentReviewer": "/root/semantic_b",
+    "reviewerReportedIncomingCounts": {
+      "literal": 443,
+      "notes": 83,
+      "reverse": 2
+    },
+    "reviewerReportedCurrentCounts": {
+      "literal": 6021,
+      "notes": 3406,
+      "reverse": 4714
+    },
+    "reviewerConclusion": "Every incoming case is an exact JSON multiset member of the current cumulative fixtures; no missing or superseded expected value. Eight incoming review ledgers are byte-identical to same-name current audit files.",
+    "technicalImplication": "The existing all-eight fixture families preserve incoming fixture assertions if consolidated. If retaining incoming named fixture tests as separate methods, their three source paths must remain present and enter the final runner input hash set."
+  },
+  "integrationOptionsForCoordinator": [
+    {
+      "approach": "Preserve literal method/class-name union",
+      "nativeMethods": 82,
+      "pythonMethodsIfDuplicateIncomingClassRetained": 66,
+      "fullRunnerInputFilesIfAllThreeIncomingFixtureFilesLoaded": 130,
+      "note": "Retains every incoming and current method name. Most fixture cases then run twice by design."
+    },
+    {
+      "approach": "Consolidate identical fixture families and preserve incoming five-opening method",
+      "nativeMethods": 79,
+      "pythonMethods": 62,
+      "fullRunnerInputFiles": 127,
+      "note": "Retains actual incoming expected-value coverage in cumulative families without duplicating fixture methods/classes; record aliases and fixture multiset proof. Still requires new whitespace matcher and five-opening method."
+    }
+  ],
+  "finalEvidenceAction": "After coordinator selects and completes integration, refresh prepared Java/test/POM copies and final runner expected method count/names and input paths, then run a fresh full suite. Do not relabel the presently running78-method result as post-integration verification.",
+  "deferredToOtherReviewers": [
+    "Source semantic/data differences: semantic_a/root.",
+    "Detailed fixture contents and ledgers: semantic_b."
+  ],
+  "conclusion": "Current working code already contains the incoming production fix and shared-template change, but is not a complete technical superset until the newline-aware literal matcher and independent37–41 Bismillah checks are preserved. Union the workflow trigger paths and make the final native receipt reflect the resulting methods and fixture inputs."
+}

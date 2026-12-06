@@ -1,0 +1,27 @@
+test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word) ... 
+  test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word) (ref='73:10', word='w6') ... FAIL
+test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word) ... FAIL
+
+======================================================================
+FAIL: test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word) (ref='73:10', word='w6')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/quran-app-advance/tools/test_easy_hindi_validation.py", line 538, in test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word
+    self.assertEqual(token['baseMeaning'], base)
+AssertionError: 'ढंग से' != 'अलग होना'
+- ढंग से
++ अलग होना
+
+
+======================================================================
+FAIL: test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/quran-app-advance/tools/test_easy_hindi_validation.py", line 544, in test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word
+    self.assertNotEqual(tokens['w6']['baseMeaning'], 'ढंग से')
+AssertionError: 'ढंग से' == 'ढंग से'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.223s
+
+FAILED (failures=2)

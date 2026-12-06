@@ -1,0 +1,26 @@
+test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs (test_easy_hindi_validation.AlignmentReleaseGate.test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs) ... 
+  test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs (test_easy_hindi_validation.AlignmentReleaseGate.test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs) (form='compact') ... FAIL
+  test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs (test_easy_hindi_validation.AlignmentReleaseGate.test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs) (form='expanded') ... FAIL
+
+======================================================================
+FAIL: test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs (test_easy_hindi_validation.AlignmentReleaseGate.test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs) (form='compact')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/quran-app-advance/tools/test_easy_hindi_validation.py", line 135, in test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs
+    with self.assertRaisesRegex(InvalidContent, 'reviewer word-link marker'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: InvalidContent not raised
+
+======================================================================
+FAIL: test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs (test_easy_hindi_validation.AlignmentReleaseGate.test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs) (form='expanded')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/quran-app-advance/tools/test_easy_hindi_validation.py", line 135, in test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs
+    with self.assertRaisesRegex(InvalidContent, 'reviewer word-link marker'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: InvalidContent not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.224s
+
+FAILED (failures=2)

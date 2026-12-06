@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "ref": "69:33",
+  "cause": "A malformed shared-owner reviewer marker remained literal in Hindi despite complete Arabic coverage and exact span/clause/full reconstruction.",
+  "priorActualEvidence": {
+    "ref": "69:33",
+    "status": "OLD_VALIDATOR_ACCEPTED_REAL_LEAK",
+    "fullAyahEasy": "बेशक {1+2+4}वह महान अल्लाह पर ईमान नहीं रखता था,",
+    "strictStructuralResult": {
+      "clauses": 1,
+      "groups": 6,
+      "pendingClauses": 0
+    },
+    "spanReconstructionExact": true,
+    "fullReconstructionExact": true
+  },
+  "negativeControl": {
+    "result": "Expected test failure before validator change",
+    "methods": 1,
+    "subtestFailures": 2,
+    "forms": [
+      "compact",
+      "expanded"
+    ],
+    "failure": "InvalidContent not raised"
+  },
+  "afterRuns": [
+    {
+      "target": "test_easy_hindi_validation.AlignmentReleaseGate.test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs",
+      "exitCode": 0,
+      "wallSeconds": 0.361,
+      "log": "/tmp/quran-review/j29-marker-regression-focused-after.log",
+      "tail": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 1 test in 0.239s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "target": "test_easy_hindi_validation.AlignmentReleaseGate",
+      "exitCode": 0,
+      "wallSeconds": 0.723,
+      "log": "/tmp/quran-review/j29-marker-regression-alignment-after.log",
+      "tail": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 44 tests in 0.643s",
+        "",
+        "OK"
+      ]
+    }
+  ],
+  "actualRowChecks": [
+    {
+      "form": "compact",
+      "savedRealLeak": "REJECTED",
+      "actualError": "69:33.fullAyahEasy: unresolved reviewer word-link marker in reading text",
+      "fixedActualRow": "PASS",
+      "fixedStats": {
+        "clauses": 1,
+        "groups": 6,
+        "pendingClauses": 0
+      }
+    },
+    {
+      "form": "expanded",
+      "savedRealLeak": "REJECTED",
+      "actualError": "69:33.fullAyahEasy: unresolved reviewer word-link marker in reading text",
+      "fixedActualRow": "PASS",
+      "fixedStats": {
+        "clauses": 1,
+        "groups": 6,
+        "pendingClauses": 0
+      }
+    }
+  ],
+  "fixedHindi": "बेशक वह महान अल्लाह पर ईमान नहीं रखता था,",
+  "fixedVahOwners": {
+    "primary": 1,
+    "shared": [
+      2,
+      4
+    ]
+  },
+  "validatorScope": "Numeric reviewer markers in every user-visible string passing through text(); compact and expanded forms tested.",
+  "files": {
+    "tools/validate_easy_hindi.py": "a97b0cee97c8d3ed008aa31300cb607c307b987d3ed10acc3b19d9c1b77dfecb",
+    "tools/test_easy_hindi_validation.py": "5d155e310c30011e6376fdb37666dc2cdd04e8b68e1575de2ec1f32a693f16b1"
+  },
+  "logs": {
+    "before": {
+      "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/juz-29-review-marker-before.log",
+      "sha256": "9b163e1ed3a7ad9a4b88071b0d48769d355804dca3dec9787526076e6172c2de"
+    },
+    "focused-after": {
+      "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/juz-29-review-marker-focused-after.log",
+      "sha256": "b16ba5456b77b9ed35bad24c3e12323bceea7df71c113d6851b7dbb7bf03b3fd"
+    },
+    "alignment-after": {
+      "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/juz-29-review-marker-alignment-after.log",
+      "sha256": "5ffa9a0fbfaa9a916068a54b5511f555ff6ace9912c2119f0773d9cca85b0082"
+    }
+  },
+  "nativeRun": false,
+  "generatedAssetsMutated": false
+}

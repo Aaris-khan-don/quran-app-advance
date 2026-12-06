@@ -1,0 +1,113 @@
+{
+  "juz": 30,
+  "reviewer": "root",
+  "scope": "78–82 inclusive",
+  "primaryStatus": "COMPLETE",
+  "ayahs": 176,
+  "arabicBodyWords": 669,
+  "openingWords": 20,
+  "initialCommit": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "changedAyahs": 176,
+  "translationChanges": 38,
+  "stats": [
+    {
+      "surah": 78,
+      "ayahs": 40,
+      "changedAyahs": 40,
+      "translationChanges": 10,
+      "translationChangedRefs": [
+        "78:10",
+        "78:14",
+        "78:15",
+        "78:17",
+        "78:18",
+        "78:26",
+        "78:37",
+        "78:38",
+        "78:39",
+        "78:40"
+      ]
+    },
+    {
+      "surah": 79,
+      "ayahs": 46,
+      "changedAyahs": 46,
+      "translationChanges": 10,
+      "translationChangedRefs": [
+        "79:15",
+        "79:22",
+        "79:25",
+        "79:29",
+        "79:35",
+        "79:36",
+        "79:38",
+        "79:43",
+        "79:44",
+        "79:46"
+      ]
+    },
+    {
+      "surah": 80,
+      "ayahs": 42,
+      "changedAyahs": 42,
+      "translationChanges": 5,
+      "translationChangedRefs": [
+        "80:2",
+        "80:5",
+        "80:8",
+        "80:40",
+        "80:42"
+      ]
+    },
+    {
+      "surah": 81,
+      "ayahs": 29,
+      "changedAyahs": 29,
+      "translationChanges": 5,
+      "translationChangedRefs": [
+        "81:2",
+        "81:14",
+        "81:18",
+        "81:19",
+        "81:23"
+      ]
+    },
+    {
+      "surah": 82,
+      "ayahs": 19,
+      "changedAyahs": 19,
+      "translationChanges": 8,
+      "translationChangedRefs": [
+        "82:3",
+        "82:5",
+        "82:8",
+        "82:9",
+        "82:10",
+        "82:13",
+        "82:14",
+        "82:19"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "78": "f22b8aaf44fdafa16b2f5483a6744cfd988ad9ae059c35389145108b7498e0b5",
+    "79": "63579570f54edcd677abcfc38582505c2d775f0ec32847ecb6f319cd850db204",
+    "80": "28e1142f99299b043dc9bfadd4484c3d47a03bbb061672c584f2c1347ade1d34",
+    "81": "ce8bd8a12534493bc4fb20e73db49261468282988eb28e8686b349ec566b2e74",
+    "82": "d7b97dfce2b2334280242c3858d12bb3f589a5343d410e691e38506f63ab1f1a"
+  },
+  "unlinkedMeaningfulHindi": 0,
+  "remainingGroups": 0,
+  "contextMismatches": 0,
+  "actualPipeline": "refine then enrich then expanded; all176 rows source/runtime/expanded validated",
+  "manualReviewMethod": "Every176 row and all669 actual effective individual word popups read in bounded batches alongside canonical Arabic, exact streamed Jalandhari verse and directly opened Ibn Kathir/selected Qurtubi/Baghawi/QAC pages; row-specific conclusions and sources recorded. All20 canonical opening words and raw shared template actually read. No semantic conclusions inferred from structural scripts.",
+  "secondaryStatus": "COMPLETE independent reader all176ayah/669body+20opening;7 refinements applied and reread;0 unresolved",
+  "nativeStatus": "PENDING wholeJuz30 afterprimaryandsecondaryclose",
+  "independentFixtures": {
+    "literal": 669,
+    "notes": 669,
+    "reverse": 967,
+    "strictPreflight": "PASS",
+    "nativeRun": false
+  }
+}

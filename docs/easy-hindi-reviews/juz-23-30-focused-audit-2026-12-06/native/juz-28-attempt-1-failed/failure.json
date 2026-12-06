@@ -1,0 +1,49 @@
+{
+  "juz": 28,
+  "attempt": 1,
+  "status": "FAILED",
+  "tests": 3,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 68.571,
+  "failingMethod": "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+  "caseIndexZeroBased": 1600,
+  "ref": "66:1",
+  "anchor": "बेहद रहम करने वाला है",
+  "text": "है",
+  "expectedArabicBodyWord": 14,
+  "reason": "The anchor appears in both the prefatory Bismillah and verse body in the same rendered Hindi TextView.",
+  "firstRenderedUtf16Offset": 35,
+  "secondRenderedUtf16Offset": 205,
+  "openingLength": 57,
+  "openingBodySeparator": "\n\n",
+  "bodyAnchorOffset": 146,
+  "sourceCopulaOwnership": {
+    "primary": 14,
+    "shared": [
+      13
+    ]
+  },
+  "parentApprovedNarrowAnchor": "बहुत माफ़ करने वाला, बेहद रहम करने वाला है",
+  "expectedTextAndWordMustRemainUnchanged": true,
+  "assertionsRelaxed": false,
+  "traversalPassedBothWidthsAndLayouts": {
+    "ayahs": 137,
+    "arabicBodyWords": 2618,
+    "openingWords": 36,
+    "hindiTargetsPerLayoutPerWidth": 5826
+  },
+  "visibleNotesPassedAtBothWidths": 1160,
+  "inputsUnchangedDuringRun": true,
+  "executedSourcesMatch": true,
+  "nativeStatusInJuzSummaryLeft": "PENDING",
+  "passedEvidencePublished": false,
+  "rawHarnessArchivedAt": "/tmp/quran-native-juz28-attempt1",
+  "evidence": [
+    "verification.json",
+    "before-inputs.json",
+    "native.log",
+    "native.xml"
+  ]
+}

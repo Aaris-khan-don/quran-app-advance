@@ -1,0 +1,855 @@
+{
+  "status": "READ_ONLY_SCOPE_REVIEW_COMPLETE",
+  "reviewDate": "2026-12-06",
+  "baseCommit": "a3eca8bb56d9e4b74e98eca3863b1ba4926708d9",
+  "observedHead": "a3eca8bb56d9e4b74e98eca3863b1ba4926708d9",
+  "scope": "Preservation of prior Juz 1–22 and intended changes for Juz 23–30; no new semantic audit of earlier juz.",
+  "excluded": [
+    "Final Juz 30 source/runtime/export freshness: generated packs have not yet been rebuilt.",
+    "Final native, Python, lint, APK/AAB, CI and merge success: not executed by this review."
+  ],
+  "findings": [],
+  "sourceVault": {
+    "surahs2Through35": [
+      {
+        "path": "source-vault/easy-hindi/surah-002.json",
+        "baseSha256": "259180318bfe6b9747c6b01e15e1e7a8aebff9df570fc0928f99ef5f66a2bc9e",
+        "currentSha256": "259180318bfe6b9747c6b01e15e1e7a8aebff9df570fc0928f99ef5f66a2bc9e",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-003.json",
+        "baseSha256": "7927d335ebb6291f5215295b3c0b2ba907db81fc65f1bf2adc9f5ef81d9998a0",
+        "currentSha256": "7927d335ebb6291f5215295b3c0b2ba907db81fc65f1bf2adc9f5ef81d9998a0",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-004.json",
+        "baseSha256": "5efe6f804799b9f4f70c384f2797b9bffe49a3013c6276c1cce371702521565e",
+        "currentSha256": "5efe6f804799b9f4f70c384f2797b9bffe49a3013c6276c1cce371702521565e",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-005.json",
+        "baseSha256": "ff61d29080ac72fa5949c883d5164a077146f025aac660b058c7171f2030bad3",
+        "currentSha256": "ff61d29080ac72fa5949c883d5164a077146f025aac660b058c7171f2030bad3",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-006.json",
+        "baseSha256": "b7ceb32183a1fd15c7c5ade7c645b935d3d9f0676918c886e26d7518689dd39e",
+        "currentSha256": "b7ceb32183a1fd15c7c5ade7c645b935d3d9f0676918c886e26d7518689dd39e",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-007.json",
+        "baseSha256": "eaa2d4bba1d976b0b1d73310f5bad3f07636e73328f3d283cbf704e9a99b557f",
+        "currentSha256": "eaa2d4bba1d976b0b1d73310f5bad3f07636e73328f3d283cbf704e9a99b557f",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-008.json",
+        "baseSha256": "d2d858483a2892eb8687813904949913a07c20eded19b4e3998330cc458df9ba",
+        "currentSha256": "d2d858483a2892eb8687813904949913a07c20eded19b4e3998330cc458df9ba",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-009.json",
+        "baseSha256": "34ed5c7f76c3cbdc3a2ec1ee9924085cea466f21d174a354e23ba2088de75684",
+        "currentSha256": "34ed5c7f76c3cbdc3a2ec1ee9924085cea466f21d174a354e23ba2088de75684",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-010.json",
+        "baseSha256": "49beaaf76c40157fbe4ae1784e77aae35fc7dde3969bff79b5c3ba86685e00de",
+        "currentSha256": "49beaaf76c40157fbe4ae1784e77aae35fc7dde3969bff79b5c3ba86685e00de",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-011.json",
+        "baseSha256": "aa820cd21df1a805c1c57c86c959b4ed9395aa1352308dab2daab3c67bf39fc2",
+        "currentSha256": "aa820cd21df1a805c1c57c86c959b4ed9395aa1352308dab2daab3c67bf39fc2",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-012.json",
+        "baseSha256": "083928460e5be371affcfa0bbf8c7affd181169f28616fee2c4fe8d08e45bdc8",
+        "currentSha256": "083928460e5be371affcfa0bbf8c7affd181169f28616fee2c4fe8d08e45bdc8",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-013.json",
+        "baseSha256": "178c0791ee8ca78b4afcb2e742409cbc351d530fea70fc524abfad4c7f3486c9",
+        "currentSha256": "178c0791ee8ca78b4afcb2e742409cbc351d530fea70fc524abfad4c7f3486c9",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-014.json",
+        "baseSha256": "7397e73a62551c64ffed7d5f7baa6682900253451aba5382453d7c97ee7845cf",
+        "currentSha256": "7397e73a62551c64ffed7d5f7baa6682900253451aba5382453d7c97ee7845cf",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-015.json",
+        "baseSha256": "a58cd4b95755c2807cbe111a446d49bf61c31961959bc2c9d50a7a982264401a",
+        "currentSha256": "a58cd4b95755c2807cbe111a446d49bf61c31961959bc2c9d50a7a982264401a",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-016.json",
+        "baseSha256": "ff06652a01c3bd735841b633201237cc605143a84e7ade15162914ba1a3c08d5",
+        "currentSha256": "ff06652a01c3bd735841b633201237cc605143a84e7ade15162914ba1a3c08d5",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-017.json",
+        "baseSha256": "9afab483b34820f82ed23e344d83062c224224b7816b07785715aeb73e5e087b",
+        "currentSha256": "9afab483b34820f82ed23e344d83062c224224b7816b07785715aeb73e5e087b",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-018.json",
+        "baseSha256": "5a65616bdea2ec781a47c8efed4d5d21d38b27ef480d4ac4e98ed4105ba0c360",
+        "currentSha256": "5a65616bdea2ec781a47c8efed4d5d21d38b27ef480d4ac4e98ed4105ba0c360",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-019.json",
+        "baseSha256": "cc7df819799c4017169d4481fea2ec149d65fe77accee0a288a1e287bc0c1e38",
+        "currentSha256": "cc7df819799c4017169d4481fea2ec149d65fe77accee0a288a1e287bc0c1e38",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-020.json",
+        "baseSha256": "fe1d749af83c6f7b6010cc14344852b03b66670052a76eb457afe46d8fc6de82",
+        "currentSha256": "fe1d749af83c6f7b6010cc14344852b03b66670052a76eb457afe46d8fc6de82",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-021.json",
+        "baseSha256": "69f9b2d5c3f052ab251bac7151e6f49a0640a4e3f836bbab22392171731496a4",
+        "currentSha256": "69f9b2d5c3f052ab251bac7151e6f49a0640a4e3f836bbab22392171731496a4",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-022.json",
+        "baseSha256": "f842defed3f027f0d38a2487252aacd6233466f15fb636eb86551c498f73644c",
+        "currentSha256": "f842defed3f027f0d38a2487252aacd6233466f15fb636eb86551c498f73644c",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-023.json",
+        "baseSha256": "00d70cb0c51731764a0b6a4d14a40781ed82f42d76ba0181cda2c8a581e73543",
+        "currentSha256": "00d70cb0c51731764a0b6a4d14a40781ed82f42d76ba0181cda2c8a581e73543",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-024.json",
+        "baseSha256": "70297fd1bbc9d1f91c3ebef3089988a8c578eae5d72aeaf6d8210c3ca2ce2e44",
+        "currentSha256": "70297fd1bbc9d1f91c3ebef3089988a8c578eae5d72aeaf6d8210c3ca2ce2e44",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-025.json",
+        "baseSha256": "ea8d5a3d57c400dd7bee625fc8dc6335a40f5bd91262fcb0d74247fb31be2207",
+        "currentSha256": "ea8d5a3d57c400dd7bee625fc8dc6335a40f5bd91262fcb0d74247fb31be2207",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-026.json",
+        "baseSha256": "9920b6a3a7b908f64ac1e453076d6634249a7d7053fbc900233592ad13ca33d4",
+        "currentSha256": "9920b6a3a7b908f64ac1e453076d6634249a7d7053fbc900233592ad13ca33d4",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-027.json",
+        "baseSha256": "b2d6fa09b8fde9cb3b45f573d78fdbc012b65f2c9e792dcfc54969fefc463439",
+        "currentSha256": "b2d6fa09b8fde9cb3b45f573d78fdbc012b65f2c9e792dcfc54969fefc463439",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-028.json",
+        "baseSha256": "df53dd04e32d185dc3df4c9eb8adf9cd3efb03eb9354e438355edbc992eff17a",
+        "currentSha256": "df53dd04e32d185dc3df4c9eb8adf9cd3efb03eb9354e438355edbc992eff17a",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-029.json",
+        "baseSha256": "aafd78ae640f08f07953e21a70cbbc60f56ab3e5eb643c318d22efb064e310dd",
+        "currentSha256": "aafd78ae640f08f07953e21a70cbbc60f56ab3e5eb643c318d22efb064e310dd",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-030.json",
+        "baseSha256": "9c92c85706f43b56cbcb68e7d5f72df0f0a73d67636dc17894f45addbafc7114",
+        "currentSha256": "9c92c85706f43b56cbcb68e7d5f72df0f0a73d67636dc17894f45addbafc7114",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-031.json",
+        "baseSha256": "e90e1013293a10c68d59ac8090b14ecd980b9c43372bc5ab3d18abbbdfb6dee5",
+        "currentSha256": "e90e1013293a10c68d59ac8090b14ecd980b9c43372bc5ab3d18abbbdfb6dee5",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-032.json",
+        "baseSha256": "25050ef0bce9da48dd8905606e112637e56d884f8eac5158388aeebd645ef99c",
+        "currentSha256": "25050ef0bce9da48dd8905606e112637e56d884f8eac5158388aeebd645ef99c",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-033.json",
+        "baseSha256": "8f3f7dadc1b4b3902e3e47e6c5df149e5d8c55c8eff9aa0ffb7ff5fac4d38db3",
+        "currentSha256": "8f3f7dadc1b4b3902e3e47e6c5df149e5d8c55c8eff9aa0ffb7ff5fac4d38db3",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-034.json",
+        "baseSha256": "79628ed6ca4033934148ebf027798b268d2718392e0e88b32bbea94703e6f0af",
+        "currentSha256": "79628ed6ca4033934148ebf027798b268d2718392e0e88b32bbea94703e6f0af",
+        "byteIdentical": true
+      },
+      {
+        "path": "source-vault/easy-hindi/surah-035.json",
+        "baseSha256": "2646eed7081ed1b2fdc80aa8ab60488d6fe04a5458b122ee5dc7081b84daa397",
+        "currentSha256": "2646eed7081ed1b2fdc80aa8ab60488d6fe04a5458b122ee5dc7081b84daa397",
+        "byteIdentical": true
+      }
+    ],
+    "all34FilesByteIdentical": true,
+    "surah36Ayahs1Through27": {
+      "count": 27,
+      "baseCanonicalSha256": "42e8cdf5897c810d7edd2100b94b470c0383847aa06554173580ae7f38515013",
+      "currentCanonicalSha256": "42e8cdf5897c810d7edd2100b94b470c0383847aa06554173580ae7f38515013",
+      "changedRows": []
+    },
+    "unchangedPriorRowsExcludingSevenFatihaRows": 3725,
+    "architectureNote": "Fatiha is authored in the shared runtime template, not a source-vault/surah-001.json file."
+  },
+  "runtime": {
+    "surahs2Through35": [
+      {
+        "path": "app/src/main/assets/easy-hindi/002.json",
+        "baseSha256": "d7c8fac4aa868dc843270e9c544ee06b62db5f1b82908e0174368b32a005164b",
+        "currentSha256": "d7c8fac4aa868dc843270e9c544ee06b62db5f1b82908e0174368b32a005164b",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/003.json",
+        "baseSha256": "66164601e2101a68ad1f0e2a2655a36e69beef42e5f1ce3044e94b01486f10f7",
+        "currentSha256": "66164601e2101a68ad1f0e2a2655a36e69beef42e5f1ce3044e94b01486f10f7",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/004.json",
+        "baseSha256": "cc2c00527c22b59f0111a43de846f8ca34ef66a7199ee8a330d8f6111e746f9e",
+        "currentSha256": "cc2c00527c22b59f0111a43de846f8ca34ef66a7199ee8a330d8f6111e746f9e",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/005.json",
+        "baseSha256": "4b324aef6b50bd41bcc1cf0091b1abcf520a6c5be124590fa41d6eba01945d07",
+        "currentSha256": "4b324aef6b50bd41bcc1cf0091b1abcf520a6c5be124590fa41d6eba01945d07",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/006.json",
+        "baseSha256": "3805ed36caf51945df70086a5e1439458d406df4f7ad2caba2fcde54d1f90cde",
+        "currentSha256": "3805ed36caf51945df70086a5e1439458d406df4f7ad2caba2fcde54d1f90cde",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/007.json",
+        "baseSha256": "8b56c02d795faa20883589874ef1306c99a63dc2652afac72ad69f4940700fa0",
+        "currentSha256": "8b56c02d795faa20883589874ef1306c99a63dc2652afac72ad69f4940700fa0",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/008.json",
+        "baseSha256": "11648f6cf9710fc066b9ae290793fb6104d66d7b872991c1c915c9c64c3f13e1",
+        "currentSha256": "11648f6cf9710fc066b9ae290793fb6104d66d7b872991c1c915c9c64c3f13e1",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/009.json",
+        "baseSha256": "7630195b232905106ab9c9a3e3e2146236129ab4269f6cdbe36c1a42b0128989",
+        "currentSha256": "7630195b232905106ab9c9a3e3e2146236129ab4269f6cdbe36c1a42b0128989",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/010.json",
+        "baseSha256": "4faadd35cade77bf561ceff9f2f1d0c4402f81cf18b598787efbf74fb2e4cfe5",
+        "currentSha256": "4faadd35cade77bf561ceff9f2f1d0c4402f81cf18b598787efbf74fb2e4cfe5",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/011.json",
+        "baseSha256": "fe275b2698197b54deb404f3b4319bd2ced82ce3e032df64e2726060e18a4fdc",
+        "currentSha256": "fe275b2698197b54deb404f3b4319bd2ced82ce3e032df64e2726060e18a4fdc",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/012.json",
+        "baseSha256": "6653e443a41b73d4464ebed453816c2d488fa19bc3d9c7097f29cb778c6c2935",
+        "currentSha256": "6653e443a41b73d4464ebed453816c2d488fa19bc3d9c7097f29cb778c6c2935",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/013.json",
+        "baseSha256": "239046b27cd2258a63e02cd814cd123d35170a02bf8a942c8bcfeddef8863bcb",
+        "currentSha256": "239046b27cd2258a63e02cd814cd123d35170a02bf8a942c8bcfeddef8863bcb",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/014.json",
+        "baseSha256": "6f37812a3a8963537b4b66466cde38c0329e9f49d70ae5f112085fb168df7d4d",
+        "currentSha256": "6f37812a3a8963537b4b66466cde38c0329e9f49d70ae5f112085fb168df7d4d",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/015.json",
+        "baseSha256": "e449a72bf61978ec6124ef622ebd08a9e922c5533ad4556c312afc22d8d1b1d5",
+        "currentSha256": "e449a72bf61978ec6124ef622ebd08a9e922c5533ad4556c312afc22d8d1b1d5",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/016.json",
+        "baseSha256": "39c55cf41bab1748a435e56c691035aa6bf70c85eed4fa994ac4ebe87b87b592",
+        "currentSha256": "39c55cf41bab1748a435e56c691035aa6bf70c85eed4fa994ac4ebe87b87b592",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/017.json",
+        "baseSha256": "0f04aafc1738d384cebf49a5417abe49701b6e0c5bee45288aa658b4428a09a4",
+        "currentSha256": "0f04aafc1738d384cebf49a5417abe49701b6e0c5bee45288aa658b4428a09a4",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/018.json",
+        "baseSha256": "d5add1adfca0bf7c354401f3922a98108c85a6bac1eba4bc38c9127cf95cb8dc",
+        "currentSha256": "d5add1adfca0bf7c354401f3922a98108c85a6bac1eba4bc38c9127cf95cb8dc",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/019.json",
+        "baseSha256": "a320fe4f1910d6aa49520790cd080bf0754e8caba587e349905ebf77633b5690",
+        "currentSha256": "a320fe4f1910d6aa49520790cd080bf0754e8caba587e349905ebf77633b5690",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/020.json",
+        "baseSha256": "7f0806b31b47df5ccd9e10dcfc68d4bd4ef1d1fbf4853c7b812894c02865c3af",
+        "currentSha256": "7f0806b31b47df5ccd9e10dcfc68d4bd4ef1d1fbf4853c7b812894c02865c3af",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/021.json",
+        "baseSha256": "3a81833b443d179849faeef25418701bab45657d4022eca8adca00b0c2d58f0c",
+        "currentSha256": "3a81833b443d179849faeef25418701bab45657d4022eca8adca00b0c2d58f0c",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/022.json",
+        "baseSha256": "4652c31285767786c05edc7e03d77e596ade57dc19d01b2253e8c25eccf0095f",
+        "currentSha256": "4652c31285767786c05edc7e03d77e596ade57dc19d01b2253e8c25eccf0095f",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/023.json",
+        "baseSha256": "3b59fb75fd8fcf9e91ec0460fcc7e0b507aff4356fdab7845efb0f250b6726b7",
+        "currentSha256": "3b59fb75fd8fcf9e91ec0460fcc7e0b507aff4356fdab7845efb0f250b6726b7",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/024.json",
+        "baseSha256": "6418146f4660c78d6d6df98915b0e5517c323acdf5f7835e4b73fb5beb43aa59",
+        "currentSha256": "6418146f4660c78d6d6df98915b0e5517c323acdf5f7835e4b73fb5beb43aa59",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/025.json",
+        "baseSha256": "775f773beb029b87f8006d03e975c93c977b078ccdf42c5700813867f360dcd7",
+        "currentSha256": "775f773beb029b87f8006d03e975c93c977b078ccdf42c5700813867f360dcd7",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/026.json",
+        "baseSha256": "524509095f6ace5372dc58b62881ecdb062f0f31bd706f6c8c1ba0e76e222e5b",
+        "currentSha256": "524509095f6ace5372dc58b62881ecdb062f0f31bd706f6c8c1ba0e76e222e5b",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/027.json",
+        "baseSha256": "6de6d6e9dac9b02742d3cce8150344267acf576b1dfc6c20ecc30d1ae8ba46aa",
+        "currentSha256": "6de6d6e9dac9b02742d3cce8150344267acf576b1dfc6c20ecc30d1ae8ba46aa",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/028.json",
+        "baseSha256": "8b211040923c315a3f6528b317fb0bb317d3a0bc2d52bc3ef37979e3f238ce4d",
+        "currentSha256": "8b211040923c315a3f6528b317fb0bb317d3a0bc2d52bc3ef37979e3f238ce4d",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/029.json",
+        "baseSha256": "86fdc111731badbad6ce3355203c74160175dc12efc9cc1b028432132740529d",
+        "currentSha256": "86fdc111731badbad6ce3355203c74160175dc12efc9cc1b028432132740529d",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/030.json",
+        "baseSha256": "01c17fd5608af2c56213d2057d3943cda1bb6ce8731dbd37b399e18f4a11a31b",
+        "currentSha256": "01c17fd5608af2c56213d2057d3943cda1bb6ce8731dbd37b399e18f4a11a31b",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/031.json",
+        "baseSha256": "26132e2a83d26b5d6f537034631f3ac6dbf71bb58d6a3b73220a229aec726bda",
+        "currentSha256": "26132e2a83d26b5d6f537034631f3ac6dbf71bb58d6a3b73220a229aec726bda",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/032.json",
+        "baseSha256": "b48940fd7605db0f13efaac08d1d57d087b5479eba03f520c2610bdfae8550f8",
+        "currentSha256": "b48940fd7605db0f13efaac08d1d57d087b5479eba03f520c2610bdfae8550f8",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/033.json",
+        "baseSha256": "03373bcac5ccb3e414d11f525cc328889ce494b3258e46ed7b46b938e11f2598",
+        "currentSha256": "03373bcac5ccb3e414d11f525cc328889ce494b3258e46ed7b46b938e11f2598",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/034.json",
+        "baseSha256": "4c6dfd8db189979c1420c5584083893ea7012b4255896036f328cc8d85077674",
+        "currentSha256": "4c6dfd8db189979c1420c5584083893ea7012b4255896036f328cc8d85077674",
+        "byteIdentical": true
+      },
+      {
+        "path": "app/src/main/assets/easy-hindi/035.json",
+        "baseSha256": "0df3b11623584bde2e840bd6bd0c6c1b8b1de795ea65f266469f195c65a3e717",
+        "currentSha256": "0df3b11623584bde2e840bd6bd0c6c1b8b1de795ea65f266469f195c65a3e717",
+        "byteIdentical": true
+      }
+    ],
+    "all34FilesByteIdentical": true,
+    "surah36Ayahs1Through27": {
+      "count": 27,
+      "baseCanonicalSha256": "75e77c8955ef1fcc678234d8fc7526382fe39becb9cd01ca184ce6255a647f26",
+      "currentCanonicalSha256": "75e77c8955ef1fcc678234d8fc7526382fe39becb9cd01ca184ce6255a647f26",
+      "changedRows": []
+    }
+  },
+  "export": {
+    "surahs2Through35": [
+      {
+        "path": "data/easy-hindi/002.json",
+        "baseSha256": "d2371bbfe3fcbb6c0db0aa25a1af2ab6d27e922c2ac130d41fd26deeefa9bfff",
+        "currentSha256": "d2371bbfe3fcbb6c0db0aa25a1af2ab6d27e922c2ac130d41fd26deeefa9bfff",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/003.json",
+        "baseSha256": "2e1ca887c675d3a12c30a9a3b107a971d7cf3d80cdab783a642939d12d5e9826",
+        "currentSha256": "2e1ca887c675d3a12c30a9a3b107a971d7cf3d80cdab783a642939d12d5e9826",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/004.json",
+        "baseSha256": "f38f519b6f3f84ab42a2ea3663834ff4891fe654afaa5e359d969b9349d170dc",
+        "currentSha256": "f38f519b6f3f84ab42a2ea3663834ff4891fe654afaa5e359d969b9349d170dc",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/005.json",
+        "baseSha256": "219ce1d6261a6038cab3b2396603a6948b41d601dbae22f1571057c970b0484a",
+        "currentSha256": "219ce1d6261a6038cab3b2396603a6948b41d601dbae22f1571057c970b0484a",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/006.json",
+        "baseSha256": "1d83934836393c17fae49301a9bfe56d3e17289164934604fe0a03c33df7dda5",
+        "currentSha256": "1d83934836393c17fae49301a9bfe56d3e17289164934604fe0a03c33df7dda5",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/007.json",
+        "baseSha256": "ce01103fb6ba92a9dddf48ff91ee0472e43410a67d01a142fcee0b8caaa9b7b7",
+        "currentSha256": "ce01103fb6ba92a9dddf48ff91ee0472e43410a67d01a142fcee0b8caaa9b7b7",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/008.json",
+        "baseSha256": "43c585d2a26a078fbdb4a466b4651108020cc6c71ff3df9008a90df2672f52b5",
+        "currentSha256": "43c585d2a26a078fbdb4a466b4651108020cc6c71ff3df9008a90df2672f52b5",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/009.json",
+        "baseSha256": "a3128effb2682f9f1d2acd51319f12e8c437299b1f56e4864af782a64619b720",
+        "currentSha256": "a3128effb2682f9f1d2acd51319f12e8c437299b1f56e4864af782a64619b720",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/010.json",
+        "baseSha256": "19a24fe1f5958da1d1331a5576a2d11b124e4f54c77fc4b144c7b18f26835def",
+        "currentSha256": "19a24fe1f5958da1d1331a5576a2d11b124e4f54c77fc4b144c7b18f26835def",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/011.json",
+        "baseSha256": "1b14eadb13e6a5386c24089e463a44cd738c26ffc4380ba92f1a2fba389d7bff",
+        "currentSha256": "1b14eadb13e6a5386c24089e463a44cd738c26ffc4380ba92f1a2fba389d7bff",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/012.json",
+        "baseSha256": "fd1406f5ade377bf51591d272341f7e0e4d6d0a37ceb63c9b659007b4d006f99",
+        "currentSha256": "fd1406f5ade377bf51591d272341f7e0e4d6d0a37ceb63c9b659007b4d006f99",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/013.json",
+        "baseSha256": "18204b483be48013242f8d00a3488aac1ffb3f97bced3fe8b403745f59877105",
+        "currentSha256": "18204b483be48013242f8d00a3488aac1ffb3f97bced3fe8b403745f59877105",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/014.json",
+        "baseSha256": "7cf4aba724b7734ab31bf9a0ab54aba1c374ce8b3a8f3279af09c0a66a65d7f3",
+        "currentSha256": "7cf4aba724b7734ab31bf9a0ab54aba1c374ce8b3a8f3279af09c0a66a65d7f3",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/015.json",
+        "baseSha256": "90cf0ff6b59cf92d995b438afc02219abe16fc718cda4201e60f2ae23a1db154",
+        "currentSha256": "90cf0ff6b59cf92d995b438afc02219abe16fc718cda4201e60f2ae23a1db154",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/016.json",
+        "baseSha256": "b9ab6b918b4d7124b1439a5041c393ee8a8f71af21762e4cdddc7824c0bf87d6",
+        "currentSha256": "b9ab6b918b4d7124b1439a5041c393ee8a8f71af21762e4cdddc7824c0bf87d6",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/017.json",
+        "baseSha256": "2382c9829d6f32c25a6d88e3fdc8a3a618084916e7ded86ed7d44413e3044e77",
+        "currentSha256": "2382c9829d6f32c25a6d88e3fdc8a3a618084916e7ded86ed7d44413e3044e77",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/018.json",
+        "baseSha256": "114d7d7fcdaafcad674669d640cdddf96d0e0a71816a0bb9df6793cb89466b51",
+        "currentSha256": "114d7d7fcdaafcad674669d640cdddf96d0e0a71816a0bb9df6793cb89466b51",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/019.json",
+        "baseSha256": "cff5e9f70981d1c7def66d36796a181b240fe85b46d81a87bf534a8be830be60",
+        "currentSha256": "cff5e9f70981d1c7def66d36796a181b240fe85b46d81a87bf534a8be830be60",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/020.json",
+        "baseSha256": "35c7c226edc2b9c4516b1fc657bc8dc718f7cf0961d234fe28487e8e570d8778",
+        "currentSha256": "35c7c226edc2b9c4516b1fc657bc8dc718f7cf0961d234fe28487e8e570d8778",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/021.json",
+        "baseSha256": "7d57b855f6861864548ec451ab678621c22f58cfa8a53c0dc8b6a0cf5f7edaab",
+        "currentSha256": "7d57b855f6861864548ec451ab678621c22f58cfa8a53c0dc8b6a0cf5f7edaab",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/022.json",
+        "baseSha256": "53bd4edeb3a3ad8530ffa066f8e9daad9fab5ce3dc319e1ec5ad022e80c6b762",
+        "currentSha256": "53bd4edeb3a3ad8530ffa066f8e9daad9fab5ce3dc319e1ec5ad022e80c6b762",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/023.json",
+        "baseSha256": "223fc819577e525a6f82fd10fdfe0bb78b1d9db86a37fcdd0055ddac42c67fa2",
+        "currentSha256": "223fc819577e525a6f82fd10fdfe0bb78b1d9db86a37fcdd0055ddac42c67fa2",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/024.json",
+        "baseSha256": "af845379115643dc089cfe668cb7e2735272a4be363de918604fa0d92aa0865d",
+        "currentSha256": "af845379115643dc089cfe668cb7e2735272a4be363de918604fa0d92aa0865d",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/025.json",
+        "baseSha256": "f117b019ed6e251740d6d3dfcef0f7bae21a46664cf28ef04c53d36dfc9d89d4",
+        "currentSha256": "f117b019ed6e251740d6d3dfcef0f7bae21a46664cf28ef04c53d36dfc9d89d4",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/026.json",
+        "baseSha256": "c36339728633567352f184c75c4495095c5aad093ed50cc35cab7c589832c657",
+        "currentSha256": "c36339728633567352f184c75c4495095c5aad093ed50cc35cab7c589832c657",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/027.json",
+        "baseSha256": "714959c10d3476d50ffd02b0767091e8c73007a966da9068d51893edac35e218",
+        "currentSha256": "714959c10d3476d50ffd02b0767091e8c73007a966da9068d51893edac35e218",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/028.json",
+        "baseSha256": "f7f6c4d6e8ced71434b2c438f3ecd5821efe81aaef219a9be9c6ff2003856627",
+        "currentSha256": "f7f6c4d6e8ced71434b2c438f3ecd5821efe81aaef219a9be9c6ff2003856627",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/029.json",
+        "baseSha256": "933145d27ce94f36a082120f718a2c55a499e82f0316c84bf6e43b2cf08a2269",
+        "currentSha256": "933145d27ce94f36a082120f718a2c55a499e82f0316c84bf6e43b2cf08a2269",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/030.json",
+        "baseSha256": "7b6d42e327799b3c1b4092d1e3422a5a8e6b61f117af23f440f93fc5e88b8c78",
+        "currentSha256": "7b6d42e327799b3c1b4092d1e3422a5a8e6b61f117af23f440f93fc5e88b8c78",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/031.json",
+        "baseSha256": "dfb277ac78c49c34fcf79553348da5a91383b8d24bc5b1f05924a701d018e74b",
+        "currentSha256": "dfb277ac78c49c34fcf79553348da5a91383b8d24bc5b1f05924a701d018e74b",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/032.json",
+        "baseSha256": "ca71d750c5055c46389f029cca9dc4425ae95b26b78276872feb42138880faaf",
+        "currentSha256": "ca71d750c5055c46389f029cca9dc4425ae95b26b78276872feb42138880faaf",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/033.json",
+        "baseSha256": "1d8e05ecc3f880c804df4c58f0670ffeea8204fd2a8d8b09c218003a6d41c9d0",
+        "currentSha256": "1d8e05ecc3f880c804df4c58f0670ffeea8204fd2a8d8b09c218003a6d41c9d0",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/034.json",
+        "baseSha256": "3ffeea3594f3a1d32cec80aaead481b7f29bee5f514a137730272f334723924a",
+        "currentSha256": "3ffeea3594f3a1d32cec80aaead481b7f29bee5f514a137730272f334723924a",
+        "byteIdentical": true
+      },
+      {
+        "path": "data/easy-hindi/035.json",
+        "baseSha256": "54d01b798b91b5e25a0f3ddd1e4f4ff12a9eb60f1f50a5c33ecef89ecf93cd4b",
+        "currentSha256": "54d01b798b91b5e25a0f3ddd1e4f4ff12a9eb60f1f50a5c33ecef89ecf93cd4b",
+        "byteIdentical": true
+      }
+    ],
+    "all34FilesByteIdentical": true,
+    "surah36Ayahs1Through27": {
+      "count": 27,
+      "baseCanonicalSha256": "d18c2b678b63f727042dbd5ca9e19a6e1f915987da0aa2cfb78634fdcebb1f6c",
+      "currentCanonicalSha256": "d18c2b678b63f727042dbd5ca9e19a6e1f915987da0aa2cfb78634fdcebb1f6c",
+      "changedRows": []
+    }
+  },
+  "sharedFatiha": {
+    "onlyApprovedOwnershipChange": true,
+    "templateChangedVerses": [
+      "1"
+    ],
+    "templateChangedFields": [
+      "hindi"
+    ],
+    "fullHindiTextUnchanged": true,
+    "joPrimary3Shared4": [
+      [
+        3,
+        "जो ",
+        [
+          4
+        ]
+      ]
+    ],
+    "haiPrimary4Shared3": [
+      [
+        4,
+        "है",
+        [
+          3
+        ]
+      ]
+    ],
+    "exportChangedRefs": [
+      "1:1"
+    ],
+    "exportChangedFields": [
+      "hiTokens"
+    ],
+    "exportFirstVerseMetadataUnchanged": {
+      "ref": true,
+      "fullAyahEasy": true,
+      "teacherSummary": true
+    },
+    "allExportArabicTokensIncludingMeaningsAndNotesUnchanged": true,
+    "otherSixFatihaRowsUnchanged": true,
+    "runtimeTemplateSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91"
+  },
+  "priorJuzTotals": {
+    "ayahs": 3732,
+    "sourceVaultRowsUnchanged": 3725,
+    "runtimeAndExportRowsIdentical": 3731,
+    "intentionalSharedTemplateRow": "1:1",
+    "nativeLegacyOrphanLimitation": "The existing 256 unlinked spans were separately inventoried; this preservation audit neither fixes nor semantically approves them."
+  },
+  "canonicalSourcesAndFonts": [
+    {
+      "path": "source-vault/tanzil/LICENSE_SOURCE.html",
+      "baseSha256": "1ef7fbb0454f64ed4cceb838337808969711155f36147d1b357fc083336f4c68",
+      "currentSha256": "1ef7fbb0454f64ed4cceb838337808969711155f36147d1b357fc083336f4c68",
+      "byteIdentical": true
+    },
+    {
+      "path": "source-vault/tanzil/provenance.json",
+      "baseSha256": "3b314dae8f814320d2c4a7c949c194649268d7d92c261ced338cbdbcb3e7643d",
+      "currentSha256": "3b314dae8f814320d2c4a7c949c194649268d7d92c261ced338cbdbcb3e7643d",
+      "byteIdentical": true
+    },
+    {
+      "path": "source-vault/tanzil/quran-data.js",
+      "baseSha256": "aaf95d1dee4e7fa66f6d1fc6d08ecabdda334b424772ad128788bb06b6f6d66e",
+      "currentSha256": "aaf95d1dee4e7fa66f6d1fc6d08ecabdda334b424772ad128788bb06b6f6d66e",
+      "byteIdentical": true
+    },
+    {
+      "path": "source-vault/tanzil/quran-uthmani.txt",
+      "baseSha256": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+      "currentSha256": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+      "byteIdentical": true
+    },
+    {
+      "path": "app/src/main/assets/fonts/Amiri-Bold.ttf",
+      "baseSha256": "cfccb794268e7d573d857e6d6a67f89cf8a053e8ffd85dfa0c8ec1bb36fc4827",
+      "currentSha256": "cfccb794268e7d573d857e6d6a67f89cf8a053e8ffd85dfa0c8ec1bb36fc4827",
+      "byteIdentical": true
+    },
+    {
+      "path": "app/src/main/assets/fonts/Amiri-Regular.ttf",
+      "baseSha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+      "currentSha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+      "byteIdentical": true
+    },
+    {
+      "path": "app/src/main/assets/fonts/AmiriQuran.ttf",
+      "baseSha256": "8fa95faaf7bd18b71789f6f57312003e30c5029218a035e5baf613a0222ab82d",
+      "currentSha256": "8fa95faaf7bd18b71789f6f57312003e30c5029218a035e5baf613a0222ab82d",
+      "byteIdentical": true
+    },
+    {
+      "path": "app/src/main/assets/fonts/Harmattan-Regular.ttf",
+      "baseSha256": "5fbaafc51ad21663729b168afaff5f28d3e3087f1fc736ada32d7cd99674c0e0",
+      "currentSha256": "5fbaafc51ad21663729b168afaff5f28d3e3087f1fc736ada32d7cd99674c0e0",
+      "byteIdentical": true
+    },
+    {
+      "path": "app/src/main/assets/fonts/Lateef-Regular.ttf",
+      "baseSha256": "fcbd9e0227a4d7238880defa5fd74c012d69351150709e559a8577446145c2fc",
+      "currentSha256": "fcbd9e0227a4d7238880defa5fd74c012d69351150709e559a8577446145c2fc",
+      "byteIdentical": true
+    },
+    {
+      "path": "app/src/main/assets/fonts/NotoKufiArabic.ttf",
+      "baseSha256": "494f6b61469d7a02a2d63f0fc4930bb007388d8cfe551de5eb98354e100889f3",
+      "currentSha256": "494f6b61469d7a02a2d63f0fc4930bb007388d8cfe551de5eb98354e100889f3",
+      "byteIdentical": true
+    },
+    {
+      "path": "app/src/main/assets/fonts/NotoNaskhArabic.ttf",
+      "baseSha256": "67b5a525a661b607971fbd3f96a81b89d3a768e74534fca84f18ac97e6fab72f",
+      "currentSha256": "67b5a525a661b607971fbd3f96a81b89d3a768e74534fca84f18ac97e6fab72f",
+      "byteIdentical": true
+    },
+    {
+      "path": "app/src/main/assets/fonts/ScheherazadeNew-Regular.ttf",
+      "baseSha256": "794bac8dc9e83d1d620bc471ea694f5f31d0965ce8006490a79dfc51a2d283b3",
+      "currentSha256": "794bac8dc9e83d1d620bc471ea694f5f31d0965ce8006490a79dfc51a2d283b3",
+      "byteIdentical": true
+    }
+  ],
+  "upstreamReaderMethods": {
+    "baseCount": 65,
+    "currentCount": 78,
+    "removedNames": [],
+    "addedNames": [
+      "juzTwentyThreeShortHindiTapAndHoldKeepExactTarget",
+      "productionTapsForEveryJuzThirtyWord",
+      "productionTapsForEveryJuzTwentyEightWord",
+      "productionTapsForEveryJuzTwentyFiveWord",
+      "productionTapsForEveryJuzTwentyFourWord",
+      "productionTapsForEveryJuzTwentyNineWord",
+      "productionTapsForEveryJuzTwentySevenWord",
+      "productionTapsForEveryJuzTwentySixWord",
+      "productionTapsForEveryJuzTwentyThreeWord",
+      "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+      "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+      "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths",
+      "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths"
+    ],
+    "all65UpstreamNamesRetained": true,
+    "currentTestSha256": "a6688a7bb75f13975d5f6915e1af66c9531893cfc362f88abd68c81841f67306"
+  },
+  "productionJava": {
+    "changedPaths": [
+      "app/src/main/java/com/aaris/quran/QuranText.java"
+    ],
+    "onlyIntendedRouteFileChanged": true,
+    "diff": "diff --git a/app/src/main/java/com/aaris/quran/QuranText.java b/app/src/main/java/com/aaris/quran/QuranText.java\nindex 209068e..33a834a 100644\n--- a/app/src/main/java/com/aaris/quran/QuranText.java\n+++ b/app/src/main/java/com/aaris/quran/QuranText.java\n@@ -48,8 +48,9 @@ final class QuranText extends ArabicText {\n     @SuppressLint(\"WrongConstant\") // SDK 35 annotates this API with LineBreaker constants that are unavailable below API 29.\n     QuranText(Context c,Typeface font,Ayah ayah,List<ContentStore.Word> words,float size,Listener listener) {\n         super(c);highlight=new RoundedTextHighlight(c);wordListener=listener;source=ayah.arabic;touchSlop=ViewConfiguration.get(c).getScaledTouchSlop();setTypeface(font);setTextSize(size);\n-        useHindiWordTouches = (ayah.surah >= 1 && ayah.surah < 36)\n-                || (ayah.surah == 36 && ayah.number <= 27);\n+        // Every Quran passage uses the same glyph-bound Hindi hit testing. The old\n+        // cursor-based route could select a neighboring span at a short word edge.\n+        useHindiWordTouches = ayah.surah >= 1 && ayah.surah <= 114;\n         setTextDirection(View.TEXT_DIRECTION_RTL);setLayoutDirection(View.LAYOUT_DIRECTION_RTL);\n         setGravity(Gravity.START);setIncludeFontPadding(true);setLineSpacing(Glass.dp(c,10),1.08f);\n         setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE);setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE);\n",
+    "reviewConclusion": "Single constructor condition extends the existing glyph-bound Hindi touch route from prior Juz 1–22 to surahs 1–114; no other production Java change."
+  },
+  "auditArtifacts": {
+    "fileCountAtInspection": 146,
+    "totalBytes": 5332283,
+    "extensions": {
+      ".json": 111,
+      ".log": 22,
+      ".xml": 12,
+      ".md": 1
+    },
+    "unexpectedTemporaryCacheBinaryOrMalformedFiles": [],
+    "unexpectedUntrackedFilesOutsideAuditDirectory": [],
+    "note": "Native logs/XML and explicitly labeled failed attempts/negative controls are intentional review evidence, not accidental build artifacts."
+  },
+  "conclusion": "No unintended prior-content, canonical-source, production-code, upstream-method, or artifact-scope change found.",
+  "manifestPreservation": [
+    {
+      "path": "app/src/main/assets/easy-hindi/manifest.json",
+      "priorSurah2Through35EntriesUnchanged": true,
+      "changedRootFields": [
+        "fatihaExportSha256",
+        "fatihaSha256",
+        "surahs"
+      ],
+      "priorAuditMetadataUnchanged": true,
+      "currentFatihaHashesMatch": true
+    },
+    {
+      "path": "data/easy-hindi/manifest.json",
+      "priorSurah2Through35EntriesUnchanged": true,
+      "changedRootFields": [
+        "fatihaExportSha256",
+        "fatihaSha256",
+        "surahs"
+      ],
+      "priorAuditMetadataUnchanged": true,
+      "currentFatihaHashesMatch": true
+    }
+  ],
+  "sourceVaultTreeChangedPaths": {
+    "count": 79,
+    "allWithinTargetSurahs36Through114": true,
+    "unexpectedPaths": []
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "phase": "Snapshot during running final82, not completion proof",
+  "workdir": "/tmp/quran-native-final82",
+  "productionCount": 30,
+  "productionMismatches": [],
+  "testAndPom": {
+    "test": {
+      "live": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b",
+      "copied": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b"
+    },
+    "pom": {
+      "live": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b",
+      "copied": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b"
+    }
+  },
+  "frozenInputCount": 130,
+  "inputMismatchesAtInspection": [],
+  "externalFixturePaths": [
+    "docs/easy-hindi-reviews/juz-04-focused-audit-2026-12-05/literal-cases.json",
+    "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/literal-cases.json",
+    "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/meaning-cases.json",
+    "docs/easy-hindi-reviews/juz-06-focused-audit-2026-12-05/literal-cases.json",
+    "docs/easy-hindi-reviews/juz-06-focused-audit-2026-12-05/note-cases.json",
+    "docs/easy-hindi-reviews/juz-17-20-literal-cases.json",
+    "docs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+    "docs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+    "docs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json",
+    "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/literal-cases.json",
+    "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/note-cases.json",
+    "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/reverse-cases.json"
+  ],
+  "beforeHashManifestSha256": "3c330283c081d5be323fd634030abf3460976397ab54d98cc18555423f98333b",
+  "productionProof": {
+    "app/src/main/java/com/aaris/quran/Appearance.java": {
+      "prepared": "c3437d752753d1c0ba4d338e25b96bcf7dd7261bbb36067f0ea35ac8ae181c1a",
+      "live": "c3437d752753d1c0ba4d338e25b96bcf7dd7261bbb36067f0ea35ac8ae181c1a",
+      "copied": "c3437d752753d1c0ba4d338e25b96bcf7dd7261bbb36067f0ea35ac8ae181c1a"
+    },
+    "app/src/main/java/com/aaris/quran/ArabicText.java": {
+      "prepared": "265388a2763c6585e1fba09918a8fd8496ed94096e5c008722e9ccde34ed01e5",
+      "live": "265388a2763c6585e1fba09918a8fd8496ed94096e5c008722e9ccde34ed01e5",
+      "copied": "265388a2763c6585e1fba09918a8fd8496ed94096e5c008722e9ccde34ed01e5"
+    },
+    "app/src/main/java/com/aaris/quran/ContentStore.java": {
+      "prepared": "3a95466da08a0baf5027f8bfc90cceec64940dd8d792ba33e80fd5ffc6467fa0",
+      "live": "3a95466da08a0baf5027f8bfc90cceec64940dd8d792ba33e80fd5ffc6467fa0",
+      "copied": "3a95466da08a0baf5027f8bfc90cceec64940dd8d792ba33e80fd5ffc6467fa0"
+    },
+    "app/src/main/java/com/aaris/quran/EasyHindiStore.java": {
+      "prepared": "1ddcbd3c0fd0f43286a9ac5092111d0d89840fb79c77245d8b25682547314077",
+      "live": "1ddcbd3c0fd0f43286a9ac5092111d0d89840fb79c77245d8b25682547314077",
+      "copied": "1ddcbd3c0fd0f43286a9ac5092111d0d89840fb79c77245d8b25682547314077"
+    },
+    "app/src/main/java/com/aaris/quran/Glass.java": {
+      "prepared": "2dad91cf6d110aa068495733f3244c4d434a7a4f8591a986dc15803cd9e11177",
+      "live": "2dad91cf6d110aa068495733f3244c4d434a7a4f8591a986dc15803cd9e11177",
+      "copied": "2dad91cf6d110aa068495733f3244c4d434a7a4f8591a986dc15803cd9e11177"
+    },
+    "app/src/main/java/com/aaris/quran/LinkedAyahTranslation.java": {
+      "prepared": "fe38be16d24f79d0c6802878e394e6094c635e65f855bcbda3a1d38f83b35f99",
+      "live": "fe38be16d24f79d0c6802878e394e6094c635e65f855bcbda3a1d38f83b35f99",
+      "copied": "fe38be16d24f79d0c6802878e394e6094c635e65f855bcbda3a1d38f83b35f99"
+    },
+    "app/src/main/java/com/aaris/quran/QuranText.java": {
+      "prepared": "5d0ea6b8cc091636d61a18c5c9450ee8c9a1cf304a18cc00865da961f2df78fb",
+      "live": "5d0ea6b8cc091636d61a18c5c9450ee8c9a1cf304a18cc00865da961f2df78fb",
+      "copied": "5d0ea6b8cc091636d61a18c5c9450ee8c9a1cf304a18cc00865da961f2df78fb"
+    },
+    "app/src/main/java/com/aaris/quran/ReadingAlignment.java": {
+      "prepared": "25c251d180be47ba6cf44df7d81fdc16e4f38c4e4e78d1b7e60aca0811507c9c",
+      "live": "25c251d180be47ba6cf44df7d81fdc16e4f38c4e4e78d1b7e60aca0811507c9c",
+      "copied": "25c251d180be47ba6cf44df7d81fdc16e4f38c4e4e78d1b7e60aca0811507c9c"
+    },
+    "app/src/main/java/com/aaris/quran/RoundedTextHighlight.java": {
+      "prepared": "834ca19a6e03e851da0d8e45a68841f4c8fc96ba4e37bc09db644ba556b1bee6",
+      "live": "834ca19a6e03e851da0d8e45a68841f4c8fc96ba4e37bc09db644ba556b1bee6",
+      "copied": "834ca19a6e03e851da0d8e45a68841f4c8fc96ba4e37bc09db644ba556b1bee6"
+    },
+    "app/src/main/java/com/aaris/quran/TranslationStore.java": {
+      "prepared": "37c9a932e1b8f82028e2a2359064fcddf0643b55b07e96f22aaedab74ad34847",
+      "live": "37c9a932e1b8f82028e2a2359064fcddf0643b55b07e96f22aaedab74ad34847",
+      "copied": "37c9a932e1b8f82028e2a2359064fcddf0643b55b07e96f22aaedab74ad34847"
+    },
+    "core/src/main/java/com/aaris/quran/core/AmbientSession.java": {
+      "prepared": "a4c6c6fcef1e7daecdec0a62b8f8518aec20f538f2eed79a099f859117790fe8",
+      "live": "a4c6c6fcef1e7daecdec0a62b8f8518aec20f538f2eed79a099f859117790fe8",
+      "copied": "a4c6c6fcef1e7daecdec0a62b8f8518aec20f538f2eed79a099f859117790fe8"
+    },
+    "core/src/main/java/com/aaris/quran/core/Arabic.java": {
+      "prepared": "cb6b0c257bb0da816e3d63a9a36a7edf3f18236ffe6c4eb42550442024f58759",
+      "live": "cb6b0c257bb0da816e3d63a9a36a7edf3f18236ffe6c4eb42550442024f58759",
+      "copied": "cb6b0c257bb0da816e3d63a9a36a7edf3f18236ffe6c4eb42550442024f58759"
+    },
+    "core/src/main/java/com/aaris/quran/core/Ayah.java": {
+      "prepared": "156a81db905d43d9bedc7df8beddacd313d67038ca918509c483c448ddb648a2",
+      "live": "156a81db905d43d9bedc7df8beddacd313d67038ca918509c483c448ddb648a2",
+      "copied": "156a81db905d43d9bedc7df8beddacd313d67038ca918509c483c448ddb648a2"
+    },
+    "core/src/main/java/com/aaris/quran/core/AyahTransition.java": {
+      "prepared": "369d2a4d419bdf88b27306845582a4d41ab6b8d4900a888a7f36d9f2616a84b7",
+      "live": "369d2a4d419bdf88b27306845582a4d41ab6b8d4900a888a7f36d9f2616a84b7",
+      "copied": "369d2a4d419bdf88b27306845582a4d41ab6b8d4900a888a7f36d9f2616a84b7"
+    },
+    "core/src/main/java/com/aaris/quran/core/ExportStaging.java": {
+      "prepared": "21fbc2185b9266025b2d602201e7f5f6cd9eed9b1f07e936395633aa398b82d4",
+      "live": "21fbc2185b9266025b2d602201e7f5f6cd9eed9b1f07e936395633aa398b82d4",
+      "copied": "21fbc2185b9266025b2d602201e7f5f6cd9eed9b1f07e936395633aa398b82d4"
+    },
+    "core/src/main/java/com/aaris/quran/core/FragmentSearch.java": {
+      "prepared": "4dc94709652f5c2133087646da8b24cf3b9a6b7d4da8fcb41d036301713ee82a",
+      "live": "4dc94709652f5c2133087646da8b24cf3b9a6b7d4da8fcb41d036301713ee82a",
+      "copied": "4dc94709652f5c2133087646da8b24cf3b9a6b7d4da8fcb41d036301713ee82a"
+    },
+    "core/src/main/java/com/aaris/quran/core/HadithQuery.java": {
+      "prepared": "7db4333e0d7f3bf1a2570c0a5f0f20537ecd9dc4e06ffafb01909cfda311fa15",
+      "live": "7db4333e0d7f3bf1a2570c0a5f0f20537ecd9dc4e06ffafb01909cfda311fa15",
+      "copied": "7db4333e0d7f3bf1a2570c0a5f0f20537ecd9dc4e06ffafb01909cfda311fa15"
+    },
+    "core/src/main/java/com/aaris/quran/core/HadithRecallQuery.java": {
+      "prepared": "c1491e842e27d9872a4f3ecc31d1020df707f342dd6c01f1903e4392931c4820",
+      "live": "c1491e842e27d9872a4f3ecc31d1020df707f342dd6c01f1903e4392931c4820",
+      "copied": "c1491e842e27d9872a4f3ecc31d1020df707f342dd6c01f1903e4392931c4820"
+    },
+    "core/src/main/java/com/aaris/quran/core/HadithSearchPlan.java": {
+      "prepared": "d52a47d9c7f2ffcfd6ed6cd71587ac3d9c4e96e362f2e6cebc729197f963a007",
+      "live": "d52a47d9c7f2ffcfd6ed6cd71587ac3d9c4e96e362f2e6cebc729197f963a007",
+      "copied": "d52a47d9c7f2ffcfd6ed6cd71587ac3d9c4e96e362f2e6cebc729197f963a007"
+    },
+    "core/src/main/java/com/aaris/quran/core/LongQuery.java": {
+      "prepared": "4d569f09d55dc54b63d4f565e11e91e586c0e9c5fa233ffd017dc05bff65483d",
+      "live": "4d569f09d55dc54b63d4f565e11e91e586c0e9c5fa233ffd017dc05bff65483d",
+      "copied": "4d569f09d55dc54b63d4f565e11e91e586c0e9c5fa233ffd017dc05bff65483d"
+    },
+    "core/src/main/java/com/aaris/quran/core/MeaningSearch.java": {
+      "prepared": "5dc564fbaf7cdc4bfc74aa08c97931c83f6ffdc87820e57bdebfff709fe5c83f",
+      "live": "5dc564fbaf7cdc4bfc74aa08c97931c83f6ffdc87820e57bdebfff709fe5c83f",
+      "copied": "5dc564fbaf7cdc4bfc74aa08c97931c83f6ffdc87820e57bdebfff709fe5c83f"
+    },
+    "core/src/main/java/com/aaris/quran/core/ReadingPosition.java": {
+      "prepared": "ed5a2101c631705e580878a323a0d5fb98ab1ed74c8efec669b97e5879978f77",
+      "live": "ed5a2101c631705e580878a323a0d5fb98ab1ed74c8efec669b97e5879978f77",
+      "copied": "ed5a2101c631705e580878a323a0d5fb98ab1ed74c8efec669b97e5879978f77"
+    },
+    "core/src/main/java/com/aaris/quran/core/Recall.java": {
+      "prepared": "02baa9b43c440d21868ec2efd9c98284ec75c567e62b481b3e804325f8d1d868",
+      "live": "02baa9b43c440d21868ec2efd9c98284ec75c567e62b481b3e804325f8d1d868",
+      "copied": "02baa9b43c440d21868ec2efd9c98284ec75c567e62b481b3e804325f8d1d868"
+    },
+    "core/src/main/java/com/aaris/quran/core/RecallTarget.java": {
+      "prepared": "3133ba18038e8acc36d89982841d87837d297a43ba362ac5acb4b41801c9ddd4",
+      "live": "3133ba18038e8acc36d89982841d87837d297a43ba362ac5acb4b41801c9ddd4",
+      "copied": "3133ba18038e8acc36d89982841d87837d297a43ba362ac5acb4b41801c9ddd4"
+    },
+    "core/src/main/java/com/aaris/quran/core/RecitationAddress.java": {
+      "prepared": "21afdfeeb8c9e16cecd777be93ad6acd05fc4c19fe6a59020600874963740093",
+      "live": "21afdfeeb8c9e16cecd777be93ad6acd05fc4c19fe6a59020600874963740093",
+      "copied": "21afdfeeb8c9e16cecd777be93ad6acd05fc4c19fe6a59020600874963740093"
+    },
+    "core/src/main/java/com/aaris/quran/core/References.java": {
+      "prepared": "d0b50524df71b50e41b6918ee74af85f398893f8a9a5f9e9771a9aae28980cd2",
+      "live": "d0b50524df71b50e41b6918ee74af85f398893f8a9a5f9e9771a9aae28980cd2",
+      "copied": "d0b50524df71b50e41b6918ee74af85f398893f8a9a5f9e9771a9aae28980cd2"
+    },
+    "core/src/main/java/com/aaris/quran/core/SearchEngine.java": {
+      "prepared": "4aa10a8cb2567c4525eac5964afd293a6263cf9ce9a1b725660fcbc1d2a5b6a8",
+      "live": "4aa10a8cb2567c4525eac5964afd293a6263cf9ce9a1b725660fcbc1d2a5b6a8",
+      "copied": "4aa10a8cb2567c4525eac5964afd293a6263cf9ce9a1b725660fcbc1d2a5b6a8"
+    },
+    "core/src/main/java/com/aaris/quran/core/SourceText.java": {
+      "prepared": "1a8839dcc8c7cd37ce49e8b9550dbff64acebcec0db4b2deddf497d1554d8b51",
+      "live": "1a8839dcc8c7cd37ce49e8b9550dbff64acebcec0db4b2deddf497d1554d8b51",
+      "copied": "1a8839dcc8c7cd37ce49e8b9550dbff64acebcec0db4b2deddf497d1554d8b51"
+    },
+    "core/src/main/java/com/aaris/quran/core/TextMatch.java": {
+      "prepared": "31b13fa601ad74feb4e307240421cd45e5b337a5b07349db00ed0fc02f555617",
+      "live": "31b13fa601ad74feb4e307240421cd45e5b337a5b07349db00ed0fc02f555617",
+      "copied": "31b13fa601ad74feb4e307240421cd45e5b337a5b07349db00ed0fc02f555617"
+    },
+    "core/src/main/java/com/aaris/quran/core/UnifiedQuery.java": {
+      "prepared": "23bb5444e13260d8888bc44ab20e6cc27c8a031ed89c7c954055ca4db9f1fc7a",
+      "live": "23bb5444e13260d8888bc44ab20e6cc27c8a031ed89c7c954055ca4db9f1fc7a",
+      "copied": "23bb5444e13260d8888bc44ab20e6cc27c8a031ed89c7c954055ca4db9f1fc7a"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "sdk": 35,
+  "widthsPx": [
+    360,
+    510
+  ],
+  "simulation": "Robolectric 4.16.1 native graphics; fresh production class copies and packaged Hindi assets",
+  "expectedTests": 2,
+  "scope": "Two previously failed methods only; not the final full suite",
+  "mavenExitCode": 0,
+  "tests": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 99.75,
+  "exactExpectedDistinctMethodNamesMatch": true,
+  "issues": [],
+  "runtimeAndFixtureInputCount": 130,
+  "inputsChangedDuringRun": [],
+  "all30ExecutedProductionCopiesMatchBeforeAndAfter": true,
+  "testAndPomMatchBeforeAndAfter": true,
+  "executedTestSha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b",
+  "command": [
+    "python3",
+    "/tmp/quran-reader-tools/mvn.py",
+    "-f",
+    "/tmp/quran-native-after113-recheck/pom.xml",
+    "-Daaris.repo=/tmp/quran-app-advance",
+    "-Dtest=ReaderHitTest#juzTwentyToThirtyKeepsCompleteHindiMeanings+remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+    "test"
+  ],
+  "methods": [
+    {
+      "name": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+      "seconds": 8.832,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 55"
+    },
+    {
+      "name": "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+      "seconds": 90.277,
+      "stdout": "Independent literal phrase oracles at 360 px checked: 6021\nIndependent literal phrase oracles at 510 px checked: 6021"
+    }
+  ],
+  "evidence": [
+    "upstream113-failure-recheck.log",
+    "upstream113-failure-recheck.xml",
+    "upstream113-failure-recheck-input-hashes.json",
+    "upstream113-failure-recheck-executed-copies.json"
+  ],
+  "limits": [
+    "Token-center and specified boundary gestures; not every pixel or physical device.",
+    "Arabic forward targets are tapped from cleared state; Hindi traversal uses declared collapsed/expanded scopes.",
+    "Prior meaningful unlinked Hindi spans remain inventoried; no new semantic audit of Juz1–22 claimed."
+  ]
+}
