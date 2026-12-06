@@ -646,19 +646,27 @@ public class ReaderHitTest {
             String hindi = ((TextView) privateField(linked, "translation")).getText().toString();
             Set<Integer> expected = new HashSet<>();
             for (ExpectedPiece piece : oracle.pieces) {
-                int anchor = hindi.indexOf(piece.anchor);
-                assertTrue("Missing independent oracle anchor " + word.id + ": " + piece.anchor, anchor >= 0);
-                assertEquals("Ambiguous independent oracle anchor " + word.id + ": " + piece.anchor, -1,
-                        hindi.indexOf(piece.anchor, anchor + piece.anchor.length()));
                 int within = piece.anchor.indexOf(piece.text);
-                assertTrue(within >= 0);
-                addMeaningCharacters(expected, hindi, anchor + within, anchor + within + piece.text.length());
+                assertTrue("Expected fragment belongs to its anchor", within >= 0);
+                String prefix = piece.anchor.substring(0, within);
+                String suffix = piece.anchor.substring(within + piece.text.length());
+                Matcher match = Pattern.compile(readerLiteral(prefix) + "(" + readerLiteral(piece.text)
+                        + ")" + readerLiteral(suffix)).matcher(hindi);
+                assertTrue("Missing independent oracle anchor " + word.id + ": " + piece.anchor, match.find());
+                addMeaningCharacters(expected, hindi, match.start(1), match.end(1));
+                assertFalse("Ambiguous independent oracle anchor " + word.id + ": " + piece.anchor, match.find());
             }
             assertEquals("Exact independently reviewed Hindi characters " + word.id + "; actual=" + selectedHindi(linked),
                     expected, selectedHindiCharacters(linked));
             linked.clearSelection();
         }
         System.out.println("Independent literal phrase oracles at " + width + " px checked: " + cases.size());
+    }
+
+    private static String readerLiteral(String text) {
+        // An authored space between clauses renders as two newlines when expanded.
+        // Capture the fragment in the rendered string to preserve its actual offsets.
+        return Pattern.quote(text).replace(" ", "\\E(?: |\\n\\n)\\Q");
     }
 
     private static ReadingAlignment.Clause sharedPrepositionFixture() throws Exception {
