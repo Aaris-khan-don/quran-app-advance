@@ -1,0 +1,788 @@
+{
+  "reviewer": "semantic_b",
+  "phase": "supplementary_runtime_crossreview_after_round2",
+  "countsAsFullPass": false,
+  "reviewedCount": 74,
+  "acceptedCount": 74,
+  "blockingCorrections": [],
+  "verdict": "Accept all 74 proposals; no mandatory semantic edits found. Keep existing group selections and explanations.",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "e6533e80111db36bc9d85c05eb58945cef5b30c6d470c991e2401250f3f2a4c8",
+    "app/src/main/assets/easy-hindi/004.json": "32ee39e3df94808ca0958ca7fe7a655ed4c2c4956b050f2f0fa3d2e8427747f1",
+    "data/easy-hindi/004.json": "4c3ecd4b6d26d9e57d463d3c8f71a2f4f8f3b25293ca8f6cbb4a1d8986853eb4"
+  },
+  "proposalFileHashes": {
+    "extra-runtime-bases-a.json": "7762ea8b7118eb0c97b6f789b430c83d9bae7484ba9552db1531badb494d8316",
+    "extra-runtime-bases-b.json": "037ef0c70d360cf32e1b208080d73ce199be7112ff497e836358c70c46ab12b3"
+  },
+  "method": "Re-read all 74 proposed base/context/note entries with their complete frozen round2 Arabic/Hindi clauses. Rechecked relative/pronominal number, wa prefix, negation and exception polarity, directional and source prepositions, negative/quantity min, temporal compounds and whole-group explanations. This is a supplement, not round3. No authored files changed.",
+  "reviewNotes": [
+    {
+      "locations": [
+        "4:64:3"
+      ],
+      "verdict": "keep",
+      "reason": "Negative مِن has contextual any sense; कोई भी is appropriate here, explained against whole positive-Hindi reformulation हर रसूल को इसीलिए."
+    },
+    {
+      "locations": [
+        "4:79:3",
+        "4:79:9"
+      ],
+      "verdict": "keep_with_existing_explanation",
+      "reason": "Own base में से is distinguished from contextual type/quantity contribution किसी भी तरह की. Note makes full conditional source of जो भी explicit and avoids claiming whole भलाई/बुराई phrase belongs to مِن."
+    },
+    {
+      "locations": [
+        "4:87:7"
+      ],
+      "verdict": "keep",
+      "reason": "Own direction base की ओर and contextual gathering-for के लिए are compatible. Note places day noun in يَوْمِ rather than attributing day to preposition."
+    },
+    {
+      "locations": [
+        "4:91:8",
+        "4:91:9"
+      ],
+      "verdict": "keep",
+      "reason": "Temporal every-time construction correctly split into हर/हर बार and जब; no interrogative or negative reading of ما."
+    },
+    {
+      "locations": [
+        "4:113:17"
+      ],
+      "verdict": "keep",
+      "reason": "Negative indefinite min contribution explained as strengthening any/no amount; contextual भी is not the complete ज़रा भी group."
+    },
+    {
+      "locations": [
+        "4:115:6"
+      ],
+      "verdict": "keep",
+      "reason": "Possible nominalizing reading considered, but primary Corpus explicitly tags this occurrence relative pronoun; जो is not a high-confidence error and note preserves complete temporal construction."
+    },
+    {
+      "locations": [
+        "4:43:13",
+        "4:78:33",
+        "4:92:49"
+      ],
+      "verdict": "keep",
+      "reason": "Negation remains explicit on own particle; supplied action and whole idiom remain in explanation only."
+    },
+    {
+      "locations": [
+        "4:46:37",
+        "4:66:14",
+        "4:83:29",
+        "4:142:18"
+      ],
+      "verdict": "keep",
+      "reason": "Exception meaning preserved and differs from whole restrictive Hindi phrase; no polarity reversal."
+    },
+    {
+      "locations": [
+        "4:48:11"
+      ],
+      "verdict": "keep",
+      "reason": "Context यह शिर्क names demonstrative referent, not borrowed whole group; base वह remains own demonstrative."
+    },
+    {
+      "locations": [
+        "4:76:7"
+      ],
+      "verdict": "keep",
+      "reason": "و prefix retained as और and plural relative as जो लोग."
+    }
+  ],
+  "perEntry": [
+    {
+      "ref": "4:87",
+      "word": 7,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:91",
+      "word": 8,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:91",
+      "word": 9,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:92",
+      "word": 49,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:94",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:94",
+      "word": 28,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:94",
+      "word": 29,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:101",
+      "word": 10,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:101",
+      "word": 16,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:102",
+      "word": 16,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:102",
+      "word": 29,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:113",
+      "word": 17,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:115",
+      "word": 4,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:115",
+      "word": 5,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:115",
+      "word": 6,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:117",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:119",
+      "word": 15,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:123",
+      "word": 15,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:124",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:124",
+      "word": 5,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:129",
+      "word": 11,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:131",
+      "word": 13,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:135",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:136",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:136",
+      "word": 15,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:136",
+      "word": 16,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:139",
+      "word": 5,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:142",
+      "word": 18,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:144",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:144",
+      "word": 8,
+      "proposalFile": "extra-runtime-bases-a.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:24",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:24",
+      "word": 5,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:24",
+      "word": 13,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:24",
+      "word": 35,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:24",
+      "word": 36,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:26",
+      "word": 8,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:29",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:33",
+      "word": 17,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:42",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:43",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:43",
+      "word": 13,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:44",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:46",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:46",
+      "word": 37,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:47",
+      "word": 11,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:47",
+      "word": 12,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:48",
+      "word": 9,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:48",
+      "word": 11,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:49",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:51",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:51",
+      "word": 18,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:59",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:60",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:60",
+      "word": 13,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:64",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:66",
+      "word": 14,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:71",
+      "word": 2,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:76",
+      "word": 1,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:76",
+      "word": 7,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:77",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:77",
+      "word": 35,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:78",
+      "word": 15,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:78",
+      "word": 16,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:78",
+      "word": 27,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:78",
+      "word": 28,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:78",
+      "word": 33,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:79",
+      "word": 3,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:79",
+      "word": 9,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:81",
+      "word": 11,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:82",
+      "word": 6,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:82",
+      "word": 7,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:83",
+      "word": 29,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:84",
+      "word": 16,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    },
+    {
+      "ref": "4:85",
+      "word": 20,
+      "proposalFile": "extra-runtime-bases-b.json",
+      "verdict": "accept",
+      "ownContributionChecked": true,
+      "prefixSuffixPersonChecked": true,
+      "clauseAndGroupChecked": true
+    }
+  ],
+  "webSources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:115:6)",
+      "ref": "turn405036625view0",
+      "support": "Relative pronoun classification supports keeping जो."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:87:7)",
+      "ref": "turn405036625view1",
+      "support": "Directional preposition and gathering-for-account context."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:113:17)",
+      "ref": "turn405036625view2",
+      "support": "Negative whole phrase will not harm at all."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:64:3)",
+      "ref": "turn997092133view0",
+      "support": "Contextual any under negation."
+    }
+  ]
+}

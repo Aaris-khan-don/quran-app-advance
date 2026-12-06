@@ -1,0 +1,124 @@
+{
+  "phase": "pre-final; pass3 snapshot",
+  "status": "FAIL",
+  "asset_sha256": "6188da6762e9dc17b15ba3a7a720edec7e7cb527767c53302bd53df82cbd7369",
+  "manifest_sha256": "70ebcb6a4468ab3f4d2b2e9dabdb1eac0b998ee5d0a05fff09f43392911dfb50",
+  "counts": {
+    "tests": 13,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0
+  },
+  "suite_seconds": 79.105,
+  "physical_device_tested": false,
+  "prepared_input_hashes": {
+    "app/src/main/java/com/aaris/quran/Appearance.java": "c3437d752753d1c0ba4d338e25b96bcf7dd7261bbb36067f0ea35ac8ae181c1a",
+    "app/src/main/java/com/aaris/quran/ArabicText.java": "265388a2763c6585e1fba09918a8fd8496ed94096e5c008722e9ccde34ed01e5",
+    "app/src/main/java/com/aaris/quran/ContentStore.java": "f39e7820cdd20c281638e571017308fd426d1c0bd8c0c8b13616f46ad22fb88f",
+    "app/src/main/java/com/aaris/quran/EasyHindiStore.java": "f48e3943ad3d14463aa533c093f5d64115079de264d6c4646c6d8331c70d8e8c",
+    "app/src/main/java/com/aaris/quran/Glass.java": "2dad91cf6d110aa068495733f3244c4d434a7a4f8591a986dc15803cd9e11177",
+    "app/src/main/java/com/aaris/quran/LinkedAyahTranslation.java": "f77bcff612954b146bb1a7efb948c7cf2865002b76834ed5bafe16ae102840a8",
+    "app/src/main/java/com/aaris/quran/QuranText.java": "5d0ea6b8cc091636d61a18c5c9450ee8c9a1cf304a18cc00865da961f2df78fb",
+    "app/src/main/java/com/aaris/quran/ReadingAlignment.java": "33b97bd1a401537d215d59a5067c120705053aa36e213f6293096d37df59e4cb",
+    "app/src/main/java/com/aaris/quran/RoundedTextHighlight.java": "834ca19a6e03e851da0d8e45a68841f4c8fc96ba4e37bc09db644ba556b1bee6",
+    "app/src/main/java/com/aaris/quran/TranslationStore.java": "37c9a932e1b8f82028e2a2359064fcddf0643b55b07e96f22aaedab74ad34847",
+    "core/src/main/java/com/aaris/quran/core/AmbientSession.java": "a4c6c6fcef1e7daecdec0a62b8f8518aec20f538f2eed79a099f859117790fe8",
+    "core/src/main/java/com/aaris/quran/core/Arabic.java": "cb6b0c257bb0da816e3d63a9a36a7edf3f18236ffe6c4eb42550442024f58759",
+    "core/src/main/java/com/aaris/quran/core/Ayah.java": "156a81db905d43d9bedc7df8beddacd313d67038ca918509c483c448ddb648a2",
+    "core/src/main/java/com/aaris/quran/core/AyahTransition.java": "369d2a4d419bdf88b27306845582a4d41ab6b8d4900a888a7f36d9f2616a84b7",
+    "core/src/main/java/com/aaris/quran/core/ExportStaging.java": "21fbc2185b9266025b2d602201e7f5f6cd9eed9b1f07e936395633aa398b82d4",
+    "core/src/main/java/com/aaris/quran/core/FragmentSearch.java": "4dc94709652f5c2133087646da8b24cf3b9a6b7d4da8fcb41d036301713ee82a",
+    "core/src/main/java/com/aaris/quran/core/HadithQuery.java": "7db4333e0d7f3bf1a2570c0a5f0f20537ecd9dc4e06ffafb01909cfda311fa15",
+    "core/src/main/java/com/aaris/quran/core/HadithRecallQuery.java": "c1491e842e27d9872a4f3ecc31d1020df707f342dd6c01f1903e4392931c4820",
+    "core/src/main/java/com/aaris/quran/core/HadithSearchPlan.java": "d52a47d9c7f2ffcfd6ed6cd71587ac3d9c4e96e362f2e6cebc729197f963a007",
+    "core/src/main/java/com/aaris/quran/core/LongQuery.java": "4d569f09d55dc54b63d4f565e11e91e586c0e9c5fa233ffd017dc05bff65483d",
+    "core/src/main/java/com/aaris/quran/core/MeaningSearch.java": "5dc564fbaf7cdc4bfc74aa08c97931c83f6ffdc87820e57bdebfff709fe5c83f",
+    "core/src/main/java/com/aaris/quran/core/ReadingPosition.java": "ed5a2101c631705e580878a323a0d5fb98ab1ed74c8efec669b97e5879978f77",
+    "core/src/main/java/com/aaris/quran/core/Recall.java": "02baa9b43c440d21868ec2efd9c98284ec75c567e62b481b3e804325f8d1d868",
+    "core/src/main/java/com/aaris/quran/core/RecallTarget.java": "3133ba18038e8acc36d89982841d87837d297a43ba362ac5acb4b41801c9ddd4",
+    "core/src/main/java/com/aaris/quran/core/RecitationAddress.java": "21afdfeeb8c9e16cecd777be93ad6acd05fc4c19fe6a59020600874963740093",
+    "core/src/main/java/com/aaris/quran/core/References.java": "d0b50524df71b50e41b6918ee74af85f398893f8a9a5f9e9771a9aae28980cd2",
+    "core/src/main/java/com/aaris/quran/core/SearchEngine.java": "4aa10a8cb2567c4525eac5964afd293a6263cf9ce9a1b725660fcbc1d2a5b6a8",
+    "core/src/main/java/com/aaris/quran/core/SourceText.java": "1a8839dcc8c7cd37ce49e8b9550dbff64acebcec0db4b2deddf497d1554d8b51",
+    "core/src/main/java/com/aaris/quran/core/TextMatch.java": "31b13fa601ad74feb4e307240421cd45e5b337a5b07349db00ed0fc02f555617",
+    "core/src/main/java/com/aaris/quran/core/UnifiedQuery.java": "23bb5444e13260d8888bc44ab20e6cc27c8a031ed89c7c954055ca4db9f1fc7a"
+  },
+  "executed_harness_sha256": "a55bad42ff4d5ccc43646c48fcc939f844ff6a807cd8159df1b6d97adee30838",
+  "fixture_hashes": {
+    "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/literal-cases.json": "826fa201c9b0a149d1839e454e852812655fbb95b4a322a2ae85507870725a53",
+    "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/meaning-cases.json": "012cbd4ae3acb7a57ec2a7a5190d66cb696a56236ced54b46e48a5a611a02d34",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/reverse-cases.json": "d41e1d1328460cbb8c3a9b5b357ce2c131cd0645fa7385fa267e4c621a30d728",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/neutral-cases.json": "78c9d4ee6333cf2b1ae1580aacf929016faeda95936b1688a868996744ab0535",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/literal-cases.json": "2799acf10d3d427c132c33bace8895f744860e9965b2fde12e100e320ef32de9",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/note-cases.json": "425577aae9c8bc960112594bba5f977328f81cf9a8b63259c1c72e88be3785d4",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/base-cases.json": "c6646ac5865a7ab53180624aaa7621ec49620d420db30277925ae9ed944b93ed"
+  },
+  "methods": [
+    {
+      "name": "juzFiveAdjacentHindiPartsAndHoldKeepExactTargets",
+      "seconds": 7.745,
+      "status": "PASS"
+    },
+    {
+      "name": "juzFiveRoutingKeepsNeighboringRangesUnchanged",
+      "seconds": 0.444,
+      "status": "PASS"
+    },
+    {
+      "name": "paraFiveFinalLiteralSelectionsStayExactAtBothWidths",
+      "seconds": 4.255,
+      "status": "PASS"
+    },
+    {
+      "name": "paraFiveConditionalParticleKeepsIndependentReverseOwnerAndSharedVerb",
+      "seconds": 4.803,
+      "status": "PASS"
+    },
+    {
+      "name": "paraFiveFinalIndependentReverseTargetsAtBothWidths",
+      "seconds": 4.358,
+      "status": "PASS"
+    },
+    {
+      "name": "paraFiveAdditiveParticleKeepsItsOwnArabicConjunction",
+      "seconds": 7.682,
+      "status": "PASS"
+    },
+    {
+      "name": "paraFiveHijrahWordingKeepsItsOwnArabicVerbs",
+      "seconds": 5.204,
+      "status": "PASS"
+    },
+    {
+      "name": "productionTapsForEveryJuzFiveWord",
+      "seconds": 28.077,
+      "status": "PASS"
+    },
+    {
+      "name": "paraFiveFinalContextNotesExplainMorphologyAndPronouns",
+      "seconds": 1.173,
+      "status": "PASS"
+    },
+    {
+      "name": "reviewedJuzFiveLiteralTargetsKeepCompleteContext",
+      "seconds": 1.872,
+      "status": "PASS"
+    },
+    {
+      "name": "paraFiveInsertedConjunctionsRemainNeutral",
+      "seconds": 9.629,
+      "status": "PASS"
+    },
+    {
+      "name": "paraFiveFinalLexicalBasesStayVisibleAtBothWidths",
+      "seconds": 1.835,
+      "status": "PASS"
+    },
+    {
+      "name": "juzFiveReviewedMeaningsStayVisibleOnTheirExactWords",
+      "seconds": 1.108,
+      "status": "FAIL",
+      "message": "The reviewed Hindi popup for Q:4:25:W:11 expected:<जो[ तुम लोगों के अधिकार में हैं]> but was:<जो[]>"
+    }
+  ]
+}

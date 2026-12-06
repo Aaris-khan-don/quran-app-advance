@@ -1,0 +1,167 @@
+Picked up JAVA_TOOL_OPTIONS: -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=35175 -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=35175
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for audit:arabic-hit-test:jar:1
+[WARNING] 'dependencies.dependency.systemPath' for androidx.test:monitor:jar should not point at files within the project directory, ${project.basedir}/libs/monitor.jar will be unresolvable by dependent projects @ line 15, column 138
+[WARNING] 'dependencies.dependency.systemPath' for androidx.test.espresso:espresso-idling-resource:jar should not point at files within the project directory, ${project.basedir}/libs/idling.jar will be unresolvable by dependent projects @ line 16, column 164
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] -----------------------< audit:arabic-hit-test >------------------------
+[INFO] Building arabic-hit-test 1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ arabic-hit-test ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory /workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ arabic-hit-test ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ arabic-hit-test ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory /workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ arabic-hit-test ---
+[INFO] Recompiling the module because of changed source code.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 31 source files with javac [debug target 17] to target/test-classes
+[WARNING] system modules path not set in conjunction with -source 17
+[INFO] /workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/src/test/java/com/aaris/quran/Glass.java: Some input files use or override a deprecated API.
+[INFO] /workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/src/test/java/com/aaris/quran/Glass.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ arabic-hit-test ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=35175 -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=35175
+[INFO] Running com.aaris.quran.ReaderHitTest
+Independent Juz29–30 reverse fixtures at 360 px: 3053 cases, 13084 fresh tap/hold checks in both layouts
+Independent Juz29–30 reverse fixtures at 510 px: 3053 cases, 13084 fresh tap/hold checks in both layouts
+Native Android reader at 360 px checked 151 ayahs, 2,657 exact Arabic body touch targets, 8 opening touch targets, 5,848 Hindi touch targets, and 176 group member meanings
+Native Android reader at 360 px checked 170 ayahs, 2,693 exact Arabic body touch targets, 4 opening touch targets, 5,850 Hindi touch targets, and 169 group member meanings
+Native Android reader at 510 px checked 151 ayahs, 2,657 exact Arabic body touch targets, 8 opening touch targets, 5,848 Hindi touch targets, and 176 group member meanings
+Native Android reader at 510 px checked 170 ayahs, 2,693 exact Arabic body touch targets, 4 opening touch targets, 5,850 Hindi touch targets, and 169 group member meanings
+Independent literal phrase oracles at 360 px checked: 24
+Independent literal phrase oracles at 510 px checked: 24
+Independent literal phrase oracles at 510 px checked: 53
+Independent Para 1/2 reverse targets: 12 literal repairs, 96 real taps/holds at both widths and layouts, with shared owners retained.
+Native Android reader at 360 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,445 Hindi touch targets, and 163 group member meanings
+Native Android reader at 360 px checked 142 ayahs, 2,566 exact Arabic body touch targets, 4 opening touch targets, 5,591 Hindi touch targets, and 5 group member meanings
+Native Android reader at 510 px checked 142 ayahs, 2,566 exact Arabic body touch targets, 4 opening touch targets, 5,591 Hindi touch targets, and 5 group member meanings
+Independent literal phrase oracles at 360 px checked: 3
+Independent literal phrase oracles at 510 px checked: 3
+Native Android reader at 510 px checked 3,022 ayahs, 28,317 exact Arabic body touch targets, 348 opening touch targets, 0 Hindi touch targets, and 306 group member meanings
+Native Android reader at 360 px checked 127 ayahs, 2,389 exact Arabic body touch targets, 0 opening touch targets, 5,347 Hindi touch targets, and 79 group member meanings
+Native Android reader at 510 px checked 127 ayahs, 2,389 exact Arabic body touch targets, 0 opening touch targets, 5,347 Hindi touch targets, and 79 group member meanings
+Independent visible base/context/note cases at both widths: 941
+Independent Juz5–5 reverse fixtures at 360 px: 52 cases, 428 fresh tap/hold checks in both layouts
+Independent Juz5–5 reverse fixtures at 510 px: 52 cases, 428 fresh tap/hold checks in both layouts
+Independent literal phrase oracles at 510 px checked: 26
+Independent literal phrase oracles at 360 px checked: 1784
+Independent literal phrase oracles at 510 px checked: 1784
+Independent literal phrase oracles at 510 px checked: 2
+Native Android reader at 510 px checked 124 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,387 Hindi touch targets, and 219 group member meanings
+All 5,387 Hindi targets also passed expanded-clause taps at 510 px
+Native Android reader at 360 px checked 124 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,387 Hindi touch targets, and 219 group member meanings
+All 5,387 Hindi targets also passed expanded-clause taps at 360 px
+Independent visible base/context/note cases at both widths: 15
+Starting para 20 at 360 px: 27:56 through 29:45
+Native Android reader at 360 px checked 171 ayahs, 2,554 exact Arabic body touch targets, 8 opening touch targets, 5,328 Hindi touch targets, and 44 group member meanings
+All 5,328 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 20 at 510 px: 27:56 through 29:45
+Native Android reader at 510 px checked 171 ayahs, 2,554 exact Arabic body touch targets, 8 opening touch targets, 5,328 Hindi touch targets, and 44 group member meanings
+All 5,328 Hindi targets also passed expanded-clause taps at 510 px
+Starting para 25 at 360 px: 41:47 through 45:37
+Native Android reader at 360 px checked 246 ayahs, 2,668 exact Arabic body touch targets, 16 opening touch targets, 5,737 Hindi touch targets, and 64 group member meanings
+All 5,737 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 25 at 510 px: 41:47 through 45:37
+Native Android reader at 510 px checked 246 ayahs, 2,668 exact Arabic body touch targets, 16 opening touch targets, 5,737 Hindi touch targets, and 64 group member meanings
+All 5,737 Hindi targets also passed expanded-clause taps at 510 px
+Independent literal phrase oracles at 510 px checked: 89
+Independent literal phrase oracles at 510 px checked: 86
+Independent Juz25–26 reverse fixtures at 360 px: 242 cases, 992 fresh tap/hold checks in both layouts
+Independent Juz25–26 reverse fixtures at 510 px: 242 cases, 992 fresh tap/hold checks in both layouts
+Starting para 17 at 360 px: 21:1 through 22:78
+Native Android reader at 360 px checked 190 ayahs, 2,443 exact Arabic body touch targets, 8 opening touch targets, 5,081 Hindi touch targets, and 54 group member meanings
+All 5,081 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 17 at 510 px: 21:1 through 22:78
+Native Android reader at 510 px checked 190 ayahs, 2,443 exact Arabic body touch targets, 8 opening touch targets, 5,081 Hindi touch targets, and 54 group member meanings
+All 5,081 Hindi targets also passed expanded-clause taps at 510 px
+Independent literal phrase oracles at 510 px checked: 113
+Independent literal phrase oracles at 360 px checked: 1
+Independent literal phrase oracles at 510 px checked: 1
+Independent literal phrase oracles at 510 px checked: 18
+Starting para 18 at 360 px: 23:1 through 25:20
+Killed
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  06:26 min
+[INFO] Finished at: 2026-12-06T17:32:40+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.4:test (default-test) on project arabic-hit-test: 
+[ERROR] 
+[ERROR] See /workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] The forked VM terminated without properly saying goodbye. VM crash or System.exit called?
+[ERROR] Command was /bin/sh -c cd '/workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1' && '/usr/lib/jvm/java-21-openjdk-amd64/bin/java' '-jar' '/workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/target/surefire/surefirebooter-20261206172621924_3.jar' '/workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/target/surefire' '2026-12-06T17-26-21_793-jvmRun1' 'surefire-20261206172621924_1tmp' 'surefire_0-20261206172621924_2tmp'
+[ERROR] Error occurred in starting fork, check output in log
+[ERROR] Process Exit Code: 137
+[ERROR] Crashed tests:
+[ERROR] com.aaris.quran.ReaderHitTest
+[ERROR] org.apache.maven.surefire.booter.SurefireBooterForkException: The forked VM terminated without properly saying goodbye. VM crash or System.exit called?
+[ERROR] Command was /bin/sh -c cd '/workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1' && '/usr/lib/jvm/java-21-openjdk-amd64/bin/java' '-jar' '/workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/target/surefire/surefirebooter-20261206172621924_3.jar' '/workspace/scratch/bbc5a345b31d/para5-native-final-full/shard-1/target/surefire' '2026-12-06T17-26-21_793-jvmRun1' 'surefire-20261206172621924_1tmp' 'surefire_0-20261206172621924_2tmp'
+[ERROR] Error occurred in starting fork, check output in log
+[ERROR] Process Exit Code: 137
+[ERROR] Crashed tests:
+[ERROR] com.aaris.quran.ReaderHitTest
+[ERROR] 	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.fork(ForkStarter.java:643)
+[ERROR] 	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.run(ForkStarter.java:285)
+[ERROR] 	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.run(ForkStarter.java:250)
+[ERROR] 	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1337)
+[ERROR] 	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:1135)
+[ERROR] 	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:969)
+[ERROR] 	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:126)
+[ERROR] 	at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2(MojoExecutor.java:328)
+[ERROR] 	at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute(MojoExecutor.java:316)
+[ERROR] 	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:212)
+[ERROR] 	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:174)
+[ERROR] 	at org.apache.maven.lifecycle.internal.MojoExecutor.access$000(MojoExecutor.java:75)
+[ERROR] 	at org.apache.maven.lifecycle.internal.MojoExecutor$1.run(MojoExecutor.java:162)
+[ERROR] 	at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute(DefaultMojosExecutionStrategy.java:39)
+[ERROR] 	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:159)
+[ERROR] 	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:105)
+[ERROR] 	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:73)
+[ERROR] 	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:53)
+[ERROR] 	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:118)
+[ERROR] 	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:261)
+[ERROR] 	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:173)
+[ERROR] 	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:101)
+[ERROR] 	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:919)
+[ERROR] 	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:285)
+[ERROR] 	at org.apache.maven.cli.MavenCli.main(MavenCli.java:207)
+[ERROR] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[ERROR] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[ERROR] 	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:255)
+[ERROR] 	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:201)
+[ERROR] 	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:361)
+[ERROR] 	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:314)
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

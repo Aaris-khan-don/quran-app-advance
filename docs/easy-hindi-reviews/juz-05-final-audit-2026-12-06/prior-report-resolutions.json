@@ -1,0 +1,2314 @@
+{
+  "baselineCommit": "819caac41a7699a1491c2bf80323c45bbbab43cc",
+  "counts": {
+    "issues": 64,
+    "verses": 38,
+    "by_report": {
+      "1": 30,
+      "2": 21,
+      "3": 13
+    },
+    "by_kind": {
+      "main_text": 3,
+      "word_card_and_main_text": 2,
+      "word_card": 50,
+      "mapping_and_card": 8,
+      "word_card_and_mapping": 1
+    },
+    "matchedBaselineBeforeFix": 64
+  },
+  "reportHashes": {
+    "Quran-Para-5-Review.html": "d774c11eb06c81319f9f77b6e2ad7dcfe4c9781addd464dfe24f0c9646dca57c",
+    "Quran-Para-5-Second-Review.html": "44be0266e74a75d34a4ed7722bad8126f54f847f246b0cdef534127e3bccad16",
+    "Quran-Para-5-Third-Review.html": "f8124fbf80fe6a4c7aa1225f9251329876fe7637d71a20e7b908bfff450dcfc0"
+  },
+  "resolutions": [
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:47",
+      "word": null,
+      "kind": "main_text",
+      "before": "सच ठहराता है। इससे पहले कि…",
+      "after": "सच ठहराता है, इससे पहले कि…",
+      "reason": "“इससे पहले कि” की समय-सीमा “ईमान लाओ” पर लागू होती है। क्लॉज़ अलग दिख सकते हैं, पर स्वतंत्र वाक्य का पूर्णविराम उस संबंध को काट देता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:47:12)"
+      ],
+      "id": "prior-01",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalMainText": "ऐ वे लोगो जिन्हें किताब दी गई! जो हमने उतारा है उस पर ईमान लाओ, जो तुम्हारे पास की किताब को सच ठहराता है, इससे पहले कि चेहरे हम मिटाकर पीछे की ओर फेर दें, या उन्हें अपनी रहमत से दूर कर दें जैसे शनिवार के नियम तोड़ने वालों को किया था। और अल्लाह का हुक्म पूरा होकर रहता है।"
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:90",
+      "word": 21,
+      "kind": "word_card_and_main_text",
+      "before": "तो उन्हें तुम पर ज़ोर दे देता",
+      "after": "तो उन्हें तुम पर हावी कर देता",
+      "reason": "“तो उन्हें तुम पर ज़ोर दे देता” → “तो उन्हें तुम पर हावी कर देता”",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:90:21)"
+      ],
+      "id": "prior-02",
+      "priority": "medium",
+      "main_text_after": "तो उन्हें तुम पर हावी कर देता",
+      "card_before": "तो उन्हें ज़ोर दे देता",
+      "card_after": "तो उन्हें हावी कर देता",
+      "integration_note": "तुम पर belongs to Arabic word22 عَلَيْكُمْ; retain it separately. Current report phrase includes both words21+22, so do not copy तुम पर into the word21 card.",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "तो उन्हें हावी कर देता",
+          "contextMeaning": "तो उन्हें हावी कर देता",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: तो उन्हें हावी कर देता।"
+        },
+        "group": [
+          21,
+          21
+        ],
+        "hindiSpans": [
+          [
+            21,
+            "तो उन्हें "
+          ],
+          [
+            21,
+            "हावी कर देता "
+          ]
+        ]
+      },
+      "finalMainText": "सिवाय उनके जो ऐसे लोगों से जा मिलें जिनके और तुम्हारे बीच समझौता हो, या जो तुम्हारे पास आएँ और उनके दिल तैयार न हों कि तुमसे लड़ें या अपनी क़ौम से लड़ें। और अगर अल्लाह चाहता तो उन्हें तुम पर हावी कर देता और वे तुमसे लड़ते। तो अगर वे तुमसे अलग रहें, तुमसे न लड़ें और तुम्हें अमन का प्रस्ताव दें, तो अल्लाह ने तुम्हें उनके खिलाफ़ कोई रास्ता नहीं दिया।"
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:24",
+      "word": 24,
+      "kind": "word_card",
+      "before": "से",
+      "after": "उससे / उसके ज़रिए",
+      "reason": "बि के साथ सर्वनाम भी है। “जिससे” के भीतर “से” का टैप लक्ष्य सही है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:24:24)"
+      ],
+      "arabic": "بِهِۦ",
+      "id": "prior-03",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उससे / उसके ज़रिए",
+          "contextMeaning": "से",
+          "teacherNote": "بِهِ में बि के साथ उस का सर्वनाम जुड़ा है। यहाँ जिससे में जिस का संबंध पिछले शब्द से और से का संबंध इस शब्द से है; मूल अर्थ केवल से नहीं है।"
+        },
+        "group": [
+          24,
+          24
+        ],
+        "hindiSpans": [
+          [
+            24,
+            "से "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:27",
+      "word": 12,
+      "kind": "word_card",
+      "before": "दूर",
+      "after": "झुकाव / राह से भटकना",
+      "reason": "साथ की क्रिया के अर्थ पर ज़ोर देने वाला संज्ञा-रूप है। “बहुत दूर भटक जाओ” में दूरी हिंदी की अभिव्यक्ति है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:27:12)"
+      ],
+      "arabic": "مَيْلًا",
+      "id": "prior-04",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "झुकाव / भटकाव",
+          "contextMeaning": "दूर भटक जाओ",
+          "teacherNote": "مَيْلًا झुकने या राह से भटकने की क्रिया से बनी संज्ञा है। यहाँ पिछली क्रिया पर ज़ोर है; हिंदी के दूर और भटक जाओ मिलकर उसका अर्थ व्यक्त करते हैं।"
+        },
+        "group": [
+          12,
+          12
+        ],
+        "hindiSpans": [
+          [
+            12,
+            "दूर "
+          ],
+          [
+            11,
+            "भटक जाओ।",
+            [
+              12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:31",
+      "word": 6,
+      "kind": "word_card",
+      "before": "से",
+      "after": "उससे / जिससे",
+      "reason": "अंत का सर्वनाम उस काम की ओर लौटता है जिससे रोका गया।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:31:6)"
+      ],
+      "arabic": "عَنْهُ",
+      "id": "prior-05",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उससे",
+          "contextMeaning": "से",
+          "teacherNote": "عَنْهُ में से के साथ उस का सर्वनाम है। यहाँ उस काम से रोके जाने की बात है; हिंदी में जिससे का संबंध पिछले हिस्से के साथ पूरा होता है।"
+        },
+        "group": [
+          6,
+          6
+        ],
+        "hindiSpans": [
+          [
+            6,
+            "से "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:32",
+      "word": 6,
+      "kind": "word_card",
+      "before": "से",
+      "after": "उससे / उसके ज़रिए",
+      "reason": "सर्वनाम पहले कही हुई चीज़ से संबंध जोड़ता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:32:6)"
+      ],
+      "arabic": "بِهِۦ",
+      "id": "prior-06",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उससे / उसके ज़रिए",
+          "contextMeaning": "से",
+          "teacherNote": "بِهِ में उस चीज़ के ज़रिए का संबंध है जो पहले कही गई है। हिंदी वाक्य में उसका से वाला अंश अलग दिखता है।"
+        },
+        "group": [
+          6,
+          6
+        ],
+        "hindiSpans": [
+          [
+            6,
+            "से "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:65",
+      "word": 7,
+      "kind": "word_card",
+      "before": "में",
+      "after": "उस मामले में जो…",
+      "reason": "अरबी में संबंधसूचक “जो” भी है। वाक्य में यह मामला उठे हुए झगड़े का है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:65:7)"
+      ],
+      "arabic": "فِيمَا",
+      "id": "prior-07",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उस मामले में जो",
+          "contextMeaning": "में",
+          "teacherNote": "فِيمَا में में और जो दोनों का संबंध है। यहाँ उस झगड़े के मामले में फ़ैसला मानने की बात है जो लोगों के बीच उठा हो।"
+        },
+        "group": [
+          7,
+          7
+        ],
+        "hindiSpans": [
+          [
+            7,
+            "में "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:65",
+      "word": 16,
+      "kind": "word_card",
+      "before": "से",
+      "after": "उससे जो… / उस बात से जो…",
+      "reason": "यहाँ बात किए गए फ़ैसले की है। मूल रूप में मिन और मा दोनों हैं।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:65:16)"
+      ],
+      "arabic": "مِّمَّا",
+      "id": "prior-08",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उस बात से जो",
+          "contextMeaning": "से",
+          "teacherNote": "مِمَّا में مِن से और مَا जो है। यहाँ तुम्हारे किए फ़ैसले से दिल में तंगी न होने की बात है।"
+        },
+        "group": [
+          16,
+          16
+        ],
+        "hindiSpans": [
+          [
+            16,
+            "से "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:66",
+      "word": 22,
+      "kind": "word_card",
+      "before": "पर",
+      "after": "उस पर / उसके ज़रिए",
+      "reason": "आयत में यह दी गई सीख की ओर लौटता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:66:22)"
+      ],
+      "arabic": "بِهِۦ",
+      "id": "prior-09",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उस पर / उसके ज़रिए",
+          "contextMeaning": "पर",
+          "teacherNote": "بِهِ का सर्वनाम दी गई सीख की ओर लौटता है। हिंदी में सीख पर अमल करने के संबंध में पर आया है।"
+        },
+        "group": [
+          22,
+          22
+        ],
+        "hindiSpans": [
+          [
+            22,
+            "पर "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:88",
+      "word": 2,
+      "kind": "word_card",
+      "before": "तुम",
+      "after": "तुम्हें / तुम्हारे लिए",
+      "reason": "फ़मा लकुम का भाव “फिर तुम्हें क्या हुआ?” है। पूरे हिंदी सवाल में “तुम” स्वाभाविक है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:88:2)"
+      ],
+      "arabic": "لَكُمْ",
+      "id": "prior-10",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "तुम्हें / तुम्हारे लिए",
+          "contextMeaning": "तुम",
+          "teacherNote": "لَكُمْ में तुम्हारे लिए का संबंध है। فَمَا لَكُمْ का पूरा भाव फिर तुम्हें क्या हुआ है; हिंदी सवाल में तुम कहा गया है।"
+        },
+        "group": [
+          2,
+          2
+        ],
+        "hindiSpans": [
+          [
+            2,
+            "तुम "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:92",
+      "word": 17,
+      "kind": "word_card",
+      "before": "दे",
+      "after": "सौंपा जाने वाला / अदा किया जाने वाला",
+      "reason": "यह परिवार को दिए जाने वाले मुआवज़े का वर्णन है। पूरे निर्देश में “दे” उचित है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:92:17)"
+      ],
+      "arabic": "مُّسَلَّمَةٌ",
+      "id": "prior-11",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "सौंपा जाने वाला / अदा किया जाने वाला",
+          "contextMeaning": "दे",
+          "teacherNote": "مُسَلَّمَةٌ कर्मवाच्य रूप है और परिवार को सौंपे जाने वाले मुआवज़े का वर्णन करता है। हिंदी निर्देश में देना या दे कहा गया है; यह अकेली आदेश देने वाली क्रिया नहीं है।"
+        },
+        "group": [
+          17,
+          17
+        ],
+        "hindiSpans": [
+          [
+            17,
+            "दे, "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:92",
+      "word": 42,
+      "kind": "word_card",
+      "before": "देना",
+      "after": "सौंपा जाने वाला / अदा किया जाने वाला",
+      "reason": "इसी आयत में दूसरी बार भी यह मुआवज़े का विशेषण है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:92:42)"
+      ],
+      "arabic": "مُّسَلَّمَةٌ",
+      "id": "prior-12",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "सौंपा जाने वाला / अदा किया जाने वाला",
+          "contextMeaning": "देना",
+          "teacherNote": "مُسَلَّمَةٌ कर्मवाच्य रूप है और परिवार को सौंपे जाने वाले मुआवज़े का वर्णन करता है। हिंदी निर्देश में देना या दे कहा गया है; यह अकेली आदेश देने वाली क्रिया नहीं है।"
+        },
+        "group": [
+          42,
+          42
+        ],
+        "hindiSpans": [
+          [
+            42,
+            "देना "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:94",
+      "word": 12,
+      "kind": "word_card",
+      "before": "जो उससे",
+      "after": "उस व्यक्ति से जो…",
+      "reason": "बिखरे हुए दो सही हिंदी हाइलाइट “जो” और “उससे” को मूल अर्थ में इसी क्रम में जोड़ने से असहज “जो उससे” बना है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:94:12)"
+      ],
+      "arabic": "لِمَنْ",
+      "id": "prior-13",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उस व्यक्ति से जो",
+          "contextMeaning": "जो … उससे",
+          "teacherNote": "لِمَنْ में उस व्यक्ति से जो का संबंध है। हिंदी में जो और उससे अलग जगह हैं; दोनों मिलकर इसी व्यक्ति की ओर लौटते हैं।"
+        },
+        "group": [
+          12,
+          12
+        ],
+        "hindiSpans": [
+          [
+            12,
+            "जो "
+          ],
+          [
+            12,
+            "उससे "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:94",
+      "word": 22,
+      "kind": "word_card",
+      "before": "तो के पास",
+      "after": "तो … के पास",
+      "reason": "“तो” और “के पास” के बीच वाक्य में “अल्लाह” आता है। कार्ड में खाली जगह स्पष्ट हो।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:94:22)"
+      ],
+      "arabic": "فَعِندَ",
+      "id": "prior-14",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "तो … के पास",
+          "contextMeaning": "तो … के पास",
+          "teacherNote": "فَعِنْدَ में तो और के पास हैं। हिंदी में इन दोनों के बीच अल्लाह आता है।"
+        },
+        "group": [
+          22,
+          22
+        ],
+        "hindiSpans": [
+          [
+            22,
+            "तो "
+          ],
+          [
+            22,
+            "के पास "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:94",
+      "word": 37,
+      "kind": "word_card",
+      "before": "की",
+      "after": "जो कुछ… उसकी / उसके बारे में",
+      "reason": "बि और मा का मूल संबंध बताएँ। “तुम करते हो” अगले अरबी शब्द से आता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:94:37)"
+      ],
+      "arabic": "بِمَا",
+      "id": "prior-15",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उसके बारे में जो / जो कुछ … उसकी",
+          "contextMeaning": "की",
+          "teacherNote": "بِمَا में बि का संबंध और مَا का जो कुछ दोनों हैं। आगे की क्रिया बताती है कि किस किए हुए काम की ख़बर या जानकारी है; अकेले की इसका पूरा मूल अर्थ नहीं है।"
+        },
+        "group": [
+          37,
+          37
+        ],
+        "hindiSpans": [
+          [
+            37,
+            "की "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:102",
+      "word": 38,
+      "kind": "word_card",
+      "before": "बार में",
+      "after": "एक धावा / एक हमला",
+      "reason": "यह एक बार की कार्रवाई बताने वाली संज्ञा है। “एक ही बार में … टूट पड़ें” पूरा हिंदी प्रयोग है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:102:38)"
+      ],
+      "arabic": "مَّيْلَةً",
+      "id": "prior-16",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "धावा / हमला",
+          "contextMeaning": "एक धावा बोलना / टूट पड़ना",
+          "teacherNote": "مَيْلَةً यहाँ धावा या हमला है। مَيْلَةً وَاحِدَةً में एक ही हमले की बात है; हिंदी के बार में और टूट पड़ें साथ मिलकर इस धावे का अर्थ व्यक्त करते हैं।"
+        },
+        "group": [
+          38,
+          38
+        ],
+        "hindiSpans": [
+          [
+            38,
+            "बार में "
+          ],
+          [
+            36,
+            "टूट पड़ें।",
+            [
+              38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:102",
+      "word": 52,
+      "kind": "word_card",
+      "before": "में",
+      "after": "कि / आगे की क्रिया को संज्ञा की तरह जोड़ने वाला शब्द",
+      "reason": "“रख देने में” में पूरा क्रिया-समूह आया है। अकेला أَن अरबी में स्थान बताने वाला “में” नहीं है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:102:52)"
+      ],
+      "arabic": "أَن",
+      "id": "prior-17",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "कि / … करना",
+          "contextMeaning": "में",
+          "teacherNote": "أَن आगे की क्रिया को एक काम के रूप में जोड़ता है। यहाँ हथियार रख देने के काम में गुनाह न होने की बात है; यह जगह बताने वाला में नहीं है।"
+        },
+        "group": [
+          52,
+          52
+        ],
+        "hindiSpans": [
+          [
+            52,
+            "में "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:108",
+      "word": 19,
+      "kind": "word_card",
+      "before": "को",
+      "after": "जिस चीज़ को / जो कुछ… उसे",
+      "reason": "यहाँ आगे लोगों के किए कामों की बात है। पूरे हिंदी वाक्य में “को” सही जगह है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:108:19)"
+      ],
+      "arabic": "بِمَا",
+      "id": "prior-18",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "जिस चीज़ को / जो कुछ … उसे",
+          "contextMeaning": "को",
+          "teacherNote": "بِمَا में जिस चीज़ को या जो कुछ का संबंध है। यहाँ लोगों के किए कामों को अल्लाह के घेरे हुए होने की बात है; को अकेला पूरा मूल अर्थ नहीं है।"
+        },
+        "group": [
+          19,
+          19
+        ],
+        "hindiSpans": [
+          [
+            19,
+            "को "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:114",
+      "word": 15,
+      "kind": "word_card",
+      "before": "में",
+      "after": "के बीच",
+      "reason": "“लोगों में सुलह” सही हिंदी है। अरबी शब्द दो या अधिक पक्षों के बीच का संबंध दिखाता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:114:15)"
+      ],
+      "arabic": "بَيْنَ",
+      "id": "prior-19",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "के बीच",
+          "contextMeaning": "में",
+          "teacherNote": "بَيْنَ दो या अधिक पक्षों के बीच का संबंध है। लोगों में सुलह कराने वाली हिंदी इसी संबंध को व्यक्त करती है।"
+        },
+        "group": [
+          15,
+          15
+        ],
+        "hindiSpans": [
+          [
+            15,
+            "में "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:128",
+      "word": 18,
+      "kind": "word_card",
+      "before": "रहती है",
+      "after": "सामने ला दिया गया / उपस्थित कर दिया गया",
+      "reason": "अरबी में कर्मवाच्य है। यहाँ इंसान के मन और अपना हिस्सा बचाए रखने की प्रवृत्ति का संबंध बताया गया है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:128:18)"
+      ],
+      "arabic": "وَأُحْضِرَتِ",
+      "id": "prior-20",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और सामने ला दिया गया / और उपस्थित कर दिया गया",
+          "contextMeaning": "रहती है",
+          "teacherNote": "وَأُحْضِرَتِ में और के साथ कर्मवाच्य क्रिया है: सामने ला दिया गया। यहाँ इंसानी मन में अपना हिस्सा बचाए रखने की प्रवृत्ति के मौजूद होने की बात है; हिंदी में रहती है उसी हालत को बताता है।"
+        },
+        "group": [
+          18,
+          18
+        ],
+        "hindiSpans": [
+          [
+            18,
+            "रहती है।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:128",
+      "word": 27,
+      "kind": "word_card",
+      "before": "की",
+      "after": "जो कुछ… उसकी / उसके बारे में",
+      "reason": "“तुम्हारे किए कामों की” में “की” हिंदी वाक्य की ज़रूरत है। कार्ड में मा का “जो” भी दिखे।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:128:27)"
+      ],
+      "arabic": "بِمَا",
+      "id": "prior-21",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उसके बारे में जो / जो कुछ … उसकी",
+          "contextMeaning": "की",
+          "teacherNote": "بِمَا में बि का संबंध और مَا का जो कुछ दोनों हैं। आगे की क्रिया बताती है कि किस किए हुए काम की ख़बर या जानकारी है; अकेले की इसका पूरा मूल अर्थ नहीं है।"
+        },
+        "group": [
+          27,
+          27
+        ],
+        "hindiSpans": [
+          [
+            27,
+            "की "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:135",
+      "word": 35,
+      "kind": "word_card",
+      "before": "की",
+      "after": "जो कुछ… उसकी / उसके बारे में",
+      "reason": "“तुम्हारे किए की ख़बर” में “की” का संबंध सही है। मूल शब्द में मा का “जो” भी है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:135:35)"
+      ],
+      "arabic": "بِمَا",
+      "id": "prior-22",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उसके बारे में जो / जो कुछ … उसकी",
+          "contextMeaning": "की",
+          "teacherNote": "بِمَا में बि का संबंध और مَا का जो कुछ दोनों हैं। आगे की क्रिया बताती है कि किस किए हुए काम की ख़बर या जानकारी है; अकेले की इसका पूरा मूल अर्थ नहीं है।"
+        },
+        "group": [
+          35,
+          35
+        ],
+        "hindiSpans": [
+          [
+            35,
+            "की "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:90",
+      "word": 12,
+      "kind": "mapping_and_card",
+      "arabic": "صُدُورُهُمْ",
+      "before": "और उनके दिल",
+      "after": "उनके दिल",
+      "mapping_change": "Split inserted और into [0, \"और \"]; retain remaining Hindi on original Arabic link. Remove inserted और from the word card and its note.",
+      "reason": "Hindi readability connector has no independent Arabic counterpart at this position.",
+      "source_references": [],
+      "id": "prior-23",
+      "priority": "high",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उनके दिल",
+          "contextMeaning": "उनके दिल",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: उनके दिल।"
+        },
+        "group": [
+          12,
+          12
+        ],
+        "hindiSpans": [
+          [
+            12,
+            "उनके दिल "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:92",
+      "word": 60,
+      "kind": "mapping_and_card",
+      "arabic": "حَكِيمًا",
+      "before": "और हर फ़ैसला समझ के साथ करता है।",
+      "after": "हर फ़ैसला समझ के साथ करता है।",
+      "mapping_change": "Split inserted और into [0, \"और \"]; retain remaining Hindi on original Arabic link. Remove inserted और from the word card and its note.",
+      "reason": "Hindi readability connector has no independent Arabic counterpart at this position.",
+      "source_references": [],
+      "id": "prior-24",
+      "priority": "high",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "हर फ़ैसला समझ के साथ करता है",
+          "contextMeaning": "हर फ़ैसला समझ के साथ करता है",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: हर फ़ैसला समझ के साथ करता है।"
+        },
+        "group": [
+          60,
+          60
+        ],
+        "hindiSpans": [
+          [
+            60,
+            "हर फ़ैसला समझ के साथ करता है।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:104",
+      "word": 22,
+      "kind": "mapping_and_card",
+      "arabic": "حَكِيمًا",
+      "before": "और हर फ़ैसला समझ के साथ करता है।",
+      "after": "हर फ़ैसला समझ के साथ करता है।",
+      "mapping_change": "Split inserted और into [0, \"और \"]; retain remaining Hindi on original Arabic link. Remove inserted और from the word card and its note.",
+      "reason": "Hindi readability connector has no independent Arabic counterpart at this position.",
+      "source_references": [],
+      "id": "prior-25",
+      "priority": "high",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "हर फ़ैसला समझ के साथ करता है",
+          "contextMeaning": "हर फ़ैसला समझ के साथ करता है",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: हर फ़ैसला समझ के साथ करता है।"
+        },
+        "group": [
+          22,
+          22
+        ],
+        "hindiSpans": [
+          [
+            22,
+            "हर फ़ैसला समझ के साथ करता है।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:107",
+      "word": 14,
+      "kind": "mapping_and_card",
+      "arabic": "أَثِيمًا",
+      "before": "और गुनाह में डूबा",
+      "after": "गुनाह में डूबा",
+      "mapping_change": "Split inserted और into [0, \"और \"]; retain remaining Hindi on original Arabic link. Remove inserted और from the word card and its note.",
+      "reason": "Hindi readability connector has no independent Arabic counterpart at this position.",
+      "source_references": [],
+      "id": "prior-26",
+      "priority": "high",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "गुनाह में डूबा",
+          "contextMeaning": "गुनाह में डूबा",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: गुनाह में डूबा।"
+        },
+        "group": [
+          14,
+          14
+        ],
+        "hindiSpans": [
+          [
+            14,
+            "गुनाह में डूबा "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:111",
+      "word": 11,
+      "kind": "mapping_and_card",
+      "arabic": "حَكِيمًا",
+      "before": "और हर फ़ैसला समझ के साथ करता है।",
+      "after": "हर फ़ैसला समझ के साथ करता है।",
+      "mapping_change": "Split inserted और into [0, \"और \"]; retain remaining Hindi on original Arabic link. Remove inserted और from the word card and its note.",
+      "reason": "Hindi readability connector has no independent Arabic counterpart at this position.",
+      "source_references": [],
+      "id": "prior-27",
+      "priority": "high",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "हर फ़ैसला समझ के साथ करता है",
+          "contextMeaning": "हर फ़ैसला समझ के साथ करता है",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: हर फ़ैसला समझ के साथ करता है।"
+        },
+        "group": [
+          11,
+          11
+        ],
+        "hindiSpans": [
+          [
+            11,
+            "हर फ़ैसला समझ के साथ करता है।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:130",
+      "word": 11,
+      "kind": "mapping_and_card",
+      "arabic": "حَكِيمًا",
+      "before": "और हर फ़ैसला समझ के साथ करता है।",
+      "after": "हर फ़ैसला समझ के साथ करता है।",
+      "mapping_change": "Split inserted और into [0, \"और \"]; retain remaining Hindi on original Arabic link. Remove inserted और from the word card and its note.",
+      "reason": "Hindi readability connector has no independent Arabic counterpart at this position.",
+      "source_references": [],
+      "id": "prior-28",
+      "priority": "high",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "हर फ़ैसला समझ के साथ करता है",
+          "contextMeaning": "हर फ़ैसला समझ के साथ करता है",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: हर फ़ैसला समझ के साथ करता है।"
+        },
+        "group": [
+          11,
+          11
+        ],
+        "hindiSpans": [
+          [
+            11,
+            "हर फ़ैसला समझ के साथ करता है।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:134",
+      "word": 14,
+      "kind": "mapping_and_card",
+      "arabic": "بَصِيرًا",
+      "before": "और सब देखने वाला",
+      "after": "सब देखने वाला",
+      "mapping_change": "Split inserted और into [0, \"और \"]; retain remaining Hindi on original Arabic link. Remove inserted और from the word card and its note.",
+      "reason": "Hindi readability connector has no independent Arabic counterpart at this position.",
+      "source_references": [],
+      "id": "prior-29",
+      "priority": "high",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "सब देखने वाला",
+          "contextMeaning": "सब देखने वाला",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: सब देखने वाला।"
+        },
+        "group": [
+          14,
+          14
+        ],
+        "hindiSpans": [
+          [
+            14,
+            "सब देखने वाला "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 1,
+      "report_file": "Quran-Para-5-Review.html",
+      "verse": "4:147",
+      "word": 11,
+      "kind": "mapping_and_card",
+      "arabic": "عَلِيمًا",
+      "before": "और सब जानता है।",
+      "after": "सब जानता है।",
+      "mapping_change": "Split inserted और into [0, \"और \"]; retain remaining Hindi on original Arabic link. Remove inserted और from the word card and its note.",
+      "reason": "Hindi readability connector has no independent Arabic counterpart at this position.",
+      "source_references": [],
+      "id": "prior-30",
+      "priority": "high",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "सब जानता है",
+          "contextMeaning": "सब जानता है",
+          "teacherNote": "यहाँ इस शब्द का मतलब है: सब जानता है।"
+        },
+        "group": [
+          11,
+          11
+        ],
+        "hindiSpans": [
+          [
+            11,
+            "सब जानता है।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:65",
+      "word": null,
+      "kind": "main_text",
+      "before": "फैसला करने वाला न मानें। फिर तुम्हारे फैसले से…",
+      "after": "फैसला करने वाला न मानें, फिर तुम्हारे फैसले से…",
+      "reason": "फ़ैसला मानना, दिल में तंगी न पाना और पूरी तरह स्वीकार करना, तीनों पहले के “जब तक” से जुड़े हैं। क्लॉज़ अलग रखकर भी विराम से यह संबंध दिखाएँ।",
+      "source_references": [
+        "https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=65"
+      ],
+      "id": "prior-31",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalMainText": "नहीं, तुम्हारे रब की कसम! वे ईमान वाले नहीं होंगे, जब तक उनके बीच उठे झगड़ों में तुम्हें फैसला करने वाला न मानें, फिर तुम्हारे फैसले से अपने दिल में कोई तंगी न पाएँ और पूरी तरह मान लें।"
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:100",
+      "word": null,
+      "kind": "main_text",
+      "before": "अपने घर से अल्लाह और उसके रसूल की ओर जाने के लिए निकले",
+      "after": "अल्लाह और उसके रसूल की ओर हिजरत करने के लिए अपने घर से निकले",
+      "reason": "यह पूरे “जो अपने घर से … निकले” वाले अंश का प्रतिस्थापन है। शुरुआती वाक्य में हिजरत का आशय पहले से है, दूसरे में भी साधारण यात्रा से अंतर साफ़ होगा।",
+      "source_references": [
+        "https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=100"
+      ],
+      "id": "prior-32",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalMainText": "और जो अल्लाह की राह में अपना घर छोड़कर जाएगा, वह ज़मीन में बहुत-से ठिकाने और गुंजाइश पाएगा। और जो अपने घर से अल्लाह और उसके रसूल की ओर हिजरत करने के लिए निकले, फिर उसे मौत आ जाए, तो पक्का उसका इनाम अल्लाह के ज़िम्मे हो गया। और अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।"
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:24",
+      "word": 16,
+      "kind": "word_card",
+      "before": "जब",
+      "after": "कि / आगे की क्रिया को जोड़ने वाला शब्द",
+      "reason": "अَنْ के बाद “तुम चाहो/तलाश करो” है। इस वाक्य में आया हिंदी “जब” अकेले अरबी शब्द का मूल अर्थ नहीं बताता।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:24:16)"
+      ],
+      "arabic": "أَن",
+      "id": "prior-33",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "कि / … करना",
+          "contextMeaning": "जब",
+          "teacherNote": "أَن आगे की क्रिया को जोड़ता है: तुम चाहो या तलाश करो। यहाँ हिंदी वाक्य में जब कहा गया है, पर यह अपने आप में समय बताने वाला जब नहीं है।"
+        },
+        "group": [
+          16,
+          16
+        ],
+        "hindiSpans": [
+          [
+            16,
+            "जब "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:25",
+      "word": 52,
+      "kind": "word_card",
+      "before": "और",
+      "after": "और यह कि… / और … करना",
+      "reason": "वाव के साथ अَنْ भी है। आगे की क्रिया मिलाकर “और सब्र करना” बनता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:25:52)"
+      ],
+      "arabic": "وَأَن",
+      "id": "prior-34",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और यह कि / और … करना",
+          "contextMeaning": "और … करना",
+          "teacherNote": "وَأَنْ में और के साथ अगली क्रिया को एक काम के रूप में जोड़ने वाला أَنْ है। हिंदी का सब्र करना, अगली क्रिया और इस जोड़ से बनता है; इसलिए करना वाला अंश दोनों के साथ जुड़ा है।"
+        },
+        "group": [
+          52,
+          52
+        ],
+        "hindiSpans": [
+          [
+            52,
+            "और "
+          ],
+          [
+            53,
+            "सब्र करना ",
+            [
+              52
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:42",
+      "word": 8,
+      "kind": "word_card",
+      "before": "मिलकर मिट जाएँ",
+      "after": "बराबर या समतल कर दी जाए",
+      "reason": "यह कर्मवाच्य क्रिया है। हिंदी वाक्य में “ज़मीन में मिलकर मिट जाएँ” उस दृश्य का भाव समझाता है। कार्ड में अरबी क्रिया का रूप भी दें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:42:8)"
+      ],
+      "arabic": "تُسَوَّىٰ",
+      "id": "prior-35",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "बराबर या समतल कर दी जाए",
+          "contextMeaning": "मिलकर मिट जाएँ",
+          "teacherNote": "تُسَوَّىٰ कर्मवाच्य क्रिया है: बराबर या समतल कर दी जाए। हिंदी में ज़मीन में मिलकर मिट जाने की इच्छा से वही दृश्य समझाया गया है।"
+        },
+        "group": [
+          8,
+          8
+        ],
+        "hindiSpans": [
+          [
+            8,
+            "मिलकर मिट जाएँ।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:42",
+      "word": 9,
+      "kind": "word_card",
+      "before": "वे",
+      "after": "उनके साथ / उन पर",
+      "reason": "बि के साथ बहुवचन सर्वनाम है। “वे” पूरे हिंदी वाक्य का कर्ता है, लेकिन अरबी के इस शब्द में संबंध दिखाने वाला बि भी है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:42:9)"
+      ],
+      "arabic": "بِهِمُ",
+      "id": "prior-36",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उनके साथ / उन पर",
+          "contextMeaning": "वे",
+          "teacherNote": "بِهِمْ में बि के साथ उन लोगों का सर्वनाम है। हिंदी में वे ज़मीन में मिलकर मिट जाएँ कहा गया है; अकेले वे इस शब्द का पूरा मूल संबंध नहीं बताता।"
+        },
+        "group": [
+          9,
+          9
+        ],
+        "hindiSpans": [
+          [
+            9,
+            "वे "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:47",
+      "word": 9,
+      "kind": "word_card",
+      "before": "की किताब को",
+      "after": "उसकी जो… / उस चीज़ की जो…",
+      "reason": "“किताब” यहाँ पहले मिले ग्रंथ को स्पष्ट करने के लिए हिंदी में कहा गया है। इस अरबी शब्द में लाम और “जो” हैं।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:47:9)"
+      ],
+      "arabic": "لِّمَا",
+      "id": "prior-37",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उस चीज़ को जो",
+          "contextMeaning": "की किताब को",
+          "teacherNote": "لِمَا में लाम का संबंध और مَا का जो दोनों हैं। यहाँ पहले मिली किताब की पुष्टि की बात है; हिंदी में किताब कहकर उस संदर्भ को स्पष्ट किया गया है।"
+        },
+        "group": [
+          9,
+          9
+        ],
+        "hindiSpans": [
+          [
+            9,
+            "की किताब को "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:58",
+      "word": 13,
+      "kind": "word_card_and_mapping",
+      "before": "तो",
+      "after": "कि / आगे का काम बताने वाला शब्द",
+      "reason": "“जब … तो …” में “तो” पहले आए وَإِذَا (शब्द 9) का हिंदी साथी है। अَنْ अगले تَحْكُمُوا۟ से मिलकर बताता है कि हुक्म किस काम का है। “तो” का प्राथमिक लक्ष्य 9 रखें। शब्द 13 और 14 का संबंध दूसरे “फैसला करो” से दर्ज करें और क्रिया 14 का अपना अर्थ बनाए रखें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:58:13)"
+      ],
+      "arabic": "أَن",
+      "id": "prior-38",
+      "priority": "high",
+      "mapping_change": "Change Hindi तो primary from word 13 to word 9 (وَإِذَا). Map word 13 أَن to the second फैसला करो jointly with word 14 تَحْكُمُوا۟, preserving word 14 own meaning.",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "कि / … करना",
+          "contextMeaning": "फैसला करने का काम",
+          "teacherNote": "أَنْ आगे फ़ैसला करने की क्रिया को हुक्म का विषय बनाता है। दूसरा फैसला करो दोनों शब्दों से जुड़ा है; जब का हिंदी साथी तो पहले के وَإِذَا से जुड़ता है।"
+        },
+        "group": [
+          13,
+          13
+        ],
+        "hindiSpans": [
+          [
+            14,
+            "फैसला करो।",
+            [
+              13
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:61",
+      "word": 9,
+      "kind": "word_card",
+      "before": "और की ओर",
+      "after": "और … की ओर",
+      "reason": "अंश “और” और “की ओर” अपनी जगह सही चुने जाते हैं। बीच में “रसूल” आता है। कार्ड में भी यह जगह दिखाएँ।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:61:9)"
+      ],
+      "arabic": "وَإِلَى",
+      "id": "prior-39",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और … की ओर",
+          "contextMeaning": "और … की ओर",
+          "teacherNote": "وَإِلَى में और के साथ की ओर है। हिंदी में और और की ओर के बीच रसूल आता है।"
+        },
+        "group": [
+          9,
+          9
+        ],
+        "hindiSpans": [
+          [
+            9,
+            "और "
+          ],
+          [
+            9,
+            "की ओर "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:61",
+      "word": 15,
+      "kind": "word_card",
+      "before": "पूरी तरह",
+      "after": "मुँह मोड़ना / किनारा करना",
+      "reason": "यह क्रिया से बनी संज्ञा है। उसी क्रिया के बाद दोहराए जाने से ज़ोर आता है। “पूरी तरह” ज़ोर का सही हिंदी अंश है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:61:15)"
+      ],
+      "arabic": "صُدُودًا",
+      "id": "prior-40",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "मुँह मोड़ना / किनारा करना",
+          "contextMeaning": "पूरी तरह मुँह मोड़ते हैं",
+          "teacherNote": "صُدُودًا मुँह मोड़ने की क्रिया से बनी संज्ञा है और उसी क्रिया पर ज़ोर देती है। हिंदी में पूरी तरह मुँह मोड़ते हैं दोनों शब्दों का अर्थ साथ व्यक्त करता है।"
+        },
+        "group": [
+          15,
+          15
+        ],
+        "hindiSpans": [
+          [
+            15,
+            "पूरी तरह "
+          ],
+          [
+            13,
+            "मुँह मोड़ते हैं।",
+            [
+              15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:65",
+      "word": 19,
+      "kind": "word_card",
+      "before": "पूरी तरह",
+      "after": "स्वीकार करना / समर्पण करना",
+      "reason": "यह उसी मूल से बनी संज्ञा है जिससे इससे ठीक पहले की क्रिया बनी है। संयुक्त अर्थ है “पूरी तरह मान लेना”।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:65:19)"
+      ],
+      "arabic": "تَسْلِيمًا",
+      "id": "prior-41",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "स्वीकार करना / समर्पण करना",
+          "contextMeaning": "पूरी तरह मान लें",
+          "teacherNote": "تَسْلِيمًا मान लेने की क्रिया से बनी संज्ञा है और उसी क्रिया पर ज़ोर देती है। हिंदी का पूरी तरह मान लें दोनों शब्दों के अर्थ को पूरा करता है।"
+        },
+        "group": [
+          19,
+          19
+        ],
+        "hindiSpans": [
+          [
+            19,
+            "पूरी तरह "
+          ],
+          [
+            18,
+            "मान लें।",
+            [
+              19
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:69",
+      "word": 5,
+      "kind": "word_card",
+      "before": "वह",
+      "after": "तो वे लोग / तो ऐसे लोग",
+      "reason": "अरबी में बहुवचन संकेत है। आसान हिंदी में “जो … वह” एकवचन में स्वाभाविक है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:69:5)"
+      ],
+      "arabic": "فَأُو۟لَٰٓئِكَ",
+      "id": "prior-42",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "तो वे लोग / तो ऐसे लोग",
+          "contextMeaning": "वह",
+          "teacherNote": "فَأُولَٰئِكَ में तो के साथ उन लोगों का बहुवचन संकेत है। हिंदी में जो … वह का एकवचन ढाँचा सहज है; अरबी का मूल संकेत बहुवचन है।"
+        },
+        "group": [
+          5,
+          5
+        ],
+        "hindiSpans": [
+          [
+            5,
+            "वह "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:81",
+      "word": 3,
+      "kind": "word_card",
+      "before": "फिर जब तो",
+      "after": "फिर जब … तो",
+      "reason": "हिंदी में शर्त और उसका परिणाम अलग जगह आते हैं। हाइलाइट सही हैं, उनके बीच का वाक्य हटाकर दिखाने पर कार्ड “फिर जब तो” पढ़ा जाता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:81:3)"
+      ],
+      "arabic": "فَإِذَا",
+      "id": "prior-43",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "फिर जब",
+          "contextMeaning": "फिर जब … तो",
+          "teacherNote": "فَإِذَا में फिर और जब हैं। हिंदी में जब … तो का जोड़ा दो अलग जगह आता है।"
+        },
+        "group": [
+          3,
+          3
+        ],
+        "hindiSpans": [
+          [
+            3,
+            "फिर जब "
+          ],
+          [
+            3,
+            "तो "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:95",
+      "word": 27,
+      "kind": "word_card",
+      "before": "और दिया है",
+      "after": "और बढ़कर दर्जा दिया / और तरजीह दी",
+      "reason": "इस क्रिया में एक की तुलना में दूसरे को बढ़कर दर्जा देने का अर्थ है। इसी आयत के शब्द 15 में उसी क्रिया का अर्थ “ऊँचा रखा है” दिया गया है। मुख्य वाक्य में तुलना “से कहीं बड़ा इनाम” में सही आती है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:95:27)"
+      ],
+      "arabic": "وَفَضَّلَ",
+      "id": "prior-44",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और बढ़कर दर्जा दिया / और तरजीह दी",
+          "contextMeaning": "और बढ़कर दर्जा दिया है",
+          "teacherNote": "وَفَضَّلَ में और के साथ बढ़कर दर्जा देना है। यहाँ तुलना हिंदी में से कहीं बड़ा इनाम दिया है से कही गई है। से का अपना संबंध عَلَى और बड़ा का अपना अर्थ عَظِيمًا से है; तुलना के लिए ये हिस्से وَفَضَّلَ के साथ भी साझा हैं।"
+        },
+        "group": [
+          27,
+          27
+        ],
+        "hindiSpans": [
+          [
+            27,
+            "और "
+          ],
+          [
+            30,
+            "से ",
+            [
+              27
+            ]
+          ],
+          [
+            33,
+            "कहीं बड़ा ",
+            [
+              27
+            ]
+          ],
+          [
+            27,
+            "दिया है।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:100",
+      "word": 16,
+      "kind": "word_card",
+      "before": "जाने के लिए",
+      "after": "हिजरत करते हुए / अपना बसेरा छोड़कर जाते हुए",
+      "reason": "यह हिजरत करने वाले का वर्णन है। इसी आयत में शब्द 13 घर से निकलने की क्रिया बता चुका है। दूसरे क्लॉज़ में भी अलग से हिजरत का आशय रखें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:100:16)"
+      ],
+      "arabic": "مُهَاجِرًا",
+      "id": "prior-45",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "हिजरत करते हुए / अपना बसेरा छोड़कर जाते हुए",
+          "contextMeaning": "हिजरत करने के लिए",
+          "teacherNote": "مُهَاجِرًا हिजरत करने वाले की हालत बताता है। हिजरत अपना बसेरा छोड़कर दूसरी जगह जा बसना है; यहाँ अल्लाह और उसके रसूल की ओर इसी उद्देश्य से घर से निकलने की बात है।"
+        },
+        "group": [
+          16,
+          16
+        ],
+        "hindiSpans": [
+          [
+            16,
+            "हिजरत करने के लिए "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:102",
+      "word": 25,
+      "kind": "word_card",
+      "before": "और वह बरते साथ रखे",
+      "after": "और वे लें / साथ रखें",
+      "reason": "एक अरबी क्रिया का हिंदी में दो तरह से प्रयोग हुआ है। संदर्भ-अर्थ “सावधानी बरतें और साथ रखें” लिखा जा सकता है। मौजूदा कार्ड में “बरते साथ रखे” के बीच कोई संबंध नहीं दिखता।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:102:25)"
+      ],
+      "arabic": "وَلْيَأْخُذُوا۟",
+      "id": "prior-46",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और वे लें / साथ रखें",
+          "contextMeaning": "और वह … बरते … साथ रखे",
+          "teacherNote": "وَلْيَأْخُذُوا में वे लें या साथ रखें का बहुवचन आदेश है। हिंदी में टोली के लिए वह आया है; सावधानी के साथ बरते और हथियारों के साथ साथ रखे कहा गया है।"
+        },
+        "group": [
+          25,
+          25
+        ],
+        "hindiSpans": [
+          [
+            25,
+            "और वह "
+          ],
+          [
+            25,
+            "बरते "
+          ],
+          [
+            25,
+            "साथ रखे।"
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:114",
+      "word": 23,
+      "kind": "word_card",
+      "before": "तो",
+      "after": "तो आगे … होगा (भविष्य का संकेत)",
+      "reason": "फ़ा के बाद सَوْفَ आने वाली क्रिया का भविष्य बताता है। पूरे हिंदी वाक्य के “देंगे” में यह भाव है, लेकिन अकेला कार्ड सिर्फ़ “तो” बताता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:114:23)"
+      ],
+      "arabic": "فَسَوْفَ",
+      "id": "prior-47",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "तो आगे … होगा",
+          "contextMeaning": "तो … देंगे",
+          "teacherNote": "فَسَوْفَ में तो के साथ आगे होने का संकेत है। हिंदी में अगले शब्द की क्रिया देंगे भविष्य को दिखाती है; इस शब्द का अर्थ केवल तो नहीं है।"
+        },
+        "group": [
+          23,
+          23
+        ],
+        "hindiSpans": [
+          [
+            23,
+            "तो "
+          ],
+          [
+            24,
+            "देंगे।",
+            [
+              23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:120",
+      "word": 4,
+      "kind": "word_card",
+      "before": "के उनसे किए वादे",
+      "after": "वह उनसे वादा करता है",
+      "reason": "अरबी क्रिया और उसके साथ जुड़ा सर्वनाम यहाँ भी मौजूद हैं। इसी आयत के पहले शब्द में ऐप ने यही बात “वह उनसे वादे करता है” लिखी है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:120:4)"
+      ],
+      "arabic": "يَعِدُهُمُ",
+      "id": "prior-48",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "वह उनसे वादे करता है",
+          "contextMeaning": "वह उनसे वादे करता है",
+          "teacherNote": "يَعِدُهُمُ वादा करने की क्रिया है और हुम से उनसे जुड़ा है। नकार वाले पूरे हिंदी वाक्य में शैतान के उनसे किए वादे कहा गया है।"
+        },
+        "group": [
+          4,
+          4
+        ],
+        "hindiSpans": [
+          [
+            4,
+            "के उनसे किए वादे "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:136",
+      "word": 12,
+      "kind": "word_card",
+      "before": "और उन किताबों पर",
+      "after": "और उस किताब पर / और उस ग्रंथ पर",
+      "reason": "अरबी रूप एकवचन है। पहले उतरे ग्रंथों के सामूहिक अर्थ में मुख्य हिंदी “उन किताबों पर” उचित है। कार्ड में दोनों के बीच का संबंध बताएँ।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:136:12)"
+      ],
+      "arabic": "وَٱلْكِتَٰبِ",
+      "id": "prior-49",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और उस किताब पर",
+          "contextMeaning": "और उन किताबों पर",
+          "teacherNote": "وَالْكِتَابِ का अरबी रूप एकवचन है। यहाँ पहले उतारी गई किताबों का सामूहिक उल्लेख है, इसलिए हिंदी मुख्य पाठ में उन किताबों पर कहा गया है।"
+        },
+        "group": [
+          12,
+          12
+        ],
+        "hindiSpans": [
+          [
+            12,
+            "और उन किताबों पर "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:136",
+      "word": 23,
+      "kind": "word_card",
+      "before": "और के दिन को",
+      "after": "और … दिन पर / और … दिन को",
+      "reason": "आगे के शब्द से “आख़िरत” आता है। हाइलाइट में “और” और “के दिन को” अलग हैं। अकेले कार्ड में सहज मूल अर्थ “और उस दिन” दें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:136:23)"
+      ],
+      "arabic": "وَٱلْيَوْمِ",
+      "id": "prior-50",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और … दिन को / और … दिन पर",
+          "contextMeaning": "और … के दिन को",
+          "teacherNote": "وَالْيَوْمِ में और के साथ दिन है। अगले शब्द से आख़िरत का संबंध आता है; हिंदी में और और के दिन को अलग जगह हैं।"
+        },
+        "group": [
+          23,
+          23
+        ],
+        "hindiSpans": [
+          [
+            23,
+            "और "
+          ],
+          [
+            23,
+            "के दिन को "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 2,
+      "report_file": "Quran-Para-5-Second-Review.html",
+      "verse": "4:146",
+      "word": 13,
+      "kind": "word_card",
+      "before": "और",
+      "after": "और आगे … होगा (भविष्य का संकेत)",
+      "reason": "वाव के बाद सَوْفَ भी है। पूरा वाक्य “देगा” से भविष्य बताता है। सिर्फ़ “और” सीखने से दूसरा हिस्सा छूटता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:146:13)"
+      ],
+      "arabic": "وَسَوْفَ",
+      "id": "prior-51",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और आगे … होगा",
+          "contextMeaning": "और … देगा",
+          "teacherNote": "وَسَوْفَ में और के साथ आगे होने का संकेत है। हिंदी की अगली क्रिया देगा इस भविष्य को दिखाती है; अकेला और इसका पूरा अर्थ नहीं है।"
+        },
+        "group": [
+          13,
+          13
+        ],
+        "hindiSpans": [
+          [
+            13,
+            "और "
+          ],
+          [
+            14,
+            "देगा।",
+            [
+              13
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:25",
+      "word": 20,
+      "kind": "word_card",
+      "before": "तुम सब",
+      "after": "तुममें से कुछ",
+      "reason": "पूरी अभिव्यक्ति بَعْضُكُم مِّنۢ بَعْضٍ के लिए “तुम सब एक-दूसरे से हो” सहज हिंदी है। अकेले पहले शब्द के मूल अर्थ में بَعْض और कुम दोनों दिखाएँ।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:25:20)"
+      ],
+      "arabic": "بَعْضُكُم",
+      "report_label": "शब्दार्थ",
+      "id": "prior-52",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "तुममें से कुछ",
+          "contextMeaning": "तुम सब",
+          "teacherNote": "بَعْضُكُمْ में कुछ के साथ तुम सबका सर्वनाम है। पूरी अभिव्यक्ति بعضكم من بعض एक-दूसरे से संबंध बताती है; उसी का सहज हिंदी रूप तुम सब एक-दूसरे से हो है।"
+        },
+        "group": [
+          20,
+          20
+        ],
+        "hindiSpans": [
+          [
+            20,
+            "तुम सब "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:33",
+      "word": 4,
+      "kind": "word_card",
+      "before": "जो उसके लिए",
+      "after": "उसमें से जो / जो कुछ … उसमें से",
+      "reason": "مِمَّا में مِن और مَا हैं। “जो उसके लिए” में “के लिए” पढ़ने से मूल संबंध उलझता है। संदर्भ में माँ-बाप और रिश्तेदार जो संपत्ति छोड़ते हैं, उसकी बात है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:33:4)"
+      ],
+      "arabic": "مِمَّا",
+      "report_label": "शब्दार्थ",
+      "id": "prior-53",
+      "priority": "medium",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "जो कुछ … उसमें से",
+          "contextMeaning": "जो कुछ … उसमें से",
+          "teacherNote": "مِمَّا में مِن में से और مَا जो कुछ है। यहाँ माँ-बाप और रिश्तेदारों की छोड़ी संपत्ति में से हिस्से का संबंध है।"
+        },
+        "group": [
+          4,
+          4
+        ],
+        "hindiSpans": [
+          [
+            4,
+            "जो "
+          ],
+          [
+            4,
+            "उसके लिए "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:37",
+      "word": 7,
+      "kind": "word_card",
+      "before": "जो उसे",
+      "after": "जो कुछ",
+      "reason": "वाक्य में “जो … उसे” के बीच पूरा उपवाक्य आता है। कार्ड का संदर्भ इसी विराम के साथ दिखाएँ।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:37:7)"
+      ],
+      "arabic": "مَآ",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-54",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "जो कुछ",
+          "contextMeaning": "जो … उसे",
+          "teacherNote": "مَا यहाँ जो कुछ का संबंध बताता है। हिंदी में जो … उसे दो अलग जगह हैं; बीच में अल्लाह के देने वाला पूरा उपवाक्य आता है।"
+        },
+        "group": [
+          7,
+          7
+        ],
+        "hindiSpans": [
+          [
+            7,
+            "जो "
+          ],
+          [
+            7,
+            "उसे "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:39",
+      "word": 9,
+      "kind": "word_card",
+      "before": "जो उसमें से",
+      "after": "जो कुछ … उसमें से",
+      "reason": "दोनों हाइलाइट सही जगह हैं। कार्ड में बीच का उपवाक्य लुप्त होने का संकेत दें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:39:9)"
+      ],
+      "arabic": "مِمَّا",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-55",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "जो कुछ … उसमें से",
+          "contextMeaning": "जो … उसमें से",
+          "teacherNote": "مِمَّا में में से और जो कुछ हैं। हिंदी में जो … उसमें से के बीच दिए गए माल का पूरा उपवाक्य आता है।"
+        },
+        "group": [
+          9,
+          9
+        ],
+        "hindiSpans": [
+          [
+            9,
+            "जो "
+          ],
+          [
+            9,
+            "उसमें से "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:47",
+      "word": 6,
+      "kind": "word_card",
+      "before": "जो उस पर",
+      "after": "उस पर जो …",
+      "reason": "पूरे वाक्य में क्रम “जो हमने उतारा है उस पर” सही है। कार्ड में स्वाभाविक क्रम रखें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:47:6)"
+      ],
+      "arabic": "بِمَا",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-56",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "उस पर जो",
+          "contextMeaning": "जो … उस पर",
+          "teacherNote": "بِمَا में उस पर के साथ जो का संबंध है। हिंदी में जो हमने उतारा है उस पर दोनों हिस्से अलग जगह आते हैं।"
+        },
+        "group": [
+          6,
+          6
+        ],
+        "hindiSpans": [
+          [
+            6,
+            "जो "
+          ],
+          [
+            6,
+            "उस पर "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:61",
+      "word": 6,
+      "kind": "word_card",
+      "before": "जो उसकी",
+      "after": "जो कुछ",
+      "reason": "संदर्भ में “जो … उसकी” साथ काम करते हैं। अलग दिखाए गए कार्ड में “जो उसकी” अधूरा पढ़ा जाता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:61:6)"
+      ],
+      "arabic": "مَآ",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-57",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "जो कुछ",
+          "contextMeaning": "जो … उसकी",
+          "teacherNote": "مَا यहाँ जो कुछ का संबंध बताता है। हिंदी में जो … उसकी के बीच अल्लाह के उतारने का पूरा उपवाक्य है।"
+        },
+        "group": [
+          6,
+          6
+        ],
+        "hindiSpans": [
+          [
+            6,
+            "जो "
+          ],
+          [
+            6,
+            "उसकी "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:79",
+      "word": 1,
+      "kind": "word_card",
+      "before": "जो वह",
+      "after": "जो भी",
+      "reason": "वाक्य में “जो … वह” का जोड़ा है। अकेले शर्त बताने वाले शब्द का अर्थ “जो भी” है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:79:1)"
+      ],
+      "arabic": "مَّآ",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-58",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "जो भी",
+          "contextMeaning": "जो … वह",
+          "teacherNote": "مَا यहाँ शर्त के रूप में जो भी है। हिंदी में जो … वह उसी शर्त और उसके परिणाम को जोड़ते हैं।"
+        },
+        "group": [
+          1,
+          1
+        ],
+        "hindiSpans": [
+          [
+            1,
+            "जो "
+          ],
+          [
+            1,
+            "वह "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:79",
+      "word": 7,
+      "kind": "word_card",
+      "before": "और जो वह",
+      "after": "और जो भी",
+      "reason": "उसी आयत के दूसरे वाक्यांश में وَ जुड़ा है। “और जो … वह” संदर्भ में दिखाया जा सकता है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:79:7)"
+      ],
+      "arabic": "وَمَآ",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-59",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और जो भी",
+          "contextMeaning": "और जो … वह",
+          "teacherNote": "وَمَا यहाँ और जो भी है। हिंदी में और जो … वह दो अलग स्थानों पर उसी शर्त का संबंध दिखाते हैं।"
+        },
+        "group": [
+          7,
+          7
+        ],
+        "hindiSpans": [
+          [
+            7,
+            "और जो "
+          ],
+          [
+            7,
+            "वह "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:97",
+      "word": 21,
+      "kind": "word_card_and_main_text",
+      "before": "कि तुम कहीं और चले जाते",
+      "after": "कि तुम हिजरत कर जाते",
+      "reason": "“कहीं और चले जाते” गंतव्य बदलना बताता है। تُهَاجِرُوا में अपना बसेरा छोड़कर हिजरत करने की बात है। पूरे सवाल में लिखें “क्या अल्लाह की ज़मीन इतनी फैली हुई नहीं थी कि तुम उसमें हिजरत कर जाते?” कार्ड के नोट में आसान अर्थ दें “अपना बसेरा छोड़कर दूसरी जगह जा बसना”।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:97:21)"
+      ],
+      "arabic": "فَتُهَاجِرُوا۟",
+      "report_label": "अनुवाद और शब्दार्थ",
+      "id": "prior-60",
+      "priority": "medium",
+      "main_text_after": "क्या अल्लाह की ज़मीन इतनी फैली हुई नहीं थी कि तुम उसमें हिजरत कर जाते?",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "कि तुम हिजरत कर जाते",
+          "contextMeaning": "कि तुम हिजरत कर जाते",
+          "teacherNote": "فَتُهَاجِرُوا में हिजरत करने की क्रिया है। हिजरत अपना बसेरा छोड़कर दूसरी जगह जा बसना है; अगला فِيهَا उसमें का अर्थ देता है।"
+        },
+        "group": [
+          21,
+          21
+        ],
+        "hindiSpans": [
+          [
+            21,
+            "कि तुम "
+          ],
+          [
+            21,
+            "हिजरत कर जाते?"
+          ]
+        ]
+      },
+      "finalMainText": "सचमुच जो लोग अपनी जानों पर ज़ुल्म कर रहे थे, फ़रिश्ते उनकी जान लेते हुए पूछते हैं, तुम किस हाल में थे? वे कहते हैं, हम ज़मीन में दबाए हुए और बेबस थे। फ़रिश्ते कहते हैं, क्या अल्लाह की ज़मीन इतनी फैली हुई नहीं थी कि तुम उसमें हिजरत कर जाते? तो ऐसे लोग, उनका ठिकाना जहन्नम है, और वह कितना बुरा ठिकाना है!"
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:102",
+      "word": 43,
+      "kind": "word_card",
+      "before": "अगर तो",
+      "after": "अगर",
+      "reason": "हिंदी शर्त के दोनों हिस्से सही हैं। संदर्भ में “अगर … तो” लिखें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:102:43)"
+      ],
+      "arabic": "إِن",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-61",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "अगर",
+          "contextMeaning": "अगर … तो",
+          "teacherNote": "إِن यहाँ शर्त बताता है। हिंदी में अगर … तो दो अलग हिस्सों में आते हैं; कार्ड में दोनों के बीच का अंतर रखा गया है।"
+        },
+        "group": [
+          43,
+          43
+        ],
+        "hindiSpans": [
+          [
+            43,
+            "अगर "
+          ],
+          [
+            43,
+            "तो "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:130",
+      "word": 1,
+      "kind": "word_card",
+      "before": "और अगर तो",
+      "after": "और अगर",
+      "reason": "हिंदी शर्त के दोनों हिस्से सही हैं। संदर्भ में “और अगर … तो” लिखें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:130:1)"
+      ],
+      "arabic": "وَإِن",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-62",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "और अगर",
+          "contextMeaning": "और अगर … तो",
+          "teacherNote": "وَإِن में और के साथ अगर की शर्त है। हिंदी में और अगर … तो दो अलग जगह आते हैं।"
+        },
+        "group": [
+          1,
+          1
+        ],
+        "hindiSpans": [
+          [
+            1,
+            "और अगर "
+          ],
+          [
+            1,
+            "तो "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:134",
+      "word": 6,
+      "kind": "word_card",
+      "before": "तो के पास",
+      "after": "तो … के पास",
+      "reason": "“तो” और “के पास” के बीच वाक्य में “अल्लाह” आता है। 4:94 में पहले दर्ज इसी तरह के कार्ड से यह अलग स्थान है।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:134:6)"
+      ],
+      "arabic": "فَعِندَ",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-63",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "तो … के पास",
+          "contextMeaning": "तो … के पास",
+          "teacherNote": "فَعِنْدَ में तो और के पास हैं। हिंदी में इन दोनों के बीच अल्लाह आता है।"
+        },
+        "group": [
+          6,
+          6
+        ],
+        "hindiSpans": [
+          [
+            6,
+            "तो "
+          ],
+          [
+            6,
+            "के पास "
+          ]
+        ]
+      }
+    },
+    {
+      "report": 3,
+      "report_file": "Quran-Para-5-Third-Review.html",
+      "verse": "4:147",
+      "word": 5,
+      "kind": "word_card",
+      "before": "अगर तो",
+      "after": "अगर",
+      "reason": "हिंदी शर्त के दोनों हिस्से सही हैं। संदर्भ में “अगर … तो” लिखें।",
+      "source_references": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(4:147:5)"
+      ],
+      "arabic": "إِن",
+      "report_label": "कार्ड की भाषा",
+      "id": "prior-64",
+      "priority": "low",
+      "resolution": "CORRECTED_AND_REVIEWED",
+      "finalWord": {
+        "meaning": {
+          "baseMeaning": "अगर",
+          "contextMeaning": "अगर … तो",
+          "teacherNote": "إِن यहाँ अगर की शर्त है। हिंदी में अगर … तो दो अलग जगह हैं।"
+        },
+        "group": [
+          5,
+          5
+        ],
+        "hindiSpans": [
+          [
+            5,
+            "अगर "
+          ],
+          [
+            5,
+            "तो "
+          ]
+        ]
+      }
+    }
+  ]
+}

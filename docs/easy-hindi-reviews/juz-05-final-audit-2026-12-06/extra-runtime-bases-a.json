@@ -1,0 +1,477 @@
+{
+  "reviewer": "semantic_a",
+  "phase": "round2_additional_actual_runtime_grouped_member_completeness",
+  "scope": [
+    "4:86",
+    "4:147"
+  ],
+  "frozenInputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "e6533e80111db36bc9d85c05eb58945cef5b30c6d470c991e2401250f3f2a4c8",
+    "app/src/main/assets/easy-hindi/004.json": "32ee39e3df94808ca0958ca7fe7a655ed4c2c4956b050f2f0fa3d2e8427747f1",
+    "data/easy-hindi/004.json": "4c3ecd4b6d26d9e57d463d3c8f71a2f4f8f3b25293ca8f6cbb4a1d8986853eb4"
+  },
+  "missingRuntimeGroupedMembers": 30,
+  "reviewMethod": "Read every missing member with its whole Hindi/Arabic clause and neighboring word functions. Particle meanings are selected for the actual construction, with notes distinguishing own contribution from group phrasing. This supplements actual Android compact runtime and does not count as another full pass.",
+  "proposals": [
+    {
+      "ref": "4:87",
+      "word": 7,
+      "arabic": "إِلَىٰ",
+      "baseMeaning": "की ओर",
+      "contextMeaning": "के लिए",
+      "teacherNote": "إِلَى आगे आने वाले दिन से जमाए जाने का संबंध जोड़ता है। यहाँ क़यामत के दिन सबको जमा करने की बात है। के दिन, إِلَى يَوْمِ का संयुक्त हिंदी रूप है; दिन का अर्थ يَوْمِ में है।",
+      "group": [
+        7,
+        8,
+        "के दिन"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:91",
+      "word": 8,
+      "arabic": "كُلَّ",
+      "baseMeaning": "हर",
+      "contextMeaning": "हर बार",
+      "teacherNote": "كُلَّ का अर्थ हर है। यहाँ مَا के साथ बार-बार होने वाली बात बनती है: हर बार जब, यानी जब भी।",
+      "group": [
+        8,
+        9,
+        "जब भी"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:91",
+      "word": 9,
+      "arabic": "مَا",
+      "baseMeaning": "जब",
+      "contextMeaning": "जब",
+      "teacherNote": "مَا यहाँ अगली घटना को जोड़ता है। كُلَّ مَا का पूरा अर्थ हर बार जब, यानी जब भी है। यहाँ مَا प्रश्न या नकार नहीं है।",
+      "group": [
+        8,
+        9,
+        "जब भी"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:92",
+      "word": 49,
+      "arabic": "لَّمْ",
+      "baseMeaning": "नहीं",
+      "contextMeaning": "नहीं",
+      "teacherNote": "لَمْ अगली पाने वाली क्रिया को नकारता है। यहाँ गुलाम या उसे आज़ाद करने का साधन न पा सकने की शर्त है; पूरी हिंदी में न कर सके कहा गया है।",
+      "group": [
+        48,
+        50,
+        "फिर जो गुलाम आज़ाद न कर सके वह"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:94",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अलग अर्थ जो लोग है। अगले ईमान लाए वाले शब्द के साथ संबोधन ईमान वालो बनता है।",
+      "group": [
+        2,
+        3,
+        "ईमान वालो"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:94",
+      "word": 28,
+      "arabic": "مِّن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن समय का संबंध जोड़ता है। قَبْل के साथ مِن قَبْل का संयुक्त अर्थ पहले है; सहज हिंदी में से अलग लिखना ज़रूरी नहीं होता।",
+      "group": [
+        28,
+        29,
+        "पहले"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:94",
+      "word": 29,
+      "arabic": "قَبْلُ",
+      "baseMeaning": "पहले",
+      "contextMeaning": "पहले",
+      "teacherNote": "قَبْل का अपना अर्थ पहले है। مِن قَبْل मिलकर पहले के समय की ओर इशारा करता है।",
+      "group": [
+        28,
+        29,
+        "पहले"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:101",
+      "word": 10,
+      "arabic": "مِنَ",
+      "baseMeaning": "में से",
+      "contextMeaning": "में से",
+      "teacherNote": "مِن यहाँ नमाज़ में से कुछ कम करने का संबंध जोड़ता है। أَنْ تَقْصُرُوا مِنَ की पूरी हिंदी छोटी करने में है; कम करना تَقْصُرُوا की क्रिया है।",
+      "group": [
+        8,
+        10,
+        "छोटी करने में"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:101",
+      "word": 16,
+      "arabic": "ٱلَّذِينَ",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अलग अर्थ जो लोग है। अगले इनकार किया वाले शब्द के साथ पूरा पद इनकार करने वाले बनता है।",
+      "group": [
+        16,
+        17,
+        "इनकार करने वाले"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:102",
+      "word": 16,
+      "arabic": "مِن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن पीछे की स्थिति का संबंध जोड़ता है। مِن وَرَائِكُمْ की पूरी हिंदी तुम्हारे पीछे है; तुम्हारे पीछे का मुख्य अर्थ وَرَائِكُمْ में है।",
+      "group": [
+        16,
+        17,
+        "तुम्हारे पीछे"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:102",
+      "word": 29,
+      "arabic": "ٱلَّذِينَ",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अलग अर्थ जो लोग है। अगले इनकार किया वाले शब्द के साथ पूरा पद इनकार करने वाले बनता है।",
+      "group": [
+        29,
+        30,
+        "इनकार करने वाले"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:113",
+      "word": 17,
+      "arabic": "مِن",
+      "baseMeaning": "से / में से",
+      "contextMeaning": "भी",
+      "teacherNote": "مِن यहाँ नकार को मज़बूत करता है। مِن شَيْءٍ और पिछले नहीं को साथ समझने पर किसी भी तरह का या ज़रा भी नुकसान नहीं होने का भाव बनता है; नुकसान पहुँचाना पिछली क्रिया का अर्थ है।",
+      "group": [
+        17,
+        18,
+        "ज़रा भी"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:115",
+      "word": 4,
+      "arabic": "مِنۢ",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن अगले बाद वाले शब्द से समय का संबंध जोड़ता है। مِن بَعْدِ का पूरा हिंदी रूप के बाद है।",
+      "group": [
+        4,
+        5,
+        "के बाद"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:115",
+      "word": 5,
+      "arabic": "بَعْدِ",
+      "baseMeaning": "बाद",
+      "contextMeaning": "बाद",
+      "teacherNote": "بَعْدِ का अलग अर्थ बाद है। مِن بَعْدِ मिलकर किसी घटना के बाद का समय बताता है।",
+      "group": [
+        4,
+        5,
+        "के बाद"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:115",
+      "word": 6,
+      "arabic": "مَا",
+      "baseMeaning": "जो",
+      "contextMeaning": "जो",
+      "teacherNote": "مَا अगली साफ़ हो जाने वाली बात को जोड़ता है। यहाँ सही रास्ता साफ़ हो जाने के बाद की बात है; साफ़ हो जाने पूरे जुड़े समूह का हिंदी रूप है।",
+      "group": [
+        6,
+        7,
+        "साफ़ हो जाने"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:117",
+      "word": 3,
+      "arabic": "مِن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن अगले دُونِهِ के साथ संबंध जोड़ता है। مِن دُونِهِ का पूरा भाव उसको छोड़कर है; यहाँ उसके का संदर्भ अल्लाह है।",
+      "group": [
+        3,
+        4,
+        "अल्लाह को छोड़कर"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:119",
+      "word": 15,
+      "arabic": "مِّن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن अगले دُونِ के साथ संबंध जोड़ता है। مِن دُونِ का संयुक्त हिंदी रूप को छोड़कर है। यहाँ अल्लाह को छोड़कर दूसरे को सहारा बनाने की बात है।",
+      "group": [
+        15,
+        16,
+        "को छोड़कर"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:123",
+      "word": 15,
+      "arabic": "مِن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن अगले دُونِ के साथ संबंध जोड़ता है। مِن دُونِ का संयुक्त हिंदी रूप के अलावा है। यहाँ अल्लाह के अलावा कोई रखवाला या मददगार न पाने की बात है।",
+      "group": [
+        15,
+        16,
+        "के अलावा"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:124",
+      "word": 3,
+      "arabic": "مِنَ",
+      "baseMeaning": "में से",
+      "contextMeaning": "में से",
+      "teacherNote": "مِن अच्छे कामों में से काम करने का संबंध जोड़ता है। مِنَ الصَّالِحَاتِ का पूरा हिंदी पद अच्छे काम है; कामों का अर्थ अगले शब्द में है।",
+      "group": [
+        3,
+        4,
+        "अच्छे काम"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:124",
+      "word": 5,
+      "arabic": "مِن",
+      "baseMeaning": "में से",
+      "contextMeaning": "में से",
+      "teacherNote": "مِن यहाँ काम करने वाले का मर्द या औरत होना स्पष्ट करता है। مِن ذَكَرٍ का संयुक्त हिंदी रूप मर्द हो है; मर्द का अर्थ ذَكَرٍ में है।",
+      "group": [
+        5,
+        6,
+        "मर्द हो"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:129",
+      "word": 11,
+      "arabic": "كُلَّ",
+      "baseMeaning": "पूरा / सारा",
+      "contextMeaning": "पूरा",
+      "teacherNote": "كُلَّ का अर्थ पूरा या सारा है। الْمَيْلِ के साथ पूरे झुकाव की बात बनती है; हिंदी में पूरी तरह झुकना कहा गया है।",
+      "group": [
+        11,
+        12,
+        "पूरी तरह"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:131",
+      "word": 13,
+      "arabic": "مِن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن अगले قَبْلِكُمْ के साथ समय का संबंध जोड़ता है। दोनों का पूरा हिंदी रूप तुमसे पहले है; पहले और तुम का अर्थ قَبْلِكُمْ में है।",
+      "group": [
+        13,
+        14,
+        "तुमसे पहले"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:135",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अलग अर्थ जो लोग है। अगले ईमान लाए वाले शब्द के साथ संबोधन ईमान वालो बनता है।",
+      "group": [
+        2,
+        3,
+        "ईमान वालो"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:136",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अलग अर्थ जो लोग है। अगले ईमान लाए वाले शब्द के साथ संबोधन ईमान वालो बनता है।",
+      "group": [
+        2,
+        3,
+        "ईमान वालो"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:136",
+      "word": 15,
+      "arabic": "مِن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن समय का संबंध जोड़ता है। قَبْل के साथ مِن قَبْل का संयुक्त अर्थ पहले है; सहज हिंदी में से अलग लिखना ज़रूरी नहीं होता।",
+      "group": [
+        15,
+        16,
+        "पहले"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:136",
+      "word": 16,
+      "arabic": "قَبْلُ",
+      "baseMeaning": "पहले",
+      "contextMeaning": "पहले",
+      "teacherNote": "قَبْل का अपना अर्थ पहले है। مِن قَبْل मिलकर पहले के समय की ओर इशारा करता है।",
+      "group": [
+        15,
+        16,
+        "पहले"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:139",
+      "word": 5,
+      "arabic": "مِن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن अगले دُونِ के साथ संबंध जोड़ता है। مِن دُونِ का संयुक्त हिंदी रूप को छोड़कर है। यहाँ ईमान वालों को छोड़कर दूसरे को सहारा बनाने की बात है।",
+      "group": [
+        5,
+        6,
+        "को छोड़कर"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:142",
+      "word": 18,
+      "arabic": "إِلَّا",
+      "baseMeaning": "सिवाय",
+      "contextMeaning": "सिवाय",
+      "teacherNote": "إِلَّا अपवाद बताता है। पिछले नकार और अगले थोड़ा वाले शब्द के साथ पूरी हिंदी बहुत थोड़ा ही बनती है।",
+      "group": [
+        18,
+        19,
+        "बहुत थोड़ा ही"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:144",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अलग अर्थ जो लोग है। अगले ईमान लाए वाले शब्द के साथ संबोधन ईमान वालो बनता है।",
+      "group": [
+        2,
+        3,
+        "ईमान वालो"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    },
+    {
+      "ref": "4:144",
+      "word": 8,
+      "arabic": "مِن",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن अगले دُونِ के साथ संबंध जोड़ता है। مِن دُونِ का संयुक्त हिंदी रूप को छोड़कर है। यहाँ ईमान वालों को छोड़कर दूसरे को सहारा बनाने की बात है।",
+      "group": [
+        8,
+        9,
+        "को छोड़कर"
+      ],
+      "reason": "The Android grouped member lacks its own explicit runtime override. Supply reviewed own meaning/context and explain its contribution while retaining the existing valid group selection."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:87:7)",
+      "ref": "turn188583780view0"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:91:9)",
+      "ref": "turn188583780view1"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:115:6)",
+      "ref": "turn188583780view2"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:124:5)",
+      "ref": "turn188583780view3"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:113:17)",
+      "ref": "turn468189993view0"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:124:3)",
+      "ref": "turn468189993view1"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:101:10)",
+      "ref": "turn468189993view2"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:102:16)",
+      "ref": "turn468189993view3"
+    }
+  ],
+  "qualifications": [
+    "Keep all existing primary/group Hindi selection owners.",
+    "4:113w17 uses contextual भी for the emphatic negative role; lexical base remains से / में से and the note explains the complete negative construction.",
+    "4:87w7 uses contextual के लिए with the gathering-for-the-Day reading; it does not assign दिन to this preposition.",
+    "No repository files edited."
+  ]
+}

@@ -1,0 +1,2007 @@
+{
+  "pass": 3,
+  "reviewer": "semantic_a",
+  "scope": [
+    "4:24",
+    "4:85"
+  ],
+  "inputSnapshot": "/workspace/scratch/bbc5a345b31d/para5-round3-input",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "e0a683ccab2fddb780f2162544c9036a22e2afa6549e7f60a0eb289106381f9a",
+    "app/src/main/assets/easy-hindi/004.json": "6188da6762e9dc17b15ba3a7a720edec7e7cb527767c53302bd53df82cbd7369",
+    "data/easy-hindi/004.json": "c110acb7cff0713e570fd6d93b7922e1c384cba7043a53c21ef83e5ba15984f6"
+  },
+  "scopeSha256": "181adddcd1517ee3a193884e88eea5f9f43dd6fa9b3343f144fed132718dd689",
+  "method": "Full sequential semantic reading of all62 actual Android runtime ayahs, all1278 Arabic words, each individual base/context/note including completed grouped entries, summaries, clause notes and all primary/shared Hindi owners. Whole English Saheeh verse compared each time; targeted archived Jalandhari and primary Corpus checks for refinements. Reader dereferenced actual compact runtime wordMeanings and link fields rather than relying on expanded-export fallback. Repeated identical already-read notes were shown as references; truncated4:46–47 output was reread and affected note texts separately recovered.",
+  "ayahCount": 62,
+  "wordCount": 1278,
+  "runtimeClauseCount": 189,
+  "hindiSpanCount": 1418,
+  "previousBReview": {
+    "cardProposalsReviewed": 21,
+    "selectionProposalsReviewed": 6,
+    "paragraphProposalsReviewed": 1,
+    "allAccepted": true
+  },
+  "proposals": [
+    {
+      "ref": "4:24",
+      "word": 1,
+      "arabic": "وَٱلْمُحْصَنَٰتُ",
+      "category": "alignment_note_update",
+      "before": {
+        "baseMeaning": "और पहले से किसी के निकाह में बँधी हुई",
+        "contextMeaning": "और पहले से किसी के निकाह में बँधी हुई",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और पहले से किसी के निकाह में बँधी हुई।"
+      },
+      "baseMeaning": "और पहले से किसी के निकाह में बँधी हुई",
+      "contextMeaning": "और पहले से किसी के निकाह में बँधी हुई … भी",
+      "teacherNote": "وَالْمُحْصَنَاتُ में और के साथ पहले से निकाह में बँधी औरतों की विशेषता है। पहले बताए रिश्तों के साथ इन्हें भी जोड़ा गया है; हिंदी के और और भी इसी जोड़ को दिखाते हैं।",
+      "rationale": "Explain additive भी now correctly owned by this prefixed conjunction.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:24",
+      "word": 2,
+      "arabic": "مِنَ",
+      "category": "alignment_note_update",
+      "before": {
+        "baseMeaning": "में से",
+        "contextMeaning": "में से",
+        "teacherNote": "مِنَ यहाँ औरतों के वर्ग में से होने का संबंध जोड़ता है। الْمُحْصَنَاتُ مِنَ النِّسَاءِ में पहले से निकाह में बँधी औरतें बताई गई हैं; भी को अकेले مِنَ का अर्थ न समझें।"
+      },
+      "baseMeaning": "में से",
+      "contextMeaning": "में से",
+      "teacherNote": "مِنَ यहाँ औरतों के वर्ग में से होने का संबंध जोड़ता है। الْمُحْصَنَاتُ مِنَ النِّسَاءِ में पहले से निकाह में बँधी औरतें बताई गई हैं। हिंदी का भी पहले وَالْمُحْصَنَاتُ के और वाले जोड़ से आता है।",
+      "rationale": "Retain own particle meaning; clarify that भी has moved out of this group. ",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:24",
+      "word": 3,
+      "arabic": "ٱلنِّسَآءِ",
+      "category": "alignment_note_update",
+      "before": {
+        "baseMeaning": "औरतें",
+        "contextMeaning": "औरतें",
+        "teacherNote": "النِّسَاءِ का अलग अर्थ औरतें है। पहले مِنَ के साथ औरतों में से का संबंध है; हिंदी के पूरे समूह में औरतें भी कहा गया है।"
+      },
+      "baseMeaning": "औरतें",
+      "contextMeaning": "औरतें",
+      "teacherNote": "النِّسَاءِ का अलग अर्थ औरतें है। पहले مِنَ के साथ औरतों में से का संबंध है; हिंदी में इस समूह का रूप औरतें है। भी पहले وَالْمُحْصَنَاتُ के जोड़ से आता है।",
+      "rationale": "Keep group explanation consistent with the new precise split.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:25",
+      "word": 52,
+      "arabic": "وَأَن",
+      "category": "alignment_note_update",
+      "before": {
+        "baseMeaning": "और यह कि / और … करना",
+        "contextMeaning": "और",
+        "teacherNote": "وَأَن में और के साथ आगे की क्रिया को एक काम के रूप में जोड़ने वाला أَنْ भी है। यहाँ सब्र करने के बेहतर होने की बात है।"
+      },
+      "baseMeaning": "और यह कि / और … करना",
+      "contextMeaning": "और … करना",
+      "teacherNote": "وَأَنْ में और के साथ अगली क्रिया को एक काम के रूप में जोड़ने वाला أَنْ है। हिंदी का सब्र करना, अगली क्रिया और इस जोड़ से बनता है; इसलिए करना वाला अंश दोनों के साथ जुड़ा है।",
+      "rationale": "Show the nominalizer contribution already explained by the card in its actual forward selection.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:25",
+      "word": 53,
+      "arabic": "تَصْبِرُوا۟",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "सब्र करना",
+        "contextMeaning": "सब्र करना",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: सब्र करना।"
+      },
+      "baseMeaning": "तुम सब्र करो",
+      "contextMeaning": "सब्र करना",
+      "teacherNote": "تَصْبِرُوا का अपना अर्थ तुम सब्र करो है। पहले أَنْ के साथ सब्र करना जैसा क्रियार्थक पद बनता है; सहज हिंदी में वही रूप रखा गया है।",
+      "rationale": "Restore second-person finite verb rather than teaching a bare Hindi infinitive as the entire own form.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:26",
+      "word": 5,
+      "arabic": "وَيَهْدِيَكُمْ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "तुम्हें दिखाए",
+        "contextMeaning": "तुम्हें दिखाए",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तुम्हें दिखाए।"
+      },
+      "baseMeaning": "और तुम्हें राह दिखाए",
+      "contextMeaning": "तुम्हें दिखाए",
+      "teacherNote": "وَيَهْدِيَكُمْ में और, राह दिखाने की क्रिया और तुम्हें जुड़ा है। यहाँ पहले के लोगों के रास्ते दिखाकर मार्गदर्शन करने की बात है; सिर्फ़ कोई चीज़ दिखा देना इसका पूरा भाव नहीं है।",
+      "rationale": "The current own दिखाए loses the guiding sense, as in the already-corrected4:68 guiding card.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:33",
+      "word": 8,
+      "arabic": "وَٱلَّذِينَ",
+      "category": "alignment_note_update",
+      "before": {
+        "baseMeaning": "और जो लोग",
+        "contextMeaning": "और जिनसे",
+        "teacherNote": "यह और लोगों का ज़िक्र जोड़ता है। आगे उनकी पहचान बताई जाती है।"
+      },
+      "baseMeaning": "और जो लोग",
+      "contextMeaning": "और जिनसे",
+      "teacherNote": "وَالَّذِينَ में और के साथ जो लोग का संबंध है। यहाँ एक और हक़दार समूह को जोड़ा गया है; हिंदी का उन्हें भी इसी जोड़ को स्पष्ट करता है। भी देने की अगली क्रिया का अपना अर्थ नहीं है।",
+      "rationale": "Document additive beneficiary coordination without changing the relative pronoun meaning.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:33",
+      "word": 11,
+      "arabic": "فَـَٔاتُوهُمْ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "उन्हें भी दो",
+        "contextMeaning": "उन्हें भी दो",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: उन्हें भी दो।"
+      },
+      "baseMeaning": "तो उन्हें दो",
+      "contextMeaning": "उन्हें दो",
+      "teacherNote": "فَآتُوهُمْ में तो, देने का हुक्म और उन्हें जुड़ा है। हिंदी में उन्हें दो कहा गया है; भी पिछले وَالَّذِينَ से जुड़े दूसरे हक़दार समूह को जोड़ता है।",
+      "rationale": "Remove the additive भी from the giving verb’s own card while preserving recipient pronoun and conditional-result prefix.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:34",
+      "word": 8,
+      "arabic": "بَعْضَهُمْ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "कुछ को",
+        "contextMeaning": "कुछ को",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: कुछ को।"
+      },
+      "baseMeaning": "उनमें से कुछ को",
+      "contextMeaning": "कुछ को",
+      "teacherNote": "بَعْضَهُمْ में कुछ के साथ उन लोगों का सर्वनाम भी है। यहाँ उनमें से कुछ को दूसरों से बढ़कर दिए जाने की बात है; सहज हिंदी में कुछ को कहा गया है।",
+      "rationale": "Expose attached هم, absent from current own base कुछ को.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:34",
+      "word": 24,
+      "arabic": "نُشُوزَهُنَّ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "गंभीर नाफ़रमानी का",
+        "contextMeaning": "गंभीर नाफ़रमानी का",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: गंभीर नाफ़रमानी का।"
+      },
+      "baseMeaning": "उनकी गंभीर नाफ़रमानी",
+      "contextMeaning": "गंभीर नाफ़रमानी का",
+      "teacherNote": "نُشُوزَهُنَّ में गंभीर नाफ़रमानी के साथ उन औरतों का संबंध भी जुड़ा है। हिंदी में और जिन औरतों की कहकर वही संबंध पहले बताया गया है।",
+      "rationale": "Expose attached feminine هن, absent from current own base; keep accepted contextual नुशूज़ interpretation.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:36",
+      "word": 7,
+      "arabic": "وَبِٱلْوَٰلِدَيْنِ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "और माँ-बाप",
+        "contextMeaning": "और माँ-बाप",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और माँ-बाप।"
+      },
+      "baseMeaning": "और माँ-बाप के साथ",
+      "contextMeaning": "और माँ-बाप … के साथ",
+      "teacherNote": "وَبِالْوَالِدَيْنِ में और, माँ-बाप और उनके साथ का संबंध है। हिंदी में के साथ पूरी सूची के बाद आता है; यही संबंध आगे रिश्तेदारों वाले وَبِذِي में भी दोहराया गया है।",
+      "rationale": "Restore the explicit بِ that supplies the shared postposition moved out of إحسانًا.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:36",
+      "word": 8,
+      "arabic": "إِحْسَٰنًا",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "के साथ अच्छा व्यवहार करो",
+        "contextMeaning": "के साथ अच्छा व्यवहार करो",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: के साथ अच्छा व्यवहार करो।"
+      },
+      "baseMeaning": "भलाई / अच्छा व्यवहार",
+      "contextMeaning": "अच्छा व्यवहार करो",
+      "teacherNote": "إِحْسَانًا भलाई या अच्छा व्यवहार करने का नाम है। यहाँ निर्देश के रूप में अच्छा व्यवहार करो कहा गया है। के साथ का संबंध पहले के بِ वाले शब्दों से आता है।",
+      "rationale": "Separate the good-treatment noun/prescription from the preceding explicit with-prepositions.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:38",
+      "word": 4,
+      "arabic": "رِئَآءَ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "दिखाने के लिए",
+        "contextMeaning": "दिखाने के लिए",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: दिखाने के लिए।"
+      },
+      "baseMeaning": "दिखावा",
+      "contextMeaning": "दिखाने के लिए",
+      "teacherNote": "رِئَاءَ दिखावे का नाम है। यहाँ लोगों की नज़र के लिए माल खर्च करने की नीयत बताई गई है; हिंदी में लोगों को दिखाने के लिए कहा गया है।",
+      "rationale": "Give the ostentation noun’s own meaning while preserving valid purpose rendering, consistent with corrected4:142 show-off verb.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:42",
+      "word": 5,
+      "arabic": "وَعَصَوُا۟",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "और बात न मानने वाले",
+        "contextMeaning": "और बात न मानने वाले",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और बात न मानने वाले।"
+      },
+      "baseMeaning": "और उन्होंने बात नहीं मानी",
+      "contextMeaning": "और बात न मानने वाले",
+      "teacherNote": "وَعَصَوْا में और के साथ उन्होंने बात नहीं मानी की क्रिया है। पहले الَّذِينَ के साथ पूरा वर्णन उन लोगों का है जिन्होंने रसूल की बात नहीं मानी; सहज हिंदी में बात न मानने वाले कहा गया है।",
+      "rationale": "Restore the perfect verb and plural actor behind contextual relative noun phrase.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:43",
+      "word": 19,
+      "arabic": "تَغْتَسِلُوا۟",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "नहाने",
+        "contextMeaning": "नहाने",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: नहाने।"
+      },
+      "baseMeaning": "तुम नहाओ",
+      "contextMeaning": "नहाने",
+      "teacherNote": "تَغْتَسِلُوا तुम नहाओ की क्रिया है। यहाँ पूरे शरीर को धोने की बात है। पिछले حَتَّىٰ के साथ नहाने तक की सीमा बनती है; नहाने अकेले अरबी क्रिया का पूरा रूप नहीं है।",
+      "rationale": "Restore second-person finite bathing verb; preserve valid until-bathing Hindi construction.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:44",
+      "word": 13,
+      "arabic": "تَضِلُّوا۟",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "तुम भी भटक जाओ",
+        "contextMeaning": "तुम भी भटक जाओ",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: तुम भी भटक जाओ।"
+      },
+      "baseMeaning": "तुम भटक जाओ",
+      "contextMeaning": "तुम भी भटक जाओ",
+      "teacherNote": "تَضِلُّوا का अपना अर्थ तुम भटक जाओ है। पहले उनके खुद भटकाव खरीदने की बात आई है; हिंदी का तुम भी उसी से तुलना को स्पष्ट करता है। भी क्रिया का अलग शब्दार्थ नहीं है।",
+      "rationale": "Keep the legitimate contextual reverse span; do not force explanatory comparison भी onto وَيُرِيدُونَ.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:46",
+      "word": 21,
+      "arabic": "أَنَّهُمْ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "वे",
+        "contextMeaning": "वे",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: वे।"
+      },
+      "baseMeaning": "कि वे",
+      "contextMeaning": "वे",
+      "teacherNote": "أَنَّهُمْ में कि के साथ वे का सर्वनाम जुड़ा है। पिछले لَوْ की शर्त के साथ सहज हिंदी में अगर वे कहा गया है; वहाँ कि अलग लिखने की ज़रूरत नहीं पड़ती।",
+      "rationale": "Complete the fused particle+pronoun own meaning while preserving idiomatic conditional Hindi.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:54",
+      "word": 5,
+      "arabic": "مَآ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "कि",
+        "contextMeaning": "कि",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: कि।"
+      },
+      "baseMeaning": "जो कुछ",
+      "contextMeaning": "कि",
+      "teacherNote": "مَا यहाँ जो कुछ का संबंध बताता है। बात उस चीज़ की है जो अल्लाह ने लोगों को दी। हिंदी में इस बात पर कि कहकर वही संबंध सहज ढंग से व्यक्त हुआ है।",
+      "rationale": "Relative pronoun’s own meaning should not be reduced to contextual कि.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:56",
+      "word": 13,
+      "arabic": "غَيْرَهَا",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "दूसरी",
+        "contextMeaning": "दूसरी",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: दूसरी।"
+      },
+      "baseMeaning": "उनसे अलग / दूसरी",
+      "contextMeaning": "दूसरी",
+      "teacherNote": "غَيْرَهَا में दूसरी या अलग के साथ पहले बताई गई खालों की ओर लौटने वाला सर्वनाम है। यहाँ उनकी जगह दूसरी खालें दिए जाने की बात है; हिंदी में दूसरी कहा गया है।",
+      "rationale": "Expose attached ها and its skin reference while retaining valid contextual adjective.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:57",
+      "word": 18,
+      "arabic": "وَنُدْخِلُهُمْ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "और हम उन्हें रखेंगे",
+        "contextMeaning": "और हम उन्हें रखेंगे",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: और हम उन्हें रखेंगे।"
+      },
+      "baseMeaning": "और हम उन्हें दाखिल करेंगे",
+      "contextMeaning": "और हम उन्हें रखेंगे",
+      "teacherNote": "وَنُدْخِلُهُمْ में और, हम उन्हें और अंदर पहुँचाने की क्रिया है। यहाँ घनी छाँव में दाखिल करने को सहज हिंदी में छाँव में रखेंगे कहा गया है।",
+      "rationale": "Restore the admit/enter lexical meaning behind contextual रखेंगे.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:62",
+      "word": 5,
+      "arabic": "بِمَا",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "की वजह से",
+        "contextMeaning": "की वजह से",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: की वजह से।"
+      },
+      "baseMeaning": "उसके कारण जो",
+      "contextMeaning": "की वजह से",
+      "teacherNote": "بِمَا में कारण का संबंध और जो कुछ का مَا जुड़ा है। आगे उनके हाथों के किए कामों की बात है; सहज हिंदी में अपने ही किए की वजह से कहा गया है।",
+      "rationale": "Preserve both preposition and relative pronoun, consistent with4:88 بِمَا correction.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:64",
+      "word": 10,
+      "arabic": "أَنَّهُمْ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "ये लोग",
+        "contextMeaning": "ये लोग",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: ये लोग।"
+      },
+      "baseMeaning": "कि वे",
+      "contextMeaning": "ये लोग",
+      "teacherNote": "أَنَّهُمْ में कि के साथ वे का सर्वनाम जुड़ा है। पिछले لَوْ की शर्त के साथ सहज हिंदी में अगर ये लोग कहा गया है; वहाँ कि अलग लिखने की ज़रूरत नहीं पड़ती।",
+      "rationale": "Complete the fused particle+pronoun own meaning while preserving idiomatic conditional Hindi.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:66",
+      "word": 18,
+      "arabic": "أَنَّهُمْ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "वे",
+        "contextMeaning": "वे",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: वे।"
+      },
+      "baseMeaning": "कि वे",
+      "contextMeaning": "वे",
+      "teacherNote": "أَنَّهُمْ में कि के साथ वे का सर्वनाम जुड़ा है। पिछले لَوْ की शर्त के साथ सहज हिंदी में अगर वे कहा गया है; वहाँ कि अलग लिखने की ज़रूरत नहीं पड़ती।",
+      "rationale": "Complete the fused particle+pronoun own meaning while preserving idiomatic conditional Hindi.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:66",
+      "word": 19,
+      "arabic": "فَعَلُوا۟",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "चलते",
+        "contextMeaning": "चलते",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: चलते।"
+      },
+      "baseMeaning": "उन्होंने किया",
+      "contextMeaning": "चलते",
+      "teacherNote": "فَعَلُوا का अपना अर्थ उन्होंने किया है। यहाँ لَوْ की काल्पनिक शर्त में दी हुई सीख पर अमल करने की बात है; सहज हिंदी में उस सीख पर चलते कहा गया है।",
+      "rationale": "Do/act verb should not teach literal walking; preserve valid follow-instruction idiom and conditional tense.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:77",
+      "word": 20,
+      "arabic": "يَخْشَوْنَ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "डरने लगा",
+        "contextMeaning": "डरने लगा",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: डरने लगा।"
+      },
+      "baseMeaning": "वे डरते हैं",
+      "contextMeaning": "डरने लगा",
+      "teacherNote": "يَخْشَوْنَ वे डरते हैं का बहुवचन रूप है। यहाँ एक गिरोह के लोगों की बात है; हिंदी में गिरोह के साथ एकवचन डरने लगा कहा गया है।",
+      "rationale": "Expose actual plural actor/form while keeping natural Hindi collective agreement.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:77",
+      "word": 22,
+      "arabic": "كَخَشْيَةِ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "जैसे डरते हैं",
+        "contextMeaning": "जैसे डरते हैं",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: जैसे डरते हैं।"
+      },
+      "baseMeaning": "डर की तरह",
+      "contextMeaning": "जैसे डरते हैं",
+      "teacherNote": "كَخَشْيَةِ में जैसे का संबंध और डर की संज्ञा है। अगले अल्लाह के नाम के साथ अर्थ है: अल्लाह से होने वाले डर की तरह। हिंदी में जैसे अल्लाह से डरते हैं कहा गया है।",
+      "rationale": "Distinguish preposition+noun comparison from independent finite verb.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    }
+  ],
+  "selectionProposals": [
+    {
+      "ref": "4:24",
+      "category": "reverse_additive_owner",
+      "operation": "replace_hindi_token",
+      "before": [
+        2,
+        "औरतें भी "
+      ],
+      "after": [
+        [
+          2,
+          "औरतें "
+        ],
+        [
+          1,
+          "भी "
+        ]
+      ],
+      "groupMeaningUpdates": [
+        {
+          "startWord": 2,
+          "endWord": 3,
+          "after": "औरतें"
+        }
+      ],
+      "reason": "Married women are added to the preceding prohibited categories by وَالْمُحْصَنَاتُ. Neither مِن nor النِّسَاءِ contributes this additive भी.",
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "category": "forward_nominalizer_completeness",
+      "operation": "add_shared_owner",
+      "before": [
+        53,
+        "सब्र करना "
+      ],
+      "after": [
+        53,
+        "सब्र करना ",
+        [
+          52
+        ]
+      ],
+      "reason": "أَنْ converts the following finite verb into the sabr-karna nominal phrase. Keep primary53 and share52; وَأَنْ still owns और.",
+      "confidence": "high"
+    },
+    {
+      "ref": "4:33",
+      "category": "reverse_additive_owner",
+      "operation": "replace_hindi_token",
+      "before": [
+        11,
+        "उन्हें भी "
+      ],
+      "after": [
+        [
+          11,
+          "उन्हें "
+        ],
+        [
+          8,
+          "भी "
+        ]
+      ],
+      "reason": "The additional recipient class is coordinated by وَالَّذِينَ. The next فَآتُوهُمْ supplies result/command and them, not additivity.",
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "category": "reverse_preposition_owner",
+      "operation": "replace_hindi_token",
+      "before": [
+        8,
+        "के साथ अच्छा व्यवहार करो।"
+      ],
+      "after": [
+        [
+          7,
+          "के साथ ",
+          [
+            9
+          ]
+        ],
+        [
+          8,
+          "अच्छा व्यवहार करो।"
+        ]
+      ],
+      "groupMeaningUpdates": [
+        {
+          "startWord": 9,
+          "endWord": 10,
+          "after": "रिश्तेदारों के साथ"
+        }
+      ],
+      "reason": "The postposition is supplied by explicit بِ in وَبِالْوَالِدَيْنِ and وَبِذِي, with coordinated dependents; إحسانًا supplies good treatment. Primary7 is first explicit بِ, secondary9 is repeated explicit بِ. Do not spread the postposition onto every list noun.",
+      "confidence": "high"
+    }
+  ],
+  "mainProposals": [],
+  "perAyah": [
+    {
+      "ref": "4:24",
+      "arabicWords": 42,
+      "runtimeClauses": 6,
+      "hindiSpans": 43,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Marriage categories and exception, chaste-participle corrections accepted, group own meanings sound; additive भी must move from women group to initial وَ.",
+      "proposals": [
+        {
+          "word": 1,
+          "category": "alignment_note_update"
+        },
+        {
+          "word": 2,
+          "category": "alignment_note_update"
+        },
+        {
+          "word": 3,
+          "category": "alignment_note_update"
+        }
+      ],
+      "selectionFindings": [
+        "reverse_additive_owner"
+      ]
+    },
+    {
+      "ref": "4:25",
+      "arabicWords": 58,
+      "runtimeClauses": 9,
+      "hindiSpans": 59,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Full conditional marriage/permission/mahr/chastity/penalty/patience read; all group fields individual; finite patience verb and nominalizer share refined; root note restoration accepted.",
+      "proposals": [
+        {
+          "word": 52,
+          "category": "alignment_note_update"
+        },
+        {
+          "word": 53,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": [
+        "forward_nominalizer_completeness"
+      ]
+    },
+    {
+      "ref": "4:26",
+      "arabicWords": 14,
+      "runtimeClauses": 2,
+      "hindiSpans": 16,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Previous peoples’ ways and repentance; individual guidance verb should show हिदायत plus attached object.",
+      "proposals": [
+        {
+          "word": 5,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:27",
+      "arabicWords": 13,
+      "runtimeClauses": 2,
+      "hindiSpans": 15,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Desire/repentance contrast and emphatic cognate noun; new भटकाव share correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:28",
+      "arabicWords": 8,
+      "runtimeClauses": 2,
+      "hindiSpans": 10,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Easing burden and passive human weakness; pronouns/polarity correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:29",
+      "arabicWords": 23,
+      "runtimeClauses": 5,
+      "hindiSpans": 24,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Mutual wealth and consent exception, own-life prohibition and mercy; grouped exception/base cards correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:30",
+      "arabicWords": 13,
+      "runtimeClauses": 2,
+      "hindiSpans": 16,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Aggression/injustice, shared से, consequence fire and ease; no new finding.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:31",
+      "arabicWords": 12,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Avoidance condition, passive prohibition, sin-removal group and noble entrance; individual group contexts correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:32",
+      "arabicWords": 27,
+      "runtimeClauses": 4,
+      "hindiSpans": 28,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Coveting, comparative merit, gendered earning verbs, bounty and all-things knowledge; group fields and relative split accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:33",
+      "arabicWords": 19,
+      "runtimeClauses": 3,
+      "hindiSpans": 20,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Inheritance and oath-bound recipients; oath noun correction accepted; भी belongs to added recipient relation, not giving verb.",
+      "proposals": [
+        {
+          "word": 8,
+          "category": "alignment_note_update"
+        },
+        {
+          "word": 11,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": [
+        "reverse_additive_owner"
+      ]
+    },
+    {
+      "ref": "4:34",
+      "arabicWords": 40,
+      "runtimeClauses": 5,
+      "hindiSpans": 42,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Responsibility/expenditure, fidelity, marital conflict and cessation condition; keep established interpretation; restore two attached pronouns in own bases.",
+      "proposals": [
+        {
+          "word": 8,
+          "category": "individual_card_completeness"
+        },
+        {
+          "word": 24,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:35",
+      "arabicWords": 22,
+      "runtimeClauses": 3,
+      "hindiSpans": 27,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Two arbitrators and reconciliation condition; dual-reference naturally expressed by वे/दोनों.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:36",
+      "arabicWords": 32,
+      "runtimeClauses": 3,
+      "hindiSpans": 29,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Entire recipient list and all idiomatic groups read; own group fields correct; explicit with-preposition should own shared के साथ rather than good-treatment noun.",
+      "proposals": [
+        {
+          "word": 7,
+          "category": "individual_card_completeness"
+        },
+        {
+          "word": 8,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": [
+        "reverse_preposition_owner"
+      ]
+    },
+    {
+      "ref": "4:37",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Stinginess, instructing others, concealing gift and warning; divided relative जो … उसे and plural references correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:38",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Ostentation, disbelief and Satan companion; source/show purpose valid, clarify own ostentation noun; shared जिसका accepted.",
+      "proposals": [
+        {
+          "word": 4,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:39",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Counterfactual belief/spending; idiomatic harm group and shared पर/मिम्मा checked.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:40",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "No tiny injustice, multiplying good and reward; quantity भी legitimate.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:41",
+      "arabicWords": 12,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Witnesses for every nation and messenger; future-from-condition tense accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:42",
+      "arabicWords": 14,
+      "runtimeClauses": 2,
+      "hindiSpans": 16,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Disbelief/disobedience and wish for earth leveling; passive correction accepted; own disobeyed finite verb needed.",
+      "proposals": [
+        {
+          "word": 5,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:43",
+      "arabicWords": 48,
+      "runtimeClauses": 6,
+      "hindiSpans": 57,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "All purity clauses, traversal interpretation, dry ablution and shared face/hand owners checked; own bathing finite verb clarified.",
+      "proposals": [
+        {
+          "word": 19,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:44",
+      "arabicWords": 14,
+      "runtimeClauses": 3,
+      "hindiSpans": 17,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Scripture, purchased error and desired shared straying; keep contextual भी span on straying verb, clarify individual base.",
+      "proposals": [
+        {
+          "word": 13,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:45",
+      "arabicWords": 9,
+      "runtimeClauses": 2,
+      "hindiSpans": 11,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Knowing enemies and protector/helper sufficiency; B noun and भी mapping accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:46",
+      "arabicWords": 38,
+      "runtimeClauses": 7,
+      "hindiSpans": 37,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Some Jews, distortion, quoted insults, counterfactual alternative and little belief; own group fields correct, fused कि वे clarified.",
+      "proposals": [
+        {
+          "word": 21,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:47",
+      "arabicWords": 28,
+      "runtimeClauses": 4,
+      "hindiSpans": 31,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Scripture call, connected before-threat, faces and pronoun shares, curse, fulfilled decree; all fixes accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:48",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 23,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Unforgiven association exception, lesser sins and fabricated sin; group own meanings and falsehood construction sound.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:49",
+      "arabicWords": 14,
+      "runtimeClauses": 3,
+      "hindiSpans": 18,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Self-purity claim, divine purification and no tiny injustice; group seeing idiom and quantity भी correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:50",
+      "arabicWords": 10,
+      "runtimeClauses": 2,
+      "hindiSpans": 12,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Fabricated lie, shared falsehood word and sufficient manifest sin; B forward-sharing accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:51",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 23,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Scripture portion, false powers, comparative guidance claim; group meanings and shared पर correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:52",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 12,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Curse and no helper; attached pronoun shared जिन्हें correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:53",
+      "arabicWords": 10,
+      "runtimeClauses": 2,
+      "hindiSpans": 11,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Dominion question and hypothetical stinginess; consequence and quantity भी accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:54",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 22,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Envy of divine gift and earlier family gifts; B additive हुकूमत share accepted; relative मَا own base clarified.",
+      "proposals": [
+        {
+          "word": 5,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:55",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 12,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Different responses and blazing hell; pronoun/subject references consistent.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:56",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 24,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Roasted/replaced skins, repeated taste and divine might; corrected replacement verb accepted, other-than pronoun exposed.",
+      "proposals": [
+        {
+          "word": 13,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:57",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 24,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Gardens, permanent dwelling, purified companions and shade; permanence sharing correct, admit lexical verb restored.",
+      "proposals": [
+        {
+          "word": 18,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:58",
+      "arabicWords": 25,
+      "runtimeClauses": 4,
+      "hindiSpans": 27,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Trusts, conditional judgments, justice and exhortation; corrected तो owner and shared nominalizer checked.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:59",
+      "arabicWords": 28,
+      "runtimeClauses": 4,
+      "hindiSpans": 34,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Obedience, authority, dispute referral and good outcome; group fields/shared पर and B additive भी correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:60",
+      "arabicWords": 30,
+      "runtimeClauses": 3,
+      "hindiSpans": 34,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Claimed revelation, false adjudication and distant straying; group fields and shared भटकाकर correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:61",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Invitation to revelation/messenger, split conjunction/preposition and emphatic aversion; shares correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:62",
+      "arabicWords": 16,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Self-caused adversity and oaths of intention; own hand/action idiom correct, causal relative composite completed.",
+      "proposals": [
+        {
+          "word": 5,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:63",
+      "arabicWords": 16,
+      "runtimeClauses": 2,
+      "hindiSpans": 19,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Known hearts and effective admonition; pronoun shared जिनके and B प्रभावकारी base accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:64",
+      "arabicWords": 23,
+      "runtimeClauses": 3,
+      "hindiSpans": 26,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Sending purpose, already-committed wrongdoing, hypothetical coming/forgiveness and result; B past tense and additive owner correct; fused कि वे completed.",
+      "proposals": [
+        {
+          "word": 10,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:65",
+      "arabicWords": 19,
+      "runtimeClauses": 3,
+      "hindiSpans": 23,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Judge submission, no inner discomfort, full surrender remain under until condition; B finite dispute base and cognate sharing accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:66",
+      "arabicWords": 27,
+      "runtimeClauses": 2,
+      "hindiSpans": 30,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Counterfactual hard commands and alternative obeying advice; B passive/noun corrections accepted; fused कि वे and own do-verb clarified.",
+      "proposals": [
+        {
+          "word": 18,
+          "category": "individual_card_completeness"
+        },
+        {
+          "word": 19,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:67",
+      "arabicWords": 6,
+      "runtimeClauses": 1,
+      "hindiSpans": 7,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Counterfactual reward follows prior condition; attached actors and beneficiaries intact.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:68",
+      "arabicWords": 3,
+      "runtimeClauses": 1,
+      "hindiSpans": 4,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "B guiding lexical base accepted; whole Hindi चलाते remains valid.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:69",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 20,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Obedience and favored groups, singular Hindi relative with plural Arabic explained; pronoun shares correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:70",
+      "arabicWords": 7,
+      "runtimeClauses": 2,
+      "hindiSpans": 8,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Divine bounty and sufficiency in knowledge; no new issue.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:71",
+      "arabicWords": 10,
+      "runtimeClauses": 3,
+      "hindiSpans": 10,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Precaution and two ways of going forth; vocative group fields correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:72",
+      "arabicWords": 17,
+      "runtimeClauses": 2,
+      "hindiSpans": 19,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Delaying faction and conditional disaster/self-congratulation; existential भी valid, first-person references correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:73",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 21,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Conditional good fortune and selfish wish; shared between, I and success spans correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:74",
+      "arabicWords": 21,
+      "runtimeClauses": 2,
+      "hindiSpans": 24,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Sell earthly life, fighting condition, death/victory alternatives and reward; sell/buy distinction and passive form correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:75",
+      "arabicWords": 31,
+      "runtimeClauses": 4,
+      "hindiSpans": 34,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Oppressed men/women/children, rescue appeal, two distinct requested helpers; pronoun references preserved.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:76",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 19,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Contrasted motives and allies, weak plot; group relative/finite fields correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:77",
+      "arabicWords": 48,
+      "runtimeClauses": 7,
+      "hindiSpans": 53,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": true
+      },
+      "semanticAssessment": "Restraint then prescribed battle, fear comparison, postponement and afterlife; own plural fear and noun comparison clarified; group time phrase and quantity भी sound.",
+      "proposals": [
+        {
+          "word": 20,
+          "category": "individual_card_completeness"
+        },
+        {
+          "word": 22,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:78",
+      "arabicWords": 36,
+      "runtimeClauses": 5,
+      "hindiSpans": 33,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Death anywhere, attributed good/bad, universal source and near-noncomprehension group; all group own contexts checked.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:79",
+      "arabicWords": 18,
+      "runtimeClauses": 3,
+      "hindiSpans": 19,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Good/bad source, conditional relatives, types of occurrences and mission; own group fields and B witness noun correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:80",
+      "arabicWords": 12,
+      "runtimeClauses": 2,
+      "hindiSpans": 15,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Obedience equivalent and denial of guardian mission; no pronoun or polarity reversal.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:81",
+      "arabicWords": 24,
+      "runtimeClauses": 5,
+      "hindiSpans": 27,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Pledged obedience, secret plans, record and trust; B noun/card fixes and group own finite say card accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:82",
+      "arabicWords": 13,
+      "runtimeClauses": 2,
+      "hindiSpans": 15,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Reflection and counterfactual contradiction argument; source-preposition group own fields correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:83",
+      "arabicWords": 30,
+      "runtimeClauses": 3,
+      "hindiSpans": 36,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Security/fear report, expert referral, authority group and grace exception; full conditional and pronouns sound.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:84",
+      "arabicWords": 22,
+      "runtimeClauses": 5,
+      "hindiSpans": 27,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Individual mission, burden restriction, encouragement and might; B punishment noun and additive owner accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:85",
+      "arabicWords": 22,
+      "runtimeClauses": 3,
+      "hindiSpans": 22,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "jalandhariTargeted": false
+      },
+      "semanticAssessment": "Good/bad intercession mirrored forward shares, own all-things group and accepted power reading kept.",
+      "proposals": [],
+      "selectionFindings": []
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:25:53)",
+      "ref": "turn303738822view0"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:34:8)",
+      "ref": "turn303738822view1"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:34:24)",
+      "ref": "turn303738822view2"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:36:8)",
+      "ref": "turn303738822view3"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:26:5)",
+      "ref": "turn546856793view0"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:42:5)",
+      "ref": "turn546856793view1"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:43:19)",
+      "ref": "turn546856793view2"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:57:18)",
+      "ref": "turn546856793view3"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:46:21)",
+      "ref": "turn851822681view0"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:64:10)",
+      "ref": "turn851822681view1"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:66:18)",
+      "ref": "turn851822681view2"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:77:20)",
+      "ref": "turn851822681view3"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:38:4)",
+      "ref": "turn568648941view0"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:54:5)",
+      "ref": "turn568648941view1"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:56:13)",
+      "ref": "turn568648941view2"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:62:5)",
+      "ref": "turn568648941view3"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:66:19)",
+      "ref": "turn568648941view4"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:77:22)",
+      "ref": "turn568648941view5"
+    }
+  ],
+  "interpretationsRetained": [
+    {
+      "ref": "4:44",
+      "word": 13,
+      "decision": "Keep contextual reverse span including भी.",
+      "reason": "भी makes explicit the comparison with their preceding purchase of error; it is not solely the conjunction on want. Own base becomes तुम भटक जाओ and note explains comparison. Root independently accepted this qualified decision."
+    },
+    {
+      "ref": "4:34",
+      "decision": "Keep established marital-conflict interpretation; only attached-pronoun own bases refined."
+    },
+    {
+      "ref": "4:43",
+      "decision": "Keep supported prayer-place/traversal and contact interpretations; no forced reinterpretation."
+    },
+    {
+      "ref": "4:46",
+      "decision": "Keep little-belief interpretation and idiomatic quoted insult; individual group notes identify literal pieces."
+    },
+    {
+      "ref": "4:85",
+      "decision": "Keep supported power reading of مقيتًا."
+    },
+    {
+      "refs": [
+        "4:40",
+        "4:49",
+        "4:53",
+        "4:72",
+        "4:77",
+        "4:79"
+      ],
+      "decision": "Quantity/indefinite/contextual भी can remain with its semantic construction; no blanket conjunction reassignment."
+    }
+  ],
+  "rootNoteRestorationReviewed": {
+    "ref": "4:25",
+    "positions": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "decision": "Accept targeted restoration of implied-marriage sentence and community-address qualification requested by root; individual bases/contexts unchanged.",
+    "frozenSnapshotContainsRestoration": false
+  },
+  "qualifications": [
+    "This is the third semantic pass only. No later pass is claimed.",
+    "No repository source/generated files were edited by this reviewer.",
+    "Native tap tests are owned by root; this reviewer read actual runtime owner data rather than executing taps.",
+    "No new full-verse Hindi rewrite or summary rewrite is proposed. Most findings refine individual teaching cards; four selection changes are separately identified."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "719f74317bffd13ebae05da20d20e761bf21bf9cdc56e5dec3b64487da99fbf1",
+    "tools/build_easy_hindi.py": "c12fd1fbbef0a17645eab78500836d5fa32536668788a64f34913e84781f3004",
+    "app/src/main/assets/easy-hindi/004.json": "2307134ec8c27cc5324a75a0f7a0c0a04240d8bec468e16e2af72d8d8ff9432c",
+    "app/src/main/assets/easy-hindi/manifest.json": "a8e80a7790ca1eb82da09ca271ac72f15a43d01db9d31743e105b1e8482bcf75",
+    "data/easy-hindi/004.json": "661aeb53eb815b8c41c2e10dfc7b8f0a8a1e1a9eb3939030d57e1ff5a7360074",
+    "data/easy-hindi/manifest.json": "a8e80a7790ca1eb82da09ca271ac72f15a43d01db9d31743e105b1e8482bcf75",
+    "app/src/main/assets/quran.sqlite": "539bd53ba229e4798968dbb5be79ab591379adadbe3b42b07f1a515a5a243a57",
+    "app/src/main/assets/content-manifest.json": "cbf3abbfc641293af2ab9e9063dc42463b8ff1c53c2972622573313157f1f3df"
+  },
+  "inputDrift": false,
+  "results": [
+    {
+      "name": "structure",
+      "command": [
+        "python3",
+        "tools/validate_easy_hindi.py"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"check\": \"STRUCTURE_ONLY_NOT_SCHOLARLY_APPROVAL\",\n  \"ayahs\": 6229,\n  \"expectedAyahs\": 6229,\n  \"missingAyahs\": 0,\n  \"clauses\": 9412,\n  \"groups\": 76121,\n  \"pendingClauses\": 0,\n  \"readyForStructuralRelease\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "validationTests",
+      "command": [
+        "python3",
+        "tools/test_easy_hindi_validation.py"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": "..................................................................................\n----------------------------------------------------------------------\nRan 82 tests in 14.635s\n\nOK\n",
+      "testCount": 82
+    },
+    {
+      "name": "sourceMappingTests",
+      "command": [
+        "python3",
+        "tools/test_quran_gloss_mapping.py"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.729s\n\nOK\n",
+      "testCount": 7
+    },
+    {
+      "name": "runtimePack",
+      "command": [
+        "python3",
+        "-c",
+        "import sys;sys.path.insert(0,'tools');from check import check_runtime_pack;check_runtime_pack();print('Runtime pack checks passed')"
+      ],
+      "exitCode": 0,
+      "stdout": "Runtime pack checks passed\n",
+      "stderr": ""
+    }
+  ],
+  "passed": true
+}

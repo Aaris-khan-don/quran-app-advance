@@ -1,0 +1,1661 @@
+{
+  "pass": 2,
+  "reviewer": "semantic_a",
+  "scope": [
+    "4:86",
+    "4:147"
+  ],
+  "inputDirectory": "/workspace/scratch/bbc5a345b31d/para5-round2-input",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "e6533e80111db36bc9d85c05eb58945cef5b30c6d470c991e2401250f3f2a4c8",
+    "app/src/main/assets/easy-hindi/004.json": "32ee39e3df94808ca0958ca7fe7a655ed4c2c4956b050f2f0fa3d2e8427747f1",
+    "data/easy-hindi/004.json": "4c3ecd4b6d26d9e57d463d3c8f71a2f4f8f3b25293ca8f6cbb4a1d8986853eb4"
+  },
+  "scopeSha256": "476a4500c4a5d1b1fd17394e779bf1e65c411ed27ca1475a77a3d15029a07788",
+  "reviewMethod": "Second sequential semantic pass, cross-reading the half reviewed by semantic_b in round1. All 62 Arabic verses and Hindi clauses read with every card, custom note, primary and shared ownership. English Saheeh compared verse-by-verse; archived Jalandhari checked at targeted questions. Repeated boilerplate note text was deduplicated while each card meaning/context remained visible. This is an actual semantic reading, not a schema-only validation.",
+  "ayahCount": 62,
+  "wordCount": 1301,
+  "clauseCount": 177,
+  "hindiSpanCount": 1506,
+  "priorProposalsCrossReviewed": {
+    "reviewer": "semantic_b",
+    "count": 76,
+    "allCorrectedCardFormsAccepted": true,
+    "priorMainTextCorrectionsAccepted": [
+      "4:90w21",
+      "4:97w21",
+      "4:100w16"
+    ],
+    "priorSharedSelectionCorrectionsAccepted": [
+      "4:102w38",
+      "4:122w11"
+    ]
+  },
+  "proposals": [
+    {
+      "ref": "4:88",
+      "word": 9,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "كَسَبُوٓا۟",
+      "before": "उनके कामों",
+      "baseMeaning": "उन्होंने कमाया / किया",
+      "contextMeaning": "उनके कामों",
+      "teacherNote": "كَسَبُوا में उन्होंने कमाया या किया की क्रिया है। بِمَا के साथ पूरा भाव उनके किए कामों के कारण है; सहज हिंदी में उनके कामों कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:92",
+      "word": 51,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "فَصِيَامُ",
+      "before": "रोज़े रखे",
+      "baseMeaning": "तो रोज़े रखना",
+      "contextMeaning": "रोज़े रखे",
+      "teacherNote": "فَصِيَامُ में तो और रोज़े रखने का नाम है। यहाँ लगातार दो महीने रोज़े रखने की जिम्मेदारी बताई गई है, इसलिए हिंदी निर्देश में रोज़े रखे कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:94",
+      "word": 38,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "تَعْمَلُونَ",
+      "before": "तुम्हारे किए कामों",
+      "baseMeaning": "तुम करते हो",
+      "contextMeaning": "तुम्हारे किए कामों",
+      "teacherNote": "تَعْمَلُونَ का अपना अर्थ तुम करते हो है। पिछले بِمَا के साथ जो काम तुम करते हो का भाव बनता है; सहज हिंदी में तुम्हारे किए कामों कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:108",
+      "word": 20,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "يَعْمَلُونَ",
+      "before": "उनके किए कामों",
+      "baseMeaning": "वे करते हैं",
+      "contextMeaning": "उनके किए कामों",
+      "teacherNote": "يَعْمَلُونَ का अपना अर्थ वे करते हैं है। पिछले بِمَا के साथ जो काम वे करते हैं का भाव बनता है; सहज हिंदी में उनके किए कामों कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:128",
+      "word": 28,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "تَعْمَلُونَ",
+      "before": "तुम्हारे किए कामों",
+      "baseMeaning": "तुम करते हो",
+      "contextMeaning": "तुम्हारे किए कामों",
+      "teacherNote": "تَعْمَلُونَ का अपना अर्थ तुम करते हो है। पिछले بِمَا के साथ जो काम तुम करते हो का भाव बनता है; सहज हिंदी में तुम्हारे किए कामों कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:135",
+      "word": 36,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "تَعْمَلُونَ",
+      "before": "तुम्हारे किए",
+      "baseMeaning": "तुम करते हो",
+      "contextMeaning": "तुम्हारे किए",
+      "teacherNote": "تَعْمَلُونَ का अपना अर्थ तुम करते हो है। पिछले بِمَا के साथ जो काम तुम करते हो का भाव बनता है; सहज हिंदी में तुम्हारे किए कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    }
+  ],
+  "selectionProposals": [
+    {
+      "ref": "4:95",
+      "word": 27,
+      "category": "forward_comparison_completeness",
+      "arabic": "وَفَضَّلَ",
+      "before": "Arabic word27 selects only और … दिया है, omitting the favoring/comparison.",
+      "edits": [
+        {
+          "primaryOwner": 30,
+          "hindiText": "से ",
+          "addSharedOwners": [
+            27
+          ]
+        },
+        {
+          "primaryOwner": 33,
+          "hindiText": "कहीं बड़ा ",
+          "addSharedOwners": [
+            27
+          ]
+        }
+      ],
+      "contextMeaning": "और बढ़कर दर्जा दिया है",
+      "teacherNote": "وَفَضَّلَ में और के साथ बढ़कर दर्जा देना है। यहाँ तुलना हिंदी में से कहीं बड़ा इनाम दिया है से कही गई है। से का अपना संबंध عَلَى और बड़ा का अपना अर्थ عَظِيمًا से है; तुलना के लिए ये हिस्से وَفَضَّلَ के साथ भी साझा हैं।",
+      "rationale": "Shares only comparison marker and comparative adjective; keeps से→على and कहीं बड़ा→عظيمًا primary and does not take distinct people or reward tokens.",
+      "confidence": "high",
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:114",
+      "word": 23,
+      "category": "forward_future_completeness",
+      "arabic": "فَسَوْفَ",
+      "before": "Only तो is selected although the corrected card explicitly explains future देंगे.",
+      "edits": [
+        {
+          "primaryOwner": 24,
+          "hindiText": "देंगे।",
+          "addSharedOwners": [
+            23
+          ]
+        }
+      ],
+      "rationale": "سَوْفَ contributes the future carried in the Hindi verb. Keep the giving verb as reverse primary and add future particle as secondary. Existing corrected card/note already explain this.",
+      "confidence": "high",
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:146",
+      "word": 13,
+      "category": "forward_future_completeness",
+      "arabic": "وَسَوْفَ",
+      "before": "Only और is selected although the corrected card explicitly explains future देगा.",
+      "edits": [
+        {
+          "primaryOwner": 14,
+          "hindiText": "देगा।",
+          "addSharedOwners": [
+            13
+          ]
+        }
+      ],
+      "rationale": "سَوْفَ contributes the future carried in the Hindi verb. Keep the giving verb as reverse primary and add future particle as secondary. Existing corrected card/note already explain this.",
+      "confidence": "high",
+      "primaryTapChange": false
+    }
+  ],
+  "summaryProposals": [
+    {
+      "ref": "4:95",
+      "category": "summary_faithfulness",
+      "field": "teacherSummary",
+      "before": "बिना मजबूरी बैठे रहने और जान-माल लगाकर कोशिश करने में फर्क है। अल्लाह सबके अच्छे काम जानता है।",
+      "after": "बिना मजबूरी बैठे रहने वाले और जान-माल लगाकर लड़ने वाले बराबर नहीं हैं। अल्लाह ने दोनों से भलाई का वादा किया है और लड़ने वालों का दर्जा बढ़ाया है।",
+      "rationale": "Independently confirms root’s proposal: restore the explicit promise to both parties and relative rank, replacing the current generic knowing-good-deeds statement.",
+      "confidence": "high"
+    }
+  ],
+  "findings": [
+    {
+      "ref": "4:88",
+      "word": 9,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "كَسَبُوٓا۟",
+      "before": "उनके कामों",
+      "baseMeaning": "उन्होंने कमाया / किया",
+      "contextMeaning": "उनके कामों",
+      "teacherNote": "كَسَبُوا में उन्होंने कमाया या किया की क्रिया है। بِمَا के साथ पूरा भाव उनके किए कामों के कारण है; सहज हिंदी में उनके कामों कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:92",
+      "word": 51,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "فَصِيَامُ",
+      "before": "रोज़े रखे",
+      "baseMeaning": "तो रोज़े रखना",
+      "contextMeaning": "रोज़े रखे",
+      "teacherNote": "فَصِيَامُ में तो और रोज़े रखने का नाम है। यहाँ लगातार दो महीने रोज़े रखने की जिम्मेदारी बताई गई है, इसलिए हिंदी निर्देश में रोज़े रखे कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:94",
+      "word": 38,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "تَعْمَلُونَ",
+      "before": "तुम्हारे किए कामों",
+      "baseMeaning": "तुम करते हो",
+      "contextMeaning": "तुम्हारे किए कामों",
+      "teacherNote": "تَعْمَلُونَ का अपना अर्थ तुम करते हो है। पिछले بِمَا के साथ जो काम तुम करते हो का भाव बनता है; सहज हिंदी में तुम्हारे किए कामों कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:108",
+      "word": 20,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "يَعْمَلُونَ",
+      "before": "उनके किए कामों",
+      "baseMeaning": "वे करते हैं",
+      "contextMeaning": "उनके किए कामों",
+      "teacherNote": "يَعْمَلُونَ का अपना अर्थ वे करते हैं है। पिछले بِمَا के साथ जो काम वे करते हैं का भाव बनता है; सहज हिंदी में उनके किए कामों कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:128",
+      "word": 28,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "تَعْمَلُونَ",
+      "before": "तुम्हारे किए कामों",
+      "baseMeaning": "तुम करते हो",
+      "contextMeaning": "तुम्हारे किए कामों",
+      "teacherNote": "تَعْمَلُونَ का अपना अर्थ तुम करते हो है। पिछले بِمَا के साथ जो काम तुम करते हो का भाव बनता है; सहज हिंदी में तुम्हारे किए कामों कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:135",
+      "word": 36,
+      "category": "individual_card_lexical_completeness",
+      "arabic": "تَعْمَلُونَ",
+      "before": "तुम्हारे किए",
+      "baseMeaning": "तुम करते हो",
+      "contextMeaning": "तुम्हारे किए",
+      "teacherNote": "تَعْمَلُونَ का अपना अर्थ तुम करते हो है। पिछले بِمَا के साथ जो काम तुम करते हो का भाव बनता है; सहज हिंदी में तुम्हारे किए कहा गया है।",
+      "rationale": "Keep the valid running Hindi nominalization/prescription while exposing this Arabic word’s own grammatical meaning and person in its base card.",
+      "confidence": "high",
+      "mainParagraphChange": false,
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:95",
+      "word": 27,
+      "category": "forward_comparison_completeness",
+      "arabic": "وَفَضَّلَ",
+      "before": "Arabic word27 selects only और … दिया है, omitting the favoring/comparison.",
+      "edits": [
+        {
+          "primaryOwner": 30,
+          "hindiText": "से ",
+          "addSharedOwners": [
+            27
+          ]
+        },
+        {
+          "primaryOwner": 33,
+          "hindiText": "कहीं बड़ा ",
+          "addSharedOwners": [
+            27
+          ]
+        }
+      ],
+      "contextMeaning": "और बढ़कर दर्जा दिया है",
+      "teacherNote": "وَفَضَّلَ में और के साथ बढ़कर दर्जा देना है। यहाँ तुलना हिंदी में से कहीं बड़ा इनाम दिया है से कही गई है। से का अपना संबंध عَلَى और बड़ा का अपना अर्थ عَظِيمًا से है; तुलना के लिए ये हिस्से وَفَضَّلَ के साथ भी साझा हैं।",
+      "rationale": "Shares only comparison marker and comparative adjective; keeps से→على and कहीं बड़ा→عظيمًا primary and does not take distinct people or reward tokens.",
+      "confidence": "high",
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:114",
+      "word": 23,
+      "category": "forward_future_completeness",
+      "arabic": "فَسَوْفَ",
+      "before": "Only तो is selected although the corrected card explicitly explains future देंगे.",
+      "edits": [
+        {
+          "primaryOwner": 24,
+          "hindiText": "देंगे।",
+          "addSharedOwners": [
+            23
+          ]
+        }
+      ],
+      "rationale": "سَوْفَ contributes the future carried in the Hindi verb. Keep the giving verb as reverse primary and add future particle as secondary. Existing corrected card/note already explain this.",
+      "confidence": "high",
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:146",
+      "word": 13,
+      "category": "forward_future_completeness",
+      "arabic": "وَسَوْفَ",
+      "before": "Only और is selected although the corrected card explicitly explains future देगा.",
+      "edits": [
+        {
+          "primaryOwner": 14,
+          "hindiText": "देगा।",
+          "addSharedOwners": [
+            13
+          ]
+        }
+      ],
+      "rationale": "سَوْفَ contributes the future carried in the Hindi verb. Keep the giving verb as reverse primary and add future particle as secondary. Existing corrected card/note already explain this.",
+      "confidence": "high",
+      "primaryTapChange": false
+    },
+    {
+      "ref": "4:95",
+      "category": "summary_faithfulness",
+      "field": "teacherSummary",
+      "before": "बिना मजबूरी बैठे रहने और जान-माल लगाकर कोशिश करने में फर्क है। अल्लाह सबके अच्छे काम जानता है।",
+      "after": "बिना मजबूरी बैठे रहने वाले और जान-माल लगाकर लड़ने वाले बराबर नहीं हैं। अल्लाह ने दोनों से भलाई का वादा किया है और लड़ने वालों का दर्जा बढ़ाया है।",
+      "rationale": "Independently confirms root’s proposal: restore the explicit promise to both parties and relative rank, replacing the current generic knowing-good-deeds statement.",
+      "confidence": "high"
+    }
+  ],
+  "perAyah": [
+    {
+      "ref": "4:86",
+      "arabicWords": 15,
+      "clauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Greeting returned equally or better; Allah accounts for every thing.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:87",
+      "arabicWords": 17,
+      "clauses": 3,
+      "hindiSpans": 19,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Oneness, certain gathering and comparative truthfulness; corrected comparative card accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:88",
+      "arabicWords": 22,
+      "clauses": 3,
+      "hindiSpans": 24,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Two factions, earned deeds, guidance conditional; finite earned verb needs individual card.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 9,
+          "category": "individual_card_lexical_completeness"
+        }
+      ]
+    },
+    {
+      "ref": "4:89",
+      "arabicWords": 28,
+      "clauses": 4,
+      "hindiSpans": 36,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Reciprocal disbelief wish, migration condition and taking allies; no broadening of conditions.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:90",
+      "arabicWords": 36,
+      "clauses": 4,
+      "hindiSpans": 42,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Treaty and noncombatant exceptions; revised overpower wording faithful; peace condition preserved.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:91",
+      "arabicWords": 32,
+      "clauses": 4,
+      "hindiSpans": 43,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Double security, return to temptation, three withdrawal/restraint conditions; no subject reversal.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:92",
+      "arabicWords": 60,
+      "clauses": 7,
+      "hindiSpans": 66,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Accidental killing, family compensation and pardon, three conditional cases, fasting; nominal prescriptions distinguished.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 51,
+          "category": "individual_card_lexical_completeness"
+        }
+      ]
+    },
+    {
+      "ref": "4:93",
+      "arabicWords": 16,
+      "clauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Intentional killing, continued punishment and anger; subject and future are consistent.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:94",
+      "arabicWords": 39,
+      "clauses": 7,
+      "hindiSpans": 47,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Expedition inquiry, peace greeting, worldly gain, previous state; finite doing verb base missing.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 38,
+          "category": "individual_card_lexical_completeness"
+        }
+      ]
+    },
+    {
+      "ref": "4:95",
+      "arabicWords": 33,
+      "clauses": 3,
+      "hindiSpans": 35,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Exemption, comparison, promise to both and greater reward; summary and comparative forward span refinements.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 27,
+          "category": "forward_comparison_completeness"
+        },
+        {
+          "word": null,
+          "category": "summary_faithfulness"
+        }
+      ]
+    },
+    {
+      "ref": "4:96",
+      "arabicWords": 8,
+      "clauses": 2,
+      "hindiSpans": 9,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Degrees, forgiveness and mercy from Him; plural and source preserved.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:97",
+      "arabicWords": 27,
+      "clauses": 4,
+      "hindiSpans": 31,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Angels question wrongdoers, migration excuse and destination; corrected migration wording accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:98",
+      "arabicWords": 12,
+      "clauses": 1,
+      "hindiSpans": 13,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Weak men, women and children exception and inability to find means/path.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:99",
+      "arabicWords": 10,
+      "clauses": 2,
+      "hindiSpans": 11,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Hope/possibility of pardon preserved; pronoun reference matches excluded weak people.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:100",
+      "arabicWords": 31,
+      "clauses": 3,
+      "hindiSpans": 34,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Migration, spacious refuge, death before arrival, earned reward; corrected migration phrase accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:101",
+      "arabicWords": 23,
+      "clauses": 2,
+      "hindiSpans": 22,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Journey and prayer shortening under feared attack; conditional and negative culpability retained.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:102",
+      "arabicWords": 62,
+      "clauses": 7,
+      "hindiSpans": 77,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Two prayer/guard groups, weapons, attack and exemption; corrected attack sharing and plural command accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:103",
+      "arabicWords": 20,
+      "clauses": 3,
+      "hindiSpans": 21,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Prayer completed, remember standing/sitting/lying, security and timed obligation; grouped posture cards accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:104",
+      "arabicWords": 22,
+      "clauses": 4,
+      "hindiSpans": 32,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Mutual pain contrast and exclusive hope from Allah; all repeated/shared subjects and pain words checked.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:105",
+      "arabicWords": 15,
+      "clauses": 2,
+      "hindiSpans": 19,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Revealed Book for judging, instruction not to advocate betrayal; actor/beneficiary preserved.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:106",
+      "arabicWords": 7,
+      "clauses": 2,
+      "hindiSpans": 8,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Request forgiveness; Allah described as forgiving and merciful.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:107",
+      "arabicWords": 14,
+      "clauses": 2,
+      "hindiSpans": 20,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Do not advocate those betraying themselves; reciprocal self-reference preserved.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:108",
+      "arabicWords": 21,
+      "clauses": 3,
+      "hindiSpans": 26,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Concealment from people versus Allah, night planning and encompassing acts; finite doing verb base missing.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 20,
+          "category": "individual_card_lexical_completeness"
+        }
+      ]
+    },
+    {
+      "ref": "4:109",
+      "arabicWords": 18,
+      "clauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Attention/pronoun group, advocacy now and question of future defender; newly individualized cards accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:110",
+      "arabicWords": 13,
+      "clauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Wrongdoing/self-wrong, subsequent seeking forgiveness and finding forgiveness.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:111",
+      "arabicWords": 11,
+      "clauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Acquiring sin only against own self; own/above reverse primary owners now correct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:112",
+      "arabicWords": 14,
+      "clauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "One’s sin cast on innocent person; distinct subjects and burden preserved.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:113",
+      "arabicWords": 33,
+      "clauses": 4,
+      "hindiSpans": 43,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Favor prevents misguidance, opponents harm themselves, revealed knowledge and taught unknown; group cards accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:114",
+      "arabicWords": 26,
+      "clauses": 2,
+      "hindiSpans": 27,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Private talk exceptions, charity/goodness/reconciliation, divine pleasure; future particle needs shared verb span.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 23,
+          "category": "forward_future_completeness"
+        }
+      ]
+    },
+    {
+      "ref": "4:115",
+      "arabicWords": 20,
+      "clauses": 3,
+      "hindiSpans": 22,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Opposition after clarity, believers’ way, chosen direction and hell; previous clarified group verb accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:116",
+      "arabicWords": 20,
+      "clauses": 3,
+      "hindiSpans": 22,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Associating partners excluded from forgiveness, lesser wrongs according to will, emphatic far straying.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:117",
+      "arabicWords": 11,
+      "clauses": 2,
+      "hindiSpans": 12,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Calling female deities rather than Allah and rebellious Satan; مِن دونه group own meanings accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:118",
+      "arabicWords": 8,
+      "clauses": 2,
+      "hindiSpans": 9,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Curse and Satan’s declared share from servants; first person and possessive correct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:119",
+      "arabicWords": 21,
+      "clauses": 2,
+      "hindiSpans": 27,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Satan’s repeated promises/orders, ears and creation, loss from patronage; repeated subject/intensifier sharing checked.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:120",
+      "arabicWords": 7,
+      "clauses": 1,
+      "hindiSpans": 8,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Promises and wishes versus delusion; pronouns refer to Satan and his followers correctly.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:121",
+      "arabicWords": 7,
+      "clauses": 1,
+      "hindiSpans": 10,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Those people’s dwelling and no escape; no spurious future/condition.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:122",
+      "arabicWords": 21,
+      "clauses": 4,
+      "hindiSpans": 27,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Faith, righteous acts, gardens, dwelling forever and truthful promise; خالدين/أبدا shared permanence now correct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:123",
+      "arabicWords": 20,
+      "clauses": 2,
+      "hindiSpans": 21,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Neither community’s wishes, consequence of evil and no helper besides Allah; group preposition cards accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:124",
+      "arabicWords": 16,
+      "clauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Man or woman, faith condition, righteous deeds and no minute injustice; gender/card distinction accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:125",
+      "arabicWords": 17,
+      "clauses": 2,
+      "hindiSpans": 20,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Best religion, submission, good doing, Abraham and friendship; comparison and actor preserved.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:126",
+      "arabicWords": 12,
+      "clauses": 2,
+      "hindiSpans": 15,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Heavens/earth belong to Allah; encompassing every thing.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:127",
+      "arabicWords": 40,
+      "clauses": 6,
+      "hindiSpans": 49,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Request about women, orphan women’s denied rights/marriage, weak children and justice; repeated pronoun sharing checked.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:128",
+      "arabicWords": 29,
+      "clauses": 4,
+      "hindiSpans": 31,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Fear of husband’s ill treatment, settlement, stinginess and good conduct; passive note correct, finite doing base missing.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 28,
+          "category": "individual_card_lexical_completeness"
+        }
+      ]
+    },
+    {
+      "ref": "4:129",
+      "arabicWords": 22,
+      "clauses": 3,
+      "hindiSpans": 25,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Equality limitation and forbidden full inclination; keep valid manner group पूरी तरह with झुकाव base.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:130",
+      "arabicWords": 11,
+      "clauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Separation and provision to each from abundance; corrected हर एक base faithful.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:131",
+      "arabicWords": 32,
+      "clauses": 4,
+      "hindiSpans": 37,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Universal ownership, earlier scripture, instruction to fear, disbelief condition and self-sufficiency; corrected cards accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:132",
+      "arabicWords": 10,
+      "clauses": 2,
+      "hindiSpans": 13,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Universal ownership and sufficiency as disposer; corrected noun base faithful.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:133",
+      "arabicWords": 12,
+      "clauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "If He wills, removal/replacement of people and capacity; condition and subject intact.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:134",
+      "arabicWords": 14,
+      "clauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Worldly reward seeker and reward of both worlds; hearing/seeing attributes preserved.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:135",
+      "arabicWords": 37,
+      "clauses": 5,
+      "hindiSpans": 41,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Impartial testimony, rich/poor, desire, twisting/turning away; contextual deviate reading accepted, doing base missing.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 36,
+          "category": "individual_card_lexical_completeness"
+        }
+      ]
+    },
+    {
+      "ref": "4:136",
+      "arabicWords": 28,
+      "clauses": 3,
+      "hindiSpans": 28,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Belief in Allah/messenger/books and rejection components; collective previous scripture explained, far-straying group accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:137",
+      "arabicWords": 20,
+      "clauses": 2,
+      "hindiSpans": 22,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Alternating belief/disbelief then increasing disbelief and no forgiveness/guidance; event sequence correct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:138",
+      "arabicWords": 6,
+      "clauses": 1,
+      "hindiSpans": 6,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Announce painful punishment to hypocrites; irony/intended warning retained.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:139",
+      "arabicWords": 14,
+      "clauses": 3,
+      "hindiSpans": 14,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Seeking allies/honor outside believers; all honor belongs to Allah, repeated pronouns distinct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:140",
+      "arabicWords": 33,
+      "clauses": 3,
+      "hindiSpans": 38,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "When denial/mockery heard, stop sitting until topic changes; both passive بِها share ayat and conditional outcome correct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:141",
+      "arabicWords": 36,
+      "clauses": 5,
+      "hindiSpans": 44,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Waiting for outcomes, claims to both groups, shared first person/negation, final judgment; primary owners distinct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:142",
+      "arabicWords": 19,
+      "clauses": 2,
+      "hindiSpans": 21,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Deception, prayer laziness/show and little remembrance; combined negative-exception group/card explicitly correct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:143",
+      "arabicWords": 16,
+      "clauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Wavering between sides, neither direction, no route for one left astray; contextual contrastive demonstratives accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:144",
+      "arabicWords": 17,
+      "clauses": 3,
+      "hindiSpans": 15,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "No substitute allies, clear case against self; أن/تجعلوا own bases and grouped infinitive accepted.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:145",
+      "arabicWords": 11,
+      "clauses": 2,
+      "hindiSpans": 13,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Lowest depth of fire, no helper; superlative and scope correct.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    },
+    {
+      "ref": "4:146",
+      "arabicWords": 18,
+      "clauses": 3,
+      "hindiSpans": 19,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": true
+      },
+      "semanticCheck": "Repentance/reform/clinging/sincerity exception, believers and reward; future particle needs shared verb span.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": [
+        {
+          "word": 13,
+          "category": "forward_future_completeness"
+        }
+      ]
+    },
+    {
+      "ref": "4:147",
+      "arabicWords": 11,
+      "clauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "summaryAndClauseNotes": true,
+        "everyBaseAndContextCard": true,
+        "customWordNotes": true,
+        "forwardAndReverseOwners": true,
+        "englishSaheehFullVerse": true,
+        "urduJalandhariTargeted": false
+      },
+      "semanticCheck": "Conditional gratitude/belief, rhetorical purpose of punishment, appreciative/knowing attributes.",
+      "paragraphAssessment": "faithful_running_translation",
+      "findings": []
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:88:9)",
+      "ref": "turn281575321view0",
+      "support": "Perfect 3rd-person plural earned verb."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:92:51)",
+      "ref": "turn281575321view1",
+      "support": "Result particle plus nominative noun fasting."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:114:23)",
+      "ref": "turn281575321view2",
+      "support": "Result particle plus future particle."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:146:13)",
+      "ref": "turn281575321view3",
+      "support": "Resumption connective plus future particle."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:94:38)",
+      "ref": "turn460916408view0",
+      "support": "2nd-person plural imperfect doing verb."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:108:20)",
+      "ref": "turn460916408view1",
+      "support": "3rd-person plural imperfect doing verb."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:128:28)",
+      "ref": "turn460916408view2",
+      "support": "2nd-person plural imperfect doing verb."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:135:36)",
+      "ref": "turn460916408view3",
+      "support": "2nd-person plural imperfect doing verb."
+    }
+  ],
+  "unchangedNuanceChecks": [
+    {
+      "ref": "4:129",
+      "decision": "keep group selection",
+      "reason": "पूरी तरह is a legitimate collapsed manner expression for كل الميل; own-base झुकाव already gives literal noun meaning. Do not manufacture a wrong-primary finding."
+    },
+    {
+      "ref": "4:135",
+      "word": 27,
+      "decision": "keep contextual deviate reading",
+      "reason": "इंसाफ़ से हट जाओ is an accepted contextual reading supported by Jalandhari; do not reverse to act justly solely from a dictionary gloss."
+    },
+    {
+      "ref": "4:91",
+      "word": 13,
+      "decision": "keep",
+      "reason": "Passive returning/falling into temptation is idiomatically expressed; no actor reversal was introduced."
+    },
+    {
+      "ref": "4:136",
+      "decision": "keep collective scripture wording",
+      "reason": "The singular prior-book form can refer collectively to earlier scripture and the note explicitly explains it."
+    }
+  ],
+  "qualifications": [
+    "No application tap events were executed by this reviewer; this is a complete source/runtime semantic owner audit. Parent owns actual native UI/runtime tap verification.",
+    "No authored or generated repository files were changed by this reviewer.",
+    "The count of two here means the second pass only; no claim is made that later rounds are already complete.",
+    "Full archived English was read for every verse. Urdu comparisons in this pass were targeted; do not label all Urdu/Hindi archive verses as freshly reread in pass2."
+  ]
+}
