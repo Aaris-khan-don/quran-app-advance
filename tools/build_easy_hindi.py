@@ -143,11 +143,33 @@ def main():
     canonical = canonical_words(ROOT)
     staged = []
     manifest = {
-        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.19',
+        'schema': 1, 'editionId': 'aaris_easy_hindi', 'version': '1.3.21',
         'title': 'आसान हिंदी · Aaris', 'language': 'hi', 'ayahCount': AYAH_COUNT,
         'newAyahCount': AUTHORED_AYAH_COUNT, 'surahRange': [SURAHS[0], SURAHS[-1]],
-        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_01_10_WORD_NOTE_FIXES_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_20_30_FULL_WORD_AND_NOTE_REVIEW_COMPLETED; JUZ_10_20_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_01_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_03_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_04_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_05_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_06_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_07_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_08_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; SURAH_31_FULL_WORD_TAP_REVIEW_COMPLETED; SURAH_32_FULL_WORD_TAP_REVIEW_COMPLETED; JUZ_13_14_FOCUSED_READER_REVIEW_COMPLETED; JUZ_15_16_FOCUSED_READER_REVIEW_COMPLETED; JUZ_17_20_FOCUSED_READER_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
+        'reviewStatus': 'AI_AUTHORED_SOURCE_COMPARED; BASELINE_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_10_20_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_01_10_WORD_NOTE_FIXES_INDEPENDENT_AI_REVIEW_COMPLETED; JUZ_20_30_FULL_WORD_AND_NOTE_REVIEW_COMPLETED; JUZ_10_20_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_01_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_03_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_04_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_05_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_06_PARALLEL_SOURCE_REVIEW_COMPLETED; JUZ_07_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; JUZ_08_FULL_SINGLE_AGENT_WORD_TAP_REVIEW_COMPLETED; SURAH_31_FULL_WORD_TAP_REVIEW_COMPLETED; SURAH_32_FULL_WORD_TAP_REVIEW_COMPLETED; JUZ_13_14_FOCUSED_READER_REVIEW_COMPLETED; JUZ_15_16_FOCUSED_READER_REVIEW_COMPLETED; JUZ_17_20_FOCUSED_READER_REVIEW_COMPLETED; JUZ_25_26_FOCUSED_READER_REVIEW_COMPLETED; JUZ_27_28_FOCUSED_READER_REVIEW_COMPLETED; HUMAN_SCHOLAR_REVIEW_NOT_PERFORMED',
         'latestAudit': {
+            'date': '2026-12-06', 'juzRange': [27, 28],
+            'firstRef': '51:31', 'lastRef': '66:12', 'ayahCount': 536,
+            'wordCount': 5146, 'openingWordCount': 60,
+            'method': 'CONTINUED_VERSE_AND_WORD_REVIEW_WITH_INPUT_HASH_CONTINUITY_AND_BIDIRECTIONAL_NATIVE_ANDROID_TAPS',
+            'comparisonSources': ['Tanzil Uthmani 1.1', 'Tanzil ur.jalandhry',
+                                  'Archived QuranEnc Hindi Al-Omari and English Saheeh',
+                                  'Quranic Arabic Corpus and original Arabic tafsir (targeted checks)'],
+            'independentReviewOfLatestChanges': True,
+            'report': 'docs/easy-hindi-reviews/juz-27-28-focused-audit-2026-12-06/README.md'
+        },
+        'priorFocusedJuzTwentyFiveTwentySixAudit': {
+            'date': '2026-12-06', 'juzRange': [25, 26],
+            'firstRef': '41:47', 'lastRef': '51:30', 'ayahCount': 441,
+            'wordCount': 5280, 'openingWordCount': 40,
+            'method': 'PARA_BY_PARA_VERSE_AND_WORD_REVIEW_WITH_BIDIRECTIONAL_NATIVE_ANDROID_TAPS',
+            'comparisonSources': ['Tanzil Uthmani 1.1', 'Tanzil ur.jalandhry',
+                                  'Archived QuranEnc Hindi Al-Omari and English Saheeh',
+                                  'Quranic Arabic Corpus and original Arabic tafsir (targeted checks)'],
+            'independentReviewOfLatestChanges': True,
+            'report': 'docs/easy-hindi-reviews/juz-25-26-review/README.md'
+        },
+        'priorFocusedJuzSeventeenTwentyAudit': {
             'date': '2026-12-06', 'juzRange': [17, 20],
             'firstRef': '21:1', 'lastRef': '29:45', 'ayahCount': 902,
             'wordCount': 10249, 'openingWordCount': 36,

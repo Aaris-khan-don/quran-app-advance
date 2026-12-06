@@ -1,0 +1,456 @@
+{
+  "reviewer": "Independent continuation reviewer A cross-reviewing C",
+  "status": "PASS_ALL_SEVEN_REFS_AND_FOUR_NEW_CORRECTIONS",
+  "scope": [
+    "51:56",
+    "52:3",
+    "52:29",
+    "53:57",
+    "56:1",
+    "56:2",
+    "56:81"
+  ],
+  "reviewedAyahs": 7,
+  "reviewedArabicWords": 29,
+  "method": "Independently read each target Arabic ayah, full Hindi, all production-enriched word meanings and notes, and every mapped Hindi fragment with nearby context in six bounded reads. Read streamed Jalandhari, Omari and Saheeh comparison entries. Independently opened the primary Arabic tafsir passages listed below. Read all supplied literal/note/reverse expectations and then verified their exact full visible-character sets, primary owners, unique anchors and final popup values. Mechanical assertions supplement the semantic reading; they do not establish it.",
+  "sourceHashAtRead": {
+    "source-vault/easy-hindi/surah-051.json": "253c0b6a5ae09054da68349b944d7c95fd1d8c82ba614e17dd21694364e1b6b6",
+    "source-vault/easy-hindi/surah-052.json": "ece13ecb0fb4973be008bad898f553825f8c91507d9abdd81553c79c565bd7b9",
+    "source-vault/easy-hindi/surah-053.json": "83c131325abc605e05cf7a3bf73267b76fb1c9629bea944f6360d1263e408965",
+    "source-vault/easy-hindi/surah-056.json": "751002ebd259b7fa59b1333a5c93983c181eee116413f7ef3cdae5ec26a81923"
+  },
+  "sourceHashAtFinish": {
+    "source-vault/easy-hindi/surah-051.json": "253c0b6a5ae09054da68349b944d7c95fd1d8c82ba614e17dd21694364e1b6b6",
+    "source-vault/easy-hindi/surah-052.json": "ece13ecb0fb4973be008bad898f553825f8c91507d9abdd81553c79c565bd7b9",
+    "source-vault/easy-hindi/surah-053.json": "83c131325abc605e05cf7a3bf73267b76fb1c9629bea944f6360d1263e408965",
+    "source-vault/easy-hindi/surah-056.json": "751002ebd259b7fa59b1333a5c93983c181eee116413f7ef3cdae5ec26a81923"
+  },
+  "beforeSnapshotSha256": "d271069489c7c7c5bfb543b77a32f7334ff4b6e18a642547e5f31578568cf824",
+  "fixtureFile": "/tmp/q2728-c-fixtures.json",
+  "fixtureSha256": "9825a5d00e3f9841c9aeb1ad30184264f54696d61ce7a712744f811b0322bff2",
+  "fixtureChecks": {
+    "literalCases": 29,
+    "noteCases": 29,
+    "reverseCases": 37
+  },
+  "beforeAfterChangedRefs": [
+    "52:3",
+    "52:29",
+    "56:2",
+    "56:81"
+  ],
+  "beforeAfterFullHindiChangedRefs": [
+    "52:3",
+    "52:29"
+  ],
+  "unexpectedChanges": [],
+  "issues": [],
+  "sourceMutationByCrossReviewer": false,
+  "sharedFixtureMutationByCrossReviewer": false,
+  "buildOrNativeSuiteRunByCrossReviewer": false,
+  "primarySources": [
+    "https://quran.ksu.edu.sa/tafseer/qortobi/sura52-aya3.html",
+    "https://quran.ksu.edu.sa/tafseer/katheer/sura52-aya29.html",
+    "https://quran.ksu.edu.sa/tafseer/saadi/sura52-aya29.html",
+    "https://quran.ksu.edu.sa/tafseer/qortobi/sura56-aya2.html",
+    "https://quran.ksu.edu.sa/tafseer/qortobi/sura56-aya81.html",
+    "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya81.html"
+  ],
+  "ayahs": [
+    {
+      "ref": "51:56",
+      "contextRead": "51:55–58",
+      "conclusion": "PASS. The complete purpose restriction from mā…illā is retained as सिर्फ़, shared by W1/W5. The creation subject/action, coordinated human/jinn objects, shared को, and purpose clause all retain their Arabic owners. No newly omitted negative or purpose clause.",
+      "change": "Unchanged in this continuation pass.",
+      "arabicWordsReviewed": 6,
+      "finalRowSha256": "88406012ad1cbb72d59b5dca4dad617084e93e300377a10cd59b0b7f54127973",
+      "literalCaseWords": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "noteCaseWords": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "reverseCases": 7,
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "وَمَا",
+          "base": "और नहीं",
+          "context": "और, नकार के साथ",
+          "noteRead": "नकार और अपवाद मिलकर मक़सद को सिर्फ़ इबादत तक सीमित करते हैं।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 2,
+          "arabic": "خَلَقْتُ",
+          "base": "मैंने पैदा किया",
+          "context": "मैंने पैदा किया",
+          "noteRead": "यहाँ इस शब्द का मतलब है: मैंने पैदा किया।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 3,
+          "arabic": "ٱلْجِنَّ",
+          "base": "जिन्नों",
+          "context": "जिन्नों",
+          "noteRead": "यहाँ इस शब्द का मतलब है: जिन्नों।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 4,
+          "arabic": "وَٱلْإِنسَ",
+          "base": "और इंसानों को",
+          "context": "और इंसानों को",
+          "noteRead": "यहाँ इस शब्द का मतलब है: और इंसानों को।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 5,
+          "arabic": "إِلَّا",
+          "base": "सिवा या सिर्फ़",
+          "context": "सिर्फ़",
+          "noteRead": "यह अपवाद बताता है। नहीं के साथ मिलकर हिंदी में सिर्फ़ या ही भी बनता है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 6,
+          "arabic": "لِيَعْبُدُونِ",
+          "base": "इसलिए कि वे मेरी इबादत करें",
+          "context": "इसलिए कि वे मेरी इबादत करें",
+          "noteRead": "यहाँ इस शब्द का मतलब है: इसलिए कि वे मेरी इबादत करें।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        }
+      ]
+    },
+    {
+      "ref": "52:3",
+      "contextRead": "52:1–4",
+      "conclusion": "PASS. खुले हुए चमड़े के पन्ने पर is a natural expansion of parchment and retains the open/spread state. Qurtubi defines raqq as thin prepared skin for writing. Oblique singular पन्ने agrees with पर; W2 owns the complete material noun, W3 the open state and W1 the surface relation. The previous oath/book clause remains intact.",
+      "change": "Main Hindi, summary, noun meaning and note updated from चर्मपत्र to चमड़े के पन्ने.",
+      "arabicWordsReviewed": 3,
+      "finalRowSha256": "8ccdda2fba370b9cf990e603f8a9b72558818758ca867588e696fd70f52d49e3",
+      "literalCaseWords": [
+        1,
+        2,
+        3
+      ],
+      "noteCaseWords": [
+        1,
+        2,
+        3
+      ],
+      "reverseCases": 4,
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فِى",
+          "base": "में",
+          "context": "पर",
+          "noteRead": "फ़ी यहाँ बताता है कि लिखावट किस सतह पर है। हिंदी में यह संबंध पर से बताया गया है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 2,
+          "arabic": "رَقٍّ",
+          "base": "लिखने का पतला चमड़ा / पन्ना",
+          "context": "चमड़े के पन्ने",
+          "noteRead": "रक़ लिखने के लिए तैयार पतले चमड़े का पन्ना है। यहाँ किताब के इसी खुले पन्ने का ज़िक्र है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 3,
+          "arabic": "مَّنشُورٍ",
+          "base": "खोला हुआ / फैलाया हुआ",
+          "context": "खुले हुए",
+          "noteRead": "मन्शूर में खोलने या फैलाने का भाव है। यहाँ लिखे हुए पन्ने के खुले होने की बात है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        }
+      ]
+    },
+    {
+      "ref": "52:29",
+      "contextRead": "52:28–30",
+      "conclusion": "PASS. All eight word meanings, the reminder command, causal negation, divine favor, possessive Lord, kāhin description, second negation and madman accusation are retained. Ibn Kathir and Saadi identify the kāhin through jinn-mediated hidden reports; the narrowed definition avoids denying every form of unseen information. All Hindi within the explanation belongs to W6.",
+      "change": "Kāhin explanation narrowed to a claim of hidden reports received from jinn; main, summary and local note agree.",
+      "arabicWordsReviewed": 8,
+      "finalRowSha256": "f3c314165ad0b8e9144919f28cc637a04e7d9b6613e746db5d00e3f7b43f39d0",
+      "literalCaseWords": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "noteCaseWords": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reverseCases": 10,
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَذَكِّرْ",
+          "base": "तो याद दिलाते रहो",
+          "context": "तो याद दिलाते रहो",
+          "noteRead": "यहाँ इस शब्द का मतलब है: तो याद दिलाते रहो।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 2,
+          "arabic": "فَمَآ",
+          "base": "क्योंकि नहीं हो",
+          "context": "क्योंकि नहीं हो",
+          "noteRead": "यहाँ इस शब्द का मतलब है: क्योंकि नहीं हो।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 3,
+          "arabic": "أَنتَ",
+          "base": "तुम",
+          "context": "तुम",
+          "noteRead": "यहाँ इस शब्द का मतलब है: तुम।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 4,
+          "arabic": "بِنِعْمَتِ",
+          "base": "मेहरबानी से",
+          "context": "मेहरबानी से",
+          "noteRead": "यहाँ इस शब्द का मतलब है: मेहरबानी से।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 5,
+          "arabic": "رَبِّكَ",
+          "base": "तुम्हारा रब",
+          "context": "अपने रब की",
+          "noteRead": "रब के साथ तुम्हारा भी इसी अरबी शब्द में जुड़ा है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 6,
+          "arabic": "بِكَاهِنٍ",
+          "base": "काहिन",
+          "context": "जिन्नों से छिपी ख़बरें मिलने का दावा करने वाले",
+          "noteRead": "इब्न कसीर और सअदी यहाँ ऐसे काहिन का ज़िक्र करते हैं जो जिन्नों से छिपी ख़बरें मिलने का दावा करता था। आयत नबी पर लगाए गए इस आरोप को नकारती है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 7,
+          "arabic": "وَلَا",
+          "base": "और नहीं",
+          "context": "और न",
+          "noteRead": "वाव दोनों बातों को जोड़ता है और ला नकार बताता है। यहाँ नबी के दीवाना होने का आरोप भी नकारा गया है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 8,
+          "arabic": "مَجْنُونٍ",
+          "base": "दीवाने",
+          "context": "दीवाने",
+          "noteRead": "यहाँ इस शब्द का मतलब है: दीवाने।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        }
+      ]
+    },
+    {
+      "ref": "53:57",
+      "contextRead": "53:56–58",
+      "conclusion": "PASS. The imminence verb stays with करीब आ गई and the named approaching event with क़यामत की घड़ी. The literal base करीब आने वाली and the note distinguish the contextual identification from the root meaning. The surrounding warning/removal context supports the identification.",
+      "change": "Unchanged in this continuation pass.",
+      "arabicWordsReviewed": 2,
+      "finalRowSha256": "f1a7d7546df74e60085890170a8ad31b5fbfaef97401cb87bc9e95d597e115f8",
+      "literalCaseWords": [
+        1,
+        2
+      ],
+      "noteCaseWords": [
+        1,
+        2
+      ],
+      "reverseCases": 2,
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "أَزِفَتِ",
+          "base": "करीब आ गई",
+          "context": "करीब आ गई",
+          "noteRead": "यहाँ इस शब्द का मतलब है: करीब आ गई।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 2,
+          "arabic": "ٱلْـَٔازِفَةُ",
+          "base": "करीब आने वाली",
+          "context": "क़यामत की घड़ी",
+          "noteRead": "आज़िफ़ा आने वाली क़ियामत का नाम है। हिंदी में घड़ी जोड़कर उस समझे हुए संदर्भ को स्पष्ट किया गया है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        }
+      ]
+    },
+    {
+      "ref": "56:1",
+      "contextRead": "56:1–3",
+      "conclusion": "PASS. जब retains the opening condition, आ जाएगी the event verb and क़यामत की घड़ी the named event. The perfect Arabic form is explained separately from its future contextual rendering. Introductory Bismillah is outside the three body words.",
+      "change": "Unchanged in this continuation pass.",
+      "arabicWordsReviewed": 3,
+      "finalRowSha256": "0a96fbaa8f102ec48c1701dd594aa854edb799e92a5cddfbd8f1fbf424416fbd",
+      "literalCaseWords": [
+        1,
+        2,
+        3
+      ],
+      "noteCaseWords": [
+        1,
+        2,
+        3
+      ],
+      "reverseCases": 3,
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "إِذَا",
+          "base": "जब",
+          "context": "जब",
+          "noteRead": "यह बताता है कि आगे की बात कब या किस हालत में होगी।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 2,
+          "arabic": "وَقَعَتِ",
+          "base": "हो गई / घटित हुई",
+          "context": "आ जाएगी",
+          "noteRead": "अरबी में घटना को पक्का बताने के लिए पूरा हो चुका काम दिखाने वाला रूप है; संदर्भ आने वाली क़ियामत का है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 3,
+          "arabic": "ٱلْوَاقِعَةُ",
+          "base": "होकर रहने वाली घटना",
+          "context": "क़यामत की घड़ी",
+          "noteRead": "यहाँ होकर रहने वाली घटना से क़ियामत मुराद है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        }
+      ]
+    },
+    {
+      "ref": "56:2",
+      "contextRead": "56:1–3",
+      "conclusion": "PASS. The established no-denier reading is preserved, with the future negation, occurrence relation and indefinite denier individually owned. Qurtubi explicitly records the Thawri no-one-who-denies interpretation as well as the verbal-noun falsehood reading. The new note fairly records both and does not label the alternative a translation error.",
+      "change": "Base/teaching note and editorial explanation clarified; main sentence unchanged.",
+      "arabicWordsReviewed": 3,
+      "finalRowSha256": "fc4a999cf4d9f525f26a7d780683abe24d36185f9f41838b8211397c331039f0",
+      "literalCaseWords": [
+        1,
+        2,
+        3
+      ],
+      "noteCaseWords": [
+        1,
+        2,
+        3
+      ],
+      "reverseCases": 3,
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "لَيْسَ",
+          "base": "नहीं है",
+          "context": "नहीं होगा",
+          "noteRead": "लैस किसी बात के न होने का नकार है। आने वाली क़ियामत के संदर्भ में हिंदी में नहीं होगा कहा गया है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 2,
+          "arabic": "لِوَقْعَتِهَا",
+          "base": "उसके आने को",
+          "context": "उसके आने को",
+          "noteRead": "यहाँ इस शब्द का मतलब है: उसके आने को।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 3,
+          "arabic": "كَاذِبَةٌ",
+          "base": "झूठ / झुठलाने वाला",
+          "context": "कोई झुठलाने वाला",
+          "noteRead": "क़ियामत का होना अटल है। क़ुर्तुबी इस शब्द के लिए झूठ और झुठलाने वाले, दोनों अर्थ बताते हैं। यहाँ झुठलाने वाला अर्थ लिया गया है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        }
+      ]
+    },
+    {
+      "ref": "56:81",
+      "contextRead": "56:77–82",
+      "conclusion": "PASS. The rhetorical question and prepositional relation remain separately owned by W1, बात by W2, तुम by W3 and हल्के में लेते हो by W4. The smoother base meaning expresses laxness or disregard. Qurtubi records failure to accept the Quran decisively and Ibn Kathir records denial; the note preserves that range.",
+      "change": "Base meaning and editorial explanation refined; main sentence unchanged.",
+      "arabicWordsReviewed": 4,
+      "finalRowSha256": "1a788787223d8ff2a29caa3b4bd391b14fa2f76ea73d9f6c6c482fb779737fac",
+      "literalCaseWords": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "noteCaseWords": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "reverseCases": 8,
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "أَفَبِهَٰذَا",
+          "base": "फिर क्या इस बारे में",
+          "context": "फिर क्या इस ... को",
+          "noteRead": "अरबी में सवाल के साथ बि-हाज़ा आया है। इसी बि वाले संबंध से हिंदी में “इस बात को” कहा गया है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 2,
+          "arabic": "ٱلْحَدِيثِ",
+          "base": "बात / कथन",
+          "context": "बात",
+          "noteRead": "यहाँ इस कथन से क़ुरआन मुराद है जिसका पिछली आयतों में वर्णन हुआ है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 3,
+          "arabic": "أَنتُم",
+          "base": "तुम सब",
+          "context": "तुम",
+          "noteRead": "यहाँ सामने के कई लोगों से बात हो रही है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        },
+        {
+          "word": 4,
+          "arabic": "مُّدْهِنُونَ",
+          "base": "ढील या लापरवाही बरतने वाले",
+          "context": "हल्के में लेते हो",
+          "noteRead": "यहाँ क़ुरआन के पैग़ाम को हल्के में लेने पर सवाल है। इब्न कसीर में दर्ज एक व्याख्या में इसे न मानने का अर्थ भी है।",
+          "status": "PASS_INDEPENDENT_READING_AND_COMPLETE_FIXTURE_CHECK"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "reviewer": "/root/juz25_c_review",
+  "task": "Resume seven changed Juz27 rows after recovery and merge of already-completed25/26 main",
+  "root": "/tmp/quran-para27-28",
+  "recoveredScope": "51:31-57:29 and58:1-66:12",
+  "assignedChangedRefs": [
+    "51:56",
+    "52:3",
+    "52:29",
+    "53:57",
+    "56:1",
+    "56:2",
+    "56:81"
+  ],
+  "reviewedAyahs": 7,
+  "arabicBodyWords": 29,
+  "targetOpeningWords": 4,
+  "method": "Actually read canonical Arabic, every indexed Arabic word and its effective base/context/teacher note, full Hindi/summary and all primary/shared owners in bounded per-surah displays. Read nearby context and exact archived Jalandhari, Omari and Saheeh entries. Resolved lexical alternatives with the original Arabic sources listed per row. Code serialized independently authored expectations and verified counts/ownership; it did not create semantic conclusions.",
+  "nearbyContextActuallyRead": [
+    "51:55-58",
+    "52:1-4",
+    "52:28-31",
+    "53:55-58",
+    "56:1-4",
+    "56:79-82"
+  ],
+  "archivalComparisons": [
+    "source-vault/translations/urdu_jalandhari.json",
+    "source-vault/translations/hindi_omari.json",
+    "source-vault/translations/english_saheeh.json"
+  ],
+  "boundedReader": "/tmp/q2728_c_read.py",
+  "openingReview": {
+    "targetRef": "56:1",
+    "canonicalPrefix": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ],
+    "meaningSource": "app/src/main/assets/fatiha-hindi.json#verses/1",
+    "read": "Read all four opening links/notes, Hindi segments and shared jo/hai. Prefix remains separate from the three body words; no opening mutation. Also saw52:1 prefix in nearby context.",
+    "sourceSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91"
+  },
+  "rows": [
+    {
+      "ref": "51:56",
+      "status": "ACCEPTED_UNCHANGED",
+      "bodyWords": 6,
+      "arabic": [
+        "وَمَا",
+        "خَلَقْتُ",
+        "ٱلْجِنَّ",
+        "وَٱلْإِنسَ",
+        "إِلَّا",
+        "لِيَعْبُدُونِ"
+      ],
+      "beforeResumedHindi": "और मैंने जिन्नों और इंसानों को सिर्फ़ इसलिए पैदा किया कि वे मेरी इबादत करें।",
+      "finalHindi": "और मैंने जिन्नों और इंसानों को सिर्फ़ इसलिए पैदा किया कि वे मेरी इबादत करें।",
+      "mainTranslationChangedInResumedPass": false,
+      "finalRowSha256": "88406012ad1cbb72d59b5dca4dad617084e93e300377a10cd59b0b7f54127973",
+      "conclusion": "The negative-plus-exception construction restricts the stated purpose of creating jinn and humans to worship. The natural only/so-that Hindi preserves the first-person divine speaker, both object classes and purpose. The shared Hindi ko reaches both nouns; sirf is primary illa5 with negative wa-ma1 as a shared contributor. All six popups and owners are sound; no new source edit.",
+      "words": [
+        {
+          "word": 1,
+          "arabic": "وَمَا",
+          "observation": "Wa-ma1 contains conjunction plus negation. It owns the opening aur and shares sirf with illa5; its base preserves aur nahin and the note explains negative-exception scope."
+        },
+        {
+          "word": 2,
+          "arabic": "خَلَقْتُ",
+          "observation": "Khalaqtu2 has first-person singular subject and completed creation. Main maine and paida kiya belong to this word, not to either object noun."
+        },
+        {
+          "word": 3,
+          "arabic": "ٱلْجِنَّ",
+          "observation": "Al-jinna3 is the jinn object. The Hindi ko shared from the coordinated object phrase also highlights for this noun while its reverse primary stays4."
+        },
+        {
+          "word": 4,
+          "arabic": "وَٱلْإِنسَ",
+          "observation": "Wa-al-insa4 contributes the second conjunction and humankind object. Aur insaanon ko is its exact full target."
+        },
+        {
+          "word": 5,
+          "arabic": "إِلَّا",
+          "observation": "Illa5 is the exception particle, rendered sirf with the preceding negative. Reverse sirf must choose5 rather than the shared negative word1."
+        },
+        {
+          "word": 6,
+          "arabic": "لِيَعْبُدُونِ",
+          "observation": "Li-yabuduni6 includes purpose, plural worship and the divine first-person object. Both isliye and ki ve meri ibadat karen belong to this one canonical Arabic word."
+        }
+      ],
+      "primarySourcesActuallyOpened": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura51-aya56.html"
+      ]
+    },
+    {
+      "ref": "52:3",
+      "status": "CORRECTED_AND_READ_BACK",
+      "bodyWords": 3,
+      "arabic": [
+        "فِى",
+        "رَقٍّ",
+        "مَّنشُورٍ"
+      ],
+      "beforeResumedHindi": "खुले हुए चर्मपत्र पर,",
+      "finalHindi": "खुले हुए चमड़े के पन्ने पर,",
+      "mainTranslationChangedInResumedPass": true,
+      "finalRowSha256": "8ccdda2fba370b9cf990e603f8a9b72558818758ca867588e696fd70f52d49e3",
+      "conclusion": "Read with the ongoing oath to an inscribed book in52:1-4. Raqq can denote prepared thin writing leather; manshur is spread/open. Replaced difficult charmapatra by the ordinary Hindi chamde ke panne without guessing the book identity. All three independent owners remain separate; added local notes for the surface relation, material and opened adjective.",
+      "words": [
+        {
+          "word": 1,
+          "arabic": "فِى",
+          "observation": "Fi1 marks the writing surface here, so Hindi par is appropriate although the base is mein. The new local note explains that contextual preposition choice."
+        },
+        {
+          "word": 2,
+          "arabic": "رَقٍّ",
+          "observation": "Raqq2 denotes the writing sheet/parchment. Complete chamde ke panne, including ke, belongs to word2 as the material noun explanation."
+        },
+        {
+          "word": 3,
+          "arabic": "مَّنشُورٍ",
+          "observation": "Manshur3 is the opened/spread adjective. Khule hue belongs only to3, and base/note preserve the opening/spreading sense."
+        }
+      ],
+      "primarySourcesActuallyOpened": [
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura52-aya3.html"
+      ]
+    },
+    {
+      "ref": "52:29",
+      "status": "CORRECTED_AND_READ_BACK",
+      "bodyWords": 8,
+      "arabic": [
+        "فَذَكِّرْ",
+        "فَمَآ",
+        "أَنتَ",
+        "بِنِعْمَتِ",
+        "رَبِّكَ",
+        "بِكَاهِنٍ",
+        "وَلَا",
+        "مَجْنُونٍ"
+      ],
+      "beforeResumedHindi": "तो याद दिलाते रहो। क्योंकि अपने रब की मेहरबानी से तुम छिपी बातें बताने का दावा करने वाले नहीं हो, और न दीवाने।",
+      "finalHindi": "तो याद दिलाते रहो। क्योंकि अपने रब की मेहरबानी से तुम जिन्नों से छिपी ख़बरें मिलने का दावा करने वाले नहीं हो, और न दीवाने।",
+      "mainTranslationChangedInResumedPass": true,
+      "finalRowSha256": "f3c314165ad0b8e9144919f28cc637a04e7d9b6613e746db5d00e3f7b43f39d0",
+      "conclusion": "Read the transition from the saved people speaking in52:28 to the command and opponents accusations in29-31. The recovered generic denial of claiming hidden news made kahin too broad. Main Hindi, summary and word6 now specify the jin-mediated hidden-news claim described by Ibn Kathir/Saadi. The prefixed Arabic bi does not create a separate Hindi source token for the definition. Also localized wa-la7 as descriptive negation instead of leaving the generic prohibition alternative in its teaching note. All eight word identities and complete Hindi targets pass.",
+      "words": [
+        {
+          "word": 1,
+          "arabic": "فَذَكِّرْ",
+          "observation": "Fa-dhakkir1 is the command to continue reminding; the initial to and yaad dilate raho stay together as one Arabic word."
+        },
+        {
+          "word": 2,
+          "arabic": "فَمَآ",
+          "observation": "Fa-ma2 supplies the reason/continuation and negative predication. It owns kyonki and nahin ho, not the kahin description."
+        },
+        {
+          "word": 3,
+          "arabic": "أَنتَ",
+          "observation": "Anta3 explicitly addresses the Messenger in second-person singular; Hindi tum owns only this separate pronoun."
+        },
+        {
+          "word": 4,
+          "arabic": "بِنِعْمَتِ",
+          "observation": "Bi-niamati4 is the by-grace phrase. Meherbani se, including its se, belongs to4."
+        },
+        {
+          "word": 5,
+          "arabic": "رَبِّكَ",
+          "observation": "Rabbika5 contains the Lord noun and second-person possessive. Apne rab ki, including ki, belongs to5."
+        },
+        {
+          "word": 6,
+          "arabic": "بِكَاهِنٍ",
+          "observation": "Bi-kahinin6 rejects being a kahin. Ibn Kathir/Saadi specify the claimant of hidden reports through jinn. The expanded Hindi definition and its internal jinno se/ka particles belong wholly to6; the note explains the term without denying divine revelation."
+        },
+        {
+          "word": 7,
+          "arabic": "وَلَا",
+          "observation": "Wa-la7 joins the second negative alternative. Here aur na is a denial of the madness allegation, not a prohibition mat; the local base/note now state this."
+        },
+        {
+          "word": 8,
+          "arabic": "مَجْنُونٍ",
+          "observation": "Majnunin8 is the second rejected predicate. Diwane belongs only to8 and is kept within the opponents allegation being denied."
+        }
+      ],
+      "primarySourcesActuallyOpened": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura52-aya29.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura52-aya29.html"
+      ]
+    },
+    {
+      "ref": "53:57",
+      "status": "ACCEPTED_UNCHANGED",
+      "bodyWords": 2,
+      "arabic": [
+        "أَزِفَتِ",
+        "ٱلْـَٔازِفَةُ"
+      ],
+      "beforeResumedHindi": "क़यामत की घड़ी करीब आ गई।",
+      "finalHindi": "क़यामत की घड़ी करीब आ गई।",
+      "mainTranslationChangedInResumedPass": false,
+      "finalRowSha256": "f1a7d7546df74e60085890170a8ad31b5fbfaef97401cb87bc9e95d597e115f8",
+      "conclusion": "The approaching event is the Resurrection in Ibn Kathir and the immediate warning context53:55-58. Current qayamat ki ghari identifies the understood referent clearly, while the base of al-azifa preserves the literal approaching sense. No new source edit or calendar claim.",
+      "words": [
+        {
+          "word": 1,
+          "arabic": "أَزِفَتِ",
+          "observation": "Azifat1 is the completed-form approaching verb. The entire karib aa gai belongs to1; the noun should not steal gai."
+        },
+        {
+          "word": 2,
+          "arabic": "ٱلْـَٔازِفَةُ",
+          "observation": "Al-azifatu2 names the approaching event. Qayamat ki ghari is its contextual noun phrase; base karib aane wali and note explain the supplied event reference."
+        }
+      ],
+      "primarySourcesActuallyOpened": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura53-aya57.html"
+      ]
+    },
+    {
+      "ref": "56:1",
+      "status": "ACCEPTED_UNCHANGED",
+      "bodyWords": 3,
+      "arabic": [
+        "إِذَا",
+        "وَقَعَتِ",
+        "ٱلْوَاقِعَةُ"
+      ],
+      "beforeResumedHindi": "जब क़यामत की घड़ी आ जाएगी,",
+      "finalHindi": "जब क़यामत की घड़ी आ जाएगी,",
+      "mainTranslationChangedInResumedPass": false,
+      "finalRowSha256": "0a96fbaa8f102ec48c1701dd594aa854edb799e92a5cddfbd8f1fbf424416fbd",
+      "conclusion": "Read the opening, four-word prefatory Bismillah and1-4 event sequence. The natural future Hindi states the coming Resurrection and keeps the Arabic completed-form verb sense in the base/note. No new source edit.",
+      "words": [
+        {
+          "word": 1,
+          "arabic": "إِذَا",
+          "observation": "Idha1 introduces the temporal condition when. Jab is its separate target."
+        },
+        {
+          "word": 2,
+          "arabic": "وَقَعَتِ",
+          "observation": "Waqaat2 is completed-form occurrence in an assured coming event. The base ho gai/ghatit hui and context aa jaegi correctly distinguish literal form from future narration."
+        },
+        {
+          "word": 3,
+          "arabic": "ٱلْوَاقِعَةُ",
+          "observation": "Al-waqiatu3 names the event understood as Resurrection. The full qayamat ki ghari belongs to3 and is explained in its local note."
+        }
+      ],
+      "primarySourcesActuallyOpened": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya2.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura56-aya2.html"
+      ]
+    },
+    {
+      "ref": "56:2",
+      "status": "CORRECTED_AND_READ_BACK",
+      "bodyWords": 3,
+      "arabic": [
+        "لَيْسَ",
+        "لِوَقْعَتِهَا",
+        "كَاذِبَةٌ"
+      ],
+      "beforeResumedHindi": "उसके आने को कोई झुठलाने वाला नहीं होगा।",
+      "finalHindi": "उसके आने को कोई झुठलाने वाला नहीं होगा।",
+      "mainTranslationChangedInResumedPass": false,
+      "finalRowSha256": "fc4a999cf4d9f525f26a7d780683abe24d36185f9f41838b8211397c331039f0",
+      "conclusion": "The recovered no-denier reading is defensible, explicitly recorded from Thawri in Qurtubi, while the prior no-falsehood reading is also defensible and favored in the other opened sources. Preserved the current sentence and documented the choice instead of treating the earlier interpretation as an error. The base for laysa is now literal nahi hai with future context explained; kadhiba base/note now explicitly retain both falsehood and denier readings.",
+      "words": [
+        {
+          "word": 1,
+          "arabic": "لَيْسَ",
+          "observation": "Laysa1 is the negative copular verb. New base nahi hai differs appropriately from future contextual nahi hoga; the note links the future rendering to the coming Resurrection."
+        },
+        {
+          "word": 2,
+          "arabic": "لِوَقْعَتِهَا",
+          "observation": "Li-waqatiha2 relates the statement to the occurrence of that event, with feminine pronoun back to the Resurrection. Complete uske aane ko remains with2."
+        },
+        {
+          "word": 3,
+          "arabic": "كَاذِبَةٌ",
+          "observation": "Kadhibatun3 admits the abstract falsehood reading and a denier interpretation. Current koi jhuthlane wala is retained with explicit source support and both lexical possibilities in the base/note; koi is not transferred to laysa."
+        }
+      ],
+      "primarySourcesActuallyOpened": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya2.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura56-aya2.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya2.html",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura56-aya2.html"
+      ]
+    },
+    {
+      "ref": "56:81",
+      "status": "CORRECTED_AND_READ_BACK",
+      "bodyWords": 4,
+      "arabic": [
+        "أَفَبِهَٰذَا",
+        "ٱلْحَدِيثِ",
+        "أَنتُم",
+        "مُّدْهِنُونَ"
+      ],
+      "beforeResumedHindi": "फिर क्या तुम इस बात को हल्के में लेते हो?",
+      "finalHindi": "फिर क्या तुम इस बात को हल्के में लेते हो?",
+      "mainTranslationChangedInResumedPass": false,
+      "finalRowSha256": "1a788787223d8ff2a29caa3b4bd391b14fa2f76ea73d9f6c6c482fb779737fac",
+      "conclusion": "Read with the revealed Quran context79-82 and the archived Omari/Saheeh renderings. The indifferent/lightly-taken reading is acceptable; Qurtubi records lack of firmness in accepting the Quran and Ibn Kathir records denial. Preserved main Hindi and the alternative-reading note. Smoothed the awkward base halka baratne wale to dhil ya laparvahi baratne wale. The interrogative demonstrative and its bi relation own fir kya/is/ko; hadith here means the Quran message, not a separate later hadith report.",
+      "words": [
+        {
+          "word": 1,
+          "arabic": "أَفَبِهَٰذَا",
+          "observation": "A-fa-bi-hadha1 combines question, transition and demonstrative relation. Its complete target is the disjoint fir kya, is, and ko; the middle noun baat is excluded."
+        },
+        {
+          "word": 2,
+          "arabic": "ٱلْحَدِيثِ",
+          "observation": "Al-hadithi2 is the message just described, contextually the Quran. Baat stays solely with2; the note identifies the referent."
+        },
+        {
+          "word": 3,
+          "arabic": "أَنتُم",
+          "observation": "Antum3 is the explicit plural addressee. Tum is its sole Hindi target and base tum sab preserves plurality."
+        },
+        {
+          "word": 4,
+          "arabic": "مُّدْهِنُونَ",
+          "observation": "Mudhinuna4 names their lax/indifferent response in this chosen interpretation. The entire halke mein lete ho belongs to4. The base is made idiomatic and the denial alternative remains accurately attributed to Ibn Kathir."
+        }
+      ],
+      "primarySourcesActuallyOpened": [
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura56-aya81.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya81.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura56-aya81.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura56-aya81.html"
+      ]
+    }
+  ],
+  "newChangedRefs": [
+    "52:3",
+    "52:29",
+    "56:2",
+    "56:81"
+  ],
+  "newMainTranslationChangedRefs": [
+    "52:3",
+    "52:29"
+  ],
+  "sourceFiles": {
+    "source-vault/easy-hindi/surah-051.json": {
+      "beforeResumedSha256": "253c0b6a5ae09054da68349b944d7c95fd1d8c82ba614e17dd21694364e1b6b6",
+      "finalSha256": "253c0b6a5ae09054da68349b944d7c95fd1d8c82ba614e17dd21694364e1b6b6"
+    },
+    "source-vault/easy-hindi/surah-052.json": {
+      "beforeResumedSha256": "e5415702577b5f7257b4f90fdf72c84687b931ae00aa1b2f2c40ca7d67fb37b2",
+      "finalSha256": "ece13ecb0fb4973be008bad898f553825f8c91507d9abdd81553c79c565bd7b9"
+    },
+    "source-vault/easy-hindi/surah-053.json": {
+      "beforeResumedSha256": "83c131325abc605e05cf7a3bf73267b76fb1c9629bea944f6360d1263e408965",
+      "finalSha256": "83c131325abc605e05cf7a3bf73267b76fb1c9629bea944f6360d1263e408965"
+    },
+    "source-vault/easy-hindi/surah-056.json": {
+      "beforeResumedSha256": "1398fa5d89bb2b4310b7530ae1fa8b9d5304ab5984e7f30e379fa4d0a4118166",
+      "finalSha256": "751002ebd259b7fa59b1333a5c93983c181eee116413f7ef3cdae5ec26a81923"
+    }
+  },
+  "scopePreservation": {
+    "onlyNewChangedRows": [
+      "52:3",
+      "52:29",
+      "56:2",
+      "56:81"
+    ],
+    "otherOwnedFileRowsUnchanged": 263,
+    "source051IncludingMain1Through30WholeFileUnchanged": true,
+    "source053WholeFileUnchanged": true
+  },
+  "fixtures": {
+    "path": "/tmp/q2728-c-fixtures.json",
+    "sha256": "9825a5d00e3f9841c9aeb1ad30184264f54696d61ce7a712744f811b0322bff2",
+    "literalCases": 29,
+    "noteCases": 29,
+    "reverseCases": 37,
+    "everyAssignedArabicWordHasLiteralAndMeaningCase": true,
+    "everyAssignedArabicWordHasReverseCase": true,
+    "authorship": "All expected strings, word IDs and complete selection pieces manually specified from the independent Arabic/Hindi reading; no ownership export generated expected answers.",
+    "mergeInstructions": "For these seven refs, replace existing literal and note cases by (ref,word) with this complete set; this also consolidates the duplicate 52:3 word2 literal. Merge reverse cases by exact (ref,anchor,text,word), preserving other existing targets.",
+    "sharedFixtureFilesEdited": false
+  },
+  "validation": {
+    "status": "PASS",
+    "receipt": "/tmp/q2728-c-fixture-check.json",
+    "reproducer": "/tmp/q2728-c-check.py",
+    "checks": {
+      "sourceRows": 7,
+      "bodyWords": 29,
+      "literal": 58,
+      "note": 29,
+      "reverse": 74,
+      "runtimeExportWordFields": 87,
+      "groupLinks": 0,
+      "unownedMeaningfulHindi": 0,
+      "unchangedRowsWithinOwnedFiles": 263,
+      "changedRefs": [
+        "52:3",
+        "52:29",
+        "56:2",
+        "56:81"
+      ],
+      "source051WholeFileUnchanged": true
+    },
+    "noHeavyNativeOrBuildRun": true
+  },
+  "reusedPriorReview": {
+    "receipt": "/tmp/q2728-provenance-reuse.json",
+    "sha256": "6322d692cf6e7131bf8b503319184705bd7106eaafbd7452045047874d83b500",
+    "reproducer": "/tmp/q2728-provenance-check.py",
+    "matchingRecoveredRows": 494,
+    "totalRecoveredRows": 536,
+    "deltaRows": 42,
+    "priorBodyWords": 5146,
+    "priorOpeningWords": 60,
+    "statement": "This resumed seven-row pass does not claim to freshly reread all536 ayahs. The earlier536 per-ayah ledgers and stable494 row hashes support reuse. Parent/A cover the other35 changed rows."
+  },
+  "independentCrossReview": {
+    "reviewer": "/root/find_quran_repository",
+    "status": "PASS",
+    "scope": "All seven target refs/29 words and29 literal,29 note,37 reverse fixtures, plus nearby context",
+    "receipt": "/tmp/q2728-a-cross-c.json",
+    "sha256": "9ff9781bc2bd85fd1923444d552773a1989728000f156a491e2e3f7d32b1fb40"
+  },
+  "unresolvedFindings": [],
+  "limitations": [
+    "No runtime assets, shared fixture files, builders, native suites, commits or pushes were changed/run by this reviewer. Root integrates fixtures and executes final production gates."
+  ]
+}

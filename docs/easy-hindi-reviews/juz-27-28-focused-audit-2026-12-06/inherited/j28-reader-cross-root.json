@@ -1,0 +1,853 @@
+{
+  "reviewer": "reader_tests independent secondary review",
+  "juz": 28,
+  "status": "COMPLETE: all46 assigned root rows/917 body Arabic words independently second-read;14 refinements accepted/applied/re-read; native Juz28 run pending explicit final freeze",
+  "mode": "Read-only source review. Only scratch conclusions and hand-authored expectations written; no production/source/assets mutation and no native tests.",
+  "method": "Read bounded Arabic/Hindi/source-link and actual enrich/refine/expanded popup displays. Reason manually about every word, grammar, context, omitted constituents and each Hindi primary target; reopen primary grammar/tafsir as needed. Scripts only serialize authored expectations and validate exact text/ownership plus unchanged row snapshots.",
+  "assignedScope": "58:1–22;59:1–24 (46ayahs)",
+  "completedBatches": [
+    {
+      "scope": "58:1–4",
+      "reviewedAyahs": 4,
+      "arabicWords": 88
+    },
+    {
+      "scope": "58:5–7",
+      "reviewedAyahs": 3,
+      "arabicWords": 80
+    },
+    {
+      "scope": "58:8–10",
+      "reviewedAyahs": 3,
+      "arabicWords": 74
+    },
+    {
+      "scope": "58:11–13",
+      "reviewedAyahs": 3,
+      "arabicWords": 76
+    },
+    {
+      "scope": "58:14–18",
+      "reviewedAyahs": 5,
+      "arabicWords": 71
+    },
+    {
+      "scope": "58:19–22",
+      "reviewedAyahs": 4,
+      "arabicWords": 83
+    },
+    {
+      "scope": "59:1–6",
+      "reviewedAyahs": 6,
+      "arabicWords": 115
+    },
+    {
+      "scope": "59:7–9",
+      "reviewedAyahs": 3,
+      "arabicWords": 86
+    },
+    {
+      "scope": "59:10–12",
+      "reviewedAyahs": 3,
+      "arabicWords": 67
+    },
+    {
+      "scope": "59:13–15",
+      "reviewedAyahs": 3,
+      "arabicWords": 46
+    },
+    {
+      "scope": "59:16–18",
+      "reviewedAyahs": 3,
+      "arabicWords": 44
+    },
+    {
+      "scope": "59:19–21",
+      "reviewedAyahs": 3,
+      "arabicWords": 38
+    },
+    {
+      "scope": "59:22–24",
+      "reviewedAyahs": 3,
+      "arabicWords": 49
+    }
+  ],
+  "notYetReviewed": "None within assigned58:1–22 and59:1–24. No Juz29/30 source data opened. Common-opening jo/hai refinement is separately planned for the Juz29 special pass.",
+  "blockingSemanticOrPrimaryOwnerFindings": 0,
+  "findings": [
+    {
+      "id": "R28-01",
+      "ref": "58:7",
+      "severity": "forward_membership_refinement",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; changed segment and effective word30 popup re-read",
+      "observed": "Single hon in kam hon ya zyada originally only word26.",
+      "reason": "The finite Hindi auxiliary completes both coordinated alternatives.",
+      "resolution": "Keep hon primary26 and share with30; word30 context zyada / hon and note explain contribution. Main Hindi unchanged."
+    },
+    {
+      "id": "R28-02",
+      "ref": "58:7",
+      "severity": "individual_base_precision",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; effective word45 popup re-read",
+      "observed": "Bi-kull45 base previously included cheez, although the individual noun is shay46.",
+      "reason": "The explicit note itself separates cheez from bi+kull, so the lexical base should preserve that separation.",
+      "resolution": "Base changed to हर एक के बारे में; context हर / को and all primary owners unchanged."
+    },
+    {
+      "id": "R28-03",
+      "ref": "58:10",
+      "severity": "individual_base_and_syntax_note",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; effective word14 popup re-read",
+      "observed": "Wa-ala14 fallback base was और ही पर, the whole context rendering.",
+      "reason": "Hi expresses the fronted relation focus, not a separate lexical Arabic particle.",
+      "resolution": "Base और पर; context और ही पर; note explains the emphatic Hindi construction. Main and primary unchanged."
+    },
+    {
+      "id": "R28-04",
+      "ref": "58:10",
+      "severity": "joint_exception_primary_owner_precision",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; actual Hindi segments and effective word11/12 popups re-read",
+      "observed": "Ke in ijazat ke siva previously had primary12 bi-idhn.",
+      "reason": "Hindi ke siva forms a compound exception relation; maintain the chosen policy assigning its primary to illa while retaining the permission relation as a contributor.",
+      "resolution": "Ke primary11/shared12, siva11; base11 सिवा / केवल and context के सिवा; base12 इजाज़त से and context इजाज़त के; both notes explain the joint phrase. Main unchanged.",
+      "qualification": "This resolves a Hindi alignment convention; it is not asserted to be the only possible cross-language lexical analysis."
+    },
+    {
+      "id": "R28-05",
+      "ref": "58:14",
+      "severity": "learner_note_cleanup",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; effective word9 note re-read",
+      "observed": "The teacher note included जिन पहले बिना लिंक था, exposing an old technical linkage issue to readers.",
+      "reason": "A learner note should explain the relative and resumed pronoun, not implementation history.",
+      "resolution": "Removed the old-linkage clause; now explains जिन उन्हीं लोगों का परिचय जोड़ता है. Main, meaning and mappings unchanged."
+    },
+    {
+      "id": "R28-06",
+      "ref": "58:19",
+      "severity": "contextual_grammar_note",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; effective word14 note re-read",
+      "observed": "Hum→hi used a generic multiple-people pronoun note without explaining the contextual emphasis.",
+      "reason": "QAC identifies hum as a separating/emphatic pronoun in this construction.",
+      "resolution": "Retain base वे/context ही and mappings; add explicit emphasis note."
+    },
+    {
+      "id": "R28-07",
+      "ref": "58:22",
+      "severity": "contextual_grammar_note",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; effective word50 note re-read",
+      "observed": "Hum→hi used a generic multiple-people pronoun note without explaining the contextual emphasis.",
+      "reason": "QAC directly identifies hum as a separating/emphatic pronoun.",
+      "resolution": "Retain base वे/context ही and mappings; add explicit emphasis note."
+    },
+    {
+      "id": "R28-08",
+      "ref": "59:2",
+      "severity": "lexical_case_distinction",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; source and effective word18 re-read",
+      "observed": "Anna-hum18 base meaning had inherited the Hindi object-case unhen rather than its own Arabic they constituent.",
+      "reason": "Anna introduces a nominal clause; its hum is the people whose fortresses were expected to protect them. Hindi case conversion is legitimate in context but should not replace the lexical base.",
+      "resolution": "Base कि वे, contextual कि उन्हें, and note explains shared case-converted pronoun with maniatu-hum19; primary unhen remains19."
+    },
+    {
+      "id": "R28-09",
+      "ref": "59:6",
+      "severity": "hindi_fluency",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; complete sentence and word11 popup re-read",
+      "observed": "The Hindi negative used कोई घोड़े नहीं दौड़ाए, with awkward singular-indefinite and plural agreement.",
+      "reason": "Natural Hindi expresses no horse at all as कोई घोड़ा नहीं दौड़ाया; Arabic khayl remains a collective horses noun.",
+      "resolution": "Main and word8 use singular घोड़ा/दौड़ाया; word11 retains base घोड़े, contextual घोड़ा, and a collective-versus-Hindi-negative-number note."
+    },
+    {
+      "id": "R28-10",
+      "ref": "59:6",
+      "severity": "summary_subject_clarity",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; teacherSummary re-read",
+      "observed": "Summary उन्होंने could be read as the immediately discussed dispossessed people rather than the believers addressed by awjaftum.",
+      "reason": "The Arabic explicitly addresses the recipients who did not charge with horses or camels.",
+      "resolution": "Summary names ईमान वालों ने to remove referential ambiguity."
+    },
+    {
+      "id": "R28-11",
+      "ref": "59:2",
+      "severity": "contextual_relation_note",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; final word21 source note re-read",
+      "observed": "Protection min21 used the generic origin/location/partitive note.",
+      "reason": "Here min-Allah attaches to the expected protection of their fortresses: protection from divine seizure, not a subset or place of origin.",
+      "resolution": "Base/context से and a specific note about the mistaken expectation that their fortresses would protect them from Allah's grip."
+    },
+    {
+      "id": "R28-12",
+      "ref": "59:7",
+      "severity": "contextual_relation_note",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; final effective word4 popup re-read",
+      "observed": "Ala4 had a generic par/ke-zimme note despite contextual recipient ko under the property-giving verb.",
+      "reason": "The sentence identifies the messenger receiving the property, as in the immediately preceding verse.",
+      "resolution": "Keep base पर/context को and all spans; add the recipient-specific Hindi case note."
+    },
+    {
+      "id": "R28-13",
+      "ref": "59:9",
+      "severity": "lexical_context_distinction",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; final effective word16 popup re-read",
+      "observed": "Mimma16 used the discontinuous Hindi pieces जो उसके बारे में as an unexplained lexical base.",
+      "reason": "The base should disclose min+ma while the context explains concern about the received share and the split Hindi relative construction.",
+      "resolution": "Base उससे जो / जो कुछ उससे, context जो / उसके बारे में, with explicit min+ma and context note; main and spans unchanged."
+    },
+    {
+      "id": "R28-14",
+      "ref": "59:19",
+      "severity": "hindi_causative_clarity",
+      "status": "ACCEPTED_AND_FIXED_BY_PARENT; entire revised source and effective popups re-read",
+      "observed": "उन्हें ख़ुद अपना आप भुला दिया was awkward everyday Hindi and left causative agency less clear.",
+      "reason": "Form-IV ansa makes them forget; anfusahum is their self. The Hindi must clearly preserve both rather than suggest that God forgot them.",
+      "resolution": "Main तो उसने उन्हें ऐसा बना दिया कि वे ख़ुद को ही भूल गए; word6 owns cause plus forgetting and7 owns ख़ुद को ही. Tabari-based duty/self-benefit context remains qualified in the note and summary."
+    }
+  ],
+  "rows": [
+    {
+      "ref": "58:1",
+      "status": "accepted",
+      "conclusion": "All18 Arabic words, each Hindi segment and actual enriched popup read. Feminine allati correctly identifies the woman without inserting a personal name; tujadiluka addresses the Messenger, fi marks the topic, ila the recipient of complaint rather than its target of blame. Zawjiha is her husband and tahawurakuma is the dialogue of the woman and Messenger. The final Hindi hai is shared by hearing/seeing while its primary owner remains basir18. No material correction found.",
+      "rowSha256AtCapture": "a97af9dceb4933b00f7a83e614fdda911063aa026f22b69bcc0642028f326d60",
+      "fullAyahEasyAtCapture": "यक़ीनन अल्लाह ने उस औरत की बात सुन ली जो अपने पति के बारे में तुमसे बहस करती है और अल्लाह से शिकायत करती है। और अल्लाह तुम दोनों की बातचीत सुन रहा है। बेशक अल्लाह सब सुनने वाला, सब देखने वाला है।",
+      "sources": [
+        "tabari58_1"
+      ]
+    },
+    {
+      "ref": "58:2",
+      "status": "accepted",
+      "conclusion": "All23 words and effective popups read. The main zihar rendering denotes a declaration of marital prohibition, with its back/mother wording and historical specificity explained in the note. Min4 correctly owns ko separately from wives5; ma6 negates motherhood. In9 is negative, not conditional, and works with illa11 to express restriction. To has primary9, sirf primary11, each shares the other contributor. Min17 classifies the utterance and shares baat with noun18, whose primary ownership is retained. Repeated emphasis and pronoun are shared14/15; the final divine-attribute copula is shared22/23 with primary23. No material correction found.",
+      "rowSha256AtCapture": "4805180e1b4623c9eca15b5b92fa91bda1d5ef16e49fe6fe46db8546c05fe906",
+      "fullAyahEasyAtCapture": "तुममें से जो लोग अपनी बीवियों को अपने लिए माँ की तरह हराम कह देते हैं, वे उनकी माँएँ नहीं हैं। उनकी माँएँ तो सिर्फ़ वे हैं जिन्होंने उन्हें जन्म दिया है। और बेशक वे एक बुरी और झूठी बात कहते हैं। और बेशक अल्लाह बहुत माफ़ करने वाला, बहुत बख़्शने वाला है।",
+      "sources": [
+        "katheer58_2",
+        "qac58_2"
+      ]
+    },
+    {
+      "ref": "58:3",
+      "status": "accepted",
+      "conclusion": "All21 words and effective popups read. Tabari supports returning from the self-imposed prohibition and records grammatical/interpretive alternatives, so the qualified note is accurate. Li-ma7 owns baat-se, qalu8 the earlier speaking, and the implied duty belongs to nominal tahrir9. Raqaba is a whole enslaved person through the neck expression. Min11/qabl12/an13 retain separate se/pahle/is-ki targets. Yatamassa14 has dual reciprocal force and a contextual intimacy note. Dhalikum15 supplies the understood instruction; bima19 owns relative jo/uski, tamalun20 owns second-person plural action. No material correction found.",
+      "rowSha256AtCapture": "cf35aa318d3ad6f402bae5cb4074e55c9231f5236d14bbdfe7b0ec43afd51c12",
+      "fullAyahEasyAtCapture": "और जो लोग अपनी बीवियों को अपने लिए माँ की तरह हराम कह दें, फिर अपनी कही बात से लौटें, तो इससे पहले कि वे दोनों एक-दूसरे को छुएँ, एक ग़ुलाम आज़ाद करना होगा। यह हुक्म है; इससे तुम्हें सीख दी जाती है। और अल्लाह तुम जो करते हो उसकी पूरी खबर रखता है।",
+      "sources": [
+        "tabari58_3",
+        "qac58_3"
+      ]
+    },
+    {
+      "ref": "58:4",
+      "status": "accepted",
+      "conclusion": "All26 words and effective popups read. The unexpressed object of find is recoverable from the preceding emancipation duty; Saadi explicitly includes inability to obtain the person or means. The consecutive two-month fast and sixty poor recipients retain exact number and ordered inability conditions. Sawm and itam are nominal obligations with an understood predicate, correctly expressed as Hindi directions. Min7/qabl8/an9 remain separate. Purpose belongs to li-tuminu18; the shared par stays primarily on bi-Allah19 and secondarily on coordinated Rasul20. No material correction found.",
+      "rowSha256AtCapture": "c09641336713775c39fde24387378e45be7f5e16c2956b4ab717f734f3197493",
+      "fullAyahEasyAtCapture": "फिर जिसे ग़ुलाम मिल न सके, वह इससे पहले कि वे दोनों एक-दूसरे को छुएँ, लगातार दो महीने रोज़े रखे। फिर जो इसकी ताक़त न रखे, वह साठ ग़रीबों को खाना खिलाए। यह इसलिए है कि तुम अल्लाह और उसके रसूल पर ईमान रखो। और ये अल्लाह की तय की हुई हदें हैं। और इनकार करने वालों के लिए दर्दनाक सज़ा है।",
+      "sources": [
+        "saadi58_4",
+        "qac58_4"
+      ]
+    },
+    {
+      "ref": "58:5",
+      "status": "accepted",
+      "conclusion": "All18 Arabic words, Hindi targets and effective popups read. Qurtubi explicitly records prospective certainty expressed in the past form kubitu, so the current future main and past lexical base plus qualified note are supported. Allah4 and Rasul5 share Hindi ka with primary5; relative9 owns ve-log and jo, min10 owns se, qablihim11 owns un and pahle-the. No new issue found.",
+      "rowSha256AtCapture": "777cdfe4b4bb80c5b7dffa62c43495bfd5021fb9c1190f474bf12fccf85c17a6",
+      "fullAyahEasyAtCapture": "बेशक जो लोग अल्लाह और उसके रसूल का विरोध करते हैं, बेइज़्ज़त किए जाएँगे, जैसे वे लोग बेइज़्ज़त किए गए जो उनसे पहले थे। और यक़ीनन हमने साफ़ आयतें उतारी हैं। और इनकार करने वालों के लिए बेइज़्ज़ती की सज़ा है।",
+      "sources": [
+        "qortubi58_5"
+      ]
+    },
+    {
+      "ref": "58:6",
+      "status": "accepted",
+      "conclusion": "All15 Arabic words and effective popups read. The object suffix in yabathuhum2 owns un and primary ko; jami4 owns sab and shares ko without stealing the primary verb-object selection. Bima6 owns the relative object vah-sab/jo, not the verb of informing. Ahsa8 conveys exhaustive preserved accounting of deeds forgotten by their actors; Saadi supports this distinction. Pronouns in ahsahu and nasuhu each return to those deeds. No new issue found.",
+      "rowSha256AtCapture": "82397d8c0a0a8782e029511a0f1e7895cdad30e4c652b5e43d99e857387906c9",
+      "fullAyahEasyAtCapture": "जिस दिन अल्लाह उन सबको उठाएगा, फिर उन्हें वह सब बताएगा जो उन्होंने किया था। अल्लाह ने उसे गिन रखा है और वे उसे भूल गए। और अल्लाह हर चीज़ पर गवाह है।",
+      "sources": [
+        "saadi58_6"
+      ]
+    },
+    {
+      "ref": "58:7",
+      "status": "accepted",
+      "conclusion": "All47 Arabic words, every Hindi segment and effective popup read. QAC confirms complete yakun13, supplementary min14, genitive numeral16 and the negative/restrictive sequence; Tabari explains the omitted five-person conversation and knowledge/surveillance framing. Negative ma12 plus illa17 yield universal jab-bhi, and wala20 plus illa22 repeat it. The shared har-hal-mein belongs to negative25/29 and restrictive31; primary remains31. Each comparison/wherever constituent has its own owner. Two refinements accepted and re-read: the one hon after kam is shared26+30 (primary26), and bi-kull45 base is now har-ek-ke-bare-mein, leaving shay46 individual. No main translation or reverse-primary correction required.",
+      "rowSha256AtCapture": "55db7ef212c46934a6453ee885d7985eff8e7a08f80ad6e180397d7867c93bdb",
+      "fullAyahEasyAtCapture": "क्या तुमने नहीं देखा कि अल्लाह जो कुछ आसमानों में है और जो कुछ ज़मीन में है, जानता है? जब भी तीन लोगों की कोई छिपी बातचीत होती है, वह उनका चौथा होता है; और जब भी पाँच लोगों की होती है, वह उनका छठा होता है। इससे कम हों या ज़्यादा, हर हाल में वह उनके साथ है, वे जहाँ कहीं भी हों। फिर क़यामत के दिन वह उन्हें वह सब बताएगा जो उन्होंने किया। बेशक अल्लाह हर चीज़ को खूब जानता है।",
+      "sources": [
+        "tabari58_7",
+        "qac58_7"
+      ]
+    },
+    {
+      "ref": "58:8",
+      "status": "accepted",
+      "conclusion": "All38 words and actual popups read. Hostile private counsel and the deliberately altered greeting are contextually distinguished from ordinary greeting; Ibn Kathir supports the word-changing and inward challenge notes. Ila3 owns ko, relative4 shares jinhen with passive5, li-ma10 and anhu12 share jis but se stays12. One common topic postposition belongs primarily to bi-ithm14 and is shared by coordinated15/16. The explicit ve has the finite plural subjects19/20/26 as contributors. Bima21 and resumptive bihi24 share jin, but se is primary24. Inner selves28 are not literal anatomical hearts; lawla29 is a challenging why-not question. No new correction found.",
+      "rowSha256AtCapture": "f1221a9be455c16da8e04ec563d52f55297673ee519efebe99fefdfd4e738a0f",
+      "fullAyahEasyAtCapture": "क्या तुमने उन लोगों को नहीं देखा जिन्हें छिपकर सलाह करने से रोका गया था, फिर जिस बात से उन्हें रोका गया था, वे उसी पर लौट आते हैं? और वे गुनाह, ज़्यादती और रसूल की नाफ़रमानी के बारे में छिपकर सलाह करते हैं। और जब वे तुम्हारे पास आते हैं, ऐसे शब्दों से तुम्हें सलाम कहते हैं जिनसे अल्लाह ने तुम्हें सलाम नहीं कहा। और अपने दिलों में कहते हैं, “जो कुछ हम कहते हैं उस पर अल्लाह हमें सज़ा क्यों नहीं देता?” उनके लिए जहन्नम काफ़ी है। वे उसी में जलेंगे। तो कितनी बुरी लौटने की जगह है!",
+      "sources": [
+        "katheer58_8"
+      ]
+    },
+    {
+      "ref": "58:9",
+      "status": "accepted",
+      "conclusion": "All19 words and actual popups read. Good private counsel is positively retained in contrast with sinful counsel, so there is no universal prohibition of private conversation. Faithful-relative and verb remain individually mapped. Common topic ki primary8 is shared9/10; the second ki primary13 is shared14. The directional resumptive ilaihi18 owns ke-samne and shares jis with relative17; the passive gathering is second-person plural. No new correction found.",
+      "rowSha256AtCapture": "286887ba343d195ac17679c88cbc0ee4a42aa78fca03aee7bfb325358b2e77fe",
+      "fullAyahEasyAtCapture": "ऐ ईमान वालो! जब तुम छिपकर आपस में बात करो, तो गुनाह, ज़्यादती और रसूल की नाफ़रमानी की बात मत करो। और भलाई और अल्लाह से डरने की बात करो। और अल्लाह से डरो जिसके सामने तुम जमा किए जाओगे।",
+      "sources": [
+        "qac58_9"
+      ]
+    },
+    {
+      "ref": "58:10",
+      "status": "accepted",
+      "conclusion": "All17 words and actual popups read; changed fields re-read after acceptance. Aisi belongs to definite/contextually specified bad counsel2, purpose with an explicit he belongs5, and the later he is the understood subject of laysa8 rather than hum in harmful-participle9. QAC directly supports the laysa-subject and supplementary bi construction. Saadi supports the counsel-specific scope and permission qualification. Accepted precision changes retain all main Hindi: wa-ala14 now has lexical and-on with a fronting-emphasis note; the ke of Hindi ke-siva is primary illa11, shared with bi-idhn12, whose literal base is permission-by. This primary choice is an explicit alignment convention for the joint phrase, not a claim of a one-to-one dictionary identity.",
+      "rowSha256AtCapture": "0cb11b606619ea0ddb73397f58109260ad6799d754d15f4265bfb406be01a279",
+      "fullAyahEasyAtCapture": "ऐसी छिपी बातें बस शैतान की ओर से होती हैं, ताकि वह ईमान वालों को दुखी करे। और अल्लाह की इजाज़त के सिवा वह उनका कुछ भी नुक़सान नहीं कर सकता। और ईमान वालों को अल्लाह ही पर भरोसा रखना चाहिए।",
+      "sources": [
+        "saadi58_10",
+        "qac58_10"
+      ]
+    },
+    {
+      "ref": "58:11",
+      "status": "accepted",
+      "conclusion": "All30 words and actual popups read. Plural gatherings, the order to make room and rise, the reward of expansion and raised ranks are retained; Ibn Kathir supports the expansion/ease note. Lakum6 is naturally tumse with passive saying, distinct from later beneficiary lakum13. Relative20 owns un-logon-ke/jo, relative23 owns the second group and shares jinhen with passive utu24. Bima28 and tamalun29 remain individual relative/action contributions. No new correction found.",
+      "rowSha256AtCapture": "d1c3e5d19aa1c9ba1138e7c7fe655a88a255e98a3e6faa4a96fadcdd4ce572f7",
+      "fullAyahEasyAtCapture": "ऐ ईमान वालो! जब तुमसे कहा जाए, “बैठकों में जगह बनाओ,” तो जगह बना दो। अल्लाह तुम्हारे लिए खुली जगह बनाएगा। और जब कहा जाए, “उठो,” तो उठ जाओ। अल्लाह तुममें से उन लोगों के दर्जे ऊँचे करेगा जो ईमान लाए और उन लोगों के जिन्हें इल्म दिया गया। और अल्लाह तुम जो करते हो उसकी पूरी खबर रखता है।",
+      "sources": [
+        "katheer58_11"
+      ]
+    },
+    {
+      "ref": "58:12",
+      "status": "accepted",
+      "conclusion": "All22 words and actual popups read. Bayna8 and dual yaday9 keep their individual basic meanings and share the temporal idiom se-pahle, whose primary is8. Charity is explicitly contextualized with the following verse; Tabari supports the prior private-conversation instruction and absence of means as the omitted object of find18. Both paired predicate endings share their one Hindi copula with primary15 and22 respectively. No new correction found.",
+      "rowSha256AtCapture": "e0121414c8c18018e31a469fbe134a143dfabcc3baae7d13ef6a77abbe32dc98",
+      "fullAyahEasyAtCapture": "ऐ ईमान वालो! जब रसूल से अकेले में बात करो, तो अपनी बात से पहले कुछ सदक़ा दे दो। यह तुम्हारे लिए बेहतर और ज़्यादा पाकीज़ा है। फिर अगर तुम्हें कुछ न मिले, तो बेशक अल्लाह बहुत बख़्शने वाला, बहुत रहम करने वाला है।",
+      "sources": [
+        "tabari58_12"
+      ]
+    },
+    {
+      "ref": "58:13",
+      "status": "accepted",
+      "conclusion": "All24 words and actual popups read. Tabari supports the apprehension about financial hardship and later easing of the prior charity condition. QAC parses an-tuqaddimu as a nominalized action with an omitted preposition, supporting separate Hindi dene3/se2. One explicit tum has both apprehension1 and giving3 contributors; bayna4/yaday5 retain distinct literal meanings with shared idiom. Divine taba11 denotes gracious turning/forgiveness, alaykum13 maps to the recipient tumhen, and the duties of prayer, charity and obedience remain distinct. Bima23 versus tamalun24 is precise. No new correction found.",
+      "rowSha256AtCapture": "9763a539a7ac2acf633810bb1ecac9c1954fec4082ec82c7da320ad61fc0b498",
+      "fullAyahEasyAtCapture": "क्या तुम अपनी निजी बातचीत से पहले सदक़े देने से डर गए? फिर जब तुमने ऐसा नहीं किया और अल्लाह ने तुम्हें माफ़ कर दिया, तो नमाज़ क़ायम करो, और ज़कात दो, और अल्लाह और उसके रसूल का हुक्म मानो। और अल्लाह तुम जो करते हो उसकी पूरी खबर रखता है।",
+      "sources": [
+        "tabari58_13",
+        "qac58_13"
+      ]
+    },
+    {
+      "ref": "58:14",
+      "status": "accepted",
+      "conclusion": "All19 words and effective popups read. QAC confirms the anger clause qualifies qawm, the neither-group clause is circumstantial to the alliance-takers, and wa-hum-yalamun is the oath-takers simultaneous knowing state. The joint jante-bujhte correctly shares18/19 with primary19. Alayhim9 owns jin-par without an orphan relative. Its note previously exposed old linkage implementation history; parent removed that and the grammar-only final note was re-read.",
+      "rowSha256AtCapture": "ec7b2e82215fab1f418b430021545aad550e9298e2b35c5efcb822a82c977dbf",
+      "fullAyahEasyAtCapture": "क्या तुमने उन लोगों को नहीं देखा जिन्होंने ऐसे लोगों से दोस्ती की जिन पर अल्लाह का ग़ज़ब हुआ? वे तुममें से नहीं हैं और न उनमें से। और जानते-बूझते झूठ पर क़समें खाते हैं।",
+      "sources": [
+        "qac58_14"
+      ]
+    },
+    {
+      "ref": "58:15",
+      "status": "accepted",
+      "conclusion": "All10 words and effective popups read. Prepared severe punishment is distinct from the emphatic condemnation of earlier deeds. The explicit ve is contributed by inna-hum6, kanu9 and yamalun10; its primary6 is consistent. Past the belongs only to kanu9; yamalun10 retains its individual action meaning. No new correction found.",
+      "rowSha256AtCapture": "7c621e10a0e39e15c25c7324f4f83e5b354f3942c178bf6710bc1a7f29b5ebec",
+      "fullAyahEasyAtCapture": "अल्लाह ने उनके लिए सख़्त सज़ा तैयार कर रखी है। बेशक जो वे करते थे, बहुत बुरा था।",
+      "sources": []
+    },
+    {
+      "ref": "58:16",
+      "status": "accepted",
+      "conclusion": "All10 words and effective popups read. Ayman denotes oaths, not faith or right hands here; junna is protective cover rather than paradise. Inferred logon-ko belongs to transitive sadda4, and Ibn Kathir explicitly describes others being turned away by their deception. Shared unhone1/4 retains primary1; road6 and source-se5 remain distinct. No new correction found.",
+      "rowSha256AtCapture": "f32bb98c997ad98986e5dae0cd963fcf5c2d71d4240d1abb64d1c628ffd598f6",
+      "fullAyahEasyAtCapture": "उन्होंने अपनी क़समों को ढाल बना लिया, फिर लोगों को अल्लाह की राह से रोका। तो उनके लिए बेइज़्ज़ती की सज़ा है।",
+      "sources": [
+        "katheer58_16"
+      ]
+    },
+    {
+      "ref": "58:17",
+      "status": "accepted",
+      "conclusion": "All15 words and effective popups read. Wealth and offspring cannot avail against the divine punishment; the note prevents comparison language implying a rival power. Anhum3 is the beneficiary/object relation, min7 the protection-against relation. Ashab11 correctly owns the residence relation and Hindi men-rahnay-wale-hain, while fire12 remains separate; enduring residence15 and location14 are distinct. No new correction found.",
+      "rowSha256AtCapture": "d5a7a2e1b80d0622afad6c5400a0bfd7b5c0fff0950b02e8d63cc2ebf3cf566c",
+      "fullAyahEasyAtCapture": "अल्लाह के मुक़ाबले उनका माल उनके कुछ भी काम नहीं आएगा और न उनकी औलाद। वे आग में रहने वाले हैं। वे उसी में हमेशा रहेंगे।",
+      "sources": []
+    },
+    {
+      "ref": "58:18",
+      "status": "accepted",
+      "conclusion": "All17 words and effective popups read. The revival object pronoun2 and totality4 share ko with primary2. One explicit ve is common to swearing5/8 and thinking10; the later ki-ve11 is separate. Ibn Kathir supports their imagined benefit from false oaths; Tabari also records presumed truth, so kisi-sahare is a contextual interpretation with the retained literal any-thing base13. Inna-hum15 and emphatic hum16 share vahi with primary16. No new correction found.",
+      "rowSha256AtCapture": "1a212148f61f1146e952ae83064e98414f190cc4097c17569ef24132934ddfee",
+      "fullAyahEasyAtCapture": "जिस दिन अल्लाह उन सबको उठाएगा, तो वे उसके सामने क़समें खाएँगे जैसे तुम्हारे सामने क़समें खाते हैं, और समझेंगे कि वे किसी सहारे पर हैं। सुन लो! बेशक वही झूठे हैं।",
+      "sources": [
+        "tabari58_18",
+        "katheer58_18"
+      ]
+    },
+    {
+      "ref": "58:19",
+      "status": "accepted",
+      "conclusion": "All15 words and effective popups read. Istaḥwadha is mastery/control; the ensuing forgetting is causative, with them-object in ansahum4 and remembrance5/name6 separately linked. Hizb can naturally be giroh in the hostile-group context. The emphasis hi primary14 is correct; its generic pronoun note was replaced after our observation with an explicit emphasis explanation, re-read. QAC directly identifies hum as a separating/emphatic pronoun.",
+      "rowSha256AtCapture": "d2b7925a6a25c98ddb6ccbd1b1ffdeb78d42005db6c544f6505fdf959fe472c3",
+      "fullAyahEasyAtCapture": "शैतान ने उन पर क़ाबू पा लिया और उन्हें अल्लाह की याद भुला दी। यही शैतान का गिरोह है। सुन लो! बेशक शैतान का गिरोह ही नुक़सान उठाने वाला है।",
+      "sources": [
+        "qac58_19"
+      ]
+    },
+    {
+      "ref": "58:20",
+      "status": "accepted",
+      "conclusion": "All8 words and effective popups read. The opponents of Allah and His Messenger are among the lowest/humiliated; the superlative is retained. Common genitive ka primary5 is shared4; fi7 supplies men-hain and adhallin8 the described people. No new correction found.",
+      "rowSha256AtCapture": "44c182c6bdcaf792ef0ed72393abc1a398ba7826bb25543477222fc3a5c859b8",
+      "fullAyahEasyAtCapture": "बेशक जो लोग अल्लाह और उसके रसूल का विरोध करते हैं, वे सबसे बेइज़्ज़त लोगों में हैं।",
+      "sources": []
+    },
+    {
+      "ref": "58:21",
+      "status": "accepted",
+      "conclusion": "All9 words and effective popups read. Kataba denotes a fixed decree as explained by Ibn Kathir. The emphatic first-person victory verb3 retains its singular lexical base while Hindi uses plural with the coordinated messengers. Explicit main4 is primary and shared with3. The one final hai is shared by qawi8/aziz9 with primary9. No new correction found.",
+      "rowSha256AtCapture": "093b57fd912901fbfa34cca6cff18986d427ee399f54d191a4a0c3311e04b3f4",
+      "fullAyahEasyAtCapture": "अल्लाह ने लिख दिया है, “मैं और मेरे रसूल ज़रूर जीतेंगे।” बेशक अल्लाह ताक़त वाला, सब पर भारी है।",
+      "sources": [
+        "katheer58_21"
+      ]
+    },
+    {
+      "ref": "58:22",
+      "status": "accepted",
+      "conclusion": "All51 words and effective popups read. QAC distinguishes the believing descriptor from the affection proposition; the Hindi shared jo4/8 and joining aur8 faithfully express their joint incompatibility in this context. Bi5 owns common par shared6; the repeated kinship suffixes share unke15/17/19, while clan21 has its own pronoun. Kataba23 and ayyadahum27 share usne with primary23. Baghawi directly supports help-from-Him for bi-ruh28/minhu29; the base retains ruh and the note qualifies alternate interpretations, so no exclusive lexical equivalence is claimed. Gardens, their underneath relation34, min33, and reciprocal pleasure38/41 remain distinct. Hizb is neutral dal. Hum50 keeps hi primary; its new emphasis-specific note was re-read and is supported by QAC.",
+      "rowSha256AtCapture": "d741e6c876505632538a829595ee8788f69c21082c06d76e64ce044c317a3d6c",
+      "fullAyahEasyAtCapture": "तुम ऐसे लोग नहीं पाओगे जो अल्लाह और आख़िरत के दिन पर ईमान रखते हों और उनसे लगाव रखें जो अल्लाह और उसके रसूल का विरोध करते हैं, चाहे वे उनके बाप या बेटे या भाई या उनके ख़ानदान के लोग हों। यही वे लोग हैं जिनके दिलों में उसने ईमान लिख दिया है और अपनी ओर से मदद देकर उन्हें मज़बूत किया है। और वह उन्हें ऐसी जन्नतों में दाख़िल करेगा जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे। अल्लाह उनसे ख़ुश है और वे उससे ख़ुश हैं। यही अल्लाह का दल है। सुन लो! बेशक अल्लाह का दल ही कामयाब होने वाला है।",
+      "sources": [
+        "baghawi58_22",
+        "tabari58_22",
+        "katheer58_22",
+        "qac58_22"
+      ]
+    },
+    {
+      "ref": "59:1",
+      "status": "accepted",
+      "conclusion": "All11 Arabic words, the Hindi sentence, individual link owners and effective popups read. The completed-action tasbih construction is valid; li-Allah2 owns the Hindi possessive ki, separate fi4/7 own their respective location-and-existence phrases. Aziz10 and Hakim11 share the final copula with primary11. No unresolved semantic or primary-owner defect found.",
+      "rowSha256AtCapture": "562cfd2a85888295219eeb70d6c9130c691138dbff639f5e470af46cbe04f788",
+      "fullAyahEasyAtCapture": "जो कुछ आसमानों में है और जो कुछ ज़मीन में है, अल्लाह की पाकी बयान कर चुका है। और वह सब पर भारी, हिकमत वाला है।",
+      "sources": []
+    },
+    {
+      "ref": "59:2",
+      "status": "accepted",
+      "conclusion": "All40 Arabic words and effective popups read. Li-awwal11 is temporal, while hashr12 retains the gathering noun; the Banu-Nadir context note clarifies the literal phrase without fixing an unexpressed subsequent sequence. Relative subjects2/3 and4/5 are shared accurately. Anna-hum18 now keeps lexical they while the Hindi case-converted unhen is jointly linked to the object suffix of maniatu-hum19, primary19. Protection min21 now has the specific from-God's-grip note instead of the unrelated generic partitive note. Fa-atahum23 and the unexpected-direction min25/haythu26/lam27/yahtasibu28 construction are individually distinct, including the negative and past auxiliary. The two hands share the final se with primarybi35; vocative/possessor39 and perceptive absar40 remain distinct. Re-read accepted changes to18 and21; no unresolved defect.",
+      "rowSha256AtCapture": "d9e4f544e108a893f896305f54d6956bcba1798037e29d02406657d5dea0b5f3",
+      "fullAyahEasyAtCapture": "वही है जिसने किताब वालों में से उन लोगों को जिन्होंने इनकार किया, पहले जमावड़े के वक़्त उनके घरों से निकाला। तुमने सोचा भी नहीं था कि वे निकलेंगे, और उन्होंने समझा कि उन्हें उनके क़िले अल्लाह से बचा लेंगे। फिर अल्लाह ने उन्हें ऐसी तरफ़ से आ घेरा जिसका उन्हें अंदाज़ा भी न था। और उसने उनके दिलों में डर डाल दिया। वे अपने घरों को अपने हाथों और ईमान वालों के हाथों से उजाड़ रहे थे। तो सीख लो, ऐ देखने-समझने वालो!",
+      "sources": [
+        "tabari59_2",
+        "saadi59_2",
+        "qac59_2"
+      ]
+    },
+    {
+      "ref": "59:3",
+      "status": "accepted",
+      "conclusion": "All14 words and effective popups read. Wa-lawla1 expresses counterfactual non-occurrence, not a why-not challenge; an2 supplies the nominalized yeh/ki and kataba3 the already-decreed expulsion. Jalaa6 is clarified as removal from homes/region, without imposing a modern-state meaning. The result verb7 carries the understood divine subject and emphatic punishment. The afterlife sentence is independent of the counterfactual condition. Hindi target ownership preserves these clause boundaries.",
+      "rowSha256AtCapture": "48c99645e61284b37d56a0affdd7e35d950cd27ed0301f6ed530f230bc8f1e37",
+      "fullAyahEasyAtCapture": "और अगर यह न होता कि अल्लाह ने उनके लिए देश से निकाला जाना लिख दिया था, तो वह दुनिया में ही उन्हें ज़रूर सज़ा देता। और उनके लिए आख़िरत में आग की सज़ा है।",
+      "sources": [
+        "qac59_3"
+      ]
+    },
+    {
+      "ref": "59:4",
+      "status": "accepted",
+      "conclusion": "All12 words and effective popups read. Bi-anna-hum2 supplies the causal isliye hai ki and jointly owns unhone with shaqqou3, primary2. The common possessive ka is linked to both divine and messenger objects4/5 with primary5. The punishment noun12 owns saza dene mein, while the severity adjective11 remains distinct. No unresolved semantic or primary-owner defect.",
+      "rowSha256AtCapture": "793c123f090b2533223887e4eb2f36011149e38fe9c08a8a71c38face4e59124",
+      "fullAyahEasyAtCapture": "यह इसलिए है कि उन्होंने अल्लाह और उसके रसूल का विरोध किया। और जो अल्लाह का विरोध करे, तो बेशक अल्लाह सज़ा देने में बहुत सख़्त है।",
+      "sources": []
+    },
+    {
+      "ref": "59:5",
+      "status": "accepted",
+      "conclusion": "All13 words and effective popups read. The palms nounlina4 and partitivemin3 remain separate. Relative ma1 and second alternative verb6 share jo, and cutting2/leaving6 share tumne, preserving both options. Fabi-idhn10 refers back to the understood action rather than introducing a person; the Allah possessive remains11. The purpose clause12 carries the understood divine subject. Ibn Kathir supports the palms sense with qualified variety alternatives; the note does not present the variants as consensus. No unresolved defect.",
+      "rowSha256AtCapture": "f377aa8a515efd7dc879c2dd7573cdc171eb3a3d0af3c78275d02fd19ed10c93",
+      "fullAyahEasyAtCapture": "खजूर के पेड़ों में से जो तुमने काटे या उनकी जड़ों पर खड़े छोड़ दिए, वह अल्लाह की इजाज़त से था, और इसलिए कि वह नाफ़रमानों को बेइज़्ज़त करे।",
+      "sources": [
+        "katheer59_5"
+      ]
+    },
+    {
+      "ref": "59:6",
+      "status": "accepted",
+      "conclusion": "All25 words and effective popups read. The fay context justifies understood mal on relative word1; afaa2 is separately glossed as causing the property to be given. QAC distinguishes conditional ma1, negative ma7, and supplementary negative-scope min10. Accepted Hindi singular koi ghoda nahin dauraya is now natural while word11 retains the collective lexical horses and explains the Hindi number shift. The summary now explicitly identifies believers as those who did not charge horses/camels, removing the ambiguous pronoun. Rasul object4, relation ala18 and relative man19 own ko/par/jis separately. No unresolved defect after re-reading corrections.",
+      "rowSha256AtCapture": "7d48e82bac27ef854173f29e143d443cb15f1c4c5258ee511ba2be6f154b06d0",
+      "fullAyahEasyAtCapture": "और जो माल अल्लाह ने उनसे अपने रसूल को दिलाया, तो उसके लिए तुमने कोई घोड़ा नहीं दौड़ाया और न ऊँट। लेकिन अल्लाह अपने रसूलों को जिसपर चाहता है अधिकार देता है। और अल्लाह हर चीज़ पर ताक़त रखता है।",
+      "sources": [
+        "katheer59_6",
+        "qac59_6"
+      ]
+    },
+    {
+      "ref": "59:7",
+      "status": "accepted",
+      "conclusion": "All37 words, source spans, list punctuation, summary and effective popups read. The understood property on ma1 is contextually explicit, while source min6, inhabitants7 and towns8 remain separate. Recipient ala4 now has the accurate ko-specific note. Nearness12 and relation-holder11 are individually identified; the retained Jalandhari attribution was directly checked against the named published translation. Ibn15 and sabil16 keep separate son/road bases and a disclosed joint traveler idiom. The final case is shared by the last three recipients and the final copula by all six list predicates, with primary15. Dawla20 is circulating wealth, not a state. Restriction of circulation and the positive/negative messenger instructions remain distinct. The repeated Hindi relative/object relation belongs jointly to ma28 and anhu30, with primary jis28 and se/usse30.",
+      "rowSha256AtCapture": "ac963fd106ebf7f4d2d07e43ac1ab6d5edbe2e39fa1827e953856cee4ac0b82e",
+      "fullAyahEasyAtCapture": "जो माल अल्लाह ने बस्तियों के लोगों से अपने रसूल को दिलाया, वह अल्लाह के लिए, रसूल के लिए, क़रीबी रिश्तेदारों के लिए, यतीमों, ग़रीबों और मुसाफ़िरों के लिए है, ताकि तुम्हारे अमीरों के बीच ही घूमता न रहे। और जो रसूल तुम्हें दें, उसे ले लो, और जिस चीज़ से तुम्हें रोकें, उससे रुक जाओ। और अल्लाह से डरो। बेशक अल्लाह सज़ा देने में बहुत सख़्त है।",
+      "sources": [
+        "baghawi59_7",
+        "jalandhari59_7"
+      ]
+    },
+    {
+      "ref": "59:8",
+      "status": "accepted",
+      "conclusion": "All18 words, source spans, summary and effective popups read. This remains the continuation describing needy emigrants, with the migration adjective naturally expanded into a relative Hindi clause. Expelled recipients3/4, possessive apne6/7, common subject jo8/13 and object possessive ki14/15 are genuinely shared; their primary owners are3,6,8,15 respectively. The separate min10 supplies divine-source ki or se. Saadi supports aid to the divine cause rather than a need in God. Hum17 is an emphatic sachmuch with lexical ve preserved. No unresolved semantic or primary-owner issue.",
+      "rowSha256AtCapture": "ce453d6a4ee2ec43a98f38e5b6c544e8eff8480223de9d12d172dc712f8e0135",
+      "fullAyahEasyAtCapture": "उन ग़रीबों के लिए जिन्होंने हिजरत की, जिन्हें अपने घरों और माल से निकाल दिया गया, जो अल्लाह की ओर से मेहरबानी और उसकी रज़ामंदी चाहते हैं और अल्लाह और उसके रसूल की मदद करते हैं। यही लोग सचमुच सच्चे हैं।",
+      "sources": [
+        "saadi59_8"
+      ]
+    },
+    {
+      "ref": "59:9",
+      "status": "accepted",
+      "conclusion": "All31 words, source spans, three clause boundaries, summary and effective popups read. Qurtubi and QAC support the dwelling/faith metaphor and the timing before the migrants arrived, without claiming every host believed before every migrant. Min5 is se while qabl-him6 supplies their arrival and before; source destination ilaihim10 naturally becomes apne paas. Need/desire haja15 is contextually jealousy, with lexical and interpreted meanings distinguished. Passive utu17 refers to what the arriving migrants received, while yuthirun18 includes the understood migrant object and ala19 supplies comparative se. Revised mimma16 now distinguishes min+ma lexical base from the discontinuous Hindi jo/uske bare mein. Qurtubi explicitly records stinginess with greed; passive conditional yuqa26, shuhh27 and nafs28 preserve that relation. No unresolved issue.",
+      "rowSha256AtCapture": "659fb550413a74b468723f880931050be0113b5c7cffbc09482ba10669ca78db",
+      "fullAyahEasyAtCapture": "और जो लोग उनके आने से पहले इस शहर में बस चुके थे और ईमान में पक्के हो चुके थे, वे अपने पास हिजरत करके आने वालों से प्यार करते हैं। और जो उन्हें दिया गया उसके बारे में अपने दिलों में कोई जलन महसूस नहीं करते, और उन्हें अपने से पहले रखते हैं, चाहे उन्हें ख़ुद तंगी हो। और जो अपने मन के लालच और कंजूसी से बचा लिया जाए, तो ऐसे लोग ही कामयाब हैं।",
+      "sources": [
+        "qortubi59_9",
+        "qac59_9"
+      ]
+    },
+    {
+      "ref": "59:10",
+      "status": "accepted",
+      "conclusion": "All23 words, source spans, summary and effective popups read. Min3 shares only the natural Hindi bad with primarybadihim4, whose pronoun owns unke. Spiritual brotherhood is distinguished from biological kinship. Sabaquna11 carries earlier-than-us and bi-iman12 the faith topic, naturally verbalized as iman laaye; the note explains that construction. Ghill17 retains inward resentment, with Ibn Kathir directly supporting hatred/jealousy. The prayer clauses and shared last copula of raouf22/rahim23 retain precise owners. No unresolved issue.",
+      "rowSha256AtCapture": "0b381fedad8e87fcaa741da6591ad901a7c6d9e2b73cec2103c6c0e762032bac",
+      "fullAyahEasyAtCapture": "और जो लोग उनके बाद आए, कहते हैं, “हमारे रब! हमें और हमारे उन भाइयों को बख़्श दे जो हमसे पहले ईमान लाए, और हमारे दिलों में उन लोगों के लिए जो ईमान लाए, बैर न रख। हमारे रब! बेशक तू बहुत नरमी करने वाला, बहुत रहम करने वाला है।”",
+      "sources": [
+        "qac59_10",
+        "katheer59_10"
+      ]
+    },
+    {
+      "ref": "59:11",
+      "status": "accepted",
+      "conclusion": "All28 words, source spans, quoted speech, summary and effective popups read. The attention question separates alam1, tara2, ila3 and relative4, so ko selects3. Nifaq5 is explicit outward profession with inward rejection. Li7 identifies the addressees as associated allies; min10 restricts the described subgroup of Book-people, with ahl11 and kitab12 separate. Tabari directly supports fikum19 as abandoning their support, not physical location. Both emphatic conditional promises retain their result to on15/24; common we is primary15 shared18. The final inna-hum27 and emphatic falsehood28 preserve the attested denial. No unresolved issue.",
+      "rowSha256AtCapture": "923b51d3674d982f8aa7e3bd45c72e8a31f5ae990723749f80effcf840b4476f",
+      "fullAyahEasyAtCapture": "क्या तुमने उन लोगों को नहीं देखा जिन्होंने ईमान का दिखावा किया? वे किताब वालों में से अपने उन भाइयों से कहते हैं जिन्होंने इनकार किया, “अगर तुम निकाले गए तो हम तुम्हारे साथ ज़रूर निकलेंगे, और तुम्हारे मामले में कभी किसी का हुक्म नहीं मानेंगे। और अगर तुमसे लड़ाई की गई, तो हम ज़रूर तुम्हारी मदद करेंगे।” और अल्लाह गवाही देता है कि वे ज़रूर झूठे हैं।",
+      "sources": [
+        "tabari59_11"
+      ]
+    },
+    {
+      "ref": "59:12",
+      "status": "accepted",
+      "conclusion": "All16 words, source spans, summary and effective popups read. The passive expulsions and attacks describe conditional situations, with the threatened group distinguished from their promising allies. Saadi directly calls the third assistance condition hypothetical; even-if bhi therefore belongs to11. Ye is shared by assistance11 and ensuing flight12, primary11. Turning12 and backs13 retain separate literal meanings plus the retreat idiom. The last passive receives-help16 remains distinct from negative15. No unresolved issue.",
+      "rowSha256AtCapture": "f40f11c95abc229fc0135e30f5effe1549ff40f785dfde5fe3a438e6eb6579c7",
+      "fullAyahEasyAtCapture": "अगर वे निकाले गए, उनके साथ ये नहीं निकलेंगे। और अगर उनसे लड़ाई की गई, ये उनकी मदद नहीं करेंगे। और अगर ये उनकी मदद करें भी, पीठ ज़रूर फेर देंगे। फिर उन्हें मदद नहीं मिलेगी।",
+      "sources": [
+        "saadi59_12"
+      ]
+    },
+    {
+      "ref": "59:13",
+      "status": "accepted",
+      "conclusion": "All12 words, source spans, summary and effective popups read. Lam emphasis and antum pronoun become beshak/tumhara on1. The one Arabic fear noun3 appropriately owns both occurrences of fear required by the Hindi comparison, while min6 is exclusively comparative se. QAC identifies rahba as specification and min-Allah as linked to the comparative. Chest5 is contextually the inner heart, and descriptive yafqahun12 owns inferred jo. No unresolved issue.",
+      "rowSha256AtCapture": "f0ea6dc64c75a4777978262d0f5c4fb243c54b15fc8cce406a68ad53ff302033",
+      "fullAyahEasyAtCapture": "बेशक उनके दिलों में तुम्हारा डर अल्लाह के डर से कहीं ज़्यादा है। यह इसलिए है कि वे ऐसे लोग हैं जो समझते नहीं।",
+      "sources": [
+        "qac59_13"
+      ]
+    },
+    {
+      "ref": "59:14",
+      "status": "accepted",
+      "conclusion": "All23 words, source spans, summary and effective popups read. La1 and illa4 share only sirf with primary4; fighting2 and collective-state3 remain separate. Fortified settlements, inside5, alternative8 and from-behind9/10 are not collapsed. Tabari and Baghawi directly support mutual hostility for basuhum12; Baghawi also records the alternative strength-behind-walls interpretation, which the note qualifies rather than silently discarding. Circumstantial waw17 is naturally lekin, and outer unity contrasts with divided hearts. The final descriptive verb23 supplies jo separately from negative22. No unresolved issue.",
+      "rowSha256AtCapture": "04664c2d26c52ee538e62a4a76c3a4c8937cbfa6fa9df18c5a0ec64379c444e9",
+      "fullAyahEasyAtCapture": "वे सब मिलकर भी तुमसे सिर्फ़ क़िलेबंद बस्तियों में या दीवारों के पीछे से लड़ेंगे। आपस में उनकी दुश्मनी बहुत कड़ी है। तुम उन्हें एकजुट समझते हो, लेकिन उनके दिल बँटे हुए हैं। यह इसलिए है कि वे ऐसे लोग हैं जो अक़्ल से काम नहीं लेते।",
+      "sources": [
+        "tabari59_14",
+        "baghawi59_14"
+      ]
+    },
+    {
+      "ref": "59:15",
+      "status": "accepted",
+      "conclusion": "All11 words, source spans, summary and effective popups read. QAC supports the omitted comparison subject and the recent-time adverb attached to tasting. The two Hindi comparison fragments are owned by kamathal1. Min3 owns se even inside joined inse, while qabl-him4 owns in and the single before; qariban5 owns the short-time qualification. Tasting6 is experiencing consequences, wabal7 the bad result, and amrihim8 its deed relation. No contested historical identification is inserted into the verse. No unresolved issue.",
+      "rowSha256AtCapture": "ecccb9c00a8d5a45dddf6a61d2a47117de2862be956496a22b363ee4b9d57d08",
+      "fullAyahEasyAtCapture": "इनकी मिसाल उन लोगों जैसी है जो इनसे थोड़े ही समय पहले अपने किए का बुरा नतीजा चख चुके हैं। और उनके लिए दर्दनाक सज़ा है।",
+      "sources": [
+        "qac59_15"
+      ]
+    },
+    {
+      "ref": "59:16",
+      "status": "accepted",
+      "conclusion": "All17 words, source spans, quoted speech, summary and effective popups read. The parable subject is understood on kamathal1. The actor changes from Satan speaking4 to the human rejecting8 and Satan speaking9 again; naming Satan in Hindi9 makes that implicit subject explicit and Saadi directly supports it. Incitement6 remains quoted, not a divine instruction. Inni10 gives emphatic main to, bari11 disavowal, and min-ka12 the severed relationship, with separate lexical meanings. Appositional Lord16 and worlds17 preserve their case relations. No unresolved issue.",
+      "rowSha256AtCapture": "f102bbbe87dd443661c76bf666f731a3cffaa06ed31a2e382a2795293e72a65e",
+      "fullAyahEasyAtCapture": "इनकी मिसाल शैतान की मिसाल जैसी है, जब उसने इंसान से कहा, “इनकार कर।” फिर जब उसने इनकार कर दिया, तो शैतान ने कहा, “मैं तो तुमसे अलग हूँ। बेशक मैं अल्लाह से, सारे जहानों के रब से, डरता हूँ।”",
+      "sources": [
+        "saadi59_16"
+      ]
+    },
+    {
+      "ref": "59:17",
+      "status": "accepted",
+      "conclusion": "All10 words, source spans, summary and effective popups read. Dual suffixes2/3 refer to the two parable participants; no singular or unrestricted crowd reading is introduced. QAC identifies khalidayn6 as a state of the implied predicate subject; the Hindi complete predicate hamesha rahenge preserves permanence. First fi4 supplies current in-fire relation with copula, and fiha7 resumes that same fire. The retribution sentence is independent. No unresolved issue.",
+      "rowSha256AtCapture": "8d98c1bd7cdcc6e0f9f509db0e5dd96780088fa8e9492377f34aa0d7820a11cd",
+      "fullAyahEasyAtCapture": "तो उन दोनों का अंजाम यह हुआ कि दोनों आग में हैं, उसी में हमेशा रहेंगे। और यही ज़ालिमों का बदला है।",
+      "sources": [
+        "qac59_17"
+      ]
+    },
+    {
+      "ref": "59:18",
+      "status": "accepted",
+      "conclusion": "All17 words, source spans, summary and effective popups read. Vocative1, relative2 and faith verb3 have separate natural Hindi fragments with disclosed compression. Ibn Kathir supports taqwa as both obeying commands and refraining from prohibitions. The command to examine6 owns subordinate ki; generic nafs7 appropriately addresses every person. Ma8 is the object/topic, not negation. Qaddamat9 refers to deeds sent ahead and tomorrow10 is explicitly the Hereafter in its note. Bi-ma16 and tamalun17 own jo/uski and tum/karte ho separately. No unresolved issue.",
+      "rowSha256AtCapture": "c34cbc81a1f67b45115e2499ca8eb2ebdf124d350f49b15f6890cf9cc3d6b539",
+      "fullAyahEasyAtCapture": "ऐ ईमान वालो! अल्लाह से डरो और हर इंसान देखे कि उसने कल के लिए क्या आगे भेजा है। और अल्लाह से डरो। बेशक अल्लाह तुम जो करते हो उसकी पूरी खबर रखता है।",
+      "sources": [
+        "katheer59_18"
+      ]
+    },
+    {
+      "ref": "59:19",
+      "status": "accepted",
+      "conclusion": "All10 words, source spans, summary and effective popups read, then the accepted revised causal sentence re-read. The old khud apna aap construction was awkward and could obscure the causative agency. Main now explicitly says that He made them such that they forgot themselves. Fa-ansa6 owns the cause, human subject reprise and forgetting, while anfusahum7 owns khud ko hi. Tabari directly explains neglect of divine duty and consequent neglect of their own benefit; that interpretive explanation remains in the note/summary while the main keeps self. Hum9 is emphatic sachmuch. No unresolved issue after the correction.",
+      "rowSha256AtCapture": "5e8f2ae36d78a911b38d2b03871702f8385ae578dd804d972d9f9f2b2dd5d00c",
+      "fullAyahEasyAtCapture": "और उन लोगों जैसे मत बनो जिन्होंने अल्लाह को भुला दिया, तो उसने उन्हें ऐसा बना दिया कि वे ख़ुद को ही भूल गए। यही लोग सचमुच नाफ़रमान हैं।",
+      "sources": [
+        "tabari59_19"
+      ]
+    },
+    {
+      "ref": "59:20",
+      "status": "accepted",
+      "conclusion": "All10 words, source spans, summary and effective popups read. All three ashab constructions denote the inhabitants associated with their respective abodes; they are not fire-worshippers or a separate friendship group. Each place-name remains separate from the Hindi mein rehne wale relation. The equality verb2 and negative1 retain separate owners; hum9 supplies the emphatic hi of the final success statement. Saadi confirms the contrasting outcomes in context. No unresolved issue.",
+      "rowSha256AtCapture": "15029034e721bdc2ea663fd4c5f076b27d2d4bd4fc28dca6c18a3b2f547a5c8a",
+      "fullAyahEasyAtCapture": "आग में रहने वाले और जन्नत में रहने वाले बराबर नहीं हैं। जन्नत में रहने वाले ही कामयाब हैं।",
+      "sources": [
+        "saadi59_20"
+      ]
+    },
+    {
+      "ref": "59:21",
+      "status": "accepted",
+      "conclusion": "All18 words, source spans, summary and effective popups read. Law1 makes the past-form revelation verb2 hypothetical, and the emphatic result7 owns to, addressed you, mountain-object pronoun and seeing. The two mountain states8/9 remain distinct, and min10 is causal fear rather than movement from a place. Ibn Kathir confirms the mountain illustration and intended reflection. Daraba-with-examples15 is presenting the examples, with lexical note excluding physical striking; its resumed object and subject are correctly understood. No unresolved issue.",
+      "rowSha256AtCapture": "483ad6c6f3ab2eeefb7f959c36633c67cc0c28ca8ef95fc815c4039fee70d5cb",
+      "fullAyahEasyAtCapture": "अगर हम यह क़ुरआन किसी पहाड़ पर उतारते, तो तुम उसे अल्लाह के डर से झुका हुआ, फटा हुआ ज़रूर देखते। और ये मिसालें हम लोगों के लिए बयान करते हैं, ताकि वे सोचें।",
+      "sources": [
+        "katheer59_21"
+      ]
+    },
+    {
+      "ref": "59:22",
+      "status": "accepted",
+      "conclusion": "All13 words, source spans, summary and effective popups read. QAC identifies both the relative and knowing descriptor as descriptions of the divine noun. In Hindi whose, alladhi3 and returning huwa7 share jis with primary3, while ke is primary7; this is an explicit practical alignment convention for the fused relative/pronoun relation, not a claim of a uniquely possible wordwise Hindi derivation. Negative4, worship-worthy noun5 and exception6 are individually distinct. Ghayb9 and shahada10 share the supplied objects/case with primary10; their hidden/manifest senses are supported by Saadi. The final mercy copula is correctly shared12/13, primary13. No unresolved issue.",
+      "rowSha256AtCapture": "77fac45bff9be52bf8d6a763dcb133a2a8cba50110f6476275351d8ec4d17ddf",
+      "fullAyahEasyAtCapture": "वही अल्लाह है जिसके सिवा कोई इबादत के लायक नहीं है। वह छिपी और खुली चीज़ों को जानता है। वही बेहद मेहरबान, बहुत रहम करने वाला है।",
+      "sources": [
+        "qac59_22",
+        "saadi59_22"
+      ]
+    },
+    {
+      "ref": "59:23",
+      "status": "accepted",
+      "conclusion": "All19 words, source spans, summary and effective popups read. The repeated relative/pronoun and worship-exception pattern is consistent with22. The positive divine-name list is a new proposition, with resumed vah on1, so its final copula does not attach to the earlier negative. Final hai is primary15 shared8–14. Ibn Kathir and Saadi directly support the chosen individual names and the qualified alternatives for Mumin11 and Jabbar14; the notes distinguish divine majesty15 from human false pride. Subhan16 expresses purity and amma18 keeps the separate relation to what is associated; neither borrows neighboring Allah17. No unresolved issue.",
+      "rowSha256AtCapture": "e10d6d0dc9cbd127beb973ed6ea1e57b130bbfdd30799f410c9b06aa631b586c",
+      "fullAyahEasyAtCapture": "वही अल्लाह है जिसके सिवा कोई इबादत के लायक नहीं है। वह बादशाह, बहुत पाक, हर कमी से सलामत, अमन देने वाला, निगरानी रखने वाला, सब पर भारी, अपना हुक्म मनवाने वाला और बड़ाई वाला है। अल्लाह उससे पाक है जिसे वे उसका साझी बनाते हैं।",
+      "sources": [
+        "katheer59_23",
+        "saadi59_23"
+      ]
+    },
+    {
+      "ref": "59:24",
+      "status": "accepted",
+      "conclusion": "All17 words, source spans, summary and effective popups read. Ibn Kathir directly distinguishes determining/creating3, bringing into existence4 and shaping5, with a common final copula primary5 shared3/4. First lahu6 is the possession of names; second lahu10 identifies the object of glorification. Ma11 owns both jo kuch and its resumed Hindi subject vah, avoiding a mistaken divine subject at that position. Location fi12 belongs to the heavens/earth relative clause. Wisdom17 is explained in divine commands and acts, and the final copula is shared with might16. No unresolved issue.",
+      "rowSha256AtCapture": "bc7c722c8f1a0dd17a0284c1a6158163f3d2158cfa195972bf53124e5c4171ce",
+      "fullAyahEasyAtCapture": "वही अल्लाह है। वह पैदा करने वाला, वजूद में लाने वाला और रूप देने वाला है। सबसे अच्छे नाम उसी के हैं। जो कुछ आसमानों और ज़मीन में है, वह उसकी पाकी बयान करता है। और वह सब पर भारी, बड़ी समझ वाला है।",
+      "sources": [
+        "katheer59_24"
+      ]
+    }
+  ],
+  "independentlyAuthoredPrimaryExpectations": 477,
+  "expectationStatus": "All46 assigned rows:418 manual complete-highlight cases,312 exact effective base/context/note cases and477 independently chosen primary-owner cases PASS. All reverse anchors are unique and clause-local; all46 reviewed row snapshots remain unchanged. Native Juz28 run is still pending explicit final freeze.",
+  "sources": {
+    "tabari58_1": "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya1.html",
+    "katheer58_2": "https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya2.html",
+    "qac58_2": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=2",
+    "tabari58_3": "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya3.html",
+    "qac58_3": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=3",
+    "saadi58_4": "https://quran.ksu.edu.sa/tafseer/saadi/sura58-aya4.html",
+    "qac58_4": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=4",
+    "qortubi58_5": "https://quran.ksu.edu.sa/tafseer/qortobi/sura58-aya5.html",
+    "saadi58_6": "https://quran.ksu.edu.sa/tafseer/saadi/sura58-aya6.html",
+    "tabari58_7": "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya7.html",
+    "qac58_7": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=7",
+    "katheer58_8": "https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya8.html",
+    "qac58_9": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=9",
+    "saadi58_10": "https://quran.ksu.edu.sa/tafseer/saadi/sura58-aya10.html",
+    "qac58_10": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=10",
+    "katheer58_11": "https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya11.html",
+    "tabari58_12": "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya12.html",
+    "tabari58_13": "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya13.html",
+    "qac58_13": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=13",
+    "qac58_14": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=14",
+    "katheer58_16": "https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya16.html",
+    "tabari58_18": "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya18.html",
+    "katheer58_18": "https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya18.html",
+    "qac58_19": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=19",
+    "katheer58_21": "https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya21.html",
+    "baghawi58_22": "https://quran.ksu.edu.sa/tafseer/baghawy/sura58-aya22.html",
+    "tabari58_22": "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya22.html",
+    "katheer58_22": "https://quran.ksu.edu.sa/tafseer/katheer/sura58-aya22.html",
+    "qac58_22": "https://corpus.quran.com/grammar.jsp?chapter=58&verse=22",
+    "tabari59_2": "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya2.html",
+    "saadi59_2": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya2.html",
+    "qac59_2": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=2",
+    "qac59_3": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=3",
+    "katheer59_5": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya5.html",
+    "katheer59_6": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya6.html",
+    "qac59_6": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=6",
+    "baghawi59_7": "https://quran.ksu.edu.sa/tafseer/baghawy/sura59-aya7.html",
+    "jalandhari59_7": "https://quran.com/ur/al-hashr/7/translations/ur-fatah-muhammad-jalandhari",
+    "saadi59_8": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya8.html",
+    "qortubi59_9": "https://quran.ksu.edu.sa/tafseer/qortobi/sura59-aya9.html",
+    "qac59_9": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=9",
+    "qac59_10": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=10",
+    "katheer59_10": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya10.html",
+    "tabari59_11": "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya11.html",
+    "saadi59_12": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya12.html",
+    "qac59_13": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=13",
+    "tabari59_14": "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya14.html",
+    "baghawi59_14": "https://quran.ksu.edu.sa/tafseer/baghawy/sura59-aya14.html",
+    "qac59_15": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=15",
+    "saadi59_16": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya16.html",
+    "qac59_17": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=17",
+    "katheer59_18": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya18.html",
+    "tabari59_19": "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya19.html",
+    "saadi59_20": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya20.html",
+    "katheer59_21": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya21.html",
+    "qac59_22": "https://corpus.quran.com/grammar.jsp?chapter=59&verse=22",
+    "saadi59_22": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya22.html",
+    "katheer59_23": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
+    "saadi59_23": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
+    "katheer59_24": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html"
+  },
+  "fixturePaths": {
+    "literal": "/tmp/quran-review/j28-root-literal.json",
+    "notes": "/tmp/quran-review/j28-root-notes.json",
+    "reverse": "/tmp/quran-review/j28-root-reverse.json"
+  },
+  "fixtureAuthoringScript": "/tmp/quran-review/root28_fixtures.py",
+  "fixtureCheckScript": "/tmp/quran-review/check_fixtures28root.py",
+  "independentFixtureVerification": {
+    "status": "PASS",
+    "scope": "58:1–4;58:5–7;58:8–10;58:11–13;58:14–18;58:19–22;59:1–6;59:7–9;59:10–12;59:13–15;59:16–18;59:19–21;59:22–24",
+    "reviewedRows": 46,
+    "literalCases": 418,
+    "noteCases": 312,
+    "reverseCases": 477,
+    "fixtureAyahs": 46,
+    "checks": [
+      "independently authored complete visible highlight sets",
+      "exact expanded individual base and context",
+      "semantic note substring",
+      "unique clause-local reverse anchor",
+      "independently authored primary owner for every target character",
+      "all completed secondary-reviewed row snapshots unchanged"
+    ],
+    "nativeTestsRun": false,
+    "errors": []
+  },
+  "openingReview": {
+    "mode": "Read-only linguistic/template review, not native gesture verification at this stage.",
+    "surahs": [
+      58,
+      59
+    ],
+    "openingWordsPerSurah": 4,
+    "canonicalOpening": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+    "actualCanonicalPrefixesChecked": "Only first4 words from58|1 and59|1 Tanzil lines; no59 body read during this opening check.",
+    "template": "app/src/main/assets/fatiha-hindi.json verses[1][0]",
+    "runtimeReuseEvidence": [
+      "MainActivity creates opening from easyHindi.clauses(1,1) for surah starts except1/9",
+      "LinkedAyahTranslation.create separates :B: prefixes from :W: body and keeps prefix word IDs"
+    ],
+    "words": [
+      {
+        "word": 1,
+        "base": "नाम से",
+        "hindi": "नाम से",
+        "note": "यहाँ अल्लाह का नाम लेकर शुरुआत करने की बात है।",
+        "conclusion": "Bi+ism supplies the invocation by the name; se remains primary1."
+      },
+      {
+        "word": 2,
+        "base": "अल्लाह",
+        "hindi": "अल्लाह के",
+        "note": "अल्लाह ही का नाम लेकर शुरू किया जा रहा है।",
+        "conclusion": "Genitive divine name supplies Allah-ke; ke remains primary2."
+      },
+      {
+        "word": 3,
+        "base": "बहुत मेहरबान",
+        "hindi": "जो बहुत मेहरबान",
+        "note": "यह अल्लाह की बहुत बड़ी मेहरबानी बताता है।",
+        "conclusion": "Rahman attribute is individual; final shared-Hindi-copula refinement is scheduled for the later common-template pass."
+      },
+      {
+        "word": 4,
+        "base": "बेहद रहम करने वाला",
+        "hindi": "बेहद रहम करने वाला है",
+        "note": "यह अल्लाह के बेहद रहम करने की बात है।",
+        "conclusion": "Rahim attribute is individual; final hai primary4 is retained in the accepted later plan."
+      }
+    ],
+    "scheduledRefinement": "Parent accepted prior read-only plan to share final hai with3 while retaining primary4 during Juz29 special pass. Not implemented here; this is a historical current-template reading, not a claim that the refinement already passed.",
+    "plan": "/tmp/quran-review/bismillah-shared-aux-plan.md",
+    "laterPendingRefinement": {
+      "targetPass": "Juz29 common Bismillah special review",
+      "sourceMutationDone": false,
+      "relativeJo": "Parent/A observation accepted: primary3 shared4 because both mercy descriptions belong to the same Hindi relative clause.",
+      "finalHai": "Earlier independent observation accepted: primary4 shared3 for both mercy predicates.",
+      "nativeImplication": "Forward highlights become noncontiguous; reverse jo remains3 and hai remains4. This has not been applied or tested in Juz28."
+    }
+  },
+  "separateLexicalOpinion58_22": {
+    "requestOrigin": "Parent initiated the main bi-ruh lexical/contextual choice and requested independent confirmation.",
+    "conclusion": "The main मदद देकर has direct Baghawi support. Tabari gives proof/light/guidance and Ibn Kathir strength; the source note appropriately retains alternate faith/Quran-evidence/mercy interpretations and lexical ruh. This is a supported interpretive rendering, not a claim of source consensus.",
+    "sources": [
+      "baghawi58_22",
+      "tabari58_22",
+      "katheer58_22"
+    ]
+  },
+  "separatePhraseOpinion59_2": {
+    "scope": "Parent-supplied li-awwal-al-hashr phrase only before the app source row stabilized.",
+    "status": "Recommendation accepted; the complete stable59:2 app row has now been second-read and recorded with its exact source snapshot.",
+    "recommendedMain": "पहले जमावड़े के वक़्त",
+    "reason": "QAC expressly identifies the lam as timing. This preserves the noun/time relation; पहली बार इकट्ठा करके introduces an additional conjunctive action sequence. Tabari and Saadi support gathering/expulsion context but do not describe subsequent gatherings identically, so the main should not force a particular next-event sequence. A short Banu-Nadir expulsion-context note makes the literal phrase intelligible.",
+    "sources": [
+      "tabari59_2",
+      "saadi59_2",
+      "qac59_2"
+    ]
+  },
+  "completion": {
+    "reviewedAyahs": 46,
+    "reviewedBodyArabicWords": 917,
+    "surah58Ayahs": 22,
+    "surah58BodyArabicWords": 472,
+    "surah59Ayahs": 24,
+    "surah59BodyArabicWords": 445,
+    "fixedSecondaryFindings": 14,
+    "unresolvedBodyFindings": 0,
+    "primarySourcesActuallyOpened": 60,
+    "nativeTestsRun": false
+  }
+}

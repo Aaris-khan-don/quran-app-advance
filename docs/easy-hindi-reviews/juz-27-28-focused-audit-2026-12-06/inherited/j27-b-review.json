@@ -1,0 +1,1408 @@
+{
+  "reviewer": "semantic_b",
+  "juz": 27,
+  "scope": [
+    "56:1–56:96",
+    "57:1–57:29"
+  ],
+  "totalAyahs": 125,
+  "arabicWords": 953,
+  "initialCommit": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "method": "Every assigned ayah and Arabic body word was manually read in small current-juz batches with Hindi, grammatical/contextual meaning, tap owners and available individual notes. Ambiguities were compared with primary Arabic tafsir, QAC grammar and the exact published translator text when attribution mattered. All125 conclusions are authored from those actual reads; change counts and structural checks are separate mechanical metadata. No future juz or full Quran translation file was opened.",
+  "initialReadingBatches": {
+    "56": [
+      [
+        1,
+        12
+      ],
+      [
+        13,
+        24
+      ],
+      [
+        25,
+        36
+      ],
+      [
+        37,
+        48
+      ],
+      [
+        49,
+        60
+      ],
+      [
+        61,
+        72
+      ],
+      [
+        73,
+        84
+      ],
+      [
+        85,
+        96
+      ]
+    ],
+    "57": [
+      [
+        1,
+        5
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        21,
+        25
+      ],
+      [
+        26,
+        29
+      ]
+    ]
+  },
+  "finalFocusedRereads": {
+    "56": "All96 rows reread in12-row batches while independently authoring selected literal/note/reverse expectations;19 revisited with two lexical forms and85 primary attribution directly reopened.",
+    "57": [
+      1,
+      2,
+      3,
+      9,
+      13,
+      14,
+      16,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29
+    ]
+  },
+  "openingBismillah": {
+    "surahs": [
+      56,
+      57
+    ],
+    "canonicalOpeningWords": 4,
+    "bodyWordCountsExcludeOpening": true,
+    "review": "Both canonical openings contain the four standard Bismillah words. MainActivity opening-header path uses the individual1:1 clauses and LinkedAyahTranslation word IDs. The four source/runtime contributions name-with, Allah-possessor, Rahman and Rahim each have distinct targets and meanings; only punctuation is unlinked. No opening source mutation was needed. Native two-width header tap verification belongs to parent."
+  },
+  "sourceSha256": {
+    "56": "a3f46a7cb07b1eadb4bab90dd4932f340325a1529021f3761807c0610970a8e0",
+    "57": "a831f7962d451c3a3abfaec81dc6ae0ab5d984bf24007b873709b44cf7eef851"
+  },
+  "sourceFrozenByParent": true,
+  "stats": [
+    {
+      "surah": 56,
+      "ayahs": 96,
+      "arabicWords": 379,
+      "changedAyahs": 70,
+      "changedTranslations": 9
+    },
+    {
+      "surah": 57,
+      "ayahs": 29,
+      "arabicWords": 574,
+      "changedAyahs": 29,
+      "changedTranslations": 9
+    }
+  ],
+  "changedAyahs": 99,
+  "changedTranslations": 18,
+  "independentReviewIncorporated": [
+    "Root accepted selected opening, reward, punishment, creation and death passages.54 wording became उसके बाद,61 shared हम now reaches both first-person verbs,72 summary explicitly identifies the fire-kindling tree,89 alternative note wording clarified.",
+    "Root identified yunzifun vocalization nuance. Direct Baghawi56:19 and Tabari/Qurtubi37:47 reading confirmed both loss of reason and drink-exhaustion possibilities; main Hindi retained with qualified lexical alternative.",
+    "audit_design independently read all29 surah57 ayahs and authored the57 fixture lists. Root additionally cross-read selected57 passages. Shared copulas and repeated implicit subjects were applied only to their exact Hindi tokens, with individual bases, contexts and notes.",
+    "57:13 lahu possessive base, min/qibal shared direction context,57:16 explanatory/temporal min contexts and57:22 exact shared predicate note refined. Jalandhari attributions for57:3/14 checked directly rather than removed speculatively."
+  ],
+  "sources": [
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya2.html",
+      "use": "Kadhiba as falsehood/denial and the certainty of the event."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya10.html",
+      "use": "Foremost people in good deeds; contextual repetition, not two unrelated literal lexemes."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya15.html",
+      "use": "Woven/inlaid thrones and the lexical force of mawduna."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya19.html",
+      "use": "No headache or loss of reason from the Paradise drink."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya19.html",
+      "use": "Alternative interpretation of yunzifun as the drink not being exhausted."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura37-aya47.html",
+      "use": "Internal lexical cross-reference only, without loading any prior-juz source data: both Arabic forms can mean loss of reason, and anzafa also covers exhausting the drink."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura37-aya47.html",
+      "use": "Internal lexical cross-reference: kasra yunzifun can mean intoxication as well as exhaustion of the drink; no exclusive vocalization claim."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya22.html",
+      "use": "Hur and in: beautiful/large eyes as descriptions of companions."
+    },
+    {
+      "url": "https://corpus.quran.com/wordbyword.jsp?chapter=56&verse=20",
+      "use": "Opened current-juz word morphology page covering15–20: min/main, yunzifun and yatakhayyarun."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya26.html",
+      "use": "Salam as peaceful greetings and speech free of the preceding harmful kinds."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya29.html",
+      "use": "Talh includes the selected banana interpretation and the recorded large-tree alternative."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya31.html",
+      "use": "Maskub: flowing water."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya35.html",
+      "use": "Implicit feminine companions, new creation, loving spouses and peers in age."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya43.html",
+      "use": "Yahmum as black smoke."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya44.html",
+      "use": "Karim as pleasant or comfortable shade in this negative construction."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya45.html",
+      "use": "Mutrafin: heedless luxury in context, not a blanket label for wealth."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya46.html",
+      "use": "Great sin, shirk and false oaths denying resurrection as contextual interpretations."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya55.html",
+      "use": "Very thirsty camels and the reported unquenchable-thirst interpretation."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya56.html",
+      "use": "Nuzul as the described punishment provision/hospitality."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya60.html",
+      "use": "Masbuqin in the negated assertion of divine ability."
+    },
+    {
+      "url": "https://corpus.quran.com/wordbyword.jsp?chapter=56&verse=58",
+      "use": "Current-juz morphology page58–60: ma/tumnuna and attached pronouns."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya61.html",
+      "use": "Alternative transformation of forms and conditions."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=56&verse=61",
+      "use": "Infinitival replacement/creation clause governed by the preceding inability expression."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya61.html",
+      "use": "Replacement by others like them alongside transformation readings."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura56-aya61.html",
+      "use": "Replacement with other people and creation in unknown conditions."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya65.html",
+      "use": "Tafakkahun as astonishment/regret after crop ruin; hutam as broken dry matter."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya66.html",
+      "use": "Mughramun as loss and the burden of wasted expense."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya72.html",
+      "use": "The tree from which fire is kindled; ha refers back to the fire."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya73.html",
+      "use": "Fire as a reminder; muqwin as travelers/wilderness users and broader usefulness."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura56-aya74.html",
+      "use": "Tasbih after the arguments of creation and resurrection."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya75.html",
+      "use": "La as a response before an actual oath; star-setting places as a valid reading."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya79.html",
+      "use": "Purified beings as angels in an established interpretation of the protected book."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=56&verse=79",
+      "use": "Descriptive clause and the exception/negative structure."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya81.html",
+      "use": "Mudhinun includes treating lightly and denying; selected denial reading preserved."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya82.html",
+      "use": "Share from the Quran and gratitude for provision as contextual readings."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya83.html",
+      "use": "Balaghat has the understood feminine soul/life as its subject."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya85.html",
+      "use": "Existing qualified angels-nearness note independently reopened and confirmed."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya86.html",
+      "use": "Madinin: subjected/owned and accountable for repayment."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura56-aya89.html",
+      "use": "Rawh as relief and rayhan as fragrant plants or provision."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura56-aya91.html",
+      "use": "Good tidings of safety to the dying person among the right-side people."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura56-aya91.html",
+      "use": "Reported salams from the right-side people to the Prophet and other valid readings; existing selected main reading retained."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura57-aya3.html",
+      "use": "First/Last/Zahir/Batin and the cited hadith; no exclusive new theological interpretation imposed."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura57-aya3.html",
+      "use": "Several interpretations of the divine names; qualified existing reading preserved."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura57-aya3.html",
+      "use": "Divine names and knowledge; compared without replacing the existing qualified reading."
+    },
+    {
+      "url": "https://quran.com/ur/al-hadid/3/translations/ur-fatah-muhammad-jalandhari",
+      "use": "Exact published Jalandhari attribution checked directly: manifestation through power and hiddenness in essence. Existing short paraphrase note retained."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya4.html",
+      "use": "Creation and ascent/descent; with-you phrase understood as knowledge and witness in the retained qualified note."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=57&verse=4",
+      "use": "Ayna conditional place and ma emphasis; separate particles and pronouns."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya7.html",
+      "use": "Wealth entrusted temporarily through succession; giving from it."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya8.html",
+      "use": "Invitation and covenant; reported covenant explanations."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=57&verse=8",
+      "use": "Ma/lakum question, la tuminun circumstantial clause and the covenant clause."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya10.html",
+      "use": "Fath as Makkah or Hudaybiyya in reported interpretations; superior reward and good promised to both groups."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya13.html",
+      "use": "Light and wall sequence; mercy inside and punishment outside."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya14.html",
+      "use": "Self-temptation, delay of repentance, doubt, false hopes, death and the deceiver."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura57-aya14.html",
+      "use": "Waiting/delaying faith and repentance; recorded alternative of awaiting the Messenger death."
+    },
+    {
+      "url": "https://quran.com/ur/al-hadid/14/translations/ur-fatah-muhammad-jalandhari",
+      "use": "Exact published Jalandhari attribution checked directly for waiting for misfortunes to befall the believers; existing short qualified note retained."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya15.html",
+      "use": "Mawla as the fitting abode in this punishment context."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=57&verse=12",
+      "use": "Huwa as a separating/emphatic pronoun in the success declaration."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya16.html",
+      "use": "Soft/hard hearts, prolonged time and the warning to believers."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura57-aya18.html",
+      "use": "Hafs mussaddiqin denotes charitable givers through assimilation; distinct alternative reading not forced into supplied text."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya19.html",
+      "use": "Separate martyrs clause and alternative joined interpretations; selected existing clause reading maintained."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya20.html",
+      "use": "Crop/rain/farmers comparison, withering and afterlife alternatives; worldly deception."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya22.html",
+      "use": "Recorded calamity before creation and qualified possible referents of ha."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=57&verse=22",
+      "use": "Min with the indefinite calamity under negation, fi kitab as circumstance and the infinitival clause."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya23.html",
+      "use": "Patience and gratitude versus pride, not a blanket ban on ordinary emotion."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya25.html",
+      "use": "Justice/measure and iron strength, weapons and benefits; helping the divine cause without divine need."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=57&verse=25",
+      "use": "Wa-li-yalam purpose coordinates with the earlier li-yaqum after sending messengers and giving the book; Hindi purpose sentence made complete without limiting its scope to iron alone."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya27.html",
+      "use": "Self-invented monasticism, two valid readings of the purpose/exception and failure to observe it properly."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=57&verse=27",
+      "use": "Rahbaniyya parsing, purpose ibtigha and haqq as cognate-accusative force."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura57-aya29.html",
+      "use": "First la as additional emphasis under the selected li-yalam reading; later alla retains real negation."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=57&verse=29",
+      "use": "Purpose construction and the following lightened anna clause."
+    }
+  ],
+  "validation": {
+    "sourceEnrichRefineExpanded": "PASS125rows",
+    "unlinkedMeaningfulHindi": 0,
+    "singleLinkContextMismatches": 0,
+    "remainingMultiwordLinkGroups": 0,
+    "literalCases": 262,
+    "meaningCases": 120,
+    "primaryReverseCases": 206,
+    "fixtureScope": "56+57",
+    "literalAndMeaningResult": "PASS for current fixture lists",
+    "primaryReverseResult": "PASS",
+    "primaryReverseAnchorScope": "Unique within full ayah and wholly inside one source, refined and expanded clause; every meaningful selected character has independently expected primary owner.",
+    "reverseRecord": "/tmp/quran-review/j27-b-reverse-anchor-check.json",
+    "fixtureAnchorCorrections": [
+      {
+        "ref": "56:33",
+        "reason": "Shortened two anchors to remove extra letter न inside होने/जाने; expected fragments and primary owners unchanged."
+      }
+    ],
+    "fixtureAuthorship": {
+      "56": "semantic_b manually authored expectations without reading owner arrays into the fixture generator.",
+      "57": "audit_design independent secondary reader; lists merged without inferring expectations from source."
+    },
+    "nativeApi35AndBuilds": "Parent-owned; this receipt does not claim native simulation or build outcomes."
+  },
+  "translationChanges": [
+    {
+      "ref": "56:11",
+      "before": "यही क़रीब किए हुए होंगे।",
+      "after": "यही अल्लाह के क़रीब किए हुए लोग होंगे।"
+    },
+    {
+      "ref": "56:29",
+      "before": "और गुच्छों से लदे केलों में।",
+      "after": "और गुच्छों से लदे केले के पेड़ों के बीच।"
+    },
+    {
+      "ref": "56:31",
+      "before": "और बहते हुए पानी में।",
+      "after": "और बहता हुआ पानी होगा।"
+    },
+    {
+      "ref": "56:35",
+      "before": "बेशक हमने उन्हें ख़ास तौर पर पैदा किया है।",
+      "after": "बेशक हमने उन साथिनों को ख़ास तौर पर पैदा किया है।"
+    },
+    {
+      "ref": "56:48",
+      "before": "और क्या हमारे पहले बाप-दादा को भी?”",
+      "after": "और क्या हमारे पहले के बाप-दादा को भी?”"
+    },
+    {
+      "ref": "56:54",
+      "before": "फिर उसके ऊपर खौलता पानी पियोगे।",
+      "after": "फिर उसके बाद खौलता पानी पियोगे।"
+    },
+    {
+      "ref": "56:72",
+      "before": "क्या तुमने उसका पेड़ पैदा किया है या हम पैदा करने वाले हैं?",
+      "after": "क्या तुमने वह पेड़ पैदा किया है जिससे आग सुलगती है, या हम पैदा करने वाले हैं?"
+    },
+    {
+      "ref": "56:88",
+      "before": "फिर अगर वह क़रीब किए हुओं में से है,",
+      "after": "फिर अगर वह अल्लाह के क़रीब किए हुए लोगों में से है,"
+    },
+    {
+      "ref": "56:89",
+      "before": "तो आराम और खुशबूदार फूल और नेमतों भरी जन्नत है।",
+      "after": "तो आराम और खुशबूदार पौधे और नेमतों भरी जन्नत है।"
+    },
+    {
+      "ref": "57:4",
+      "before": "वही है जिसने आसमानों और ज़मीन को छह दिनों में पैदा किया, फिर अर्श पर बुलंद हुआ। जो कुछ ज़मीन में दाख़िल होता है और जो उससे निकलता है, और जो आसमान से उतरता है और जो उसकी ओर चढ़ता है, यह सब वह जानता है। और जहाँ कहीं तुम हो, वह तुम्हारे साथ है। और अल्लाह उसको देखता है जो तुम करते हो।",
+      "after": "वही है जिसने आसमानों और ज़मीन को छह दिनों में पैदा किया, फिर अर्श पर बुलंद हुआ। जो कुछ ज़मीन में दाख़िल होता है और जो उससे निकलता है, और जो आसमान से उतरता है और जो उसमें ऊपर चढ़ता है, यह सब वह जानता है। और जहाँ कहीं तुम हो, वह तुम्हारे साथ है। और अल्लाह उसको देखता है जो तुम करते हो।"
+    },
+    {
+      "ref": "57:10",
+      "before": "और तुम्हें क्या हो गया है कि तुम अल्लाह के रास्ते में खर्च नहीं करते, जबकि आसमानों और ज़मीन की विरासत अल्लाह की है? तुममें से जिन्होंने फ़तह से पहले खर्च किया और लड़ाई की, वे बराबर नहीं हैं। उनका दर्जा उन लोगों से बड़ा है जिन्होंने बाद में खर्च किया और लड़ाई की। और सबके लिए अल्लाह ने भले इनाम का वादा किया है। और अल्लाह उससे ख़बरदार है जो तुम करते हो।",
+      "after": "और तुम्हें क्या हो गया है कि तुम अल्लाह के रास्ते में खर्च नहीं करते, जबकि आसमानों और ज़मीन की विरासत अल्लाह की है? तुममें से जिन्होंने फ़तह से पहले खर्च किया और लड़ाई की, वे बराबर नहीं हैं। उनका दर्जा उन लोगों से बड़ा है जिन्होंने बाद में खर्च किया और लड़ाई की। और सबके लिए अल्लाह ने बेहतरीन इनाम का वादा किया है। और अल्लाह उससे ख़बरदार है जो तुम करते हो।"
+    },
+    {
+      "ref": "57:11",
+      "before": "कौन है जो अल्लाह को अच्छा क़र्ज़ दे, तो वह उसे उसके लिए कई गुना कर दे? और उसके लिए सम्मान वाला इनाम है।",
+      "after": "वह कौन है जो अल्लाह को अच्छा क़र्ज़ दे, तो अल्लाह उसके लिए उस क़र्ज़ को कई गुना कर दे? और उसके लिए सम्मान वाला इनाम है।"
+    },
+    {
+      "ref": "57:14",
+      "before": "वे उन्हें पुकारेंगे, “क्या हम तुम्हारे साथ नहीं थे?” वे कहेंगे, “हाँ, लेकिन तुमने अपने आपको मुसीबत में डाला, इंतज़ार करते रहे, शक किया और तुम्हें उम्मीदों ने धोखे में रखा, यहाँ तक कि अल्लाह का हुक्म आ पहुँचा। और तुम्हें अल्लाह के बारे में धोखेबाज़ ने धोखा दिया।",
+      "after": "वे उन्हें पुकारेंगे, “क्या हम तुम्हारे साथ नहीं थे?” वे कहेंगे, “हाँ, लेकिन तुमने अपने आपको गुनाहों में फँसाया, इंतज़ार करते रहे, शक किया और तुम्हें झूठी उम्मीदों ने धोखे में रखा, यहाँ तक कि अल्लाह का हुक्म आ पहुँचा। और तुम्हें अल्लाह के बारे में धोखेबाज़ ने धोखा दिया।"
+    },
+    {
+      "ref": "57:20",
+      "before": "जान लो कि दुनिया की ज़िंदगी बस खेल और तमाशा और सजावट, तुम्हारे बीच एक-दूसरे पर बड़ाई जताना और माल और औलाद में एक-दूसरे से ज़्यादा पाने की होड़ है। एक बारिश की मिसाल जैसी, जिसकी उगाई हुई फसल किसानों को अच्छी लगती है। फिर वह सूखने लगती है, तो तुम उसे पीली पड़ी देखते हो, फिर वह चूरा हो जाती है। और आख़िरत में सख़्त सज़ा है, और अल्लाह की ओर से माफ़ी और रज़ामंदी भी है। और दुनिया की ज़िंदगी बस धोखे का सामान है।",
+      "after": "जान लो कि दुनिया की ज़िंदगी बस खेल और तमाशा और सजावट, तुम्हारे बीच एक-दूसरे पर बड़ाई जताना और माल और औलाद में एक-दूसरे से ज़्यादा पाने की होड़ है। इसकी मिसाल एक बारिश जैसी है, जिससे उगी फसल किसानों को अच्छी लगती है। फिर वह सूखने लगती है, तो तुम उसे पीली पड़ी देखते हो, फिर वह चूरा हो जाती है। और आख़िरत में सख़्त सज़ा है, और अल्लाह की ओर से माफ़ी और रज़ामंदी भी है। और दुनिया की ज़िंदगी बस धोखे का सामान है।"
+    },
+    {
+      "ref": "57:21",
+      "before": "अपने रब की ओर से माफ़ी की ओर एक-दूसरे से आगे बढ़ो, और उस जन्नत की ओर जिसकी चौड़ाई आसमान और ज़मीन की चौड़ाई जैसी है। यह उन लोगों के लिए तैयार की गई है जो अल्लाह और उसके रसूलों पर ईमान लाए। यह अल्लाह का फ़ज़्ल है। जिसे वह चाहता है इसे देता है। और अल्लाह बड़े फ़ज़्ल का मालिक है।",
+      "after": "अपने रब की ओर से माफ़ी की ओर एक-दूसरे से आगे बढ़ो, और उस जन्नत की ओर जिसकी चौड़ाई आसमान और ज़मीन की चौड़ाई जैसी है। यह उन लोगों के लिए तैयार की गई है जो अल्लाह और उसके रसूलों पर ईमान लाए। यह अल्लाह का फ़ज़्ल है। वह जिसे चाहता है, उसे यह फ़ज़्ल देता है। और अल्लाह बड़े फ़ज़्ल का मालिक है।"
+    },
+    {
+      "ref": "57:22",
+      "before": "ज़मीन में कोई मुसीबत नहीं आती, और न तुम्हारे अपने आप पर, मगर वह हमारे उसे पैदा करने से पहले एक किताब में लिखी होती है। बेशक यह अल्लाह के लिए आसान है।",
+      "after": "ज़मीन में कोई मुसीबत नहीं आती, और न खुद तुम पर, मगर वह हमारे उसे पैदा करने से पहले एक किताब में लिखी होती है। बेशक यह अल्लाह के लिए आसान है।"
+    },
+    {
+      "ref": "57:25",
+      "before": "यक़ीनन हमने अपने रसूलों को साफ़ दलीलों के साथ भेजा और उनके साथ किताब और तराज़ू उतारा, ताकि लोग इंसाफ़ पर क़ायम रहें। और हमने लोहा उतारा। उसमें ज़बरदस्त ताक़त और लोगों के लिए फ़ायदे हैं, और ताकि अल्लाह उन्हें पहचानकर सामने लाए जो बिना देखे उसकी और उसके रसूलों की मदद करते हैं। बेशक अल्लाह बड़ी ताक़त वाला, सब पर भारी है।",
+      "after": "यक़ीनन हमने अपने रसूलों को साफ़ दलीलों के साथ भेजा और उनके साथ किताब और तराज़ू उतारा, ताकि लोग इंसाफ़ पर क़ायम रहें। और हमने लोहा उतारा। उसमें ज़बरदस्त ताक़त और लोगों के लिए फ़ायदे हैं। यह इसलिए भी है कि अल्लाह उन्हें पहचानकर सामने लाए जो बिना देखे उसकी और उसके रसूलों की मदद करते हैं। बेशक अल्लाह बड़ी ताक़त वाला, सब पर भारी है।"
+    },
+    {
+      "ref": "57:29",
+      "before": "ताकि किताब वाले जान लें कि वे अल्लाह के फ़ज़्ल में से किसी चीज़ पर बस नहीं रखते, और यह कि फ़ज़्ल अल्लाह के हाथ में है। जिसे वह चाहता है उसे देता है। और अल्लाह बड़े फ़ज़्ल का मालिक है।",
+      "after": "ताकि किताब वाले जान लें कि वे अल्लाह के फ़ज़्ल में से किसी चीज़ पर बस नहीं रखते, और यह कि फ़ज़्ल अल्लाह के हाथ में है। वह जिसे चाहता है, उसे यह फ़ज़्ल देता है। और अल्लाह बड़े फ़ज़्ल का मालिक है।"
+    }
+  ],
+  "ayahs": [
+    {
+      "ref": "56:1",
+      "arabicWords": 3,
+      "conclusion": "इज़ा का जब, वक़अत की पूरी हो चुकी क्रिया से भविष्य की पक्की घटना और वाक़िआ का क़ियामत-संदर्भ पढ़ा; मुख्य हिंदी रखी और क्रिया का काल स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:2",
+      "arabicWords": 3,
+      "conclusion": "काज़िबा का झूठ/झुठलाने वाला भाव प्राथमिक इब्न कसीर से देखा। घटना के अटल होने का मौजूदा अर्थ सही है; शब्दार्थ में उसे किसी झूठ बोलने वाली औरत का नाम नहीं बनने दिया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:3",
+      "arabicWords": 2,
+      "conclusion": "दोनों सक्रिय विशेषण क़ियामत के नीचा और ऊँचा करने वाले असर हैं। दोनों किसी को अपने-अपने विशेषण के समझे हुए कर्म से जोड़े; पास के दूसरे शब्द को नहीं दिए।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:4",
+      "arabicWords": 4,
+      "conclusion": "रुज्जत का कर्मवाच्य, अल-अर्द का कर्ता और रज्जन की ताकीद अलग हैं। ज़ोर से ताकीद वाले क्रियार्थक शब्द का है; मौजूदा हिंदी सही रखी।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:5",
+      "arabicWords": 3,
+      "conclusion": "बुस्सत और बस्सन की क्रिया तथा ताकीद एक ही चूर-चूर में योगदान देती हैं। चूर-चूर का मुख्य लक्ष्य बस्सन है, क्रिया साझा है; दोनों के अलग मूल अर्थ लिखे।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:6",
+      "arabicWords": 3,
+      "conclusion": "फ़कानत का नतीजा/बन जाना, हबा का धूल और मुनबथ्थ का बिखरी हुई अलग पढ़े। सर्वनाम पहाड़ों का है और तीनों लक्ष्य सही हैं।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:7",
+      "arabicWords": 3,
+      "conclusion": "कुन्तुम का तुम होना, अज़वाज का प्रकार/गिरोह और सलासा का तीन अलग पढ़े। यहाँ अज़वाज को शादी के जोड़े न पढ़ने का छोटा नोट दिया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:8",
+      "arabicWords": 5,
+      "conclusion": "दोनों अस्हाब और मयमना अलग सही लक्ष्य हैं। मा यहाँ अच्छे हाल की बड़ाई का प्रश्न है; दाईं ओर के साथ सौभाग्य के मूल भाव को नोट में स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:9",
+      "arabicWords": 5,
+      "conclusion": "बाईं ओर वालों के दोहराव को इसी बुरे अंजाम के संदर्भ में पढ़ा। मा का प्रश्न चेतावनी और भय दिखाता है; उसे पिछले अच्छे हाल की नकल नहीं बनाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:10",
+      "arabicWords": 2,
+      "conclusion": "साबिक़ून की दोनों आवृत्तियों को पढ़ा: पहले भलाई में आगे बढ़ना, फिर उस आगेपन की खास हैसियत। प्राथमिक बग़वी से व्यापक भलाई वाला अर्थ पुष्ट करके अलग नोट दिए।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:11",
+      "arabicWords": 2,
+      "conclusion": "मुक़र्रबून कर्मवाच्य सम्मान/क़रीब किए हुए लोग हैं। हिंदी में अल्लाह के जोड़कर नज़दीकी किससे है स्पष्ट किया और पूरा समझा हुआ संबंध उसी शब्द से जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:12",
+      "arabicWords": 3,
+      "conclusion": "फ़ी, जन्नात और नईम की जगह/संज्ञा/नेमत की इज़ाफ़त अलग सही है। पिछली आयत के क़रीब किए हुए लोग ही इन बाग़ों में हैं; बदलाव आवश्यक नहीं।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:13",
+      "arabicWords": 3,
+      "conclusion": "सुल्ला का बड़ा समूह, मिन का में से और अव्वलीन के पहले लोग अलग पढ़े। पिछली क़रीब किए हुए लोगों वाली श्रेणी सुरक्षित रखी; विशिष्ट कालखंड का अतिरिक्त दावा नहीं जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:14",
+      "arabicWords": 3,
+      "conclusion": "क़लील की थोड़ी संख्या और आख़िरीन के बाद के लोग उसी श्रेणी से हैं। पहले/बाद का रिश्ता नोट में स्पष्ट किया; तीनों चयन सही हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:15",
+      "arabicWords": 3,
+      "conclusion": "मौदूना की बुनावट और सजावट प्राथमिक बग़वी से जाँची। जड़े हुए का मौजूदा अर्थ उचित है; मूल बुने/जड़े हुए और तख़्तों की सजावट का नोट जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:16",
+      "arabicWords": 3,
+      "conclusion": "मुत्तकिईन की टेक लगाकर बैठने की हालत, अलैहा का तख़्तों पर सर्वनाम और मुतक़ाबिलीन का आपस में आमना-सामना अलग सही हैं।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:17",
+      "arabicWords": 4,
+      "conclusion": "यतूफ़ु का आसपास घूमना, अलैहिम का उन्हीं लोगों को लौटता सर्वनाम, विल्दान के लड़के और मुख़ल्लदून की बनी रहने वाली जवानी पढ़ी। अंतिम शब्द का मूल और संदर्भ अलग स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:18",
+      "arabicWords": 5,
+      "conclusion": "मिन-मईन समूह तोड़ा: स्रोत-संबंध के अब मिन का और बहते झरने मईन का व्यक्तिगत लक्ष्य है। बि-अक्वाब के लिए हुए का आगे समन्वित बर्तनों पर लागू होना समझाया; शराब-संदर्भ का पुराना सही नोट रखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:19",
+      "arabicWords": 5,
+      "conclusion": "सिरदर्द और होश खोना अलग-अलग नकारे गए हैं। इब्न कसीर से युन्ज़िफून का होश चले जाना पुष्ट करके सकारात्मक क्रिया और वला का अलग नकार सुरक्षित रखा। अंतिम द्वितीय समीक्षा में Baghawi56:19 तथा Tabari/Qurtubi37:47 सीधे पढ़े: कसरा वाले अन्ज़फ़ा में भी होश खोना भाषिक रूप से प्रमाणित है; पेय समाप्त होने का अर्थ भी मिलता है। मुख्य हिंदी सुरक्षित रखकर दोनों मूलार्थ और संक्षिप्त विकल्प नोट जोड़ा; केवल एक हरकत से एकमात्र अर्थ का दावा नहीं किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:20",
+      "arabicWords": 3,
+      "conclusion": "मिम्मा का चुनने योग्य फलों से संबंध और यतख़य्यरून का सक्रिय पसंद/चुनाव पढ़ा। मौजूदा सहज पसंद करें रखा और मूल वे चुनते हैं स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:21",
+      "arabicWords": 4,
+      "conclusion": "लहम का गोश्त, तैर की इज़ाफ़त और मिम्मा/यश्तहून का मनचाहा होना अलग सही है। परिंदों का का संबंध संज्ञा पर है और चाहत की क्रिया अलग है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:22",
+      "arabicWords": 2,
+      "conclusion": "हूर और ईन के अलग योगदान पढ़े। हूर के सुंदर आँखों वाले साथिन-संदर्भ और ईन के बड़ी आँखों वाली गुण का शब्दार्थ दिया; एक ही बड़ा समूह नहीं बनाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:23",
+      "arabicWords": 3,
+      "conclusion": "क-अम्साल की उपमा, लुलु के मोती और मकनून का सँभालकर रखा हुआ होना अलग सही है। उपमा पिछली हूरों को लौटती है; किसी भौतिक सामान के नए दावे नहीं जोड़े।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:24",
+      "arabicWords": 4,
+      "conclusion": "कानू/यअमलून में साझा वे सही है, पर थे केवल कानू का है। थे से मुख्य क्रिया की साझेदारी हटाई, दोनों काल/क्रिया अर्थ अलग किए; बिमा के जो और बदले का संबंध साफ़ किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:25",
+      "arabicWords": 6,
+      "conclusion": "ला/वला के दोनों नकार, सुनने की क्रिया और वहाँ का सर्वनाम अलग पढ़े। लग़्व बेकार बात है और तासीम गुनाह वाली बात; दोनों के अलग लक्ष्य सही हैं।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:26",
+      "arabicWords": 4,
+      "conclusion": "इल्ला यहाँ पिछले बुरे कथनों से हटकर अच्छी बात का ज़िक्र है। अनलिंक होगी को क़ीलन के समझे हुए कथन से जोड़ा; दोनों सलाम के अलग अर्थ और शांति वाली बातचीत का संदर्भ दिया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:27",
+      "arabicWords": 5,
+      "conclusion": "दाईं ओर वालों का दोहराव अब इस खास श्रेणी के विवरण की शुरुआत है। अस्हाब/यमीन के दोनों जोड़े अलग हैं और मा का बड़ाई वाला प्रश्न सही है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:28",
+      "arabicWords": 3,
+      "conclusion": "सिद्र के बेर के पेड़ और मख़दूद के हटे हुए काँटे अलग पढ़े। मूल कर्मवाच्य गुण नोट में स्पष्ट किया; पेड़ काटकर गिराना अर्थ नहीं बनाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:29",
+      "arabicWords": 2,
+      "conclusion": "प्राथमिक इब्न कसीर से केले के पेड़ और बड़े पेड़ की व्याख्याएँ देखीं। मौजूदा केले वाला अर्थ रखा, केलों में को केले के पेड़ों के बीच करके जगह स्पष्ट की; में/बीच का संबंध पिछले फ़ी से इस समन्वित संज्ञा में आता है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:30",
+      "arabicWords": 2,
+      "conclusion": "ज़िल्ल की छाँव और ममदूद का फैलाव अलग हैं। अनलिंक में को पिछले फ़ी से चलने वाले समन्वित छाँव के नाम से जोड़ा, फैलाव के विशेषण से नहीं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:31",
+      "arabicWords": 2,
+      "conclusion": "मस्कूब का बहाया/बहता पानी प्राथमिक इब्न कसीर से पुष्ट है। लोगों के पानी में होने जैसी असहज हिंदी को और बहता हुआ पानी होगा किया; होगा नामवाची वाक्य का समझा हिस्सा है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:32",
+      "arabicWords": 2,
+      "conclusion": "फ़ाकिहा की फल-संज्ञा और कसीरा की बहुतायत अलग हैं। दोनों शब्दों के लक्ष्य और अगली आयत की फल-वर्णन कड़ी सही रखी।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:33",
+      "arabicWords": 4,
+      "conclusion": "मक़तूआ का फल-मिलना रुक जाना और ममनूआ का लेने से रोका जाना अलग-अलग नकारे हैं। काटकर खाना या अन्य असंबंधित अर्थ न आने के लिए छोटे संदर्भ-नोट दिए।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:34",
+      "arabicWords": 2,
+      "conclusion": "फ़ुरुश के बिछौने और मरफ़ूआ की ऊँचाई अलग सही हैं। मुख्य पाठ में सीधे बिछौनों का अर्थ रखा; अगली आयत के स्त्रीलिंग सर्वनाम का विषय नोट में अलग स्पष्ट किया।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:35",
+      "arabicWords": 3,
+      "conclusion": "इन्ना/अन्शानाहुन्न में हमने दोनों का साझा सर्वनाम है। हुन्न की संदर्भगत साथिनें प्राथमिक इब्न कसीर से पुष्ट करके हिंदी में स्पष्ट कीं; इन्शाअन की खास पैदाइश वाली ताकीद अलग रखी।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:36",
+      "arabicWords": 2,
+      "conclusion": "फ़जअल्नाहुन्न के फिर/हमने/उन्हें/बनाया और अबकारा की कुँवारियाँ अलग सही हैं। पिछले स्त्रीलिंग विषय से संदर्भ जुड़ता है; कोई अतिरिक्त वर्णन नहीं जोड़ा।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:37",
+      "arabicWords": 2,
+      "conclusion": "उरुब का अपने शौहरों से प्यार/अपनापन और अतराब की समान उम्र अलग पढ़ी। उम्र की कोई संख्या मूल आयत में नहीं जोड़ी; दोनों विशेषणों का पिछले स्त्रीलिंग विषय से संबंध रखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:38",
+      "arabicWords": 2,
+      "conclusion": "लि-अस्हाब में वालों के लिए और यमीन में दाईं ओर अलग हैं। लाभ पाने वाले पिछले वर्णन की दाईं ओर वाले लोगों की श्रेणी है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:39",
+      "arabicWords": 3,
+      "conclusion": "13 जैसी पंक्ति को फिर उसके नए संदर्भ में पढ़ा। यहाँ दाईं ओर वालों में पहले के लोगों का बड़ा समूह है; पहले की क़रीब किए हुए लोगों वाली श्रेणी से अंतर नोट में बताया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:40",
+      "arabicWords": 3,
+      "conclusion": "यहाँ बाद वालों का भी बड़ा समूह है, जबकि 14 में दूसरी श्रेणी में थोड़े थे। दोनों को मिलाए बिना सुल्ला/मिन/आख़िरीन के अलग चयन और संख्या सुरक्षित रखी।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:41",
+      "arabicWords": 5,
+      "conclusion": "अस्हाबुश्शिमाल के दोनों दोहराव और मा का चेतावनी वाला प्रश्न पढ़ा। पिछले अच्छे हाल के प्रश्न से इसका भाव अलग नोट किया; दाईं/बाईं की उलटी मैपिंग नहीं है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:42",
+      "arabicWords": 3,
+      "conclusion": "फ़ी का में दोनों समन्वित चीज़ों—लू और खौलते पानी—पर लागू है। समूम और हमीम के भिन्न अर्थ तथा वाव का और सही रखे।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:43",
+      "arabicWords": 3,
+      "conclusion": "मिन/यहमूम समूह अलग करके की को मिन और काले धुएँ को संज्ञा दिया। अनलिंक में समन्वित छाँव की inherited जगह से जोड़ा। काले धुएँ का अर्थ प्राथमिक इब्न कसीर से पुष्ट है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:44",
+      "arabicWords": 4,
+      "conclusion": "ठंडक और अच्छे/सुखद होने के दो अलग नकार हैं। करीम यहाँ व्यक्ति की उदारता नहीं, छाँव की गुणवत्ता है; संदर्भगत सुकून देने वाली सही रखी।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:45",
+      "arabicWords": 5,
+      "conclusion": "इन्नहुम/कानू का वे साझा और थे केवल कानू है। इससे पहले में इस को ज़ालिका और से पहले को क़ब्ल अलग किया। मुतरफ़ीन की लापरवाह ऐशपरस्ती का संदर्भ प्राथमिक इब्न कसीर से जाँचा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:46",
+      "arabicWords": 5,
+      "conclusion": "थे से युसिर्रून की साझेदारी हटाकर कानू अकेला किया; वे साझा रखा। हिन्थ के बड़े गुनाह का मूल और शिर्क/झूठी क़सम वाली योग्य व्याख्याएँ प्राथमिक बग़वी से जाँचीं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:47",
+      "arabicWords": 9,
+      "conclusion": "कानू/यक़ूलून में थे केवल सहायक क्रिया का है। मृत्यु और मिट्टी बनने की दो क्रियाओं में हम साझा है। अनलिंक तो दूसरे प्रश्न अइन्ना के संबंध से जोड़ा और ज़रूर का लाम सुरक्षित रखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:48",
+      "arabicWords": 2,
+      "conclusion": "आबाउना के हमारे बाप-दादा और अव्वलून का पहले का गुण पढ़ा। हिंदी पहले बाप-दादा को पहले के बाप-दादा करके उनका पूर्वज-संबंध सहज किया; सवाल पिछली आयत से चलता है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:49",
+      "arabicWords": 4,
+      "conclusion": "अव्वलीन और आख़िरीन दोनों बहुवचन लोगों के नाम हैं। हिंदी में एक बार आया के लोग दोनों से साझा किया, मुख्य लक्ष्य अंतिम समन्वित संज्ञा रखा; पूरा कथन अगले जमा किए जाने से जुड़ता है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:50",
+      "arabicWords": 5,
+      "conclusion": "लमजमूऊन का ताकीद वाला कर्मवाच्य, इला का तय समय पर संबंध और मीक़ात/यौम/मालूम की इज़ाफ़त पढ़ी। एक को दिन की अनिश्चित संज्ञा से जोड़ा, मालूम विशेषण से हटाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:51",
+      "arabicWords": 5,
+      "conclusion": "सुम्मा की अगली स्थिति, इन्नकुम का ताकीद वाला तुम, अय्युहा का संबोधन और भटकने/झुठलाने के दोनों अलग गुण सही हैं। चेतावनी का वाक्य अगली आयत से पूरा होता है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:52",
+      "arabicWords": 5,
+      "conclusion": "दूसरा मिन और ज़क्कूम अलग किए: के अब मिन का और पेड़ का नाम ज़क्कूम का है। पहले मिन का में से खाने वाला संबंध अलग सुरक्षित है; पेड़ का नाम किसी सामान्य फल से नहीं बदला।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:53",
+      "arabicWords": 3,
+      "conclusion": "फ़मालिऊन का फिर भरना, मिन्हा का उसी पेड़ से और बुतून का पेट अलग पढ़े। पिछले खाने और अगले पीने से क्रम सही जुड़ता है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:54",
+      "arabicWords": 4,
+      "conclusion": "मिन/हमीम अलग किए और खौलते पानी का मुख्य लक्ष्य वास्तविक संज्ञा रखा, मिन साझा है। अलैहि का उसके ऊपर इस खाने के बाद पीने का मुहावरे वाला संबंध है, ऊपर रखे पानी की जगह नहीं। स्वतंत्र समीक्षा के बाद मुख्य हिंदी भी उसके बाद की, ताकि मुहावरा सीधे समझ आए; मूल उसके ऊपर नोट में सुरक्षित है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:55",
+      "arabicWords": 3,
+      "conclusion": "शुर्ब/हीम को अलग किया: की तरह पीने के ढंग की उपमा से और प्यासे ऊँटों वास्तविक संज्ञा से। इब्न कसीर से बहुत प्यासी तथा न बुझने वाली प्यास के ऊँटों का संदर्भ जाँचा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:56",
+      "arabicWords": 4,
+      "conclusion": "नुज़ुल की मेहमान को दिया जाने वाला खाना-पीना वाली छवि और दीन का हिसाब/बदला पढ़ा। प्राथमिक इब्न कसीर के अनुसार यही सज़ा का खाना-पीना है; अच्छी मेहमाननवाज़ी का भ्रम रोकने का नोट दिया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:57",
+      "arabicWords": 4,
+      "conclusion": "नह्नु और ख़लक़ना के संयुक्त हमने को साझा किया। फ़लौला आग्रह वाला क्यों नहीं है, कोई काल्पनिक अगर नहीं। तस्दीक़ का पहली पैदाइश से दोबारा उठाए जाने के सत्य का संदर्भ स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:58",
+      "arabicWords": 3,
+      "conclusion": "अफ़रअय्तुम का विचार वाला सवाल, मा का विषय और तुम्नून की वीर्य निकालने की क्रिया पढ़ी। पर को विचार के विषय मा पर रखा, क्रिया पर नहीं; वीर्य उसी क्रिया के खुले अर्थ से है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:59",
+      "arabicWords": 5,
+      "conclusion": "अन्तुम और तख़लुक़ून का तुम साझा किया; कर्म उसे और पैदा करना उसी क्रिया में हैं। अम का या तथा नह्नु/ख़ालिकून की दूसरी ओर की पहचान अलग सही है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:60",
+      "arabicWords": 7,
+      "conclusion": "नह्नु/क़द्दरना के हमने को साझा किया; बैनकुम और मौत अलग सही हैं। बिमसबूक़ीन का मूल पीछे छोड़े जाना और संदर्भगत बेबस होना प्राथमिक इब्न कसीर से पुष्ट किया; वमा का नकार अलग है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:61",
+      "arabicWords": 9,
+      "conclusion": "आला/अन और नुबद्दिल/अमसालकुम के बड़े समूह अलग किए। हालत को मा के संदर्भगत नाम से जोड़ा। Tabari और Baghawi के तुम्हारी जगह तुम्हारे जैसे लोग वाले अर्थ को रखा; Ibn Kathir के रूप बदलने वाले अर्थ को भी देखा। स्वतंत्र समीक्षा में पहली और दूसरी क्रिया के हम को साझा किया; बाकी विभाजन स्वीकार हुआ।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:62",
+      "arabicWords": 6,
+      "conclusion": "व-ल-क़द की ताकीद, पहली पैदाइश का कर्म और फ़लौला का क्यों नहीं वाला आग्रह पढ़ा। तज़क्करून का सीख लेना/याद करके समझना सही है; हर कारक और नकार अपने शब्द पर है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:63",
+      "arabicWords": 3,
+      "conclusion": "अफ़रअय्तुम के दोहराए सवाल को यहाँ बोने के अलग संदर्भ में पढ़ा। उस पर और जो पहले से मा पर सही हैं; बोना तह्रुसून की क्रिया है, अगली उगाने वाली क्रिया से अलग है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:64",
+      "arabicWords": 5,
+      "conclusion": "तुमने बोया बनाम फसल का उगना वाला प्रश्न पढ़ा। अन्तुम और तज़रऊन का तुम साझा किया; उसे क्रिया का कर्म-सर्वनाम है। नह्नु/ज़ारिऊन की दूसरी ओर का प्रश्न सही है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:65",
+      "arabicWords": 6,
+      "conclusion": "अनलिंक तो लाम-जअल्नाहु के परिणाम से जोड़ा। हुताम का फसल का सूखा चूरा और तफ़क्कहून का हैरानी/अफ़सोस प्राथमिक बग़वी से जाँचा; सामान्य फल खाने या आनंद का अर्थ नहीं लिया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:66",
+      "arabicWords": 2,
+      "conclusion": "इन्ना की हम तो और लाम की सचमुच अलग ताकीद हैं। मुग़्रमून के नुक़सान में पड़ने वाले अर्थ को पिछले फसल-नाश और प्राथमिक बग़वी से पुष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:67",
+      "arabicWords": 3,
+      "conclusion": "बल का बल्कि पिछले कथन को आगे सुधारता है। नह्नु का हम और महरूमून का खाली हाथ रह जाने वाला फ़ायदे से वंचित होने का मुहावरा सही है; पुराना स्पष्ट नोट रखा।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:68",
+      "arabicWords": 4,
+      "conclusion": "विचार का सवाल अब पीने के पानी पर है। उस पानी पर संज्ञा-मआ का लक्ष्य है, अल्लज़ी का जो और तश्रबून की पीने की क्रिया अलग हैं।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:69",
+      "arabicWords": 7,
+      "conclusion": "अन्तुम/अन्ज़ल्तुमूहु के तुमने को साझा किया। पानी का उसे क्रिया के हु से, बादलों से में से explicit मिन से और बादल मुज़्न से हैं। प्रश्न की दोनों ओर सही हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:70",
+      "arabicWords": 6,
+      "conclusion": "खारा बनाने की शर्त का तो नतीजे की जअल्नाहु क्रिया से जोड़ा। उजाज का बहुत खारा/कड़वा गुण और फ़लौला का शुक्र का आग्रह अलग रखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:71",
+      "arabicWords": 4,
+      "conclusion": "आग के बारे में उसी विचार-सवाल को अलग पढ़ा। आग पर संज्ञा का कारक है और अल्लती का जो अलग; तूरून का आग सुलगाना अगली पेड़ वाली आयत से जुड़ता है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:72",
+      "arabicWords": 6,
+      "conclusion": "शजरतहा में आग का पेड़ संबंध प्राथमिक बग़वी से जाँचा। अस्पष्ट उसका पेड़ को वह पेड़ जिससे आग सुलगती है कहकर खोला; पूरा संबंध उसी संज्ञा-सर्वनाम का है। अन्तुम/अन्शअ्तुम का तुमने साझा है। स्वतंत्र समीक्षा के बाद summary में भी आग वाले पेड़ का संबंध स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:73",
+      "arabicWords": 5,
+      "conclusion": "नह्नु/जअल्नाहा का हमने साझा किया; हा आग का है। तज़किरा का नसीहत/आख़िरत की आग का स्मरण और मुक़्वीन का मुसाफ़िर वाला पुराना अर्थ प्राथमिक बग़वी से जाँचा, व्यापक उपयोग वाली व्याख्या का योग्य नोट रखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:74",
+      "arabicWords": 4,
+      "conclusion": "फ़सब्बिह की तस्बीह, बिस्म का नाम और रब्बिका/अज़ीम का महान रब अलग पढ़े। प्राथमिक क़ुर्तुबी के अनुसार पाकी में हर कमी और पुनःपैदाइश की बेबसी नकारने का भाव स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:75",
+      "arabicWords": 4,
+      "conclusion": "ला से पिछला दावा नकारकर क़सम शुरू करने का मौजूदा अर्थ बग़वी में दर्ज है। मवाक़िअ का सितारों के डूबने के स्थान वाला अर्थ भी पुष्ट है; मुख्य पाठ और योग्य पुराना नोट सुरक्षित रखे।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:76",
+      "arabicWords": 5,
+      "conclusion": "एक को अनिश्चित क़सम-संज्ञा पर रखा, अज़ीम विशेषण से हटाया। इन्न/लाम की संयुक्त ताकीद के लिए बेशक साझा किया; बीच का अगर तुम जानो शर्त ही है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:77",
+      "arabicWords": 3,
+      "conclusion": "इन्न/लाम का बेशक साझा है; क़ुरआन संज्ञा और करीम का सम्मान अलग हैं। यह क़सम का मुख्य कथन है; किताब की गरिमा को दूसरे करीम संदर्भ से नहीं मिलाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:78",
+      "arabicWords": 3,
+      "conclusion": "फ़ी का में, किताब की अनिश्चित एक किताब और मकनून का सुरक्षित रखा होना अलग सही हैं। अगले पाक किए हुओं वाली आयत से संदर्भ जुड़ता है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:79",
+      "arabicWords": 4,
+      "conclusion": "मुतह्हरून का कर्मवाच्य पाक किए हुए अर्थ और फ़रिश्ते वाली योग्य व्याख्या इब्न कसीर से फिर पढ़ी। कोई को ला/इल्ला की रोक-अपवाद रचना से साझा किया, क्रिया से हटाया; कोई नया कानूनी निष्कर्ष नहीं जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:80",
+      "arabicWords": 4,
+      "conclusion": "तन्ज़ील का उतारा जाना, मिन का स्रोत, रब और आलमीन का मालिकाना संबंध सही है। पूरे पिछली क़ुरआन-वर्णन का यह स्रोत-समापन है; हर शब्द का अलग लक्ष्य है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:81",
+      "arabicWords": 4,
+      "conclusion": "बि-हाज़ा का का पहले कथन-संज्ञा पर गलत था; उसे वास्तविक बि-संबंध पर रखा। मुद्हिनून का इनकार करने वाला मौजूदा संदर्भ इब्न कसीर से पुष्ट करके मूल हल्का/ढीला बरतने वाला भाव भी बताया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:82",
+      "arabicWords": 4,
+      "conclusion": "रिज़्ककुम की किताब से हिस्सा तथा मिली रोज़ी पर शुक्र वाली दोनों व्याख्याएँ प्राथमिक बग़वी में जाँचीं; योग्य पुराना नोट और मुख्य पाठ रखे। अन्नकुम/तुकज़्ज़िबून में दूसरा तुम साझा किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:83",
+      "arabicWords": 4,
+      "conclusion": "फ़लौला का लंबा सवाल 87 के लौटाने पर पूरा होता है। बलग़त का छिपा स्त्रीलिंग कर्ता जान प्राथमिक इब्न कसीर से पुष्ट करके अनलिंक जान को उसी क्रिया से जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:84",
+      "arabicWords": 3,
+      "conclusion": "अन्तुम/तन्ज़ुरून के तुम को साझा किया। हीनइज़ का उसी मृत्यु-क्षण से संबंध सही है; देखते लोग जान वापस लौटाने की चुनौती के सामने खड़े हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:85",
+      "arabicWords": 7,
+      "conclusion": "व-नह्नु, अक़्रब, इलैहि और मिनकुम का तुलनात्मक नज़दीकी-संबंध अलग पढ़ा। फ़रिश्तों के पास होने वाली इब्न कसीर की योग्य पुरानी व्याख्या सुरक्षित रखी; कोई नई भौतिक उपमा नहीं जोड़ी।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:86",
+      "arabicWords": 5,
+      "conclusion": "फ़लौला पहले सवाल को फिर उठाता है; इन/कुन्तुम की शर्त और ग़ैर का नकार अलग हैं। मदीनिन के अधीन होना और हिसाब/बदले वाले अर्थ प्राथमिक बग़वी से पुष्ट हैं; पुराना समावेशी नोट सही है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:87",
+      "arabicWords": 4,
+      "conclusion": "तरजिऊनहा का उसे जान को लौटता स्त्रीलिंग सर्वनाम है। इन/कुन्तुम/सादिक़ीन की शर्त पर यही जान लौटाने की चुनौती 83 का प्रश्न पूरा करती है; सभी चयन सही हैं।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:88",
+      "arabicWords": 5,
+      "conclusion": "पहली श्रेणी फिर क़रीब किए हुए लोगों की है। पहले 11 की तरह अल्लाह के संबंध और लोगों को मुख्य हिंदी में स्पष्ट किया; मिन और काना अलग सही हैं।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:89",
+      "arabicWords": 4,
+      "conclusion": "रौह आराम है, रूह/जान नहीं। रैहान के पुराने सुगंधित पौधे और रोज़ी दोनों अर्थ बग़वी से पढ़े; संकीर्ण फूल को खुशबूदार पौधे किया और दूसरा अर्थ नोट में रखा। स्वतंत्र समीक्षा ने पौधे स्वीकार किया; नोट में पुराना अर्थ की जगह व्याख्या स्पष्ट लिखा।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "56:90",
+      "arabicWords": 6,
+      "conclusion": "दूसरी श्रेणी दाईं ओर वाले हैं। वअम्मा का नया विभाग, इन की शर्त, काना, मिन और अस्हाब/यमीन के अलग शब्द सही हैं; पहली/दूसरी श्रेणी नहीं मिलीं।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:91",
+      "arabicWords": 5,
+      "conclusion": "दाईं ओर वालों की ओर से सलाम का मुख्य पाठ क़ुर्तुबी में दर्ज एक व्याख्या से मेल खाता है। इब्न कसीर का तुम उनमें से हो, तुम्हें सलामती वाला अर्थ भी पढ़ा; दोनों नोट में योग्य रूप से बताए और summary को व्यापक सलामती रखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:92",
+      "arabicWords": 6,
+      "conclusion": "तीसरी श्रेणी झुठलाने वाले भटके लोगों की है। मुकज़्ज़िबीन और दाल्लीन अलग गुण हैं, मिन का में से अपनी जगह है; काना का वह मरने वाला है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:93",
+      "arabicWords": 3,
+      "conclusion": "फ़नुज़ुल की सज़ा वाली मेहमाननवाज़ी पिछले 56 से जुड़ती है। मिन का से और हमीम के खौलते पानी अलग हैं; अच्छे आतिथ्य का भ्रम रोकने का संदर्भ-नोट दिया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:94",
+      "arabicWords": 2,
+      "conclusion": "तस्लिया का आग में झोंककर जलाना और जहीम की आग/जहन्नम अलग पढ़े। में जहीम के हिंदी स्थान-संबंध का हिस्सा है; स्रोत में नया स्वतंत्र शब्द नहीं गढ़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:95",
+      "arabicWords": 5,
+      "conclusion": "हक़्क़/यक़ीन समूह अलग किया: सच हक़्क़ का, पक्का यक़ीन का। दोनों मूल और पक्का सच वाले संयुक्त भाव का छोटा नोट दिया; लहुवा की ताकीद अलग है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "56:96",
+      "arabicWords": 4,
+      "conclusion": "74 वाला तस्बीह का आदेश इस बार तीनों अंजामों के पक्के सच के बाद निष्कर्ष में आता है। रब, नाम और महान विशेषण के अलग लक्ष्य वही सही हैं; नए संदर्भ का अलग नोट लिखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:1",
+      "arabicWords": 9,
+      "conclusion": "सबहा का पूरा हो चुका पाकी-बयान, लिल्लाह का संबंध और मा का समूचा कर्ता पढ़ा। अनलिंक उसने को उसी मा के जो कुछ है वाले विषय से जोड़ा; अज़ीज़/हकीम अलग सही हैं। अंतिम स्वतंत्र समीक्षा: अंतिम है को अज़ीज़8 और हकीम9 के संयुक्त गुणों से अलग साझा किया; दोनों के व्यक्तिगत base/context/note स्पष्ट किए।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:2",
+      "arabicWords": 11,
+      "conclusion": "आसमान और ज़मीन दोनों का राज है, इसलिए का साझा किया। जीवन देने और मौत देने की क्रियाएँ अलग हैं; आख़िरी हर चीज़ पर में explicit आला अपना सही कारक रखता है। अंतिम स्वतंत्र समीक्षा: ज़िंदा करना5 और मौत देना6 के एक हिंदी वह को दोनों वास्तविक क्रिया-कर्ताओं से साझा किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:3",
+      "arabicWords": 9,
+      "conclusion": "अव्वल/आख़िर और ज़ाहिर/बातिन के चार नाम पढ़े। मूल नाम और पहले से योग्य व्याख्यात्मक नोट सुरक्षित रखे; प्राथमिक ग्रंथों की दूसरी व्याख्याएँ थोपकर पाठ नहीं बदला। बि-कुल्लि का को शैइ संज्ञा से हटाकर बि पर रखा। अंतिम स्वतंत्र समीक्षा: अंतिम है केवल अपने अक्षरों पर चारों समन्वित गुण2/3/4/5 से साझा किया। जालंधरी की दोनों qualified व्याख्याओं का exact प्रकाशित अनुवाद सीधे सत्यापित किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:4",
+      "arabicWords": 36,
+      "conclusion": "सभी 36 शब्द और तीन खंड पढ़े। आसमान/ज़मीन का को साझा; चार मा-विषयों के यह सब को उन्हीं चारों से जोड़ा। फ़ीहा का उसमें और ऊपर चढ़ना स्पष्ट किया; ऐन/मा जहाँ/कहीं अलग। साथ होने का संदर्भ Ibn Kathir और स्थान-शर्त QAC से जाँची।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "57:5",
+      "arabicWords": 8,
+      "conclusion": "राज वाली दोहराई पंक्ति इस बार सारे मामलों के अल्लाह की ओर लौटाए जाने से जुड़ती है। दोनों संज्ञाओं का का साझा; तुरजअ का कर्मवाच्य और इला की ओर अलग सही हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:6",
+      "arabicWords": 12,
+      "conclusion": "रात/दिन के दोनों उलट क्रम, फ़ी के दोनों में और यूलिजु की क्रियाएँ अलग सही हैं। ज़ातुस्सुदूर के दिल की भीतरी बातें वाले मुहावरे में प्रत्येक शब्द का मूल और बि का को स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:7",
+      "arabicWords": 15,
+      "conclusion": "अल्लाह/रसूल के ईमान में पर वास्तविक बि-अल्लाह पर रखा। मिम्मा-जअलकुम-मुस्तख़्लफ़ीन-फ़ीहि का बड़ा समूह चार अलग शब्दों में तोड़ा; अनलिंक माल संबंधसूचक मा से। temporary responsibility/वारिस का भाव Ibn Kathir से जाँचा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:8",
+      "arabicWords": 15,
+      "conclusion": "मालकुम के implied हो गया है को क्या/तुम्हें के वास्तविक संयुक्त भाव से साझा किया। कि अगले हाल-वाक्य की क्रिया पर है; QAC से रचना जाँची। अहद के रब/रसूल की बैअत और पुराने वचन वाले संदर्भ Ibn Kathir से पढ़े।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:9",
+      "arabicWords": 17,
+      "conclusion": "ताकि से शुरू निकालकर लाने की एक क्रिया, मिन/इला की दिशाएँ और अँधेरों/रोशनी की उपमा अलग पढ़ी। रऊफ़ के लाम और इन्न की ताकीद बेशक में साझा की; दोनों रहमत वाले गुण अलग रखे। अंतिम स्वतंत्र समीक्षा: अंतिम है नरमी16 और रहम17 के दोनों गुणों से साझा किया; लाम की स्वतंत्र ताकीद सुरक्षित।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:10",
+      "arabicWords": 37,
+      "conclusion": "सभी37शब्द पढ़े। सवाल का implied predicate, संयुक्त विरासत का की, मन का वे, यस्तवी का हैं, मिन-क़ब्ल/मिन-बाद अलग किए। फ़तह की दो योग्य व्याख्याएँ Ibn Kathir से जाँचीं। हुस्ना का superlative बेहतरीन इनाम किया; दोनों समूहों के अच्छे वादे सुरक्षित हैं।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "57:11",
+      "arabicWords": 12,
+      "conclusion": "मन/ज़ा अलग करने के लिए वह कौन है कहा; ज़ा को अकेला है अर्थ नहीं दिया। युक़्रिदु/क़र्दन का क़र्ज़ साझा किया। फ़युदाअिफ़हु में अल्लाह और उस क़र्ज़ को कहकर कर्ता/कर्म साफ़ किए; लहु देने वाले का है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "57:12",
+      "arabicWords": 22,
+      "conclusion": "दोनों लिंगों का को साझा और बैन-अैदीहिम के मुहावरे में बीच/हाथ के अलग मूल रखे। आगे का भाव साझा है। QAC में हुवा pronoun of separation है, इसलिए यही साझा किया और है को कामयाबी के predicate पर रखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:13",
+      "arabicWords": 27,
+      "conclusion": "सभी27शब्द पढ़े। लिल्लज़ीना/आमनू के ईमान/वालों से अलग; रोशनी का कुछ लेना और दीवार का संदर्भ Ibn Kathir से जाँचा। बातिनहु/फ़ीहि तथा मिन/क़िबलिहि के स्थान-भाव अलग मूल/नोट सहित noun-primary साझा spans में खोले। द्वितीय समीक्षा में मिन25 का context भी वास्तविक साझा हिंदी की ओर किया; उसका स्वतंत्र मूल से / तरफ़ से और मुख्य दिशा-संज्ञा26 सुरक्षित। अंतिम स्वतंत्र समीक्षा: लहु19 का base उसका / उसके लिए और दीवार के दरवाज़े वाला possessive नोट साफ़ किया; literal लहु को जिसमें का शब्दार्थ नहीं बनाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:14",
+      "arabicWords": 20,
+      "conclusion": "फ़तनतुम को सामान्य मुसीबत से हटाकर गुनाहों में फँसाया किया; अमानी की झूठी उम्मीदें स्पष्ट कीं। Ibn Kathir से तौबा टालना, पुनर्जीवन पर शक, मौत और शैतान वाले संदर्भ जाँचे। अल्लाह के बारे में वाले बि को गलत माध्यम नहीं बनाया। अंतिम स्वतंत्र समीक्षा: जालंधरी के ईमान वालों पर हादसों का इंतज़ार वाले प्रकाशित मूल अनुवाद को सीधे पढ़कर मौजूदा attribution सत्यापित किया।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "57:15",
+      "arabicWords": 15,
+      "conclusion": "फ़िद्या की छुटकारे की कीमत न लिए जाने का कर्मवाच्य और दोनों समूह अलग पढ़े। मौलाकुम का आग का उनके लायक़ ठिकाना वाला अर्थ Ibn Kathir से पुष्ट है; मौला का मूल और संदर्भ साफ़ किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:16",
+      "arabicWords": 28,
+      "conclusion": "सभी28शब्द पढ़े। अभी सवाल के अलम पर; वमा/नज़ल/मिन/हक़्क़ अलग, उतरना और संबंध साझा, सच noun-primary। मिन-क़ब्ल का पहले क़ब्ल-primary साझा; ताला/अलैहिम/अमद अलग क्रिया/सर्वनाम/अवधि हैं। दिल झुकना और सख़्त होना संदर्भ से पढ़ा। अंतिम स्वतंत्र समीक्षा: मिन12 के सच की पहचान वाले संबंध और मिन19 के मिन-क़ब्ल में पहले होने वाले context को मूल से अलग साफ़ किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:17",
+      "arabicWords": 13,
+      "conclusion": "ज़मीन को ज़िंदा करना और उसकी मौत का सूखी ज़मीन वाला भाव पढ़ा। बाद का के बाद सही है; बय्यन्ना का हमने और लअल्लकुम/तअक़िलून का तुम सही हैं। आख़िरी तुम को दोनों योगदान से साझा किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:18",
+      "arabicWords": 12,
+      "conclusion": "मुस्सद्दिक़ीन/मुस्सद्दिक़ात का चुना हुआ पाठ दान देने वाले है, जिसे Baghawi की assimilation व्याख्या से जाँचा। मर्द/औरतें अलग और जो/दान देना साझा किया; अक़्रदू/क़र्दन का क़र्ज़ साझा और बाकी अच्छा/कई गुना/इनाम अलग।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:19",
+      "arabicWords": 20,
+      "conclusion": "पर को वास्तविक बि-अल्लाह पर रखा; उलाइका/हुम का वही साझा और हैं सिद्दीक़ून के predicate पर। शहीदों को अलग वाक्य में लेने का मौजूदा विकल्प Ibn Kathir में स्पष्ट समर्थित है; दूसरी व्याख्या मुख्य पाठ पर नहीं थोपी। अंतिम स्वतंत्र समीक्षा: इनाम12 और रोशनी13 के संयुक्त नामों में केवल है साझा किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:20",
+      "arabicWords": 39,
+      "conclusion": "सभी39शब्द पढ़े। बारिश वाली टूटी हिंदी पंक्ति को इसकी मिसाल ... जैसी है किया और जिससे उगी फसल से संबंध सहज किया। कुफ़्फ़ार के किसानों और रज़ामंदी के अल्लाह-प्रसंग के सही पुराने नोट रखे। आख़िरी मा/हयात/दुन्या/इल्ला समूह अलग करके बस में नकार-अपवाद साझा किया। अंतिम स्वतंत्र समीक्षा: प्रथम जीवन-वर्णन के है को पाँचों समान गुण5/6/7/8/10 और बाद के माफ़ी/रज़ामंदी वाले है को30/33से साझा किया; भी और प्रत्येक संज्ञा अपने लक्ष्य पर।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "57:21",
+      "arabicWords": 25,
+      "conclusion": "सभी25शब्द पढ़े। जन्नत के साथ दोहराया की ओर मूल इला का; यह तैयार की गई है का छिपा कर्ता; चौड़ाई का की दोनों नामों से साझा; ईमान का पर बि-अल्लाह पर। युतीहि के फ़ज़्ल-कर्म और मन के प्राप्तकर्ता को स्पष्ट हिंदी से अलग किया। अंतिम स्वतंत्र समीक्षा: वह को चाहने21 और देने19 की दोनों क्रियाओं से साझा किया; पाने वाला जिसे/उसे20 अलग सुरक्षित।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "57:22",
+      "arabicWords": 21,
+      "conclusion": "सभी21शब्द पढ़े और QAC से फ़ी किताब की मुसीबत की हालत वाली रचना जाँची। खुद तुम से अनफ़ुस सहज; कोई में emphatic मिन/indefinite noun साझा; वह मुसीबत को लौटता है। लिखा होना किताब/फ़ी के संयुक्त भाव से; मिन-क़ब्ल अलग, अन का nominalization साझा। हा की तीन योग्य व्याख्याएँ नोट में। अंतिम स्वतंत्र समीक्षा: नोट में में केवल फ़ी11 और संयुक्त लिखी होती है11+12 का अंतर स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "57:23",
+      "arabicWords": 15,
+      "conclusion": "उस पर में उस मा का दोहराया विषय और पर आला का अलग अर्थ है। दुःख/खुशी को धैर्य/शुक्र और इतराने के संदर्भ में Ibn Kathir से पढ़ा। दोनों घमंडी गुणों का को साझा है; सामान्य इंसानी भावों का अनावश्यक नया निषेध नहीं जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:24",
+      "arabicWords": 12,
+      "conclusion": "कंजूसी, दूसरों को उसका कहना और मुँह फेरना अलग पढ़े। हुवा की ही वाली ताकीद सही है। ग़नी की सकारात्मक बेनियाज़ी हिंदी के किसी का मोहताज नहीं वाले मुहावरे में समझाई। अंतिम स्वतंत्र समीक्षा: बेनियाज़11 और तारीफ़ के लायक़12 दोनों पर एक अंतिम है साझा किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:25",
+      "arabicWords": 28,
+      "conclusion": "सभी28शब्द पढ़े। भेजने/उतारने का हमने साझा किया; मीज़ान का इंसाफ़, लोहे की ताक़त/फ़ायदे और मदद का दीन/रसूलों वाला संदर्भ Ibn Kathir से जाँचा। जानकर सामने लाने का योग्य पुराना नोट रखा; लोहा उतरने से नया वैज्ञानिक दावा नहीं निकाला। अंतिम स्वतंत्र समीक्षा: ताक़त15/फ़ायदे17 के हैं और क़वी27/अज़ीज़28 के है अलग सही संयुक्त लक्ष्य बने। अंतिम वाक्य-सहजता समीक्षा: QAC57:25 में वलियअलम का पूर्व लियक़ूमा के साथ उद्देश्य-संबंध सीधे पढ़ा। अधूरे और ताकि को यह इसलिए भी है कि से पूरा करके उद्देश्य को पहले के भेजने/उतारने से जोड़ा। वाव-लाम सहित मूल और पहले से जानने का नोट स्पष्ट; कर्म/कर्त्ता/हाइलाइट पुराने सटीक शब्दों पर रहे।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "57:26",
+      "arabicWords": 14,
+      "conclusion": "नूह/इब्राहीम का को और अरसलना/जअलना का हमने साझा किया। हिमा का दो लोगों का सर्वनाम स्पष्ट किया। औलाद में नबूवत/किताब और कुछ सही राह बनाम बहुत नाफ़रमान का वास्तविक अनुपात सुरक्षित है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:27",
+      "arabicWords": 39,
+      "conclusion": "सभी39शब्द पढ़े। पीछे-पीछे भेजने, ईसा के सम्मान वाले singular pronouns और हमने की साझेदारी जाँची। रज़ामंदी के लिए खुद बनाई रीत का मौजूदा अर्थ Ibn Kathir के वैध विकल्प से पुष्ट; elided उन्होंने ऐसा किया था इब्तदऊहा पर। हक़्क़/रिआयत अलग, वैसा मानक वाले हक़्क़ पर।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:28",
+      "arabicWords": 21,
+      "conclusion": "संबोधन अल्लज़ीना/आमनू को वालो/ईमान अलग किया। तक़वा, रसूल पर ईमान, दो हिस्से, रोशनी/उसके सहारे और माफ़ी के हर संबंध को पढ़ा। मूल व्यापक संबोधन रखा; दो हिस्से को एक हिस्से या नया संख्या-दावा नहीं बनाया। अंतिम स्वतंत्र समीक्षा: केवल वह8+12+17 साझा किया, पहले तुम्हें को8ही रखा; दूसरे तुम्हारे लिए13 और अंतिम तुम्हें18 अलग हैं। ग़फ़ूर20/रहीम21 का है दोनों से साझा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "57:29",
+      "arabicWords": 22,
+      "conclusion": "सभी22शब्द पढ़े। Baghawi से पहले ला-सिला और ताकि जान लें का मौजूदा अर्थ पुष्ट; 1/2 अलग, दूसरे अल्ला का नकार सुरक्षित। हाथ में का अख़्तियार वाला संदर्भ रखा। युतीहि के फ़ज़्ल-कर्म को मन के जिसे/उसे प्राप्तकर्ता से स्पष्ट अलग करके 21 के समान सहज हिंदी की। अंतिम स्वतंत्र समीक्षा: वह18+16 साझा; फ़ज़्ल का कर्म-सर्वनाम और मन17 का पाने वाला व्यक्ति स्पष्ट अलग रखे।",
+      "sourceChanged": true,
+      "translationChanged": true
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "reviewer": "B independent of author A",
+  "scope": [
+    "46:14",
+    "46:17",
+    "46:19",
+    "46:21",
+    "46:27",
+    "46:32",
+    "46:35"
+  ],
+  "status": "PASS_TWO_MAPPING_FINDINGS_RESOLVED",
+  "method": "Read each of seven full Arabic ayahs, main before/after Hindi, current source ownership and custom notes, and streamed Omari/Saheeh/Jalandhari reference paragraphs. Independently opened primary sources for promise morphology, no-escape idiom and short-stay/proclamation interpretation. No source046 edits by this reviewer.",
+  "review": [
+    {
+      "ref": "46:14",
+      "finding": "Reward-for-deeds sentence preserves jazaan and bima kanu yaamalun; separating the clause is natural Hindi. Precise work-noun ownership follow-up requested."
+    },
+    {
+      "ref": "46:17",
+      "finding": "Second-person dual promise is restored; both parent addressees, first-person object and resurrection question remain explicit. All reference editions support the message; Saheeh and Corpus explicitly preserve promise."
+    },
+    {
+      "ref": "46:19",
+      "finding": "Purpose lam is preserved as यह इसलिए है कि. Recompense, individual degrees and no-wrongdoing close remain unchanged."
+    },
+    {
+      "ref": "46:21",
+      "finding": "मुझे तुम्हारे लिए ... डर है is natural Hindi for inni akhafu alaykum; punishment remains the thing feared for them. Indefinite एक should be owned by day noun, not greatness adjective."
+    },
+    {
+      "ref": "46:27",
+      "finding": "Natural relative clause preserves ma, hawlakum and towns. Destroyed towns were around the addressees; signs and returning from denial remain intact."
+    },
+    {
+      "ref": "46:32",
+      "finding": "Cannot escape Allah’s grasp is a contextually precise idiom for not frustrating Him. Tabari explicitly explains that fleeing anywhere on earth cannot evade His power or punishment. The source retains literal base meaning."
+    },
+    {
+      "ref": "46:35",
+      "finding": "Only a brief portion of a day gives the same restrictive-negation/exception sense as no longer than that; past residence and as-though viewpoint remain explicit. Primary Ibn Kathir supports perceived short stay, unhurried punishment and the chosen proclamation reading."
+    }
+  ],
+  "sourceSha256": {
+    "source-vault/easy-hindi/surah-046.json": "62c9888bf1addb04aac01e1d6e837abaaea315089809fd8069229b6541535010"
+  },
+  "requestedFollowups": [
+    {
+      "ref": "46:14",
+      "finding": "Move कामों from bima7 to yaamalun9; keep संबंध उन/का/जो on7 and past थे on kana8.",
+      "status": "resolved_and_independently_read_back"
+    },
+    {
+      "ref": "46:21",
+      "finding": "Move indefinite एक from adjective azeem25 to day noun24; keep बड़े on25.",
+      "status": "resolved_and_independently_read_back"
+    }
+  ],
+  "primarySources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(46:17:6)",
+      "checked": "Question/promise with dual subject suffix and first-person object; source improves explicit तुम दोनों मुझसे वादा."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura46-aya32.html",
+      "checked": "Fleeing anywhere on earth cannot escape divine power or punishment; supports natural पकड़ से बच नहीं सकता."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura46-aya35.html",
+      "checked": "Short perceived worldly/barzakh stay; do not hasten punishment; Quran-as-proclamation is an explicitly stated reading."
+    }
+  ],
+  "sourceComparisons": [
+    "Tanzil canonical Uthmani Arabic for all seven ayahs",
+    "Stored Urdu Jalandhari for all seven ayahs",
+    "Archived Hindi Al-Omari for all seven ayahs",
+    "Archived English Saheeh for all seven ayahs"
+  ],
+  "resolutionVerification": "Read final source after author update:46:14 bima7 owns उन/का/जो, yaamalun9 owns कामों/करते and kana8 alone owns वे/थे;46:21 day noun24 owns एक/दिन की and adjective25 owns बड़े. Original main-text approval stands; no unaddressed issue remains."
+}

@@ -1,0 +1,72 @@
+{
+  "reviewer": "B independent of author C",
+  "scope": [
+    "50:8",
+    "50:11",
+    "50:16",
+    "50:22",
+    "50:32",
+    "50:33",
+    "50:37",
+    "50:42"
+  ],
+  "status": "PASS_NO_ACTIONABLE_ISSUES",
+  "method": "Read all eight complete canonical Arabic ayahs, changed Hindi, current source mappings/word meanings and all three streamed archived references in bounded outputs. Independently opened relevant primary morphology/tafsir sources for the bihi pronoun, covenant and true-call interpretations. No source050/051 edits.",
+  "review": [
+    {
+      "ref": "50:8",
+      "finding": "Pass: munib describes turning back to Allah, not merely physical return. Explicit direction is consistent with both archived Omari and Saheeh and the visible word note; all context-added words stay with munib."
+    },
+    {
+      "ref": "50:11",
+      "finding": "Pass: rizqan is provision/as provision, and li-l-ibad explicitly identifies the beneficiaries. New Hindi keeps those meanings separate and preserves the dead-land/resurrection continuation."
+    },
+    {
+      "ref": "50:16",
+      "finding": "Pass: मन उसे सुझाता है is natural Hindi for inner whispering/thoughts. The to-him bihi interpretation is directly supported by Quranic Arabic Corpus word50:16:7, and by Saheeh. Jugular-vein metaphor and existing explanatory interpretation remain unchanged."
+    },
+    {
+      "ref": "50:22",
+      "finding": "Pass: इससे is only correct Hindi word joining. Independent इस/से ownership remains appropriate to hadha/min; sharp sight is correctly distinct from the iron homograph."
+    },
+    {
+      "ref": "50:32",
+      "finding": "Pass: awwab has repeated return to God; hafiz as keeping the covenant is explicitly supported by Ibn Kathir and archived Saheeh. The added हर इंसान expresses the qualified every-person sense of li-kulli, not a promise to every unqualified person."
+    },
+    {
+      "ref": "50:33",
+      "finding": "Pass: उसी की ओर supplies the destination of munib from the immediately named Rahman. The unchanged unseen-fear and returning-heart wording match Arabic and comparison editions."
+    },
+    {
+      "ref": "50:37",
+      "finding": "Pass: इसमें is word joining only; it keeps separate this/in mapping. Listening with the heart present accurately explains shahid, preserves the or alternative, and the two retained short idioms have distinct per-member notes."
+    },
+    {
+      "ref": "50:42",
+      "finding": "Pass: सचमुच expresses the actual/true hearing and resurrection-call sense of bil-haqq in everyday Hindi, consistent with Jalandhari’s certainty and Ibn Kathir’s coming of the previously doubted truth. The local note retains that truth/resurrection context."
+    }
+  ],
+  "sourceSha256": {
+    "source-vault/easy-hindi/surah-050.json": "18f96558b19f292b10f84407cfbc9056e82ea4dff61bd8f4652002ad7f000aa0"
+  },
+  "primarySources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(50:16:7)",
+      "checked": "Third-person bihi gloss to him; supports the chosen natural-Hindi mapping."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura50-aya32.html",
+      "checked": "Awwab as repentant returner and hafiz as guarding covenant without breaking it."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura50-aya42.html",
+      "checked": "Blast brings the truth that had been doubted; emergence is from the graves."
+    }
+  ],
+  "sourceComparisons": [
+    "Tanzil canonical Uthmani Arabic for selected ayahs",
+    "Stored Urdu Jalandhari for each of the eight ayahs",
+    "Archived Hindi Al-Omari for each of the eight ayahs",
+    "Archived English Saheeh for each of the eight ayahs"
+  ]
+}

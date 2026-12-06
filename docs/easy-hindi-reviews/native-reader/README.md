@@ -22,6 +22,12 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | 20 (focused audit) | 27:56–29:45 | 171 | 2,554 | 8 | 360 and 510 px |
 | 21 (preserved upstream audit) | 29:46–33:30 | 178 | 2,582 | 16 | 360 and 510 px |
 | 22 (preserved upstream audit) | 33:31–36:27 | 169 | 2,638 | 12 | 360 and 510 px |
+| 23 (preserved upstream audit) | 36:28–39:31 | 357 | 2,628 | 12 | 360 and 510 px |
+| 24 (preserved upstream audit) | 39:32–41:46 | 175 | 2,520 | 8 | 360 and 510 px |
+| 25 (focused audit) | 41:47–45:37 | 246 | 2,668 | 16 | 360 and 510 px |
+| 26 (focused audit) | 46:1–51:30 | 195 | 2,612 | 24 | 360 and 510 px |
+| 27 (continued focused audit) | 51:31–57:29 | 399 | 2,528 | 24 | 360 and 510 px |
+| 28 (continued focused audit) | 58:1–66:12 | 137 | 2,618 | 36 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
@@ -43,6 +49,31 @@ prepared harness with this Maven test selection.
 ```
 
 ## What was checked
+
+### Continued paras 27–28
+
+The [continued review](../juz-27-28-focused-audit-2026-12-06/README.md) preserves
+the prior 536 per-ayah readings and verifies unchanged review hashes before
+independently reading all 42 later deltas. The full 87-method suite keeps all
+81 earlier methods and adds complete traversals, 1,784 independent literal
+selections, 1,421 reverse cases, 941 visible base/context/note cases, explicit
+route boundaries and all fifteen Surah 52–66 openings. Every meaningful Hindi
+target is exercised in collapsed and expanded layouts at both widths. Each
+reverse tap or hold must produce a fresh correct callback and visible Arabic
+and Hindi selection. The production route is continuous through 66:12;
+67:1 remains on its prior route. The Python gate compares all 5,146 reviewed
+body words across source, runtime and export.
+
+### Focused paras 25–26
+
+The [para 25–26 review](../juz-25-26-review/README.md) records the per-ayah
+Arabic/Hindi review and the independent literal, reverse-owner and popup fixtures.
+Both full traversals derive their boundaries from Tanzil and exercise every
+Arabic body/opening word and Hindi word or subword in collapsed and expanded
+layouts. The 41:47 short **से** regression requires a fresh selection callback
+on every tap and hold. Separate tests protect both scope boundaries and all
+ten opening Bismillahs. Runtime/export parity is checked for every reviewed
+word's base meaning, contextual meaning and note.
 
 ### Focused paras 17–20
 

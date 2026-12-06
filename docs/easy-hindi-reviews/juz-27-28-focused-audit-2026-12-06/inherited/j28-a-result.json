@@ -1,0 +1,119 @@
+{
+  "scope": "Juz28 reviewer A: all surah60,61,62",
+  "baseline": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "reviewedAyahs": 38,
+  "reviewedArabicBodyWords": 744,
+  "sourceFiles": {
+    "source-vault/easy-hindi/surah-060.json": {
+      "sha256": "a275c40c19dfd0d45e248926cb10a659f8b0e832ff815e11acfb5b50125b38e8",
+      "reviewedRowsHash": "6e19827e950cb31074bcd652a5feea190b850c485dbebe6c6a437a5ef0f240ee",
+      "ayahs": 13,
+      "changedAyahs": 13,
+      "changedTexts": 7
+    },
+    "source-vault/easy-hindi/surah-061.json": {
+      "sha256": "0ab1f8b7716bf2644f3f194a8c89af0ffab8f13b2ba04c914fb3575deff1d331",
+      "reviewedRowsHash": "1f951f27d33ff356f876c6ea5aa1f795f92c7fb5429a00d3efa6458446a33513",
+      "ayahs": 14,
+      "changedAyahs": 14,
+      "changedTexts": 6
+    },
+    "source-vault/easy-hindi/surah-062.json": {
+      "sha256": "07ebb5d57249b048402ca102bf8ff014d2edd6cecb2cd6151c7c39855d4629e7",
+      "reviewedRowsHash": "ef8373d60b36877bd4074f3e5eb00a206fc1346f27e441d304409d6ee7cc1311",
+      "ayahs": 11,
+      "changedAyahs": 11,
+      "changedTexts": 5
+    }
+  },
+  "changedRefs": [
+    "60:1",
+    "60:2",
+    "60:3",
+    "60:4",
+    "60:5",
+    "60:6",
+    "60:7",
+    "60:8",
+    "60:9",
+    "60:10",
+    "60:11",
+    "60:12",
+    "60:13",
+    "61:1",
+    "61:2",
+    "61:3",
+    "61:4",
+    "61:5",
+    "61:6",
+    "61:7",
+    "61:8",
+    "61:9",
+    "61:10",
+    "61:11",
+    "61:12",
+    "61:13",
+    "61:14",
+    "62:1",
+    "62:2",
+    "62:3",
+    "62:4",
+    "62:5",
+    "62:6",
+    "62:7",
+    "62:8",
+    "62:9",
+    "62:10",
+    "62:11"
+  ],
+  "translationChangedRefs": [
+    "60:1",
+    "60:2",
+    "60:4",
+    "60:5",
+    "60:7",
+    "60:10",
+    "60:12",
+    "61:1",
+    "61:5",
+    "61:6",
+    "61:9",
+    "61:12",
+    "61:14",
+    "62:1",
+    "62:2",
+    "62:3",
+    "62:4",
+    "62:8"
+  ],
+  "literalCases": 220,
+  "noteCases": 89,
+  "reverseCases": 128,
+  "sourceChecks": "All three per-file source/enrich/refine/expanded validations passed: no meaningful unlinked Hindi, no retained multiword groups, no single-word context/gloss mismatch, no errors.",
+  "fixtureStages": "source, actual builder refine/enrich order, expanded: identical selected characters and all anchors within one clause; all passed.",
+  "fixtureChecks": "All independently authored literal-selection, popup and primary reverse expectations passed. Every reverse anchor is unique within exactly one clause.",
+  "limitations": "Native tap simulation, repository-wide regression and build/CI are owned by root and technical reviewer; reviewer A did not run or claim those gates.",
+  "artifacts": {
+    "/tmp/quran-review/j28-a-review.json": {
+      "sha256": "1b6df09ff56424ccffaefa50bcec5eedb176d3f8c063d8fd474cff56f7117a1a"
+    },
+    "/tmp/quran-review/j28-a-literal.json": {
+      "sha256": "cc4fcd4a67a8377705c3612e4d4ce81b09d8659ed4b83c21d33ded1fe1489c6f"
+    },
+    "/tmp/quran-review/j28-a-notes.json": {
+      "sha256": "6f474ba7b1d1900a13d64a255015441484bad49c34859dacdc51f2eb63f96738"
+    },
+    "/tmp/quran-review/j28-a-reverse.json": {
+      "sha256": "496a45e712ba591452527f7639c8ca6184fc06f04aa87a27470d43dfa7c0eea8"
+    },
+    "/tmp/quran-review/j28-a-fixture-check.json": {
+      "sha256": "b58446d240cb8ee1c9248a4746b9172f998cf18863c9ef1280e1302639c43f68"
+    },
+    "/tmp/quran-review/j28-a-opening-review.json": {
+      "sha256": "b8424c3570ed71d23ae2b837b1a229103c6d0411b9b3fbafb26ca09f4cd3df9e"
+    },
+    "/tmp/quran-review/j28-a-stage-check.json": {
+      "sha256": "e51fbb3803f36863edb676105edc992f8cb30449f81b41fb535b8e372a789c93"
+    }
+  }
+}
