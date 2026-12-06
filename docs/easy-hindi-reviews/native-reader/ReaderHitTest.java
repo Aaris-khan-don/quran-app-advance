@@ -508,15 +508,27 @@ public class ReaderHitTest {
                 o(58,22,34,p("जिनके नीचे")),
                 o(62,8,18,p("तुम करते थे")),
                 o(65,7,15,p("बोझ डालता है")),
-                o(69,33,4,p("ईमान नहीं रखता था")),
-                o(74,45,2,p("और हम","हम"),p("बेबुनियाद बातों में"),p("साथ पड़ते थे","पड़ते थे")),
-                o(78,27,4,p("उम्मीद नहीं रखते थे")),
+                o(69,33,4,p("बेशक वह","वह"),p("ईमान नहीं रखता","ईमान"),p("ईमान नहीं रखता","रखता")),
+                o(69,33,3,p("ईमान नहीं रखता","नहीं")),
+                o(69,33,2,p("बेशक वह","वह"),p("रखता था","था")),
+                o(74,45,2,p("और हम","हम"),p("बेबुनियाद बातों में"),p("साथ पड़ते थे","पड़ते")),
+                o(74,45,1,p("और हम"),p("साथ पड़ते थे","थे")),
+                o(74,45,3,p("पड़ने वालों के साथ","के साथ")),
+                o(74,45,4,p("बेबुनियाद बातों में पड़ने वालों")),
+                o(78,27,4,p("बेशक वे हिसाब की","वे"),p("उम्मीद नहीं रखते","उम्मीद"),p("उम्मीद नहीं रखते","रखते")),
+                o(78,27,2,p("बेशक वे","वे"),p("नहीं रखते थे","थे")),
+                o(78,27,3,p("उम्मीद नहीं रखते","नहीं")),
                 o(78,35,6,p("झूठ")),
-                o(98,1,9,p("वे अपना इनकार छोड़ने वाले नहीं थे")),
+                o(98,1,9,p("अपना इनकार छोड़ने वाले")),
+                o(98,1,1,p("छोड़ने वाले नहीं थे","नहीं")),
+                o(98,1,2,p("छोड़ने वाले नहीं थे","थे")),
+                o(98,1,3,p("जिन्होंने इनकार किया","जिन्होंने"),p("किया, वे अपना","वे")),
                 o(101,4,4,p("उड़ने वाले छोटे कीड़ों जैसे")),
                 o(104,5,4,p("चूर कर देने वाली आग")),
-                o(109,2,2,p("मैं इबादत नहीं करता")),
-                o(112,3,4,p("और न वह जन्मा"))
+                o(109,2,2,p("मैं इबादत नहीं करता","मैं इबादत"),p("मैं इबादत नहीं करता","करता")),
+                o(109,2,1,p("इबादत नहीं करता","नहीं")),
+                o(112,3,4,p("और न वह जन्मा","वह जन्मा")),
+                o(112,3,3,p("और न वह जन्मा","और न"))
         ));
     }
 
@@ -2317,6 +2329,30 @@ public class ReaderHitTest {
             }
             linked.clearSelection();
         }
+    }
+
+    @Test public void productionTapsForEveryJuzTwentyNineWord() throws Exception {
+        verifyTanzilJuz(29, 431, 2661, 44);
+    }
+
+    @Test public void productionTapsForEveryJuzThirtyWord() throws Exception {
+        verifyTanzilJuz(30, 564, 2308, 148);
+    }
+
+    @Test public void lastTwoParasOpeningBismillahAtBothWidths() throws Exception {
+        verifyOpeningBismillah(67, 114);
+    }
+
+    @Test public void lastTwoParasLiteralTargetsAtBothWidths() throws Exception {
+        verifyReviewedLiteralTargets("juz-29-30-review", 29, 30);
+    }
+
+    @Test public void lastTwoParasReverseOwnersAtBothWidths() throws Exception {
+        verifyReviewedReverseTargets("juz-29-30-review", 29, 30);
+    }
+
+    @Test public void lastTwoParasIndividualWordMeaningsAtBothWidths() throws Exception {
+        verifyReviewedWordMeanings("juz-29-30-review", 29, 30);
     }
 
     @Test public void juzTwentyFiveAndSixHindiTouchScopeKeepsBothBoundaries() throws Exception {
