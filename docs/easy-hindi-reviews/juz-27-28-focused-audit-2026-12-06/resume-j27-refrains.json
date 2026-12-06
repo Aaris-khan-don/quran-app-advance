@@ -1,0 +1,2630 @@
+{
+  "reviewer": "independent continuation reviewer A",
+  "scope": "Surah 55: all 31 revised refrain occurrences",
+  "status": "PASS_LANGUAGE_AND_ALIGNMENT_NO_NEW_SOURCE_CHANGE",
+  "method": "Read canonical Tanzil Arabic and full Hindi in four bounded Surah 55 batches: 1–25, 26–45, 46–61, 62–78. Every one of the 31 refrain occurrences was individually read with its surrounding context, all four explicit base/context/note records, singleton glosses, exact primary/shared Hindi fragments, and independent expected complete selections. Other Surah 55 ayahs were read as context; this receipt does not claim a fresh all-word audit of those other 47 ayahs. Existing prior per-ayah review receipts were inspected after the new reading. Archived comparison translations were streamed and only Surah 55 entries retained; 55:13/28/45/77 were read as targeted comparisons.",
+  "reviewedAyahs": 31,
+  "arabicWordsReviewed": 124,
+  "contextAyahsRead": 78,
+  "sourceEdits": 0,
+  "translationEdits": 0,
+  "mappingEdits": 0,
+  "findings": [
+    {
+      "kind": "confirmed_existing_correction",
+      "detail": "All 31 paragraphs now explicitly express the dual subject: तुम दोनों. Human and jinn communities are supported by 55:14–15 and 55:31–33, Tabari and Ibn Kathir."
+    },
+    {
+      "kind": "confirmed_exact_ownership",
+      "detail": "The attached fā/bi/ayyi owns तो, किन-किन and को; ālā owns नेमतों; rabbikumā owns अपने रब की and the shared तुम दोनों; tukadhdhibāni owns the primary तुम दोनों and झुठलाओगे. No substantive unowned segment or phrase group remains in these rows."
+    },
+    {
+      "kind": "confirmed_context_notes",
+      "detail": "Each blessing note reflects its actual immediate context. The warning-as-benefit explanation in the judgment section agrees with Ibn Kathir on 55:44; the enduring Lord and justice note at 55:28 is supported by Ibn Kathir on 55:27."
+    },
+    {
+      "kind": "fixture_coverage_addition",
+      "detail": "Existing all-31 exact fixtures already cover W1 and W2, while W3/W4 were independently asserted only at 55:13. Separate additions cover the other 30 rows with 60 exact W3/W4 selection cases, 93 contextual/dual note cases and 31 primary dual reverse cases."
+    }
+  ],
+  "inputSha256": {
+    "source-vault/easy-hindi/surah-055.json": "843ec668cf2c4e88401a4b90a9bbf156892d12cb24b6251de0f28c64be928c56",
+    "source-vault/tanzil/quran-uthmani.txt": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f",
+    "prior-j27-a-review.json": "15030c63dd1f52d170824ed300b4ed751b9e31d697b0f57adf8ed93daca311b7"
+  },
+  "finalSha256": {
+    "source-vault/easy-hindi/surah-055.json": "843ec668cf2c4e88401a4b90a9bbf156892d12cb24b6251de0f28c64be928c56"
+  },
+  "rowHashEncoding": "SHA-256 of UTF-8 json.dumps(row, ensure_ascii=False, sort_keys=True, separators=(comma,colon))",
+  "primarySources": [
+    {
+      "url": "https://corpus.quran.com/wordbyword.jsp?chapter=55&verse=13",
+      "observed": "Four words; fā and bi attached to ayyi, ālā plural favors, rabbikumā dual possessive, tukadhdhibāni dual form-II imperfect verb."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura55-aya13.html",
+      "observed": "Addresses humans and jinn; favors and divine power readings; context of the two creation descriptions."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura55-aya13.html",
+      "observed": "The two addressed classes are humans and jinn."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura55-aya27.html",
+      "observed": "Perishing creation, enduring Lord and just judgment explain the 55:28 note."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura55-aya44.html",
+      "observed": "Explicitly connects the punishment warning, mercy and justice with the repeated refrain."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura55-aya45.html",
+      "observed": "Human/jinn address and the rhetorical purpose of repetition after each listed favor."
+    }
+  ],
+  "archivedComparisonReads": {
+    "sources": [
+      "source-vault/translations/urdu_jalandhari.json",
+      "source-vault/translations/hindi_omari.json",
+      "source-vault/translations/english_saheeh.json"
+    ],
+    "method": "Streamed JSON objects; retained only chapter 55; targeted read of 55:13, 55:28, 55:45 and 55:77.",
+    "sourceSha256": {
+      "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9",
+      "source-vault/translations/hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a",
+      "source-vault/translations/english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439"
+    }
+  },
+  "newFixtureFile": "/tmp/q2728-a-resumed-fixtures.json",
+  "newFixtureSha256": "4aa28d48a0394709c5d6b6370006766f260033f3d7aa8049f2617a7fb326b33b",
+  "newFixtureCounts": {
+    "literalCases": 60,
+    "noteCases": 93,
+    "reverseCases": 31
+  },
+  "verification": "Readback confirms source bytes unchanged; all four independently authored full-character expectations match each of the 31 source rows and every singleton link gloss matches the reviewed contextual meaning. No builds, native tests, git mutation or shared fixture mutation were performed by this continuation reviewer. Root owns integrated test gates.",
+  "ayahs": [
+    {
+      "ref": "55:13",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "09c20f6624d6dac22029542042ff8bde4b71169a2519b9ede25dbc7937b0f4c1",
+      "finalRowSha256": "09c20f6624d6dac22029542042ff8bde4b71169a2519b9ede25dbc7937b0f4c1",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:1–12",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Opening gifts: revelation, human speech, celestial order, justice, the earth and provisions. The first dual address is to humans and jinn, clarified by the following creation pair and 55:31/33.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उसके साथ जुड़ा बि झुठलाने का संबंध देता है। हिंदी का को इसी बि से आया है, नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "यहाँ पहले कही गई शिक्षा, पैदा करने, व्यवस्था और जीवों की रोज़ी जैसी नेमतें याद दिलाई गई हैं। यह उसका अलग नाम है; कौन-सी और को पिछले शब्द के हिस्से हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "इस सूरह में दोनों का संबोधन इंसानों और जिन्नों की दो जमातों से है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:16",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "1d66add0fff70f4fc3a99638a44b4735cc6c63c04275fa5ba73eb0ccd3d4e551",
+      "finalRowSha256": "1d66add0fff70f4fc3a99638a44b4735cc6c63c04275fa5ba73eb0ccd3d4e551",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:14–15",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Human and jinn creation are the immediately named two classes. Their distinct origins do not change the four-word interrogative or the ownership of the object marker.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। हिंदी को इसी बि का हिस्सा है; नेमतों के नाम से अलग है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "यह प्रश्न इंसान और जिन्न की अलग बताई गई पैदाइश के बाद आता है। नेमतें उसी पैदा करने की शक्ति और उससे मिलने वाले उपकारों की याद दिलाती हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। तुम्हारे रब और उसकी नेमतों का संबंध इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:18",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "3b5c35ac1683c21912c38c08a18d1810acf190a8fd7f44f59296497656f4a520",
+      "finalRowSha256": "3b5c35ac1683c21912c38c08a18d1810acf190a8fd7f44f59296497656f4a520",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:17",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The two eastern and western extremes are divine provisions in context. The addressees remain the two accountable communities, not the paired directions.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। हिंदी को इसी बि का हिस्सा है; नेमतों के नाम से अलग है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "यहाँ दोनों पूरबों और दोनों पश्चिमों की व्यवस्था के बाद नेमतों की याद दिलाई गई है। संबोधन फिर भी इंसानों और जिन्नों से है, दिशाओं से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। तुम्हारे रब और उसकी नेमतों का संबंध इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:21",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "eb6185abd6403c4d134a20f57030e2d7d960875de52fa1de143fc2d763dee70b",
+      "finalRowSha256": "eb6185abd6403c4d134a20f57030e2d7d960875de52fa1de143fc2d763dee70b",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:19–20",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The meeting waters and their barrier supply the local gift context. The dual addressee must not inherit the two waters as its referent.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। हिंदी को इसी बि का हिस्सा है; नेमतों के नाम से अलग है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "पानी के दो फैलावों और उनकी हदें रखने वाली आड़ के बाद यह नेमतों की याद है। यहाँ दरियाओं को संबोधित करने के बजाय इंसानों और जिन्नों से सवाल होता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। तुम्हारे रब और उसकी नेमतों का संबंध इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:23",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "a43c9d0dcec05b4ea3b963c56cc35290845a98eb726401bb402953604ca81e94",
+      "finalRowSha256": "a43c9d0dcec05b4ea3b963c56cc35290845a98eb726401bb402953604ca81e94",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:22",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Pearls and coral are the immediately described gifts. The favor noun is separate from the prefixed object relation and the dual act of denial.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। हिंदी को इसी बि का हिस्सा है; नेमतों के नाम से अलग है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "यहाँ पानी से मिलने वाले मोतियों और मूँगों जैसी चीज़ों के बाद नेमतों का सवाल है। नाम नेमतें उसी उपकार की याद दिलाता है, उनका इनकार करने की क्रिया अलग है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। तुम्हारे रब और उसकी नेमतों का संबंध इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:25",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "aea254173ab2f01666a206b7d5fe4d0581c83e1284301fd4f0d4042cd449ba7f",
+      "finalRowSha256": "aea254173ab2f01666a206b7d5fe4d0581c83e1284301fd4f0d4042cd449ba7f",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:24",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Ships in the sea provide the local gift context. Divine possession of the ships does not change the possessive Lord construction or human/jinn address.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। हिंदी को इसी बि का हिस्सा है; नेमतों के नाम से अलग है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "समंदर में चलते विशाल जहाज़ों की नेमत के बाद यह सवाल आता है। उनका मालिक रब है; दोनों का संबोधन यहाँ भी इंसानों और जिन्नों से है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। तुम्हारे रब और उसकी नेमतों का संबंध इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:28",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "1a73055fded4e09e635ef4c23d6baf098ba714bb6dd3413a6b5143f0cf40ead9",
+      "finalRowSha256": "1a73055fded4e09e635ef4c23d6baf098ba714bb6dd3413a6b5143f0cf40ead9",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:26–27",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The perishing creation and enduring Lord lead into the same appeal. The local note about the enduring Lord and justice is consistent with Ibn Kathir on 55:27; the dual address is retained.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है, नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "मिटने वाली मख़लूक़ और हमेशा बाक़ी रहने वाले रब के ज़िक्र के बाद यह नेमतों का सवाल है। उसका हमेशा रहना और इंसाफ़ करना उसी रब के उपकारों की याद दिलाता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। रब और उसकी नेमतों का संबंध भी इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:30",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "b9e043526e0ae986643adc2974c05574d1b9e2a7adcdd00ee66ff7f95c0cc2e6",
+      "finalRowSha256": "b9e043526e0ae986643adc2974c05574d1b9e2a7adcdd00ee66ff7f95c0cc2e6",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:29",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Dependence upon the Lord and His ongoing action explain the local note about care and provision. Each of the four word meanings remains distinct.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है, नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "सबके उसी से माँगने और उसके लगातार मदद व व्यवस्था करने के बाद यह नेमतों का सवाल है। नेमतों का नाम और उन्हें झुठलाने का काम अलग-अलग शब्दों में हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। रब और उसकी नेमतों का संबंध भी इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:32",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "73a84914ba20e15f46c6cbb271fbcb2cbadb79d8471c3533a86609b85734423f",
+      "finalRowSha256": "73a84914ba20e15f46c6cbb271fbcb2cbadb79d8471c3533a86609b85734423f",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:31",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The explicit address to the two communities and warning of reckoning support both dual forms. The local note treats advance warning and justice as divine benefit.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है, नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "हिसाब लिए जाने की चेतावनी के बाद यह सवाल आता है। पहले से खबरदार करना और इंसाफ़ का रास्ता बताना भी रब के उपकार की याद दिलाता है; सज़ा को खाने-पीने की नेमत नहीं कहा गया।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। रब और उसकी नेमतों का संबंध भी इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:34",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "cb4fe2ed20ca7acf4eb1608da015c1676b12579760e0021558e7e387eb7376c1",
+      "finalRowSha256": "cb4fe2ed20ca7acf4eb1608da015c1676b12579760e0021558e7e387eb7376c1",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:33",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The preceding explicit humans-and-jinn address resolves the pronouns. The paired heavens and earth are objects of the escape challenge, not the addressees.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है, नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "अल्लाह की पकड़ से बाहर निकलने की चुनौती के बाद यह नेमतों और उसकी ताक़त की याद है। यह सवाल इंसानों और जिन्नों से ही है, आसमानों और ज़मीन से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। रब और उसकी नेमतों का संबंध भी इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:36",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "666e20ea7234a01291f3e8ab9ff175f7f3adbc16428b3a02528e9e957a218357",
+      "finalRowSha256": "666e20ea7234a01291f3e8ab9ff175f7f3adbc16428b3a02528e9e957a218357",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:35",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Flame, smoke and inability to defend oneself are a warning setting. The local blessing note concerns being warned and shown the way; the same two communities are addressed.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है, नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "आग और धुएँ से बच न सकने की चेतावनी के बाद यह सवाल है। पहले खबरदार करके रास्ता दिखाने का उपकार याद दिलाया जाता है; दोनों का संबोधन अब भी इंसान और जिन्न हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। रब और उसकी नेमतों का संबंध भी इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:38",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "bb5d1bc276dd8be3bc9a90bd9b722afc2985ff86ce2463833d144547edecc4bb",
+      "finalRowSha256": "bb5d1bc276dd8be3bc9a90bd9b722afc2985ff86ce2463833d144547edecc4bb",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:37",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The splitting and transformation of the sky is the immediate resurrection scene. The warning-context note preserves the refrain without recasting the event as a material luxury.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और उससे जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है, नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "आसमान के फटने और बदलने की क़यामत वाली तस्वीर के बाद यह सवाल आता है। पहले से चेतावनी मिलना रब के उपकार की याद दिलाता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। रब और उसकी नेमतों का संबंध भी इसी रब्बिकुमा से आता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:40",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "e166c2b46508f73ec8434043d0070a7d13000d60e2d6b335db6abda0baa991d0",
+      "finalRowSha256": "e166c2b46508f73ec8434043d0070a7d13000d60e2d6b335db6abda0baa991d0",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:39",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The preceding human/jinn nouns belong to the scene of known guilt. The dual refrain still addresses both communities and the note keeps the warning and knowledge context.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को इसी बि से जुड़ता है, अगले नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "क़यामत के उस हाल में पूछताछ की ज़रूरत न होने के बाद यह सवाल है। रब की जानकारी और पहले से मिली चेतावनी को याद दिलाया गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों इंसानों और जिन्नों की जमातें हैं। रब्बिकुमा तुम दोनों का रब और उसकी नेमतों का संबंध जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:42",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "ff45d53190ff9d61ba6fc2f85773e81963c425470a1075ee64a130077867e754",
+      "finalRowSha256": "ff45d53190ff9d61ba6fc2f85773e81963c425470a1075ee64a130077867e754",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:41",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Identification and seizure of the guilty provide the local justice and warning context. No previous plural subject is incorrectly made owner of the Hindi dual address.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को इसी बि से जुड़ता है, अगले नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "गुनाहगारों की पहचान और पकड़े जाने के बाद यह सवाल है। रब की पहले से दी गई चेतावनी और उसके इंसाफ़ को याद दिलाया जाता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों इंसानों और जिन्नों की जमातें हैं। रब्बिकुमा तुम दोनों का रब और उसकी नेमतों का संबंध जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:45",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "b4d014d082215d86a6cd66ddf5a3d0725526d4903c93afd1e10badf4ad3df731",
+      "finalRowSha256": "b4d014d082215d86a6cd66ddf5a3d0725526d4903c93afd1e10badf4ad3df731",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:43–44",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The punishment scene closes with the refrain. Ibn Kathir on 55:44 explicitly connects warning, justice and mercy with this appeal, supporting the existing explanatory note.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को इसी बि से जुड़ता है, अगले नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "जहन्नम और खौलते पानी का अंजाम बताने के बाद यह सवाल है। पहले चेतावनी देकर बचने का रास्ता दिखाना रब का उपकार है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों इंसानों और जिन्नों की जमातें हैं। रब्बिकुमा तुम दोनों का रब और उसकी नेमतों का संबंध जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:47",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "5c3ad718980f09037cd54efd4d74b0e2c1d8aaa69f2ed0c4580b1a7a90211e13",
+      "finalRowSha256": "5c3ad718980f09037cd54efd4d74b0e2c1d8aaa69f2ed0c4580b1a7a90211e13",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:46",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The promised two gardens are the gifts; humans and jinn remain the two addressed classes. The two distinct dual constructions are kept separate.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को इसी बि से जुड़ता है, अगले नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "रब के सामने खड़े होने से डरने वाले के लिए दो बाग़ों के वादे के बाद यह सवाल है। दो बाग़ मिलने की नेमत और दोनों संबोधित जमातें अलग बातें हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों इंसानों और जिन्नों की जमातें हैं। रब्बिकुमा तुम दोनों का रब और उसकी नेमतों का संबंध जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:49",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "011c8c3c462280b874812dbfb3c53a7a70ddd879aa22e6b29a2c77d45ccd1258",
+      "finalRowSha256": "011c8c3c462280b874812dbfb3c53a7a70ddd879aa22e6b29a2c77d45ccd1258",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:48",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The branch-bearing gardens are the immediately described favor. The local note correctly distinguishes the garden dual from the human/jinn addressee.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को इसी बि से जुड़ता है, अगले नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "शाखों वाले दोनों बाग़ों का वर्णन सुनाने के बाद यह नेमतों की याद है। दोनों रब के सामने जवाबदेह इंसान-जिन्न हैं, बाग़ स्वयं सवाल का जवाब नहीं दे रहे।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों इंसानों और जिन्नों की जमातें हैं। रब्बिकुमा तुम दोनों का रब और उसकी नेमतों का संबंध जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:51",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "94c57c112a54dd80cc8f5bc61a8ab6d4421defcfe00740d23323733a26153fdb",
+      "finalRowSha256": "94c57c112a54dd80cc8f5bc61a8ab6d4421defcfe00740d23323733a26153fdb",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:50",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Flowing springs supply the specific local gift. Their number does not change the referents of the possessive suffix or dual verb in the refrain.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को इसी बि से जुड़ता है, अगले नेमतों के नाम से नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "दोनों बाग़ों में बहते पानी के दो सोतों के बाद यह नेमतों का सवाल है। पानी का बहना रब के दिए हुए आराम और रोज़ी की याद दिलाता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों इंसानों और जिन्नों की जमातें हैं। रब्बिकुमा तुम दोनों का रब और उसकी नेमतों का संबंध जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:53",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "b0f195cd9811689b6911e003a532b61beb78f52cf2412b45bb033abed8a6ab35",
+      "finalRowSha256": "b0f195cd9811689b6911e003a532b61beb78f52cf2412b45bb033abed8a6ab35",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:52",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The two kinds of each fruit are the local provision. The dual forms in the refrain still concern human and jinn communities.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है; नेमतों अलग नाम है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "हर फल की दो क़िस्मों का वर्णन सुनाने के बाद यह नेमतों की याद है। अलग फल और उनकी अलग क़िस्मों के बाद इंसानों-जिन्नों से सवाल दोहराया गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की जमातों को पुकारा गया है। रब्बिकुमा रब और उसकी नेमतों के बीच संबंध भी जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:55",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "341bb28173efee4740bb9c3df0f41124c8ed3ef584db6e62a1e099c7c687cfae",
+      "finalRowSha256": "341bb28173efee4740bb9c3df0f41124c8ed3ef584db6e62a1e099c7c687cfae",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:54",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Bedding with silk lining and reachable fruit form the local comfort context. The note preserves these two gifts without merging their meanings into the four refrain words.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है; नेमतों अलग नाम है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "रेशमी अस्तर वाले आरामदेह बिछौनों और पास के फलों के बाद यह नेमतों का सवाल है। आराम और आसानी दोनों उसी रब की देन बताई गई हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की जमातों को पुकारा गया है। रब्बिकुमा रब और उसकी नेमतों के बीच संबंध भी जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:57",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "d96fc1534c044872e8cdddc329d5d3392b33f0375194119fa81bc02e41fc2f27",
+      "finalRowSha256": "d96fc1534c044872e8cdddc329d5d3392b33f0375194119fa81bc02e41fc2f27",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:56",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The preceding feminine companions and masculine partners have different pronoun referents. The refrain returns to humans and jinn, as its local note explicitly explains.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है; नेमतों अलग नाम है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "अपने साथियों तक नज़र रखने वाली औरतों के पिछले वर्णन के बाद यह नेमतों का सवाल है। दोनों का संबोधन इंसानों और जिन्नों से है; पिछले स्त्रीवाचक बहुवचन से इसे न मिलाएँ।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की जमातों को पुकारा गया है। रब्बिकुमा रब और उसकी नेमतों के बीच संबंध भी जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:59",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "eb51eb5711b8c1d26e08997b7dda5114cb476bda5a2adabf23a7e066a4bec980",
+      "finalRowSha256": "eb51eb5711b8c1d26e08997b7dda5114cb476bda5a2adabf23a7e066a4bec980",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:58",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The jewel simile provides a beauty context. Neither the jewels nor the feminine companions replace the two communities addressed by the refrain.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है; नेमतों अलग नाम है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "याक़ूत और मूँगे जैसी सुंदरता की मिसाल के बाद यह सवाल है। मिसाल के पत्थर और संबोधित इंसान-जिन्न अलग संदर्भ हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की जमातों को पुकारा गया है। रब्बिकुमा रब और उसकी नेमतों के बीच संबंध भी जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:61",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "8581854108ef00398e2c1f503987dd87c0601861917f25452c0981488bdb30da",
+      "finalRowSha256": "8581854108ef00398e2c1f503987dd87c0601861917f25452c0981488bdb30da",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:60",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The return of good for good supplies the immediate reward context. The question retains the dual subject and divine possession without reusing a punishment-specific explanation.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है; नेमतों अलग नाम है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "नेकी का अच्छा बदला मिलने की बात के बाद यह नेमतों का सवाल है। यहाँ रब की ओर से अच्छे बदले का उपकार याद दिलाया गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की जमातों को पुकारा गया है। रब्बिकुमा रब और उसकी नेमतों के बीच संबंध भी जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:63",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "d29c144a0b076abefacdbefbcad8a9964eb47bace3f06c48c3ca4daa58b24246",
+      "finalRowSha256": "d29c144a0b076abefacdbefbcad8a9964eb47bace3f06c48c3ca4daa58b24246",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:62",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Another pair of gardens is introduced. The local note distinguishes those promised gardens from the human/jinn dual address.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है; नेमतों अलग नाम है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "पहले दो बाग़ों के अलावा दूसरे दो बाग़ों का ज़िक्र आने के बाद यह सवाल है। रब की नेमत के और रूप बताए जा रहे हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की जमातों को पुकारा गया है। रब्बिकुमा रब और उसकी नेमतों के बीच संबंध भी जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:65",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "68da83936f8717b0fca82e4564c990ef5084bd47eb8c2de5e9ebf90885e72847",
+      "finalRowSha256": "68da83936f8717b0fca82e4564c990ef5084bd47eb8c2de5e9ebf90885e72847",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:64",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Deep verdure describes the gardens, not the addressed communities. The note and separate Hindi ownership retain that distinction.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि से जुड़ा है; नेमतों अलग नाम है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "दोनों नए बाग़ों की गहरी हरियाली के बाद यह नेमतों का सवाल है। हरियाली बाग़ों का गुण है, लेकिन दोहरा संबोधन इंसान और जिन्न ही हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की जमातों को पुकारा गया है। रब्बिकुमा रब और उसकी नेमतों के बीच संबंध भी जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:67",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "894810c10763577d921e9e942783af3e841bbfb3b10ca9f5c58a067710d05e12",
+      "finalRowSha256": "894810c10763577d921e9e942783af3e841bbfb3b10ca9f5c58a067710d05e12",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:66",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The two gushing springs are the specific provision. The complete four-word refrain is independently checked here, including the shared realization of the two dual forms.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि का हिंदी हिस्सा है, नेमतों के नाम का नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "ज़ोर से फूटने वाले पानी के दो सोतों के बाद यह नेमतों का सवाल है। इस जगह पानी की भरपूर देन की याद दिलाई गई है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। उसी रब की नेमतों का संबंध रब्बिकुमा जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:69",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "5517633410ae3791b3f374d328848e85d27dcd7221e30d1da293f252a2034fe3",
+      "finalRowSha256": "5517633410ae3791b3f374d328848e85d27dcd7221e30d1da293f252a2034fe3",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:68",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Fruit, palms and pomegranates supply the local provision context. All four word meanings and each disjoint Hindi owner remain correctly separated.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि का हिंदी हिस्सा है, नेमतों के नाम का नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "फल, खजूर के पेड़ और अनार के वर्णन के बाद यह सवाल है। रोज़ी और फलों की देन यहाँ रब की नेमत के रूप में याद दिलाई गई है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। उसी रब की नेमतों का संबंध रब्बिकुमा जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:71",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "e792e1bd57c85bdec8a3e096c7cb47867588f5474adc6e3e2f63dc85b79fe8b4",
+      "finalRowSha256": "e792e1bd57c85bdec8a3e096c7cb47867588f5474adc6e3e2f63dc85b79fe8b4",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:70",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Good character and beauty describe the companions. The dual addressee is humans and jinn rather than these two descriptive qualities.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि का हिंदी हिस्सा है, नेमतों के नाम का नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "अच्छे स्वभाव और सुंदरता वाली साथिनों का वर्णन करने के बाद यह नेमतों का सवाल है। दोनों गुण अलग हैं और रब की देन के रूप में याद दिलाए गए हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। उसी रब की नेमतों का संबंध रब्बिकुमा जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:73",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "517f18704c0f2d59fec834f17c4860dbd08ae97f165765840fcebc0c41086408",
+      "finalRowSha256": "517f18704c0f2d59fec834f17c4860dbd08ae97f165765840fcebc0c41086408",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:72",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "Secluded companions in tents supply the immediate gift context. The feminine plural does not displace the dual human/jinn address.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि का हिंदी हिस्सा है, नेमतों के नाम का नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "तंबुओं में परदे में रखी हूरों के वर्णन के बाद यह सवाल है। यहाँ आराम और साथिनों की नेमत की बात आगे बढ़ती है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। उसी रब की नेमतों का संबंध रब्बिकुमा जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:75",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "c34a7baf1157972e20ccbb6a9c263e408e5c338e5ad244ff9a6681bf4701e30f",
+      "finalRowSha256": "c34a7baf1157972e20ccbb6a9c263e408e5c338e5ad244ff9a6681bf4701e30f",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:74",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The preceding account of prior contact involves plural companions and generic human/jinn nouns. The refrain correctly returns to the two addressed communities.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि का हिंदी हिस्सा है, नेमतों के नाम का नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "उनके साथियों से पहले उन्हें किसी के न छूने के वर्णन के बाद यह सवाल है। वही इंसान-जिन्न दोनों जमातें रब की देन पर विचार करने को पुकारे गए हैं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। उसी रब की नेमतों का संबंध रब्बिकुमा जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    },
+    {
+      "ref": "55:77",
+      "status": "PASS_INDEPENDENT_CONTINUATION_READ_NO_CHANGE",
+      "inputRowSha256": "dd30e49c58a6c6465b06227fbf3af9ce0e9d12c1ad240a2a8faa8de74d1d7a5d",
+      "finalRowSha256": "dd30e49c58a6c6465b06227fbf3af9ce0e9d12c1ad240a2a8faa8de74d1d7a5d",
+      "arabicBodyWordsReviewed": 4,
+      "contextRead": "55:76–78",
+      "fullHindiRead": "तो तुम दोनों अपने रब की किन-किन नेमतों को झुठलाओगे?",
+      "priorReceiptAvailable": true,
+      "conclusion": "The final refrain follows reclining comfort and precedes the closing praise. Its note correctly names the immediate comfort and the closing appeal across the surah.",
+      "wordReceipts": [
+        {
+          "word": 1,
+          "arabic": "فَبِأَىِّ",
+          "baseMeaning": "तो किन को",
+          "contextMeaning": "तो किन-किन ... को",
+          "teacherNoteRead": "फ़ा तो है, अय्य कौन-सी पूछता है और जुड़ा बि झुठलाने का संबंध देता है। को उसी बि का हिंदी हिस्सा है, नेमतों के नाम का नहीं।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तो"
+            },
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "किन-किन"
+            },
+            {
+              "anchor": "नेमतों को झुठलाओगे",
+              "text": "को"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 2,
+          "arabic": "ءَالَآءِ",
+          "baseMeaning": "नेमतें",
+          "contextMeaning": "नेमतों",
+          "teacherNoteRead": "हरे गद्दों और सुंदर क़ालीनों पर आराम के वर्णन के बाद यह आख़िरी नेमतों वाला सवाल है। पूरी सूरह में दी गई देन और चेतावनियों पर इंसान-जिन्न दोनों को फिर सोचने को कहा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "किन-किन नेमतों को",
+              "text": "नेमतों"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 3,
+          "arabic": "رَبِّكُمَا",
+          "baseMeaning": "तुम दोनों का रब",
+          "contextMeaning": "तुम दोनों के अपने रब की",
+          "teacherNoteRead": "दोनों से इंसानों और जिन्नों की दो जमातों को पुकारा गया है। उसी रब की नेमतों का संबंध रब्बिकुमा जोड़ता है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब की",
+              "text": "तुम दोनों अपने रब की"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        },
+        {
+          "word": 4,
+          "arabic": "تُكَذِّبَانِ",
+          "baseMeaning": "तुम दोनों झुठलाते हो",
+          "contextMeaning": "तुम दोनों झुठलाओगे",
+          "teacherNoteRead": "अरबी क्रिया दो सुनने वालों के लिए है। यहाँ इंसानों और जिन्नों से पूछा गया है।",
+          "completeHindiPieces": [
+            {
+              "anchor": "तो तुम दोनों अपने रब",
+              "text": "तुम दोनों"
+            },
+            {
+              "anchor": "को झुठलाओगे",
+              "text": "झुठलाओगे"
+            }
+          ],
+          "conclusion": "PASS: morphology, contextual meaning, note and complete selected Hindi ownership agree."
+        }
+      ],
+      "reverseOwnership": "तुम दोनों selects W4 as primary; W3 also highlights that shared phrase because -kumā is dual possessive. अपने रब की selects W3; तो/किन-किन/को selects W1; नेमतों selects W2; झुठलाओगे selects W4."
+    }
+  ]
+}

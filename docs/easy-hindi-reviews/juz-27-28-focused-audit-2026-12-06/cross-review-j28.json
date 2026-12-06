@@ -1,0 +1,124 @@
+{
+  "reviewer": "independent B reviewer",
+  "date": "2026-12-06",
+  "status": "PASS_AFTER_CORRECTION",
+  "rowHashAlgorithm": "SHA256 UTF8 json.dumps(ensure_ascii=False,sort_keys=True,separators=(comma,colon))",
+  "method": "Read each of the three final source rows against its full canonical Arabic and recovered pre-edit Hindi, inspect all relevant owners and meanings, then compare exact restored fragments. No source writes, builder or heavy tests.",
+  "rows": [
+    {
+      "ref": "59:6",
+      "status": "PASS",
+      "originalRecoveredRowSha256": "25268f30923096762aaa5d29d16b449f3034e310fef73916b71545c627c4bf47",
+      "finalRowSha256": "cb4a13e0611bbe3d912df628fb0372b71bbc463c40ca04baa820f4252104496e",
+      "finalSourceSha256": "90bde65f76b415d6cacdcec38502bd8f7f6051cfe35b30e713135222c7d17bc9",
+      "fullHindiBefore": "और जो माल अल्लाह ने उनसे अपने रसूल को दिलाया, तो उसके लिए तुमने कोई घोड़ा नहीं दौड़ाया और न ऊँट। लेकिन अल्लाह अपने रसूलों को जिस पर चाहता है अधिकार देता है। और अल्लाह हर चीज़ पर ताक़त रखता है।",
+      "fullHindiAfter": "और जो माल अल्लाह ने उनसे अपने रसूल को दिलाया, तो उसके लिए तुमने कोई घोड़ा नहीं दौड़ाया और न ऊँट। लेकिन अल्लाह अपने रसूलों को जिस पर चाहता है अधिकार देता है। और अल्लाह हर चीज़ पर ताक़त रखता है।",
+      "wordsReviewed": 25,
+      "decisions": [
+        "W12 وَلا is the coordinating negative of the preceding past statement: base और नहीं, context और न. No prohibitive मत meaning is introduced.",
+        "W18 عَلَىٰ owns पर and W19 مَن owns जिस; both notes identify the relative relation and distinguish the following willing verb.",
+        "Full Hindi and primary/shared owners are unchanged."
+      ],
+      "selectedMeanings": {
+        "12": {
+          "base": "और नहीं",
+          "context": "और न"
+        },
+        "18": {
+          "base": "पर",
+          "context": "पर"
+        },
+        "19": {
+          "base": "जो / जिस",
+          "context": "जिस"
+        }
+      }
+    },
+    {
+      "ref": "65:4",
+      "status": "PASS",
+      "originalRecoveredRowSha256": "35ba127d9dd517e52119c9cf59cb2535a1b757a9d69896cc9f494dd09ea9af69",
+      "finalRowSha256": "adef6a8187814517cde3e5adecdc973de030ae16d23870951b77451cf2d982e3",
+      "finalSourceSha256": "511f040c7492d2d64b798d89ba0053641199b2581dfff91c6e8ca6999324afaa",
+      "fullHindiBefore": "और तुम्हारी औरतों में से जो माहवारी आने की उम्मीद छोड़ चुकी हों, अगर तुम्हें शक हो, तो उनकी इद्दत तीन महीने है, और उन औरतों की भी जिन्हें माहवारी अभी नहीं आई। और गर्भवती औरतों की मुद्दत उनके बच्चे को जन्म देने तक है। और जो अल्लाह से डरे, उसके लिए उसके काम में आसानी वह पैदा कर देता है।",
+      "fullHindiAfter": "और तुम्हारी औरतों में से जो माहवारी आने की उम्मीद छोड़ चुकी हों, अगर तुम्हें शक हो, तो उनकी इद्दत तीन महीने है, और उन औरतों की भी जिन्हें माहवारी अभी नहीं आई। और गर्भवती औरतों की मुद्दत उनके बच्चे को जन्म देने तक है। और जो अल्लाह से डरे, अल्लाह उसके लिए उसके काम में आसानी पैदा कर देता है।",
+      "wordsReviewed": 28,
+      "decisions": [
+        "W3 مِنَ supplies relational की in the natural Hindi idiom; the occurrence noun W4 الْمَحِيض owns माहवारी आने. The first Hindi sentence is unchanged.",
+        "W9 explains इद्दत as the specified waiting period in this divorce context without adding a new rule.",
+        "W11 أَشْهُر is plural: base महीने. Its contextual महीने है keeps the Hindi copula, explained as supplied by the nominal sentence.",
+        "W24 يَجْعَل owns the explicit repeated अल्लाह and पैदा कर देता है. Its note explains the understood divine subject; W23 still owns अल्लाह से in the preceding condition. W28 alone owns आसानी.",
+        "The exact recovered pregnancy fragments for W15–20 are restored. Every one of the 28 Arabic words owns visible Hindi.",
+        "Only the intended final-clause reordering changes fullAyahEasy relative to the recovered source."
+      ],
+      "selectedMeanings": {
+        "3": {
+          "base": "से",
+          "context": "की"
+        },
+        "4": {
+          "base": "माहवारी",
+          "context": "माहवारी आने"
+        },
+        "11": {
+          "base": "महीने",
+          "context": "महीने है"
+        },
+        "24": {
+          "base": "वह बना दे / कर दे",
+          "context": "अल्लाह पैदा कर देता है"
+        }
+      },
+      "pregnancyPrefixMatchesRecoveredSourceExactly": true
+    },
+    {
+      "ref": "66:10",
+      "status": "PASS",
+      "originalRecoveredRowSha256": "f6a638874b30860ea968afb9b3a2b9dcc0cc4f12a5d9d36229dbdbd80637c789",
+      "finalRowSha256": "25d5ae12e333995d3204d2a0e095ad53414480c99d606701f0b727179ad3cfa0",
+      "finalSourceSha256": "d5fc3704593a754f3bd348c874145aeb70324750ab177b41ea69b05f84e55414",
+      "fullHindiBefore": "अल्लाह ने उन लोगों के लिए जिन्होंने इनकार किया, नूह की बीवी और लूत की बीवी की मिसाल दी। वे दोनों हमारे बंदों में से दो नेक बंदों के निकाह में थीं। फिर दोनों ने दीन के मामले में उनका भरोसा तोड़ा, तो वे दोनों पति अल्लाह के मुक़ाबले में उन दोनों के लिए कुछ भी काम न आ सके, और कहा गया, “दाख़िल होने वालों के साथ आग में तुम दोनों दाख़िल हो जाओ।”",
+      "fullHindiAfter": "अल्लाह ने उन लोगों के लिए जिन्होंने इनकार किया, नूह की बीवी और लूत की बीवी की मिसाल दी। वे दोनों हमारे बंदों में से दो नेक बंदों के निकाह में थीं। फिर दोनों ने दीन के मामले में उनका भरोसा तोड़ा, तो वे दोनों पति अल्लाह के मुक़ाबले में उन दोनों के लिए कुछ भी काम न आ सके, और कहा गया, “दाख़िल होने वालों के साथ आग में तुम दोनों दाख़िल हो जाओ।”",
+      "wordsReviewed": 27,
+      "decisions": [
+        "W1 ضَرَبَ owns idiomatic दी and retains literal/idiomatic base मारना / पेश करना. The note explicitly excludes physical striking in this expression.",
+        "W3 مَثَلًا owns मिसाल and independently explains the paired expression मिसाल देना / पेश करना.",
+        "Existing dual actors, faith-related betrayal qualification, and the full Hindi/owners remain unchanged."
+      ],
+      "selectedMeanings": {
+        "1": {
+          "base": "मारना / पेश करना",
+          "context": "दी"
+        },
+        "3": {
+          "base": "मिसाल",
+          "context": "मिसाल"
+        }
+      }
+    }
+  ],
+  "caughtAndCorrectedFinding": {
+    "ref": "65:4",
+    "status": "FIXED_AND_INDEPENDENTLY_RECHECKED",
+    "initialFinding": "The first submitted root edit replaced a whole source clause with its final condition and accidentally removed the pregnancy sentence and all Hindi realization of words15–20. The initial receipt repeated the omission while claiming the pregnancy term remained.",
+    "correction": "Root restored the exact original recovered Hindi fragments for words15–20 before the intended new21–28 wording and corrected the receipt hashes and final paragraph.",
+    "finalVerification": "Exact prefix equality, complete visible ownership of all28words and unchanged full paragraph except intended final-clause reordering pass."
+  },
+  "fullScopeStaticScanAfterRestoration": [
+    {
+      "juz": 27,
+      "ayahs": 399,
+      "words": 2528,
+      "links": 2528,
+      "issues": []
+    },
+    {
+      "juz": 28,
+      "ayahs": 137,
+      "words": 2618,
+      "links": 2618,
+      "issues": []
+    }
+  ],
+  "runtimeSnapshotLimit": "The pre-generation runtime051 placeholder still had27old phrase members without individual overrides at51:35,36,42,45,46,49,52,57. Source now has all as singletons. No actually empty runtime link base/context/note fields were found across27–28. Fresh generation and tests remain root gates."
+}

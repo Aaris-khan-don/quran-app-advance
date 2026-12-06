@@ -1121,5 +1121,103 @@ class JuzTwentyNineAndThirtyGate(JuzTwentyThreeAndFourGate):
     AYAH_TOTALS = [431, 564]
 
 
+class JuzTwentySevenAndEightGate(JuzTwentyThreeAndFourGate):
+    AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-27-28-focused-audit-2026-12-06'
+    JUZ = (27, 28)
+    BOUNDARIES = [(51, 31), (58, 1), (67, 1)]
+    AYAH_TOTALS = [399, 137]
+    BODY_TOTALS = [2528, 2618]
+    OPENING_TOTALS = [24, 36]
+
+    def test_final_reviewed_fixture_scope_and_counts(self):
+        # Keep the recovered independent review cases in the release gate.
+        for name, count in (('literal-cases.json', 1784),
+                            ('note-cases.json', 941),
+                            ('reverse-cases.json', 1421)):
+            cases = json.loads((self.AUDIT / name).read_text())
+            self.assertEqual(len(cases), count, name)
+            for case in cases:
+                self.assertTrue(self.BOUNDARIES[0] <= self.coordinate(case['ref']) < self.BOUNDARIES[-1],
+                                (name, case['ref']))
+
+    def test_every_reviewed_source_word_matches_runtime_and_export(self):
+        # A matching runtime/export pair can still be stale against the reviewed
+        # source. Rebuild each individual row in memory, then compare every word
+        # and Hindi owner in all three representations. Keep only one para's
+        # canonical words and one surah's source/runtime/export in memory.
+        for index, juz in enumerate(self.JUZ):
+            first, stop = self.BOUNDARIES[index:index+2]
+            canonical = {}
+            opening_count = 0
+            with (ROOT / 'source-vault/tanzil/quran-uthmani.txt').open() as handle:
+                for line in handle:
+                    if not re.match(r'^\d+\|\d+\|', line):
+                        continue
+                    surah, number, arabic = line.rstrip('\n').split('|', 2)
+                    coordinate = (int(surah), int(number))
+                    if coordinate < first:
+                        continue
+                    if coordinate >= stop:
+                        break
+                    words = [match.group() for match in re.finditer(r'\S+', arabic)
+                             if any('\u0621' <= character <= '\u064a' or character == 'ٱ'
+                                    for character in match.group())]
+                    if coordinate[1] == 1 and coordinate[0] not in (1, 9):
+                        opening_count += 4
+                        words = words[4:]
+                    canonical[f'{surah}:{number}'] = words
+            self.assertEqual(len(canonical), self.AYAH_TOTALS[index], juz)
+            self.assertEqual(sum(map(len, canonical.values())), self.BODY_TOTALS[index], juz)
+            self.assertEqual(opening_count, self.OPENING_TOTALS[index], juz)
+            seen = set()
+            checked_words = 0
+            last_surah = stop[0] if stop[1] > 1 else stop[0]-1
+            for surah in range(first[0], last_surah+1):
+                sources = json.loads((ROOT / f'source-vault/easy-hindi/surah-{surah:03}.json').read_text())
+                runtime = json.loads((ROOT / f'app/src/main/assets/easy-hindi/{surah:03}.json').read_text())['verses']
+                exported = {row['ref']: row for row in json.loads(
+                    (ROOT / f'data/easy-hindi/{surah:03}.json').read_text())}
+                for authored in sources:
+                    ref = authored['ref']
+                    if not first <= self.coordinate(ref) < stop:
+                        continue
+                    self.assertNotIn(ref, seen, 'Duplicate reviewed source row')
+                    seen.add(ref)
+                    words = canonical[ref]
+                    row = enrich(refine(copy.deepcopy(authored)), words)
+                    expected_export = expanded(row, words)
+                    packed = runtime[ref.split(':')[1]]
+                    with self.subTest(ref=ref):
+                        self.assertEqual(exported[ref], expected_export,
+                                         'The export must include the latest source text, links and word notes')
+                        self.assertEqual(packed['fullAyahEasy'], row['fullAyahEasy'])
+                        self.assertEqual(packed['teacherSummary'], row['teacherSummary'])
+                        self.assertEqual(packed['wordCount'], len(words))
+                        self.assertEqual(len(packed['clauses']), len(row['clauses']))
+                    tokens = {int(token['id'][1:]): token for clause in expected_export['clauses']
+                              for token in clause['arTokens']}
+                    positions = []
+                    for actual_clause, source_clause in zip(packed['clauses'], row['clauses']):
+                        with self.subTest(ref=ref, first=source_clause['startWord']):
+                            self.assertEqual(actual_clause['hindi'], source_clause['hindi'])
+                            self.assertEqual(actual_clause['connector'], source_clause['connector'])
+                            self.assertEqual(actual_clause['note'], source_clause['note'])
+                            self.assertEqual([link[:4] for link in actual_clause['links']], source_clause['links'])
+                        for start, end, context, note, base in actual_clause['links']:
+                            for word in range(start, end+1):
+                                positions.append(word)
+                                actual = ({'baseMeaning': base, 'contextMeaning': context, 'teacherNote': note}
+                                          if start == end else actual_clause['wordMeanings'][str(word)])
+                                with self.subTest(ref=ref, word=word):
+                                    self.assertEqual(tokens[word]['text'], words[word-1])
+                                    for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
+                                        self.assertTrue(actual[key].strip(), key)
+                                        self.assertEqual(actual[key], tokens[word][key], key)
+                    self.assertEqual(positions, list(range(1, len(words)+1)), ref)
+                    checked_words += len(positions)
+            self.assertEqual(seen, set(canonical), 'Every ayah of the para must be compared')
+            self.assertEqual(checked_words, self.BODY_TOTALS[index], juz)
+
+
 if __name__ == '__main__':
     unittest.main()
