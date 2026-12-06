@@ -6,6 +6,22 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.25 applies four word-card corrections from the follow-up Para 3–4
+review. Each corrected card has an explicit original Hindi base meaning and a
+short note explaining its use in the sentence:
+
+| Ayah and word | Corrected base meaning |
+| --- | --- |
+| 2:280, word 3, ذُو | …वाला |
+| 3:50, word 2, لِّمَا | उस चीज़ को जो |
+| 3:124, word 13, مُنزَلِينَ | उतारे गए / नीचे भेजे गए |
+| 4:20, word 3, ٱسْتِبْدَالَ | बदलना / एक की जगह दूसरा लाना |
+
+These are verse-specific editorial overrides. The complete Hindi sentences,
+context glosses, clause divisions and bidirectional tap targets are preserved,
+including the primary and shared death references in 3:143. The Android assets,
+expanded exports and manifest checksums are regenerated from the authored source.
+
 Version 1.3.23 resolves the recovered **Para 1–2** Hindi audit across
 **1:1–7 and 2:1–252**: 259 ayahs and 5,101 Arabic body words. It corrects
 267 runtime word cards across 140 Baqarah ayahs and five Fatiha base meanings,
