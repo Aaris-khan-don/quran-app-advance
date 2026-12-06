@@ -1,0 +1,7602 @@
+{
+  "scope": "Juz25 part A:41:47–54;42:1–53",
+  "reviewer": "find_quran_repository",
+  "method": "Read every assigned canonical Arabic ayah, full authored Hindi, all expanded Arabic base/context/notes and Hindi owner segments in bounded surah batches; compared archived Urdu/Hindi/English arrays streamed one requested surah at a time. Primary tafsir checked for specific interpretive points. AI editorial review, not a scholarly certification.",
+  "primaryChecks": [
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya13.html",
+      "point": "do not become divided"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya14.html",
+      "point": "jealous animosity; retained Urdu-supported ज़िद with fuller note"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya21.html",
+      "point": "prior decree defers decision"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya23.html",
+      "point": "retained selected Ibn-Abbas mutual kinship reading, acknowledges alternatives"
+    }
+  ],
+  "reviewedAyahs": 61,
+  "reviewedBodyWords": 1004,
+  "changedAyahs": 52,
+  "fullHindiChanges": 12,
+  "review": [
+    {
+      "ref": "41:47",
+      "status": "corrected",
+      "findings": [
+        "Four-word opening group and three indefinite-negative groups hid individual meanings; split separable nouns and function words, with individual meanings for the retained opening idiom."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "क़यामत की घड़ी का इल्म उसी के पास है। और कोई फल अपने खोलों से नहीं निकलता, और कोई मादा गर्भवती नहीं होती और न बच्चा जनती है, सिवा उसके इल्म से। और जिस दिन वह उन्हें पुकारेगा, “मेरे साझीदार कहाँ हैं?” वे कहेंगे, “हमने तुझे बता दिया, हममें कोई गवाह नहीं है।”",
+      "afterHindi": "क़यामत की घड़ी का इल्म उसी के पास है। और कोई फल अपने खोलों से नहीं निकलता, और कोई मादा गर्भवती नहीं होती और न बच्चा जनती है, सिवा उसके इल्म से। और जिस दिन वह उन्हें पुकारेगा, “मेरे साझीदार कहाँ हैं?” वे कहेंगे, “हमने तुझे बता दिया, हममें कोई गवाह नहीं है।”",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "f85a0fdef30997cf7eca68426cbbdaf2e822bb66154708e7d13f30338a4729e6",
+      "afterSha256": "2b90cd2de193132eeabcc8f863dabc63ae19cc10c99e6a25504d398af85a5024"
+    },
+    {
+      "ref": "41:48",
+      "status": "corrected",
+      "findings": [
+        "Linked the repeated relative subject and supplied कि, separated the auxiliary from पुकारते and indefinite कोई from escape-place, explained the retained before-phrase."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "जिन्हें पहले वे पुकारते थे, वे उनसे गायब हो जाएँगे। वे समझ लेंगे कि उनके लिए कोई बच निकलने की जगह नहीं है।",
+      "afterHindi": "जिन्हें पहले वे पुकारते थे, वे उनसे गायब हो जाएँगे। वे समझ लेंगे कि उनके लिए कोई बच निकलने की जगह नहीं है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "3a71ff4b981a5dd16b58380a9fc439c5d21a84654e05ca5f446f12e269a78c23",
+      "afterSha256": "f7d8fbf94f7c18e5739a2ecca9cff99db74ccaa46cd87e8ecb03ffb2372a9770"
+    },
+    {
+      "ref": "41:49",
+      "status": "corrected",
+      "findings": [
+        "Unlinked auxiliary now belongs explicitly to both coordinated predicate words."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "इंसान भलाई माँगने से थकता नहीं। अगर तकलीफ़ उसे छू ले, तो मायूस, उम्मीद खो देने वाला हो जाता है।",
+      "afterHindi": "इंसान भलाई माँगने से थकता नहीं। अगर तकलीफ़ उसे छू ले, तो मायूस, उम्मीद खो देने वाला हो जाता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "c6978bc950f69c2e7ea22e7d577e486da0dc6ac74f167af5bba0287bf268d5ab",
+      "afterSha256": "c78ebe49bcb605a8894e265c016e0f69907e65e411c05e2fdbbc1f39c222e11d"
+    },
+    {
+      "ref": "41:50",
+      "status": "corrected",
+      "findings": [
+        "Rephrased the reporting clause naturally to separate what/they-did; split suffering/reaching and the four-word punishment group; corrected taste ownership, possessive claim base and unlinked तो."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और अगर उसे पहुँची तकलीफ़ के बाद हम उसे अपनी ओर से रहमत का मज़ा चखाएँ, तो वह ज़रूर कहेगा, “यह मेरा हक़ है। और मैं क़यामत को आने वाली नहीं समझता। और अगर मैं अपने रब की ओर लौटाया भी गया, तो बेशक उसके पास मेरे लिए भलाई ही होगी।” तो जिन्होंने इनकार किया, हम उन्हें उनके किए हुए काम ज़रूर बताएँगे और उन्हें बहुत सख़्त सज़ा का मज़ा ज़रूर चखाएँगे।",
+      "afterHindi": "और अगर उसे पहुँची तकलीफ़ के बाद हम उसे अपनी ओर से रहमत का मज़ा चखाएँ, तो वह ज़रूर कहेगा, “यह मेरा हक़ है। और मैं क़यामत को आने वाली नहीं समझता। और अगर मैं अपने रब की ओर लौटाया भी गया, तो बेशक उसके पास मेरे लिए भलाई ही होगी।” तो जिन्होंने इनकार किया, हम उन्हें ज़रूर बताएँगे कि उन्होंने क्या किया, और उन्हें बहुत सख़्त सज़ा का मज़ा ज़रूर चखाएँगे।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "80d5eca5a4696da3da4c7d343f5fca9bb6cc768b8c7454fb54b12646599340f1",
+      "afterSha256": "65ccbba7807d420785e87854ae2395911f426a3aa991c626facb0c0fcc0092c6"
+    },
+    {
+      "ref": "41:51",
+      "status": "corrected",
+      "findings": [
+        "Linked conditional तो and gave literal member meanings plus the whole distancing idiom; clarified विस्तृत prayer adjective."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "जब हम इंसान पर नेमत करते हैं, तो वह मुँह फेर लेता है और किनारा कर लेता है। जब तकलीफ़ उसे छूती है, तो लंबी-लंबी दुआएँ करने वाला हो जाता है।",
+      "afterHindi": "जब हम इंसान पर नेमत करते हैं, तो वह मुँह फेर लेता है और किनारा कर लेता है। जब तकलीफ़ उसे छूती है, तो लंबी-लंबी दुआएँ करने वाला हो जाता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "8856b312f31a3c050aa78d8abf8f9562eebd06d833e1c053fd73b8e043f4ae36",
+      "afterSha256": "7acb3986a6a65ef7d042c74ca45b8efcf0dcd34a8ec1eb3cfca5a75c808f99bb"
+    },
+    {
+      "ref": "41:52",
+      "status": "corrected",
+      "findings": [
+        "Split source/preposition and deep-opposition groups, linked supplied subject/consequent, represented repeated relative pronoun by explicit shared ownership and local explanation."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "कहो, “सोचो, अगर यह अल्लाह की ओर से हो, फिर तुम इसका इनकार करो, तो उससे ज़्यादा भटका हुआ कौन है जो बहुत गहरे विरोध में है?”",
+      "afterHindi": "कहो, “सोचो, अगर यह अल्लाह की ओर से हो, फिर तुम इसका इनकार करो, तो उससे ज़्यादा भटका हुआ कौन है जो बहुत गहरे विरोध में है?”",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "448d962c517f59153c7edb42c1d455c19a3e232f98aaa978b20e7564d4d0ac89",
+      "afterSha256": "69455115c0f36d75eed8aa8056f27ff705e9f488854bcb490f679334fcdb7276"
+    },
+    {
+      "ref": "41:53",
+      "status": "corrected",
+      "findings": [
+        "Moved भीतर from selves to the actual Arabic preposition; split a four-word sufficiency clause with exact negation and shared pronoun ownership."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "हम उन्हें दुनिया के अलग-अलग हिस्सों में और उनके अपने भीतर अपनी निशानियाँ दिखाएँगे, यहाँ तक कि उनके लिए साफ़ हो जाए कि यह सच है। और क्या यह काफ़ी नहीं कि तुम्हारा रब हर चीज़ पर गवाह है?",
+      "afterHindi": "हम उन्हें दुनिया के अलग-अलग हिस्सों में और उनके अपने भीतर अपनी निशानियाँ दिखाएँगे, यहाँ तक कि उनके लिए साफ़ हो जाए कि यह सच है। और क्या यह काफ़ी नहीं कि तुम्हारा रब हर चीज़ पर गवाह है?",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "6bd16a785907b4a1b30094cc8659d9790f77fa517bf1f22e10a6977c282b8554",
+      "afterSha256": "19b461e867308c9eec8eb320c69016e04aaafc806a1b372bfa00e153e09a8adf"
+    },
+    {
+      "ref": "41:54",
+      "status": "corrected",
+      "findings": [
+        "Corrected को ownership from the noun to its prefixed relation and preserved the emphatic pronoun bases."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "सुनो! वे अपने रब से मिलने के बारे में शक में हैं। सुनो! वह हर चीज़ को घेरे हुए है।",
+      "afterHindi": "सुनो! वे अपने रब से मिलने के बारे में शक में हैं। सुनो! वह हर चीज़ को घेरे हुए है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "bbfca0d5c7918db05c9722320cac9a7c87ae3153cab5926c9d15f463cf584760",
+      "afterSha256": "c20442f572ec73fc2bae634c0b24b1313611224ca64ebf0ae265eab17f020d5d"
+    },
+    {
+      "ref": "42:1",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "हा, मीम।",
+      "afterHindi": "हा, मीम।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "6c5a68f67f20ebf1367840c62ce8dfda00ce02b3e00b8c7fed016b35df09b2fa",
+      "afterSha256": "6c5a68f67f20ebf1367840c62ce8dfda00ce02b3e00b8c7fed016b35df09b2fa"
+    },
+    {
+      "ref": "42:2",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "ऐन, सीन, क़ाफ़।",
+      "afterHindi": "ऐन, सीन, क़ाफ़।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "5716c2b3a8d119466eb81199945470473e5cbcc68f2540ef42aa8ff611a9462c",
+      "afterSha256": "5716c2b3a8d119466eb81199945470473e5cbcc68f2540ef42aa8ff611a9462c"
+    },
+    {
+      "ref": "42:3",
+      "status": "corrected",
+      "findings": [
+        "Split the before-you phrase into exact से and pronoun/time targets; clarify earlier people are prior prophets."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "सब पर भारी, हिकमत वाला अल्लाह तुम्हारी ओर और तुमसे पहले के लोगों की ओर इसी तरह वह्य भेजता है।",
+      "afterHindi": "सब पर भारी, हिकमत वाला अल्लाह तुम्हारी ओर और तुमसे पहले के लोगों की ओर इसी तरह वह्य भेजता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "8be5c82708fb711e8ca8f8aa1bd09464e47008b560a81f1345c6cb3a4b29c73e",
+      "afterSha256": "6bcfa498140772c6db6e315b2af8d8ff3e4d38533bd67f68559065014e0b9b56"
+    },
+    {
+      "ref": "42:4",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "आसमानों में जो कुछ है और जो कुछ ज़मीन में है, वह उसी का है। और वह सबसे ऊँचा, महान है।",
+      "afterHindi": "आसमानों में जो कुछ है और जो कुछ ज़मीन में है, वह उसी का है। और वह सबसे ऊँचा, महान है।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "162d1ee7f94ac1d40ad4b65c2ef28faa9168373a93798a0aae1bb8f13fcf0734",
+      "afterSha256": "162d1ee7f94ac1d40ad4b65c2ef28faa9168373a93798a0aae1bb8f13fcf0734"
+    },
+    {
+      "ref": "42:5",
+      "status": "corrected",
+      "findings": [
+        "Separated above/from group and retained the feminine plural referent of فوقهن in its note."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "आसमान ऊपर से फट पड़ने के क़रीब हैं। और फ़रिश्ते अपने रब की तारीफ़ के साथ उसकी पाकी बयान करते हैं, और ज़मीन में रहने वालों के लिए माफ़ी माँगते हैं। सुन लो, बेशक अल्लाह ही बहुत माफ़ करने वाला, बहुत रहम करने वाला है।",
+      "afterHindi": "आसमान ऊपर से फट पड़ने के क़रीब हैं। और फ़रिश्ते अपने रब की तारीफ़ के साथ उसकी पाकी बयान करते हैं, और ज़मीन में रहने वालों के लिए माफ़ी माँगते हैं। सुन लो, बेशक अल्लाह ही बहुत माफ़ करने वाला, बहुत रहम करने वाला है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "403621e86478669d6d717486184b492207a1d25920bb9dbf2e3ec253d031be5e",
+      "afterSha256": "319cc94cf12d3f6baeb35716cb0fe3e80795595f81fd6b8cf4decfc1f43ac714"
+    },
+    {
+      "ref": "42:6",
+      "status": "corrected",
+      "findings": [
+        "Retained the inseparable besides-Him phrase but supplied each member’s own base/context meaning and idiom note."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जिन लोगों ने उसके सिवा रखवाले बना रखे हैं, अल्लाह उन पर निगाह रखता है। और तुम उनके ज़िम्मेदार नहीं हो।",
+      "afterHindi": "और जिन लोगों ने उसके सिवा रखवाले बना रखे हैं, अल्लाह उन पर निगाह रखता है। और तुम उनके ज़िम्मेदार नहीं हो।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "4821130368f9fe7853af0da541c3d02ade36ed8735df12e10147e75f2640b7a2",
+      "afterSha256": "d42464f19befae6495ae80136db50a0dd21b97b4ecb8ed4046b24aa047dc5714"
+    },
+    {
+      "ref": "42:7",
+      "status": "corrected",
+      "findings": [
+        "Attached unlinked inhabitants to the city-name metonym, with literal meanings for both Umm/al-qura members."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और इसी तरह हमने तुम्हारी ओर अरबी क़ुरआन वह्य किया, ताकि तुम मक्का के लोगों को और उसके आसपास के लोगों को ख़बरदार करो, और जमा होने के दिन से ख़बरदार करो, जिसमें कोई शक नहीं। एक दल जन्नत में होगा और एक दल भड़कती आग में।",
+      "afterHindi": "और इसी तरह हमने तुम्हारी ओर अरबी क़ुरआन वह्य किया, ताकि तुम मक्का के लोगों को और उसके आसपास के लोगों को ख़बरदार करो, और जमा होने के दिन से ख़बरदार करो, जिसमें कोई शक नहीं। एक दल जन्नत में होगा और एक दल भड़कती आग में।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "e180dae41a315b06498820017e94219036e7b86d5ce104ab3435c7d27ed3b2a0",
+      "afterSha256": "9720a2c4815f57848ed7ace23d5a74f2336508e084dc542a12dec2d164787a25"
+    },
+    {
+      "ref": "42:8",
+      "status": "corrected",
+      "findings": [
+        "Separated कोई from रखवाला and explained the possessive pronoun’s shared subject instead of teaching लहुम as merely का."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और अगर अल्लाह चाहता, तो उन्हें एक ही जमात बना देता। लेकिन जिसे चाहता है, अपनी रहमत में दाख़िल करता है। और ज़ालिमों का कोई रखवाला नहीं और न मददगार।",
+      "afterHindi": "और अगर अल्लाह चाहता, तो उन्हें एक ही जमात बना देता। लेकिन जिसे चाहता है, अपनी रहमत में दाख़िल करता है। और ज़ालिमों का कोई रखवाला नहीं और न मददगार।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "297b927c67e460937bd673f4f7c29359a179086f9f36560e8739c70ca19987eb",
+      "afterSha256": "aeaf019f4b53f14b41ff51864c6a4d487b70c3dd6924392d3d359de4c0627bec"
+    },
+    {
+      "ref": "42:9",
+      "status": "corrected",
+      "findings": [
+        "Supplied separate literal meanings for the retained besides-Him phrase."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "क्या उन्होंने उसके सिवा रखवाले बना लिए हैं? रखवाला तो अल्लाह ही है। और वही मुर्दों को ज़िंदा करता है, और वह हर चीज़ पर ताक़त रखता है।",
+      "afterHindi": "क्या उन्होंने उसके सिवा रखवाले बना लिए हैं? रखवाला तो अल्लाह ही है। और वही मुर्दों को ज़िंदा करता है, और वह हर चीज़ पर ताक़त रखता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "9e0dd9021c0c6acb1ed39f230746f69ee5d3a725160c7db8d0e43c4aa2425ecd",
+      "afterSha256": "d1d782b9a75441add02a3e7fe1552262b884418b738c52578c53e3b56f62b2b2"
+    },
+    {
+      "ref": "42:10",
+      "status": "corrected",
+      "findings": [
+        "Separated the generalizing particle from the disputed matter and restored the preposition’s pronoun base."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जिस भी बात में तुम मतभेद करते हो, उसका फ़ैसला अल्लाह के पास है। यही अल्लाह मेरा रब है। उसी पर मैंने भरोसा किया है और उसी की ओर मैं लौटता हूँ।",
+      "afterHindi": "और जिस भी बात में तुम मतभेद करते हो, उसका फ़ैसला अल्लाह के पास है। यही अल्लाह मेरा रब है। उसी पर मैंने भरोसा किया है और उसी की ओर मैं लौटता हूँ।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "9f5f34d3d9021443c9f657e20d7dfccf4faa4d4c4d076873728e5c01270a1982",
+      "afterSha256": "0e1f6fa2574a2740e6844518a3449d1dd1168c6d53306f1dd86355f1fddc9937"
+    },
+    {
+      "ref": "42:11",
+      "status": "corrected",
+      "findings": [
+        "Clarified multiplication rather than merely spatial spreading, split from-yourselves, corrected cattle relation and linked the supplied opening subject."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "वही आसमानों और ज़मीन का बनाने वाला है। उसने तुम्हारे लिए तुम्हीं में से जीवनसाथी बनाए और मवेशियों के जोड़े भी। इसी तरह वह तुम्हें फैलाता है। उसके जैसा कुछ भी नहीं है। और वह सब सुनता, सब देखता है।",
+      "afterHindi": "वही आसमानों और ज़मीन का बनाने वाला है। उसने तुम्हारे लिए तुम्हीं में से जीवनसाथी बनाए और मवेशियों के जोड़े भी। इसी तरह वह तुम्हारी संख्या बढ़ाता है। उसके जैसा कुछ भी नहीं है। और वह सब सुनता, सब देखता है।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "ce8c3bdf91fffd4933a0b5db1ac7c36609bd8c01b3636305ce0ca44d90bdd0dc",
+      "afterSha256": "7defccd5de29adfc85da8a68759f3f0ec30afb7c73effbead0448e808b663210"
+    },
+    {
+      "ref": "42:12",
+      "status": "corrected",
+      "findings": [
+        "Made provision-expansion natural Hindi, explained keys/provision idioms and corrected को ownership."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "आसमानों और ज़मीन की चाबियाँ उसी के पास हैं। जिसके लिए चाहता है, रोज़ी खोल देता है और तंग कर देता है। बेशक वह हर चीज़ को जानता है।",
+      "afterHindi": "आसमानों और ज़मीन की चाबियाँ उसी के पास हैं। जिसके लिए चाहता है, रोज़ी बढ़ा देता है और तंग कर देता है। बेशक वह हर चीज़ को जानता है।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "22851df169a3270b074a4bd93c851cdc748bfee667636cb806e9a22c8ceddd06",
+      "afterSha256": "e68baf7f3bc60c5a6b9222b299a6582a09998fda0c04c854a25aad796fe728e6"
+    },
+    {
+      "ref": "42:13",
+      "status": "corrected",
+      "findings": [
+        "Corrected reflexive be-divided to अलग-अलग न हो जाओ; split religion relation, linked supplied subjects and shared final को across all three named prophets."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "उसने तुम्हारे लिए दीन की वही बात तय की जिसका नूह को हुक्म दिया था, और जिसकी तुम्हारी ओर हमने वह्य की, और जिसका इब्राहीम, मूसा और ईसा को हमने हुक्म दिया था— कि दीन को क़ायम रखो और उसमें फूट न डालो। जिस बात की ओर तुम उन्हें बुलाते हो, वह अल्लाह के साथ साझीदार ठहराने वालों पर भारी पड़ती है। अल्लाह जिसे चाहता है अपनी ओर चुन लेता है, और जो उसकी ओर लौटता है उसे अपनी ओर राह दिखाता है।",
+      "afterHindi": "उसने तुम्हारे लिए दीन की वही बात तय की जिसका नूह को हुक्म दिया था, और जिसकी तुम्हारी ओर हमने वह्य की, और जिसका इब्राहीम, मूसा और ईसा को हमने हुक्म दिया था— कि दीन को क़ायम रखो और उसमें अलग-अलग न हो जाओ। जिस बात की ओर तुम उन्हें बुलाते हो, वह अल्लाह के साथ साझीदार ठहराने वालों पर भारी पड़ती है। अल्लाह जिसे चाहता है अपनी ओर चुन लेता है, और जो उसकी ओर लौटता है उसे अपनी ओर राह दिखाता है।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "1ccd4f8754648d27910343cfc5b6f6bab215af0848748c1951a540a526481b57",
+      "afterSha256": "d690456255e88b7f398299b7db1e10922ddcc60bfc9a52a365657fd997071289"
+    },
+    {
+      "ref": "42:14",
+      "status": "corrected",
+      "findings": [
+        "Separated the infinitival nominalizer from after, restored non-negated-looking मा base, linked the relative pronoun and explained retained temporal members and jealous animosity."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और वे इल्म आ जाने के बाद ही अलग-अलग हुए, आपस की ज़िद के कारण। और अगर तुम्हारे रब की ओर से एक तय समय तक की बात पहले से ठहर न गई होती, तो उनके बीच फ़ैसला कर दिया जाता। और बेशक जिन्हें उनके बाद किताब का वारिस बनाया गया, वे उसके बारे में उलझन में डालने वाले शक में हैं।",
+      "afterHindi": "और वे इल्म आ जाने के बाद ही अलग-अलग हुए, आपस की ज़िद के कारण। और अगर तुम्हारे रब की ओर से एक तय समय तक की बात पहले से ठहर न गई होती, तो उनके बीच फ़ैसला कर दिया जाता। और बेशक जिन्हें उनके बाद किताब का वारिस बनाया गया, वे उसके बारे में उलझन में डालने वाले शक में हैं।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "b266915e1f565943258df80e0b73f0e0f0bcede25587682c4e3ba606e72ab82c",
+      "afterSha256": "cedbd23b386706025dd3d159ed422ac2d2fd74234855c142c7ebe426484c38ec"
+    },
+    {
+      "ref": "42:15",
+      "status": "corrected",
+      "findings": [
+        "Clarified steadfastness rather than literal walking; split any-scripture and shared the single written बीच across both between-pronouns."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "तो इसी की ओर बुलाओ और सीधे चलो, जैसा तुम्हें हुक्म दिया गया है। और उनकी चाहतों के पीछे मत चलो। और कहो, “अल्लाह ने जो भी किताब उतारी है, उस पर मैं ईमान लाया हूँ। और मुझे हुक्म दिया गया है कि तुम्हारे बीच इंसाफ़ करूँ। अल्लाह हमारा रब और तुम्हारा रब है। हमारे लिए हमारे काम हैं और तुम्हारे लिए तुम्हारे काम। हमारे और तुम्हारे बीच कोई बहस नहीं। अल्लाह हम सबको इकट्ठा करेगा और उसी की ओर लौटना है।”",
+      "afterHindi": "तो इसी की ओर बुलाओ और सीधे रास्ते पर डटे रहो, जैसा तुम्हें हुक्म दिया गया है। और उनकी चाहतों के पीछे मत चलो। और कहो, “अल्लाह ने जो भी किताब उतारी है, उस पर मैं ईमान लाया हूँ। और मुझे हुक्म दिया गया है कि तुम्हारे बीच इंसाफ़ करूँ। अल्लाह हमारा रब और तुम्हारा रब है। हमारे लिए हमारे काम हैं और तुम्हारे लिए तुम्हारे काम। हमारे और तुम्हारे बीच कोई बहस नहीं। अल्लाह हम सबको इकट्ठा करेगा और उसी की ओर लौटना है।”",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "aa99e30588889c5922a0c87c655ccb3cfd63bc01bda904a3cf99b314f7814e33",
+      "afterSha256": "e9dc23b8c68d2a7a19ffba7268b3e4c121312e7b143bff3bef9b1f04c8502918"
+    },
+    {
+      "ref": "42:16",
+      "status": "corrected",
+      "findings": [
+        "Separated the acceptance verb and referenced divine call; retained only the necessary after-phrase with literal member meanings."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जो लोग अल्लाह की बात मान लिए जाने के बाद अल्लाह के बारे में झगड़ते हैं, उनके रब के सामने उनकी दलील बेकार है। और उन पर ग़ुस्सा है और उनके लिए कड़ी सज़ा है।",
+      "afterHindi": "और जो लोग अल्लाह की बात मान लिए जाने के बाद अल्लाह के बारे में झगड़ते हैं, उनके रब के सामने उनकी दलील बेकार है। और उन पर ग़ुस्सा है और उनके लिए कड़ी सज़ा है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "a2f99f50236d01fbdfb9c000a516d54f28d204a7ea8f1fee7adfccc231203091",
+      "afterSha256": "60894dff7c7239a7194e6a231fe0b56ec68ad393dab3b687b004c898591494cc"
+    },
+    {
+      "ref": "42:17",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "अल्लाह ही है जिसने किताब सच्चाई के साथ उतारी और तराज़ू भी। और तुम्हें क्या पता, शायद क़ियामत क़रीब हो।",
+      "afterHindi": "अल्लाह ही है जिसने किताब सच्चाई के साथ उतारी और तराज़ू भी। और तुम्हें क्या पता, शायद क़ियामत क़रीब हो।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "283449b64a43d806dc22a27c1898bfeac7094d53b471a13db2b2d5225765ff23",
+      "afterSha256": "283449b64a43d806dc22a27c1898bfeac7094d53b471a13db2b2d5225765ff23"
+    },
+    {
+      "ref": "42:18",
+      "status": "corrected",
+      "findings": [
+        "Linked all repeated relative subjects and split the entire error/distance clause into its exact words, with a distance-idiom note."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "जो लोग उस पर ईमान नहीं रखते, वे उसे जल्दी लाने को कहते हैं। और जो ईमान लाए हैं, वे उससे डरते हैं और जानते हैं कि वह सच है। सुन लो, बेशक जो क़ियामत के बारे में झगड़ते हैं, वे गुमराही में बहुत दूर निकल गए हैं।",
+      "afterHindi": "जो लोग उस पर ईमान नहीं रखते, वे उसे जल्दी लाने को कहते हैं। और जो ईमान लाए हैं, वे उससे डरते हैं और जानते हैं कि वह सच है। सुन लो, बेशक जो क़ियामत के बारे में झगड़ते हैं, वे गुमराही में बहुत दूर निकल गए हैं।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "5d0716fc426228228117137ddfaaed394a9873ea3bf166658bb0e421513d877b",
+      "afterSha256": "24a34b962f8d0b167be92fba7cc266681cdd052f8d56487e68f0a37a8e5ca506"
+    },
+    {
+      "ref": "42:19",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "अल्लाह अपने बंदों पर मेहरबान है। जिसे चाहता है, रोज़ी देता है। और वह ताक़त वाला, सब पर भारी है।",
+      "afterHindi": "अल्लाह अपने बंदों पर मेहरबान है। जिसे चाहता है, रोज़ी देता है। और वह ताक़त वाला, सब पर भारी है।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "fb7545bf2c5cb725efbed92143f5a73b63a93b596b01bd58b7d4bac1d9156098",
+      "afterSha256": "fb7545bf2c5cb725efbed92143f5a73b63a93b596b01bd58b7d4bac1d9156098"
+    },
+    {
+      "ref": "42:20",
+      "status": "corrected",
+      "findings": [
+        "Separated both desire/auxiliary groups and any/share; kept harvest imagery and added the worldly-harvest note."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "जो आख़िरत की खेती चाहता है, उसके लिए हम उसकी खेती में बढ़ोतरी करते हैं। और जो दुनिया की खेती चाहता है, हम उसे उसमें से दे देते हैं, लेकिन आख़िरत में उसका कोई हिस्सा नहीं।",
+      "afterHindi": "जो आख़िरत की खेती चाहता है, उसके लिए हम उसकी खेती में बढ़ोतरी करते हैं। और जो दुनिया की खेती चाहता है, हम उसे उसमें से दे देते हैं, लेकिन आख़िरत में उसका कोई हिस्सा नहीं।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "b92cf0f8447f08e12a19a34b5c099acdb87ed331e2417120f3a22c16e1cc902d",
+      "afterSha256": "c4523c1b695d1b6008648ee753dd61aeed1f24b0853303052ad46dc8d5bdbfe8"
+    },
+    {
+      "ref": "42:21",
+      "status": "corrected",
+      "findings": [
+        "Linked the relative actor, split religion and punishment-recipient groups, explained the deferred-judgment word and preserved pronoun references."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "क्या उनके ऐसे साझीदार हैं जिन्होंने उनके लिए दीन की ऐसी बातें तय कर दीं जिनकी अल्लाह ने इजाज़त नहीं दी? और अगर फ़ैसले की बात न होती, तो उनके बीच फ़ैसला कर दिया जाता। और बेशक ज़ालिमों के लिए दुख देने वाली सज़ा है।",
+      "afterHindi": "क्या उनके ऐसे साझीदार हैं जिन्होंने उनके लिए दीन की ऐसी बातें तय कर दीं जिनकी अल्लाह ने इजाज़त नहीं दी? और अगर फ़ैसले की बात न होती, तो उनके बीच फ़ैसला कर दिया जाता। और बेशक ज़ालिमों के लिए दुख देने वाली सज़ा है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "7aefbf9c2d50b189f2735500c5523bc3c17635b4c8cb52105ec373d9fbbb4dbf",
+      "afterSha256": "5b41417327a0d43802e2fbd9a9fee9a57ab54b89cd96bdf7ac1691df2496be39"
+    },
+    {
+      "ref": "42:22",
+      "status": "corrected",
+      "findings": [
+        "Split earned-deeds from their feared outcome, linked the repeated subject and gave the retained emphatic demonstrative each member’s own meaning."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "तुम ज़ालिमों को अपने कामों के नतीजे से डरते हुए देखोगे, और वह उन पर आकर रहेगा। और जो ईमान लाए और नेक काम किए, वे जन्नतों के बाग़ों में होंगे। उनके रब के पास उनके लिए वह सब होगा जो वे चाहेंगे। यही बड़ी मेहरबानी है।",
+      "afterHindi": "तुम ज़ालिमों को अपने कामों के नतीजे से डरते हुए देखोगे, और वह उन पर आकर रहेगा। और जो ईमान लाए और नेक काम किए, वे जन्नतों के बाग़ों में होंगे। उनके रब के पास उनके लिए वह सब होगा जो वे चाहेंगे। यही बड़ी मेहरबानी है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "cd7c985bb7a1f6f2339552895dc749fb94482d5dba93e5e5ab04c6823f1fbc38",
+      "afterSha256": "80b24ea9ae6a3d612a7a08fa5ab4dbe99e4aab45db02949d0fa84b40dc75cf89"
+    },
+    {
+      "ref": "42:23",
+      "status": "corrected",
+      "findings": [
+        "Split three-word glad-tidings group; clarified existing kinship-based interpretation without erasing recognized alternatives, separated preposition/kinship, and attached कोई to whoever."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "यही वह खुशखबरी है जो अल्लाह अपने उन बंदों को देता है जो ईमान लाए और नेक काम किए। कह दो, “रिश्तेदारी की मुहब्बत के सिवा, इस पर मैं तुमसे कोई मेहनताना नहीं माँगता।” और जो कोई नेकी करेगा, उसके लिए हम उसमें भलाई बढ़ा देंगे। बेशक अल्लाह बहुत माफ़ करने वाला, नेक काम की क़द्र करने वाला है।",
+      "afterHindi": "यही वह खुशखबरी है जो अल्लाह अपने उन बंदों को देता है जो ईमान लाए और नेक काम किए। कह दो, “रिश्तेदारी के नाते मुहब्बत के सिवा, इस पर मैं तुमसे कोई मेहनताना नहीं माँगता।” और जो कोई नेकी करेगा, उसके लिए हम उसमें भलाई बढ़ा देंगे। बेशक अल्लाह बहुत माफ़ करने वाला, नेक काम की क़द्र करने वाला है।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "1f0c65bbb04d8df61305a3ce1030b25d40c5e4fdc9a18520a28137d018cc3d2b",
+      "afterSha256": "e791461903f973d9bcc6bf2cef72ba268f3a5265f63d10875a52cbd2f88a6f77"
+    },
+    {
+      "ref": "42:24",
+      "status": "corrected",
+      "findings": [
+        "Linked the supplied accusation subject to its verb and separated breasts from inward contents with an idiom note."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "क्या ये कहते हैं, “रसूल ने अल्लाह पर झूठ गढ़ लिया है”? तो अगर अल्लाह चाहे, तुम्हारे दिल पर मुहर लगा दे। और अल्लाह झूठ को मिटाता है और अपनी बातों से सच को क़ायम करता है। बेशक वह सीनों की बातें जानता है।",
+      "afterHindi": "क्या ये कहते हैं, “रसूल ने अल्लाह पर झूठ गढ़ लिया है”? तो अगर अल्लाह चाहे, तुम्हारे दिल पर मुहर लगा दे। और अल्लाह झूठ को मिटाता है और अपनी बातों से सच को क़ायम करता है। बेशक वह सीनों की बातें जानता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "2ce3a08a8afb916fb0c9039670a57b246e1c2eaced5569b661e93a91ae1286ba",
+      "afterSha256": "e0ea423d6e7efb1307a09e2e3d2c78370208f0a8604fe1fca9cb545a4c75fdfa"
+    },
+    {
+      "ref": "42:25",
+      "status": "corrected",
+      "findings": [
+        "Separated pardon preposition from misdeeds and explained its contextual को meaning."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और वही है जो अपने बंदों की तौबा क़बूल करता है, और बुराइयों को माफ़ करता है। जो तुम करते हो, वह जानता है।",
+      "afterHindi": "और वही है जो अपने बंदों की तौबा क़बूल करता है, और बुराइयों को माफ़ करता है। जो तुम करते हो, वह जानता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "e9b1a7882574335b91c217ea65359bc9bea1e90578a7ab7abf3f000295a244f1",
+      "afterSha256": "11601fefbca29d6aa75fbc1f745f54a76e5bbff2f08dce9c23c9e68c467b6f0b"
+    },
+    {
+      "ref": "42:26",
+      "status": "corrected",
+      "findings": [
+        "Attached explanatory दुआ to answering/accepting verb with an explicit non-separate-noun note."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और वह उनकी दुआ क़बूल करता है जो ईमान लाए और नेक काम किए, और उन्हें अपनी मेहरबानी से और ज़्यादा देता है। और इनकार करने वालों के लिए कड़ी सज़ा है।",
+      "afterHindi": "और वह उनकी दुआ क़बूल करता है जो ईमान लाए और नेक काम किए, और उन्हें अपनी मेहरबानी से और ज़्यादा देता है। और इनकार करने वालों के लिए कड़ी सज़ा है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "69ce95ff4804653fd3e1bff11afe97eb8d3aa96eccc4bcc1d8c0a61c7cbe2940",
+      "afterSha256": "1dfc4341b53ca1e309709536603c32b6665cacb7c656ba759b1282a96295a336"
+    },
+    {
+      "ref": "42:27",
+      "status": "corrected",
+      "findings": [
+        "Replaced awkward opening provision with natural abundance and clarified exceeding bounds as tyranny, not ordinary growth."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और अगर अल्लाह अपने बंदों के लिए रोज़ी खोल देता, तो वे ज़मीन में हद से बढ़ जाते। लेकिन जो वह चाहता है, एक तय माप से उतारता है। बेशक वह अपने बंदों की पूरी ख़बर रखता है, उन्हें देखता है।",
+      "afterHindi": "और अगर अल्लाह अपने बंदों के लिए रोज़ी बहुत बढ़ा देता, तो वे ज़मीन में ज़्यादती करने लगते। लेकिन जो वह चाहता है, एक तय माप से उतारता है। बेशक वह अपने बंदों की पूरी ख़बर रखता है, उन्हें देखता है।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "1cc8f820906976a153f256b6386b5d37a9eb739583646f02b6f086abc5a3a088",
+      "afterSha256": "df765dcf410c7d636014ee4a650e3bfb68b0185fedcd167d9a975b35ae1ea973"
+    },
+    {
+      "ref": "42:28",
+      "status": "corrected",
+      "findings": [
+        "Retained two necessary temporal/nominalized groups with individual original meanings and short contextual notes for all members."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और वही है जो लोगों के निराश हो जाने के बाद बारिश उतारता है और अपनी रहमत फैलाता है। और वही रखवाला, तारीफ़ के लायक़ है।",
+      "afterHindi": "और वही है जो लोगों के निराश हो जाने के बाद बारिश उतारता है और अपनी रहमत फैलाता है। और वही रखवाला, तारीफ़ के लायक़ है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "cb3623f465a13df19403e750922447252ee71371e0bfba021d35201fd1e42c30",
+      "afterSha256": "aea9747dcdfbd77008173efb8749dde4ee2a6b460a03028373158f7ffaf77f57"
+    },
+    {
+      "ref": "42:29",
+      "status": "corrected",
+      "findings": [
+        "Retained the category-specifying creature phrase with separate literal meanings, avoiding an invented referent for مِن."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और उसकी निशानियों में से हैं आसमानों और ज़मीन का बनाना, और वे जीव जो उसने उन दोनों में फैला रखे हैं। और वह जब चाहे, उन्हें इकट्ठा करने पर ताक़त रखता है।",
+      "afterHindi": "और उसकी निशानियों में से हैं आसमानों और ज़मीन का बनाना, और वे जीव जो उसने उन दोनों में फैला रखे हैं। और वह जब चाहे, उन्हें इकट्ठा करने पर ताक़त रखता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "ac82c1dea875a8bc0b50b1b0a540a67f6f77a6d300ad5396fb6e3d55b1a9bfe6",
+      "afterSha256": "505626c88631ce2642e02e52027f2f1170c7bac40fdc51bb46af71974c70ada1"
+    },
+    {
+      "ref": "42:30",
+      "status": "corrected",
+      "findings": [
+        "Separated any/disaster and supplied member meanings for pardoning-much; explained hands/earning metonym without changing the verse."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जो भी मुसीबत तुम पर आती है, वह तुम्हारे हाथों के किए की वजह से है। और वह बहुत कुछ माफ़ कर देता है।",
+      "afterHindi": "और जो भी मुसीबत तुम पर आती है, वह तुम्हारे हाथों के किए की वजह से है। और वह बहुत कुछ माफ़ कर देता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "bb7c60521d528ca288d3eaf36f4b8bb680929c72c5e867a1abc974bb162f996f",
+      "afterSha256": "176c4f7182952cfdb4cb189106f1755f903d4af53460f062036e6cf263e5e75c"
+    },
+    {
+      "ref": "42:31",
+      "status": "corrected",
+      "findings": [
+        "Clarified outwitting divine power as escaping His grasp, linked the contextual name and split any/protector while explaining retained besides phrase."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और तुम ज़मीन में अल्लाह को हरा नहीं सकते। और अल्लाह के सिवा तुम्हारा कोई रखवाला नहीं और न मददगार है।",
+      "afterHindi": "और तुम ज़मीन में अल्लाह की पकड़ से बच नहीं सकते। और अल्लाह के सिवा तुम्हारा कोई रखवाला नहीं और न मददगार है।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "232a79f2014260f03dd91568376952cc0b3e64ec06f095606da20ee22d357fc7",
+      "afterSha256": "3c93ea08ad4d473253ee4b43ba9f5cdb0cc5d32c21faa2aafb61a79d3eacdc8a"
+    },
+    {
+      "ref": "42:32",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और उसकी निशानियों में से समुद्र में पहाड़ जैसे चलते जहाज़ हैं।",
+      "afterHindi": "और उसकी निशानियों में से समुद्र में पहाड़ जैसे चलते जहाज़ हैं।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "a7a2b2a7a3c0406807413893de0719ba9f6bef0c19e6aa985b757924a1b5bf52",
+      "afterSha256": "a7a2b2a7a3c0406807413893de0719ba9f6bef0c19e6aa985b757924a1b5bf52"
+    },
+    {
+      "ref": "42:33",
+      "status": "corrected",
+      "findings": [
+        "Rendered natural इसमें as one written word while preserving separate demonstrative and preposition tap targets."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "अगर वह चाहे, हवा को थाम दे, तो वे उसकी सतह पर ठहरे हुए रह जाएँ। बेशक हर खूब सब्र करने वाले, खूब शुक्र करने वाले के लिए इस में निशानियाँ हैं।",
+      "afterHindi": "अगर वह चाहे, हवा को थाम दे, तो वे उसकी सतह पर ठहरे हुए रह जाएँ। बेशक हर खूब सब्र करने वाले, खूब शुक्र करने वाले के लिए इसमें निशानियाँ हैं।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "37576dee5f36224222227f6124359246567aa91aa07388ba9c93bf1f1bdbd1fe",
+      "afterSha256": "4aa6ee3fa661c8429e4028ec79bb8ea4280c7d18c685f0f0302f219ba6cee45e"
+    },
+    {
+      "ref": "42:34",
+      "status": "corrected",
+      "findings": [
+        "Separated earned acts from their causal preposition; provided individual meanings for retained pardon-much group."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "या लोगों के किए की वजह से उन्हें तबाह कर दे, और बहुत कुछ माफ़ कर दे।",
+      "afterHindi": "या लोगों के किए की वजह से उन्हें तबाह कर दे, और बहुत कुछ माफ़ कर दे।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "7c41e808598af8b8c5686dfc4e99655ab1a33fc2739cea452fb3ba7e8901968e",
+      "afterSha256": "d3862c3d77ce88e28e224cb0cd94c8e451ad09f3b9c65db049f2481961bafd82"
+    },
+    {
+      "ref": "42:35",
+      "status": "corrected",
+      "findings": [
+        "Linked repeated subject and separated any from escape place, retaining Hindi word order."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जो हमारी आयतों के बारे में झगड़ते हैं, वे जान लें कि उनके लिए बच निकलने की कोई जगह नहीं।",
+      "afterHindi": "और जो हमारी आयतों के बारे में झगड़ते हैं, वे जान लें कि उनके लिए बच निकलने की कोई जगह नहीं।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "1754fb01c4b7ae49de3d3e818c7c98364e97102d7236040aa1cb9895f33f5e93",
+      "afterSha256": "adb4987b3c0feb888049c24940feae9eb773fa51867b8389711e07e89dbcec6b"
+    },
+    {
+      "ref": "42:36",
+      "status": "corrected",
+      "findings": [
+        "Separated any/thing and linked the repeated relative subject."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "तो जो भी चीज़ तुम्हें दी गई है, वह दुनिया की ज़िंदगी का सामान है। और जो अल्लाह के पास है, वह उनके लिए बेहतर और ज़्यादा टिकने वाला है जो ईमान लाए और अपने रब पर भरोसा रखते हैं;",
+      "afterHindi": "तो जो भी चीज़ तुम्हें दी गई है, वह दुनिया की ज़िंदगी का सामान है। और जो अल्लाह के पास है, वह उनके लिए बेहतर और ज़्यादा टिकने वाला है जो ईमान लाए और अपने रब पर भरोसा रखते हैं;",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "7ea9a86692aeb9ed62dff237f12b4425c57ee50c5bab618b3145e2ef713f0c51",
+      "afterSha256": "5c16773f1f0f977134127d68cc6df20e15bca4a7f4eb6b5083af8f85c284b948"
+    },
+    {
+      "ref": "42:37",
+      "status": "corrected",
+      "findings": [
+        "Split major/sins and emphatic when/anger groups, expressed मा as भी, linked supplied consequent and attached avoidance case marker to its verb."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जो बड़े गुनाहों और बेहयाई के कामों से बचते हैं, और जब उन्हें ग़ुस्सा आता है तो वे माफ़ कर देते हैं;",
+      "afterHindi": "और जो बड़े गुनाहों और बेहयाई के कामों से बचते हैं, और जब भी उन्हें ग़ुस्सा आता है तो वे माफ़ कर देते हैं;",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "98067c8ca63d7784b359b4065f37bd0ecec9b39cce169c89a174eee91a319fcb",
+      "afterSha256": "997a11d59ee9bf8192b90df01063e36debe61966b5d6555d0ed36fd9299cd008"
+    },
+    {
+      "ref": "42:38",
+      "status": "corrected",
+      "findings": [
+        "Moved contextual बात from the divine-name relation to the responding/obeying verb and explained the supplied noun."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जो अपने रब की बात मानते हैं, और नमाज़ क़ायम करते हैं, और जिनके काम आपसी सलाह से होते हैं, और जो हमने उन्हें दिया है उसमें से खर्च करते हैं;",
+      "afterHindi": "और जो अपने रब की बात मानते हैं, और नमाज़ क़ायम करते हैं, और जिनके काम आपसी सलाह से होते हैं, और जो हमने उन्हें दिया है उसमें से खर्च करते हैं;",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "219b07c017caa2993dfc186b1cbc1e5d61f78f04077cf4dae2f774a0eda55ba5",
+      "afterSha256": "78b717b061641e9478b746c5b06ee0538cdd3e29f2f4f2a8ba9efd1d4a3c3fb7"
+    },
+    {
+      "ref": "42:39",
+      "status": "corrected",
+      "findings": [
+        "Separated oppression from its reaching verb and linked the consequent तो."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जो, जब उन पर ज़ुल्म होता है, तो वे उसका जवाब देते हैं।",
+      "afterHindi": "और जो, जब उन पर ज़ुल्म होता है, तो वे उसका जवाब देते हैं।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "3580b70f7bf9a43215b98675b7cdc3cd539669408a6cdef112e752059ff9e2c9",
+      "afterSha256": "6377ad3b046afe24036f8d7efa1272fb5dd0224d97c30e65685ff19d540e8a96"
+    },
+    {
+      "ref": "42:40",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और बुराई का बदला उसी के बराबर बुराई है। लेकिन जो माफ़ करे और सुधार करे, तो उसका इनाम अल्लाह के ज़िम्मे है। बेशक वह ज़ुल्म करने वालों को पसंद नहीं करता।",
+      "afterHindi": "और बुराई का बदला उसी के बराबर बुराई है। लेकिन जो माफ़ करे और सुधार करे, तो उसका इनाम अल्लाह के ज़िम्मे है। बेशक वह ज़ुल्म करने वालों को पसंद नहीं करता।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "931d9a9fb968c10096545de3bd05ffedd518120380102af8607a51dd9d87187e",
+      "afterSha256": "931d9a9fb968c10096545de3bd05ffedd518120380102af8607a51dd9d87187e"
+    },
+    {
+      "ref": "42:41",
+      "status": "corrected",
+      "findings": [
+        "Separated any/blame and restored the literal path meaning with contextual blame-ground explanation."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जो अपने ऊपर ज़ुल्म होने के बाद उसका जवाब दे, तो ऐसे लोगों पर कोई इलज़ाम नहीं।",
+      "afterHindi": "और जो अपने ऊपर ज़ुल्म होने के बाद उसका जवाब दे, तो ऐसे लोगों पर कोई इलज़ाम नहीं।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "1fd22b592f1b706210a743c07e47f7e9ebf0d8388c89d6fb51f0d19ca9b642e5",
+      "afterSha256": "0bfd02bfd11a5da3db81eac71c12b9279df441f69f4511d1818d7c38a24573fa"
+    },
+    {
+      "ref": "42:42",
+      "status": "corrected",
+      "findings": [
+        "Clarified tyrannizing, split without/right including final के, and retained path/blame distinction."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "इलज़ाम तो बस उन लोगों पर है जो लोगों पर ज़ुल्म करते हैं और ज़मीन में बिना किसी हक़ के हद से बढ़ते हैं। यही लोग हैं जिनके लिए दुख देने वाली सज़ा है।",
+      "afterHindi": "इलज़ाम तो बस उन लोगों पर है जो लोगों पर ज़ुल्म करते हैं और ज़मीन में बिना किसी हक़ के ज़्यादती करते हैं। यही लोग हैं जिनके लिए दुख देने वाली सज़ा है।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "c797549a6ffa58a427a961f2fe85a8cc972d7e6600e3f281a825c10ff266310b",
+      "afterSha256": "43cb59a23837498eaba9ca293d7cf08bd9a10cc784a6502a6b86dddf402a579f"
+    },
+    {
+      "ref": "42:43",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जो सब्र करे और माफ़ कर दे, बेशक यह हौसले वाले कामों में से है।",
+      "afterHindi": "और जो सब्र करे और माफ़ कर दे, बेशक यह हौसले वाले कामों में से है।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "aadd81264302de0d511c7f31928146882c8f57ed5f28239663ba2cedb9bb1ce9",
+      "afterSha256": "aadd81264302de0d511c7f31928146882c8f57ed5f28239663ba2cedb9bb1ce9"
+    },
+    {
+      "ref": "42:44",
+      "status": "corrected",
+      "findings": [
+        "Separated both indefinite groups, linked consequent तो and clarified retained after-Him members."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और जिसे अल्लाह गुमराह करे, तो उसके बाद उसका कोई रखवाला नहीं। और तुम ज़ालिमों को देखोगे, जब वे सज़ा देखेंगे तो कहेंगे, “क्या वापस लौटने का कोई रास्ता है?”",
+      "afterHindi": "और जिसे अल्लाह गुमराह करे, तो उसके बाद उसका कोई रखवाला नहीं। और तुम ज़ालिमों को देखोगे, जब वे सज़ा देखेंगे तो कहेंगे, “क्या वापस लौटने का कोई रास्ता है?”",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "21e1a8236b4a463e961ef98b7fb103e436e92c26e2bfe9813d2c148e5682d44a",
+      "afterSha256": "ff731917f5ced6052097f54547e0d66080dbd6d4e5f84d93534ec467b72a374d"
+    },
+    {
+      "ref": "42:45",
+      "status": "corrected",
+      "findings": [
+        "Linked explanatory कि to seeing and the repeated believer subject to its own relative word."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और तुम उन्हें देखोगे कि उसके सामने लाए जा रहे हैं, बेइज़्ज़ती से झुके हुए, छिपी निगाह से देखते हुए। और जो ईमान लाए, वे कहेंगे, “बेशक घाटे में पड़े लोग वही हैं जिन्होंने क़ियामत के दिन अपने आपको और अपने घर वालों को घाटे में डाल दिया।” सुन लो, बेशक ज़ालिम हमेशा रहने वाली सज़ा में होंगे।",
+      "afterHindi": "और तुम उन्हें देखोगे कि उसके सामने लाए जा रहे हैं, बेइज़्ज़ती से झुके हुए, छिपी निगाह से देखते हुए। और जो ईमान लाए, वे कहेंगे, “बेशक घाटे में पड़े लोग वही हैं जिन्होंने क़ियामत के दिन अपने आपको और अपने घर वालों को घाटे में डाल दिया।” सुन लो, बेशक ज़ालिम हमेशा रहने वाली सज़ा में होंगे।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "bd989187246f3dacccac37ace44cb83fad2f7e0acc1b6cfd6b29dd0be7b6a693",
+      "afterSha256": "936f8d1e9bd31faf5841154f997c8aff8c6dfe3f3feaf67ea98d83eb7ed5546d"
+    },
+    {
+      "ref": "42:46",
+      "status": "corrected",
+      "findings": [
+        "Separated both any-groups, linked implicit relative subject and explained the retained besides phrase."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और अल्लाह के सिवा उनके कोई रखवाले नहीं होंगे जो उनकी मदद करें। और जिसे अल्लाह गुमराह करे, तो उसके लिए कोई रास्ता नहीं।",
+      "afterHindi": "और अल्लाह के सिवा उनके कोई रखवाले नहीं होंगे जो उनकी मदद करें। और जिसे अल्लाह गुमराह करे, तो उसके लिए कोई रास्ता नहीं।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "b7281568df1da7f59d6fae7ccbaee71e4f5606574fb897c31fe59bfa08c19999",
+      "afterSha256": "ed8f52523accd6ab4c213d02027ce69d17727ef8bd3f88bacede7cb3939dfce8"
+    },
+    {
+      "ref": "42:47",
+      "status": "corrected",
+      "findings": [
+        "Made the before-that-day clause natural and separately aligned every word; preserved selected denial interpretation in a clear sentence and split its former four-word group."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "वह दिन आने से पहले अपने रब की बात मान लो, जो अल्लाह की ओर से होगा और जिसका टलना नहीं है। उस दिन तुम्हारे लिए कोई पनाह नहीं होगी और न तुम इनकार कर सकोगे।",
+      "afterHindi": "अपने रब की बात मान लो, इससे पहले कि अल्लाह की ओर से वह दिन आ जाए जिसे टाला नहीं जा सकेगा। उस दिन तुम्हारे लिए कोई पनाह नहीं होगी और तुम्हारे लिए इनकार की कोई गुंजाइश नहीं होगी।",
+      "fullHindiChanged": true,
+      "sourceChanged": true,
+      "beforeSha256": "fa9923aa9fb63f92c90378b60e72cfc01bbb9a579ae05164968c86dc7e2f20dd",
+      "afterSha256": "39e5bbf3554196dc94d11e65acc3f7b8ae50c641dd5aedc4f90f7c512f87ca15"
+    },
+    {
+      "ref": "42:48",
+      "status": "corrected",
+      "findings": [
+        "Split responsibility/only/message group, retained shared negation-exception realization and linked supplied consequent with an explicit root-letter warning."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "फिर अगर वे मुँह फेरें, तो हमने तुम्हें उन पर निगरान बनाकर नहीं भेजा। तुम्हारे ज़िम्मे बस संदेश पहुँचा देना है। और हम जब इंसान को अपनी ओर से रहमत चखाते हैं, तो वह उससे खुश होता है। और अगर उनके हाथों के आगे भेजे हुए कामों की वजह से कोई तकलीफ़ उन्हें पहुँचे, तो बेशक इंसान बड़ा नाशुक्रा है।",
+      "afterHindi": "फिर अगर वे मुँह फेरें, तो हमने तुम्हें उन पर निगरान बनाकर नहीं भेजा। तुम्हारे ज़िम्मे बस संदेश पहुँचा देना है। और हम जब इंसान को अपनी ओर से रहमत चखाते हैं, तो वह उससे खुश होता है। और अगर उनके हाथों के आगे भेजे हुए कामों की वजह से कोई तकलीफ़ उन्हें पहुँचे, तो बेशक इंसान बड़ा नाशुक्रा है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "2c67300c5fda0e0c775d546ffac5c522542994f4e6eda6d409cd83cbc1113a89",
+      "afterSha256": "051eb06a2aead29cc1c3d738b105849ae104bd9a7be4707426d3bc6da80103cd"
+    },
+    {
+      "ref": "42:49",
+      "status": "reviewed_no_correction_needed",
+      "findings": [],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "आसमानों और ज़मीन की बादशाहत अल्लाह की है। जो चाहता है, पैदा करता है। जिसे चाहता है बेटियाँ देता है, और जिसे चाहता है बेटे देता है।",
+      "afterHindi": "आसमानों और ज़मीन की बादशाहत अल्लाह की है। जो चाहता है, पैदा करता है। जिसे चाहता है बेटियाँ देता है, और जिसे चाहता है बेटे देता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": false,
+      "beforeSha256": "ddacaa3149c0a98428031c05236f8ba867fadd8e3b4c67e634e497c79f730cf9",
+      "afterSha256": "ddacaa3149c0a98428031c05236f8ba867fadd8e3b4c67e634e497c79f730cf9"
+    },
+    {
+      "ref": "42:50",
+      "status": "corrected",
+      "findings": [
+        "Made the pairing verb’s base and this-context meaning explicit to avoid teaching marriage for mixed sons/daughters."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "या उन्हें बेटे और बेटियाँ दोनों देता है। और जिसे चाहता है, बेऔलाद रखता है। बेशक वह सब जानता है, पूरी ताक़त रखता है।",
+      "afterHindi": "या उन्हें बेटे और बेटियाँ दोनों देता है। और जिसे चाहता है, बेऔलाद रखता है। बेशक वह सब जानता है, पूरी ताक़त रखता है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "1094d9eddf5b3c5a17ca5870eab0e23e55f5fa3362b8037b7a7861a7b1f5c44f",
+      "afterSha256": "aaf78d61fc3a23ee50487000f84ccdf15939b4346ab33adee07c9c1e4ab308ef"
+    },
+    {
+      "ref": "42:51",
+      "status": "corrected",
+      "findings": [
+        "Fixed the concrete lexical collision عَلِىٌّ=पर to Most High; split negation/possibility and behind/from groups and linked the supplied divine actor."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और किसी इंसान के लिए यह संभव नहीं कि अल्लाह उससे बात करे, मगर वह्य के ज़रिए, या परदे के पीछे से, या कोई संदेशवाहक भेजे तो वह उसकी इजाज़त से वह बात वह्य करे जो अल्लाह चाहे। बेशक वह सबसे ऊँचा, हिकमत वाला है।",
+      "afterHindi": "और किसी इंसान के लिए यह संभव नहीं कि अल्लाह उससे बात करे, मगर वह्य के ज़रिए, या परदे के पीछे से, या कोई संदेशवाहक भेजे तो वह उसकी इजाज़त से वह बात वह्य करे जो अल्लाह चाहे। बेशक वह सबसे ऊँचा, हिकमत वाला है।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "db95c3a6e4e8d2979df4af6e71877b087c6271f0cf97228456d054cd859ce501",
+      "afterSha256": "f8c523ba646599689f1f6d3142ecdc03760455872c3e47e0532efcc6dd2a1a2a"
+    },
+    {
+      "ref": "42:52",
+      "status": "corrected",
+      "findings": [
+        "Removed overbroad negation/subject/auxiliary highlights from knowing; linked supplied कि and the repeated parallel what-is clause to their actual source roles."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "और इसी तरह हमने अपने हुक्म से तुम्हारी ओर एक रूह वह्य की। तुम जानते नहीं थे कि किताब क्या है, और न ईमान क्या है। लेकिन हमने उसे एक रोशनी बनाया, जिससे अपने बंदों में से जिसे हम चाहते हैं राह दिखाते हैं। और बेशक तुम सीधे रास्ते की ओर राह दिखाते हो—",
+      "afterHindi": "और इसी तरह हमने अपने हुक्म से तुम्हारी ओर एक रूह वह्य की। तुम जानते नहीं थे कि किताब क्या है, और न ईमान क्या है। लेकिन हमने उसे एक रोशनी बनाया, जिससे अपने बंदों में से जिसे हम चाहते हैं राह दिखाते हैं। और बेशक तुम सीधे रास्ते की ओर राह दिखाते हो—",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "026ba7be7da5dd505f213b440143aa32e0a1a8999a8f29ef37596c52fcbaebdb",
+      "afterSha256": "3e73e90c569cb4dcdcb4c48fe6e2dd252972185d3a232eacba296405c972213a"
+    },
+    {
+      "ref": "42:53",
+      "status": "corrected",
+      "findings": [
+        "Separated relative/ownership and linked the carried-over direction to the path with an explicit cross-verse-context note."
+      ],
+      "reviewedWordPositions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "checks": [
+        "canonical Arabic",
+        "full Hindi",
+        "archived Jalandhari Urdu",
+        "archived Omari Hindi",
+        "archived Saheeh English",
+        "each word base/context/note",
+        "each Hindi owner and retained group"
+      ],
+      "beforeHindi": "उस अल्लाह के रास्ते की ओर, जो आसमानों में हर चीज़ और ज़मीन में हर चीज़ का मालिक है। सुन लो, सारे मामले अल्लाह की ओर लौटते हैं।",
+      "afterHindi": "उस अल्लाह के रास्ते की ओर, जो आसमानों में हर चीज़ और ज़मीन में हर चीज़ का मालिक है। सुन लो, सारे मामले अल्लाह की ओर लौटते हैं।",
+      "fullHindiChanged": false,
+      "sourceChanged": true,
+      "beforeSha256": "942de6f55c90be417be40eb6b485e6ed7cce04a0bf12506ca02a6f4d360d9dd2",
+      "afterSha256": "5a7250fa5471cc8e6a9577fb3489be2062695bc59e54bcca68c7b4de461ab4da"
+    }
+  ],
+  "cases": [
+    {
+      "s": 41,
+      "a": 47,
+      "w": 3,
+      "hindi": "इल्म",
+      "base": "इल्म, जानकारी"
+    },
+    {
+      "s": 41,
+      "a": 47,
+      "w": 4,
+      "hindi": "क़यामत की घड़ी का",
+      "base": "क़यामत की घड़ी"
+    },
+    {
+      "s": 41,
+      "a": 47,
+      "w": 7,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 41,
+      "a": 47,
+      "w": 8,
+      "hindi": "फल",
+      "base": "फल"
+    },
+    {
+      "s": 41,
+      "a": 47,
+      "w": 28,
+      "hindi": "गवाह",
+      "base": "गवाही देने वाला"
+    },
+    {
+      "s": 41,
+      "a": 48,
+      "w": 3,
+      "hindi": "जिन्हें वे"
+    },
+    {
+      "s": 41,
+      "a": 48,
+      "w": 4,
+      "hindi": "वे थे",
+      "base": "वे थे"
+    },
+    {
+      "s": 41,
+      "a": 48,
+      "w": 8,
+      "hindi": "वे समझ लेंगे कि",
+      "base": "और उन्होंने समझ लिया"
+    },
+    {
+      "s": 41,
+      "a": 48,
+      "w": 12,
+      "hindi": "बच निकलने की जगह",
+      "base": "बच निकलने की जगह"
+    },
+    {
+      "s": 41,
+      "a": 49,
+      "w": 10,
+      "hindi": "तो मायूस हो जाता है",
+      "base": "तो बहुत मायूस"
+    },
+    {
+      "s": 41,
+      "a": 49,
+      "w": 11,
+      "hindi": "उम्मीद खो देने वाला हो जाता है",
+      "base": "बहुत निराश"
+    },
+    {
+      "s": 41,
+      "a": 50,
+      "w": 7,
+      "hindi": "तकलीफ़",
+      "base": "तकलीफ़"
+    },
+    {
+      "s": 41,
+      "a": 50,
+      "w": 8,
+      "hindi": "उसे पहुँची",
+      "base": "उसे छुआ"
+    },
+    {
+      "s": 41,
+      "a": 50,
+      "w": 2,
+      "hindi": "हम उसे मज़ा चखाएँ",
+      "base": "हमने उसे चखाया"
+    },
+    {
+      "s": 41,
+      "a": 50,
+      "w": 27,
+      "hindi": "कि क्या",
+      "base": "उसके बारे में जो"
+    },
+    {
+      "s": 41,
+      "a": 50,
+      "w": 29,
+      "hindi": "और उन्हें मज़ा ज़रूर चखाएँगे",
+      "base": "और हम उन्हें ज़रूर चखाएँगे"
+    },
+    {
+      "s": 41,
+      "a": 50,
+      "w": 31,
+      "hindi": "सज़ा",
+      "base": "सज़ा"
+    },
+    {
+      "s": 41,
+      "a": 50,
+      "w": 32,
+      "hindi": "बहुत सख़्त",
+      "base": "मोटा या भारी"
+    },
+    {
+      "s": 41,
+      "a": 51,
+      "w": 5,
+      "hindi": "तो वह मुँह फेर लेता है"
+    },
+    {
+      "s": 41,
+      "a": 51,
+      "w": 6,
+      "hindi": "और किनारा कर लेता है",
+      "base": "और दूर हो गया"
+    },
+    {
+      "s": 41,
+      "a": 51,
+      "w": 7,
+      "hindi": "और किनारा कर लेता है",
+      "base": "अपने पहलू के साथ"
+    },
+    {
+      "s": 41,
+      "a": 51,
+      "w": 13,
+      "hindi": "लंबी-लंबी",
+      "base": "चौड़ा या विस्तृत"
+    },
+    {
+      "s": 41,
+      "a": 52,
+      "w": 5,
+      "hindi": "से",
+      "base": "से",
+      "reverse": [
+        {
+          "anchor": "अल्लाह की ओर से हो",
+          "text": "से",
+          "word": 5
+        }
+      ]
+    },
+    {
+      "s": 41,
+      "a": 52,
+      "w": 6,
+      "hindi": "की ओर",
+      "base": "के पास"
+    },
+    {
+      "s": 41,
+      "a": 52,
+      "w": 14,
+      "hindi": "जो",
+      "base": "वह"
+    },
+    {
+      "s": 41,
+      "a": 52,
+      "w": 16,
+      "hindi": "विरोध",
+      "base": "विरोध"
+    },
+    {
+      "s": 41,
+      "a": 52,
+      "w": 17,
+      "hindi": "बहुत गहरे",
+      "base": "दूर"
+    },
+    {
+      "s": 41,
+      "a": 53,
+      "w": 5,
+      "hindi": "और भीतर",
+      "base": "और में",
+      "reverse": [
+        {
+          "anchor": "उनके अपने भीतर",
+          "text": "भीतर",
+          "word": 5
+        }
+      ]
+    },
+    {
+      "s": 41,
+      "a": 53,
+      "w": 6,
+      "hindi": "उनके अपने",
+      "base": "उनके अपने आप"
+    },
+    {
+      "s": 41,
+      "a": 53,
+      "w": 12,
+      "hindi": "और क्या नहीं",
+      "base": "और क्या नहीं"
+    },
+    {
+      "s": 41,
+      "a": 53,
+      "w": 13,
+      "hindi": "यह काफ़ी",
+      "base": "काफ़ी होना"
+    },
+    {
+      "s": 41,
+      "a": 53,
+      "w": 14,
+      "hindi": "तुम्हारा रब",
+      "base": "तुम्हारा रब"
+    },
+    {
+      "s": 41,
+      "a": 53,
+      "w": 15,
+      "hindi": "कि तुम्हारा रब",
+      "base": "कि वह"
+    },
+    {
+      "s": 41,
+      "a": 54,
+      "w": 10,
+      "hindi": "हर को",
+      "base": "हर एक को",
+      "reverse": [
+        {
+          "anchor": "हर चीज़ को घेरे",
+          "text": "को",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "s": 41,
+      "a": 54,
+      "w": 11,
+      "hindi": "चीज़",
+      "base": "चीज़"
+    },
+    {
+      "s": 42,
+      "a": 3,
+      "w": 6,
+      "hindi": "से",
+      "base": "से",
+      "reverse": [
+        {
+          "anchor": "तुमसे पहले के लोगों",
+          "text": "से",
+          "word": 6
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 3,
+      "w": 7,
+      "hindi": "तुम पहले",
+      "base": "तुमसे पहले"
+    },
+    {
+      "s": 42,
+      "a": 5,
+      "w": 4,
+      "hindi": "से",
+      "base": "से",
+      "reverse": [
+        {
+          "anchor": "ऊपर से फट पड़ने",
+          "text": "से",
+          "word": 4
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 5,
+      "w": 5,
+      "hindi": "ऊपर",
+      "base": "उनके ऊपर"
+    },
+    {
+      "s": 42,
+      "a": 6,
+      "w": 3,
+      "hindi": "उसके सिवा",
+      "base": "से"
+    },
+    {
+      "s": 42,
+      "a": 6,
+      "w": 4,
+      "hindi": "उसके सिवा",
+      "base": "उसके अलावा"
+    },
+    {
+      "s": 42,
+      "a": 7,
+      "w": 7,
+      "hindi": "मक्का के लोगों को",
+      "base": "माँ या केंद्र"
+    },
+    {
+      "s": 42,
+      "a": 7,
+      "w": 8,
+      "hindi": "मक्का के लोगों को",
+      "base": "बस्तियाँ"
+    },
+    {
+      "s": 42,
+      "a": 8,
+      "w": 15,
+      "hindi": "ज़ालिमों का",
+      "base": "उनके लिए"
+    },
+    {
+      "s": 42,
+      "a": 8,
+      "w": 16,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 8,
+      "w": 17,
+      "hindi": "रखवाला",
+      "base": "रखवाला"
+    },
+    {
+      "s": 42,
+      "a": 9,
+      "w": 3,
+      "hindi": "उसके सिवा",
+      "base": "से"
+    },
+    {
+      "s": 42,
+      "a": 9,
+      "w": 4,
+      "hindi": "उसके सिवा",
+      "base": "उसके अलावा"
+    },
+    {
+      "s": 42,
+      "a": 10,
+      "w": 4,
+      "hindi": "भी",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 10,
+      "w": 5,
+      "hindi": "बात",
+      "base": "चीज़ या बात"
+    },
+    {
+      "s": 42,
+      "a": 11,
+      "w": 6,
+      "hindi": "में से",
+      "base": "से या में से",
+      "reverse": [
+        {
+          "anchor": "तुम्हीं में से जीवनसाथी",
+          "text": "में से",
+          "word": 6
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 11,
+      "w": 7,
+      "hindi": "तुम्हीं",
+      "base": "तुम्हारे अपने आप"
+    },
+    {
+      "s": 42,
+      "a": 11,
+      "w": 9,
+      "hindi": "और के",
+      "base": "और में से"
+    },
+    {
+      "s": 42,
+      "a": 11,
+      "w": 12,
+      "hindi": "वह तुम्हारी संख्या बढ़ाता है",
+      "base": "वह तुम्हें बढ़ाता है"
+    },
+    {
+      "s": 42,
+      "a": 12,
+      "w": 5,
+      "hindi": "बढ़ा देता है",
+      "base": "फैलाता है"
+    },
+    {
+      "s": 42,
+      "a": 12,
+      "w": 11,
+      "hindi": "हर को",
+      "base": "हर एक को",
+      "reverse": [
+        {
+          "anchor": "हर चीज़ को जानता",
+          "text": "को",
+          "word": 11
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 12,
+      "w": 12,
+      "hindi": "चीज़",
+      "base": "चीज़"
+    },
+    {
+      "s": 42,
+      "a": 13,
+      "w": 1,
+      "hindi": "उसने तय की",
+      "base": "उसने तय किया"
+    },
+    {
+      "s": 42,
+      "a": 13,
+      "w": 3,
+      "hindi": "की",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 13,
+      "w": 4,
+      "hindi": "दीन",
+      "base": "दीन"
+    },
+    {
+      "s": 42,
+      "a": 13,
+      "w": 15,
+      "hindi": "इब्राहीम को"
+    },
+    {
+      "s": 42,
+      "a": 13,
+      "w": 16,
+      "hindi": "मूसा को"
+    },
+    {
+      "s": 42,
+      "a": 13,
+      "w": 22,
+      "hindi": "अलग-अलग हो जाओ",
+      "base": "अलग-अलग हो जाना"
+    },
+    {
+      "s": 42,
+      "a": 13,
+      "w": 37,
+      "hindi": "जो उसे"
+    },
+    {
+      "s": 42,
+      "a": 14,
+      "w": 1,
+      "hindi": "और ही",
+      "base": "और नहीं"
+    },
+    {
+      "s": 42,
+      "a": 14,
+      "w": 6,
+      "hindi": "आ जाने",
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "s": 42,
+      "a": 14,
+      "w": 22,
+      "hindi": "जिन्हें वे"
+    },
+    {
+      "s": 42,
+      "a": 14,
+      "w": 25,
+      "hindi": "उनके बाद",
+      "base": "से"
+    },
+    {
+      "s": 42,
+      "a": 15,
+      "w": 3,
+      "hindi": "और सीधे रास्ते पर डटे रहो",
+      "base": "और सीधे रास्ते पर टिके रहो"
+    },
+    {
+      "s": 42,
+      "a": 15,
+      "w": 14,
+      "hindi": "भी",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 15,
+      "w": 15,
+      "hindi": "किताब",
+      "base": "किताब"
+    },
+    {
+      "s": 42,
+      "a": 15,
+      "w": 28,
+      "hindi": "हमारे बीच",
+      "base": "हमारे बीच"
+    },
+    {
+      "s": 42,
+      "a": 15,
+      "w": 29,
+      "hindi": "और तुम्हारे बीच",
+      "base": "और तुम्हारे बीच",
+      "reverse": [
+        {
+          "anchor": "हमारे और तुम्हारे बीच",
+          "text": "बीच",
+          "word": 29
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 16,
+      "w": 7,
+      "hindi": "मान लिए जाने",
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "s": 42,
+      "a": 16,
+      "w": 8,
+      "hindi": "मान लिए जाने",
+      "base": "स्वीकार किया गया"
+    },
+    {
+      "s": 42,
+      "a": 16,
+      "w": 9,
+      "hindi": "अल्लाह की बात",
+      "base": "उसके लिए"
+    },
+    {
+      "s": 42,
+      "a": 18,
+      "w": 3,
+      "hindi": "जो लोग वे"
+    },
+    {
+      "s": 42,
+      "a": 18,
+      "w": 7,
+      "hindi": "और जो वे"
+    },
+    {
+      "s": 42,
+      "a": 18,
+      "w": 16,
+      "hindi": "जो वे"
+    },
+    {
+      "s": 42,
+      "a": 18,
+      "w": 20,
+      "hindi": "में",
+      "base": "ज़रूर में"
+    },
+    {
+      "s": 42,
+      "a": 18,
+      "w": 21,
+      "hindi": "गुमराही",
+      "base": "गुमराही"
+    },
+    {
+      "s": 42,
+      "a": 18,
+      "w": 22,
+      "hindi": "बहुत दूर निकल गए हैं",
+      "base": "दूर"
+    },
+    {
+      "s": 42,
+      "a": 20,
+      "w": 2,
+      "hindi": "है",
+      "base": "होना"
+    },
+    {
+      "s": 42,
+      "a": 20,
+      "w": 3,
+      "hindi": "चाहता",
+      "base": "वह चाहता है"
+    },
+    {
+      "s": 42,
+      "a": 20,
+      "w": 11,
+      "hindi": "है",
+      "base": "होना"
+    },
+    {
+      "s": 42,
+      "a": 20,
+      "w": 12,
+      "hindi": "चाहता",
+      "base": "वह चाहता है"
+    },
+    {
+      "s": 42,
+      "a": 20,
+      "w": 21,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 20,
+      "w": 22,
+      "hindi": "हिस्सा",
+      "base": "हिस्सा"
+    },
+    {
+      "s": 42,
+      "a": 21,
+      "w": 4,
+      "hindi": "जिन्होंने तय कर दीं",
+      "base": "उन्होंने तय किया"
+    },
+    {
+      "s": 42,
+      "a": 21,
+      "w": 6,
+      "hindi": "की",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 21,
+      "w": 7,
+      "hindi": "दीन",
+      "base": "दीन"
+    },
+    {
+      "s": 42,
+      "a": 21,
+      "w": 19,
+      "hindi": "ज़ालिमों",
+      "base": "ज़ालिम"
+    },
+    {
+      "s": 42,
+      "a": 21,
+      "w": 20,
+      "hindi": "ज़ालिमों के लिए",
+      "base": "उनके लिए"
+    },
+    {
+      "s": 42,
+      "a": 22,
+      "w": 4,
+      "hindi": "के नतीजे से",
+      "base": "उससे जो"
+    },
+    {
+      "s": 42,
+      "a": 22,
+      "w": 5,
+      "hindi": "अपने कामों",
+      "base": "उन्होंने कमाया"
+    },
+    {
+      "s": 42,
+      "a": 22,
+      "w": 9,
+      "hindi": "और जो वे"
+    },
+    {
+      "s": 42,
+      "a": 22,
+      "w": 21,
+      "hindi": "यही",
+      "base": "वह"
+    },
+    {
+      "s": 42,
+      "a": 22,
+      "w": 22,
+      "hindi": "यही",
+      "base": "वह"
+    },
+    {
+      "s": 42,
+      "a": 23,
+      "w": 1,
+      "hindi": "यही वह",
+      "base": "वह"
+    },
+    {
+      "s": 42,
+      "a": 23,
+      "w": 2,
+      "hindi": "जो",
+      "base": "जो"
+    },
+    {
+      "s": 42,
+      "a": 23,
+      "w": 3,
+      "hindi": "खुशखबरी है देता है",
+      "base": "खुशखबरी देता है"
+    },
+    {
+      "s": 42,
+      "a": 23,
+      "w": 17,
+      "hindi": "के नाते",
+      "base": "में या के संबंध में",
+      "reverse": [
+        {
+          "anchor": "रिश्तेदारी के नाते मुहब्बत",
+          "text": "के नाते",
+          "word": 17
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 23,
+      "w": 18,
+      "hindi": "रिश्तेदारी",
+      "base": "रिश्तेदारी"
+    },
+    {
+      "s": 42,
+      "a": 23,
+      "w": 19,
+      "hindi": "और जो कोई",
+      "base": "और जो कोई"
+    },
+    {
+      "s": 42,
+      "a": 23,
+      "w": 21,
+      "hindi": "नेकी",
+      "base": "नेकी"
+    },
+    {
+      "s": 42,
+      "a": 24,
+      "w": 3,
+      "hindi": "रसूल ने गढ़ लिया है",
+      "base": "उसने गढ़ा"
+    },
+    {
+      "s": 42,
+      "a": 24,
+      "w": 21,
+      "hindi": "बातें",
+      "base": "अंदर की बातों को"
+    },
+    {
+      "s": 42,
+      "a": 24,
+      "w": 22,
+      "hindi": "सीनों की",
+      "base": "सीने"
+    },
+    {
+      "s": 42,
+      "a": 25,
+      "w": 8,
+      "hindi": "को",
+      "base": "से या के बारे में",
+      "reverse": [
+        {
+          "anchor": "बुराइयों को माफ़",
+          "text": "को",
+          "word": 8
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 25,
+      "w": 9,
+      "hindi": "बुराइयों",
+      "base": "बुराइयाँ"
+    },
+    {
+      "s": 42,
+      "a": 26,
+      "w": 1,
+      "hindi": "और वह दुआ क़बूल करता है",
+      "base": "और वह जवाब देता है"
+    },
+    {
+      "s": 42,
+      "a": 27,
+      "w": 2,
+      "hindi": "बहुत बढ़ा देता",
+      "base": "फैला देता"
+    },
+    {
+      "s": 42,
+      "a": 27,
+      "w": 6,
+      "hindi": "तो वे ज़्यादती करने लगते",
+      "base": "तो वे ज़्यादती करते"
+    },
+    {
+      "s": 42,
+      "a": 28,
+      "w": 5,
+      "hindi": "के बाद",
+      "base": "से"
+    },
+    {
+      "s": 42,
+      "a": 28,
+      "w": 6,
+      "hindi": "के बाद",
+      "base": "बाद"
+    },
+    {
+      "s": 42,
+      "a": 28,
+      "w": 7,
+      "hindi": "लोगों के निराश हो जाने",
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "s": 42,
+      "a": 28,
+      "w": 8,
+      "hindi": "लोगों के निराश हो जाने",
+      "base": "वे निराश हो गए"
+    },
+    {
+      "s": 42,
+      "a": 29,
+      "w": 9,
+      "hindi": "वे जीव",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 29,
+      "w": 10,
+      "hindi": "वे जीव",
+      "base": "चलने-फिरने वाला जीव"
+    },
+    {
+      "s": 42,
+      "a": 30,
+      "w": 3,
+      "hindi": "भी",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 30,
+      "w": 4,
+      "hindi": "मुसीबत",
+      "base": "मुसीबत"
+    },
+    {
+      "s": 42,
+      "a": 30,
+      "w": 9,
+      "hindi": "बहुत कुछ",
+      "base": "से या के बारे में"
+    },
+    {
+      "s": 42,
+      "a": 30,
+      "w": 10,
+      "hindi": "बहुत कुछ",
+      "base": "बहुत"
+    },
+    {
+      "s": 42,
+      "a": 31,
+      "w": 3,
+      "hindi": "अल्लाह की पकड़ से बच सकते",
+      "base": "बेबस करने वाले"
+    },
+    {
+      "s": 42,
+      "a": 31,
+      "w": 11,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 31,
+      "w": 12,
+      "hindi": "रखवाला",
+      "base": "रखवाला"
+    },
+    {
+      "s": 42,
+      "a": 33,
+      "w": 11,
+      "hindi": "इस"
+    },
+    {
+      "s": 42,
+      "a": 33,
+      "w": 10,
+      "hindi": "में",
+      "base": "में",
+      "reverse": [
+        {
+          "anchor": "इसमें निशानियाँ",
+          "text": "में",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 34,
+      "w": 3,
+      "hindi": "की वजह से",
+      "base": "उसके कारण जो"
+    },
+    {
+      "s": 42,
+      "a": 34,
+      "w": 4,
+      "hindi": "लोगों के किए",
+      "base": "उन्होंने कमाया"
+    },
+    {
+      "s": 42,
+      "a": 34,
+      "w": 6,
+      "hindi": "बहुत कुछ",
+      "base": "से या के बारे में"
+    },
+    {
+      "s": 42,
+      "a": 34,
+      "w": 7,
+      "hindi": "बहुत कुछ",
+      "base": "बहुत"
+    },
+    {
+      "s": 42,
+      "a": 35,
+      "w": 2,
+      "hindi": "जो वे"
+    },
+    {
+      "s": 42,
+      "a": 35,
+      "w": 8,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 35,
+      "w": 9,
+      "hindi": "बच निकलने की जगह",
+      "base": "बच निकलने की जगह"
+    },
+    {
+      "s": 42,
+      "a": 36,
+      "w": 3,
+      "hindi": "भी",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 36,
+      "w": 4,
+      "hindi": "चीज़",
+      "base": "चीज़"
+    },
+    {
+      "s": 42,
+      "a": 36,
+      "w": 8,
+      "hindi": "और जो वह"
+    },
+    {
+      "s": 42,
+      "a": 37,
+      "w": 2,
+      "hindi": "से बचते हैं",
+      "base": "वे बचते हैं"
+    },
+    {
+      "s": 42,
+      "a": 37,
+      "w": 3,
+      "hindi": "बड़े",
+      "base": "बड़ी बातें"
+    },
+    {
+      "s": 42,
+      "a": 37,
+      "w": 4,
+      "hindi": "गुनाहों",
+      "base": "गुनाह"
+    },
+    {
+      "s": 42,
+      "a": 37,
+      "w": 7,
+      "hindi": "भी",
+      "base": "ज़ोर देने वाला शब्द",
+      "reverse": [
+        {
+          "anchor": "जब भी उन्हें ग़ुस्सा",
+          "text": "भी",
+          "word": 7
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 37,
+      "w": 8,
+      "hindi": "उन्हें ग़ुस्सा आता है",
+      "base": "उन्हें ग़ुस्सा आया"
+    },
+    {
+      "s": 42,
+      "a": 37,
+      "w": 9,
+      "hindi": "तो वे",
+      "base": "वे"
+    },
+    {
+      "s": 42,
+      "a": 38,
+      "w": 2,
+      "hindi": "बात मानते हैं",
+      "base": "उन्होंने जवाब दिया"
+    },
+    {
+      "s": 42,
+      "a": 38,
+      "w": 3,
+      "hindi": "अपने रब की",
+      "base": "अपने रब के लिए"
+    },
+    {
+      "s": 42,
+      "a": 39,
+      "w": 3,
+      "hindi": "उन पर होता है",
+      "base": "उन्हें पहुँचा"
+    },
+    {
+      "s": 42,
+      "a": 39,
+      "w": 4,
+      "hindi": "ज़ुल्म",
+      "base": "ज़ुल्म या ज़्यादती"
+    },
+    {
+      "s": 42,
+      "a": 39,
+      "w": 5,
+      "hindi": "तो वे",
+      "base": "वे"
+    },
+    {
+      "s": 42,
+      "a": 41,
+      "w": 8,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 41,
+      "w": 9,
+      "hindi": "इलज़ाम",
+      "base": "रास्ता"
+    },
+    {
+      "s": 42,
+      "a": 42,
+      "w": 2,
+      "hindi": "इलज़ाम",
+      "base": "रास्ता"
+    },
+    {
+      "s": 42,
+      "a": 42,
+      "w": 7,
+      "hindi": "और ज़्यादती करते हैं",
+      "base": "और ज़्यादती करते हैं"
+    },
+    {
+      "s": 42,
+      "a": 42,
+      "w": 10,
+      "hindi": "बिना के",
+      "base": "बिना",
+      "reverse": [
+        {
+          "anchor": "बिना किसी हक़ के ज़्यादती",
+          "text": "के",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 42,
+      "w": 11,
+      "hindi": "किसी हक़",
+      "base": "हक़"
+    },
+    {
+      "s": 42,
+      "a": 44,
+      "w": 6,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 44,
+      "w": 7,
+      "hindi": "रखवाला",
+      "base": "रखवाला"
+    },
+    {
+      "s": 42,
+      "a": 44,
+      "w": 15,
+      "hindi": "तो कहेंगे"
+    },
+    {
+      "s": 42,
+      "a": 44,
+      "w": 19,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 44,
+      "w": 20,
+      "hindi": "रास्ता है",
+      "base": "रास्ता"
+    },
+    {
+      "s": 42,
+      "a": 45,
+      "w": 1,
+      "hindi": "और तुम उन्हें देखोगे कि"
+    },
+    {
+      "s": 42,
+      "a": 45,
+      "w": 12,
+      "hindi": "जो वे"
+    },
+    {
+      "s": 42,
+      "a": 46,
+      "w": 4,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 46,
+      "w": 5,
+      "hindi": "रखवाले",
+      "base": "रखवाले"
+    },
+    {
+      "s": 42,
+      "a": 46,
+      "w": 6,
+      "hindi": "जो उनकी मदद करें",
+      "base": "वे उनकी मदद करते हैं"
+    },
+    {
+      "s": 42,
+      "a": 46,
+      "w": 15,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 46,
+      "w": 16,
+      "hindi": "रास्ता",
+      "base": "रास्ता"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 1,
+      "hindi": "बात मान लो",
+      "base": "जवाब दो"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 2,
+      "hindi": "अपने रब की",
+      "base": "अपने रब के लिए"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 3,
+      "hindi": "इससे",
+      "base": "से"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 4,
+      "hindi": "पहले",
+      "base": "पहले"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 5,
+      "hindi": "कि",
+      "base": "कि",
+      "reverse": [
+        {
+          "anchor": "इससे पहले कि अल्लाह",
+          "text": "कि",
+          "word": 5
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 6,
+      "hindi": "आ जाए",
+      "base": "आए"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 7,
+      "hindi": "वह दिन",
+      "base": "दिन"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 18,
+      "hindi": "और नहीं होगी",
+      "base": "और नहीं"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 19,
+      "hindi": "तुम्हारे लिए",
+      "base": "तुम्हारे लिए"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 20,
+      "hindi": "कोई",
+      "base": "से या में से"
+    },
+    {
+      "s": 42,
+      "a": 47,
+      "w": 21,
+      "hindi": "इनकार की गुंजाइश",
+      "base": "इनकार"
+    },
+    {
+      "s": 42,
+      "a": 48,
+      "w": 7,
+      "hindi": "बस",
+      "base": "नहीं"
+    },
+    {
+      "s": 42,
+      "a": 48,
+      "w": 8,
+      "hindi": "तुम्हारे ज़िम्मे",
+      "base": "तुम पर"
+    },
+    {
+      "s": 42,
+      "a": 48,
+      "w": 9,
+      "hindi": "बस",
+      "base": "सिवा या सिर्फ़",
+      "reverse": [
+        {
+          "anchor": "ज़िम्मे बस संदेश",
+          "text": "बस",
+          "word": 9
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 48,
+      "w": 10,
+      "hindi": "संदेश पहुँचा देना है",
+      "base": "पहुँचा देना"
+    },
+    {
+      "s": 42,
+      "a": 48,
+      "w": 17,
+      "hindi": "तो वह खुश होता है",
+      "base": "वह खुश हुआ"
+    },
+    {
+      "s": 42,
+      "a": 50,
+      "w": 2,
+      "hindi": "उन्हें दोनों देता है",
+      "base": "वह उन्हें मिलाकर देता है"
+    },
+    {
+      "s": 42,
+      "a": 51,
+      "w": 1,
+      "hindi": "और नहीं",
+      "base": "और नहीं"
+    },
+    {
+      "s": 42,
+      "a": 51,
+      "w": 2,
+      "hindi": "यह संभव",
+      "base": "होना"
+    },
+    {
+      "s": 42,
+      "a": 51,
+      "w": 10,
+      "hindi": "से",
+      "base": "से",
+      "reverse": [
+        {
+          "anchor": "परदे के पीछे से",
+          "text": "से",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 51,
+      "w": 11,
+      "hindi": "के पीछे",
+      "base": "पीछे"
+    },
+    {
+      "s": 42,
+      "a": 51,
+      "w": 19,
+      "hindi": "अल्लाह चाहे",
+      "base": "वह चाहे"
+    },
+    {
+      "s": 42,
+      "a": 51,
+      "w": 21,
+      "hindi": "सबसे ऊँचा",
+      "base": "सबसे ऊँचा",
+      "note": "विशेषण"
+    },
+    {
+      "s": 42,
+      "a": 52,
+      "w": 7,
+      "hindi": "नहीं",
+      "base": "नहीं",
+      "reverse": [
+        {
+          "anchor": "तुम जानते नहीं थे",
+          "text": "नहीं",
+          "word": 7
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 52,
+      "w": 8,
+      "hindi": "तुम थे",
+      "base": "तुम थे"
+    },
+    {
+      "s": 42,
+      "a": 52,
+      "w": 9,
+      "hindi": "जानते कि",
+      "base": "जानना",
+      "reverse": [
+        {
+          "anchor": "थे कि",
+          "text": "कि",
+          "word": 9
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 52,
+      "w": 10,
+      "hindi": "क्या है क्या है",
+      "base": "क्या"
+    },
+    {
+      "s": 42,
+      "a": 53,
+      "w": 1,
+      "hindi": "रास्ते की ओर",
+      "base": "रास्ता"
+    },
+    {
+      "s": 42,
+      "a": 53,
+      "w": 3,
+      "hindi": "जो",
+      "base": "जो"
+    },
+    {
+      "s": 42,
+      "a": 53,
+      "w": 4,
+      "hindi": "का मालिक है",
+      "base": "उसी का है"
+    },
+    {
+      "s": 41,
+      "a": 47,
+      "w": 9,
+      "hindi": "से",
+      "reverse": [
+        {
+          "anchor": "अपने खोलों से नहीं निकलता",
+          "text": "से",
+          "word": 9
+        }
+      ]
+    },
+    {
+      "s": 41,
+      "a": 47,
+      "w": 27,
+      "hindi": "कोई",
+      "reverse": [
+        {
+          "anchor": "हममें कोई गवाह नहीं है",
+          "text": "कोई",
+          "word": 27
+        }
+      ]
+    },
+    {
+      "s": 41,
+      "a": 50,
+      "w": 30,
+      "hindi": "का",
+      "reverse": [
+        {
+          "anchor": "बहुत सख़्त सज़ा का मज़ा",
+          "text": "का",
+          "word": 30
+        }
+      ]
+    },
+    {
+      "s": 42,
+      "a": 13,
+      "w": 17,
+      "hindi": "और ईसा को",
+      "reverse": [
+        {
+          "anchor": "ईसा को हमने",
+          "text": "को",
+          "word": 17
+        }
+      ]
+    }
+  ],
+  "finalSourceHashes": {
+    "41": "43f963d8f618be719cd4f5f0a090ad00210b7fd7baa75e55b26e13d82e5d7324",
+    "42": "e600113f6196ea25353cc07916c41d3f9d8e8e6b70432b5c4252c4d337232d6e"
+  },
+  "literalCases": [
+    {
+      "ref": "41:47",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "घड़ी का इल्म उसी",
+          "text": "इल्म"
+        }
+      ],
+      "base": "इल्म, जानकारी"
+    },
+    {
+      "ref": "41:47",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "क़यामत की घड़ी का",
+          "text": "क़यामत की घड़ी का"
+        }
+      ],
+      "base": "क़यामत की घड़ी"
+    },
+    {
+      "ref": "41:47",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "कोई फल",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "41:47",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "फल",
+          "text": "फल"
+        }
+      ],
+      "base": "फल"
+    },
+    {
+      "ref": "41:47",
+      "word": 28,
+      "pieces": [
+        {
+          "anchor": "गवाह",
+          "text": "गवाह"
+        }
+      ],
+      "base": "गवाही देने वाला"
+    },
+    {
+      "ref": "41:48",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "जिन्हें",
+          "text": "जिन्हें"
+        },
+        {
+          "anchor": "थे, वे उनसे",
+          "text": "वे"
+        }
+      ]
+    },
+    {
+      "ref": "41:48",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "पहले वे पुकारते थे",
+          "text": "वे"
+        },
+        {
+          "anchor": "थे",
+          "text": "थे"
+        }
+      ],
+      "base": "वे थे"
+    },
+    {
+      "ref": "41:48",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "वे समझ लेंगे कि",
+          "text": "वे समझ लेंगे कि"
+        }
+      ],
+      "base": "और उन्होंने समझ लिया"
+    },
+    {
+      "ref": "41:48",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "बच निकलने की जगह",
+          "text": "बच निकलने की जगह"
+        }
+      ],
+      "base": "बच निकलने की जगह"
+    },
+    {
+      "ref": "41:49",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "तो मायूस",
+          "text": "तो मायूस"
+        },
+        {
+          "anchor": "हो जाता है",
+          "text": "हो जाता है"
+        }
+      ],
+      "base": "तो बहुत मायूस"
+    },
+    {
+      "ref": "41:49",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "उम्मीद खो देने वाला हो जाता है",
+          "text": "उम्मीद खो देने वाला हो जाता है"
+        }
+      ],
+      "base": "बहुत निराश"
+    },
+    {
+      "ref": "41:50",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "तकलीफ़",
+          "text": "तकलीफ़"
+        }
+      ],
+      "base": "तकलीफ़"
+    },
+    {
+      "ref": "41:50",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "उसे पहुँची",
+          "text": "उसे पहुँची"
+        }
+      ],
+      "base": "उसे छुआ"
+    },
+    {
+      "ref": "41:50",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "हम उसे",
+          "text": "हम उसे"
+        },
+        {
+          "anchor": "मज़ा चखाएँ",
+          "text": "मज़ा चखाएँ"
+        }
+      ],
+      "base": "हमने उसे चखाया"
+    },
+    {
+      "ref": "41:50",
+      "word": 27,
+      "pieces": [
+        {
+          "anchor": "बताएँगे कि उन्होंने",
+          "text": "कि"
+        },
+        {
+          "anchor": "क्या",
+          "text": "क्या"
+        }
+      ],
+      "base": "उसके बारे में जो"
+    },
+    {
+      "ref": "41:50",
+      "word": 29,
+      "pieces": [
+        {
+          "anchor": "और उन्हें",
+          "text": "और उन्हें"
+        },
+        {
+          "anchor": "मज़ा ज़रूर चखाएँगे",
+          "text": "मज़ा ज़रूर चखाएँगे"
+        }
+      ],
+      "base": "और हम उन्हें ज़रूर चखाएँगे"
+    },
+    {
+      "ref": "41:50",
+      "word": 31,
+      "pieces": [
+        {
+          "anchor": "सज़ा",
+          "text": "सज़ा"
+        }
+      ],
+      "base": "सज़ा"
+    },
+    {
+      "ref": "41:50",
+      "word": 32,
+      "pieces": [
+        {
+          "anchor": "बहुत सख़्त",
+          "text": "बहुत सख़्त"
+        }
+      ],
+      "base": "मोटा या भारी"
+    },
+    {
+      "ref": "41:51",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "तो वह मुँह फेर लेता है",
+          "text": "तो वह मुँह फेर लेता है"
+        }
+      ]
+    },
+    {
+      "ref": "41:51",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "और किनारा कर लेता है",
+          "text": "और किनारा कर लेता है"
+        }
+      ],
+      "base": "और दूर हो गया"
+    },
+    {
+      "ref": "41:51",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "और किनारा कर लेता है",
+          "text": "और किनारा कर लेता है"
+        }
+      ],
+      "base": "अपने पहलू के साथ"
+    },
+    {
+      "ref": "41:51",
+      "word": 13,
+      "pieces": [
+        {
+          "anchor": "लंबी-लंबी",
+          "text": "लंबी-लंबी"
+        }
+      ],
+      "base": "चौड़ा या विस्तृत"
+    },
+    {
+      "ref": "41:52",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "अल्लाह की ओर से हो",
+          "text": "से"
+        }
+      ],
+      "base": "से",
+      "reverse": [
+        {
+          "anchor": "अल्लाह की ओर से हो",
+          "text": "से",
+          "word": 5
+        }
+      ]
+    },
+    {
+      "ref": "41:52",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "की ओर",
+          "text": "की ओर"
+        }
+      ],
+      "base": "के पास"
+    },
+    {
+      "ref": "41:52",
+      "word": 14,
+      "pieces": [
+        {
+          "anchor": "जो",
+          "text": "जो"
+        }
+      ],
+      "base": "वह"
+    },
+    {
+      "ref": "41:52",
+      "word": 16,
+      "pieces": [
+        {
+          "anchor": "विरोध",
+          "text": "विरोध"
+        }
+      ],
+      "base": "विरोध"
+    },
+    {
+      "ref": "41:52",
+      "word": 17,
+      "pieces": [
+        {
+          "anchor": "बहुत गहरे",
+          "text": "बहुत गहरे"
+        }
+      ],
+      "base": "दूर"
+    },
+    {
+      "ref": "41:53",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "में और उनके अपने भीतर",
+          "text": "और"
+        },
+        {
+          "anchor": "भीतर",
+          "text": "भीतर"
+        }
+      ],
+      "base": "और में",
+      "reverse": [
+        {
+          "anchor": "उनके अपने भीतर",
+          "text": "भीतर",
+          "word": 5
+        }
+      ]
+    },
+    {
+      "ref": "41:53",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "उनके अपने",
+          "text": "उनके अपने"
+        }
+      ],
+      "base": "उनके अपने आप"
+    },
+    {
+      "ref": "41:53",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "और क्या",
+          "text": "और क्या"
+        },
+        {
+          "anchor": "नहीं",
+          "text": "नहीं"
+        }
+      ],
+      "base": "और क्या नहीं"
+    },
+    {
+      "ref": "41:53",
+      "word": 13,
+      "pieces": [
+        {
+          "anchor": "यह काफ़ी",
+          "text": "यह काफ़ी"
+        }
+      ],
+      "base": "काफ़ी होना"
+    },
+    {
+      "ref": "41:53",
+      "word": 14,
+      "pieces": [
+        {
+          "anchor": "तुम्हारा रब",
+          "text": "तुम्हारा रब"
+        }
+      ],
+      "base": "तुम्हारा रब"
+    },
+    {
+      "ref": "41:53",
+      "word": 15,
+      "pieces": [
+        {
+          "anchor": "कि तुम्हारा रब",
+          "text": "कि तुम्हारा रब"
+        }
+      ],
+      "base": "कि वह"
+    },
+    {
+      "ref": "41:54",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "हर",
+          "text": "हर"
+        },
+        {
+          "anchor": "को",
+          "text": "को"
+        }
+      ],
+      "base": "हर एक को",
+      "reverse": [
+        {
+          "anchor": "हर चीज़ को घेरे",
+          "text": "को",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "ref": "41:54",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "चीज़",
+          "text": "चीज़"
+        }
+      ],
+      "base": "चीज़"
+    },
+    {
+      "ref": "42:3",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "से",
+          "text": "से"
+        }
+      ],
+      "base": "से",
+      "reverse": [
+        {
+          "anchor": "तुमसे पहले के लोगों",
+          "text": "से",
+          "word": 6
+        }
+      ]
+    },
+    {
+      "ref": "42:3",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "तुमसे पहले",
+          "text": "तुम"
+        },
+        {
+          "anchor": "पहले",
+          "text": "पहले"
+        }
+      ],
+      "base": "तुमसे पहले"
+    },
+    {
+      "ref": "42:5",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "से",
+          "text": "से"
+        }
+      ],
+      "base": "से",
+      "reverse": [
+        {
+          "anchor": "ऊपर से फट पड़ने",
+          "text": "से",
+          "word": 4
+        }
+      ]
+    },
+    {
+      "ref": "42:5",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "ऊपर",
+          "text": "ऊपर"
+        }
+      ],
+      "base": "उनके ऊपर"
+    },
+    {
+      "ref": "42:6",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "उसके सिवा",
+          "text": "उसके सिवा"
+        }
+      ],
+      "base": "से"
+    },
+    {
+      "ref": "42:6",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "उसके सिवा",
+          "text": "उसके सिवा"
+        }
+      ],
+      "base": "उसके अलावा"
+    },
+    {
+      "ref": "42:7",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "मक्का के लोगों को",
+          "text": "मक्का के लोगों को"
+        }
+      ],
+      "base": "माँ या केंद्र"
+    },
+    {
+      "ref": "42:7",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "मक्का के लोगों को",
+          "text": "मक्का के लोगों को"
+        }
+      ],
+      "base": "बस्तियाँ"
+    },
+    {
+      "ref": "42:8",
+      "word": 15,
+      "pieces": [
+        {
+          "anchor": "ज़ालिमों का",
+          "text": "ज़ालिमों का"
+        }
+      ],
+      "base": "उनके लिए"
+    },
+    {
+      "ref": "42:8",
+      "word": 16,
+      "pieces": [
+        {
+          "anchor": "कोई",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:8",
+      "word": 17,
+      "pieces": [
+        {
+          "anchor": "रखवाला",
+          "text": "रखवाला"
+        }
+      ],
+      "base": "रखवाला"
+    },
+    {
+      "ref": "42:9",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "उसके सिवा",
+          "text": "उसके सिवा"
+        }
+      ],
+      "base": "से"
+    },
+    {
+      "ref": "42:9",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "उसके सिवा",
+          "text": "उसके सिवा"
+        }
+      ],
+      "base": "उसके अलावा"
+    },
+    {
+      "ref": "42:10",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "भी",
+          "text": "भी"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:10",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "बात",
+          "text": "बात"
+        }
+      ],
+      "base": "चीज़ या बात"
+    },
+    {
+      "ref": "42:11",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "में से",
+          "text": "में से"
+        }
+      ],
+      "base": "से या में से",
+      "reverse": [
+        {
+          "anchor": "तुम्हीं में से जीवनसाथी",
+          "text": "में से",
+          "word": 6
+        }
+      ]
+    },
+    {
+      "ref": "42:11",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "तुम्हीं",
+          "text": "तुम्हीं"
+        }
+      ],
+      "base": "तुम्हारे अपने आप"
+    },
+    {
+      "ref": "42:11",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "बनाए और मवेशियों के जोड़े",
+          "text": "और"
+        },
+        {
+          "anchor": "मवेशियों के जोड़े",
+          "text": "के"
+        }
+      ],
+      "base": "और में से"
+    },
+    {
+      "ref": "42:11",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "वह तुम्हारी संख्या बढ़ाता है",
+          "text": "वह तुम्हारी संख्या बढ़ाता है"
+        }
+      ],
+      "base": "वह तुम्हें बढ़ाता है"
+    },
+    {
+      "ref": "42:12",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "बढ़ा देता है",
+          "text": "बढ़ा देता है"
+        }
+      ],
+      "base": "फैलाता है"
+    },
+    {
+      "ref": "42:12",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "हर",
+          "text": "हर"
+        },
+        {
+          "anchor": "को",
+          "text": "को"
+        }
+      ],
+      "base": "हर एक को",
+      "reverse": [
+        {
+          "anchor": "हर चीज़ को जानता",
+          "text": "को",
+          "word": 11
+        }
+      ]
+    },
+    {
+      "ref": "42:12",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "चीज़",
+          "text": "चीज़"
+        }
+      ],
+      "base": "चीज़"
+    },
+    {
+      "ref": "42:13",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "उसने",
+          "text": "उसने"
+        },
+        {
+          "anchor": "तय की",
+          "text": "तय की"
+        }
+      ],
+      "base": "उसने तय किया"
+    },
+    {
+      "ref": "42:13",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "दीन की वही बात",
+          "text": "की"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:13",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "दीन की वही बात",
+          "text": "दीन"
+        }
+      ],
+      "base": "दीन"
+    },
+    {
+      "ref": "42:13",
+      "word": 15,
+      "pieces": [
+        {
+          "anchor": "इब्राहीम",
+          "text": "इब्राहीम"
+        },
+        {
+          "anchor": "ईसा को हमने",
+          "text": "को"
+        }
+      ]
+    },
+    {
+      "ref": "42:13",
+      "word": 16,
+      "pieces": [
+        {
+          "anchor": "मूसा",
+          "text": "मूसा"
+        },
+        {
+          "anchor": "ईसा को हमने",
+          "text": "को"
+        }
+      ]
+    },
+    {
+      "ref": "42:13",
+      "word": 22,
+      "pieces": [
+        {
+          "anchor": "अलग-अलग",
+          "text": "अलग-अलग"
+        },
+        {
+          "anchor": "हो जाओ",
+          "text": "हो जाओ"
+        }
+      ],
+      "base": "अलग-अलग हो जाना"
+    },
+    {
+      "ref": "42:13",
+      "word": 37,
+      "pieces": [
+        {
+          "anchor": "जो",
+          "text": "जो"
+        },
+        {
+          "anchor": "उसे",
+          "text": "उसे"
+        }
+      ]
+    },
+    {
+      "ref": "42:14",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "और वे इल्म",
+          "text": "और"
+        },
+        {
+          "anchor": "ही",
+          "text": "ही"
+        }
+      ],
+      "base": "और नहीं"
+    },
+    {
+      "ref": "42:14",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "आ जाने",
+          "text": "आ जाने"
+        }
+      ],
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "ref": "42:14",
+      "word": 22,
+      "pieces": [
+        {
+          "anchor": "जिन्हें",
+          "text": "जिन्हें"
+        },
+        {
+          "anchor": "बनाया गया, वे उसके",
+          "text": "वे"
+        }
+      ]
+    },
+    {
+      "ref": "42:14",
+      "word": 25,
+      "pieces": [
+        {
+          "anchor": "उनके बाद",
+          "text": "उनके बाद"
+        }
+      ],
+      "base": "से"
+    },
+    {
+      "ref": "42:15",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "और सीधे रास्ते पर डटे रहो",
+          "text": "और सीधे रास्ते पर डटे रहो"
+        }
+      ],
+      "base": "और सीधे रास्ते पर टिके रहो"
+    },
+    {
+      "ref": "42:15",
+      "word": 14,
+      "pieces": [
+        {
+          "anchor": "भी",
+          "text": "भी"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:15",
+      "word": 15,
+      "pieces": [
+        {
+          "anchor": "किताब",
+          "text": "किताब"
+        }
+      ],
+      "base": "किताब"
+    },
+    {
+      "ref": "42:15",
+      "word": 28,
+      "pieces": [
+        {
+          "anchor": "हमारे और तुम्हारे बीच",
+          "text": "हमारे"
+        },
+        {
+          "anchor": "हमारे और तुम्हारे बीच",
+          "text": "बीच"
+        }
+      ],
+      "base": "हमारे बीच"
+    },
+    {
+      "ref": "42:15",
+      "word": 29,
+      "pieces": [
+        {
+          "anchor": "और तुम्हारे बीच",
+          "text": "और तुम्हारे बीच"
+        }
+      ],
+      "base": "और तुम्हारे बीच",
+      "reverse": [
+        {
+          "anchor": "हमारे और तुम्हारे बीच",
+          "text": "बीच",
+          "word": 29
+        }
+      ]
+    },
+    {
+      "ref": "42:16",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "मान लिए जाने",
+          "text": "मान लिए जाने"
+        }
+      ],
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "ref": "42:16",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "मान लिए जाने",
+          "text": "मान लिए जाने"
+        }
+      ],
+      "base": "स्वीकार किया गया"
+    },
+    {
+      "ref": "42:16",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "अल्लाह की बात",
+          "text": "अल्लाह की बात"
+        }
+      ],
+      "base": "उसके लिए"
+    },
+    {
+      "ref": "42:18",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "जो लोग",
+          "text": "जो लोग"
+        },
+        {
+          "anchor": "रखते, वे उसे",
+          "text": "वे"
+        }
+      ]
+    },
+    {
+      "ref": "42:18",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "और जो",
+          "text": "और जो"
+        },
+        {
+          "anchor": "लाए हैं, वे उससे",
+          "text": "वे"
+        }
+      ]
+    },
+    {
+      "ref": "42:18",
+      "word": 16,
+      "pieces": [
+        {
+          "anchor": "बेशक जो क़ियामत",
+          "text": "जो"
+        },
+        {
+          "anchor": "झगड़ते हैं, वे गुमराही",
+          "text": "वे"
+        }
+      ]
+    },
+    {
+      "ref": "42:18",
+      "word": 20,
+      "pieces": [
+        {
+          "anchor": "गुमराही में बहुत",
+          "text": "में"
+        }
+      ],
+      "base": "ज़रूर में"
+    },
+    {
+      "ref": "42:18",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "गुमराही",
+          "text": "गुमराही"
+        }
+      ],
+      "base": "गुमराही"
+    },
+    {
+      "ref": "42:18",
+      "word": 22,
+      "pieces": [
+        {
+          "anchor": "बहुत दूर निकल गए हैं",
+          "text": "बहुत दूर निकल गए हैं"
+        }
+      ],
+      "base": "दूर"
+    },
+    {
+      "ref": "42:20",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "आख़िरत की खेती चाहता है",
+          "text": "है"
+        }
+      ],
+      "base": "होना"
+    },
+    {
+      "ref": "42:20",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "आख़िरत की खेती चाहता है",
+          "text": "चाहता"
+        }
+      ],
+      "base": "वह चाहता है"
+    },
+    {
+      "ref": "42:20",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "दुनिया की खेती चाहता है",
+          "text": "है"
+        }
+      ],
+      "base": "होना"
+    },
+    {
+      "ref": "42:20",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "दुनिया की खेती चाहता है",
+          "text": "चाहता"
+        }
+      ],
+      "base": "वह चाहता है"
+    },
+    {
+      "ref": "42:20",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "कोई",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:20",
+      "word": 22,
+      "pieces": [
+        {
+          "anchor": "हिस्सा",
+          "text": "हिस्सा"
+        }
+      ],
+      "base": "हिस्सा"
+    },
+    {
+      "ref": "42:21",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "जिन्होंने",
+          "text": "जिन्होंने"
+        },
+        {
+          "anchor": "तय कर दीं",
+          "text": "तय कर दीं"
+        }
+      ],
+      "base": "उन्होंने तय किया"
+    },
+    {
+      "ref": "42:21",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "दीन की ऐसी बातें",
+          "text": "की"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:21",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "दीन",
+          "text": "दीन"
+        }
+      ],
+      "base": "दीन"
+    },
+    {
+      "ref": "42:21",
+      "word": 19,
+      "pieces": [
+        {
+          "anchor": "ज़ालिमों",
+          "text": "ज़ालिमों"
+        }
+      ],
+      "base": "ज़ालिम"
+    },
+    {
+      "ref": "42:21",
+      "word": 20,
+      "pieces": [
+        {
+          "anchor": "ज़ालिमों के लिए",
+          "text": "ज़ालिमों के लिए"
+        }
+      ],
+      "base": "उनके लिए"
+    },
+    {
+      "ref": "42:22",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "के नतीजे से",
+          "text": "के नतीजे से"
+        }
+      ],
+      "base": "उससे जो"
+    },
+    {
+      "ref": "42:22",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "अपने कामों",
+          "text": "अपने कामों"
+        }
+      ],
+      "base": "उन्होंने कमाया"
+    },
+    {
+      "ref": "42:22",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "और जो",
+          "text": "और जो"
+        },
+        {
+          "anchor": "काम किए, वे जन्नतों",
+          "text": "वे"
+        }
+      ]
+    },
+    {
+      "ref": "42:22",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "यही",
+          "text": "यही"
+        }
+      ],
+      "base": "वह"
+    },
+    {
+      "ref": "42:22",
+      "word": 22,
+      "pieces": [
+        {
+          "anchor": "यही",
+          "text": "यही"
+        }
+      ],
+      "base": "वह"
+    },
+    {
+      "ref": "42:23",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "यही वह",
+          "text": "यही वह"
+        }
+      ],
+      "base": "वह"
+    },
+    {
+      "ref": "42:23",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "खुशखबरी है जो अल्लाह",
+          "text": "जो"
+        }
+      ],
+      "base": "जो"
+    },
+    {
+      "ref": "42:23",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "खुशखबरी है",
+          "text": "खुशखबरी है"
+        },
+        {
+          "anchor": "देता है",
+          "text": "देता है"
+        }
+      ],
+      "base": "खुशखबरी देता है"
+    },
+    {
+      "ref": "42:23",
+      "word": 17,
+      "pieces": [
+        {
+          "anchor": "के नाते",
+          "text": "के नाते"
+        }
+      ],
+      "base": "में या के संबंध में",
+      "reverse": [
+        {
+          "anchor": "रिश्तेदारी के नाते मुहब्बत",
+          "text": "के नाते",
+          "word": 17
+        }
+      ]
+    },
+    {
+      "ref": "42:23",
+      "word": 18,
+      "pieces": [
+        {
+          "anchor": "रिश्तेदारी",
+          "text": "रिश्तेदारी"
+        }
+      ],
+      "base": "रिश्तेदारी"
+    },
+    {
+      "ref": "42:23",
+      "word": 19,
+      "pieces": [
+        {
+          "anchor": "और जो कोई",
+          "text": "और जो कोई"
+        }
+      ],
+      "base": "और जो कोई"
+    },
+    {
+      "ref": "42:23",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "नेकी",
+          "text": "नेकी"
+        }
+      ],
+      "base": "नेकी"
+    },
+    {
+      "ref": "42:24",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "रसूल ने",
+          "text": "रसूल ने"
+        },
+        {
+          "anchor": "गढ़ लिया है",
+          "text": "गढ़ लिया है"
+        }
+      ],
+      "base": "उसने गढ़ा"
+    },
+    {
+      "ref": "42:24",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "बातें",
+          "text": "बातें"
+        }
+      ],
+      "base": "अंदर की बातों को"
+    },
+    {
+      "ref": "42:24",
+      "word": 22,
+      "pieces": [
+        {
+          "anchor": "सीनों की",
+          "text": "सीनों की"
+        }
+      ],
+      "base": "सीने"
+    },
+    {
+      "ref": "42:25",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "को",
+          "text": "को"
+        }
+      ],
+      "base": "से या के बारे में",
+      "reverse": [
+        {
+          "anchor": "बुराइयों को माफ़",
+          "text": "को",
+          "word": 8
+        }
+      ]
+    },
+    {
+      "ref": "42:25",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "बुराइयों",
+          "text": "बुराइयों"
+        }
+      ],
+      "base": "बुराइयाँ"
+    },
+    {
+      "ref": "42:26",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "और वह",
+          "text": "और वह"
+        },
+        {
+          "anchor": "दुआ क़बूल करता है",
+          "text": "दुआ क़बूल करता है"
+        }
+      ],
+      "base": "और वह जवाब देता है"
+    },
+    {
+      "ref": "42:27",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "बहुत बढ़ा देता",
+          "text": "बहुत बढ़ा देता"
+        }
+      ],
+      "base": "फैला देता"
+    },
+    {
+      "ref": "42:27",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "तो वे",
+          "text": "तो वे"
+        },
+        {
+          "anchor": "ज़्यादती करने लगते",
+          "text": "ज़्यादती करने लगते"
+        }
+      ],
+      "base": "तो वे ज़्यादती करते"
+    },
+    {
+      "ref": "42:28",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "के बाद",
+          "text": "के बाद"
+        }
+      ],
+      "base": "से"
+    },
+    {
+      "ref": "42:28",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "के बाद",
+          "text": "के बाद"
+        }
+      ],
+      "base": "बाद"
+    },
+    {
+      "ref": "42:28",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "लोगों के निराश हो जाने",
+          "text": "लोगों के निराश हो जाने"
+        }
+      ],
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "ref": "42:28",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "लोगों के निराश हो जाने",
+          "text": "लोगों के निराश हो जाने"
+        }
+      ],
+      "base": "वे निराश हो गए"
+    },
+    {
+      "ref": "42:29",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "वे जीव",
+          "text": "वे जीव"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:29",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "वे जीव",
+          "text": "वे जीव"
+        }
+      ],
+      "base": "चलने-फिरने वाला जीव"
+    },
+    {
+      "ref": "42:30",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "भी",
+          "text": "भी"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:30",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "मुसीबत",
+          "text": "मुसीबत"
+        }
+      ],
+      "base": "मुसीबत"
+    },
+    {
+      "ref": "42:30",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "बहुत कुछ",
+          "text": "बहुत कुछ"
+        }
+      ],
+      "base": "से या के बारे में"
+    },
+    {
+      "ref": "42:30",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "बहुत कुछ",
+          "text": "बहुत कुछ"
+        }
+      ],
+      "base": "बहुत"
+    },
+    {
+      "ref": "42:31",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "अल्लाह की पकड़ से बच",
+          "text": "अल्लाह की पकड़ से बच"
+        },
+        {
+          "anchor": "सकते",
+          "text": "सकते"
+        }
+      ],
+      "base": "बेबस करने वाले"
+    },
+    {
+      "ref": "42:31",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "कोई",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:31",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "रखवाला",
+          "text": "रखवाला"
+        }
+      ],
+      "base": "रखवाला"
+    },
+    {
+      "ref": "42:33",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "इस",
+          "text": "इस"
+        }
+      ]
+    },
+    {
+      "ref": "42:33",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "में",
+          "text": "में"
+        }
+      ],
+      "base": "में",
+      "reverse": [
+        {
+          "anchor": "इसमें निशानियाँ",
+          "text": "में",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "ref": "42:34",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "की वजह से",
+          "text": "की वजह से"
+        }
+      ],
+      "base": "उसके कारण जो"
+    },
+    {
+      "ref": "42:34",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "लोगों के किए",
+          "text": "लोगों के किए"
+        }
+      ],
+      "base": "उन्होंने कमाया"
+    },
+    {
+      "ref": "42:34",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "बहुत कुछ",
+          "text": "बहुत कुछ"
+        }
+      ],
+      "base": "से या के बारे में"
+    },
+    {
+      "ref": "42:34",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "बहुत कुछ",
+          "text": "बहुत कुछ"
+        }
+      ],
+      "base": "बहुत"
+    },
+    {
+      "ref": "42:35",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "जो",
+          "text": "जो"
+        },
+        {
+          "anchor": "वे",
+          "text": "वे"
+        }
+      ]
+    },
+    {
+      "ref": "42:35",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "कोई",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:35",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "बच निकलने की",
+          "text": "बच निकलने की"
+        },
+        {
+          "anchor": "जगह",
+          "text": "जगह"
+        }
+      ],
+      "base": "बच निकलने की जगह"
+    },
+    {
+      "ref": "42:36",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "भी",
+          "text": "भी"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:36",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "चीज़",
+          "text": "चीज़"
+        }
+      ],
+      "base": "चीज़"
+    },
+    {
+      "ref": "42:36",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "और जो",
+          "text": "और जो"
+        },
+        {
+          "anchor": "पास है, वह उनके",
+          "text": "वह"
+        }
+      ]
+    },
+    {
+      "ref": "42:37",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "से बचते हैं",
+          "text": "से बचते हैं"
+        }
+      ],
+      "base": "वे बचते हैं"
+    },
+    {
+      "ref": "42:37",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "बड़े",
+          "text": "बड़े"
+        }
+      ],
+      "base": "बड़ी बातें"
+    },
+    {
+      "ref": "42:37",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "गुनाहों",
+          "text": "गुनाहों"
+        }
+      ],
+      "base": "गुनाह"
+    },
+    {
+      "ref": "42:37",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "भी",
+          "text": "भी"
+        }
+      ],
+      "base": "ज़ोर देने वाला शब्द",
+      "reverse": [
+        {
+          "anchor": "जब भी उन्हें ग़ुस्सा",
+          "text": "भी",
+          "word": 7
+        }
+      ]
+    },
+    {
+      "ref": "42:37",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "उन्हें ग़ुस्सा आता है",
+          "text": "उन्हें ग़ुस्सा आता है"
+        }
+      ],
+      "base": "उन्हें ग़ुस्सा आया"
+    },
+    {
+      "ref": "42:37",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "तो वे",
+          "text": "तो वे"
+        }
+      ],
+      "base": "वे"
+    },
+    {
+      "ref": "42:38",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "बात मानते हैं",
+          "text": "बात मानते हैं"
+        }
+      ],
+      "base": "उन्होंने जवाब दिया"
+    },
+    {
+      "ref": "42:38",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "अपने रब की",
+          "text": "अपने रब की"
+        }
+      ],
+      "base": "अपने रब के लिए"
+    },
+    {
+      "ref": "42:39",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "उन पर",
+          "text": "उन पर"
+        },
+        {
+          "anchor": "होता है",
+          "text": "होता है"
+        }
+      ],
+      "base": "उन्हें पहुँचा"
+    },
+    {
+      "ref": "42:39",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "ज़ुल्म",
+          "text": "ज़ुल्म"
+        }
+      ],
+      "base": "ज़ुल्म या ज़्यादती"
+    },
+    {
+      "ref": "42:39",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "तो वे",
+          "text": "तो वे"
+        }
+      ],
+      "base": "वे"
+    },
+    {
+      "ref": "42:41",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "कोई",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:41",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "इलज़ाम",
+          "text": "इलज़ाम"
+        }
+      ],
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:42",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "इलज़ाम",
+          "text": "इलज़ाम"
+        }
+      ],
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:42",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "करते हैं और ज़मीन",
+          "text": "और"
+        },
+        {
+          "anchor": "ज़्यादती करते हैं",
+          "text": "ज़्यादती करते हैं"
+        }
+      ],
+      "base": "और ज़्यादती करते हैं"
+    },
+    {
+      "ref": "42:42",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "बिना",
+          "text": "बिना"
+        },
+        {
+          "anchor": "हक़ के ज़्यादती",
+          "text": "के"
+        }
+      ],
+      "base": "बिना",
+      "reverse": [
+        {
+          "anchor": "बिना किसी हक़ के ज़्यादती",
+          "text": "के",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "ref": "42:42",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "किसी हक़",
+          "text": "किसी हक़"
+        }
+      ],
+      "base": "हक़"
+    },
+    {
+      "ref": "42:44",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "कोई रखवाला",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:44",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "रखवाला",
+          "text": "रखवाला"
+        }
+      ],
+      "base": "रखवाला"
+    },
+    {
+      "ref": "42:44",
+      "word": 15,
+      "pieces": [
+        {
+          "anchor": "तो कहेंगे",
+          "text": "तो कहेंगे"
+        }
+      ]
+    },
+    {
+      "ref": "42:44",
+      "word": 19,
+      "pieces": [
+        {
+          "anchor": "कोई रास्ता",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:44",
+      "word": 20,
+      "pieces": [
+        {
+          "anchor": "रास्ता है",
+          "text": "रास्ता है"
+        }
+      ],
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:45",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "और तुम उन्हें देखोगे कि",
+          "text": "और तुम उन्हें देखोगे कि"
+        }
+      ]
+    },
+    {
+      "ref": "42:45",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "और जो ईमान",
+          "text": "जो"
+        },
+        {
+          "anchor": "ईमान लाए, वे कहेंगे",
+          "text": "वे"
+        }
+      ]
+    },
+    {
+      "ref": "42:46",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "कोई रखवाले",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:46",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "रखवाले",
+          "text": "रखवाले"
+        }
+      ],
+      "base": "रखवाले"
+    },
+    {
+      "ref": "42:46",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "जो उनकी मदद करें",
+          "text": "जो उनकी मदद करें"
+        }
+      ],
+      "base": "वे उनकी मदद करते हैं"
+    },
+    {
+      "ref": "42:46",
+      "word": 15,
+      "pieces": [
+        {
+          "anchor": "कोई रास्ता",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:46",
+      "word": 16,
+      "pieces": [
+        {
+          "anchor": "रास्ता",
+          "text": "रास्ता"
+        }
+      ],
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:47",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "बात मान लो",
+          "text": "बात मान लो"
+        }
+      ],
+      "base": "जवाब दो"
+    },
+    {
+      "ref": "42:47",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "अपने रब की",
+          "text": "अपने रब की"
+        }
+      ],
+      "base": "अपने रब के लिए"
+    },
+    {
+      "ref": "42:47",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "इससे",
+          "text": "इससे"
+        }
+      ],
+      "base": "से"
+    },
+    {
+      "ref": "42:47",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "पहले",
+          "text": "पहले"
+        }
+      ],
+      "base": "पहले"
+    },
+    {
+      "ref": "42:47",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "कि",
+          "text": "कि"
+        }
+      ],
+      "base": "कि",
+      "reverse": [
+        {
+          "anchor": "इससे पहले कि अल्लाह",
+          "text": "कि",
+          "word": 5
+        }
+      ]
+    },
+    {
+      "ref": "42:47",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "आ जाए",
+          "text": "आ जाए"
+        }
+      ],
+      "base": "आए"
+    },
+    {
+      "ref": "42:47",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "वह दिन",
+          "text": "वह दिन"
+        }
+      ],
+      "base": "दिन"
+    },
+    {
+      "ref": "42:47",
+      "word": 18,
+      "pieces": [
+        {
+          "anchor": "होगी और तुम्हारे लिए इनकार",
+          "text": "और"
+        },
+        {
+          "anchor": "गुंजाइश नहीं होगी",
+          "text": "नहीं होगी"
+        }
+      ],
+      "base": "और नहीं"
+    },
+    {
+      "ref": "42:47",
+      "word": 19,
+      "pieces": [
+        {
+          "anchor": "और तुम्हारे लिए इनकार",
+          "text": "तुम्हारे लिए"
+        }
+      ],
+      "base": "तुम्हारे लिए"
+    },
+    {
+      "ref": "42:47",
+      "word": 20,
+      "pieces": [
+        {
+          "anchor": "इनकार की कोई गुंजाइश",
+          "text": "कोई"
+        }
+      ],
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:47",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "इनकार की",
+          "text": "इनकार की"
+        },
+        {
+          "anchor": "गुंजाइश",
+          "text": "गुंजाइश"
+        }
+      ],
+      "base": "इनकार"
+    },
+    {
+      "ref": "42:48",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "बस",
+          "text": "बस"
+        }
+      ],
+      "base": "नहीं"
+    },
+    {
+      "ref": "42:48",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "तुम्हारे ज़िम्मे",
+          "text": "तुम्हारे ज़िम्मे"
+        }
+      ],
+      "base": "तुम पर"
+    },
+    {
+      "ref": "42:48",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "बस",
+          "text": "बस"
+        }
+      ],
+      "base": "सिवा या सिर्फ़",
+      "reverse": [
+        {
+          "anchor": "ज़िम्मे बस संदेश",
+          "text": "बस",
+          "word": 9
+        }
+      ]
+    },
+    {
+      "ref": "42:48",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "संदेश पहुँचा देना है",
+          "text": "संदेश पहुँचा देना है"
+        }
+      ],
+      "base": "पहुँचा देना"
+    },
+    {
+      "ref": "42:48",
+      "word": 17,
+      "pieces": [
+        {
+          "anchor": "तो वह",
+          "text": "तो वह"
+        },
+        {
+          "anchor": "खुश होता है",
+          "text": "खुश होता है"
+        }
+      ],
+      "base": "वह खुश हुआ"
+    },
+    {
+      "ref": "42:50",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "उन्हें",
+          "text": "उन्हें"
+        },
+        {
+          "anchor": "दोनों देता है",
+          "text": "दोनों देता है"
+        }
+      ],
+      "base": "वह उन्हें मिलाकर देता है"
+    },
+    {
+      "ref": "42:51",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "और किसी इंसान",
+          "text": "और"
+        },
+        {
+          "anchor": "नहीं",
+          "text": "नहीं"
+        }
+      ],
+      "base": "और नहीं"
+    },
+    {
+      "ref": "42:51",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "यह संभव",
+          "text": "यह संभव"
+        }
+      ],
+      "base": "होना"
+    },
+    {
+      "ref": "42:51",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "परदे के पीछे से",
+          "text": "से"
+        }
+      ],
+      "base": "से",
+      "reverse": [
+        {
+          "anchor": "परदे के पीछे से",
+          "text": "से",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "ref": "42:51",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "के पीछे",
+          "text": "के पीछे"
+        }
+      ],
+      "base": "पीछे"
+    },
+    {
+      "ref": "42:51",
+      "word": 19,
+      "pieces": [
+        {
+          "anchor": "अल्लाह चाहे",
+          "text": "अल्लाह चाहे"
+        }
+      ],
+      "base": "वह चाहे"
+    },
+    {
+      "ref": "42:51",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "सबसे ऊँचा",
+          "text": "सबसे ऊँचा"
+        }
+      ],
+      "base": "सबसे ऊँचा",
+      "noteContains": [
+        "विशेषण"
+      ]
+    },
+    {
+      "ref": "42:52",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "नहीं",
+          "text": "नहीं"
+        }
+      ],
+      "base": "नहीं",
+      "reverse": [
+        {
+          "anchor": "तुम जानते नहीं थे",
+          "text": "नहीं",
+          "word": 7
+        }
+      ]
+    },
+    {
+      "ref": "42:52",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "तुम जानते",
+          "text": "तुम"
+        },
+        {
+          "anchor": "थे",
+          "text": "थे"
+        }
+      ],
+      "base": "तुम थे"
+    },
+    {
+      "ref": "42:52",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "जानते",
+          "text": "जानते"
+        },
+        {
+          "anchor": "थे कि",
+          "text": "कि"
+        }
+      ],
+      "base": "जानना",
+      "reverse": [
+        {
+          "anchor": "थे कि",
+          "text": "कि",
+          "word": 9
+        }
+      ]
+    },
+    {
+      "ref": "42:52",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "किताब क्या है",
+          "text": "क्या है"
+        },
+        {
+          "anchor": "ईमान क्या है",
+          "text": "क्या है"
+        }
+      ],
+      "base": "क्या"
+    },
+    {
+      "ref": "42:53",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "रास्ते की ओर",
+          "text": "रास्ते की ओर"
+        }
+      ],
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:53",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "जो",
+          "text": "जो"
+        }
+      ],
+      "base": "जो"
+    },
+    {
+      "ref": "42:53",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "का मालिक है",
+          "text": "का मालिक है"
+        }
+      ],
+      "base": "उसी का है"
+    },
+    {
+      "ref": "41:47",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "अपने खोलों से नहीं",
+          "text": "से"
+        }
+      ],
+      "reverse": [
+        {
+          "anchor": "अपने खोलों से नहीं निकलता",
+          "text": "से",
+          "word": 9
+        }
+      ]
+    },
+    {
+      "ref": "41:47",
+      "word": 27,
+      "pieces": [
+        {
+          "anchor": "कोई गवाह",
+          "text": "कोई"
+        }
+      ],
+      "reverse": [
+        {
+          "anchor": "हममें कोई गवाह नहीं है",
+          "text": "कोई",
+          "word": 27
+        }
+      ]
+    },
+    {
+      "ref": "41:50",
+      "word": 30,
+      "pieces": [
+        {
+          "anchor": "सज़ा का मज़ा",
+          "text": "का"
+        }
+      ],
+      "reverse": [
+        {
+          "anchor": "बहुत सख़्त सज़ा का मज़ा",
+          "text": "का",
+          "word": 30
+        }
+      ]
+    },
+    {
+      "ref": "42:13",
+      "word": 17,
+      "pieces": [
+        {
+          "anchor": "और ईसा को",
+          "text": "और ईसा को"
+        }
+      ],
+      "reverse": [
+        {
+          "anchor": "ईसा को हमने",
+          "text": "को",
+          "word": 17
+        }
+      ]
+    }
+  ],
+  "noteCases": [
+    {
+      "ref": "41:47",
+      "word": 3,
+      "base": "इल्म, जानकारी"
+    },
+    {
+      "ref": "41:47",
+      "word": 4,
+      "base": "क़यामत की घड़ी"
+    },
+    {
+      "ref": "41:47",
+      "word": 7,
+      "base": "से या में से"
+    },
+    {
+      "ref": "41:47",
+      "word": 8,
+      "base": "फल"
+    },
+    {
+      "ref": "41:47",
+      "word": 28,
+      "base": "गवाही देने वाला"
+    },
+    {
+      "ref": "41:48",
+      "word": 4,
+      "base": "वे थे"
+    },
+    {
+      "ref": "41:48",
+      "word": 8,
+      "base": "और उन्होंने समझ लिया"
+    },
+    {
+      "ref": "41:48",
+      "word": 12,
+      "base": "बच निकलने की जगह"
+    },
+    {
+      "ref": "41:49",
+      "word": 10,
+      "base": "तो बहुत मायूस"
+    },
+    {
+      "ref": "41:49",
+      "word": 11,
+      "base": "बहुत निराश"
+    },
+    {
+      "ref": "41:50",
+      "word": 7,
+      "base": "तकलीफ़"
+    },
+    {
+      "ref": "41:50",
+      "word": 8,
+      "base": "उसे छुआ"
+    },
+    {
+      "ref": "41:50",
+      "word": 2,
+      "base": "हमने उसे चखाया"
+    },
+    {
+      "ref": "41:50",
+      "word": 27,
+      "base": "उसके बारे में जो"
+    },
+    {
+      "ref": "41:50",
+      "word": 29,
+      "base": "और हम उन्हें ज़रूर चखाएँगे"
+    },
+    {
+      "ref": "41:50",
+      "word": 31,
+      "base": "सज़ा"
+    },
+    {
+      "ref": "41:50",
+      "word": 32,
+      "base": "मोटा या भारी"
+    },
+    {
+      "ref": "41:51",
+      "word": 6,
+      "base": "और दूर हो गया"
+    },
+    {
+      "ref": "41:51",
+      "word": 7,
+      "base": "अपने पहलू के साथ"
+    },
+    {
+      "ref": "41:51",
+      "word": 13,
+      "base": "चौड़ा या विस्तृत"
+    },
+    {
+      "ref": "41:52",
+      "word": 5,
+      "base": "से"
+    },
+    {
+      "ref": "41:52",
+      "word": 6,
+      "base": "के पास"
+    },
+    {
+      "ref": "41:52",
+      "word": 14,
+      "base": "वह"
+    },
+    {
+      "ref": "41:52",
+      "word": 16,
+      "base": "विरोध"
+    },
+    {
+      "ref": "41:52",
+      "word": 17,
+      "base": "दूर"
+    },
+    {
+      "ref": "41:53",
+      "word": 5,
+      "base": "और में"
+    },
+    {
+      "ref": "41:53",
+      "word": 6,
+      "base": "उनके अपने आप"
+    },
+    {
+      "ref": "41:53",
+      "word": 12,
+      "base": "और क्या नहीं"
+    },
+    {
+      "ref": "41:53",
+      "word": 13,
+      "base": "काफ़ी होना"
+    },
+    {
+      "ref": "41:53",
+      "word": 14,
+      "base": "तुम्हारा रब"
+    },
+    {
+      "ref": "41:53",
+      "word": 15,
+      "base": "कि वह"
+    },
+    {
+      "ref": "41:54",
+      "word": 10,
+      "base": "हर एक को"
+    },
+    {
+      "ref": "41:54",
+      "word": 11,
+      "base": "चीज़"
+    },
+    {
+      "ref": "42:3",
+      "word": 6,
+      "base": "से"
+    },
+    {
+      "ref": "42:3",
+      "word": 7,
+      "base": "तुमसे पहले"
+    },
+    {
+      "ref": "42:5",
+      "word": 4,
+      "base": "से"
+    },
+    {
+      "ref": "42:5",
+      "word": 5,
+      "base": "उनके ऊपर"
+    },
+    {
+      "ref": "42:6",
+      "word": 3,
+      "base": "से"
+    },
+    {
+      "ref": "42:6",
+      "word": 4,
+      "base": "उसके अलावा"
+    },
+    {
+      "ref": "42:7",
+      "word": 7,
+      "base": "माँ या केंद्र"
+    },
+    {
+      "ref": "42:7",
+      "word": 8,
+      "base": "बस्तियाँ"
+    },
+    {
+      "ref": "42:8",
+      "word": 15,
+      "base": "उनके लिए"
+    },
+    {
+      "ref": "42:8",
+      "word": 16,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:8",
+      "word": 17,
+      "base": "रखवाला"
+    },
+    {
+      "ref": "42:9",
+      "word": 3,
+      "base": "से"
+    },
+    {
+      "ref": "42:9",
+      "word": 4,
+      "base": "उसके अलावा"
+    },
+    {
+      "ref": "42:10",
+      "word": 4,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:10",
+      "word": 5,
+      "base": "चीज़ या बात"
+    },
+    {
+      "ref": "42:11",
+      "word": 6,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:11",
+      "word": 7,
+      "base": "तुम्हारे अपने आप"
+    },
+    {
+      "ref": "42:11",
+      "word": 9,
+      "base": "और में से"
+    },
+    {
+      "ref": "42:11",
+      "word": 12,
+      "base": "वह तुम्हें बढ़ाता है"
+    },
+    {
+      "ref": "42:12",
+      "word": 5,
+      "base": "फैलाता है"
+    },
+    {
+      "ref": "42:12",
+      "word": 11,
+      "base": "हर एक को"
+    },
+    {
+      "ref": "42:12",
+      "word": 12,
+      "base": "चीज़"
+    },
+    {
+      "ref": "42:13",
+      "word": 1,
+      "base": "उसने तय किया"
+    },
+    {
+      "ref": "42:13",
+      "word": 3,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:13",
+      "word": 4,
+      "base": "दीन"
+    },
+    {
+      "ref": "42:13",
+      "word": 22,
+      "base": "अलग-अलग हो जाना"
+    },
+    {
+      "ref": "42:14",
+      "word": 1,
+      "base": "और नहीं"
+    },
+    {
+      "ref": "42:14",
+      "word": 6,
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "ref": "42:14",
+      "word": 25,
+      "base": "से"
+    },
+    {
+      "ref": "42:15",
+      "word": 3,
+      "base": "और सीधे रास्ते पर टिके रहो"
+    },
+    {
+      "ref": "42:15",
+      "word": 14,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:15",
+      "word": 15,
+      "base": "किताब"
+    },
+    {
+      "ref": "42:15",
+      "word": 28,
+      "base": "हमारे बीच"
+    },
+    {
+      "ref": "42:15",
+      "word": 29,
+      "base": "और तुम्हारे बीच"
+    },
+    {
+      "ref": "42:16",
+      "word": 7,
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "ref": "42:16",
+      "word": 8,
+      "base": "स्वीकार किया गया"
+    },
+    {
+      "ref": "42:16",
+      "word": 9,
+      "base": "उसके लिए"
+    },
+    {
+      "ref": "42:18",
+      "word": 20,
+      "base": "ज़रूर में"
+    },
+    {
+      "ref": "42:18",
+      "word": 21,
+      "base": "गुमराही"
+    },
+    {
+      "ref": "42:18",
+      "word": 22,
+      "base": "दूर"
+    },
+    {
+      "ref": "42:20",
+      "word": 2,
+      "base": "होना"
+    },
+    {
+      "ref": "42:20",
+      "word": 3,
+      "base": "वह चाहता है"
+    },
+    {
+      "ref": "42:20",
+      "word": 11,
+      "base": "होना"
+    },
+    {
+      "ref": "42:20",
+      "word": 12,
+      "base": "वह चाहता है"
+    },
+    {
+      "ref": "42:20",
+      "word": 21,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:20",
+      "word": 22,
+      "base": "हिस्सा"
+    },
+    {
+      "ref": "42:21",
+      "word": 4,
+      "base": "उन्होंने तय किया"
+    },
+    {
+      "ref": "42:21",
+      "word": 6,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:21",
+      "word": 7,
+      "base": "दीन"
+    },
+    {
+      "ref": "42:21",
+      "word": 19,
+      "base": "ज़ालिम"
+    },
+    {
+      "ref": "42:21",
+      "word": 20,
+      "base": "उनके लिए"
+    },
+    {
+      "ref": "42:22",
+      "word": 4,
+      "base": "उससे जो"
+    },
+    {
+      "ref": "42:22",
+      "word": 5,
+      "base": "उन्होंने कमाया"
+    },
+    {
+      "ref": "42:22",
+      "word": 21,
+      "base": "वह"
+    },
+    {
+      "ref": "42:22",
+      "word": 22,
+      "base": "वह"
+    },
+    {
+      "ref": "42:23",
+      "word": 1,
+      "base": "वह"
+    },
+    {
+      "ref": "42:23",
+      "word": 2,
+      "base": "जो"
+    },
+    {
+      "ref": "42:23",
+      "word": 3,
+      "base": "खुशखबरी देता है"
+    },
+    {
+      "ref": "42:23",
+      "word": 17,
+      "base": "में या के संबंध में"
+    },
+    {
+      "ref": "42:23",
+      "word": 18,
+      "base": "रिश्तेदारी"
+    },
+    {
+      "ref": "42:23",
+      "word": 19,
+      "base": "और जो कोई"
+    },
+    {
+      "ref": "42:23",
+      "word": 21,
+      "base": "नेकी"
+    },
+    {
+      "ref": "42:24",
+      "word": 3,
+      "base": "उसने गढ़ा"
+    },
+    {
+      "ref": "42:24",
+      "word": 21,
+      "base": "अंदर की बातों को"
+    },
+    {
+      "ref": "42:24",
+      "word": 22,
+      "base": "सीने"
+    },
+    {
+      "ref": "42:25",
+      "word": 8,
+      "base": "से या के बारे में"
+    },
+    {
+      "ref": "42:25",
+      "word": 9,
+      "base": "बुराइयाँ"
+    },
+    {
+      "ref": "42:26",
+      "word": 1,
+      "base": "और वह जवाब देता है"
+    },
+    {
+      "ref": "42:27",
+      "word": 2,
+      "base": "फैला देता"
+    },
+    {
+      "ref": "42:27",
+      "word": 6,
+      "base": "तो वे ज़्यादती करते"
+    },
+    {
+      "ref": "42:28",
+      "word": 5,
+      "base": "से"
+    },
+    {
+      "ref": "42:28",
+      "word": 6,
+      "base": "बाद"
+    },
+    {
+      "ref": "42:28",
+      "word": 7,
+      "base": "किसी क्रिया को बात बनाना"
+    },
+    {
+      "ref": "42:28",
+      "word": 8,
+      "base": "वे निराश हो गए"
+    },
+    {
+      "ref": "42:29",
+      "word": 9,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:29",
+      "word": 10,
+      "base": "चलने-फिरने वाला जीव"
+    },
+    {
+      "ref": "42:30",
+      "word": 3,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:30",
+      "word": 4,
+      "base": "मुसीबत"
+    },
+    {
+      "ref": "42:30",
+      "word": 9,
+      "base": "से या के बारे में"
+    },
+    {
+      "ref": "42:30",
+      "word": 10,
+      "base": "बहुत"
+    },
+    {
+      "ref": "42:31",
+      "word": 3,
+      "base": "बेबस करने वाले"
+    },
+    {
+      "ref": "42:31",
+      "word": 11,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:31",
+      "word": 12,
+      "base": "रखवाला"
+    },
+    {
+      "ref": "42:33",
+      "word": 10,
+      "base": "में"
+    },
+    {
+      "ref": "42:34",
+      "word": 3,
+      "base": "उसके कारण जो"
+    },
+    {
+      "ref": "42:34",
+      "word": 4,
+      "base": "उन्होंने कमाया"
+    },
+    {
+      "ref": "42:34",
+      "word": 6,
+      "base": "से या के बारे में"
+    },
+    {
+      "ref": "42:34",
+      "word": 7,
+      "base": "बहुत"
+    },
+    {
+      "ref": "42:35",
+      "word": 8,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:35",
+      "word": 9,
+      "base": "बच निकलने की जगह"
+    },
+    {
+      "ref": "42:36",
+      "word": 3,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:36",
+      "word": 4,
+      "base": "चीज़"
+    },
+    {
+      "ref": "42:37",
+      "word": 2,
+      "base": "वे बचते हैं"
+    },
+    {
+      "ref": "42:37",
+      "word": 3,
+      "base": "बड़ी बातें"
+    },
+    {
+      "ref": "42:37",
+      "word": 4,
+      "base": "गुनाह"
+    },
+    {
+      "ref": "42:37",
+      "word": 7,
+      "base": "ज़ोर देने वाला शब्द"
+    },
+    {
+      "ref": "42:37",
+      "word": 8,
+      "base": "उन्हें ग़ुस्सा आया"
+    },
+    {
+      "ref": "42:37",
+      "word": 9,
+      "base": "वे"
+    },
+    {
+      "ref": "42:38",
+      "word": 2,
+      "base": "उन्होंने जवाब दिया"
+    },
+    {
+      "ref": "42:38",
+      "word": 3,
+      "base": "अपने रब के लिए"
+    },
+    {
+      "ref": "42:39",
+      "word": 3,
+      "base": "उन्हें पहुँचा"
+    },
+    {
+      "ref": "42:39",
+      "word": 4,
+      "base": "ज़ुल्म या ज़्यादती"
+    },
+    {
+      "ref": "42:39",
+      "word": 5,
+      "base": "वे"
+    },
+    {
+      "ref": "42:41",
+      "word": 8,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:41",
+      "word": 9,
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:42",
+      "word": 2,
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:42",
+      "word": 7,
+      "base": "और ज़्यादती करते हैं"
+    },
+    {
+      "ref": "42:42",
+      "word": 10,
+      "base": "बिना"
+    },
+    {
+      "ref": "42:42",
+      "word": 11,
+      "base": "हक़"
+    },
+    {
+      "ref": "42:44",
+      "word": 6,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:44",
+      "word": 7,
+      "base": "रखवाला"
+    },
+    {
+      "ref": "42:44",
+      "word": 19,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:44",
+      "word": 20,
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:46",
+      "word": 4,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:46",
+      "word": 5,
+      "base": "रखवाले"
+    },
+    {
+      "ref": "42:46",
+      "word": 6,
+      "base": "वे उनकी मदद करते हैं"
+    },
+    {
+      "ref": "42:46",
+      "word": 15,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:46",
+      "word": 16,
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:47",
+      "word": 1,
+      "base": "जवाब दो"
+    },
+    {
+      "ref": "42:47",
+      "word": 2,
+      "base": "अपने रब के लिए"
+    },
+    {
+      "ref": "42:47",
+      "word": 3,
+      "base": "से"
+    },
+    {
+      "ref": "42:47",
+      "word": 4,
+      "base": "पहले"
+    },
+    {
+      "ref": "42:47",
+      "word": 5,
+      "base": "कि"
+    },
+    {
+      "ref": "42:47",
+      "word": 6,
+      "base": "आए"
+    },
+    {
+      "ref": "42:47",
+      "word": 7,
+      "base": "दिन"
+    },
+    {
+      "ref": "42:47",
+      "word": 18,
+      "base": "और नहीं"
+    },
+    {
+      "ref": "42:47",
+      "word": 19,
+      "base": "तुम्हारे लिए"
+    },
+    {
+      "ref": "42:47",
+      "word": 20,
+      "base": "से या में से"
+    },
+    {
+      "ref": "42:47",
+      "word": 21,
+      "base": "इनकार"
+    },
+    {
+      "ref": "42:48",
+      "word": 7,
+      "base": "नहीं"
+    },
+    {
+      "ref": "42:48",
+      "word": 8,
+      "base": "तुम पर"
+    },
+    {
+      "ref": "42:48",
+      "word": 9,
+      "base": "सिवा या सिर्फ़"
+    },
+    {
+      "ref": "42:48",
+      "word": 10,
+      "base": "पहुँचा देना"
+    },
+    {
+      "ref": "42:48",
+      "word": 17,
+      "base": "वह खुश हुआ"
+    },
+    {
+      "ref": "42:50",
+      "word": 2,
+      "base": "वह उन्हें मिलाकर देता है"
+    },
+    {
+      "ref": "42:51",
+      "word": 1,
+      "base": "और नहीं"
+    },
+    {
+      "ref": "42:51",
+      "word": 2,
+      "base": "होना"
+    },
+    {
+      "ref": "42:51",
+      "word": 10,
+      "base": "से"
+    },
+    {
+      "ref": "42:51",
+      "word": 11,
+      "base": "पीछे"
+    },
+    {
+      "ref": "42:51",
+      "word": 19,
+      "base": "वह चाहे"
+    },
+    {
+      "ref": "42:51",
+      "word": 21,
+      "base": "सबसे ऊँचा",
+      "noteContains": [
+        "विशेषण"
+      ]
+    },
+    {
+      "ref": "42:52",
+      "word": 7,
+      "base": "नहीं"
+    },
+    {
+      "ref": "42:52",
+      "word": 8,
+      "base": "तुम थे"
+    },
+    {
+      "ref": "42:52",
+      "word": 9,
+      "base": "जानना"
+    },
+    {
+      "ref": "42:52",
+      "word": 10,
+      "base": "क्या"
+    },
+    {
+      "ref": "42:53",
+      "word": 1,
+      "base": "रास्ता"
+    },
+    {
+      "ref": "42:53",
+      "word": 3,
+      "base": "जो"
+    },
+    {
+      "ref": "42:53",
+      "word": 4,
+      "base": "उसी का है"
+    }
+  ],
+  "reverseCases": [
+    {
+      "ref": "41:52",
+      "anchor": "अल्लाह की ओर से हो",
+      "text": "से",
+      "word": 5
+    },
+    {
+      "ref": "41:53",
+      "anchor": "उनके अपने भीतर",
+      "text": "भीतर",
+      "word": 5
+    },
+    {
+      "ref": "41:54",
+      "anchor": "हर चीज़ को घेरे",
+      "text": "को",
+      "word": 10
+    },
+    {
+      "ref": "42:3",
+      "anchor": "तुमसे पहले के लोगों",
+      "text": "से",
+      "word": 6
+    },
+    {
+      "ref": "42:5",
+      "anchor": "ऊपर से फट पड़ने",
+      "text": "से",
+      "word": 4
+    },
+    {
+      "ref": "42:11",
+      "anchor": "तुम्हीं में से जीवनसाथी",
+      "text": "में से",
+      "word": 6
+    },
+    {
+      "ref": "42:12",
+      "anchor": "हर चीज़ को जानता",
+      "text": "को",
+      "word": 11
+    },
+    {
+      "ref": "42:15",
+      "anchor": "हमारे और तुम्हारे बीच",
+      "text": "बीच",
+      "word": 29
+    },
+    {
+      "ref": "42:23",
+      "anchor": "रिश्तेदारी के नाते मुहब्बत",
+      "text": "के नाते",
+      "word": 17
+    },
+    {
+      "ref": "42:25",
+      "anchor": "बुराइयों को माफ़",
+      "text": "को",
+      "word": 8
+    },
+    {
+      "ref": "42:33",
+      "anchor": "इसमें निशानियाँ",
+      "text": "में",
+      "word": 10
+    },
+    {
+      "ref": "42:37",
+      "anchor": "जब भी उन्हें ग़ुस्सा",
+      "text": "भी",
+      "word": 7
+    },
+    {
+      "ref": "42:42",
+      "anchor": "बिना किसी हक़ के ज़्यादती",
+      "text": "के",
+      "word": 10
+    },
+    {
+      "ref": "42:47",
+      "anchor": "इससे पहले कि अल्लाह",
+      "text": "कि",
+      "word": 5
+    },
+    {
+      "ref": "42:48",
+      "anchor": "ज़िम्मे बस संदेश",
+      "text": "बस",
+      "word": 9
+    },
+    {
+      "ref": "42:51",
+      "anchor": "परदे के पीछे से",
+      "text": "से",
+      "word": 10
+    },
+    {
+      "ref": "42:52",
+      "anchor": "तुम जानते नहीं थे",
+      "text": "नहीं",
+      "word": 7
+    },
+    {
+      "ref": "42:52",
+      "anchor": "थे कि",
+      "text": "कि",
+      "word": 9
+    },
+    {
+      "ref": "41:47",
+      "anchor": "अपने खोलों से नहीं निकलता",
+      "text": "से",
+      "word": 9
+    },
+    {
+      "ref": "41:47",
+      "anchor": "हममें कोई गवाह नहीं है",
+      "text": "कोई",
+      "word": 27
+    },
+    {
+      "ref": "41:50",
+      "anchor": "बहुत सख़्त सज़ा का मज़ा",
+      "text": "का",
+      "word": 30
+    },
+    {
+      "ref": "42:13",
+      "anchor": "ईसा को हमने",
+      "text": "को",
+      "word": 17
+    }
+  ],
+  "literalFixtureVerification": "All201 independent literal expectations compared to complete significant-character ownership sets; all67 ambiguous/disjoint cases have manually authored unique anchors. Zero missing or extra selected characters."
+}

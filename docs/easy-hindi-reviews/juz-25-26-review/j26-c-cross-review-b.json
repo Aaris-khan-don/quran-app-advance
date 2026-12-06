@@ -1,0 +1,56 @@
+{
+  "reviewer": "juz25_c_review",
+  "readOnly": true,
+  "scope": [
+    "48:16",
+    "48:24",
+    "48:28",
+    "48:29",
+    "49:14"
+  ],
+  "findings": {
+    "48:16": {
+      "result": "pass",
+      "review": "Read complete Arabic and Hindi with archived Urdu/Hindi/English and Corpus 48:16. उली / बअस / शदीद are separately represented as रखने वाली / लड़ाई में ताक़त / बड़ी. The military-might meaning and Hindi feminine कौम agreement are correct; बुलाए जाओगे remains passive and both conditional outcomes remain intact.",
+      "mainTextSha256": "6959eedc2a5366fd732c92968008e3c360fd65a48f9bd8e1e4a399c856a6f539",
+      "reviewedMainText": "बदू अरबों में से पीछे रह गए लोगों से कहो, तुम लड़ाई में बड़ी ताक़त रखने वाली एक कौम की ओर बुलाए जाओगे। तुम उनसे लड़ोगे या वे इस्लाम क़बूल करेंगे। तो अगर बात मानोगे, अल्लाह तुम्हें अच्छा इनाम देगा। और अगर मुँह फेरोगे जैसे पहले मुँह फेरा था, तो तुम्हें दुख देने वाली सज़ा देगा।"
+    },
+    "48:24": {
+      "result": "pass",
+      "review": "Read complete Arabic and Hindi plus Corpus 48:24. अज़फ़रकुम denotes giving victory over them, so जीत दिलाने is more specific and correct. अन nominalizes this event; shared जीत दिलाने appropriately excludes तुम्हें. Their hands/from you and your hands/from them remain distinct.",
+      "mainTextSha256": "8cfbb50ab152d4fe3ac8091ac50428fedd655d7913717e82a8257667e4f9873a",
+      "reviewedMainText": "और वही है जिसने तुम्हें उन पर जीत दिलाने के बाद मक्का की घाटी में उनके हाथ तुमसे और तुम्हारे हाथ उनसे रोक दिए। और अल्लाह तुम्हारे कामों को देखने वाला है।"
+    },
+    "48:28": {
+      "result": "pass",
+      "review": "Read complete Arabic and Hindi plus primary Corpus morphology of लियुज़्हिरहू. हावी कर दे correctly expresses making the religion prevail over the others; physical ऊपर was awkward. Purpose, singular object, all-religions scope and sufficient-as-witness clause remain correct.",
+      "mainTextSha256": "97937ed58d4f9e077f211477fb26d73e504e395cfeef5d3b132d8ee35acc4b51",
+      "reviewedMainText": "वही है जिसने अपने रसूल को सही राह और सच्चे दीन के साथ भेजा, ताकि उसे सारे दीनों पर हावी कर दे। और गवाह के तौर पर अल्लाह काफी है।"
+    },
+    "48:29": {
+      "result": "pass",
+      "review": "Read all54 Arabic body words, full revised Hindi and mapping clauses, archived comparisons, Ibn Kathir plant paragraph and Tabari plant discussion. ज़रअ can be the crop/plant that produces offshoots; पौधा preserves the simile and gives natural masculine मोटा हुआ / सीधा खड़ा / अच्छा लगता. Plant-stalk plural सूक़ is correct; the existing two choices for offspring/parent strengthening are not silently changed. मिसाल ... जैसी agrees with feminine मिसाल, so it need not become जैसा. Earlier prayer/face and final reward clauses remain semantically intact.",
+      "mainTextSha256": "e0dff0fc57d58d279125cbb814b76fcd83e29da8f301332c4b743481499db4ad",
+      "reviewedMainText": "मुहम्मद अल्लाह के रसूल हैं। और जो उनके साथ हैं, इनकार करने वालों पर सख़्त हैं, आपस में रहम करने वाले। तुम उन्हें रुकू में झुके, सजदा करते देखते हो, अल्लाह की ओर से मेहरबानी और रज़ामंदी चाहते हैं। सजदे के असर से उनकी निशानी उनके चेहरों में है। तौरात में यह उनकी मिसाल है, और इंजील में उनकी मिसाल एक पौधे जैसी है, जिसने अपना अंकुर निकाला, फिर उसे मज़बूत किया, फिर वह मोटा हुआ, फिर अपने तनों पर सीधा खड़ा हो गया, किसानों को अच्छा लगता हुआ, ताकि उनके ज़रिए इनकार करने वालों को गुस्सा दिलाए। अल्लाह ने उनमें से जो ईमान लाए और नेक काम किए, उनसे माफ़ी और बहुत बड़े इनाम का वादा किया है।"
+    },
+    "49:14": {
+      "result": "pass",
+      "review": "Read complete Arabic/Hindi and primary Ibn Kathir actual paragraph explaining not diminishing their rewards. कामों के बदले में is warranted contextual clarification of मिन आमालिकुम, with the explicit expansion stated honestly in the note. Conditional obedience, no-reduction negation, universal कुछ भी and Allah subject remain clear. The existing distinction of professed Islam and faith not yet settled in the heart is preserved.",
+      "mainTextSha256": "ba6032c65099064e6d7cdb751bbe2794a8e800b294c9bb433026c19a298179ad",
+      "reviewedMainText": "बदू अरबों ने कहा, “हम ईमान लाए।” कह दो, “तुम ईमान नहीं लाए; लेकिन कहो, ‘हम इस्लाम क़बूल कर चुके हैं।’ और अभी ईमान तुम्हारे दिलों में दाखिल नहीं हुआ। और अगर अल्लाह और उसके रसूल की बात मानोगे, तो अल्लाह तुम्हारे कामों के बदले में कुछ भी कम नहीं करेगा। बेशक अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।”"
+    }
+  },
+  "actionableIssues": [],
+  "sources": [
+    "source-vault/tanzil/quran-uthmani.txt",
+    "source-vault/translations/urdu_jalandhari.json",
+    "source-vault/translations/hindi_omari.json",
+    "source-vault/translations/english_saheeh.json",
+    "https://corpus.quran.com/wordbyword.jsp?chapter=48&verse=16",
+    "https://corpus.quran.com/wordbyword.jsp?chapter=48&verse=24",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(48:28:8)",
+    "https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya29.html",
+    "https://quran.ksu.edu.sa/tafseer/tabary/sura48-aya29.html",
+    "https://quran.ksu.edu.sa/tafseer/katheer/sura49-aya14.html"
+  ]
+}

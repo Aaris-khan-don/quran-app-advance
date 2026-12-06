@@ -22,6 +22,10 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | 20 (focused audit) | 27:56–29:45 | 171 | 2,554 | 8 | 360 and 510 px |
 | 21 (preserved upstream audit) | 29:46–33:30 | 178 | 2,582 | 16 | 360 and 510 px |
 | 22 (preserved upstream audit) | 33:31–36:27 | 169 | 2,638 | 12 | 360 and 510 px |
+| 23 (preserved upstream audit) | 36:28–39:31 | 357 | 2,628 | 12 | 360 and 510 px |
+| 24 (preserved upstream audit) | 39:32–41:46 | 175 | 2,520 | 8 | 360 and 510 px |
+| 25 (focused audit) | 41:47–45:37 | 246 | 2,668 | 16 | 360 and 510 px |
+| 26 (focused audit) | 46:1–51:30 | 195 | 2,612 | 24 | 360 and 510 px |
 | 1–10 | 1:1–9:92 | 1,327 | 25,527 | 28 | 510 px |
 | 10–20 | 8:41–29:45 | 2,185 | 28,532 | 80 | 510 px |
 | 20–30 | 27:56–114:6 | 3,022 | 28,317 | 348 | 360 and 510 px |
@@ -43,6 +47,17 @@ prepared harness with this Maven test selection.
 ```
 
 ## What was checked
+
+### Focused paras 25–26
+
+The [para 25–26 review](../juz-25-26-review/README.md) records the per-ayah
+Arabic/Hindi review and the independent literal, reverse-owner and popup fixtures.
+Both full traversals derive their boundaries from Tanzil and exercise every
+Arabic body/opening word and Hindi word or subword in collapsed and expanded
+layouts. The 41:47 short **से** regression requires a fresh selection callback
+on every tap and hold. Separate tests protect both scope boundaries and all
+ten opening Bismillahs. Runtime/export parity is checked for every reviewed
+word's base meaning, contextual meaning and note.
 
 ### Focused paras 17–20
 

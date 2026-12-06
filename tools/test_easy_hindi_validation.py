@@ -839,6 +839,9 @@ class JuzTwentyThreeAndFourGate(unittest.TestCase):
     """Reviewed content expectations, independent of native hit-test implementation."""
 
     AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-23-24-review'
+    JUZ = (23, 24)
+    BOUNDARIES = [(36, 28), (39, 32), (41, 47)]
+    AYAH_TOTALS = [357, 175]
 
     @staticmethod
     def coordinate(ref):
@@ -852,30 +855,40 @@ class JuzTwentyThreeAndFourGate(unittest.TestCase):
         metadata = (ROOT / 'source-vault/tanzil/quran-data.js').read_text()
         block = metadata.split('QuranData.Juz = [', 1)[1].split('];', 1)[0]
         starts = [tuple(map(int, pair)) for pair in re.findall(r'\[(\d+),\s*(\d+)\]', block)]
-        self.assertEqual(starts[22:25], [(36,28),(39,32),(41,47)])
-        totals = [0] * 2
-        for surah in range(36, 42):
-            rows = json.loads((ROOT / f'source-vault/easy-hindi/surah-{surah:03}.json').read_text())
-            for row in rows:
-                ref = self.coordinate(row['ref'])
-                if not starts[22] <= ref < starts[24]:
-                    continue
-                juz = next(j for j in range(23, 25) if starts[j-1] <= ref < starts[j])
-                totals[juz-23] += 1
-                for clause in row['clauses']:
-                    for part in clause['hindi']:
-                        with self.subTest(ref=row['ref'], hindi=part[1]):
-                            if any(map(self.visible, part[1])):
-                                self.assertNotEqual(part[0], 0, 'Meaningful Hindi has no reviewed Arabic owner')
-                    for first, last, *_ in clause['links']:
-                        if first == last:
-                            continue
-                        for word in range(first, last + 1):
-                            with self.subTest(ref=row['ref'], word=word):
-                                sense = row.get('wordMeanings', {}).get(str(word), {})
-                                for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
-                                    self.assertTrue(sense.get(key, '').strip(), key)
-        self.assertEqual(totals, [357,175])
+        self.assertEqual(starts[self.JUZ[0]-1:self.JUZ[-1]+1], self.BOUNDARIES)
+        totals = []
+        # Process one para and one surah at a time, including partial boundary surahs.
+        for juz in self.JUZ:
+            first, stop = starts[juz-1], starts[juz]
+            total = 0
+            last_surah = stop[0] if stop[1] > 1 else stop[0]-1
+            for surah in range(first[0], last_surah+1):
+                rows = json.loads((ROOT / f'source-vault/easy-hindi/surah-{surah:03}.json').read_text())
+                for row in rows:
+                    ref = self.coordinate(row['ref'])
+                    if not first <= ref < stop:
+                        continue
+                    total += 1
+                    for clause in row['clauses']:
+                        visible_owners = set()
+                        for part in clause['hindi']:
+                            with self.subTest(ref=row['ref'], hindi=part[1]):
+                                if any(map(self.visible, part[1])):
+                                    self.assertNotEqual(part[0], 0, 'Meaningful Hindi has no reviewed Arabic owner')
+                                    visible_owners.add(part[0])
+                                    if len(part) == 3:
+                                        visible_owners.update(part[2])
+                        for first_word, last_word, *_ in clause['links']:
+                            self.assertIn(first_word, visible_owners, (row['ref'], first_word))
+                            if first_word == last_word:
+                                continue
+                            for word in range(first_word, last_word + 1):
+                                with self.subTest(ref=row['ref'], word=word):
+                                    sense = row.get('wordMeanings', {}).get(str(word), {})
+                                    for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
+                                        self.assertTrue(sense.get(key, '').strip(), key)
+            totals.append(total)
+        self.assertEqual(totals, self.AYAH_TOTALS)
 
     def test_final_juz_independently_reviewed_literal_selections(self):
         cases = json.loads((self.AUDIT / 'literal-cases.json').read_text())
@@ -914,7 +927,10 @@ class JuzTwentyThreeAndFourGate(unittest.TestCase):
                 self.assertEqual(actual, expected)
 
     def test_final_juz_reviewed_meanings_reach_runtime_and_export(self):
-        cases = json.loads((self.AUDIT / 'note-cases.json').read_text())
+        self.assert_meaning_cases('note-cases.json')
+
+    def assert_meaning_cases(self, name, base_only=False):
+        cases = json.loads((self.AUDIT / name).read_text())
         self.assertTrue(cases)
         for case in cases:
             surah, number = self.coordinate(case['ref'])
@@ -933,8 +949,10 @@ class JuzTwentyThreeAndFourGate(unittest.TestCase):
             token = next(t for c in exported['clauses'] for t in c['arTokens'] if t['id'] == f'w{case["word"]}')
             with self.subTest(ref=case['ref'], word=case['word']):
                 self.assertEqual(actual['baseMeaning'], case['base'])
-                self.assertEqual(actual['contextMeaning'], case['context'])
-                self.assertIn(case['noteContains'], actual['teacherNote'])
+                if not base_only or 'context' in case:
+                    self.assertEqual(actual['contextMeaning'], case['context'])
+                if not base_only or 'noteContains' in case:
+                    self.assertIn(case['noteContains'], actual['teacherNote'])
                 for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
                     self.assertEqual(actual[key], token[key])
 
@@ -979,6 +997,41 @@ class JuzTwentyThreeAndFourGate(unittest.TestCase):
                     offset += len(part[1])
             with self.subTest(ref=case['ref'], word=case['word'], text=fragment):
                 self.assertEqual({owners[i] for i in wanted}, {case['word']})
+
+
+class JuzTwentyFiveAndSixGate(JuzTwentyThreeAndFourGate):
+    AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-25-26-review'
+    JUZ = (25, 26)
+    BOUNDARIES = [(41, 47), (46, 1), (51, 31)]
+    AYAH_TOTALS = [246, 195]
+
+    def test_reviewed_literal_base_meanings_reach_the_reader(self):
+        self.assert_meaning_cases('base-cases.json', base_only=True)
+
+    def test_every_reviewed_popup_matches_its_exported_word_meaning(self):
+        # A singleton editorial context used to reach the export while the
+        # Android popup still showed a stale link gloss. Check all reviewed words.
+        for juz in self.JUZ:
+            first, stop = self.BOUNDARIES[juz-self.JUZ[0]:juz-self.JUZ[0]+2]
+            last_surah = stop[0] if stop[1] > 1 else stop[0]-1
+            for surah in range(first[0], last_surah+1):
+                pack = json.loads((ROOT / f'app/src/main/assets/easy-hindi/{surah:03}.json').read_text())['verses']
+                export = json.loads((ROOT / f'data/easy-hindi/{surah:03}.json').read_text())
+                for row in export:
+                    if not first <= self.coordinate(row['ref']) < stop:
+                        continue
+                    runtime = pack[row['ref'].split(':')[1]]
+                    exported = {int(token['id'][1:]): token for clause in row['clauses']
+                                for token in clause['arTokens']}
+                    for clause in runtime['clauses']:
+                        for start, end, context, note, base in clause['links']:
+                            for word in range(start, end+1):
+                                actual = ({'baseMeaning': base, 'contextMeaning': context, 'teacherNote': note}
+                                          if start == end else clause['wordMeanings'][str(word)])
+                                with self.subTest(ref=row['ref'], word=word):
+                                    for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
+                                        self.assertTrue(actual[key].strip(), key)
+                                        self.assertEqual(actual[key], exported[word][key], key)
 
 
 if __name__ == '__main__':
