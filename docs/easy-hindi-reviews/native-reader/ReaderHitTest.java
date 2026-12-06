@@ -3139,4 +3139,46 @@ public class ReaderHitTest {
         if (exhaustiveHindi) System.out.printf("All %,d Hindi targets also passed expanded-clause taps at %d px%n", hindiTouches, width);
     }
 
+    @Test public void revisedParaThreeAndFourPhrases() throws Exception {
+        verifyLiteralPhrases(List.of(
+            o(2,253,36,p("उनमें आपस में मतभेद हो गया")),
+            o(2,280,8,p("और उसका क़र्ज़ माफ़ कर देना")),
+            o(2,280,9,p("और उसका क़र्ज़ माफ़ कर देना")),
+            o(3,3,9,p("और उसी ने"),p("उतारी थीं")),
+            o(3,140,20,p("गवाह चुने","गवाह"))
+        ));
+    }
+
+    @Test public void paraThreeAndFourCloseClearsBothScriptsAndAllowsReselection() throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        for (int width : new int[] {360, 510}) for (int number : new int[] {13, 101}) {
+            Ayah ayah = ayah(3, number);
+            List<ContentStore.Word> words = words(ayah);
+            QuranText arabic = reader(ayah, words, (word, owner) -> {}, width);
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                store.clauses(3, number), List.of(), new Appearance(), false,
+                (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
+                selection -> fail("Unexpected details"));
+            ArrayList<android.view.View> buttons = new ArrayList<>();
+            TextView hindi = (TextView)privateField(linked, "translation");
+            String initial = hindi.getText().toString();
+            for (boolean hold : new boolean[]{false, true}) {
+                touchHindiFragment(hindi, number == 13 ? "बेशक इसमें देखने" : "तो उसे सचमुच", number == 13 ? "में" : "उसे", hold, width);
+                assertTrue(linked.hasSelection());
+                assertFalse(selectedHindi(linked).isEmpty());
+                buttons.clear();
+                linked.findViewsWithText(buttons, "Clear word highlight", android.view.View.FIND_VIEWS_WITH_CONTENT_DESCRIPTION);
+                assertEquals(1, buttons.size());
+                assertTrue(buttons.get(0).performClick());
+                assertFalse(linked.hasSelection());
+                assertTrue(selectedHindi(linked).isEmpty());
+                assertNull(linked.detailsSelection());
+                assertEquals(-1, privateField(arabic, "linkedStart"));
+                assertEquals(-1, privateField(arabic, "clauseStart"));
+                assertEquals(android.view.View.GONE, ((android.view.View)privateField(linked, "explanation")).getVisibility());
+                assertEquals(initial, hindi.getText().toString());
+            }
+        }
+    }
 }
