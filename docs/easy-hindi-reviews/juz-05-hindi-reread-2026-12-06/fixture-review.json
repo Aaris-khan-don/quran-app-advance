@@ -25,7 +25,8 @@
     },
     {
       "path": "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
-      "sha256": "44c20e38092cc76a5c326df6d3653a4a112fa22c2fd10c8821c96473d4fbe51c"
+      "sha256": "310a30cec6c900076c4234beec32f559c2ed1e1592513590533a8c2381e8a7f0",
+      "firstDataLevelReviewSha256": "44c20e38092cc76a5c326df6d3653a4a112fa22c2fd10c8821c96473d4fbe51c"
     }
   ],
   "existingCasesUpdated": 11,
@@ -50,7 +51,8 @@
     "literal": 10,
     "reverse": 9,
     "failureCount": 0,
-    "changedAnchors": 1
+    "changedAnchors": 1,
+    "changedCoverageTotals": 1
   },
   "baselineNegativeControl": {
     "failureCount": 33,
@@ -96,6 +98,19 @@
     "Protect 4:42 one-subject wording and separate relative/verb selections.",
     "Protect explicit lexical/contextual distinctions at 4:43,4:51,4:84,4:104,4:125,4:134 and 4:142.",
     "Protect 4:59 dispute-resolution explanation.",
-    "Protect 4:134 इनाम selection and shared दोनों का membership; select world word9 as deterministic primary owner for reverse selection."
-  ]
+    "Protect 4:134 इनाम selection and shared दोनों का membership; select world word9 as deterministic primary owner for reverse selection.",
+    "Independently recount linked per-segment Unicode letter/mark/number runs after the complete Hindi edits. The +9 linked-target delta is documented per verse; shared owners do not duplicate a target. Retain an explicit pinned total of 5396."
+  ],
+  "coverageTotalFollowup": {
+    "nativeRunUrl": "https://github.com/sundamunda299-rok/quran-app-advance/actions/runs/47656108044",
+    "nativeTestCount": 117,
+    "nativePassed": 116,
+    "nativeFailures": 1,
+    "failure": "Pinned fifth-juz linked Hindi total expected 5387; actual 5396. The first-width word/gesture assertions completed before this aggregate assertion.",
+    "independentlyCountedFinalLinkedTargets": 5396,
+    "independentlyCountedFinalNeutralRuns": 44,
+    "independentlyCountedFinalSegmentRuns": 5440,
+    "evidence": "hindi-target-counts.json",
+    "change": "Update the fixed expected count; retain the aggregate assertion and all per-word/gesture checks. Full native CI is rerun on the new commit."
+  }
 }

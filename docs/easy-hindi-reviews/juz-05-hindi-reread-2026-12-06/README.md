@@ -104,9 +104,19 @@ generate करने पर वही runtime और export bytes मिलत�
 | `git diff --check` | PASS |
 
 ग्यारह पुराने JSON expectations को बदली हुई सही हिंदी के अनुरूप किया गया;
-23 नए अर्थ और चयन संबंधी regression cases जोड़े गए। Java harness में सिर्फ़
-4:142 के पुराने शब्दों का anchor बदला है; परीक्षण का logic नहीं बदला गया है।
+23 नए अर्थ और चयन संबंधी regression cases जोड़े गए। Java harness में
+4:142 के पुराने शब्दों का anchor और पूरे पारे के जुड़े हिंदी टैप-लक्ष्यों की
+तय संख्या बदली है। हर शब्द और gesture की जाँच का logic सुरक्षित है।
 [fixture-review.json](fixture-review.json) में पूरा विवरण है।
+
+पहले native run में 117 में से 116 tests पास हुए; पूर्ण पारा traversal पुरानी
+तय संख्या 5,387 पर रुका। स्वतंत्र गणना ने नए पाठ में 5,396 जुड़े हिंदी
+टैप-लक्ष्य पुष्ट किए: खंडों के 5,440 अक्षर/मात्रा/अंक वाले token runs में
+44 neutral हैं। यह पूरे दिखाई देने वाले वाक्य की सामान्य शब्द-गिनती से अलग
+है, क्योंकि जुड़े हिंदी शब्दों के अलग अरबी स्वामी भी अलग लक्ष्य हो सकते हैं।
+परीक्षण की संख्या इसी स्वतंत्र गणना पर सुधारी गई है; assertion हटाया नहीं
+गया है। [hindi-target-counts.json](hindi-target-counts.json) में हर आयत का
+पहले/बाद का हिसाब और पड़ोसी पारों की अपरिवर्तित गिनतियाँ हैं।
 
 Android के असली text/graphics वाले API 35 Robolectric reader tests और Android
 packaging की मौजूदा CI gates इस बदलाव के pull request में चलती हैं। उनके

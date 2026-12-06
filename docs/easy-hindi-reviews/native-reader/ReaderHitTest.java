@@ -3197,10 +3197,10 @@ public class ReaderHitTest {
         if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5547, hindiTouches);
         if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5715, hindiTouches);
         if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5552, hindiTouches);
-        // Eight inserted conjunctions are now deliberately neutral. The two
-        // hijrah repairs contribute -1 and +1 words; 4:64's past form adds one,
-        // and 4:127's additive भी now has its own Arabic connective target.
-        if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5387, hindiTouches);
+        // The 1.3.28 Hindi reread has 5,440 lexical runs inside owner segments:
+        // 44 neutral runs and 5,396 linked targets. Counts are independently
+        // recorded per verse in juz-05-hindi-reread-2026-12-06/hindi-target-counts.json.
+        if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5396, hindiTouches);
         if (sixthJuzOnly) assertEquals("Linked Hindi words in the sixth juz", 5436, hindiTouches);
         if (seventhJuzOnly) assertEquals("Linked Hindi words in the seventh juz", 6040, hindiTouches);
         if (eighthJuzOnly) assertEquals("Linked Hindi words in the eighth juz", 5591, hindiTouches);
