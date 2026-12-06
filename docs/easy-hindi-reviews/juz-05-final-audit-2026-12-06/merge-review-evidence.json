@@ -1,0 +1,2263 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-06",
+  "timezone": "Asia/Kolkata",
+  "review_baseline_commit": "eb270eed0c958aa021030c386298b960361ab599",
+  "main_baseline_commit": "819caac41a7699a1491c2bf80323c45bbbab43cc",
+  "scope": {
+    "from": "4:24",
+    "through": "4:147",
+    "ayahs": 124,
+    "arabic_words": 2579,
+    "runtime_clauses": 366
+  },
+  "reading_method": "Three substantive readings per ayah; reviewed actual Arabic, Hindi paragraphs, clauses, summaries, notes, generated individual word cards and Hindi owners. Two independent reviewers covered complementary halves; root additionally read all paragraphs and clauses and all final generated paragraphs. Scripts extracted data and verified integrity, not semantic reading.",
+  "coverage": [
+    {
+      "ref": "4:24",
+      "arabic_words": 42,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Married-women exception, financial provision, marriage rather than illicit relations, obligatory dower and later mutual agreement all remain present; historical-rights idiom and individual lexical cards read together.",
+      "baseline_row_sha256": "46ea4e90964fb81f3dbc8e45d95606928a9008a0e80cae037689867c15ba0dc5",
+      "final_row_sha256": "46ea4e90964fb81f3dbc8e45d95606928a9008a0e80cae037689867c15ba0dc5",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:25",
+      "arabic_words": 58,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Financial inability, believing bondwomen, permission, dower, chastity, conditional penalty, fear of sin and preference for patience all preserved. Nominalizer with sabr remains a legitimate shared phrase.",
+      "baseline_row_sha256": "1a98b7029d5ac1cc67b105c931f37d7d3daf665c968d5dfdb49863d4152706c1",
+      "final_row_sha256": "1a98b7029d5ac1cc67b105c931f37d7d3daf665c968d5dfdb49863d4152706c1",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:26",
+      "arabic_words": 14,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Guidance to earlier people and acceptance of repentance preserved. Identified standalone alaykum base gloss issue; contextual possessive stays valid within the Hindi repentance phrase.",
+      "baseline_row_sha256": "dc389122c9d8b422991e44bfd140e0f7b64a4cfd1cc71e809527bafeffa7763e",
+      "final_row_sha256": "575d2982e0ba3f534c37f532faba3c9a8870ba8d798e306ae4dd59ff3bcc1541",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:27",
+      "arabic_words": 13,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Divine intention to accept repentance contrasted correctly with desire-followers wanting great deviation. Identified same alaykum base issue as 4:26.",
+      "baseline_row_sha256": "63837be5293a67f84edee9d8bf618eacf836078bcb88a5bd60c32980c01512d4",
+      "final_row_sha256": "e206d73eef3e7c93eda2168eb60b961fc34ebf45acb064607b0d90a33149db26",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:28",
+      "arabic_words": 8,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Lightening the burden and human weakness both preserved, with subject and passive creation relation intact.",
+      "baseline_row_sha256": "b8337ce343ee0e32602190e6cdbd29cbe972b41d7bc0f1ccfa44f0a6da26a787",
+      "final_row_sha256": "b8337ce343ee0e32602190e6cdbd29cbe972b41d7bc0f1ccfa44f0a6da26a787",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:29",
+      "arabic_words": 23,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Prohibited unjust consumption, consensual commerce and prohibition on killing selves/one another remain distinct. Shared jaanen conveys both noun and killing idiom. Minkum contextual tumhari aapsi accepted after targeted primary-source check.",
+      "baseline_row_sha256": "1a760d21176d7bc834b95a02266571106a1145d63734debca557ff0cd9afb6e3",
+      "final_row_sha256": "1a760d21176d7bc834b95a02266571106a1145d63734debca557ff0cd9afb6e3",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:30",
+      "arabic_words": 13,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Conditional transgression, fire consequence and divine ease retained; causal and future relations agree with references.",
+      "baseline_row_sha256": "2f3f99156b70d5798dab318bc589915423848923c208f86d82da6becaec81e04",
+      "final_row_sha256": "2f3f99156b70d5798dab318bc589915423848923c208f86d82da6becaec81e04",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:31",
+      "arabic_words": 12,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Major-sin condition and removal of lesser evil retained. Cross-clause conditional result group has valid independent lexical bases; no forced group split.",
+      "baseline_row_sha256": "70ca5fec9934b4f646bf1675e6289761e3d11c7d997b554a000706cadb381eb6",
+      "final_row_sha256": "70ca5fec9934b4f646bf1675e6289761e3d11c7d997b554a000706cadb381eb6",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:32",
+      "arabic_words": 27,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Coveting distinction, shares for men and women, and asking divine bounty preserved; attached preposition and earning relations checked.",
+      "baseline_row_sha256": "bf846d4427244fb9e5fc74c1e59373f891d12bbad7bf00061e67ec86b7a3cf08",
+      "final_row_sha256": "bf846d4427244fb9e5fc74c1e59373f891d12bbad7bf00061e67ec86b7a3cf08",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:33",
+      "arabic_words": 19,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Inheritance relation and covenant entitlement remain distinct, with divine witness conclusion correctly attached.",
+      "baseline_row_sha256": "fc0fca489c3753a66279bf0bdfc013e6a01ef5bb614c52282f92970baced961f",
+      "final_row_sha256": "fc0fca489c3753a66279bf0bdfc013e6a01ef5bb614c52282f92970baced961f",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:34",
+      "arabic_words": 40,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Responsibility and expenditure rationale, righteous conduct, disobedience sequence, cessation condition and divine attributes preserved. Existing hadith limitation note and reconciliation pointer read; no speculative theological rewrite.",
+      "baseline_row_sha256": "4b5f60d98457e52fc9c8215f746080e0d7a83d592d1b81c85002e0ea0e5b6437",
+      "final_row_sha256": "4b5f60d98457e52fc9c8215f746080e0d7a83d592d1b81c85002e0ea0e5b6437",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:35",
+      "arabic_words": 22,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Two family-appointed arbiters and conditional reconciliation retained; referents interpreted within legitimate translation range.",
+      "baseline_row_sha256": "d3f662c2a306ac450e3f93897a444d46918ff4badbb5bc8621fb7cfe9caff8f1",
+      "final_row_sha256": "d3f662c2a306ac450e3f93897a444d46918ff4badbb5bc8621fb7cfe9caff8f1",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:36",
+      "arabic_words": 32,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Worship, partnership prohibition and full beneficiary list retained. Neighbour, companion and traveller idioms have individual lexical explanations. Identified independent bihi base gloss issue.",
+      "baseline_row_sha256": "1f0d3446844c64e277e667da881f41f54bbe5c19f7d4756852dd38f88247f98b",
+      "final_row_sha256": "5f84eb55b5d9e902c362690d1086f139a928f7194c09659eaf951a6dd1a5cab8",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:37",
+      "arabic_words": 15,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Miserliness, encouragement of it, concealment of bounty and punishment retained; continuing relative clause agrees with neighbouring context.",
+      "baseline_row_sha256": "553064b1f46448fa8b327f50040376f772983d98a7f2ccff702e4d624fe1ef18",
+      "final_row_sha256": "553064b1f46448fa8b327f50040376f772983d98a7f2ccff702e4d624fe1ef18",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:38",
+      "arabic_words": 18,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Showy spending, two negated beliefs and evil companionship relation retained; companion inflection and shared demonstrative relation read.",
+      "baseline_row_sha256": "2bd1b7afbedd8677f516d46a6dfdd6812fc6da0a8b4b8d8b614bd98d7a349924",
+      "final_row_sha256": "2bd1b7afbedd8677f516d46a6dfdd6812fc6da0a8b4b8d8b614bd98d7a349924",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:39",
+      "arabic_words": 15,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Rhetorical question about faith and spending preserved, including source of provision and divine knowledge.",
+      "baseline_row_sha256": "d79acc77872d37061d2f091cc5ad6dbcd1b34b6ea1a99a226fec8fb91fd170b9",
+      "final_row_sha256": "d79acc77872d37061d2f091cc5ad6dbcd1b34b6ea1a99a226fec8fb91fd170b9",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:40",
+      "arabic_words": 15,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "No atom-weight injustice, multiplying good and additional reward retained. Conditional result to is improperly presented as part of standalone verb gloss; same-clause mapping correction recommended.",
+      "baseline_row_sha256": "f88de09518773b7e042faf65a27e06304f3b737ed0fa56ef07f22efe486eaab4",
+      "final_row_sha256": "1045c074f8014ceea79a9e072678c7b8425cb99f92dd2d31a950f044ae0b70c8",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:41",
+      "arabic_words": 12,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Witness from every people and addressed messenger as witness over these people retained; directional relations checked.",
+      "baseline_row_sha256": "0ca5ab322ab70e9c1e578de1ed53792428a8da9a3a517babaf91ce06dab53c2f",
+      "final_row_sha256": "0ca5ab322ab70e9c1e578de1ed53792428a8da9a3a517babaf91ce06dab53c2f",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:42",
+      "arabic_words": 14,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Ground-leveling wish and inability to hide speech retained; passive construction and negation read together.",
+      "baseline_row_sha256": "d9be9341560c21b06b98fb9c6fee2b13a9217c6d5a38e43362bc4dfc068adb28",
+      "final_row_sha256": "d9be9341560c21b06b98fb9c6fee2b13a9217c6d5a38e43362bc4dfc068adb28",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:43",
+      "arabic_words": 48,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Intoxication, awareness of speech, major impurity, washing, permitted passage, illness/travel and cleansing alternatives preserved. Mosque-passage interpretation agrees with Omari/Saheeh; Jalandhari variant is not grounds for rewrite.",
+      "baseline_row_sha256": "9197df5fd5cf7c3b671157733f336500d7c68e41b986c5ac8896786eadb60150",
+      "final_row_sha256": "9197df5fd5cf7c3b671157733f336500d7c68e41b986c5ac8896786eadb60150",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:44",
+      "arabic_words": 14,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Recipients of a portion of scripture, purchasing error and wanting addressees to stray all retained; change in subjects handled correctly.",
+      "baseline_row_sha256": "58561b1fad821034cc7915ef0bb7990c8267a4c8071b491a509d3c7787259cb8",
+      "final_row_sha256": "58561b1fad821034cc7915ef0bb7990c8267a4c8071b491a509d3c7787259cb8",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:45",
+      "arabic_words": 9,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Divine knowledge of enemies and sufficiency as protector/helper preserved; kafaa expressions accepted contextually.",
+      "baseline_row_sha256": "83142eadd3062570a9db32dae309e3e62c810ff03c9807163b9967170c5d166d",
+      "final_row_sha256": "83142eadd3062570a9db32dae309e3e62c810ff03c9807163b9967170c5d166d",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:46",
+      "arabic_words": 38,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Twisted words, contrasting speech formulas, intended insult, better alternatives and belief limitation all retained; word-play notes and lexical meanings checked without literalizing the idioms.",
+      "baseline_row_sha256": "c8bbda57dc3866fbd062088b2c1fb4f64727b22234f272d12404069f2b2145c6",
+      "final_row_sha256": "c8bbda57dc3866fbd062088b2c1fb4f64727b22234f272d12404069f2b2145c6",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:47",
+      "arabic_words": 28,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Call to scripture recipients, confirming revelation, face alteration warning, Sabbath reference and certain fulfillment retained; prior-to relation intact.",
+      "baseline_row_sha256": "c46f5163c276914e596fd502b782995de139d66529f4b82c96a40d1a3a3ec1ac",
+      "final_row_sha256": "c46f5163c276914e596fd502b782995de139d66529f4b82c96a40d1a3a3ec1ac",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:48",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Partnership non-forgiveness, conditional forgiveness of lesser sins and grave fabrication retained; no unrequested doctrinal expansion.",
+      "baseline_row_sha256": "65b5f849994d693230a3dfc89670d37a2c5113bc913f4e6a381fcb98dc027f5f",
+      "final_row_sha256": "65b5f849994d693230a3dfc89670d37a2c5113bc913f4e6a381fcb98dc027f5f",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:49",
+      "arabic_words": 14,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Self-purification claim contrasted with divine purification; minute-injustice negation and date-stone thread idiom preserved.",
+      "baseline_row_sha256": "f953e45bfac0d0da35b3f21fa4d4bbb162193ae6492249d3d1e2c8113fb97ae2",
+      "final_row_sha256": "f953e45bfac0d0da35b3f21fa4d4bbb162193ae6492249d3d1e2c8113fb97ae2",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:50",
+      "arabic_words": 10,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Fabrication against Allah and sufficiency as manifest sin preserved. Shared lie token valid. Bihi=yahi accepted in kafaa construction after primary-source check.",
+      "baseline_row_sha256": "9d02cd015ca654516c0abf4ee94f347c99fa1496cc3c928c2bbe8d390b3b3240",
+      "final_row_sha256": "9d02cd015ca654516c0abf4ee94f347c99fa1496cc3c928c2bbe8d390b3b3240",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:51",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Book portion, false objects/powers of belief and reported comparative guidance claim remain clear and distinct from narrator endorsement.",
+      "baseline_row_sha256": "21faab11cdb60eb359c4b2fe6285988d1a4f5966848301225616725546a05f50",
+      "final_row_sha256": "21faab11cdb60eb359c4b2fe6285988d1a4f5966848301225616725546a05f50",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:52",
+      "arabic_words": 11,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Divine rejection and absence of helper preserved; relative/conditional referents and pronouns align.",
+      "baseline_row_sha256": "0ff326661f0185b0fcd70dd006bc8c1b0689c95f46be28def6f0aba52c63b605",
+      "final_row_sha256": "0ff326661f0185b0fcd70dd006bc8c1b0689c95f46be28def6f0aba52c63b605",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:53",
+      "arabic_words": 10,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Rhetorical sovereignty question and withholding even tiny amount preserved; pit-mark idiom explained correctly.",
+      "baseline_row_sha256": "ae511a9a178b1ff41188080d5d2a41e813074a64d07c3215e1669359872de3bd",
+      "final_row_sha256": "ae511a9a178b1ff41188080d5d2a41e813074a64d07c3215e1669359872de3bd",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:54",
+      "arabic_words": 18,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Envy, previously bestowed scripture/wisdom/kingdom and shared divine subject retained. Confirmed spelling inconsistency Ibaraheem versus Ibraheem within row.",
+      "baseline_row_sha256": "cd0cb50fcf7f6fedc145d3c70c0fe18528f4a80cf432b7db37f0e599e0a6eb9e",
+      "final_row_sha256": "1969fbcfe3820873bc47cf80bb93d2176877c5deccaa8464fb53ac6407a5e66a",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:55",
+      "arabic_words": 11,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Some believed, others turned away; pronoun interpretation preserved within references and Hell sufficiency retained.",
+      "baseline_row_sha256": "cfff5e7c8973cb70b0bcf27ece1f124928ec190c25d5df454d892ed873566b82",
+      "final_row_sha256": "cfff5e7c8973cb70b0bcf27ece1f124928ec190c25d5df454d892ed873566b82",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:56",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Rejection, future burning, repeated skin replacement and purpose of tasting punishment preserved; time and purpose relations intact.",
+      "baseline_row_sha256": "fade274b6fabd0a9cff0e7adf74821285cf61bb66545900158039b78ba907eae",
+      "final_row_sha256": "fade274b6fabd0a9cff0e7adf74821285cf61bb66545900158039b78ba907eae",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:57",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Faith and deeds, gardens with rivers, perpetual residence, pure spouses and deep shade retained; no missing condition.",
+      "baseline_row_sha256": "b87a03a3b874be9a6b2b90b7fde28fb5210d8b3101235e406413f079d9962e38",
+      "final_row_sha256": "b87a03a3b874be9a6b2b90b7fde28fb5210d8b3101235e406413f079d9962e38",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:58",
+      "arabic_words": 25,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Returning trusts, justice in judgment and approving exhortation retained; bihi instrument relation and divine hearing/seeing correct.",
+      "baseline_row_sha256": "4b24391d1a6886aa7a25a4d8be0ae7dbece466c5b4994bf7a83c47da9360ff27",
+      "final_row_sha256": "4b24391d1a6886aa7a25a4d8be0ae7dbece466c5b4994bf7a83c47da9360ff27",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:59",
+      "arabic_words": 28,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Obedience sequence, people of authority, dispute referral, faith condition and better outcome retained; coordinated obligations and qualifiers read.",
+      "baseline_row_sha256": "1c1a3cae4e68cb947e8fcba4d8c3c15f4f6b89fab159244ddb1e676fbc55e234",
+      "final_row_sha256": "1c1a3cae4e68cb947e8fcba4d8c3c15f4f6b89fab159244ddb1e676fbc55e234",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:60",
+      "arabic_words": 30,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Claimed belief contrasted with seeking false judgment and ordered rejection; Satanic intention to deep deviation retained.",
+      "baseline_row_sha256": "d6b186d8f3a944bfa574fbb8ea6c427b84f678a363a2577a2a2afb2b929557ca",
+      "final_row_sha256": "d6b186d8f3a944bfa574fbb8ea6c427b84f678a363a2577a2a2afb2b929557ca",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:61",
+      "arabic_words": 15,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Invitation to revelation/messenger and hypocrites turning away preserved. Identified perfect verb base versus conditional Hindi future distinction; keep cross-clause contextual ownership and explain bridge.",
+      "baseline_row_sha256": "7560a21f06b7850bd9c6e986a6866d4ba40e58f3418bced8ac84f699dbd8343f",
+      "final_row_sha256": "48bc8c4a4c791f4783e4969bea504629f209f9ed6ea64842a6891e88c7d8d06e",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:62",
+      "arabic_words": 16,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Self-caused calamity, return, oath and claimed good/reconciliation intentions preserved; reported defense remains reported.",
+      "baseline_row_sha256": "cc9a0018d111fb176f1e51d8c3d11f27a44731649a5f90f3513a15c82386a1c5",
+      "final_row_sha256": "cc9a0018d111fb176f1e51d8c3d11f27a44731649a5f90f3513a15c82386a1c5",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:63",
+      "arabic_words": 16,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Knowledge of inward state, turning away, admonition and effective speech retained; heart-reaching idiom and pronouns align.",
+      "baseline_row_sha256": "a233e4b6a00e048e1296d2c88510cc18b1c493e10636d45a06a7efe58137dd3b",
+      "final_row_sha256": "a233e4b6a00e048e1296d2c88510cc18b1c493e10636d45a06a7efe58137dd3b",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:64",
+      "arabic_words": 23,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Messenger obedience by divine permission and counterfactual repentance scenario retained; supplication subjects and divine attributes correctly separated.",
+      "baseline_row_sha256": "7a9a485be5bdda3aaf5668f42392207e7925eb47de1c2f2d28b891081860b8bb",
+      "final_row_sha256": "7a9a485be5bdda3aaf5668f42392207e7925eb47de1c2f2d28b891081860b8bb",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:65",
+      "arabic_words": 19,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Oath, denial until arbitration, inward acceptance and full submission retained; no missing negative or condition.",
+      "baseline_row_sha256": "e560345f42459bc2b6fb50c95d33a937a303e66e161ae409261b8cba3aa69515",
+      "final_row_sha256": "e560345f42459bc2b6fb50c95d33a937a303e66e161ae409261b8cba3aa69515",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:66",
+      "arabic_words": 27,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Counterfactual killing/leaving command, exception of few, alternative compliance and strengthening retained; supplied Hindi bridge not treated as lexical Arabic.",
+      "baseline_row_sha256": "e4958ea400d9ea62b3db78e205e04d05ad93d95a1f79423cd19beed9cbf47da3",
+      "final_row_sha256": "e4958ea400d9ea62b3db78e205e04d05ad93d95a1f79423cd19beed9cbf47da3",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:67",
+      "arabic_words": 6,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Counterfactual reward sequence preserved; divine source and great reward are distinct.",
+      "baseline_row_sha256": "b35d471f802092091f177e3be48c09ca8be3ea6a0bf213e376491bc1047555e0",
+      "final_row_sha256": "b35d471f802092091f177e3be48c09ca8be3ea6a0bf213e376491bc1047555e0",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:68",
+      "arabic_words": 3,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Continuing counterfactual guidance to straight path preserved; shared narrative subject and path adjective correct.",
+      "baseline_row_sha256": "ffffa4186926664398a80c1980a71e9e7af4b8a50cac0d17f101f22380c35c2c",
+      "final_row_sha256": "ffffa4186926664398a80c1980a71e9e7af4b8a50cac0d17f101f22380c35c2c",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:69",
+      "arabic_words": 18,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Obedience, company of favoured people, four categories and praise of companionship retained; subject changes and collective list checked.",
+      "baseline_row_sha256": "261325c1cecbc0438c32847c25bbf78821a6a32e246aacb164aefa136c0eceb9",
+      "final_row_sha256": "261325c1cecbc0438c32847c25bbf78821a6a32e246aacb164aefa136c0eceb9",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:70",
+      "arabic_words": 7,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Grace source and sufficient divine knowledge preserved; kafaa construction accepted without forcing inappropriate prepositional Hindi.",
+      "baseline_row_sha256": "fb7ca0bd1f144d3d176598203afc7b65ea8dec5d4b113b06cf5786fd16cbfc6e",
+      "final_row_sha256": "fb7ca0bd1f144d3d176598203afc7b65ea8dec5d4b113b06cf5786fd16cbfc6e",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:71",
+      "arabic_words": 10,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Preparation and two modes of setting out retained; distributed versus collective distinction clear.",
+      "baseline_row_sha256": "6d1b6acafa5f51e7e75599dc7477a5f3e3a23a0a133fd04997af495e77f4aa7d",
+      "final_row_sha256": "6d1b6acafa5f51e7e75599dc7477a5f3e3a23a0a133fd04997af495e77f4aa7d",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:72",
+      "arabic_words": 17,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Delaying person, calamity condition, reported relief and absence from witnessing preserved; present narrative rendering of quoted speech accepted.",
+      "baseline_row_sha256": "c0d09a881ceaaf5c134254fe45ec53b5455cd305f836390a3364cd47b0342c47",
+      "final_row_sha256": "c0d09a881ceaaf5c134254fe45ec53b5455cd305f836390a3364cd47b0342c47",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:73",
+      "arabic_words": 18,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Contrasting benefit condition, emphatic speech, estrangement simile and wish for great success retained; emphatic lam distinguished from bare conditional-result verbs.",
+      "baseline_row_sha256": "2d67980dbe3f5491b6af9d624ac87aaf519dd710cab9b0587165012c01f08a00",
+      "final_row_sha256": "2d67980dbe3f5491b6af9d624ac87aaf519dd710cab9b0587165012c01f08a00",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:74",
+      "arabic_words": 21,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Worldly life exchange, combat condition, killed-or-victorious alternatives and reward retained; concessive/alternative ownership correct.",
+      "baseline_row_sha256": "582e8214888b0029adf96bbc11992666e05ff42eaa208b1b025e190935baea8d",
+      "final_row_sha256": "582e8214888b0029adf96bbc11992666e05ff42eaa208b1b025e190935baea8d",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:75",
+      "arabic_words": 31,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Rhetorical reproach, vulnerable men/women/children, oppressive settlement and pleas for protector/helper retained; all prayer addressees and pronouns align.",
+      "baseline_row_sha256": "de1dc55e66d8dc5bb90e891a75a49510024a6a611c15987a8fb9734c4b4a93b1",
+      "final_row_sha256": "de1dc55e66d8dc5bb90e891a75a49510024a6a611c15987a8fb9734c4b4a93b1",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:76",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Contrasting combat causes, command against satanic allies and weak plot conclusion retained; narrator contrast clear.",
+      "baseline_row_sha256": "264332dfa63dbb72bc65908d937f41f6a9b8afcb999d883edee27a619182dc14",
+      "final_row_sha256": "264332dfa63dbb72bc65908d937f41f6a9b8afcb999d883edee27a619182dc14",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:77",
+      "arabic_words": 48,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Earlier restraint/prayer/charity, mandated fighting, disproportionate fear, quoted requests, brief worldly benefit and tiny-injustice negation preserved; comparative fear and short-period group checked.",
+      "baseline_row_sha256": "e06b88756131921c4ba24ce209875388931f1bfca8f3bdd816e1a6e4144e4783",
+      "final_row_sha256": "e06b88756131921c4ba24ce209875388931f1bfca8f3bdd816e1a6e4144e4783",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:78",
+      "arabic_words": 36,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Inevitable death, fortified towers, two reported attributions, corrective attribution and comprehension question retained. Both bare say verbs have conditional to contamination in standalone cards; same-clause split recommended.",
+      "baseline_row_sha256": "acb67bf7a57570eaa1b6c1b32009f1837fcc1b133139c0d1c472950fe451aa7e",
+      "final_row_sha256": "84d1f397d2ccf35f7a873f106371d542ce63002de0a24c53b764226838c6c521",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:79",
+      "arabic_words": 18,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Good source, own responsibility for evil, universal messenger sending and witness conclusion retained; compare preceding ayah without theological harmonization rewrite.",
+      "baseline_row_sha256": "37fe67e032de74a89cd61be0b8556fb73ff2ed0a537f78a0df0cb5f2b895ae16",
+      "final_row_sha256": "37fe67e032de74a89cd61be0b8556fb73ff2ed0a537f78a0df0cb5f2b895ae16",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:80",
+      "arabic_words": 12,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Messenger obedience entails divine obedience; turning away does not make messenger keeper retained with proper negation.",
+      "baseline_row_sha256": "d2955fc4dd9e3942238baa2aadd6ead1c5383e255d5ce2182590960cccebcb77",
+      "final_row_sha256": "d2955fc4dd9e3942238baa2aadd6ead1c5383e255d5ce2182590960cccebcb77",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:81",
+      "arabic_words": 24,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Professed obedience, private contradictory night planning, divine recording and trust instruction retained; speech referent and plan cognates checked.",
+      "baseline_row_sha256": "7b098104d5236fadcd8769cc90d084abb771f167f0b30bc5f270f91876f7f783",
+      "final_row_sha256": "7b098104d5236fadcd8769cc90d084abb771f167f0b30bc5f270f91876f7f783",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:82",
+      "arabic_words": 13,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Reflection question and counterfactual nondivine-source inconsistency argument retained; many inconsistencies qualifier present.",
+      "baseline_row_sha256": "9e6db206e6a12b5e4145a0658d3731406c08436e55e3728c8e0ef452d1cc76bc",
+      "final_row_sha256": "9e6db206e6a12b5e4145a0658d3731406c08436e55e3728c8e0ef452d1cc76bc",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:83",
+      "arabic_words": 30,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Premature spreading of peace/fear news, referral to messenger/authority, competent inference and mercy exception retained; clause-level pronouns and exceptions compared.",
+      "baseline_row_sha256": "a474822388698c121c9f1afb266d68a143581e0b6db220d709c6b10905a82e7a",
+      "final_row_sha256": "a474822388698c121c9f1afb266d68a143581e0b6db220d709c6b10905a82e7a",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:84",
+      "arabic_words": 22,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Individual responsibility, encouragement of believers, hoped restraint and comparative divine strength/punishment retained; limiting exception intact.",
+      "baseline_row_sha256": "7f4b40c1e481b04b9a29eebf970cec8e25b7767022e2481a1bd5941933a348a1",
+      "final_row_sha256": "7f4b40c1e481b04b9a29eebf970cec8e25b7767022e2481a1bd5941933a348a1",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:85",
+      "arabic_words": 22,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Good and bad intercession with respective shares and encompassing power retained; both sides preserved and separate.",
+      "baseline_row_sha256": "5fcb610061c99d9e9a1f3f851d74b5423397f20d794fb6b2ab9b5db71bdc461c",
+      "final_row_sha256": "5fcb610061c99d9e9a1f3f851d74b5423397f20d794fb6b2ab9b5db71bdc461c",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:86",
+      "arabic_words": 15,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Greeting return; shared salam source and response alternatives.",
+      "baseline_row_sha256": "ec8ca0e9a8f91092d3f21deaf4ccd1de9d0ff9093960e7802b16f17186fe105b",
+      "final_row_sha256": "ec8ca0e9a8f91092d3f21deaf4ccd1de9d0ff9093960e7802b16f17186fe105b",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:87",
+      "arabic_words": 17,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Resurrection promise; ila-yawm phrase and truth comparison.",
+      "baseline_row_sha256": "14ad33ae2fd8cad3106fa77843e572de2df9599974387301207c2f4f185edbce",
+      "final_row_sha256": "14ad33ae2fd8cad3106fa77843e572de2df9599974387301207c2f4f185edbce",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:88",
+      "arabic_words": 22,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Two factions, earned reversal, guidance condition; infinitive group meanings.",
+      "baseline_row_sha256": "259e823f4318cebb1330f9db9ffb36515f8344edd0b650a784b47324372db271",
+      "final_row_sha256": "259e823f4318cebb1330f9db9ffb36515f8344edd0b650a784b47324372db271",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:89",
+      "arabic_words": 28,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Emigration condition, hostile-turning response and next-ayah exceptions; shared object pronoun.",
+      "baseline_row_sha256": "082d8ad8ec672ab86bc607d8eeddd8a494b1489c6ea0e802a0be66058788d9fa",
+      "final_row_sha256": "082d8ad8ec672ab86bc607d8eeddd8a494b1489c6ea0e802a0be66058788d9fa",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:90",
+      "arabic_words": 36,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Treaty and peace exceptions; parallel between relations and neutral added conjunction.",
+      "baseline_row_sha256": "3d3b1175b016cead3a38b51f3f03fb22536aa8c367c4ec454bd60e1a45350fd1",
+      "final_row_sha256": "3d3b1175b016cead3a38b51f3f03fb22536aa8c367c4ec454bd60e1a45350fd1",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:91",
+      "arabic_words": 32,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Security on both sides; repeated negative and shared object; all response conditions.",
+      "baseline_row_sha256": "f656da7f331971bb853be70aaf53372dabc45680325b2ae9a08457bf70ed3cbd",
+      "final_row_sha256": "f656da7f331971bb853be70aaf53372dabc45680325b2ae9a08457bf70ed3cbd",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:92",
+      "arabic_words": 60,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Accidental killing, compensation exceptions, treaty case and fasting substitute; retained phrase groups.",
+      "baseline_row_sha256": "fae32e1b1ef15dc595ac787b975c29a17bd1c73ffbce07a626b2a0de2ebe9345",
+      "final_row_sha256": "fae32e1b1ef15dc595ac787b975c29a17bd1c73ffbce07a626b2a0de2ebe9345",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:93",
+      "arabic_words": 16,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Intentional killing consequence and anger/curse; no tense or actor reversal. Standalone base refinement for w8: जहाँ → उसमें. Standalone base refinement for w11: उससे → उस पर.",
+      "baseline_row_sha256": "80824017fd656896925d188583383c906a82f1a2efc582da85bafc7f2e924de4",
+      "final_row_sha256": "fbacf66dbf700cb1c8a99f2636d9b5c3b5ce8dc1dfa66632f27219e86e865784",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:94",
+      "arabic_words": 39,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Investigate before rejecting greeting; worldly-gain purpose, comparison and prior-state group.",
+      "baseline_row_sha256": "ff11d8107098bea876403552a7be5a8ecf1b1b4c4d6c10810283124b7ed2a5c3",
+      "final_row_sha256": "ff11d8107098bea876403552a7be5a8ecf1b1b4c4d6c10810283124b7ed2a5c3",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:95",
+      "arabic_words": 33,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Disabled exception; wealth/lives sharing; promise to both; superiority comparison.",
+      "baseline_row_sha256": "81a27b93b4aa77cfa8346529a6dc50644e869879fc0921ff0ab835ff6dbcba54",
+      "final_row_sha256": "81a27b93b4aa77cfa8346529a6dc50644e869879fc0921ff0ab835ff6dbcba54",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:96",
+      "arabic_words": 8,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Continuation of prior reward; minhu antecedent and forgiveness/mercy.",
+      "baseline_row_sha256": "b774209093dae3dac9bc8eab0ee50cd84c1a8dcee9f57f8146ed307fe5385079",
+      "final_row_sha256": "b774209093dae3dac9bc8eab0ee50cd84c1a8dcee9f57f8146ed307fe5385079",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:97",
+      "arabic_words": 27,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Death-taking dialogue, genuine migration ability; corrected hijra and fiha distinction.",
+      "baseline_row_sha256": "82f9ca000da29d9a995d791361b093707734c39875094fe6dd2339fb772bb66a",
+      "final_row_sha256": "82f9ca000da29d9a995d791361b093707734c39875094fe6dd2339fb772bb66a",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:98",
+      "arabic_words": 12,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Genuinely powerless exception; cannot devise plan or know exit route.",
+      "baseline_row_sha256": "2fc168bd37fbab62dffe10ab3b900576cb91800f308a6f1c227e268f0dc66973",
+      "final_row_sha256": "2fc168bd37fbab62dffe10ab3b900576cb91800f308a6f1c227e268f0dc66973",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:99",
+      "arabic_words": 10,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Hope of pardon; distinct asaa and an and yafuwa.",
+      "baseline_row_sha256": "5215246cd7524ecd094b02491095e46c668b4e50a4c02b1eb6e9fda1755e2c2d",
+      "final_row_sha256": "5215246cd7524ecd094b02491095e46c668b4e50a4c02b1eb6e9fda1755e2c2d",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:100",
+      "arabic_words": 31,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Emigration, broad earth, death before destination and guaranteed reward; muhaajiran meaning.",
+      "baseline_row_sha256": "5667e41b3cd44b5d290d6c7cf6cba29b3eb9a9b923a45ec923c8ff81200cf0bc",
+      "final_row_sha256": "5667e41b3cd44b5d290d6c7cf6cba29b3eb9a9b923a45ec923c8ff81200cf0bc",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:101",
+      "arabic_words": 23,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Travel and fear context; shortening infinitive group and conditional if.",
+      "baseline_row_sha256": "48629eaab438901c45596c74a72ea2b3b5789cde784e98e16a36303dd05c1b4e",
+      "final_row_sha256": "48629eaab438901c45596c74a72ea2b3b5789cde784e98e16a36303dd05c1b4e",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:102",
+      "arabic_words": 62,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Alternating prayer groups, weapons, shared possessions and attack, rain/illness condition.",
+      "baseline_row_sha256": "f5b145ff0d17e9ee7838544ed3fed5131df0360540a1d0e4e23199545a288541",
+      "final_row_sha256": "f5b145ff0d17e9ee7838544ed3fed5131df0360540a1d0e4e23199545a288541",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:103",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Prayer complete, three bodily positions, restored normal prayer and fixed times.",
+      "baseline_row_sha256": "16158e4fea578ae9d6825918e88696afe10f54e7ce55ee8a62f6123dd8c5937c",
+      "final_row_sha256": "16158e4fea578ae9d6825918e88696afe10f54e7ce55ee8a62f6123dd8c5937c",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:104",
+      "arabic_words": 22,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Pain comparison, shared pronoun/pain/hope, conditional and comparative ownership.",
+      "baseline_row_sha256": "b718b09183179cdaa25592d4ff7df929b33c6f930fbf9db0129df7f6cb7018b9",
+      "final_row_sha256": "b718b09183179cdaa25592d4ff7df929b33c6f930fbf9db0129df7f6cb7018b9",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:105",
+      "arabic_words": 15,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Revelation purpose and forbidden advocacy for deceivers; shared first-person pronoun.",
+      "baseline_row_sha256": "40b5917ac6b5480337d7ce00bff657eb16a1b6272e5fdcf497902bad3cbaad99",
+      "final_row_sha256": "40b5917ac6b5480337d7ce00bff657eb16a1b6272e5fdcf497902bad3cbaad99",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:106",
+      "arabic_words": 7,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Seek forgiveness; Allah and mercy attributes.",
+      "baseline_row_sha256": "eeb52032149c5dd25a6f0c9464fe5e768efd7377128acd896d8f2c4ab6f4ed12",
+      "final_row_sha256": "eeb52032149c5dd25a6f0c9464fe5e768efd7377128acd896d8f2c4ab6f4ed12",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:107",
+      "arabic_words": 14,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Do not defend self-betrayal; habitual deceit/sin; added conjunction neutral.",
+      "baseline_row_sha256": "5dc97c9a012e4571b45dc10a10fc25e868f48187a05986f1e715f2edc069562e",
+      "final_row_sha256": "5dc97c9a012e4571b45dc10a10fc25e868f48187a05986f1e715f2edc069562e",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:108",
+      "arabic_words": 21,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Concealment from people, nocturnal plans and divine knowledge; bimaa verbal relation.",
+      "baseline_row_sha256": "6a34187b7ee15597d4b1d20ca79da7d2d5158a25054824ed7ef3b2e7cb558415",
+      "final_row_sha256": "6a34187b7ee15597d4b1d20ca79da7d2d5158a25054824ed7ef3b2e7cb558415",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:109",
+      "arabic_words": 18,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Deictic address group, worldly defense and final representation. Standalone base refinement for w17: उनका → उन पर.",
+      "baseline_row_sha256": "dfa92aff02746736befb3a45df713a0cad2a05a1ce8df2df14e65fa161fd86ac",
+      "final_row_sha256": "464c6d55d631f7e6c241af434d02de233abfbd4c61aab1540ec8c150bac7b167",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:110",
+      "arabic_words": 13,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Wrongdoing, repentance and forgiveness; condition/response preserved.",
+      "baseline_row_sha256": "e6ab6982fdfdf9e5faa03facd8c0a68f55b60a3df0f573965efa9d4c8a29b8f0",
+      "final_row_sha256": "e6ab6982fdfdf9e5faa03facd8c0a68f55b60a3df0f573965efa9d4c8a29b8f0",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:111",
+      "arabic_words": 11,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Own burden of sin; own-self/preposition separation.",
+      "baseline_row_sha256": "c72ad1ddcd959b8a069f0d022438f5c3a273cf14dacef9e370708f09afb73847",
+      "final_row_sha256": "c72ad1ddcd959b8a069f0d022438f5c3a273cf14dacef9e370708f09afb73847",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:112",
+      "arabic_words": 14,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Offense or sin then false accusation; separate wrong and slander burden.",
+      "baseline_row_sha256": "dd4e8035d6966d017bef902cddb2600a9af48070940dd45031f1cb7e2a001e78",
+      "final_row_sha256": "dd4e8035d6966d017bef902cddb2600a9af48070940dd45031f1cb7e2a001e78",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:113",
+      "arabic_words": 33,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Counterfactual grace/mercy protection, self-misguidance and revelation; genuine resultant lam retained.",
+      "baseline_row_sha256": "c7b933ce480f2af1cf5704428c091b202486a2fb22a52f4c108384584e4e0a93",
+      "final_row_sha256": "c7b933ce480f2af1cf5704428c091b202486a2fb22a52f4c108384584e4e0a93",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:114",
+      "arabic_words": 26,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Private speech exceptions, charity/good/reconciliation and purpose of divine pleasure; future marker.",
+      "baseline_row_sha256": "981a963f41a021f14c4aa86481c8c58a851b57a0888dfd5b9fa428b312d08430",
+      "final_row_sha256": "981a963f41a021f14c4aa86481c8c58a851b57a0888dfd5b9fa428b312d08430",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:115",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Opposition after guidance and believers path, consequent chosen direction; min-bad and maa-tabayyan groups. Standalone base refinement for w8: अपने सामने → उसे / उसके लिए.",
+      "baseline_row_sha256": "bc0de3c5c326dfd8db70187381f172eb854b19934e2c1d6301438e91bb7989e8",
+      "final_row_sha256": "a729de8adfd5b7e8e4c7f0ac8f71fa187d2b7db638c614267e201219b600bd2f",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:116",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Association-with-God exception and repentance note, other sins, emphatic cognate infinitive. Standalone base refinement for w7: उसका → उसके साथ.",
+      "baseline_row_sha256": "0e970d04974dda8713504bba6a2c135ace142994ea68ff48aa6a90e71526175c",
+      "final_row_sha256": "47275209414235136be89dca637f6c888083664b2122709ca1e469214e42ce63",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:117",
+      "arabic_words": 11,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Female deities and rebellious Satan; negative in and min-dun phrase.",
+      "baseline_row_sha256": "d89a75b3afc89984060b08e075ba436697448dbf2990ad8f82ab6cb0f3bb3e31",
+      "final_row_sha256": "d89a75b3afc89984060b08e075ba436697448dbf2990ad8f82ab6cb0f3bb3e31",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:118",
+      "arabic_words": 8,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Satan antecedent, curse and fixed share claim; legitimate translation interpretation retained.",
+      "baseline_row_sha256": "d0d25cbe0bd10ef137d3a9636d967bb07695264b392ce80909c61ad099603477",
+      "final_row_sha256": "d0d25cbe0bd10ef137d3a9636d967bb07695264b392ce80909c61ad099603477",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:119",
+      "arabic_words": 21,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Satan speech, emphatic first-person verbs, cattle ears and creation; shared I/emphasis and cognate loss.",
+      "baseline_row_sha256": "71fdeb9d523cf12ce1d2d785738548101f1c8f3b2c05952a9f7f5052d5ca6a28",
+      "final_row_sha256": "71fdeb9d523cf12ce1d2d785738548101f1c8f3b2c05952a9f7f5052d5ca6a28",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:120",
+      "arabic_words": 7,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Promise/desire contrast and restrictive deception exception.",
+      "baseline_row_sha256": "571e9583400751a4ecd3e4e4d3e0e8192925d671c9a1fdeef88eb966cb01cd37",
+      "final_row_sha256": "571e9583400751a4ecd3e4e4d3e0e8192925d671c9a1fdeef88eb966cb01cd37",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:121",
+      "arabic_words": 7,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Hell refuge and lack of escape.",
+      "baseline_row_sha256": "25952fac5bdb2e545935a12a07d696ebe8e30e2f22b84493feb3cd8987e07fe5",
+      "final_row_sha256": "25952fac5bdb2e545935a12a07d696ebe8e30e2f22b84493feb3cd8987e07fe5",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:122",
+      "arabic_words": 21,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Faith/deeds, future admission, shared forever, truth promise and comparison.",
+      "baseline_row_sha256": "e22cf8695cd4cd46e5593390463bf67d6608f7b1481b06e3636ba05cd7cc33c0",
+      "final_row_sha256": "e22cf8695cd4cd46e5593390463bf67d6608f7b1481b06e3636ba05cd7cc33c0",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:123",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Wishful thinking denied; action recompense; min-dun protective allies.",
+      "baseline_row_sha256": "bcaf660f9bbfdf7517e4305f24c1a1e7e20eb2a7e3f12326738e009d7665fe34",
+      "final_row_sha256": "bcaf660f9bbfdf7517e4305f24c1a1e7e20eb2a7e3f12326738e009d7665fe34",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:124",
+      "arabic_words": 16,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Male/female equal promise with faith; small date-stone pit injustice and retained groups.",
+      "baseline_row_sha256": "dbeda9df98ce1a94f5a444764ef082b4041eb9486a4cf5c5cd60800b2d1580fd",
+      "final_row_sha256": "dbeda9df98ce1a94f5a444764ef082b4041eb9486a4cf5c5cd60800b2d1580fd",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:125",
+      "arabic_words": 17,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Submission, good deeds, Abraham way and intimate friendship; metonymic wajh interpretation valid.",
+      "baseline_row_sha256": "c1455e4f334214a844a42516da3b4710c208eaf8a78bb952586b525a711f963e",
+      "final_row_sha256": "c1455e4f334214a844a42516da3b4710c208eaf8a78bb952586b525a711f963e",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:126",
+      "arabic_words": 12,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Ownership and encompassing knowledge; bikull preposition split.",
+      "baseline_row_sha256": "fc0028ef172f2fceafb4dbe1ac1e152eb62d557cb9db8e4bf9d2fbc58a7965a6",
+      "final_row_sha256": "fc0028ef172f2fceafb4dbe1ac1e152eb62d557cb9db8e4bf9d2fbc58a7965a6",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:127",
+      "arabic_words": 40,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Orphan women entitlements, marriage preference, weak children and justice; legitimate targhabun choice.",
+      "baseline_row_sha256": "0f896160c572a4e32060b47f6b005d77ba7578e9179df8235c02e619be76bec6",
+      "final_row_sha256": "0f896160c572a4e32060b47f6b005d77ba7578e9179df8235c02e619be76bec6",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:128",
+      "arabic_words": 29,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Husband ill-treatment/evasion, reconciliation, possessiveness and conditional good/fear.",
+      "baseline_row_sha256": "145131a9bf2dfca979b99bf4069ed7fd36ded904b278b95c13ce5bbc089fbc46",
+      "final_row_sha256": "145131a9bf2dfca979b99bf4069ed7fd36ded904b278b95c13ce5bbc089fbc46",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:129",
+      "arabic_words": 22,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Feeling equality and practical fairness distinguished by note; total inclination and hanging spouse.",
+      "baseline_row_sha256": "3dc05808da3c7afe9aca7bab59a30af838c212ecc853bdea37c24de9512defc5",
+      "final_row_sha256": "3dc05808da3c7afe9aca7bab59a30af838c212ecc853bdea37c24de9512defc5",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:130",
+      "arabic_words": 11,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Divorce condition and sufficiency to each; existing if/then owner correctly on wa-in.",
+      "baseline_row_sha256": "d02b46220bc75c5599a7fe8bb860bdf03e1f1d162937b7dc5c5f4be98eb3bac9",
+      "final_row_sha256": "d02b46220bc75c5599a7fe8bb860bdf03e1f1d162937b7dc5c5f4be98eb3bac9",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:131",
+      "arabic_words": 32,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Scripture recipients and present audience, command and divine self-sufficiency; min-qabl group.",
+      "baseline_row_sha256": "2f77cfc9e17a6a41a8101908a0c9e21c8f5dae7aa40af5f46f5b3e80f6e050c4",
+      "final_row_sha256": "2f77cfc9e17a6a41a8101908a0c9e21c8f5dae7aa40af5f46f5b3e80f6e050c4",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:132",
+      "arabic_words": 10,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Ownership and wakil sufficiency; contextual role phrasing.",
+      "baseline_row_sha256": "8a1fb33f48be4b3e9a6ff1f9de3b7b223f2ae7a9923699a27773bac6d3f522ff",
+      "final_row_sha256": "8a1fb33f48be4b3e9a6ff1f9de3b7b223f2ae7a9923699a27773bac6d3f522ff",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:133",
+      "arabic_words": 12,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Full meaning correct; Hindi conditional then attached to removal verb; propose owner w1.",
+      "baseline_row_sha256": "0f374580975c61a1b6e8a4ccf878fc5afb386613d1581c874cbd542628ade6d5",
+      "final_row_sha256": "6fe56daeffc9b7249f378de92632ae05508cd2fbf21b9f13b128798e10263179",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:134",
+      "arabic_words": 14,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "World/Hereafter reward and hearing/seeing; existing fa-inda then proper.",
+      "baseline_row_sha256": "a800055715880c26a8c979e4902dccf98c895ef381f1119881f5f9fb4c713bd1",
+      "final_row_sha256": "a800055715880c26a8c979e4902dccf98c895ef381f1119881f5f9fb4c713bd1",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:135",
+      "arabic_words": 37,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Justice against self/parents, wealth/poverty, desires and twisting testimony; shared preposition correct.",
+      "baseline_row_sha256": "c5f7d1c2371b9c973312db508a1b47b27bec0885bd40b72ff1fbf8d955704018",
+      "final_row_sha256": "c5f7d1c2371b9c973312db508a1b47b27bec0885bd40b72ff1fbf8d955704018",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:136",
+      "arabic_words": 28,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Belief in messengers/scriptures/Last Day; collective prior scriptures explained; no doctrinal alteration.",
+      "baseline_row_sha256": "bf89e0b9b2245f1a51c0060cc0f3b872918af871d8e698f9b72ca5e8d925067b",
+      "final_row_sha256": "bf89e0b9b2245f1a51c0060cc0f3b872918af871d8e698f9b72ca5e8d925067b",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:137",
+      "arabic_words": 20,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Repeated faith/disbelief and increase; negation separated from forgiveness verb and shared path.",
+      "baseline_row_sha256": "8f85c13230b954a99f95e8c709f56b28738b0a394bf1b8cbdcb9c146d6096356",
+      "final_row_sha256": "8f85c13230b954a99f95e8c709f56b28738b0a394bf1b8cbdcb9c146d6096356",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:138",
+      "arabic_words": 6,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Bashshir literal good tidings explained as ironic warning.",
+      "baseline_row_sha256": "fa1f96562d6e3d86f82c6021ad63a10cacc0af8956a4d60a54b1a3bcaef7c820",
+      "final_row_sha256": "fa1f96562d6e3d86f82c6021ad63a10cacc0af8956a4d60a54b1a3bcaef7c820",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:139",
+      "arabic_words": 14,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Alliance choice and entirety of honor; min-dun phrase.",
+      "baseline_row_sha256": "d3aa0de61792b0e5c9a58c734cec35b2ee883325cc32f578d1fe1d6658d129c9",
+      "final_row_sha256": "d3aa0de61792b0e5c9a58c734cec35b2ee883325cc32f578d1fe1d6658d129c9",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:140",
+      "arabic_words": 33,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Do not remain during denial/mockery; both referents and shared passive predicate; topic-change exception.",
+      "baseline_row_sha256": "9bd9bb0521dbf9beee2fd0584c20e1873682084e2b3368241b90f090d97ca62b",
+      "final_row_sha256": "9bd9bb0521dbf9beee2fd0584c20e1873682084e2b3368241b90f090d97ca62b",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:141",
+      "arabic_words": 36,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Full meaning correct; two conditional then spans attached to qalu; propose owners w4 and w14. Standalone base refinement for w3: तुम्हारे हाल की → तुम्हारे बारे में.",
+      "baseline_row_sha256": "47ee1f2e3188579557c5f107fbcb59e535c98b2192fbfaa66accae4f78f897e3",
+      "final_row_sha256": "93bad8c3e716ffa66d91ae8a2e86c6728b116980291c74d2ef01476a06557024",
+      "changed_in_final_review": true
+    },
+    {
+      "ref": "4:142",
+      "arabic_words": 19,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Deceiving/reciprocal outcome, lazy prayer/display and little remembrance; conditional and exception group.",
+      "baseline_row_sha256": "2aa12011700c8a751d8b5d7486c2aaf4711010c36252b7bdc35bb694af5f0aaf",
+      "final_row_sha256": "2aa12011700c8a751d8b5d7486c2aaf4711010c36252b7bdc35bb694af5f0aaf",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:143",
+      "arabic_words": 16,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Wavering between two sides; directional references and guidance outcome.",
+      "baseline_row_sha256": "8a4a301cda5e92ef521161f2d9bcd234877eeb2ada797b514ac83515deb23158",
+      "final_row_sha256": "8a4a301cda5e92ef521161f2d9bcd234877eeb2ada797b514ac83515deb23158",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:144",
+      "arabic_words": 17,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Alliance warning and clear case; infinitive give group.",
+      "baseline_row_sha256": "21d25ab1bcb9cb821308864c5d8dfe4059b8ae8414b334391d39b89ea43f287c",
+      "final_row_sha256": "21d25ab1bcb9cb821308864c5d8dfe4059b8ae8414b334391d39b89ea43f287c",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:145",
+      "arabic_words": 11,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Lowest level of fire and no helper; grammatical copula translation.",
+      "baseline_row_sha256": "9fed5dfa887a5f1bc706dc1e0025ba80d293807df0ea67dbe9a7dac8004e14bf",
+      "final_row_sha256": "9fed5dfa887a5f1bc706dc1e0025ba80d293807df0ea67dbe9a7dac8004e14bf",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:146",
+      "arabic_words": 18,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Repentance, correction, holding fast and exclusive sincerity; future reward shared marker.",
+      "baseline_row_sha256": "0b45f9160f8f1f2da9a8523a502d71963260d78f73d973432bc54b3fd578b085",
+      "final_row_sha256": "0b45f9160f8f1f2da9a8523a502d71963260d78f73d973432bc54b3fd578b085",
+      "changed_in_final_review": false
+    },
+    {
+      "ref": "4:147",
+      "arabic_words": 11,
+      "passes": [
+        "paragraph_and_reference",
+        "clauses_and_word_cards",
+        "hindi_arabic_owners"
+      ],
+      "reading_note": "Gratitude/faith condition and rhetorical punishment question; existing if/then owner correct.",
+      "baseline_row_sha256": "c21dc19ae0e9d3d66bcab45765b33fc93195c2af024a6dbde350243b6873a2cf",
+      "final_row_sha256": "c21dc19ae0e9d3d66bcab45765b33fc93195c2af024a6dbde350243b6873a2cf",
+      "changed_in_final_review": false
+    }
+  ],
+  "final_review_changes": {
+    "source_records": 13,
+    "word_cards": 23,
+    "conditional_owners": 6,
+    "standalone_lexical_refinements": 10,
+    "spelling_ayah": "4:54",
+    "new_full_paragraph_semantic_errors": 0
+  },
+  "combined_pr_changes": {
+    "source_records": 97,
+    "word_cards": 405,
+    "full_paragraph_meaning_corrections": 6,
+    "full_paragraph_spelling_corrections": 1,
+    "summary_corrections": 1,
+    "outside_para5_ayah_edits": 0
+  },
+  "conditional_owner_changes": [
+    {
+      "ref": "4:40",
+      "clause": 2,
+      "old_owner": 10,
+      "new_owner": 7,
+      "text": "तो"
+    },
+    {
+      "ref": "4:78",
+      "clause": 2,
+      "old_owner": 13,
+      "new_owner": 10,
+      "text": "तो"
+    },
+    {
+      "ref": "4:78",
+      "clause": 3,
+      "old_owner": 21,
+      "new_owner": 18,
+      "text": "तो"
+    },
+    {
+      "ref": "4:133",
+      "clause": 1,
+      "old_owner": 3,
+      "new_owner": 1,
+      "text": "तो"
+    },
+    {
+      "ref": "4:141",
+      "clause": 1,
+      "old_owner": 10,
+      "new_owner": 4,
+      "text": "तो"
+    },
+    {
+      "ref": "4:141",
+      "clause": 2,
+      "old_owner": 18,
+      "new_owner": 14,
+      "text": "तो"
+    }
+  ],
+  "word_card_changes": [
+    {
+      "ref": "4:26",
+      "word": "w11",
+      "arabic": "عَلَيْكُمْ",
+      "changes": {
+        "baseMeaning": {
+          "before": "तुम्हारी",
+          "after": "तुम पर"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: तुम्हारी।",
+          "after": "عَلَيْكُمْ का मूल भाव तुम पर है। يَتُوبَ عَلَيْكُمْ में अल्लाह का तुम्हारी ओर रहमत से लौटना और तौबा क़बूल करना मुराद है। हिंदी में पूरे भाव को तुम्हारी तौबा क़बूल करे कहा गया है।"
+        }
+      }
+    },
+    {
+      "ref": "4:27",
+      "word": "w5",
+      "arabic": "عَلَيْكُمْ",
+      "changes": {
+        "baseMeaning": {
+          "before": "तुम्हारी",
+          "after": "तुम पर"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: तुम्हारी।",
+          "after": "عَلَيْكُمْ का मूल भाव तुम पर है। يَتُوبَ عَلَيْكُمْ में अल्लाह का तुम्हारी ओर रहमत से लौटना और तौबा क़बूल करना मुराद है। हिंदी में पूरे भाव को तुम्हारी तौबा क़बूल करे कहा गया है।"
+        }
+      }
+    },
+    {
+      "ref": "4:36",
+      "word": "w5",
+      "arabic": "بِهِۦ",
+      "changes": {
+        "baseMeaning": {
+          "before": "उसका",
+          "after": "उसके साथ"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: उसका।",
+          "after": "بِهِ में उसके साथ का संबंध है और उसका इशारा अल्लाह की ओर है। हिंदी में किसी को उसका साझी बनाना कहकर उसके साथ किसी को साझी ठहराने का पूरा भाव आया है।"
+        }
+      }
+    },
+    {
+      "ref": "4:40",
+      "word": "w7",
+      "arabic": "وَإِن",
+      "changes": {
+        "contextMeaning": {
+          "before": "और अगर",
+          "after": "और अगर … तो"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: और अगर।",
+          "after": "وَإِن में और के साथ अगर की शर्त है। हिंदी में और अगर … तो दो अलग जगह आए हैं और मिलकर उसी शर्त को व्यक्त करते हैं।"
+        }
+      }
+    },
+    {
+      "ref": "4:40",
+      "word": "w10",
+      "arabic": "يُضَٰعِفْهَا",
+      "changes": {
+        "baseMeaning": {
+          "before": "तो वह उसे कई गुना बढ़ा देता है",
+          "after": "वह उसे कई गुना बढ़ा देता है"
+        },
+        "contextMeaning": {
+          "before": "तो वह उसे कई गुना बढ़ा देता है",
+          "after": "वह उसे कई गुना बढ़ा देता है"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: तो वह उसे कई गुना बढ़ा देता है।",
+          "after": "يُضَاعِفْهَا नेकी को कई गुना बढ़ाने की क्रिया है। इसमें हा उसी नेकी का सर्वनाम है। हिंदी का तो पिछली अगर वाली शर्त का जोड़ है, इस क्रिया का मूल अर्थ नहीं।"
+        }
+      }
+    },
+    {
+      "ref": "4:54",
+      "word": "w13",
+      "arabic": "إِبْرَٰهِيمَ",
+      "changes": {
+        "baseMeaning": {
+          "before": "इबराहीम के",
+          "after": "इब्राहीम के"
+        },
+        "contextMeaning": {
+          "before": "इबराहीम के",
+          "after": "इब्राहीम के"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: इबराहीम के।",
+          "after": "यहाँ इस शब्द का मतलब है: इब्राहीम के।"
+        }
+      }
+    },
+    {
+      "ref": "4:61",
+      "word": "w11",
+      "arabic": "رَأَيْتَ",
+      "changes": {
+        "baseMeaning": {
+          "before": "तो तुम देखोगे",
+          "after": "तुमने देखा"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: तो तुम देखोगे।",
+          "after": "رَأَيْتَ देखने की क्रिया है और इसमें तुम का कर्ता है। यहाँ وَإِذَا से शुरू हुए जब वाले वाक्य के जवाब में तुम देखोगे कहा गया है। हिंदी का तो उस शर्त का जोड़ है, इस क्रिया का अलग मूल अर्थ नहीं।"
+        }
+      }
+    },
+    {
+      "ref": "4:78",
+      "word": "w10",
+      "arabic": "وَإِن",
+      "changes": {
+        "contextMeaning": {
+          "before": "और अगर",
+          "after": "और अगर … तो"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: और अगर।",
+          "after": "وَإِن में और के साथ अगर की शर्त है। हिंदी में और अगर … तो दो अलग जगह आए हैं और मिलकर उसी शर्त को व्यक्त करते हैं।"
+        }
+      }
+    },
+    {
+      "ref": "4:78",
+      "word": "w13",
+      "arabic": "يَقُولُوا۟",
+      "changes": {
+        "baseMeaning": {
+          "before": "तो कहते हैं",
+          "after": "कहते हैं"
+        },
+        "contextMeaning": {
+          "before": "तो कहते हैं",
+          "after": "कहते हैं"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: तो कहते हैं।",
+          "after": "يَقُولُوا कहने की क्रिया है और इसमें वे का कर्ता है। यहाँ कहते हैं का भाव है। हिंदी का तो पहले आए وَإِن की शर्त को आगे जोड़ता है।"
+        }
+      }
+    },
+    {
+      "ref": "4:78",
+      "word": "w18",
+      "arabic": "وَإِن",
+      "changes": {
+        "contextMeaning": {
+          "before": "और अगर",
+          "after": "और अगर … तो"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: और अगर।",
+          "after": "وَإِن में और के साथ अगर की शर्त है। हिंदी में और अगर … तो दो अलग जगह आए हैं और मिलकर उसी शर्त को व्यक्त करते हैं।"
+        }
+      }
+    },
+    {
+      "ref": "4:78",
+      "word": "w21",
+      "arabic": "يَقُولُوا۟",
+      "changes": {
+        "baseMeaning": {
+          "before": "तो कहते हैं",
+          "after": "कहते हैं"
+        },
+        "contextMeaning": {
+          "before": "तो कहते हैं",
+          "after": "कहते हैं"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: तो कहते हैं।",
+          "after": "يَقُولُوا कहने की क्रिया है और इसमें वे का कर्ता है। यहाँ कहते हैं का भाव है। हिंदी का तो पहले आए وَإِن की शर्त को आगे जोड़ता है।"
+        }
+      }
+    },
+    {
+      "ref": "4:93",
+      "word": "w8",
+      "arabic": "فِيهَا",
+      "changes": {
+        "baseMeaning": {
+          "before": "जहाँ",
+          "after": "उसमें"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: जहाँ।",
+          "after": "فِيهَا में उसमें का संबंध है। इसमें हा का इशारा जहन्नम की ओर है। हिंदी में जहाँ वह हमेशा रहेगा कहकर उसी जगह में रहने की बात जोड़ी गई है।"
+        }
+      }
+    },
+    {
+      "ref": "4:93",
+      "word": "w11",
+      "arabic": "عَلَيْهِ",
+      "changes": {
+        "baseMeaning": {
+          "before": "उससे",
+          "after": "उस पर"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: उससे।",
+          "after": "عَلَيْهِ का मूल भाव उस पर है। यहाँ अल्लाह की नाराज़गी उस व्यक्ति पर होने की बात है। हिंदी में उससे नाराज़ होना कहा जाता है, इसलिए वाक्य में उससे आया है।"
+        }
+      }
+    },
+    {
+      "ref": "4:109",
+      "word": "w17",
+      "arabic": "عَلَيْهِمْ",
+      "changes": {
+        "baseMeaning": {
+          "before": "उनका",
+          "after": "उन पर"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: उनका।",
+          "after": "عَلَيْهِمْ का मूल संबंध उन पर है। वकील के साथ पूरा भाव उनका मामला सँभालने वाले का है। हिंदी का उनका उसी पूरे संबंध को सहज ढंग से बताता है।"
+        }
+      }
+    },
+    {
+      "ref": "4:115",
+      "word": "w8",
+      "arabic": "لَهُ",
+      "changes": {
+        "baseMeaning": {
+          "before": "अपने सामने",
+          "after": "उसे / उसके लिए"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: अपने सामने।",
+          "after": "لَهُ में उसे या उसके लिए का संबंध है। सही रास्ता उसे साफ़ हो जाने की बात हिंदी में अपने सामने सही रास्ता साफ़ हो जाने से कही गई है। सामने जगह बताने वाला अलग शब्द यहाँ अरबी में नहीं है।"
+        }
+      }
+    },
+    {
+      "ref": "4:116",
+      "word": "w7",
+      "arabic": "بِهِۦ",
+      "changes": {
+        "baseMeaning": {
+          "before": "उसका",
+          "after": "उसके साथ"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: उसका।",
+          "after": "بِهِ में उसके साथ का संबंध है और उसका इशारा अल्लाह की ओर है। हिंदी में किसी को उसका साझी बनाना कहकर उसके साथ किसी को साझी ठहराने का पूरा भाव आया है।"
+        }
+      }
+    },
+    {
+      "ref": "4:133",
+      "word": "w1",
+      "arabic": "إِن",
+      "changes": {
+        "contextMeaning": {
+          "before": "अगर",
+          "after": "अगर … तो"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: अगर।",
+          "after": "यह अगर की शर्त है। हिंदी में अगर और उसके जवाब का तो अलग जगह आए हैं; दोनों मिलकर उसी शर्त को व्यक्त करते हैं।"
+        }
+      }
+    },
+    {
+      "ref": "4:133",
+      "word": "w3",
+      "arabic": "يُذْهِبْكُمْ",
+      "changes": {
+        "baseMeaning": {
+          "before": "तो तुम्हें हटा दे",
+          "after": "तुम्हें हटा दे"
+        },
+        "contextMeaning": {
+          "before": "तो तुम्हें हटा दे",
+          "after": "तुम्हें हटा दे"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: तो तुम्हें हटा दे।",
+          "after": "يُذْهِبْكُمْ तुम्हें हटा देने की क्रिया है। इसमें कुम का अर्थ तुम्हें है। हिंदी का तो पहले आए إِن की शर्त का जोड़ है, इस क्रिया का मूल अर्थ नहीं।"
+        }
+      }
+    },
+    {
+      "ref": "4:141",
+      "word": "w3",
+      "arabic": "بِكُمْ",
+      "changes": {
+        "baseMeaning": {
+          "before": "तुम्हारे हाल की",
+          "after": "तुम्हारे बारे में"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: तुम्हारे हाल की।",
+          "after": "بِكُمْ यहाँ तुम्हारे बारे में का संबंध जोड़ता है। तुम्हारे हाल की ताक में रहना पूरे يَتَرَبَّصُونَ بِكُمْ का भाव है; हाल इस अकेले शब्द का अलग अर्थ नहीं है।"
+        }
+      }
+    },
+    {
+      "ref": "4:141",
+      "word": "w4",
+      "arabic": "فَإِن",
+      "changes": {
+        "baseMeaning": {
+          "before": "अगर",
+          "after": "तो अगर"
+        },
+        "contextMeaning": {
+          "before": "अगर",
+          "after": "अगर … तो"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: अगर।",
+          "after": "فَإِن में पिछली बात से जोड़ने वाला फ़ा और अगर की शर्त है। हिंदी में अगर … तो कहकर शर्त और उसका जवाब जोड़ा गया है।"
+        }
+      }
+    },
+    {
+      "ref": "4:141",
+      "word": "w10",
+      "arabic": "قَالُوٓا۟",
+      "changes": {
+        "contextMeaning": {
+          "before": "तो कहते हैं",
+          "after": "कहते हैं"
+        },
+        "teacherNote": {
+          "before": "यह कई लोगों की कही बात बताता है।",
+          "after": "قَالُوا का मूल भाव उन्होंने कहा है। यहाँ अगर वाली शर्त के जवाब में कहते हैं का भाव आता है। हिंदी का तो शर्त को जोड़ता है, कहने की क्रिया का मूल अर्थ नहीं है।"
+        }
+      }
+    },
+    {
+      "ref": "4:141",
+      "word": "w14",
+      "arabic": "وَإِن",
+      "changes": {
+        "contextMeaning": {
+          "before": "और अगर",
+          "after": "और अगर … तो"
+        },
+        "teacherNote": {
+          "before": "यहाँ इस शब्द का मतलब है: और अगर।",
+          "after": "وَإِن में और के साथ अगर की शर्त है। हिंदी में और अगर … तो दो अलग जगह आए हैं और मिलकर उसी शर्त को व्यक्त करते हैं।"
+        }
+      }
+    },
+    {
+      "ref": "4:141",
+      "word": "w18",
+      "arabic": "قَالُوٓا۟",
+      "changes": {
+        "contextMeaning": {
+          "before": "तो उनसे कहते हैं",
+          "after": "उनसे कहते हैं"
+        },
+        "teacherNote": {
+          "before": "यह कई लोगों की कही बात बताता है।",
+          "after": "قَالُوا का मूल भाव उन्होंने कहा है। यहाँ वे इनकार करने वालों से कहते हैं। हिंदी का उनसे संबोधित लोगों को साफ़ करता है और तो पहले आए وَإِن की शर्त को जोड़ता है।"
+        }
+      }
+    }
+  ],
+  "validation": {
+    "build_content_exit_code": 0,
+    "commands": [
+      {
+        "command": [
+          "python",
+          "tools/validate_easy_hindi.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.47
+      },
+      {
+        "command": [
+          "python",
+          "tools/test_easy_hindi_validation.py"
+        ],
+        "exit_code": 0,
+        "seconds": 14.83
+      },
+      {
+        "command": [
+          "python",
+          "tools/test_quran_gloss_mapping.py"
+        ],
+        "exit_code": 0,
+        "seconds": 0.79
+      },
+      {
+        "command": [
+          "python",
+          "-c",
+          "import sys;sys.path.insert(0,'tools');from check import check_runtime_pack;check_runtime_pack()"
+        ],
+        "exit_code": 0,
+        "seconds": 5.07
+      }
+    ],
+    "validation_tests": 82,
+    "source_mapping_tests": 7,
+    "fixtures": {
+      "kind": "DATA_FIXTURE_CONSISTENCY_NOT_NATIVE_GESTURES",
+      "counts": {
+        "juz-05-final-audit-2026-12-06/literal-cases.json": 88,
+        "juz-05-final-audit-2026-12-06/reverse-cases.json": 59,
+        "juz-05-final-audit-2026-12-06/base-cases.json": 97,
+        "juz-05-final-audit-2026-12-06/note-cases.json": 16,
+        "juz-05-focused-audit-2026-12-05/literal-cases.json": 113,
+        "juz-05-focused-audit-2026-12-05/meaning-cases.json": 71
+      },
+      "failures": [],
+      "passed": true
+    },
+    "six_owner_negative_control": {
+      "kind": "DATA_OWNERSHIP_NEGATIVE_CONTROL_NOT_NATIVE_GESTURES",
+      "baselineCommit": "eb270eed0c958aa021030c386298b960361ab599",
+      "runtimePath": "app/src/main/assets/easy-hindi/004.json",
+      "baselineSha256": "2307134ec8c27cc5324a75a0f7a0c0a04240d8bec468e16e2af72d8d8ff9432c",
+      "finalSha256": "1429ac0c20ba1660af8df81502a874bc3d4d5dc44e23db9dd1295fe52d5d0c25",
+      "cases": [
+        {
+          "ref": "4:40",
+          "anchor": "तो वह उसे कई गुना बढ़ा देता है",
+          "text": "तो",
+          "expectedPrimaryWord": 7,
+          "baselineActualPrimaryWords": [
+            10
+          ],
+          "finalActualPrimaryWords": [
+            7
+          ],
+          "baselineFails": true,
+          "finalPasses": true
+        },
+        {
+          "ref": "4:78",
+          "anchor": "उन्हें मिलती है, तो कहते हैं",
+          "text": "तो",
+          "expectedPrimaryWord": 10,
+          "baselineActualPrimaryWords": [
+            13
+          ],
+          "finalActualPrimaryWords": [
+            10
+          ],
+          "baselineFails": true,
+          "finalPasses": true
+        },
+        {
+          "ref": "4:78",
+          "anchor": "उन्हें पहुँचती है, तो कहते हैं",
+          "text": "तो",
+          "expectedPrimaryWord": 18,
+          "baselineActualPrimaryWords": [
+            21
+          ],
+          "finalActualPrimaryWords": [
+            18
+          ],
+          "baselineFails": true,
+          "finalPasses": true
+        },
+        {
+          "ref": "4:133",
+          "anchor": "तो तुम्हें हटा दे",
+          "text": "तो",
+          "expectedPrimaryWord": 1,
+          "baselineActualPrimaryWords": [
+            3
+          ],
+          "finalActualPrimaryWords": [
+            1
+          ],
+          "baselineFails": true,
+          "finalPasses": true
+        },
+        {
+          "ref": "4:141",
+          "anchor": "जीत मिले, तो कहते हैं",
+          "text": "तो",
+          "expectedPrimaryWord": 4,
+          "baselineActualPrimaryWords": [
+            10
+          ],
+          "finalActualPrimaryWords": [
+            4
+          ],
+          "baselineFails": true,
+          "finalPasses": true
+        },
+        {
+          "ref": "4:141",
+          "anchor": "कुछ हिस्सा मिल जाए, तो उनसे कहते हैं",
+          "text": "तो",
+          "expectedPrimaryWord": 14,
+          "baselineActualPrimaryWords": [
+            18
+          ],
+          "finalActualPrimaryWords": [
+            14
+          ],
+          "baselineFails": true,
+          "finalPasses": true
+        }
+      ],
+      "baselineFailures": 6,
+      "finalPasses": 6,
+      "passed": true
+    },
+    "source_runtime_export_hindi_mismatches": 0,
+    "native_test_methods_retained": 117,
+    "new_native_execution": "Final-head GitHub Actions is the merge gate; current local checks are data-level, not newly executed native gestures.",
+    "ci_url": "https://github.com/sundamunda299-rok/quran-app-advance/actions?query=branch%3Afix%2Fjuz-5-final-merge-review"
+  },
+  "input_sha256": {
+    "app/src/main/assets/easy-hindi/004.json": "1429ac0c20ba1660af8df81502a874bc3d4d5dc44e23db9dd1295fe52d5d0c25",
+    "app/src/main/assets/easy-hindi/manifest.json": "80e45687a60b0e92d7c8fc7af0a714a91e8693cd6f581b19eb13958b24b12b9c",
+    "data/easy-hindi/004.json": "be15c7f91117a72aa2cb4c9beed3993fd807afef198764a1b227bfe9a9a8cc9a",
+    "data/easy-hindi/manifest.json": "80e45687a60b0e92d7c8fc7af0a714a91e8693cd6f581b19eb13958b24b12b9c",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/base-cases.json": "315f8ec431d49e27da5b7a404e9e6014de54d1a4266447093ea7a015f398a97e",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/literal-cases.json": "1659f46ec4b7f4f2ed8747d61cea43bda3a50b0dff960fa890f7d6d6192a55ea",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/neutral-cases.json": "78c9d4ee6333cf2b1ae1580aacf929016faeda95936b1688a868996744ab0535",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/note-cases.json": "fb8ddd6908d7a1f2a01fad7a35c06419cc80b20085e299b49b3ef830d349ed34",
+    "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/reverse-cases.json": "5e0499ad0a2e49307a4e702b6967b68ef1ecec1ddbb963ac6d0691c59310661e",
+    "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/literal-cases.json": "e125a013821063794ac76384a87b4d92f56d17ca8d2916030b69f23a37d69572",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "d8177755ab0c079986500fbfa83200a78a90b8db288adef097590c56624bed43",
+    "source-vault/easy-hindi/surah-004.json": "894ab2eca7d35e6f7efaac53c9cd9531939d331cd46487139e7447f04e9a7070",
+    "tools/build_easy_hindi.py": "f97fe623b8c25dffdb9d217480976d53f03baa1cd65e5790d3a8fd4c46e054fa"
+  },
+  "independent_delta_review": {
+    "reviewer_a_scope": [
+      "4:26",
+      "4:27",
+      "4:36",
+      "4:40",
+      "4:54",
+      "4:61",
+      "4:78"
+    ],
+    "reviewer_b_scope": [
+      "4:93",
+      "4:109",
+      "4:115",
+      "4:116",
+      "4:133",
+      "4:141"
+    ],
+    "both_approved": true,
+    "reviewed_source_sha256": "894ab2eca7d35e6f7efaac53c9cd9531939d331cd46487139e7447f04e9a7070"
+  },
+  "retained_interpretations": [
+    "4:29 consent-among-you contextual phrasing",
+    "4:50 sufficiency construction",
+    "4:31 cross-clause result group with separate individual meanings",
+    "4:34 existing interpretation with contextual note",
+    "4:43 existing mosque-passage interpretation"
+  ],
+  "limits": [
+    "No new physical-device test.",
+    "AI source comparison is not human scholarly certification.",
+    "Historical native receipts apply to their pinned earlier inputs."
+  ],
+  "integration_base_commit": "ec52bf4d34a6af3c1d188ec47f162f139ff78748",
+  "edition_version": "1.3.27"
+}

@@ -6,16 +6,20 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
-Version 1.3.26 resolves all 64 findings in the three recovered **Para 5** reports
+Version 1.3.27 includes the preceding 1.3.26 resolution of all 64 findings in the three recovered **Para 5** reports
 and completes five sequential full readings of **4:24–147**: 124 ayahs and 2,579
-Arabic words. The final review changes 94 ayah records and 382 actual runtime
-word cards, with six main-paragraph corrections and one summary correction.
+Arabic words. A final three-pass reread adds six precise conditional owners,
+ten standalone lexical refinements, and consistent Ibrahim spelling. The combined
+review changes 97 ayah records and 405 actual runtime word cards, with six
+main-paragraph meaning corrections, one spelling correction and one summary correction.
 All 219 members of the 102 retained phrase groups have explicit individual
 base meanings, contexts and notes in the Android runtime. Precise Hindi/Arabic
 targets cover conditionals, additive/comparison particles, shared pronouns,
 prepositions, and the equality verb's copula. The complete native reader suite
-and independent semantic fixtures verify both widths and Hindi layouts.
-[Five readings, corrections and verification](easy-hindi-reviews/juz-05-final-audit-2026-12-06/README.md).
+and independent semantic fixtures cover both widths and Hindi layouts; the final
+commit's native and packaging gates run before merge.
+[Five readings and original verification](easy-hindi-reviews/juz-05-final-audit-2026-12-06/README.md),
+[final reread and merge verification](easy-hindi-reviews/juz-05-final-audit-2026-12-06/merge-review.md).
 
 Version 1.3.23 resolves the recovered **Para 1–2** Hindi audit across
 **1:1–7 and 2:1–252**: 259 ayahs and 5,101 Arabic body words. It corrects
