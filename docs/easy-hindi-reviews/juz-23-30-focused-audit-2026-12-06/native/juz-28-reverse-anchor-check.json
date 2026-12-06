@@ -1,0 +1,66 @@
+{
+  "ref": "66:1",
+  "text": "है",
+  "expectedWord": 14,
+  "unchangedPrimaryOwner": true,
+  "sourceAndRuntimeChanged": false,
+  "oldAnchor": "बेहद रहम करने वाला है",
+  "newAnchor": "बहुत माफ़ करने वाला, बेहद रहम करने वाला है",
+  "cause": "Body-only unique phrase repeats in Bismillah prefix within the same Android TextView.",
+  "review": "Root independently read complete final66:1 source and all14 effective popups; the final copula is correctly primary14/shared13. Only the identifying anchor is expanded.",
+  "views": {
+    "source": {
+      "clauseIndex": 0,
+      "wordRange": [
+        1,
+        14
+      ],
+      "primaryOwner": 14,
+      "oldAnchorOccurrencesWithOpening": 2,
+      "newAnchorOccurrencesWithOpening": 1
+    },
+    "refined": {
+      "clauseIndex": 2,
+      "wordRange": [
+        12,
+        14
+      ],
+      "primaryOwner": 14,
+      "oldAnchorOccurrencesWithOpening": 2,
+      "newAnchorOccurrencesWithOpening": 1
+    },
+    "expanded": {
+      "clauseIndex": 2,
+      "wordRange": [
+        12,
+        14
+      ],
+      "primaryOwner": 14,
+      "oldAnchorOccurrencesWithOpening": 2,
+      "newAnchorOccurrencesWithOpening": 1
+    }
+  },
+  "negativeControl": {
+    "existingPythonGateWithOldFixture": "EXPECTED_FAILURE",
+    "failures": 1,
+    "errors": 0,
+    "assertion": "unique anchor including opening Bismillah"
+  },
+  "newGateFile": "tools/test_easy_hindi_validation.py",
+  "sourceSha256": "44b932179b4441e7f07fe430dd8d8549b72de6ad5e2aabb26cf0cbd3eeaa6542",
+  "finalPython60": "PASS",
+  "nativeRerun": "PASS",
+  "nativeRerunEvidence": "juz-28-verification.json",
+  "nativeRerunInputHashes": "juz-28-input-hashes.json",
+  "nativeRerunSeconds": 81.543,
+  "nativeRerunTests": 3,
+  "nativeRerunFailures": 0,
+  "nativeRerunErrors": 0,
+  "nativeRerunSkipped": 0,
+  "nativePassedAtWidthsPx": [
+    360,
+    510
+  ],
+  "nativeBothLayouts": true,
+  "nativePriorFailureEvidence": "juz-28-attempt-1-failed/failure.json"
+}

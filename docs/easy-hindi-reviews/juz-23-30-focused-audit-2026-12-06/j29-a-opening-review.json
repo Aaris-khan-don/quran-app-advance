@@ -1,0 +1,56 @@
+{
+  "reviewer": "audit_design",
+  "status": "PASS",
+  "scope": "The four Tanzil openings of 70,71,72,73 and the existing common template only",
+  "canonicalOpeningWords": {
+    "70": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ],
+    "71": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ],
+    "72": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ],
+    "73": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ]
+  },
+  "openingWordsActuallyRead": 16,
+  "openingHindi": "अल्लाह के नाम से, जो बहुत मेहरबान, बेहद रहम करने वाला है।",
+  "templateSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91",
+  "independentlyExpectedForwardText": {
+    "1": "नाम से",
+    "2": "अल्लाह के",
+    "3": "जो बहुत मेहरबान है",
+    "4": "जो बेहद रहम करने वाला है"
+  },
+  "independentlyExpectedPrimaryTargets": {
+    "के": 2,
+    "से": 1,
+    "जो": 3,
+    "है": 4
+  },
+  "individualPopupMeaningsUnchanged": true,
+  "conclusion": "Each opening preserves bi+ism as नाम से and the genitive divine name as अल्लाह के. Both adjectives contribute to the inferred Hindi relative जो and copula है; their own lexical predicate phrases stay separate, and their forward selections may be noncontiguous. Jo remains primary3/shared4; hai remains primary4/shared3. The actual four base/context/notes remain sound and are not expanded merely because inferred Hindi grammar is shared.",
+  "primarySourcesPreviouslyActuallyRead": [
+    "https://corpus.quran.com/grammar.jsp?chapter=1&verse=1",
+    "https://corpus.quran.com/wordbyword.jsp?chapter=1&verse=1"
+  ],
+  "earlierDetailedReadOnlyReview": "/tmp/quran-review/common-bismillah-a-readonly-review.json",
+  "exportCaveat": "The earlier review identified that hypothetical distinct fifth link-field bases could be lost in Fatiha enrichment/export. No such field is added by the segment-only common change; all four actual base/context/note values were checked in memory and are unchanged.",
+  "nativeOrBuildClaim": false,
+  "errors": []
+}

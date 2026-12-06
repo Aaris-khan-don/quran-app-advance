@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.aaris.quran.ReaderHitTest" time="99.75" tests="2" errors="0" skipped="0" failures="0">
+  <testcase name="juzTwentyToThirtyKeepsCompleteHindiMeanings" classname="com.aaris.quran.ReaderHitTest" time="8.832">
+    <system-out>Independent literal phrase oracles at 510 px checked: 55
+</system-out>
+  </testcase>
+  <testcase name="remainingJuzReviewedLiteralTargetsStayExactAtBothWidths" classname="com.aaris.quran.ReaderHitTest" time="90.277">
+    <system-out>Independent literal phrase oracles at 360 px checked: 6021
+Independent literal phrase oracles at 510 px checked: 6021
+</system-out>
+  </testcase>
+</testsuite>

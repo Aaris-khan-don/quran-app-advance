@@ -1,0 +1,909 @@
+{
+  "status": "READ_ONLY_RECONCILIATION_COMPLETE",
+  "date": "2026-12-06",
+  "reviewer": "semantic_b",
+  "method": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+  "testPath": "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+  "legacyLinesActuallyRead": "477–515, including the assigned six assertions at501–506",
+  "scopeOrder": [
+    28,
+    29
+  ],
+  "counts": {
+    "assignedLegacyAssertions": 6,
+    "distinctAyahsActuallyRead": 5,
+    "unchangedAssertions": 3,
+    "obsoleteGroupAssertionsToReplace": 3,
+    "suggestedFinalAssertionsWithPartnerWitnesses": 12
+  },
+  "sourceMutation": false,
+  "testMutation": false,
+  "fixtureMutation": false,
+  "testsOrBuildsRun": false,
+  "rowHashSerialization": "UTF-8 json.dumps(row, ensure_ascii=False, sort_keys=True, separators=(comma,colon))",
+  "semanticBasis": "Each decision was made after Arabic grammar/context and all actual popups were read, then compared against the earlier independently authored expectations. Runtime selections were not used to invent expected ownership.",
+  "limit": "This is a review proposal, not a passing-test receipt. Root owns applying and running the legacy regression correction.",
+  "cases": [
+    {
+      "ref": "58:22",
+      "word": 25,
+      "decision": "KEEP_UNCHANGED",
+      "oldPieces": [
+        {
+          "anchor": "जिनके दिलों",
+          "text": "जिनके दिलों"
+        }
+      ],
+      "expected": {
+        "ref": "58:22",
+        "word": 25,
+        "pieces": [
+          {
+            "anchor": "जिनके दिलों",
+            "text": "जिनके दिलों"
+          }
+        ]
+      },
+      "partnerWitnesses": [],
+      "arabic": "قُلُوبِهِمُ",
+      "conclusion": "क़ुलूब दिलों का बहुवचन है और हुम उन्हीं ईमान वालों का स्वत्व-सर्वनाम है। हिंदी संबंधवाचक रूप जिनके दिलों इसी एक संज्ञा और उसके सर्वनाम को व्यक्त करता है; इसका कोई अलग अरबी संबंधवाचक शब्द यहाँ नहीं है। में अलग फ़ी24 का है, जो पुराने अपेक्षित अंश में शामिल नहीं है। इसलिए इस सही पुराने परीक्षण को छोटा नहीं करना चाहिए।",
+      "primarySources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(58:22:25)"
+      ],
+      "priorFixtureReferences": [
+        {
+          "file": "j28-root-literal.json",
+          "indices": [
+            219
+          ],
+          "sha256": "b9adaaceaeec938521fd5dcce39a6b9b8b02ef043c2bb2b7a6ed3ce9069cd086",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "58:22",
+              "word": 25,
+              "pieces": [
+                {
+                  "anchor": "जिनके दिलों में",
+                  "text": "जिनके दिलों"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "j28-root-notes.json",
+          "indices": [
+            132
+          ],
+          "sha256": "372b8dc0f0795257aefb3015fd468a27a4c9184d94fb3c617fb981f22d85a649",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "58:22",
+              "word": 25,
+              "base": "उनके दिल",
+              "context": "जिनके दिलों",
+              "noteContains": "हम उन्हीं ईमान वालों की ओर"
+            }
+          ]
+        },
+        {
+          "file": "j28-root-reverse.json",
+          "indices": [
+            225,
+            226
+          ],
+          "sha256": "693ed245dec6924f216c143d8dd5edafe255ec68ff21bccc696134c5750631f2",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "58:22",
+              "anchor": "जिनके दिलों में",
+              "text": "जिनके",
+              "word": 25
+            },
+            {
+              "ref": "58:22",
+              "anchor": "जिनके दिलों में",
+              "text": "में",
+              "word": 24
+            }
+          ]
+        }
+      ],
+      "juz": 28,
+      "finalSourcePath": "/tmp/quran-app-advance/source-vault/easy-hindi/surah-058.json",
+      "sourceFileSha256": "e7605d4eee1d3545974275ee5fff94c9f9e71d110366d7c939cd122ab5a462a9",
+      "rowSha256": "d741e6c876505632538a829595ee8788f69c21082c06d76e64ce044c317a3d6c",
+      "fullAyahEasyRead": "तुम ऐसे लोग नहीं पाओगे जो अल्लाह और आख़िरत के दिन पर ईमान रखते हों और उनसे लगाव रखें जो अल्लाह और उसके रसूल का विरोध करते हैं, चाहे वे उनके बाप या बेटे या भाई या उनके ख़ानदान के लोग हों। यही वे लोग हैं जिनके दिलों में उसने ईमान लिख दिया है और अपनी ओर से मदद देकर उन्हें मज़बूत किया है। और वह उन्हें ऐसी जन्नतों में दाख़िल करेगा जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे। अल्लाह उनसे ख़ुश है और वे उससे ख़ुश हैं। यही अल्लाह का दल है। सुन लो! बेशक अल्लाह का दल ही कामयाब होने वाला है।",
+      "teacherSummaryRead": "सच्चे ईमान वाले अल्लाह के विरोधियों से लगाव नहीं रखते; अल्लाह ने उनके दिलों में ईमान लिखा और उन्हें मज़बूती दी। वह उन्हें हमेशा की जन्नत में दाख़िल करेगा।",
+      "readingCompleted": [
+        "canonical Arabic in bounded source view",
+        "all effective popup bases, contexts and notes of this ayah",
+        "Hindi primary/shared ownership in every clause",
+        "summary and relevant contextual notes",
+        "prior independently authored literal/notes/reverse cases",
+        "direct primary morphology or tafsir pages"
+      ]
+    },
+    {
+      "ref": "58:22",
+      "word": 34,
+      "decision": "KEEP_UNCHANGED",
+      "oldPieces": [
+        {
+          "anchor": "जिनके नीचे",
+          "text": "जिनके नीचे"
+        }
+      ],
+      "expected": {
+        "ref": "58:22",
+        "word": 34,
+        "pieces": [
+          {
+            "anchor": "जिनके नीचे",
+            "text": "जिनके नीचे"
+          }
+        ]
+      },
+      "partnerWitnesses": [],
+      "arabic": "تَحْتِهَا",
+      "conclusion": "तहत नीचे का संबंध और हा जन्नतों को लौटता स्वत्व-सर्वनाम है। हिंदी जिनके नीचे दोनों का संदर्भगत रूप है। अलग मिन33 का से इस अंश में शामिल नहीं है। पुराने परीक्षण की शब्द-सीमा पहले से सटीक है।",
+      "primarySources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(58:22:34)"
+      ],
+      "priorFixtureReferences": [
+        {
+          "file": "j28-root-literal.json",
+          "indices": [
+            224,
+            225
+          ],
+          "sha256": "b9adaaceaeec938521fd5dcce39a6b9b8b02ef043c2bb2b7a6ed3ce9069cd086",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "58:22",
+              "word": 33,
+              "pieces": [
+                {
+                  "anchor": "जिनके नीचे से नहरें",
+                  "text": "से"
+                }
+              ]
+            },
+            {
+              "ref": "58:22",
+              "word": 34,
+              "pieces": [
+                {
+                  "anchor": "जिनके नीचे से नहरें",
+                  "text": "जिनके नीचे"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "j28-root-notes.json",
+          "indices": [
+            135
+          ],
+          "sha256": "372b8dc0f0795257aefb3015fd468a27a4c9184d94fb3c617fb981f22d85a649",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "58:22",
+              "word": 34,
+              "base": "उसके नीचे",
+              "context": "जिनके नीचे",
+              "noteContains": "से अलग मिन"
+            }
+          ]
+        },
+        {
+          "file": "j28-root-reverse.json",
+          "indices": [
+            231,
+            232
+          ],
+          "sha256": "693ed245dec6924f216c143d8dd5edafe255ec68ff21bccc696134c5750631f2",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "58:22",
+              "anchor": "जिनके नीचे से नहरें",
+              "text": "जिनके",
+              "word": 34
+            },
+            {
+              "ref": "58:22",
+              "anchor": "जिनके नीचे से नहरें",
+              "text": "से",
+              "word": 33
+            }
+          ]
+        }
+      ],
+      "juz": 28,
+      "finalSourcePath": "/tmp/quran-app-advance/source-vault/easy-hindi/surah-058.json",
+      "sourceFileSha256": "e7605d4eee1d3545974275ee5fff94c9f9e71d110366d7c939cd122ab5a462a9",
+      "rowSha256": "d741e6c876505632538a829595ee8788f69c21082c06d76e64ce044c317a3d6c",
+      "fullAyahEasyRead": "तुम ऐसे लोग नहीं पाओगे जो अल्लाह और आख़िरत के दिन पर ईमान रखते हों और उनसे लगाव रखें जो अल्लाह और उसके रसूल का विरोध करते हैं, चाहे वे उनके बाप या बेटे या भाई या उनके ख़ानदान के लोग हों। यही वे लोग हैं जिनके दिलों में उसने ईमान लिख दिया है और अपनी ओर से मदद देकर उन्हें मज़बूत किया है। और वह उन्हें ऐसी जन्नतों में दाख़िल करेगा जिनके नीचे से नहरें बहती हैं। वे उनमें हमेशा रहेंगे। अल्लाह उनसे ख़ुश है और वे उससे ख़ुश हैं। यही अल्लाह का दल है। सुन लो! बेशक अल्लाह का दल ही कामयाब होने वाला है।",
+      "teacherSummaryRead": "सच्चे ईमान वाले अल्लाह के विरोधियों से लगाव नहीं रखते; अल्लाह ने उनके दिलों में ईमान लिखा और उन्हें मज़बूती दी। वह उन्हें हमेशा की जन्नत में दाख़िल करेगा।",
+      "readingCompleted": [
+        "canonical Arabic in bounded source view",
+        "all effective popup bases, contexts and notes of this ayah",
+        "Hindi primary/shared ownership in every clause",
+        "summary and relevant contextual notes",
+        "prior independently authored literal/notes/reverse cases",
+        "direct primary morphology or tafsir pages"
+      ]
+    },
+    {
+      "ref": "62:8",
+      "word": 18,
+      "decision": "REPLACE_OBSOLETE_GROUP_EXPECTATION",
+      "oldPieces": [
+        {
+          "anchor": "तुम करते थे",
+          "text": "तुम करते थे"
+        }
+      ],
+      "expected": {
+        "ref": "62:8",
+        "word": 18,
+        "pieces": [
+          {
+            "anchor": "जो तुम करते थे",
+            "text": "तुम करते"
+          }
+        ]
+      },
+      "partnerWitnesses": [
+        {
+          "ref": "62:8",
+          "word": 17,
+          "pieces": [
+            {
+              "anchor": "जो तुम करते थे",
+              "text": "तुम"
+            },
+            {
+              "anchor": "जो तुम करते थे",
+              "text": "थे"
+            }
+          ]
+        }
+      ],
+      "arabic": "كُنتُمْ تَعْمَلُونَ",
+      "conclusion": "तअ्मलून18 बहुवचन दूसरे पुरुष की वर्तमान/अपूर्ण क्रिया है; कुन्तुम17 बीते समय की अलग सहायक क्रिया है। दोनों के एक ही कर्ता को हिंदी तुम साझा रूप में व्यक्त करता है, मगर थे केवल17 का है। नया18-परीक्षण तुम करते चुने और17-परीक्षण तुम तथा थे चुने; पुराने पूरे तुम करते थे का कोई हिस्सा जाँच से नहीं छूटेगा।",
+      "primarySources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(62:8:17)",
+        "https://corpus.quran.com/wordmorphology.jsp?location=(62:8:18)"
+      ],
+      "priorFixtureReferences": [
+        {
+          "file": "j28-a-literal.json",
+          "indices": [
+            196,
+            197
+          ],
+          "sha256": "cc4fcd4a67a8377705c3612e4d4ce81b09d8659ed4b83c21d33ded1fe1489c6f",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "62:8",
+              "word": 17,
+              "pieces": [
+                {
+                  "anchor": "जो तुम करते थे",
+                  "text": "तुम"
+                },
+                {
+                  "anchor": "जो तुम करते थे",
+                  "text": "थे"
+                }
+              ]
+            },
+            {
+              "ref": "62:8",
+              "word": 18,
+              "pieces": [
+                {
+                  "anchor": "जो तुम करते थे",
+                  "text": "तुम करते"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "j28-a-notes.json",
+          "indices": [
+            73
+          ],
+          "sha256": "6f474ba7b1d1900a13d64a255015441484bad49c34859dacdc51f2eb63f96738",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "62:8",
+              "word": 18,
+              "base": "तुम करते हो",
+              "context": "तुम करते",
+              "noteContains": "कुन्तुम के साथ इसका समय बीता"
+            }
+          ]
+        },
+        {
+          "file": "j28-a-reverse.json",
+          "indices": [
+            115
+          ],
+          "sha256": "496a45e712ba591452527f7639c8ca6184fc06f04aa87a27470d43dfa7c0eea8",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "62:8",
+              "anchor": "जो तुम करते थे",
+              "text": "थे",
+              "word": 17
+            }
+          ]
+        }
+      ],
+      "juz": 28,
+      "finalSourcePath": "/tmp/quran-app-advance/source-vault/easy-hindi/surah-062.json",
+      "sourceFileSha256": "07ebb5d57249b048402ca102bf8ff014d2edd6cecb2cd6151c7c39855d4629e7",
+      "rowSha256": "b7ea4bfeeb71245ecbc1bf486ed81026c749fe9bd3132e147ce773807d80ef28",
+      "fullAyahEasyRead": "कह दो, “बेशक जिस मौत से तुम भागते हो, वह तो तुमसे मिलकर रहेगी। फिर छिपी और खुली बातों को जानने वाले की ओर तुम लौटाए जाओगे। फिर वह तुम्हें वह सब बताएगा जो तुम करते थे।”",
+      "teacherSummaryRead": "जिस मौत से भागते हो वह मिलेगी; फिर अल्लाह की ओर लौटोगे और वह तुम्हें तुम्हारे काम बताएगा।",
+      "readingCompleted": [
+        "canonical Arabic in bounded source view",
+        "all effective popup bases, contexts and notes of this ayah",
+        "Hindi primary/shared ownership in every clause",
+        "summary and relevant contextual notes",
+        "prior independently authored literal/notes/reverse cases",
+        "direct primary morphology or tafsir pages"
+      ]
+    },
+    {
+      "ref": "65:7",
+      "word": 15,
+      "decision": "KEEP_UNCHANGED",
+      "oldPieces": [
+        {
+          "anchor": "बोझ डालता है",
+          "text": "बोझ डालता है"
+        }
+      ],
+      "expected": {
+        "ref": "65:7",
+        "word": 15,
+        "pieces": [
+          {
+            "anchor": "बोझ डालता है",
+            "text": "बोझ डालता है"
+          }
+        ]
+      },
+      "partnerWitnesses": [],
+      "arabic": "يُكَلِّفُ",
+      "conclusion": "युकल्लिफु रूप-II क्रिया है, जिसका यहाँ खर्च की सामर्थ्य के संदर्भ में बोझ या ज़िम्मेदारी डालना अर्थ है। पूरा सकारात्मक हिंदी क्रियापद बोझ डालता है15 का ही है। ला14 और इल्ला18 के संयुक्त निषेध-अपवाद को अलग सिर्फ़ व्यक्त करता है; पुराने15-परीक्षण में वह हिस्सा था ही नहीं। यह परीक्षण जस का तस सही है।",
+      "primarySources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(65:7:15)"
+      ],
+      "priorFixtureReferences": [
+        {
+          "file": "j28-b-literal.json",
+          "indices": [
+            181,
+            182,
+            183
+          ],
+          "sha256": "ad35596b0042b8f0e754a88529084f8946ee5313cd9f53ddf33648a661649137",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "65:7",
+              "word": 14,
+              "pieces": [
+                {
+                  "anchor": "किसी पर सिर्फ़ उतना",
+                  "text": "सिर्फ़"
+                }
+              ]
+            },
+            {
+              "ref": "65:7",
+              "word": 18,
+              "pieces": [
+                {
+                  "anchor": "किसी पर सिर्फ़ उतना",
+                  "text": "सिर्फ़"
+                }
+              ]
+            },
+            {
+              "ref": "65:7",
+              "word": 19,
+              "pieces": [
+                {
+                  "anchor": "सिर्फ़ उतना बोझ",
+                  "text": "उतना"
+                },
+                {
+                  "anchor": "है जितना उसे दिया",
+                  "text": "जितना"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "j28-b-notes.json",
+          "indices": [
+            72,
+            73
+          ],
+          "sha256": "a81697a4b8c73dac581d75b41fe104289a5a2e8034a22ae5ba8c7c75fe032476",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "65:7",
+              "word": 14,
+              "base": "नहीं",
+              "context": "सिर्फ़",
+              "noteContains": "ला और इल़्ला साथ मिलकर"
+            },
+            {
+              "ref": "65:7",
+              "word": 18,
+              "base": "सिवा / केवल",
+              "context": "सिर्फ़",
+              "noteContains": "उतना और जितना आगे मा"
+            }
+          ]
+        },
+        {
+          "file": "j28-b-reverse.json",
+          "indices": [
+            141
+          ],
+          "sha256": "3e0f43c32be060715b2c3c11fb496a603ac0551f173af355fb0651d25edfe538",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "65:7",
+              "anchor": "किसी पर सिर्फ़ उतना",
+              "text": "सिर्फ़",
+              "word": 18
+            }
+          ]
+        }
+      ],
+      "juz": 28,
+      "finalSourcePath": "/tmp/quran-app-advance/source-vault/easy-hindi/surah-065.json",
+      "sourceFileSha256": "9f92eeb50d7384f78c51832ddd0d8d09376db7b2cc24ee314acf60f6289a4524",
+      "rowSha256": "0f67c4f8d254099d9143bffe3dc795d7553ee45a02a770eaeac29bf6b6509350",
+      "fullAyahEasyRead": "जिसके पास गुंजाइश है अपनी गुंजाइश के मुताबिक़ खर्च करे। और जिस पर उसकी रोज़ी तंग कर दी गई, जो अल्लाह ने उसे दिया है उसी में से वह खर्च करे। अल्लाह किसी पर सिर्फ़ उतना बोझ डालता है जितना उसे दिया है। अल्लाह तंगी के बाद आसानी पैदा कर देगा।",
+      "teacherSummaryRead": "खर्च अपनी हैसियत के अनुसार हो; अल्लाह किसी पर दिए हुए से बाहर का बोझ नहीं डालता।",
+      "readingCompleted": [
+        "canonical Arabic in bounded source view",
+        "all effective popup bases, contexts and notes of this ayah",
+        "Hindi primary/shared ownership in every clause",
+        "summary and relevant contextual notes",
+        "prior independently authored literal/notes/reverse cases",
+        "direct primary morphology or tafsir pages"
+      ]
+    },
+    {
+      "ref": "69:33",
+      "word": 4,
+      "decision": "REPLACE_OBSOLETE_GROUP_EXPECTATION",
+      "oldPieces": [
+        {
+          "anchor": "ईमान नहीं रखता था",
+          "text": "ईमान नहीं रखता था"
+        }
+      ],
+      "expected": {
+        "ref": "69:33",
+        "word": 4,
+        "pieces": [
+          {
+            "anchor": "बेशक वह",
+            "text": "वह"
+          },
+          {
+            "anchor": "ईमान नहीं रखता",
+            "text": "ईमान"
+          },
+          {
+            "anchor": "ईमान नहीं रखता",
+            "text": "रखता"
+          }
+        ]
+      },
+      "partnerWitnesses": [
+        {
+          "ref": "69:33",
+          "word": 3,
+          "pieces": [
+            {
+              "anchor": "ईमान नहीं रखता",
+              "text": "नहीं"
+            }
+          ]
+        },
+        {
+          "ref": "69:33",
+          "word": 2,
+          "pieces": [
+            {
+              "anchor": "बेशक वह",
+              "text": "वह"
+            },
+            {
+              "anchor": "रखता था",
+              "text": "था"
+            }
+          ]
+        }
+      ],
+      "arabic": "كَانَ لَا يُؤْمِنُ",
+      "conclusion": "यूमिनु4 ईमान रखने की वर्तमान/अपूर्ण क्रिया है, ला3 उसका अलग नकार है और कान2 अलग भूतकाल सहायक है। हिंदी वह इन क्रियाओं के समान समझे हुए कर्ता को भी व्यक्त करता है। इसलिए4 के सटीक तीन अंश वह, ईमान, रखता हैं; नहीं3 और था2 के अतिरिक्त स्वतंत्र गवाह पुराने पूरे नकार और भूतकाल वाले वाक्यांश की जाँच बनाए रखते हैं।",
+      "primarySources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(69:33:2)",
+        "https://corpus.quran.com/wordmorphology.jsp?location=(69:33:3)",
+        "https://corpus.quran.com/wordmorphology.jsp?location=(69:33:4)"
+      ],
+      "priorFixtureReferences": [
+        {
+          "file": "j29-root-literal.json",
+          "indices": [
+            598,
+            599,
+            600,
+            601
+          ],
+          "sha256": "09e54312ab98d830bbe4c8c87131654300330abf5e207a051ae6c4c323bf3825",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "69:33",
+              "word": 1,
+              "pieces": [
+                {
+                  "anchor": "बेशक वह",
+                  "text": "बेशक वह"
+                }
+              ]
+            },
+            {
+              "ref": "69:33",
+              "word": 2,
+              "pieces": [
+                {
+                  "anchor": "बेशक वह",
+                  "text": "वह"
+                },
+                {
+                  "anchor": "रखता था",
+                  "text": "था"
+                }
+              ]
+            },
+            {
+              "ref": "69:33",
+              "word": 3,
+              "pieces": [
+                {
+                  "anchor": "ईमान नहीं रखता",
+                  "text": "नहीं"
+                }
+              ]
+            },
+            {
+              "ref": "69:33",
+              "word": 4,
+              "pieces": [
+                {
+                  "anchor": "बेशक वह",
+                  "text": "वह"
+                },
+                {
+                  "anchor": "ईमान नहीं रखता",
+                  "text": "ईमान"
+                },
+                {
+                  "anchor": "ईमान नहीं रखता",
+                  "text": "रखता"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "j29-root-notes.json",
+          "indices": [
+            451,
+            452,
+            453,
+            454
+          ],
+          "sha256": "3c317bdfaa4ce7cd64e134bb602b7ca0c1be38504d7bdee18d1defda3ffeb44f",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "69:33",
+              "word": 1,
+              "base": "बेशक वह",
+              "context": "बेशक वह",
+              "noteContains": "कान और यूमिनु का समझा हुआ कर्ता"
+            },
+            {
+              "ref": "69:33",
+              "word": 2,
+              "base": "वह था",
+              "context": "वह था",
+              "noteContains": "था केवल इस सहायक क्रिया"
+            },
+            {
+              "ref": "69:33",
+              "word": 3,
+              "base": "नहीं",
+              "context": "नहीं",
+              "noteContains": "अगले क्रियापद का अपना मूल अर्थ नहीं"
+            },
+            {
+              "ref": "69:33",
+              "word": 4,
+              "base": "वह ईमान रखता है",
+              "context": "वह ईमान रखता",
+              "noteContains": "भूतकाल का था कान से"
+            }
+          ]
+        },
+        {
+          "file": "j29-root-reverse.json",
+          "indices": [
+            671,
+            673,
+            674,
+            675
+          ],
+          "sha256": "749ce6ec346ace043bea99288814a4af675e0c46c00ae495654850b8102a4bf3",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "69:33",
+              "anchor": "बेशक वह",
+              "text": "वह",
+              "word": 1
+            },
+            {
+              "ref": "69:33",
+              "anchor": "ईमान नहीं रखता",
+              "text": "नहीं",
+              "word": 3
+            },
+            {
+              "ref": "69:33",
+              "anchor": "ईमान नहीं रखता",
+              "text": "रखता",
+              "word": 4
+            },
+            {
+              "ref": "69:33",
+              "anchor": "रखता था",
+              "text": "था",
+              "word": 2
+            }
+          ]
+        }
+      ],
+      "juz": 29,
+      "finalSourcePath": "/tmp/quran-app-advance/source-vault/easy-hindi/surah-069.json",
+      "sourceFileSha256": "1104f741e65c1d561cd17082dca3e2095c2aa967a40739665ef10a57c0a81a17",
+      "rowSha256": "bb273bd01dd9b35106fd96ee972f0669edc22d5a790e54ca39625108b313a5bd",
+      "fullAyahEasyRead": "बेशक वह महान अल्लाह पर ईमान नहीं रखता था,",
+      "teacherSummaryRead": "वह महान अल्लाह पर ईमान नहीं रखता था।",
+      "readingCompleted": [
+        "canonical Arabic in bounded source view",
+        "all effective popup bases, contexts and notes of this ayah",
+        "Hindi primary/shared ownership in every clause",
+        "summary and relevant contextual notes",
+        "prior independently authored literal/notes/reverse cases",
+        "direct primary morphology or tafsir pages"
+      ]
+    },
+    {
+      "ref": "74:45",
+      "word": 2,
+      "decision": "REPLACE_OBSOLETE_GROUP_EXPECTATION",
+      "oldPieces": [
+        {
+          "anchor": "और हम",
+          "text": "हम"
+        },
+        {
+          "anchor": "बेबुनियाद बातों में",
+          "text": "बेबुनियाद बातों में"
+        },
+        {
+          "anchor": "साथ पड़ते थे",
+          "text": "पड़ते थे"
+        }
+      ],
+      "expected": {
+        "ref": "74:45",
+        "word": 2,
+        "pieces": [
+          {
+            "anchor": "और हम",
+            "text": "हम"
+          },
+          {
+            "anchor": "बेबुनियाद बातों में",
+            "text": "बेबुनियाद बातों में"
+          },
+          {
+            "anchor": "साथ पड़ते थे",
+            "text": "पड़ते"
+          }
+        ]
+      },
+      "partnerWitnesses": [
+        {
+          "ref": "74:45",
+          "word": 1,
+          "pieces": [
+            {
+              "anchor": "और हम",
+              "text": "और हम"
+            },
+            {
+              "anchor": "साथ पड़ते थे",
+              "text": "थे"
+            }
+          ]
+        },
+        {
+          "ref": "74:45",
+          "word": 3,
+          "pieces": [
+            {
+              "anchor": "पड़ने वालों के साथ",
+              "text": "के साथ"
+            }
+          ]
+        },
+        {
+          "ref": "74:45",
+          "word": 4,
+          "pieces": [
+            {
+              "anchor": "बेबुनियाद बातों में पड़ने वालों",
+              "text": "बेबुनियाद बातों में पड़ने वालों"
+            }
+          ]
+        }
+      ],
+      "arabic": "وَكُنَّا نَخُوضُ مَعَ الْخَائِضِينَ",
+      "conclusion": "वकुन्ना1 में और, हम और भूतकाल की सहायक क्रिया हैं। नख़ूदु2 हम कर्ता के साथ बातों में उतरने/पड़ने की वर्तमान-अपूर्ण क्रिया है। इब्न कसीर का बिना जाने बातों में पड़ने वाला संदर्भ बेबुनियाद बातों में को क्रिया2 और उसी काम में लगे लोगों4 का साझा अर्थ बनाता है। थे केवल1 से आता है, के साथ केवलमअ3 से। पुराने2-परीक्षण से केवल थे हटे;1 का अलग गवाह उसे तथा साझा हम को रखे।3/4 के गवाह पूरे मुहावरे और साथ वालों का अर्थ भी स्पष्ट जाँचते हैं।",
+      "primarySources": [
+        "https://corpus.quran.com/wordmorphology.jsp?location=(74:45:1)",
+        "https://corpus.quran.com/wordmorphology.jsp?location=(74:45:2)",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura74-aya45.html"
+      ],
+      "priorFixtureReferences": [
+        {
+          "file": "j29-b-literal.json",
+          "indices": [
+            80
+          ],
+          "sha256": "c9967651cab5547ecc433447e064f47df2613a985a5f8a3d8a78ae70edf60711",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "74:45",
+              "word": 2,
+              "pieces": [
+                {
+                  "anchor": "और हम बेबुनियाद",
+                  "text": "हम"
+                },
+                {
+                  "anchor": "बेबुनियाद बातों में",
+                  "text": "बेबुनियाद बातों में"
+                },
+                {
+                  "anchor": "के साथ पड़ते थे",
+                  "text": "पड़ते"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "j29-b-notes.json",
+          "indices": [
+            58
+          ],
+          "sha256": "65825168558537efb7af4903ae673348832dfc728d6bf3d49045d8c95c7aa616",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "74:45",
+              "word": 2,
+              "base": "हम उलझते / पड़ते हैं",
+              "context": "हम बेबुनियाद बातों में पड़ते",
+              "noteContains": "थे अलग"
+            }
+          ]
+        },
+        {
+          "file": "j29-b-reverse.json",
+          "indices": [
+            68,
+            69,
+            70
+          ],
+          "sha256": "fc2d946e9f3db66d6eb09f4208d87c7c509c6dd054f2f65ee65305d4e78da7ad",
+          "indexConvention": "zero-based",
+          "cases": [
+            {
+              "ref": "74:45",
+              "word": 1,
+              "anchor": "के साथ पड़ते थे",
+              "text": "थे"
+            },
+            {
+              "ref": "74:45",
+              "word": 4,
+              "anchor": "बेबुनियाद बातों में पड़ने वालों",
+              "text": "में"
+            },
+            {
+              "ref": "74:45",
+              "word": 3,
+              "anchor": "पड़ने वालों के साथ",
+              "text": "के साथ"
+            }
+          ]
+        }
+      ],
+      "juz": 29,
+      "finalSourcePath": "/tmp/quran-app-advance/source-vault/easy-hindi/surah-074.json",
+      "sourceFileSha256": "0205489a4d5c5bed7128b752187bf91264426b06bc8127db7fac08b2fcc1358d",
+      "rowSha256": "19e8921bf6a9ccadf23fcdf4d171efd02ab32410f2799667c1252e8bebeae983",
+      "fullAyahEasyRead": "और हम बेबुनियाद बातों में पड़ने वालों के साथ पड़ते थे।",
+      "teacherSummaryRead": "वे बेबुनियाद बातों में पड़ने वालों का साथ देते थे।",
+      "readingCompleted": [
+        "canonical Arabic in bounded source view",
+        "all effective popup bases, contexts and notes of this ayah",
+        "Hindi primary/shared ownership in every clause",
+        "summary and relevant contextual notes",
+        "prior independently authored literal/notes/reverse cases",
+        "direct primary morphology or tafsir pages"
+      ]
+    }
+  ],
+  "proposedJavaAssertions": [
+    "o(58,22,25,p(\"जिनके दिलों\")),",
+    "o(58,22,34,p(\"जिनके नीचे\")),",
+    "o(62,8,18,p(\"जो तुम करते थे\",\"तुम करते\")),",
+    "o(62,8,17,p(\"जो तुम करते थे\",\"तुम\"),p(\"जो तुम करते थे\",\"थे\")),",
+    "o(65,7,15,p(\"बोझ डालता है\")),",
+    "o(69,33,4,p(\"बेशक वह\",\"वह\"),p(\"ईमान नहीं रखता\",\"ईमान\"),p(\"ईमान नहीं रखता\",\"रखता\")),",
+    "o(69,33,3,p(\"ईमान नहीं रखता\",\"नहीं\")),",
+    "o(69,33,2,p(\"बेशक वह\",\"वह\"),p(\"रखता था\",\"था\")),",
+    "o(74,45,2,p(\"और हम\",\"हम\"),p(\"बेबुनियाद बातों में\"),p(\"साथ पड़ते थे\",\"पड़ते\")),",
+    "o(74,45,1,p(\"और हम\"),p(\"साथ पड़ते थे\",\"थे\")),",
+    "o(74,45,3,p(\"पड़ने वालों के साथ\",\"के साथ\")),",
+    "o(74,45,4,p(\"बेबुनियाद बातों में पड़ने वालों\"))"
+  ],
+  "pendingSemanticIssues": []
+}

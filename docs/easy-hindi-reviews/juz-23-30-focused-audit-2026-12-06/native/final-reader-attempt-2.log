@@ -1,0 +1,210 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for audit:arabic-hit-test:jar:1
+[WARNING] 'dependencies.dependency.systemPath' for androidx.test:monitor:jar should not point at files within the project directory, ${project.basedir}/libs/monitor.jar will be unresolvable by dependent projects @ line 15, column 138
+[WARNING] 'dependencies.dependency.systemPath' for androidx.test.espresso:espresso-idling-resource:jar should not point at files within the project directory, ${project.basedir}/libs/idling.jar will be unresolvable by dependent projects @ line 16, column 164
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] -----------------------< audit:arabic-hit-test >------------------------
+[INFO] Building arabic-hit-test 1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ arabic-hit-test ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory /tmp/quran-native-final82/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ arabic-hit-test ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ arabic-hit-test ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory /tmp/quran-native-final82/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ arabic-hit-test ---
+[INFO] Recompiling the module because of changed source code.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 31 source files with javac [debug target 17] to target/test-classes
+[WARNING] system modules path not set in conjunction with -source 17
+[INFO] /tmp/quran-native-final82/src/test/java/com/aaris/quran/Glass.java: Some input files use or override a deprecated API.
+[INFO] /tmp/quran-native-final82/src/test/java/com/aaris/quran/Glass.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ arabic-hit-test ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.aaris.quran.ReaderHitTest
+Native Android reader at 360 px checked 151 ayahs, 2,657 exact Arabic body touch targets, 8 opening touch targets, 5,848 Hindi touch targets, and 176 group member meanings
+Native Android reader at 360 px checked 170 ayahs, 2,693 exact Arabic body touch targets, 4 opening touch targets, 5,850 Hindi touch targets, and 169 group member meanings
+Native Android reader at 510 px checked 151 ayahs, 2,657 exact Arabic body touch targets, 8 opening touch targets, 5,848 Hindi touch targets, and 176 group member meanings
+Native Android reader at 510 px checked 170 ayahs, 2,693 exact Arabic body touch targets, 4 opening touch targets, 5,850 Hindi touch targets, and 169 group member meanings
+Native Android reader at 360 px checked 902 ayahs, 10,249 exact Arabic body touch targets, 36 opening touch targets, 21,485 Hindi touch targets, and 159 group member meanings
+Native Android reader at 510 px checked 902 ayahs, 10,249 exact Arabic body touch targets, 36 opening touch targets, 21,485 Hindi touch targets, and 159 group member meanings
+Independent Para 4 base and context examples checked: 11
+Independent literal phrase oracles at 510 px checked: 11
+Independent literal phrase oracles at 510 px checked: 55
+Native Android reader at 510 px checked 110 ayahs, 2,503 exact Arabic body touch targets, 4 opening touch targets, 5,436 Hindi touch targets, and 1 group member meanings
+Native Android reader at 360 px checked 110 ayahs, 2,503 exact Arabic body touch targets, 4 opening touch targets, 5,436 Hindi touch targets, and 1 group member meanings
+Native Android reader at 360 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,361 Hindi touch targets, and 5 group member meanings
+Independent literal phrase oracles at 510 px checked: 2
+Native Android reader at 360 px checked 142 ayahs, 2,566 exact Arabic body touch targets, 4 opening touch targets, 5,591 Hindi touch targets, and 5 group member meanings
+Native Android reader at 510 px checked 142 ayahs, 2,566 exact Arabic body touch targets, 4 opening touch targets, 5,591 Hindi touch targets, and 5 group member meanings
+Independent literal phrase oracles at 510 px checked: 118
+Starting para 19 at 360 px: 25:21 through 27:55
+Native Android reader at 360 px checked 339 ayahs, 2,611 exact Arabic body touch targets, 8 opening touch targets, 5,608 Hindi touch targets, and 31 group member meanings
+All 5,608 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 19 at 510 px: 25:21 through 27:55
+Native Android reader at 510 px checked 339 ayahs, 2,611 exact Arabic body touch targets, 8 opening touch targets, 5,608 Hindi touch targets, and 31 group member meanings
+All 5,608 Hindi targets also passed expanded-clause taps at 510 px
+Native Android reader at 360 px checked 185 ayahs, 2,684 exact Arabic body touch targets, 8 opening touch targets, 5,734 Hindi touch targets, and 30 group member meanings
+Native Android reader at 360 px checked 269 ayahs, 2,747 exact Arabic body touch targets, 8 opening touch targets, 5,882 Hindi touch targets, and 42 group member meanings
+Native Android reader at 510 px checked 185 ayahs, 2,684 exact Arabic body touch targets, 8 opening touch targets, 5,734 Hindi touch targets, and 30 group member meanings
+Native Android reader at 510 px checked 269 ayahs, 2,747 exact Arabic body touch targets, 8 opening touch targets, 5,882 Hindi touch targets, and 42 group member meanings
+Native Android reader at 360 px checked 3,022 ayahs, 28,317 exact Arabic body touch targets, 348 opening touch targets, 0 Hindi touch targets, and 191 group member meanings
+Independent contextual note/base oracles checked: 20
+Starting para 28 at 360 px: 58:1 through 66:12
+Native Android reader at 360 px checked 137 ayahs, 2,618 exact Arabic body touch targets, 36 opening touch targets, 5,826 Hindi touch targets, and 0 group member meanings
+All 5,826 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 28 at 510 px: 58:1 through 66:12
+Native Android reader at 510 px checked 137 ayahs, 2,618 exact Arabic body touch targets, 36 opening touch targets, 5,826 Hindi touch targets, and 0 group member meanings
+All 5,826 Hindi targets also passed expanded-clause taps at 510 px
+Independent literal phrase oracles at 360 px checked: 6021
+Independent literal phrase oracles at 510 px checked: 6021
+Native Android reader at 510 px checked 2,185 ayahs, 28,532 exact Arabic body touch targets, 80 opening touch targets, 0 Hindi touch targets, and 744 group member meanings
+Native Android reader at 510 px checked 3,022 ayahs, 28,317 exact Arabic body touch targets, 348 opening touch targets, 0 Hindi touch targets, and 191 group member meanings
+Independent literal phrase oracles at 510 px checked: 12
+Native Android reader at 360 px checked 127 ayahs, 2,389 exact Arabic body touch targets, 0 opening touch targets, 5,347 Hindi touch targets, and 79 group member meanings
+Native Android reader at 510 px checked 127 ayahs, 2,389 exact Arabic body touch targets, 0 opening touch targets, 5,347 Hindi touch targets, and 79 group member meanings
+Independent literal phrase oracles at 510 px checked: 33
+Independent literal phrase oracles at 510 px checked: 85
+Independent Bismillah checks: 5 surah openings, 20 width/layout instances, 80 Arabic taps, 340 fresh Hindi tap/hold checks, 80 shared jo/hai checks; both widths and both layouts
+Independent literal phrase oracles at 510 px checked: 20
+Independent literal phrase oracles at 510 px checked: 26
+Starting para 30 at 360 px: 78:1 through 114:6
+Native Android reader at 360 px checked 564 ayahs, 2,308 exact Arabic body touch targets, 148 opening touch targets, 5,624 Hindi touch targets, and 0 group member meanings
+All 5,624 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 30 at 510 px: 78:1 through 114:6
+Native Android reader at 510 px checked 564 ayahs, 2,308 exact Arabic body touch targets, 148 opening touch targets, 5,624 Hindi touch targets, and 0 group member meanings
+All 5,624 Hindi targets also passed expanded-clause taps at 510 px
+Native Android reader at 510 px checked 111 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,504 Hindi touch targets, and 10 group member meanings
+Native Android reader at 360 px checked 111 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,504 Hindi touch targets, and 10 group member meanings
+Independent literal phrase oracles at 510 px checked: 17
+Native Android reader at 360 px checked 178 ayahs, 2,582 exact Arabic body touch targets, 16 opening touch targets, 5,452 Hindi touch targets, and 6 group member meanings
+Native Android reader at 360 px checked 169 ayahs, 2,638 exact Arabic body touch targets, 12 opening touch targets, 5,510 Hindi touch targets, and 4 group member meanings
+Native Android reader at 510 px checked 178 ayahs, 2,582 exact Arabic body touch targets, 16 opening touch targets, 5,452 Hindi touch targets, and 6 group member meanings
+Native Android reader at 510 px checked 169 ayahs, 2,638 exact Arabic body touch targets, 12 opening touch targets, 5,510 Hindi touch targets, and 4 group member meanings
+Independent literal phrase oracles at 510 px checked: 35
+Native Android reader at 510 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,361 Hindi touch targets, and 5 group member meanings
+Independent literal phrase oracles at 510 px checked: 74
+Independent literal phrase oracles at 510 px checked: 17
+Independent visible base/context/note cases at both widths: 83
+Independent literal phrase oracles at 510 px checked: 2
+Independent Para 6 base and context examples checked: 6
+Native Android reader at 510 px checked 124 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,393 Hindi touch targets, and 6 group member meanings
+Native Android reader at 360 px checked 124 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,393 Hindi touch targets, and 6 group member meanings
+Starting para 20 at 360 px: 27:56 through 29:45
+Native Android reader at 360 px checked 171 ayahs, 2,554 exact Arabic body touch targets, 8 opening touch targets, 5,328 Hindi touch targets, and 44 group member meanings
+All 5,328 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 20 at 510 px: 27:56 through 29:45
+Native Android reader at 510 px checked 171 ayahs, 2,554 exact Arabic body touch targets, 8 opening touch targets, 5,328 Hindi touch targets, and 44 group member meanings
+All 5,328 Hindi targets also passed expanded-clause taps at 510 px
+Starting para 25 at 360 px: 41:47 through 45:37
+Native Android reader at 360 px checked 246 ayahs, 2,668 exact Arabic body touch targets, 16 opening touch targets, 5,747 Hindi touch targets, and 4 group member meanings
+All 5,747 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 25 at 510 px: 41:47 through 45:37
+Native Android reader at 510 px checked 246 ayahs, 2,668 exact Arabic body touch targets, 16 opening touch targets, 5,747 Hindi touch targets, and 4 group member meanings
+All 5,747 Hindi targets also passed expanded-clause taps at 510 px
+Native Android reader at 360 px checked 154 ayahs, 2,614 exact Arabic body touch targets, 8 opening touch targets, 5,747 Hindi touch targets, and 51 group member meanings
+Native Android reader at 360 px checked 227 ayahs, 2,499 exact Arabic body touch targets, 8 opening touch targets, 5,621 Hindi touch targets, and 38 group member meanings
+Native Android reader at 510 px checked 154 ayahs, 2,614 exact Arabic body touch targets, 8 opening touch targets, 5,747 Hindi touch targets, and 51 group member meanings
+Native Android reader at 510 px checked 227 ayahs, 2,499 exact Arabic body touch targets, 8 opening touch targets, 5,621 Hindi touch targets, and 38 group member meanings
+Independent Para 3 base and context examples checked: 5
+Native Android reader at 510 px checked 126 ayahs, 2,622 exact Arabic body touch targets, 4 opening touch targets, 5,720 Hindi touch targets, and 6 group member meanings
+Native Android reader at 360 px checked 126 ayahs, 2,622 exact Arabic body touch targets, 4 opening touch targets, 5,720 Hindi touch targets, and 6 group member meanings
+Native Android reader at 360 px checked 149 ayahs, 2,774 exact Arabic body touch targets, 4 opening touch targets, 6,040 Hindi touch targets, and 18 group member meanings
+Native Android reader at 510 px checked 149 ayahs, 2,774 exact Arabic body touch targets, 4 opening touch targets, 6,040 Hindi touch targets, and 18 group member meanings
+Independent Juz23–24 reverse fixtures at 360 px: 2 cases, 12 fresh tap/hold checks in both layouts
+Independent Juz23–24 reverse fixtures at 510 px: 2 cases, 12 fresh tap/hold checks in both layouts
+Starting para 23 at 360 px: 36:28 through 39:31
+Native Android reader at 360 px checked 357 ayahs, 2,628 exact Arabic body touch targets, 12 opening touch targets, 5,655 Hindi touch targets, and 63 group member meanings
+All 5,655 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 23 at 510 px: 36:28 through 39:31
+Native Android reader at 510 px checked 357 ayahs, 2,628 exact Arabic body touch targets, 12 opening touch targets, 5,655 Hindi touch targets, and 63 group member meanings
+All 5,655 Hindi targets also passed expanded-clause taps at 510 px
+Starting para 27 at 360 px: 51:31 through 57:29
+Native Android reader at 360 px checked 399 ayahs, 2,528 exact Arabic body touch targets, 24 opening touch targets, 5,811 Hindi touch targets, and 0 group member meanings
+All 5,811 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 27 at 510 px: 51:31 through 57:29
+Native Android reader at 510 px checked 399 ayahs, 2,528 exact Arabic body touch targets, 24 opening touch targets, 5,811 Hindi touch targets, and 0 group member meanings
+All 5,811 Hindi targets also passed expanded-clause taps at 510 px
+Independent literal phrase oracles at 510 px checked: 39
+Native Android reader at 360 px checked 159 ayahs, 2,487 exact Arabic body touch targets, 4 opening touch targets, 5,487 Hindi touch targets, and 37 group member meanings
+Native Android reader at 510 px checked 159 ayahs, 2,487 exact Arabic body touch targets, 4 opening touch targets, 5,487 Hindi touch targets, and 37 group member meanings
+Independent literal phrase oracles at 510 px checked: 89
+Independent literal phrase oracles at 510 px checked: 86
+Native Android reader at 510 px checked 1,327 ayahs, 25,527 exact Arabic body touch targets, 28 opening touch targets, 0 Hindi touch targets, and 169 group member meanings
+Starting para 29 at 360 px: 67:1 through 77:50
+Native Android reader at 360 px checked 431 ayahs, 2,661 exact Arabic body touch targets, 44 opening touch targets, 5,877 Hindi touch targets, and 0 group member meanings
+All 5,877 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 29 at 510 px: 67:1 through 77:50
+Native Android reader at 510 px checked 431 ayahs, 2,661 exact Arabic body touch targets, 44 opening touch targets, 5,877 Hindi touch targets, and 0 group member meanings
+All 5,877 Hindi targets also passed expanded-clause taps at 510 px
+Native Android reader at 510 px checked 131 ayahs, 2,506 exact Arabic body touch targets, 4 opening touch targets, 5,531 Hindi touch targets, and 2 group member meanings
+Native Android reader at 360 px checked 131 ayahs, 2,506 exact Arabic body touch targets, 4 opening touch targets, 5,531 Hindi touch targets, and 2 group member meanings
+Independent visible base/context/note cases at both widths: 3406
+Starting para 26 at 360 px: 46:1 through 51:30
+Native Android reader at 360 px checked 195 ayahs, 2,612 exact Arabic body touch targets, 24 opening touch targets, 5,786 Hindi touch targets, and 0 group member meanings
+All 5,786 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 26 at 510 px: 46:1 through 51:30
+Native Android reader at 510 px checked 195 ayahs, 2,612 exact Arabic body touch targets, 24 opening touch targets, 5,786 Hindi touch targets, and 0 group member meanings
+All 5,786 Hindi targets also passed expanded-clause taps at 510 px
+Starting para 24 at 360 px: 39:32 through 41:46
+Native Android reader at 360 px checked 175 ayahs, 2,520 exact Arabic body touch targets, 8 opening touch targets, 5,302 Hindi touch targets, and 70 group member meanings
+All 5,302 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 24 at 510 px: 39:32 through 41:46
+Native Android reader at 510 px checked 175 ayahs, 2,520 exact Arabic body touch targets, 8 opening touch targets, 5,302 Hindi touch targets, and 70 group member meanings
+All 5,302 Hindi targets also passed expanded-clause taps at 510 px
+Starting para 17 at 360 px: 21:1 through 22:78
+Native Android reader at 360 px checked 190 ayahs, 2,443 exact Arabic body touch targets, 8 opening touch targets, 5,081 Hindi touch targets, and 54 group member meanings
+All 5,081 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 17 at 510 px: 21:1 through 22:78
+Native Android reader at 510 px checked 190 ayahs, 2,443 exact Arabic body touch targets, 8 opening touch targets, 5,081 Hindi touch targets, and 54 group member meanings
+All 5,081 Hindi targets also passed expanded-clause taps at 510 px
+Independent literal phrase oracles at 510 px checked: 113
+Independent Bismillah checks: 48 surah openings, 192 width/layout instances, 768 Arabic taps, 3264 fresh Hindi tap/hold checks, 768 shared jo/hai checks; both widths and both layouts
+Independent para 17–20 literals at 360 px: 1464 Arabic selections, 13512 Hindi tap/hold checks in both layouts
+Independently specified Hindi-to-Arabic targets at 360 px: 2796 tap/hold checks in both layouts
+Independent para 17–20 literals at 510 px: 1464 Arabic selections, 13512 Hindi tap/hold checks in both layouts
+Independently specified Hindi-to-Arabic targets at 510 px: 2796 tap/hold checks in both layouts
+Independent literal phrase oracles at 360 px checked: 443
+Independent literal phrase oracles at 510 px checked: 443
+Independent literal phrase oracles at 510 px checked: 18
+Starting para 18 at 360 px: 23:1 through 25:20
+Native Android reader at 360 px checked 202 ayahs, 2,641 exact Arabic body touch targets, 12 opening touch targets, 5,468 Hindi touch targets, and 30 group member meanings
+All 5,468 Hindi targets also passed expanded-clause taps at 360 px
+Starting para 18 at 510 px: 23:1 through 25:20
+Native Android reader at 510 px checked 202 ayahs, 2,641 exact Arabic body touch targets, 12 opening touch targets, 5,468 Hindi touch targets, and 30 group member meanings
+All 5,468 Hindi targets also passed expanded-clause taps at 510 px
+Independent literal phrase oracles at 510 px checked: 25
+Independent literal phrase oracles at 510 px checked: 66
+Independent Para 5 visible meaning/note examples checked: 71
+Independent Juz23–30 reverse fixtures at 360 px: 4714 cases, 20624 fresh tap/hold checks in both layouts
+Independent Juz23–30 reverse fixtures at 510 px: 4714 cases, 20624 fresh tap/hold checks in both layouts
+[INFO] Tests run: 82, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 737.2 s -- in com.aaris.quran.ReaderHitTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 82, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  12:21 min
+[INFO] Finished at: 2026-12-06T07:28:21+05:30
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,659 @@
+{
+  "format": 1,
+  "baselineCommit": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "simulation": {
+    "engine": "Robolectric 4.16.1 native text and graphics",
+    "sdk": 35,
+    "widthsPx": [
+      360,
+      510
+    ],
+    "font": "Bundled AmiriQuran.ttf",
+    "input": "Production Java reader classes and packaged offline Hindi assets"
+  },
+  "baselineRegression": {
+    "status": "passed",
+    "tests": 61,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 311.883,
+    "dataStage": "Frozen baseline Hindi assets with corrected all-Quran Hindi hit route",
+    "coverage": "All pre-existing reader tests plus exact 36:28 tap/hold and 48 short-surah opening checks",
+    "evidence": [
+      "baseline-regression-verification.json",
+      "baseline-regression.log",
+      "baseline-regression.xml"
+    ],
+    "limits": "Prior unlinked bridge spans retain their existing behavior; their text is not claimed tappable or newly semantically reviewed."
+  },
+  "routeRegression": {
+    "status": "passed",
+    "negativeControl": "Original route selects Q:36:28:W:10 when touching से in आसमान से instead of Q:36:28:W:9",
+    "fixedChecks": "Tap and hold in collapsed and expanded layouts at 360 and 510 px",
+    "evidence": [
+      "reader-route-verification.json",
+      "old-route-negative-control.log",
+      "fixed-route-bismillah.log"
+    ]
+  },
+  "shortSurahBismillah": {
+    "status": "passed",
+    "surahRange": [
+      67,
+      114
+    ],
+    "surahOpenings": 48,
+    "arabicWordsPerOpening": 4,
+    "widthsPx": [
+      360,
+      510
+    ],
+    "checks": "Exact opening IDs, individual meanings and notes, precise Hindi highlight, every Hindi token, and hold selection",
+    "evidence": "fixed-route-bismillah.log"
+  },
+  "focusedJuz": [
+    {
+      "juz": 23,
+      "status": "passed",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 25.457,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "countsPerWidth": {
+        "ayahs": 357,
+        "arabicBodyWords": 2628,
+        "openingWords": 12,
+        "hindiTokenTouches": 5655,
+        "individualGroupMemberMeanings": 63
+      },
+      "visibleNoteFixtures": 34,
+      "inputsUnchangedDuringRun": true,
+      "executedSourcesMatch": true,
+      "evidence": [
+        "juz-23-verification.json",
+        "juz-23.log",
+        "juz-23.xml"
+      ]
+    },
+    {
+      "juz": 24,
+      "status": "passed",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 111.68,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "countsPerWidth": {
+        "ayahs": 175,
+        "arabicBodyWords": 2520,
+        "openingWords": 8,
+        "hindiTargetsPerLayout": 5302,
+        "hindiGesturesAcrossCollapsedAndExpanded": 10604,
+        "individualGroupMemberMeanings": 70
+      },
+      "visibleNoteFixtures": 83,
+      "includedUpstreamIntegrationMethods": 6,
+      "inputsUnchangedDuringRun": true,
+      "executedSourcesMatch": true,
+      "evidence": [
+        "juz-24-verification.json",
+        "juz-24.log",
+        "juz-24.xml"
+      ]
+    },
+    {
+      "juz": 25,
+      "status": "passed",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 34.819,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "countsPerWidth": {
+        "ayahs": 246,
+        "arabicBodyWords": 2668,
+        "openingWords": 16,
+        "hindiTargetsPerLayout": 5747,
+        "hindiGesturesAcrossCollapsedAndExpanded": 11494,
+        "individualGroupMemberMeanings": 4
+      },
+      "visibleNoteFixtures": 179,
+      "independentReverseFixtures": 29,
+      "independentReverseGesturesPerWidth": 136,
+      "inputsUnchangedDuringRun": true,
+      "executedSourcesMatch": true,
+      "evidence": [
+        "juz-25-verification.json",
+        "juz-25.log",
+        "juz-25.xml"
+      ]
+    },
+    {
+      "juz": 26,
+      "status": "passed",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 45.856,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "countsPerWidth": {
+        "ayahs": 195,
+        "arabicBodyWords": 2612,
+        "openingWords": 24,
+        "hindiTargetsPerLayout": 5786,
+        "hindiGesturesAcrossCollapsedAndExpanded": 11572,
+        "individualGroupMemberMeanings": 0
+      },
+      "visibleNoteFixtures": 345,
+      "independentReverseFixtures": 325,
+      "independentReverseGesturesPerWidth": 1368,
+      "inputsUnchangedDuringRun": true,
+      "executedSourcesMatch": true,
+      "evidence": [
+        "juz-26-verification.json",
+        "juz-26.log",
+        "juz-26.xml"
+      ],
+      "successfulAttempt": 2,
+      "priorAttempts": [
+        {
+          "attempt": 1,
+          "status": "failed",
+          "tests": 3,
+          "failures": 1,
+          "errors": 0,
+          "skipped": 0,
+          "seconds": 39.901,
+          "failedMethod": "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+          "passedMethods": [
+            "productionTapsForEveryJuzTwentySixWord",
+            "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths"
+          ],
+          "failure": "47:2 reverse anchor सच है, अल्लाह ने उनसे crossed the source clause boundary and was absent with the expanded-layout line break.",
+          "correction": "Anchor changed to clause-local अल्लाह ने उनसे; expected fragment अल्लाह and Arabic word14 unchanged.",
+          "testAssertionsChanged": false,
+          "inputsUnchangedDuringRun": true,
+          "changedInputsBeforeSuccessfulRerun": [
+            "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/reverse-cases.json"
+          ],
+          "originalReceiptSha256": "59e412864e33f2f6a49f6788044971bf283c2fe4c7f6e769d5c4512f237e35bc"
+        }
+      ],
+      "anchorCorrectionEvidence": "juz-26-reverse-anchor-check.json"
+    },
+    {
+      "juz": 27,
+      "status": "passed",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 62.657,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "countsPerWidth": {
+        "ayahs": 399,
+        "arabicBodyWords": 2528,
+        "openingWords": 24,
+        "hindiTargetsPerLayout": 5811,
+        "hindiGesturesAcrossCollapsedAndExpanded": 11622,
+        "individualGroupMemberMeanings": 0
+      },
+      "visibleNoteFixtures": 640,
+      "independentReverseFixtures": 840,
+      "independentReverseGesturesPerWidth": 3828,
+      "inputsUnchangedDuringRun": true,
+      "executedSourcesMatch": true,
+      "evidence": [
+        "juz-27-verification.json",
+        "juz-27.log",
+        "juz-27.xml"
+      ]
+    },
+    {
+      "juz": 28,
+      "status": "passed",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 81.543,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "countsPerWidth": {
+        "ayahs": 137,
+        "arabicBodyWords": 2618,
+        "openingWords": 36,
+        "hindiTargetsPerLayout": 5826,
+        "hindiGesturesAcrossCollapsedAndExpanded": 11652,
+        "individualGroupMemberMeanings": 0
+      },
+      "visibleNoteFixtures": 1160,
+      "independentReverseFixtures": 1661,
+      "independentReverseGesturesPerWidth": 7536,
+      "inputsUnchangedDuringRun": true,
+      "executedSourcesMatch": true,
+      "evidence": [
+        "juz-28-verification.json",
+        "juz-28.log",
+        "juz-28.xml",
+        "juz-28-input-hashes.json"
+      ],
+      "successfulAttempt": 2,
+      "priorAttempts": [
+        {
+          "attempt": 1,
+          "status": "failed",
+          "tests": 3,
+          "failures": 1,
+          "errors": 0,
+          "skipped": 0,
+          "seconds": 68.571,
+          "failedMethod": "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+          "passedMethods": [
+            "productionTapsForEveryJuzTwentyEightWord",
+            "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths"
+          ],
+          "failure": "66:1 reverse anchor बेहद रहम करने वाला है occurs in both the opening Bismillah and body in the same TextView, at offsets35 and205.",
+          "correction": "Anchor changed to बहुत माफ़ करने वाला, बेहद रहम करने वाला है; expected fragment है and Arabic body word14 unchanged. Existing Python preflight now includes the opening.",
+          "testAssertionsChanged": false,
+          "sourceAndRuntimeChanged": false,
+          "inputsUnchangedDuringRun": true,
+          "changedInputsBeforeSuccessfulRerun": [
+            "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/reverse-cases.json"
+          ],
+          "originalReceiptSha256": "8e16524dae598d62da8b42c948025e838337192c1a2c4ec0b8a2c622aa256a8e",
+          "evidence": [
+            "juz-28-attempt-1-failed/verification.json",
+            "juz-28-attempt-1-failed/before-inputs.json",
+            "juz-28-attempt-1-failed/native.log",
+            "juz-28-attempt-1-failed/native.xml",
+            "juz-28-attempt-1-failed/failure.json",
+            "juz-28-attempt-1-failed/sha256.json"
+          ]
+        }
+      ],
+      "anchorCorrectionEvidence": "juz-28-reverse-anchor-check.json"
+    },
+    {
+      "juz": 29,
+      "status": "passed",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 116.771,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "countsPerWidth": {
+        "ayahs": 431,
+        "arabicBodyWords": 2661,
+        "openingWords": 44,
+        "hindiTargetsPerLayout": 5877,
+        "hindiGesturesAcrossCollapsedAndExpanded": 11754,
+        "individualGroupMemberMeanings": 0
+      },
+      "visibleNoteFixtures": 2213,
+      "independentReverseFixtures": 3020,
+      "independentReverseGesturesPerWidth": 13664,
+      "inputsUnchangedDuringRun": true,
+      "executedSourcesMatch": true,
+      "evidence": [
+        "juz-29-verification.json",
+        "juz-29.log",
+        "juz-29.xml",
+        "juz-29-input-hashes.json"
+      ],
+      "capturedInputCount": 122
+    },
+    {
+      "juz": 30,
+      "status": "passed",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 153.161,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "countsPerWidth": {
+        "ayahs": 564,
+        "arabicBodyWords": 2308,
+        "openingWords": 148,
+        "hindiTargetsPerLayout": 5624,
+        "hindiGesturesAcrossCollapsedAndExpanded": 11248,
+        "individualGroupMemberMeanings": 0
+      },
+      "visibleNoteFixtures": 3406,
+      "independentReverseFixtures": 4714,
+      "independentReverseGesturesPerWidth": 20624,
+      "inputsUnchangedDuringRun": true,
+      "executedSourcesMatch": true,
+      "evidence": [
+        "juz-30-verification.json",
+        "juz-30.log",
+        "juz-30.xml",
+        "juz-30-input-hashes.json",
+        "juz-30-executed-copies.json"
+      ],
+      "capturedInputCount": 122
+    }
+  ],
+  "finalFullSuite": {
+    "status": "passed",
+    "tests": 82,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 737.192,
+    "sdk": 35,
+    "widthsPx": [
+      360,
+      510
+    ],
+    "all82DistinctCurrentMethodNamesExecuted": true,
+    "runtimeAndFixtureInputCount": 130,
+    "inputsUnchangedDuringRun": true,
+    "executedProductionCopyCount": 30,
+    "allExecutedCopiesTestAndPomMatch": true,
+    "executedTestSha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b",
+    "juz23To30": [
+      {
+        "juz": 23,
+        "method": "productionTapsForEveryJuzTwentyThreeWord",
+        "ayahs": 357,
+        "bodyWords": 2628,
+        "openingWords": 12,
+        "hindiTargetsPerWidthPerLayout": 5655,
+        "individualGroupMemberMeaningChecksPerWidth": 63,
+        "widthsPx": [
+          360,
+          510
+        ],
+        "hindiLayouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "status": "PASS"
+      },
+      {
+        "juz": 24,
+        "method": "productionTapsForEveryJuzTwentyFourWord",
+        "ayahs": 175,
+        "bodyWords": 2520,
+        "openingWords": 8,
+        "hindiTargetsPerWidthPerLayout": 5302,
+        "individualGroupMemberMeaningChecksPerWidth": 70,
+        "widthsPx": [
+          360,
+          510
+        ],
+        "hindiLayouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "status": "PASS"
+      },
+      {
+        "juz": 25,
+        "method": "productionTapsForEveryJuzTwentyFiveWord",
+        "ayahs": 246,
+        "bodyWords": 2668,
+        "openingWords": 16,
+        "hindiTargetsPerWidthPerLayout": 5747,
+        "individualGroupMemberMeaningChecksPerWidth": 4,
+        "widthsPx": [
+          360,
+          510
+        ],
+        "hindiLayouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "status": "PASS"
+      },
+      {
+        "juz": 26,
+        "method": "productionTapsForEveryJuzTwentySixWord",
+        "ayahs": 195,
+        "bodyWords": 2612,
+        "openingWords": 24,
+        "hindiTargetsPerWidthPerLayout": 5786,
+        "individualGroupMemberMeaningChecksPerWidth": 0,
+        "widthsPx": [
+          360,
+          510
+        ],
+        "hindiLayouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "status": "PASS"
+      },
+      {
+        "juz": 27,
+        "method": "productionTapsForEveryJuzTwentySevenWord",
+        "ayahs": 399,
+        "bodyWords": 2528,
+        "openingWords": 24,
+        "hindiTargetsPerWidthPerLayout": 5811,
+        "individualGroupMemberMeaningChecksPerWidth": 0,
+        "widthsPx": [
+          360,
+          510
+        ],
+        "hindiLayouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "status": "PASS"
+      },
+      {
+        "juz": 28,
+        "method": "productionTapsForEveryJuzTwentyEightWord",
+        "ayahs": 137,
+        "bodyWords": 2618,
+        "openingWords": 36,
+        "hindiTargetsPerWidthPerLayout": 5826,
+        "individualGroupMemberMeaningChecksPerWidth": 0,
+        "widthsPx": [
+          360,
+          510
+        ],
+        "hindiLayouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "status": "PASS"
+      },
+      {
+        "juz": 29,
+        "method": "productionTapsForEveryJuzTwentyNineWord",
+        "ayahs": 431,
+        "bodyWords": 2661,
+        "openingWords": 44,
+        "hindiTargetsPerWidthPerLayout": 5877,
+        "individualGroupMemberMeaningChecksPerWidth": 0,
+        "widthsPx": [
+          360,
+          510
+        ],
+        "hindiLayouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "status": "PASS"
+      },
+      {
+        "juz": 30,
+        "method": "productionTapsForEveryJuzThirtyWord",
+        "ayahs": 564,
+        "bodyWords": 2308,
+        "openingWords": 148,
+        "hindiTargetsPerWidthPerLayout": 5624,
+        "individualGroupMemberMeaningChecksPerWidth": 0,
+        "widthsPx": [
+          360,
+          510
+        ],
+        "hindiLayouts": [
+          "collapsed",
+          "expanded"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "independentFixtures": {
+      "literal": 6021,
+      "notes": 3406,
+      "reverse": 4714
+    },
+    "hindiTraversalGesturesAcrossBothWidthsAndLayouts": 182512,
+    "arabicTraversalGesturesAcrossBothWidths": 41710,
+    "independentReverseGesturesPerWidth": 20624,
+    "priorJuz1To22Regression": "All preserved dedicated traversal and earlier semantic/boundary/hold methods ran in the same suite; coverage limits in prior-juz-coverage.json.",
+    "evidence": [
+      "final-reader-attempt-2-verification.json",
+      "final-reader-attempt-2.log",
+      "final-reader-attempt-2.xml",
+      "final-reader-attempt-2-input-hashes.json",
+      "final-reader-attempt-2-executed-copies.json"
+    ]
+  },
+  "evidenceNotes": "Surefire XML environment-properties blocks are omitted; test results, test cases and output are retained.",
+  "upstreamIntegration": {
+    "commit": "a3eca8bb56d9e4b74e98eca3863b1ba4926708d9",
+    "pullRequest": 112,
+    "readerMethodsPreserved": 65,
+    "combinedReaderMethods": 78,
+    "decisions": [
+      "Retain every upstream 17–20 literal and meaning expectation, four focused traversals, independent tap/hold fixtures and fresh callback probes.",
+      "Combine both traversal scope conditions without relaxing coverage.",
+      "36:28 now expects the same precise Hindi route as the remainder of the Quran.",
+      "Use the upstream Tanzil-boundary helper for each of Juz 23–30; both collapsed and expanded Hindi tokens are tested at both widths."
+    ],
+    "runtimeStatus": "passed",
+    "runtimeEvidence": "juz-24-verification.json",
+    "independentLiteralFixtures": 1464
+  },
+  "shortSurahBismillahSharedRefinement": {
+    "status": "passed",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 16.432,
+    "surahRange": [
+      67,
+      114
+    ],
+    "surahOpenings": 48,
+    "widthsPx": [
+      360,
+      510
+    ],
+    "layouts": [
+      "collapsed",
+      "expanded"
+    ],
+    "widthLayoutInstances": 192,
+    "arabicTaps": 768,
+    "freshHindiTapHold": 3264,
+    "explicitJoHaiTapHold": 768,
+    "joPrimary": 3,
+    "joShared": [
+      4
+    ],
+    "haiPrimary": 4,
+    "haiShared": [
+      3
+    ],
+    "paragraphAndPopupWordingUnchanged": true,
+    "oldLiteralRegression": {
+      "widthPx": 510,
+      "exactArabicSelections": 39
+    },
+    "inputHashesUnchanged": 124,
+    "executedSourcesMatch": true,
+    "preservedNativeMethodCount": 78,
+    "evidence": [
+      "bismillah-shared-verification.json",
+      "bismillah-shared.log",
+      "bismillah-shared.xml",
+      "bismillah-shared-input-hashes.json"
+    ],
+    "changeEvidence": "../common-bismillah-shared-change.json",
+    "scopeLimit": "Common opening and affected prior literal assertions only. Ongoing source-vault Juz29 edits are not regenerated during this run and are not claimed as reviewed or fully traversed here."
+  },
+  "bidirectionalPaintTraversal": {
+    "status": "passed_positive_and_expected_negative_control",
+    "positiveTests": 1,
+    "positiveSeconds": 32.779,
+    "scope": "Juz23 every Arabic target and Hindi token; both widths; Hindi collapsed+expanded; exact painted characters/fragments",
+    "negativeControl": "Correct Hindi reverse ID/callback/popup with deliberately whole-clause Arabic underline rejected",
+    "evidence": [
+      "reverse-paint-negative-control.json",
+      "reverse-paint-positive-control.json"
+    ],
+    "all82FinalStatus": "PASS"
+  },
+  "preIntegrationFullSuite": {
+    "status": "failed_preserved",
+    "tests": 78,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 667.281,
+    "issues": [
+      {
+        "method": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+        "kind": "failure",
+        "message": "Exact independently reviewed Hindi characters Q:43:57:W:2; actual=[दी गई, ] expected:<[32, 22, 23, 24, 25, 26, 28, 29, 31]> but was:<[32, 28, 29, 31]>"
+      },
+      {
+        "method": "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+        "kind": "failure",
+        "message": "Missing independent oracle anchor Q:41:5:W:11: बोझ है। और हमारे"
+      }
+    ],
+    "evidence": "final-reader-verification.json",
+    "resolution": "Incoming newline-aware readerLiteral and independently reviewed legacy55 word/partner expectations; no Quran source or cumulative fixture changed."
+  },
+  "upstream113Integration": {
+    "commit": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+    "pullRequest": 113,
+    "all72IncomingNativeMethodNamesPreserved": true,
+    "finalNativeMethods": 82,
+    "finalPythonTests": 66,
+    "externalFixtureFiles": 12,
+    "sourceRows23To24AlreadyIdentical": 532,
+    "upstreamDocumentsPreserved": 11,
+    "evidence": "../upstream113-integration.json"
+  }
+}

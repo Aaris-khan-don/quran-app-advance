@@ -1,0 +1,537 @@
+{
+  "reviewer": "audit_design",
+  "task": "Independent read-only review of produced final82 documentation and receipts",
+  "status": "PASS",
+  "scope": "Six requested files plus linked native/data receipts and existing test-code reading for coverage claims; no semantic-source re-audit and no test/build execution.",
+  "reviewedFiles": [
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+      "sha256": "6d1d0a26af6eae55631b188e191d72afab3fd4f0dc18544cd6fa455b3e195694"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+      "sha256": "4a21a53e21ebd203da8f49bd70b4e3fd26b7f08a81a70d75e05ab4cc7b1661a9"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/coverage-map.json",
+      "sha256": "c74c7e98df6e01f2b0e2f14b13a5ac6a8bdbd8652610bb34a95d70f28acbaab2"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/verification-summary.json",
+      "sha256": "407e493146b6112499ebf2dad473b414098ee55dac3972c6e66e2897240de279"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/upstream113-integration.json",
+      "sha256": "3f7979e9f4c9094367f58e0da309759381c5247438220e25a7a2dc91d107c271"
+    },
+    {
+      "path": "docs/easy-hindi.md",
+      "sha256": "4394e2e6a43289b0a87d4a20a7d13fbfa5445b43fe0180c46ec43599faef730c"
+    }
+  ],
+  "actualNativeResult": {
+    "tests": 82,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 737.192,
+    "sdk": 35,
+    "widthsPx": [
+      360,
+      510
+    ],
+    "receiptMatchesSurefireXmlAnd82DistinctCurrentSourceAndCoverageNames": true,
+    "currentExecutedTestSha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b"
+  },
+  "actualHindiDataResult": {
+    "status": "PASS",
+    "pythonTests": 66,
+    "buildValidatorPythonExitCodes": [
+      0,
+      0,
+      0
+    ],
+    "pythonLogConfirms66AndOK": true,
+    "beforeAfterHashesIdentical": true
+  },
+  "nativeFrozenEvidence": {
+    "runtimeAndFixtureInputCount": 130,
+    "externalFixtureFileCount": 12,
+    "allCurrentInputHashesMatchReceipt": true,
+    "productionCopies": 30,
+    "testAndPomAdditionalRecords": 2,
+    "beforeAfterAndCurrentCopyHashesMatch": true
+  },
+  "coverageMap": {
+    "status": "VERIFIED_IN_FINAL_FRESH_82_METHOD_RUN",
+    "methodCount": 82,
+    "baseCommit": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+    "all78HistoricalEntriesPreservedExactly": true,
+    "historicalMap": "coverage-map-pre-integration78.json",
+    "fourIncomingEntriesAdded": [
+      "juzTwentyThreeAndFourIndependentHindiReverseTargetsAtBothWidths",
+      "juzTwentyThreeAndFourReviewedLiteralTargetsStayExactAtBothWidths",
+      "juzTwentyThreeAndFourReviewedWordMeaningsAreVisibleAtBothWidths",
+      "reviewedOpeningBismillahKeepsFourExactWordMeaningsAtBothWidths"
+    ],
+    "literalLayoutDescriptionCorrectedAndReread": true
+  },
+  "counts": {
+    "initialBaseline": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+    "initialTotalAyahs": 2504,
+    "initialChangedAyahs": 2142,
+    "initialFullTranslationChanges": 476,
+    "incomingPr113ChangedAyahs": 321,
+    "incomingPr113FullTranslationChanges": 59,
+    "currentPrBase": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+    "newPrChangedAyahs": 1821,
+    "newPrFullTranslationChanges": 417,
+    "perJuz": [
+      {
+        "juz": 23,
+        "ayahs": 357,
+        "bodyWords": 2628,
+        "openingWords": 12,
+        "hindiTargetsPerWidthPerLayout": 5655,
+        "changedAyahsInitialBaseline": 189,
+        "changedFullTranslationsInitialBaseline": 32
+      },
+      {
+        "juz": 24,
+        "ayahs": 175,
+        "bodyWords": 2520,
+        "openingWords": 8,
+        "hindiTargetsPerWidthPerLayout": 5302,
+        "changedAyahsInitialBaseline": 132,
+        "changedFullTranslationsInitialBaseline": 27
+      },
+      {
+        "juz": 25,
+        "ayahs": 246,
+        "bodyWords": 2668,
+        "openingWords": 16,
+        "hindiTargetsPerWidthPerLayout": 5747,
+        "changedAyahsInitialBaseline": 194,
+        "changedFullTranslationsInitialBaseline": 37
+      },
+      {
+        "juz": 26,
+        "ayahs": 195,
+        "bodyWords": 2612,
+        "openingWords": 24,
+        "hindiTargetsPerWidthPerLayout": 5786,
+        "changedAyahsInitialBaseline": 168,
+        "changedFullTranslationsInitialBaseline": 52
+      },
+      {
+        "juz": 27,
+        "ayahs": 399,
+        "bodyWords": 2528,
+        "openingWords": 24,
+        "hindiTargetsPerWidthPerLayout": 5811,
+        "changedAyahsInitialBaseline": 329,
+        "changedFullTranslationsInitialBaseline": 85
+      },
+      {
+        "juz": 28,
+        "ayahs": 137,
+        "bodyWords": 2618,
+        "openingWords": 36,
+        "hindiTargetsPerWidthPerLayout": 5826,
+        "changedAyahsInitialBaseline": 137,
+        "changedFullTranslationsInitialBaseline": 80
+      },
+      {
+        "juz": 29,
+        "ayahs": 431,
+        "bodyWords": 2661,
+        "openingWords": 44,
+        "hindiTargetsPerWidthPerLayout": 5877,
+        "changedAyahsInitialBaseline": 429,
+        "changedFullTranslationsInitialBaseline": 84
+      },
+      {
+        "juz": 30,
+        "ayahs": 564,
+        "bodyWords": 2308,
+        "openingWords": 148,
+        "hindiTargetsPerWidthPerLayout": 5624,
+        "changedAyahsInitialBaseline": 564,
+        "changedFullTranslationsInitialBaseline": 79
+      }
+    ],
+    "fixtures": {
+      "literal": 6021,
+      "notes": 3406,
+      "reverse": 4714
+    },
+    "hindiGesturesBothWidthsBothLayouts": 182512,
+    "arabicGesturesBothWidths": 41710,
+    "independentReverseGesturesPerWidth": 20624
+  },
+  "historicalFailure": {
+    "tests": 78,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 667.281,
+    "originalReceiptAndIssuesPreserved": true,
+    "separateFromFinalSuccessful82": true,
+    "correctiveSemanticReconciliationRecorded": true
+  },
+  "findings": [
+    {
+      "id": "DOC-LITERAL-LAYOUT",
+      "status": "RESOLVED",
+      "file": "native/coverage-map.json",
+      "observation": "New443-case literal entry initially claimed both collapsed and expanded layouts although verifyLiteralPhrases has one actual Arabic-tap selection per width/case and no separate two-layout loop.",
+      "resolution": "Owner narrowed this entry to exact selected Hindi characters after actual Arabic taps at360/510px. Final text was reread; full traversal two-layout coverage is separately accurate."
+    }
+  ],
+  "priorFinalizerFindingsResolved": [
+    "Explicit actual66 PASS/freeze/three exit-zero step guards",
+    "Current82 coverage map plus separately archived78 map",
+    "Integration native pending replaced by actual82 result; GitHub gates remain pending",
+    "Local final-stage wording limited to Hindi data/Python/native gates"
+  ],
+  "unresolvedFindings": [],
+  "bismillahAndPriorScopeLimits": "Jo primary3/shared4 and hai primary4/shared3 are stated accurately. Prior1–22 regression and256 pre-existing unlinked segments remain distinct from this semantic audit. No physical-device/every-pixel/all-interpretation claim is made.",
+  "ciAndBuildClaims": {
+    "noUnobservedAndroidLintApkAabCiMergePassClaim": true,
+    "integrationPending": [
+      "PR and all GitHub Android lint/APK/AAB gates,merge and main checks"
+    ],
+    "localHindiPackBuildClearlySeparateFromAndroidPackaging": true
+  },
+  "markdownLinks": {
+    "localLinkOccurrences": 63,
+    "countsPerDocument": {
+      "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md": 26,
+      "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md": 28,
+      "docs/easy-hindi.md": 9
+    },
+    "missing": [],
+    "checkedLinks": [
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "../../../source-vault/tanzil/quran-data.js",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "../../../source-vault/tanzil/quran-uthmani.txt",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-23-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-24-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-25-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-26-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-27-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-28-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-29-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-30-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "final-independent-counts.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "upstream113-source-review.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "upstream113-fixture-review.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "upstream113-technical-review.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "upstream113-integration.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-29-independent-secondary-coverage.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "juz-30-independent-secondary-coverage.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "native/bismillah-shared-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "final-native-strengthened-review.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "native/reverse-paint-negative-control.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "native/final-reader-attempt-2-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "final-data-after-upstream113-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "native/verification-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "post-upstream113-ci-and-snapshot-review.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "final-scope-integrity-review.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "target": "technical-method.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/final-reader-attempt-2-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/final-reader-attempt-2.log",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/final-reader-attempt-2.xml",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/final-reader-attempt-2-input-hashes.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/final-reader-attempt-2-executed-copies.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/verification-summary.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/juz-26-reverse-anchor-check.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/juz-28-attempt-1-failed/failure.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/juz-28-reverse-anchor-check.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/juz-29-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/juz-29-input-hashes.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/juz-29-review-marker-check.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/juz-29-phrase-regression-check.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/final-reader-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "legacy-literal-reconciliation-a.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "legacy-literal-reconciliation-b.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "legacy-literal-reconciliation-root.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/upstream113-failure-recheck-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "../native-reader/ReaderHitTest.java",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "../native-reader/prepare.py",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "../../../source-vault/tanzil/quran-data.js",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "literal-cases.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "note-cases.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "reverse-cases.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/bismillah-shared-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/reader-route-verification.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/prior-juz-coverage.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/technical-method.md",
+        "target": "native/coverage-map.json",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/README.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-17-20-focused-audit.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-06-focused-audit-2026-12-05/README.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-05-focused-audit-2026-12-05/README.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-20-30-audit-2026-12-04.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-01-10-word-notes-fix-2026-12-04.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-10-20-audit-2026-12-04.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-01-10-audit-2026-12-04.md",
+        "exists": true
+      },
+      {
+        "document": "docs/easy-hindi.md",
+        "target": "easy-hindi-reviews/juz-04-focused-audit-2026-12-05/README.md",
+        "exists": true
+      }
+    ],
+    "externalUrlsNotNetworkChecked": true
+  },
+  "reportConstructionNote": "An initial read-only receipt assembly encountered differing historical summary keys correctedAyahs versus changedAyahs before writing an output; the final assembly explicitly supports both schemas and all count assertions passed.",
+  "testsOrBuildsRun": false,
+  "sourceTestFixtureOrRepositoryDocumentMutation": false,
+  "onlyWrittenArtifact": "/tmp/quran-review/final-documents82-review.json"
+}

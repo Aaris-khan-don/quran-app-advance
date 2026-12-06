@@ -1,0 +1,311 @@
+{
+  "status": "PASS",
+  "reviewer": "semantic_b",
+  "task": "Read-only final publication scope review after PR113",
+  "head": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+  "initialTaskBaseline": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "preintegrationHead": "a3eca8bb56d9e4b74e98eca3863b1ba4926708d9",
+  "scope": "Tanzil Juz23–30, with current unpublished source delta restricted to41:47–114:6",
+  "method": "Tanzil starts and individual surah files were decoded in Juz23-to30 order. Only the current Juz rows were retained; complete parsed row objects and exact fullAyahEasy strings were compared against HEAD and the initial baseline. Git paths and inherited file bytes were inspected. No Quran content was dumped, no semantic decisions were generated, and no test/build was run.",
+  "juz": [
+    {
+      "juz": 23,
+      "start": "36:28",
+      "end": "39:31",
+      "reviewedAyahs": 357,
+      "publicationChangedSourceRows": 0,
+      "publicationChangedFullAyahEasy": 0,
+      "alreadyInHeadChangedSourceRows": 189,
+      "alreadyInHeadChangedFullAyahEasy": 32,
+      "totalTaskChangedSourceRows": 189,
+      "totalTaskChangedFullAyahEasy": 32,
+      "publicationChangedRefsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "publicationTranslationRefsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "headScopedRowsSha256": "8dad510c4b7f93e7dabc26e56d547d1639bb464e4df144e36b3b58c183f9a86d",
+      "currentScopedRowsSha256": "8dad510c4b7f93e7dabc26e56d547d1639bb464e4df144e36b3b58c183f9a86d"
+    },
+    {
+      "juz": 24,
+      "start": "39:32",
+      "end": "41:46",
+      "reviewedAyahs": 175,
+      "publicationChangedSourceRows": 0,
+      "publicationChangedFullAyahEasy": 0,
+      "alreadyInHeadChangedSourceRows": 132,
+      "alreadyInHeadChangedFullAyahEasy": 27,
+      "totalTaskChangedSourceRows": 132,
+      "totalTaskChangedFullAyahEasy": 27,
+      "publicationChangedRefsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "publicationTranslationRefsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "headScopedRowsSha256": "96fb3cd79aed954b158d3ed18a55974a7491153604a743c1bbf93888221bc897",
+      "currentScopedRowsSha256": "96fb3cd79aed954b158d3ed18a55974a7491153604a743c1bbf93888221bc897"
+    },
+    {
+      "juz": 25,
+      "start": "41:47",
+      "end": "45:37",
+      "reviewedAyahs": 246,
+      "publicationChangedSourceRows": 194,
+      "publicationChangedFullAyahEasy": 37,
+      "alreadyInHeadChangedSourceRows": 0,
+      "alreadyInHeadChangedFullAyahEasy": 0,
+      "totalTaskChangedSourceRows": 194,
+      "totalTaskChangedFullAyahEasy": 37,
+      "publicationChangedRefsSha256": "0e978ab945e12ba458453362827b9b5b82ff27e2d068821ede6c4dafbb9467e3",
+      "publicationTranslationRefsSha256": "f5b8f00eb1720ea5bcfb4b146ffa62a8cc2f24dad0d64c41baf27b088547f59d",
+      "headScopedRowsSha256": "7c1904ecc5b89b17b3c127f6f68bf92384be1770077378563ad92ed3685c545c",
+      "currentScopedRowsSha256": "9d8758e0c344c34a312a9322c5891b527a176c01a1c393121e078f242c777111"
+    },
+    {
+      "juz": 26,
+      "start": "46:1",
+      "end": "51:30",
+      "reviewedAyahs": 195,
+      "publicationChangedSourceRows": 168,
+      "publicationChangedFullAyahEasy": 52,
+      "alreadyInHeadChangedSourceRows": 0,
+      "alreadyInHeadChangedFullAyahEasy": 0,
+      "totalTaskChangedSourceRows": 168,
+      "totalTaskChangedFullAyahEasy": 52,
+      "publicationChangedRefsSha256": "77bcaeb0e615931e3d32d062dbb70e523625521107472cd956ce23658e51c794",
+      "publicationTranslationRefsSha256": "b187deb121845e82079b5d74d2940b7e36d07260a4d75dd5a7ea5cefdf9443e7",
+      "headScopedRowsSha256": "971e924c561dd3c4c4d575d422b03b99b8b0698947e236c7a95925deb9997060",
+      "currentScopedRowsSha256": "b35f9b6ae3f34d04229d270139f2ee54ae499051d4f773a593db11fc25403761"
+    },
+    {
+      "juz": 27,
+      "start": "51:31",
+      "end": "57:29",
+      "reviewedAyahs": 399,
+      "publicationChangedSourceRows": 329,
+      "publicationChangedFullAyahEasy": 85,
+      "alreadyInHeadChangedSourceRows": 0,
+      "alreadyInHeadChangedFullAyahEasy": 0,
+      "totalTaskChangedSourceRows": 329,
+      "totalTaskChangedFullAyahEasy": 85,
+      "publicationChangedRefsSha256": "454eb3e44c2381f77c8adb23b420eaa5032151022164ce9cb4ac375499059e81",
+      "publicationTranslationRefsSha256": "39113ed320627bb240fcb366611ce5e53e2c520773a8d08d529d2b1d2dceb918",
+      "headScopedRowsSha256": "4ff0d0582bfb39efb711cceb7dc30933681a86df680c241d7f075db2fe114442",
+      "currentScopedRowsSha256": "4b3b6726468128e951ea8835aa570d8f9d28654ebec858d57250e4143adfe9ed"
+    },
+    {
+      "juz": 28,
+      "start": "58:1",
+      "end": "66:12",
+      "reviewedAyahs": 137,
+      "publicationChangedSourceRows": 137,
+      "publicationChangedFullAyahEasy": 80,
+      "alreadyInHeadChangedSourceRows": 0,
+      "alreadyInHeadChangedFullAyahEasy": 0,
+      "totalTaskChangedSourceRows": 137,
+      "totalTaskChangedFullAyahEasy": 80,
+      "publicationChangedRefsSha256": "2e50cc6866dd5ed601aa3ad4e64b5e4605017c678fc4899d0edcf30e782d4638",
+      "publicationTranslationRefsSha256": "fa720cf8bb9413b82dc6efe6d37d66be7b1eca0599ee645bfe0e7c620a809640",
+      "headScopedRowsSha256": "74e42c72f53aeb3c0da8230f515422e21878d797bd861020bcf485631707d25a",
+      "currentScopedRowsSha256": "f195703b2c5ccffc35d8ba99e8929d7613d9bdd162a0a319f61705f6375c4ae5"
+    },
+    {
+      "juz": 29,
+      "start": "67:1",
+      "end": "77:50",
+      "reviewedAyahs": 431,
+      "publicationChangedSourceRows": 429,
+      "publicationChangedFullAyahEasy": 84,
+      "alreadyInHeadChangedSourceRows": 0,
+      "alreadyInHeadChangedFullAyahEasy": 0,
+      "totalTaskChangedSourceRows": 429,
+      "totalTaskChangedFullAyahEasy": 84,
+      "publicationChangedRefsSha256": "3ef8a1bc5de09d414306f5020d7144b56cfb553241c3df1ed5e76353a1478b74",
+      "publicationTranslationRefsSha256": "06904a1e64ecda949aec5531886ebea722f1b823879e8f5fe6cefa1340181426",
+      "headScopedRowsSha256": "2a9fbef2b47ebbe8e3a00b4c9ea2aea7239c53ece4717253849e27a636eb7358",
+      "currentScopedRowsSha256": "dfe9b0662f10cd2c010ed8d3b26814b7cbd22447db5d5987990a4e6404392c28"
+    },
+    {
+      "juz": 30,
+      "start": "78:1",
+      "end": "114:6",
+      "reviewedAyahs": 564,
+      "publicationChangedSourceRows": 564,
+      "publicationChangedFullAyahEasy": 79,
+      "alreadyInHeadChangedSourceRows": 0,
+      "alreadyInHeadChangedFullAyahEasy": 0,
+      "totalTaskChangedSourceRows": 564,
+      "totalTaskChangedFullAyahEasy": 79,
+      "publicationChangedRefsSha256": "450d1f3415942bed1b49afff545cc3352b17f92f59e70e2893e5181f939cc799",
+      "publicationTranslationRefsSha256": "07cddb5886ce8d2a1ebda422c3b774d85e551abb7b03d5d345fae813a2b7ed47",
+      "headScopedRowsSha256": "95673ffdb59035e6d6d679523c42c618308559abc89ec8ae768868a143a61293",
+      "currentScopedRowsSha256": "29acb3352ca2cc1ccbdb24e3c95a7beca2dd3496457c41f6a249df370a351674"
+    }
+  ],
+  "totals": {
+    "allReviewedAyahs": 2504,
+    "publicationChangedSourceRows": 1821,
+    "publicationChangedFullAyahEasy": 417,
+    "alreadyPublishedInPR113ChangedSourceRows": 321,
+    "alreadyPublishedInPR113ChangedFullAyahEasy": 59,
+    "wholeTaskChangedSourceRows": 2142,
+    "wholeTaskChangedFullAyahEasy": 476
+  },
+  "publicationFirstChangedRef": "41:47",
+  "publicationLastChangedRef": "114:6",
+  "sourceChangesBefore41_47": [],
+  "alreadyPublishedAndRemainingAreExactDisjointPartition": true,
+  "frozenSourceFilesExactlyMatchEarlierFinalReceipt": true,
+  "frozenSourceFileCount": 79,
+  "changedPaths": {
+    "trackedCount": 230,
+    "trackedStatuses": {
+      "M": 230
+    },
+    "trackedCategories": {
+      "focusedCodeManifestsAndGates": 8,
+      "runtimeAssetFiles": 74,
+      "expandedDataFiles": 74,
+      "authoredSourceFiles": 74
+    },
+    "focusedCodeManifestsAndGates": [
+      ".github/workflows/verify-offline-content.yml",
+      "app/src/main/assets/easy-hindi/manifest.json",
+      "app/src/main/java/com/aaris/quran/QuranText.java",
+      "data/easy-hindi/manifest.json",
+      "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+      "tools/build_easy_hindi.py",
+      "tools/test_easy_hindi_validation.py",
+      "tools/validate_easy_hindi.py"
+    ],
+    "untrackedAuditFiles": 213,
+    "untrackedGroups": {
+      "audit/root": 131,
+      "audit/native": 76,
+      "audit/validation": 6
+    },
+    "untrackedExtensions": {
+      ".md": 3,
+      ".json": 164,
+      ".log": 31,
+      ".xml": 15
+    },
+    "untrackedBytes": 8411332,
+    "unrelatedTracked": [],
+    "unrelatedUntracked": [],
+    "temporaryOrCompiledArtifacts": [],
+    "trackedDeletesRenamesOrTypeChanges": []
+  },
+  "upstreamPreservation": {
+    "changedPathsInPR113": 37,
+    "byteIdenticalToHEADPaths": [
+      "app/src/main/assets/easy-hindi/036.json",
+      "app/src/main/assets/easy-hindi/037.json",
+      "app/src/main/assets/easy-hindi/038.json",
+      "app/src/main/assets/easy-hindi/039.json",
+      "app/src/main/assets/easy-hindi/040.json",
+      "app/src/main/assets/fatiha-hindi.json",
+      "data/easy-hindi/001.json",
+      "data/easy-hindi/036.json",
+      "data/easy-hindi/037.json",
+      "data/easy-hindi/038.json",
+      "data/easy-hindi/039.json",
+      "data/easy-hindi/040.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j23-a-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j23-b-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j23-root36-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j23-root39-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j24-a-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j24-b-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j24-root-cross-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j24-root-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json",
+      "source-vault/easy-hindi/surah-036.json",
+      "source-vault/easy-hindi/surah-037.json",
+      "source-vault/easy-hindi/surah-038.json",
+      "source-vault/easy-hindi/surah-039.json",
+      "source-vault/easy-hindi/surah-040.json"
+    ],
+    "intentionallyExtendedPaths": [
+      ".github/workflows/verify-offline-content.yml",
+      "app/src/main/assets/easy-hindi/041.json",
+      "app/src/main/assets/easy-hindi/manifest.json",
+      "app/src/main/java/com/aaris/quran/QuranText.java",
+      "data/easy-hindi/041.json",
+      "data/easy-hindi/manifest.json",
+      "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+      "source-vault/easy-hindi/surah-041.json",
+      "tools/test_easy_hindi_validation.py"
+    ],
+    "missingPaths": [],
+    "allElevenIntroducedReviewDocumentsByteIdentical": true,
+    "introducedDocumentPaths": [
+      "docs/easy-hindi-reviews/juz-23-24-review/j23-a-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j23-b-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j23-root36-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j23-root39-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j24-a-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j24-b-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j24-root-cross-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/j24-root-review.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json"
+    ],
+    "boundedGeneratedAndCodeObservations": {
+      "generated41_1Through46": {
+        "app/src/main/assets/easy-hindi/041.json": {
+          "comparedPriorJuz24Ayahs": 46,
+          "allIdentical": true,
+          "differentRefs": []
+        },
+        "data/easy-hindi/041.json": {
+          "comparedPriorJuz24Ayahs": 46,
+          "allIdentical": true,
+          "differentRefs": []
+        }
+      },
+      "nativeMethodNames": {
+        "existingTestMethods": 72,
+        "currentTestMethods": 82,
+        "removed": [],
+        "added": [
+          "productionTapsForEveryJuzThirtyWord",
+          "productionTapsForEveryJuzTwentyEightWord",
+          "productionTapsForEveryJuzTwentyFiveWord",
+          "productionTapsForEveryJuzTwentyNineWord",
+          "productionTapsForEveryJuzTwentySevenWord",
+          "productionTapsForEveryJuzTwentySixWord",
+          "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+          "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+          "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths",
+          "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths"
+        ]
+      },
+      "upstreamNewlineAwareLiteralHelper": {
+        "foundInBoth": true,
+        "exactTextPreserved": true
+      },
+      "pythonGateMethods": {
+        "existingTestMethods": 61,
+        "currentTestMethods": 66,
+        "removed": [],
+        "added": [
+          "AlignmentReleaseGate.test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs",
+          "FinalEightJuzGate.test_final_juz_boundaries_and_complete_word_notes",
+          "FinalEightJuzGate.test_final_juz_independently_reviewed_literal_selections",
+          "FinalEightJuzGate.test_final_juz_independently_reviewed_reverse_owners",
+          "FinalEightJuzGate.test_final_juz_reviewed_meanings_reach_runtime_and_export"
+        ],
+        "changedExisting": [
+          "AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word",
+          "AlignmentReleaseGate.test_reader_text_rejects_notes_and_heavy_words"
+        ],
+        "upstreamJuz23And24ClassAllMethodsIdentical": true
+      },
+      "manualDiffScopeConclusion": "Native removed lines are the explicitly reconciled granular literal-oracle replacements, the boundary-route expectation updated for the route extension beyond41:46, or a scope condition widened from Juz23–24 to Juz23–30. No upstream native test method is removed. The upstream newline-aware readerLiteral helper is byte-for-byte preserved. Other changed code was read directly: the glyph-bound route extension, audit version/metadata, workflow path additions, reviewer-marker rejection and additive final-eight-Juz gates."
+    }
+  },
+  "sourceFilesStableDuringReview": true,
+  "headStableDuringReview": true,
+  "liveFilesMutated": false,
+  "testsOrBuildsRun": false,
+  "discrepancies": []
+}

@@ -1,0 +1,27 @@
+test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word) ... 
+  test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word) (ref='71:4', word='w3') ... FAIL
+test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word) ... FAIL
+
+======================================================================
+FAIL: test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word) (ref='71:4', word='w3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/quran-app-advance/tools/test_easy_hindi_validation.py", line 510, in test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word
+    self.assertEqual(token['baseMeaning'], base)
+AssertionError: 'माफ़ कर देना' != 'से / में से'
+- माफ़ कर देना
++ से / में से
+
+
+======================================================================
+FAIL: test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word (test_easy_hindi_validation.AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/quran-app-advance/tools/test_easy_hindi_validation.py", line 516, in test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word
+    self.assertNotIn('माफ़', tokens['w3']['baseMeaning'])
+AssertionError: 'माफ़' unexpectedly found in 'माफ़ कर देना'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.243s
+
+FAILED (failures=2)

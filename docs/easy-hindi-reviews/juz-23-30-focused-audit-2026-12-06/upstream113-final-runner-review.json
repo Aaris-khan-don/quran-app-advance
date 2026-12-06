@@ -1,0 +1,88 @@
+{
+  "status": "READ_ONLY_REVIEW_COMPLETE_SOUND_FOR_FIRST_FRESH_POST_INTEGRATION_RUN",
+  "executed": false,
+  "workingFilesModified": false,
+  "reviewedFiles": {
+    "original78Runner": {
+      "path": "/tmp/quran-reader-tools/run_frozen_full.py",
+      "sha256": "86184d21cb09622ffd6b75a8d613b1c06aae907bbc410ce68d89dfbd46b833e4"
+    },
+    "new82Runner": {
+      "path": "/tmp/quran-reader-tools/run_frozen_full82.py",
+      "sha256": "3c681a636189bc07b27c37a4a38f9281dd22d58b3d818be8dd45850538659b39"
+    },
+    "new66DataCoordinator": {
+      "path": "/tmp/quran-review/run_final_data_checks66.py",
+      "sha256": "732ccbe191c046914ec4e2e496b97d265be50503940754d4dc9677d0d7ed2f9e"
+    }
+  },
+  "original78RunnerUnchangedFromPriorReview": true,
+  "native82": {
+    "staticPythonSyntaxParsed": true,
+    "distinctInputFilesRequired": 130,
+    "externalFixturePaths": 12,
+    "newIncomingFixtures": [
+      "docs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json"
+    ],
+    "currentExpectedMethodNamesParsedFrom": "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+    "requiresExactly82DistinctCurrentNames": true,
+    "requiresExactlySame82XmlTestcaseNames": true,
+    "requiredXmlTotals": {
+      "tests": 82,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "alsoRejectsFailureErrorSkippedChildren": true,
+    "requiresMavenExitZero": true,
+    "freshHarnessAndUnusedLabelRequired": true,
+    "beforeAfterRuntimeFixtureHashComparison": 130,
+    "beforeAfterProductionCopyChecks": 30,
+    "testPomPreparerAndPreparedDependencyStabilityRetained": true,
+    "oldRunnerDiffScope": "Only three incoming fixture paths,127→130,78→82, and corresponding receipt field labels; no freshness or success gate removed.",
+    "usage": "After integration and fresh preparation use a new unused label, e.g. final-reader-attempt-2, so the original78 run remains separate."
+  },
+  "python66": {
+    "staticPythonSyntaxParsed": true,
+    "commands": [
+      "python3 tools/build_easy_hindi.py",
+      "python3 tools/validate_easy_hindi.py",
+      "python3 tools/test_easy_hindi_validation.py"
+    ],
+    "required": "All three subprocess exits0; tests stdout contains Ran66 tests with normal spacing and ends with bareOK; skipped/expected-failure summaries would not satisfy the bareOK condition.",
+    "actualCheckStrings": [
+      "Ran 66 tests in ",
+      "OK"
+    ],
+    "frozenInputs": "All113 source-vault surah files, Fatiha template, two Tanzil files, Hindi builder/validator/tests/refiner/enricher, current native test, current cumulative fixtures, and all incoming *-cases.json fixture files.",
+    "newIncomingFixtureCapture": "Separate glob of docs/easy-hindi-reviews/juz-23-24-review/*-cases.json captures all three after they are restored. The new Python class also requires those files to exist.",
+    "beforeAfterFrozenSourceFixtureCodeEqualityRequired": true,
+    "manifestRequirements": [
+      "version1.3.20",
+      "ayahCount6236",
+      "latestAudit.juzRange=[23,30]",
+      "prior17–20 audit equals prior a3eca8bb latestAudit"
+    ],
+    "newReceipt": "final-data-after-upstream113-verification.json",
+    "newLogs": [
+      "validation/after-upstream113-build.log",
+      "validation/after-upstream113-validation.log",
+      "validation/after-upstream113-python-tests.log"
+    ],
+    "old62ReceiptAndLogsNamesUntouched": [
+      "final-data-verification.json",
+      "validation/build.log",
+      "validation/validation.log",
+      "validation/python-tests.log"
+    ],
+    "old62ReceiptSha256Observed": "fbfb75aa6deaaadaafd0c08c08a9cc9136fa4761f80ae66d26f3df15d8f7224c"
+  },
+  "nonblockingOperationalLimit": {
+    "codeObservation": "The66 coordinator refuses to overwrite its existing success receipt, but fixed after-upstream113 log names are not separately existence-guarded before a failed attempt is retried.",
+    "requiredIfFailureOccurs": "Preserve the failed logs and choose a separate prefix/coordinator before retrying; do not rerun over them.",
+    "impactOnCurrentFirstRun": "No blocker for the first fresh run; it does not threaten the separate old62 evidence."
+  },
+  "conclusion": "Both scripts retain strict success checks and separate prior evidence. Apply reviewed integration and restore incoming fixtures before using them. No post-integration PASS is claimed until actual runs complete."
+}

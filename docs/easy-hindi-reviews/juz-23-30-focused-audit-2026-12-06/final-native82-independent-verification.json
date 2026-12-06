@@ -1,0 +1,586 @@
+{
+  "status": "PASS",
+  "basis": "Independent read of completed receipt, archived/original XML, Maven log, canonical per-juz data, fixtures and current prepared/live file hashes. No tests or builds executed by this inspection.",
+  "nativeRun": {
+    "label": "final-reader-attempt-2",
+    "sdk": 35,
+    "seconds": 737.192,
+    "tests": 82,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "mavenExitCode": 0,
+    "testSha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b"
+  },
+  "names": {
+    "actualDistinct": 82,
+    "currentExpectedDistinct": 82,
+    "all72UpstreamRetainedAndExecuted": true,
+    "actualNames": [
+      "productionTapsForEveryJuzElevenAndTwelveWord",
+      "regressionTapsForJuzSeventeenThroughTwenty",
+      "juzFourReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+      "juzTwentyOneAndTwentyTwoSelectReviewedHindiWords",
+      "juzFiveAdjacentHindiPartsAndHoldKeepExactTargets",
+      "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+      "productionTapsForEveryJuzSixWord",
+      "productionTapAndLinkedSpansForEveryJuzOneWordAtNarrowWidth",
+      "surahSajdahKeepsNaturalIsmeinWithSeparateReverseTapTargets",
+      "juzFiveRoutingKeepsNeighboringRangesUnchanged",
+      "productionTapsForEveryJuzEightWord",
+      "reviewedJuzSixLiteralTargetsKeepCompleteContext",
+      "productionTapsForEveryJuzNineteenWord",
+      "productionTapsForEveryJuzFifteenAndSixteenWord",
+      "productionTapAndLinkedSpansForEveryJuzTwentyToThirtyWordAtNarrowWidth",
+      "reviewedBaseMeaningsAndOriginalNotesStayVisible",
+      "productionTapsForEveryJuzTwentyEightWord",
+      "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+      "finalGlyphOfFirstFatihaWordSelectsTheWordAndWhitespaceDoesNot",
+      "productionTapAndLinkedSpansForEveryJuzTenToTwentyBodyAndOpeningWord",
+      "productionTapAndLinkedSpansForEveryJuzTwentyToThirtyBodyAndOpeningWord",
+      "firstTenParasFollowupPhrasesHighlightOnlyTheirMeaning",
+      "productionTapsForEveryJuzTenWord",
+      "juzThreeAdjacentHindiPartsAndHoldKeepExactTargets",
+      "juzTenToTwentyFollowupKeepsCompletePredicatesAndSharedWords",
+      "reviewedJuzFourLiteralTargetsKeepCompleteContext",
+      "reviewedOpeningBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "juzSevenSelectsPreciseHindiPhrases",
+      "juzTenSelectsPreciseHindiPhrases",
+      "productionTapsForEveryJuzThirtyWord",
+      "productionTapsForEveryJuzTwoWord",
+      "juzElevenAndTwelveSelectPreciseHindiPhrases",
+      "sharedExactFragmentsKeepArabicMeaningNotesAndHindiReverseTarget",
+      "productionTapsForEveryJuzTwentyOneAndTwentyTwoWord",
+      "juzTwentyOneAndTwentyTwoUsePreciseHindiTouchesWithinTanzilBoundaries",
+      "juzSixShortHindiWordTapAndHoldKeepExactTargets",
+      "juzNineSelectsPreciseHindiPhrases",
+      "arabicMemberNotesSurviveHindiSelectionAndKeepTheGroupNote",
+      "productionTapAndLinkedSpansForEveryJuzOneWord",
+      "surahSajdahGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline",
+      "reviewedJuzTenToTwentyPhrasesKeepCompleteMeanings",
+      "openingBismillahAndAyahBodyKeepTheirExactIdentities",
+      "reviewedJuzTwoPhrasesSelectTheirHindiWords",
+      "juzTwentyThreeAndFourReviewedWordMeaningsAreVisibleAtBothWidths",
+      "surahLuqmanKeepsNaturalIsmeinWithSeparateReverseTapTargets",
+      "juzTwentyThreeShortHindiTapAndHoldKeepExactTarget",
+      "juzSixReviewedBaseMeaningsAndNotesStayVisible",
+      "productionTapsForEveryJuzFiveWord",
+      "juzSeventeenToTwentyTouchScopePreservesReviewedNeighboringParas",
+      "productionTapsForEveryJuzTwentyWord",
+      "productionTapsForEveryJuzTwentyFiveWord",
+      "productionTapsForEveryJuzThirteenAndFourteenWord",
+      "juzThreeReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+      "productionTapsForEveryJuzThreeWord",
+      "productionTapsForEveryJuzSevenWord",
+      "juzTwentyThreeAndFourIndependentHindiReverseTargetsAtBothWidths",
+      "productionTapsForEveryJuzTwentyThreeWord",
+      "surahLuqmanGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline",
+      "malformedSharedOwnersAreRejectedByProductionParser",
+      "productionTapsForEveryJuzTwentySevenWord",
+      "juzThirteenAndFourteenSelectPreciseHindiPhrases",
+      "productionTapsForEveryJuzNineWord",
+      "reviewedJuzOneLiteralTargetsKeepCompleteContext",
+      "reviewedLiteralPhraseOraclesRetainEveryMeaningWord",
+      "productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord",
+      "productionTapsForEveryJuzTwentyNineWord",
+      "productionTapsForEveryJuzFourWord",
+      "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths",
+      "productionTapsForEveryJuzTwentySixWord",
+      "productionTapsForEveryJuzTwentyFourWord",
+      "juzFourHindiBoundaryTapsAndHoldKeepExactTargets",
+      "productionTapsForEveryJuzSeventeenWord",
+      "reviewedJuzFiveLiteralTargetsKeepCompleteContext",
+      "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "juzSeventeenToTwentyIndependentMeaningsAndHindiHolds",
+      "juzTwentyThreeAndFourReviewedLiteralTargetsStayExactAtBothWidths",
+      "juzFifteenAndSixteenSelectPreciseHindiPhrases",
+      "productionTapsForEveryJuzEighteenWord",
+      "juzEightSelectsPreciseHindiPhrases",
+      "reviewedJuzThreeLiteralTargetsKeepCompleteContext",
+      "juzFiveReviewedMeaningsStayVisibleOnTheirExactWords",
+      "remainingJuzIndependentHindiReverseTargetsAtBothWidths"
+    ]
+  },
+  "freshness": {
+    "runtimeAndFixtureInputs": 130,
+    "externalFixtures": 12,
+    "changedInputPaths": [],
+    "productionCopies": 30,
+    "copyMismatches": [],
+    "testAndPom": {
+      "ReaderHitTest.java": {
+        "currentSha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b",
+        "executedCopySha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b"
+      },
+      "pom.xml": {
+        "currentSha256": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b",
+        "executedCopySha256": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b"
+      }
+    },
+    "allBeforeAfterLiveChecksPassed": true
+  },
+  "perJuz": [
+    {
+      "juz": 23,
+      "first": "36:28",
+      "last": "39:31",
+      "ayahs": 357,
+      "bodyArabicTargetsPerWidth": 2628,
+      "openingArabicTargetsPerWidth": 12,
+      "hindiTargetsPerLayoutPerWidth": 5655,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "groupMemberMeaningsPerWidth": 63,
+      "method": "productionTapsForEveryJuzTwentyThreeWord",
+      "seconds": 12.499
+    },
+    {
+      "juz": 24,
+      "first": "39:32",
+      "last": "41:46",
+      "ayahs": 175,
+      "bodyArabicTargetsPerWidth": 2520,
+      "openingArabicTargetsPerWidth": 8,
+      "hindiTargetsPerLayoutPerWidth": 5302,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "groupMemberMeaningsPerWidth": 70,
+      "method": "productionTapsForEveryJuzTwentyFourWord",
+      "seconds": 12.264
+    },
+    {
+      "juz": 25,
+      "first": "41:47",
+      "last": "45:37",
+      "ayahs": 246,
+      "bodyArabicTargetsPerWidth": 2668,
+      "openingArabicTargetsPerWidth": 16,
+      "hindiTargetsPerLayoutPerWidth": 5747,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "groupMemberMeaningsPerWidth": 4,
+      "method": "productionTapsForEveryJuzTwentyFiveWord",
+      "seconds": 13.27
+    },
+    {
+      "juz": 26,
+      "first": "46:1",
+      "last": "51:30",
+      "ayahs": 195,
+      "bodyArabicTargetsPerWidth": 2612,
+      "openingArabicTargetsPerWidth": 24,
+      "hindiTargetsPerLayoutPerWidth": 5786,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "groupMemberMeaningsPerWidth": 0,
+      "method": "productionTapsForEveryJuzTwentySixWord",
+      "seconds": 14.115
+    },
+    {
+      "juz": 27,
+      "first": "51:31",
+      "last": "57:29",
+      "ayahs": 399,
+      "bodyArabicTargetsPerWidth": 2528,
+      "openingArabicTargetsPerWidth": 24,
+      "hindiTargetsPerLayoutPerWidth": 5811,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "groupMemberMeaningsPerWidth": 0,
+      "method": "productionTapsForEveryJuzTwentySevenWord",
+      "seconds": 13.148
+    },
+    {
+      "juz": 28,
+      "first": "58:1",
+      "last": "66:12",
+      "ayahs": 137,
+      "bodyArabicTargetsPerWidth": 2618,
+      "openingArabicTargetsPerWidth": 36,
+      "hindiTargetsPerLayoutPerWidth": 5826,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "groupMemberMeaningsPerWidth": 0,
+      "method": "productionTapsForEveryJuzTwentyEightWord",
+      "seconds": 16.016
+    },
+    {
+      "juz": 29,
+      "first": "67:1",
+      "last": "77:50",
+      "ayahs": 431,
+      "bodyArabicTargetsPerWidth": 2661,
+      "openingArabicTargetsPerWidth": 44,
+      "hindiTargetsPerLayoutPerWidth": 5877,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "groupMemberMeaningsPerWidth": 0,
+      "method": "productionTapsForEveryJuzTwentyNineWord",
+      "seconds": 12.644
+    },
+    {
+      "juz": 30,
+      "first": "78:1",
+      "last": "114:6",
+      "ayahs": 564,
+      "bodyArabicTargetsPerWidth": 2308,
+      "openingArabicTargetsPerWidth": 148,
+      "hindiTargetsPerLayoutPerWidth": 5624,
+      "widthsPx": [
+        360,
+        510
+      ],
+      "hindiLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "groupMemberMeaningsPerWidth": 0,
+      "method": "productionTapsForEveryJuzThirtyWord",
+      "seconds": 11.436
+    }
+  ],
+  "targetedTraversalTotals": {
+    "ayahs": 2504,
+    "bodyArabicTargetsPerWidth": 20543,
+    "openingArabicTargetsPerWidth": 312,
+    "hindiTargetsPerLayoutPerWidth": 45628
+  },
+  "fixtureOutcomes": [
+    {
+      "directory": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06",
+      "literalCasesPerWidth": 6021,
+      "visibleNotesAtBothWidths": 3406,
+      "reverseCasesPerWidth": 4714,
+      "freshReverseTapHoldGesturesPerWidth": 20624,
+      "reverseLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "widthsPx": [
+        360,
+        510
+      ]
+    },
+    {
+      "directory": "docs/easy-hindi-reviews/juz-23-24-review",
+      "literalCasesPerWidth": 443,
+      "visibleNotesAtBothWidths": 83,
+      "reverseCasesPerWidth": 2,
+      "freshReverseTapHoldGesturesPerWidth": 12,
+      "reverseLayouts": [
+        "collapsed",
+        "expanded"
+      ],
+      "widthsPx": [
+        360,
+        510
+      ]
+    }
+  ],
+  "independentBismillah": [
+    {
+      "method": "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "openings": 48,
+      "widthLayoutInstances": 192,
+      "arabicTaps": 768,
+      "hindiTapHoldChecks": 3264,
+      "joHaiChecks": 768
+    },
+    {
+      "method": "reviewedOpeningBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "openings": 5,
+      "widthLayoutInstances": 20,
+      "arabicTaps": 80,
+      "hindiTapHoldChecks": 340,
+      "joHaiChecks": 80
+    }
+  ],
+  "priorFailedAttemptPreserved": {
+    "receipt": "/tmp/quran-app-advance/docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/final-reader-verification.json",
+    "sha256": "62acda3397d5f17476c59bc249fe5208c6beddf2fe32001106f50db82f9da72b",
+    "status": "FAILED",
+    "tests": 78,
+    "failures": 2,
+    "seconds": 667.281,
+    "failureMethodsNowPassing": [
+      "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+      "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths"
+    ]
+  },
+  "evidence": [
+    {
+      "path": "/tmp/quran-app-advance/docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/final-reader-attempt-2-verification.json",
+      "sha256": "3b6ffdb36d0b4ea2f49d453ba21fcac3ed82ed0e2c55db7f99376aafc983641a"
+    },
+    {
+      "path": "/tmp/quran-app-advance/docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/final-reader-attempt-2.xml",
+      "sha256": "15db5f4eddf24a4c36f4ca77820a79b28b4b276291536dc4bba7242279099d59"
+    },
+    {
+      "path": "/tmp/quran-app-advance/docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/final-reader-attempt-2.log",
+      "sha256": "0edfde345d9ab10f563e06d02e25293fb5ca24664f485311d47583c149bfccd3"
+    },
+    {
+      "path": "/tmp/quran-app-advance/docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/final-reader-attempt-2-input-hashes.json",
+      "sha256": "a217478d258e38d9e0a1ae74971c78aff4d77f903c3238e340a2ea4dcabca10f"
+    },
+    {
+      "path": "/tmp/quran-app-advance/docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/final-reader-attempt-2-executed-copies.json",
+      "sha256": "bcb5b6108050518a663f5d56dc3a8ec3148de6efb2fbe7b4863ea480202c2699"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Actual XML82/0/0/0",
+      "passed": true
+    },
+    {
+      "name": "Exactly82 actual/current distinct names",
+      "passed": true
+    },
+    {
+      "name": "All72 upstream names executed",
+      "passed": true
+    },
+    {
+      "name": "No failure/error/skipped children",
+      "passed": true
+    },
+    {
+      "name": "Receipt matches actual results",
+      "passed": true
+    },
+    {
+      "name": "XML/receipt suite seconds agree",
+      "passed": true
+    },
+    {
+      "name": "Maven log independently reports success",
+      "passed": true
+    },
+    {
+      "name": "Archived XML preserves original testcases and outputs",
+      "passed": true
+    },
+    {
+      "name": "Receipt per-method output equals actual XML",
+      "passed": true
+    },
+    {
+      "name": "Exactly130 required inputs captured before/after",
+      "passed": true
+    },
+    {
+      "name": "All12 external fixture paths included",
+      "passed": true
+    },
+    {
+      "name": "Pre/post/current input bytes identical",
+      "passed": true
+    },
+    {
+      "name": "Archived before hashes equal original pre-run capture",
+      "passed": true
+    },
+    {
+      "name": "All30 prepared/live/executed production copies identical",
+      "passed": true
+    },
+    {
+      "name": "ReaderHitTest.java pre/post/live/copied identity",
+      "passed": true
+    },
+    {
+      "name": "pom.xml pre/post/live/copied identity",
+      "passed": true
+    },
+    {
+      "name": "All copy-proof entries unchanged through execution",
+      "passed": true
+    },
+    {
+      "name": "Executed test is final reviewed test",
+      "passed": true
+    },
+    {
+      "name": "Expected method list archived correctly",
+      "passed": true
+    },
+    {
+      "name": "Preparer/dependency fingerprints still match",
+      "passed": true
+    },
+    {
+      "name": "Canonical Tanzil has30 starts and sentinel",
+      "passed": true
+    },
+    {
+      "name": "Juz23 canonical counts at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz23 expanded Hindi count at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz23 canonical boundaries at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz24 canonical counts at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz24 expanded Hindi count at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz24 canonical boundaries at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz25 canonical counts at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz25 expanded Hindi count at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz25 canonical boundaries at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz26 canonical counts at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz26 expanded Hindi count at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz26 canonical boundaries at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz27 canonical counts at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz27 expanded Hindi count at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz27 canonical boundaries at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz28 canonical counts at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz28 expanded Hindi count at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz28 canonical boundaries at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz29 canonical counts at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz29 expanded Hindi count at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz29 canonical boundaries at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz30 canonical counts at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz30 expanded Hindi count at both widths",
+      "passed": true
+    },
+    {
+      "name": "Juz30 canonical boundaries at both widths",
+      "passed": true
+    },
+    {
+      "name": "Fixture input/output counts:juz-23-30-focused-audit-2026-12-06",
+      "passed": true
+    },
+    {
+      "name": "Fixture input/output counts:juz-23-24-review",
+      "passed": true
+    },
+    {
+      "name": "Exact independent opening counters:shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "passed": true
+    },
+    {
+      "name": "Exact independent opening counters:reviewedOpeningBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "passed": true
+    },
+    {
+      "name": "Prior78/two-failure evidence remains factual",
+      "passed": true
+    },
+    {
+      "name": "Both prior failed method names now executed successfully",
+      "passed": true
+    }
+  ],
+  "findings": [],
+  "limits": [
+    "Character-span and token-center/specified-boundary gestures at360/510physicalpx underAPI35 Robolectric; not every pixel or physical-device testing.",
+    "All current82 methods execute, including prior1–22 regressions;256 previously inventoried meaningful unlinked legacy spans are not newly fixed or semantically reviewed here.",
+    "This receipt verifies native simulation only; GitHub/lint/APK/AAB outcomes remain separate."
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "reviewer": "semantic_b",
+  "juz": 26,
+  "scope": [
+    "47:1–47:38",
+    "48:1–48:29"
+  ],
+  "totalAyahs": 67,
+  "arabicWords": 1099,
+  "initialCommit": "1a24e8dc3a32a5a464f758a5626360f59cb5d537",
+  "method": "Every assigned ayah and Arabic word was manually read with Hindi clauses, per-word meanings, notes and source selection spans in small current-juz batches. Ambiguous grammar/context was researched in primary Arabic tafsir and QAC grammar. Source edits and all 67 distinct conclusions below are model-authored, not script-generated semantic approvals. Structural checks, 269 literal cases, 89 meaning cases and 140 independently authored primary reverse cases are separate verification evidence.",
+  "initialReadingBatches": {
+    "47": [
+      [
+        1,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        16,
+        22
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        27,
+        31
+      ],
+      [
+        32,
+        35
+      ],
+      [
+        36,
+        38
+      ]
+    ],
+    "48": [
+      [
+        1,
+        4
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        13,
+        17
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        28,
+        29
+      ]
+    ]
+  },
+  "finalFocusedRereads": {
+    "47": [
+      8,
+      9,
+      10,
+      21,
+      31,
+      38
+    ],
+    "48": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ]
+  },
+  "sourceSha256": {
+    "47": "203c2375eb6419f3dab86f8082eaa16b20e54284b986ab98ca0e52f50aa8dedb",
+    "48": "955dadc32ad7ac0e05282529c86da769cee6e69868bbec9f9e05b33b61f4073f"
+  },
+  "stats": [
+    {
+      "surah": 47,
+      "ayahs": 38,
+      "arabicWords": 539,
+      "changedAyahs": 31,
+      "changedTranslations": 7
+    },
+    {
+      "surah": 48,
+      "ayahs": 29,
+      "arabicWords": 560,
+      "changedAyahs": 27,
+      "changedTranslations": 8
+    }
+  ],
+  "changedAyahs": 58,
+  "changedTranslations": 15,
+  "independentReviewIncorporated": [
+    "Root independently read47:4,14–15,17–18,20–22,25,31,35–38. Meanings accepted; counterfactual Hindi tense in47:21 and shared object case in47:31 refined.",
+    "Root independently read final48:2,8–11,15–17,24–29, using primary sources for contextual questions. Popup fragments48:11/24, coordinated ने/की, and negative copula glosses corrected.",
+    "Root flagged fused उससे reverse ownership48:27. Split उस26/से24; applied same direct postposition granularity to47:10 and min/bad phrases47:25,32/48:24.",
+    "Root suggested simpler true-dream and fearless-entry Hindi48:27. Accepted after QAC check: सच्चा6 with2 shared, साबित किया2, बिना17, डरे18."
+  ],
+  "sources": [
+    {
+      "url": "source-vault/tanzil/quran-uthmani.txt",
+      "use": "Current-juz canonical Arabic read via small assigned-surah batches; never edited."
+    },
+    {
+      "url": "source-vault/easy-hindi/surah-047.json",
+      "use": "All 38 ayahs, all 539 Arabic body words, Hindi fragments and popup meanings manually read."
+    },
+    {
+      "url": "source-vault/easy-hindi/surah-048.json",
+      "use": "All 29 ayahs, all 560 Arabic body words, Hindi fragments and popup meanings manually read."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura47-aya4.html",
+      "use": "Battle/prisoner context, free or ransom release, trial purpose, passive killed wording."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=47&verse=4",
+      "use": "Infinitival release predicates, understood order after dhalika, purpose clause."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura47-aya6.html",
+      "use": "Recognition/identification of Paradise."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=47&verse=13",
+      "use": "Ka-ayyin quantity, min qarya classification, hiya description and quwwa specification."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura47-aya15.html",
+      "use": "Mathal as description; water/milk/wine/honey context and comparison of people in Paradise/Fire."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=47&verse=15",
+      "use": "Rhetorical comparison, descriptive clauses, fruit categories and ladhdha adjective."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura47-aya17.html",
+      "use": "Increasing guidance and inspiring right conduct/taqwa."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura47-aya20.html",
+      "use": "Fa-awla as a threatening declaration, not preferred obedience in this selected reading."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=47&verse=21",
+      "use": "Omitted predicate for ta-ah/qawl, conditional structure and khayran predicate."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura47-aya21.html",
+      "use": "Determined matter and counterfactual sincerity; coherent Hindi tense chosen after root review."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura47-aya22.html",
+      "use": "Both rule/authority and turning away readings; kinship relationship context."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura47-aya23.html",
+      "use": "Deaf/blind image as failing to comprehend admonition and signs."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura47-aya25.html",
+      "use": "Turning back and Satan making it attractive; alternate amla subject Allah granting respite."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura47-aya25.html",
+      "use": "Selected amla reading: Satan extending hopes; preserves legitimate existing interpretation."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura47-aya36.html",
+      "use": "Divine self-sufficiency and benefit of giving returning to the giver."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura47-aya38.html",
+      "use": "Self-sufficiency, human need and replacement; considered alongside Ibn Kathir idiom."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura47-aya38.html",
+      "use": "Withholding harms the person by losing reward; supports simple Hindi own-loss idiom."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya1.html",
+      "use": "Existing Hudaybiyya-truce interpretation of clear opening/victory directly verified."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura48-aya6.html",
+      "use": "Bad suspicion and the returning circle of harm."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura48-aya9.html",
+      "use": "Helping/respecting Messenger; glorifying Allah; suffix referents distinguished."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya10.html",
+      "use": "Pledge context, original hand expression, and harm of breaking oath returning to its breaker."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya11.html",
+      "use": "People voluntarily staying behind and no one able to prevent what Allah wills."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya16.html",
+      "use": "No unique named people forced into main text; Islam-acceptance reading retained; earlier withdrawal context."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya17.html",
+      "use": "Blindness, lasting walking impairment and temporary illness as contextual exemptions."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=48&verse=25",
+      "use": "Nominalized reaching/trampling, omitted lawla answer and understood verb governing li-yudkhil."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya25.html",
+      "use": "Unrecognized believers and avoided harm; withholding attack to admit people into mercy."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura48-aya26.html",
+      "use": "Hamiyya as pride/obstinacy; contextual tawhid explanation of kalimat al-taqwa alongside other interpretations."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=48&verse=27",
+      "use": "Dream truth as circumstance, emphatic entry, intervening conditional and temporal min dun."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=48&verse=28",
+      "use": "Bi-huda circumstance and emphatic extra bi in kafa billah; Allah is grammatical subject."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=48&verse=29",
+      "use": "Descriptive akhraja, crop comparison, farmer-delighting circumstance and understood purpose governor."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura48-aya29.html",
+      "use": "Single crop plant, shoots, strengthening, thickening and stalks; their plural pronoun as believers."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura48-aya29.html",
+      "use": "Humility/character interpretation of face mark and qualified min as group description."
+    }
+  ],
+  "validation": {
+    "sourceEnrichRefineExpanded": "PASS 67 rows",
+    "unlinkedMeaningfulHindi": 0,
+    "singleLinkContextMismatches": 0,
+    "remainingMultiwordLinkGroups": 0,
+    "literalCases": 269,
+    "meaningCases": 89,
+    "primaryReverseCases": 140,
+    "literalAndMeaningResult": "PASS",
+    "primaryReverseResult": "PASS",
+    "nativeApi35AndBuilds": "Parent-owned; this receipt does not claim native or build outcomes.",
+    "primaryReverseAnchorScope": {
+      "result": "PASS",
+      "checkedCases": 140,
+      "correctedAnchors": 1,
+      "remainingCrossingOrNonUniqueAnchors": 0,
+      "expectedOwnersOrFragmentsChanged": 0,
+      "sourceFilesUnchanged": true,
+      "record": "/tmp/quran-review/j26-b-reverse-anchor-check.json"
+    }
+  },
+  "ayahs": [
+    {
+      "ref": "47:1",
+      "arabicWords": 8,
+      "conclusion": "इनकार और रास्ते से रोकने की दो क्रियाएँ अलग सही हैं। अदल्ल का कर्म काम हैं, इसलिए बेकार करना उचित है। दूसरे अल्लाह ने को इसी क्रिया के समझे हुए कर्ता से जोड़ा, पहले अल्लाह के रास्ते वाले नाम से नहीं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:2",
+      "arabicWords": 18,
+      "conclusion": "मुहम्मद पर उतारे गए संदेश और रब से आए सच का संबंध पढ़ा। कफ़्फ़र का अर्थ बुराइयों को माफ़ करके उनका बोझ हटाना स्पष्ट किया; अनलिंक अल्लाह ने इसी क्रिया का कर्ता है। बालहुम का हाल सँवारना सही है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:3",
+      "arabicWords": 18,
+      "conclusion": "बातिल और हक़ के पीछे चलने की दोनों क्रियाओं में के पीछे को इत्तबऊ से जोड़ा, संज्ञाओं से नहीं। वअन्न का कारण-संबंध पहले बि-अन्न से चलता है। यद्रिबु अम्साल में मिसाल बयान करना है, शारीरिक वार नहीं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:4",
+      "arabicWords": 38,
+      "conclusion": "जंग और बंदियों का स्पष्ट संदर्भ तथा क़ुतिलू का कर्मवाच्य मारे गए सुरक्षित रखा। मन्नन और फ़िदया अलग मूल अर्थ रखते हैं; एक हिंदी छोड़ दो दोनों रिहाई-विकल्पों का साझा है। ज़ालिका का समझा हुआ हुक्म, लाम का नतीजा और आज़माइश का उद्देश्य सही क्रियाओं से जुड़े। युद्ध समाप्त होने का बोझ उतारने वाला मुहावरा सुरक्षित है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:5",
+      "arabicWords": 3,
+      "conclusion": "सयहदीहिम का आगे मार्ग दिखाना, युस्लिहु का सुधारना और बालहुम का उनका हाल अलग पढ़ा। पिछली आयत के लोगों तथा अगली जन्नत की खबर से संदर्भ जुड़ता है; वर्तमान हिंदी और तीनों लक्ष्य सही रखे।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:6",
+      "arabicWords": 4,
+      "conclusion": "जन्नत में दाख़िले और उसकी पहचान के दो अलग काम पढ़े। अर्रफ़हा का हा उसी जन्नत को लौटता है; अनलिंक जिसकी को उसी शब्द से जोड़ा। लहुम का उन्हें अलग है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:7",
+      "arabicWords": 9,
+      "conclusion": "अल्लज़ीना और आमनू का संबोधन अलग किया: वालो और ईमान लाने। मदद की शर्त के नतीजे का तो यन्सुरकुम से जुड़ा। अल्लाह की मदद को उसके दीन की मदद बताने वाला संदर्भ और क़दम मज़बूत करने का अर्थ सही है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:8",
+      "arabicWords": 6,
+      "conclusion": "फ़तअ्सन का तबाही वाला कथन और लहुम का उनके लिए अलग सही हैं। अदल्ल ने काम बेकार कर दिए का भूतकाल रखा; उसे भविष्य की क्रिया या लोगों को भटकाना नहीं बनाया। कोई बदलाव आवश्यक नहीं था।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:9",
+      "arabicWords": 8,
+      "conclusion": "बि-अन्नहुम का कारण और मा का उसे जो संबंध सही है। अल्लाह की उतारी बात नापसंद करना और फिर काम बेकार होना स्पष्ट है; मा को नकार नहीं बनाया। सभी आठ शब्द और मौजूदा चयन सही हैं।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:10",
+      "arabicWords": 16,
+      "conclusion": "फ़यनज़ुरू के बाद अंजाम का प्रश्न हिंदी कि से जुड़ता है। पहले वालों का बड़ा समूह तोड़ा। अंतिम जाँच में उनसे को उन/से अलग करके मिन का से स्पष्ट किया; क़ब्लिहिम का उन और पहले अपना लक्ष्य है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:11",
+      "arabicWords": 11,
+      "conclusion": "दोनों मौला यहाँ मददगार हैं। दूसरे लहुम को इनकार करने वालों के पूरे बड़े हिस्से के बजाय उनके का वाले संबंध से जोड़ा। वअन्न की मूल और कि भूमिका अलग समझाई।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:12",
+      "arabicWords": 22,
+      "conclusion": "तज्री, मिन, तहतिहा और अन्हार अलग किए: बहती हैं, से, जिनके नीचे और नहरें। बाग़ों के सर्वनाम से जिनके बनता है। दूसरे हिस्से में इनकार करने वालों का मज़े लेना और जानवरों जैसी खाने की उपमा मूल अर्थ में है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:13",
+      "arabicWords": 14,
+      "conclusion": "कअय्यिन की बहुतायत, मिन का वर्ग-संबंध, क़र्या की बस्तियाँ, हिया का वर्णन, अशद्द की तुलना और क़ुव्वा की ताक़त अलग की। बस्तियाँ का मुख्य लक्ष्य संज्ञा है, मिन साझा है। बस्ती से वहाँ के लोगों का निकलवाना वाला मौजूदा नोट सही है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:14",
+      "arabicWords": 13,
+      "conclusion": "कमन, ज़ुय्यिन और लहु को अलग किया; जिनके में संबंधसूचक और सर्वनाम का साझा योगदान है। सूअ/अमलिहि में बुरा और उनका काम अलग हैं। बुरे काम को अच्छा दिखाने का कर्मवाच्य रखा; चाहतों के पीछे चलना अपनी क्रिया पर है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:15",
+      "arabicWords": 44,
+      "conclusion": "मसल को जन्नत का हाल कहकर वर्णन स्पष्ट किया। पानी, दूध, शराब और शहद के संबंध अलग हैं; ग़ैर पानी के बिगड़ने को नकारता है और लम दूध का स्वाद बदलने को। जन्नत के पेय का पुराना प्राथमिक-स्रोत वाला नोट रखा। फलों का मुख्य लक्ष्य संज्ञा है। कमन/हुवा/ख़ालिद में प्रश्न, व्यक्ति और हमेशा रहने की हालत अलग हैं।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "47:16",
+      "arabicWords": 24,
+      "conclusion": "क़ालू को बाहर निकलने के बाद के नतीजे का तो मिला। उन्होंने कहा था में रसूल के लिए हिंदी का आदर वाला एकवचन संदर्भ बताया। दिलों की मुहर और चाहतों के पीछे चलने की क्रिया अलग सही रखी; के पीछे अब चाहतों की संज्ञा नहीं चुनता।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:17",
+      "arabicWords": 6,
+      "conclusion": "ज़ादहुम की बढ़ोतरी और हुदन की हिदायत अलग स्पष्ट की: सही राह पर और आगे बढ़ाया। अस्पष्ट उनका तक़वा दिया को बुराई से बचने का गुण दिया कहा। देने की क्रिया और उनके तक़वा का सर्वनाम अलग मूल अर्थ रखते हैं; उन्हें का साझा योगदान दर्ज है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "47:18",
+      "arabicWords": 15,
+      "conclusion": "यनज़ुरून यहाँ इंतज़ार करना है। हल और इल्ला का केवल क़यामत का इंतज़ार वाला प्रश्न सही रखा और अनलिंक किसी और बात को उसी प्रश्न/अपवाद से जोड़ा। फ़अन्ना के प्रश्न में समय बीतने पर नसीहत का लाभ कहाँ होगा का समझा हुआ भाव काम आएगा से जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:19",
+      "arabicWords": 14,
+      "conclusion": "इबादत के लायक़ इलाह का अर्थ, अपने गुनाह की माफ़ी और दोनों लिंगों के ईमान वालों का ज़िक्र सुरक्षित है। अंतिम के लिए explicit लि-मुमिनीन का है और समन्वित औरतों पर भी लागू है। चलना-फिरना और ठहरना अलग सही अर्थ हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:20",
+      "arabicWords": 27,
+      "conclusion": "लौला का क्यों नहीं वाला आग्रह और लड़ाई का साफ़ हुक्म अलग पढ़ा। दिल की बीमारी का निफ़ाक़ वाला संदर्भ सुरक्षित है। मौत की बेहोशी का समूह तोड़कर नज़र/तुलना, किसी पर, मौत, कारण और बेहोशी अलग किए। फ़अवला की चेतावनी प्राथमिक बग़वी से पुष्ट की।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:21",
+      "arabicWords": 12,
+      "conclusion": "ताअत और क़ौल का समझा हुआ चाहिए दोनों संज्ञाओं से साझा है। स्वतंत्र समीक्षा के बाद जब मामला पक्का हो गया वाला भूतकाल चुना ताकि आगे अगर सच्चे रहते तो बेहतर होता से हिंदी सुसंगत हो। लाम-काना का तो और होता अलग उसी शब्द से जुड़े।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "47:22",
+      "arabicWords": 10,
+      "conclusion": "तवल्लैतुम की सत्ता सँभालना और मुँह फेरना दोनों व्याख्याएँ क़ुर्तुबी से देखीं; मौजूदा सत्ता वाला अर्थ योग्य नोट सहित रखा। अरहाम को अस्पष्ट अपने रिश्ते से स्पष्ट रिश्तेदारों से नाता किया; परिवार के रिश्ते निभाने का संदर्भ बताया।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "47:23",
+      "arabicWords": 7,
+      "conclusion": "लअनहुम के हुम को जिन के साझा सर्वनाम से जोड़ा और पर उसी कर्म-संबंध में है। बहरा/अंधा करने की मूल भाषा रखकर तबरी के अनुसार नसीहत और निशानियों से समझ न मिलने का संदर्भ समझाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:24",
+      "arabicWords": 7,
+      "conclusion": "तदब्बुर गहराई से विचार करना और दिलों के ताले का चित्र सही पढ़ा। क़ुरआन पर का कारक उसी कर्म-संज्ञा पर रखा; पहले प्रस्तावित क्रिया-ownership वापस लिया। दिलों पर ताले की समझ रोकने वाली अभिव्यक्ति स्पष्ट की।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:25",
+      "arabicWords": 16,
+      "conclusion": "पीठ फेरकर लौटना हिदायत से पीछे हटने का मुहावरा है; पीठ, लौटना और दिशा के मूल अर्थ अलग हैं। मिन/बअ्द का के/बाद, मा मसदर और साफ़ होने की क्रिया अलग की। अम्ला में शैतान की लंबी उम्मीदों वाला मान्य अर्थ बग़वी से पुष्ट रखा; तबरी की अल्लाह से मोहलत वाली दूसरी व्याख्या भी नोट में है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:26",
+      "arabicWords": 15,
+      "conclusion": "कुछ मामलों में बात मानने का उद्धृत वादा, अल्लाह की उतारी बात से नफरत और छिपी बातों का ज्ञान अलग पढ़ा। सनुतीउकुम भविष्य है; इस्रारहुम को छिपे भेद के रूप में ठीक पाया। कोई बदलाव आवश्यक नहीं था।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:27",
+      "arabicWords": 7,
+      "conclusion": "फ़क़ैफ़ का समझा हुआ हाल होगा उसी प्रश्न में जोड़ा। तवफ़्फ़तहुम का जान लेना और मारते हुए की हालत अलग है। हिंदी पर चेहरे और पीठ दोनों के कर्म-संबंध से साझा है; दोनों संज्ञाओं को मारने की क्रिया नहीं बनाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:28",
+      "arabicWords": 10,
+      "conclusion": "नाराज़गी का कारण बनने वाली बात के मा/जिसने संबंध को रखा। के पीछे इत्तबऊ की क्रिया से जुड़ा; रज़ामंदी को नापसंद करने और काम बेकार होने के अलग अर्थ सही हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:29",
+      "arabicWords": 11,
+      "conclusion": "दिलों की बीमारी के मौजूदा निफ़ाक़ वाले नोट को सही पाया। जिनके में संबंधसूचक और दिलों के सर्वनाम का मेल सही है; अज़ग़ानहुम का छिपा द्वेष बाहर आने का भविष्य नकार सही है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:30",
+      "arabicWords": 12,
+      "conclusion": "अगर हम चाहते की शर्त, दिखाने और पहचानने के परिणाम अलग सही हैं। लह्निल-क़ौल में लह्न का बोलने का ढंग और छिपा इशारा समझाया; उसे संगीत या केवल व्याकरण की भूल नहीं बनाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:31",
+      "arabicWords": 8,
+      "conclusion": "नअ्लम की आज़माइश में सच्चाई सामने आने वाली मौजूदा व्याख्या सुरक्षित है। तुममें से जोड़ा। स्वतंत्र समीक्षा से को दोनों कर्मों—लड़ने वालों और सब्र करने वालों—में साझा किया; पहचानने की क्रिया से हटाया। अख़बार का लोगों के दावों/कामों के हाल वाला अर्थ स्पष्ट है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "47:32",
+      "arabicWords": 21,
+      "conclusion": "हिदायत साफ़ होने के बाद वाले छह शब्द अलग किए; के/बाद और मा मसदर के साझे हो जाने को अर्थ सहित जोड़ा। कभी कुछ भी नहीं बिगाड़ सकेंगे का हिंदी क्रम सहज किया। रसूल का विरोध और काम बेकार होने की भविष्यवाणी सुरक्षित है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "47:33",
+      "arabicWords": 10,
+      "conclusion": "संबोधन में ईमान लाने और वालो अलग किए। अल्लाह और रसूल की बात मानने के दोनों आदेश तथा काम बेकार मत करो का अलग नकार सही हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:34",
+      "arabicWords": 15,
+      "conclusion": "इनकार करते हुए मरने की हालत को वहुम कुफ़्फ़ार बताता है। फ़लन का हरगिज़ नहीं और यग़्फ़िर का माफ़ करने का भविष्य अलग सही हैं। कोई नया अपवाद या मतगत अर्थ नहीं जोड़ा।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:35",
+      "arabicWords": 12,
+      "conclusion": "हिम्मत न हारने और सुलह को न बुलाने पर एक ही निषेध का दायरा सही है। जबकि तुम बढ़त में हो की शर्त-संबंधी हालत बनी रहती है। यह सभी परिस्थितियों में सुलह निषिद्ध होने का नया कथन नहीं बना; यतिरकुम का कामों के बदले में कमी न होना मौजूदा नोट में सही है।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:36",
+      "arabicWords": 13,
+      "conclusion": "दुनिया की सीमित ज़िंदगी का लअिब/लह्व, ईमान और तक़वा की शर्त तथा इनाम अलग पढ़े। शर्त का तो युतिकुम से जोड़ा। माल न माँगने का अल्लाह की बेनियाज़ी और खर्च करने वालों की अपनी भलाई वाला मौजूदा नोट इब्न कसीर से पुष्ट है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:37",
+      "arabicWords": 6,
+      "conclusion": "यसलकुमूहा में माँगना और युह्फिकुम में माँग पर पूरा आग्रह अलग हैं। शर्त का तो तब्खलू से जोड़ा। छिपी नफ़रत सामने आने का परिणाम रखा; उसे बिना कारण नया हुक्म नहीं बनाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "47:38",
+      "arabicWords": 29,
+      "conclusion": "तुदऔन के वर्णन से जिन्हें जोड़ा; मिनकुम मन का कुछ अर्थ स्पष्ट किया। अपने आप से कंजूसी का मुहावरा अपना ही नुकसान करता है हुआ, लेकिन यब्खल/अन/नफ़्स के मूल अर्थ अलग हैं। इस्तिबदाल में जगह बदलना और ग़ैरकुम में तुम्हारे सिवा दूसरे अलग लक्ष्यों पर हैं; अंतिम तो उसी शर्त के परिणाम से जुड़ा।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "48:1",
+      "arabicWords": 5,
+      "conclusion": "इन्ना और फ़तहना में हम का हिंदी हमने साझा है, ताकीद अलग है। फ़त्ह और मुबीन अलग सही हैं। हुदैबिया की सुलह को खुलने वाली जीत बताने वाला मौजूदा नोट इब्न कसीर से प्रत्यक्ष पुष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:2",
+      "arabicWords": 15,
+      "conclusion": "पहले के और बाद के गुनाह का काल-संबंध स्पष्ट किया; मूल ज़नब का अर्थ नहीं बदला। मा और वमा के relative योगदान, तक़द्दम/तअख़्ख़र का समय तथा मिन का गुनाह-संबंध अलग हैं। गुनाह का मुख्य चयन संज्ञा है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "48:3",
+      "arabicWords": 4,
+      "conclusion": "यन्सुरक, नस्रन और अज़ीज़न में मदद करने की क्रिया, मदद संज्ञा और उसकी मज़बूत विशेषता अलग पढ़ीं। उद्देश्य पिछली आयत से चलता है; वर्तमान ज़बरदस्त मदद सही और सहज है। कोई बदलाव आवश्यक नहीं था।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:4",
+      "arabicWords": 19,
+      "conclusion": "सकीना दिलों में उतरने और मौजूदा ईमान के साथ बढ़ती हिदायत का संबंध सही है। यज़दादू की बढ़ोतरी और ईमान की संज्ञाएँ अलग हैं। अल्लाह के ज्ञान/हिकमत के लिए काना के लगातार गुण वाले अर्थ को वर्तमान है से समझाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:5",
+      "arabicWords": 19,
+      "conclusion": "तज्री-मिन-तहतिहा-अन्हार का समूह अलग किया। दाख़िल किए जाने वाले मर्दों और औरतों के को का साझा कर्म-संबंध है। युकफ़्फ़िर में बुराइयाँ माफ़ करके उनका बोझ हटाना स्पष्ट है; हमेशा रहना और बड़ी कामयाबी अलग हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:6",
+      "arabicWords": 21,
+      "conclusion": "ज़ान्नीन के वर्णन से जो जुड़ा। दाइरतुस्सौ के घेरे/बारी और बुराई के अलग मूल अर्थ रखकर मुसीबत लौटकर घेरने का मुहावरा समझाया। दोनों समन्वित कर्म-जोड़ों का को साझा है। अंतिम लौटने की बुरी जगह का हिंदी क्रम सुधारा और बुरी होने को सा-अत से अलग जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "48:7",
+      "arabicWords": 8,
+      "conclusion": "लश्करों का स्वामित्व अल्लाह का है; आसमान और ज़मीन अलग संज्ञाएँ हैं। अज़ीज़ और हकीम की अलग विशेषताएँ सही हैं। काना का हमेशा रहने वाले गुण के लिए वर्तमान है अर्थ स्पष्ट किया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:8",
+      "arabicWords": 5,
+      "conclusion": "इन्ना/अर्सलना का हमने साझा है। गवाह, खुशखबरी देने और खबरदार करने की तीनों भूमिकाएँ अलग शब्दों पर हैं; बनाकर भेजने का एक हिंदी बनाकर तीनों पर लागू है, केवल आख़िरी नज़ीर पर नहीं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:9",
+      "arabicWords": 8,
+      "conclusion": "बि-अल्लाह के पर को व-रसूलिहि से हटाकर सही explicit बि पर रखा। मदद/आदर के सर्वनाम रसूल की ओर और तस्बीह का सर्वनाम अल्लाह की ओर लौटता है, जैसा बग़वी में है। अनलिंक अल्लाह की तस्बीह की अपनी क्रिया से जुड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:10",
+      "arabicWords": 25,
+      "conclusion": "इन्नमा की सीमित ताकीद असल में ... ही से साफ़ हुई। हाथ की मूल अभिव्यक्ति सुरक्षित रखी। अपने खिलाफ़ वादा तोड़ने का मुहावरा अपना ही नुकसान करना हुआ, मूल क्रिया/कारक/नफ़्स अलग अर्थ रखते हैं। बिमा/आहदा/अलैहि का बड़ा वादा-समूह अलग किया।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "48:11",
+      "arabicWords": 37,
+      "conclusion": "सफ़र में पीछे रह जाने और बहाने की बात उद्धरण के रूप में रखी। यम्लिकु की ताक़त तथा मिन अल्लाह का उसके इरादे के सामने कुछ न कर सकना संदर्भ सही है। बिमा/तअ्मलून का नामित कामों साझा है पर संज्ञा का मुख्य लक्ष्य क्रिया से बना काम है; की बि से। माल और परिवार का ने साझा किया तथा टूटे popup वाक्य सुधारे।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:12",
+      "arabicWords": 20,
+      "conclusion": "लन और अबदन के कभी न लौटने वाले बुरे अनुमान का अर्थ सही है। ज़ुय्यिन कर्मवाच्य है; बुरा विचार अच्छा दिखाया जाना है। कुन्तुम का तुम/थे अलग है, बूर की तबाह होने वाली हालत अलग है। कोई बदलाव आवश्यक नहीं था।",
+      "sourceChanged": false,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:13",
+      "arabicWords": 9,
+      "conclusion": "बि-अल्लाह के पर का संबंध दोनों ईमान के कर्मों पर लागू है; अंतिम रसूल को अकेला पर नहीं दिया। फ़इन्ना/अअ्तदना का हमने साझा है। लम का ईमान न लाने का नकार तथा तैयार भड़कती आग अलग सही हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:14",
+      "arabicWords": 14,
+      "conclusion": "दोनों जगतों का राज, जिसे चाहे माफ़ करना और जिसे चाहे सज़ा देना अलग सही हैं। ग़फ़ूर और रहीम के अपने अर्थ बने हैं। काना का लगातार माफ़ करने/रहम करने वाला अर्थ वर्तमान है से समझाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:15",
+      "arabicWords": 31,
+      "conclusion": "इला का लक्ष्य और लि-तअ्ख़ुज़ूहा का उद्देश्य लेने के लिए में साझा, ग़नीमत की संज्ञा स्वतंत्र है। आग्रह के अगले हिस्से का कि नत्तबिअ्कुम से जुड़ा। ला/इल्ला का केवल थोड़ी समझ वाला साझा ही अलग किया; वे/थे केवल कानू और समझते यफ़्क़हून है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "48:16",
+      "arabicWords": 28,
+      "conclusion": "कौम का कोई मनमाना नाम नहीं जोड़ा। औली का रखने वाले, बअ्स की लड़ाई की ताक़त और शदीद की तीव्रता अलग हैं; ताक़तवर का मुख्य लक्ष्य बअ्स है। लड़ोगे या इस्लाम क़बूल करेंगे के या को बनाए रखा। शर्त का तो सज़ा वाली क्रिया से जुड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:17",
+      "arabicWords": 27,
+      "conclusion": "अंधे, चलने में रुकावट वाले और बीमार की छूट का पिछले लड़ाई वाले प्रसंग से संबंध हर हरज popup में स्पष्ट किया। दोनों वाले नकारों का समझा हुआ है जोड़ा। अल्लाह नाम दाख़िल करने की क्रिया का कर्ता है। नदी वाले चार शब्द अलग हैं; बात मानने के दोनों कर्मों का की साझा है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:18",
+      "arabicWords": 19,
+      "conclusion": "रज़ी का ईमान वालों से राज़ी होना, पेड़ के नीचे बैअत की हालत, दिलों का ज्ञान, सुकून और इनाम की जीत अलग पढ़े। क़रीबन की निकटता को जल्द मिलने की जीत के रूप में स्पष्ट किया; नए स्थान या युद्ध का नाम नहीं जोड़ा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:19",
+      "arabicWords": 7,
+      "conclusion": "मग़ानिम की बहुतायत और उन्हें लेने का भविष्य अलग सही हैं। काना अल्लाह की लगातार ताक़त और हिकमत बताता है; वर्तमान है का अर्थ नोट में रखा।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:20",
+      "arabicWords": 18,
+      "conclusion": "तअ्ख़ुज़ूनहा के वर्णन से जो जोड़ा। हाथ रोकना हमले/नुकसान से बचाना है, हाथ संज्ञा का अर्थ सुरक्षित है। वलितकून के उद्देश्य से अनलिंक यह इसलिए हुआ का समझा हुआ कारण जुड़ा; मनमाने पड़ोसी शब्द से नहीं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:21",
+      "arabicWords": 14,
+      "conclusion": "उख़रा की दूसरी चीज़ का नाम ग़नीमतें पिछली आयत से समझा जाता है; अनलिंक हिंदी उसी से जोड़ी। लम/तक़दिरू/अलैहा में नकार, बस चलना और जिन पर अलग हैं। अल्लाह के घेरे को पूरा क़ाबू होने के रूप में समझाया।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:22",
+      "arabicWords": 12,
+      "conclusion": "अगर लड़ते तो पीठ फेर देते में लाम का तो जोड़ा। पीठ फेरने के युद्ध-प्रसंग वाले भागने के मुहावरे का नोट दिया; पीठ का अपना मूल अर्थ बना है। रखवाला और मददगार के नकार अलग सही हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:23",
+      "arabicWords": 12,
+      "conclusion": "मिन/क़ब्ल का पहले/से अलग किया। क़द का ज़ोर, ख़लत का पहले चला आया तरीका और लि-सुन्नत का तरीके में संबंध अलग पढ़ा। बदलाव न मिलने की निश्चित बात सुरक्षित है।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:24",
+      "arabicWords": 19,
+      "conclusion": "बढ़त देने के बाद में अन का नामित देने वाला योगदान क्रिया से साझा है; मिन का के और बअ्द का बाद अलग है। मक्का की घाटी में बत्न का स्थान वाला अर्थ समझाया। दोनों ओर के हाथ रुकने का मुहावरा सही है। बिमा/तअ्मलून में कामों का मुख्य लक्ष्य और को का बि अलग हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:25",
+      "arabicWords": 40,
+      "conclusion": "मस्जिद और हराम के पवित्र अर्थ अलग किए। जानवरों का रोके रहना, पहुँचने की नामित क्रिया और तय जगह अलग हैं। लौला का छूटा उत्तर तथा लि-युद्खिल का समझा हुआ रोकना QAC/इब्न कसीर से पुष्ट हैं। लम के नहीं थे, अन के खतरे वाले विस्तार, बिग़ैर/इल्म के अनजाने भाव और अंतिम इनकार करने वाले अलग अर्थ/लक्ष्य रखते हैं।",
+      "sourceChanged": true,
+      "translationChanged": false
+    },
+    {
+      "ref": "48:26",
+      "arabicWords": 28,
+      "conclusion": "पहली relative हिंदी को सहज इनकार करने वालों ने किया। हमिय्यत का घमंड भरी ज़िद अर्थ बग़वी के अभिमान/हठ से पुष्ट है। तक़वा की बात का व्यापक मूल और एकता के इकरार का संदर्भ सुरक्षित हैं। काना/कानू का काल अलग है; बि-कुल्लि का को चीज़ संज्ञा से हटाकर सही बि पर है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "48:27",
+      "arabicWords": 28,
+      "conclusion": "स्वतंत्र समीक्षा से सपना सच्चा साबित किया और बिना डरे की सहज हिंदी चुनी। बिलहक़ का सच्चा मुख्य लक्ष्य है और सदक़ की क्रिया से साझा है। मस्जिद/हराम और जगह का में अलग हैं। लम के नहीं थे को जानने की क्रिया से अलग किया। उससे का उस/से अलग करके प्रत्येक कारक का मुख्य reverse लक्ष्य सही किया; एक जीत संज्ञा से है। मुँडाने और छोटे बाल करने के दो समूहों वाला नोट सुरक्षित है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "48:28",
+      "arabicWords": 14,
+      "conclusion": "बि-हुदा का के साथ आगे सच्चे दीन पर भी लागू है, इसलिए वह दीन वाले शब्द से हटाकर बि पर है। ऊपर करे को सहज बढ़त दे किया; सर्वनाम उसी दीन का है। कफ़ा बिल्लाह के बि को ताकीद बताया, गवाही का कर्ता अल्लाह है।",
+      "sourceChanged": true,
+      "translationChanged": true
+    },
+    {
+      "ref": "48:29",
+      "arabicWords": 54,
+      "conclusion": "मेहरबानी चाहने वालों का वे और चेहरे की निशानी का पर स्पष्ट किया। ज़रअ को खेती के पौधे के रूप में पढ़कर अंकुर, मोटाई और तनों का पूरा चित्र हिंदी में सुसंगत किया। सूक तने हैं। अनलिंक जिसने वर्णन वाली क्रिया से जुड़ा; उद्देश्य की क्रिया का समझा कर्ता अल्लाह और बिहिम के ईमान वाले साफ़ हैं। सजदे के असर को केवल बाहरी दाग़ तक सीमित न करने तथा मिन के समूह-निर्देशन वाले योग्य नोट सुरक्षित हैं।",
+      "sourceChanged": true,
+      "translationChanged": true
+    }
+  ]
+}

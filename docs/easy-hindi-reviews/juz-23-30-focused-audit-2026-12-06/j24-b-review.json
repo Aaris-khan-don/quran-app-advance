@@ -1,0 +1,949 @@
+{
+  "reviewer": "semantic_b",
+  "juz": 24,
+  "scope": "40:1–40:85",
+  "totalAyahs": 85,
+  "method": "Model-authored manual reading of every Arabic token, Hindi span and available meaning/note in small batches, followed by a complete second reading. Structural checks are separate evidence and are not claimed as semantic review.",
+  "finalRereadBatches": [
+    [
+      1,
+      9
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      19,
+      27
+    ],
+    [
+      28,
+      35
+    ],
+    [
+      36,
+      45
+    ],
+    [
+      46,
+      56
+    ],
+    [
+      57,
+      67
+    ],
+    [
+      68,
+      77
+    ],
+    [
+      78,
+      85
+    ]
+  ],
+  "sourceSha256": "a51189d51207c8a21ee5758637bbe823335b9dec13e028364cd77a942c1d3816",
+  "sources": [
+    {
+      "url": "source-vault/tanzil/quran-uthmani.txt",
+      "use": "Canonical Arabic, one assigned juz segment at a time; no Arabic editing."
+    },
+    {
+      "url": "source-vault/easy-hindi/surah-040.json",
+      "use": "Authored Hindi, every link, every existing note and all source word positions, read in small batches and then reread."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=40&verse=43",
+      "use": "La jarama noun analysis, anna/relative construction and emphatic separating pronoun."
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(40:43:2)",
+      "use": "The short English doubt gloss was examined but was not treated as an adequate standalone lexical root after independent review."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura11-aya22.html",
+      "use": "Classical alternatives for la jarama, including no restraint/prevention and cutting; supports a qualified individual lexical note."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura40-aya43.html",
+      "use": "Certainty meaning and contextual explanations of no effective supplication/claim to divinity."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=40&verse=67",
+      "use": "Omitted verb yubqikum, keeps you alive, before li-tablaghu; death clause is parenthetical."
+    },
+    {
+      "url": "https://corpus.quran.com/wordbyword.jsp?chapter=40&verse=84",
+      "use": "Bihi with Him, distinct association participle and the auxiliary/faith/benefit morphology in verse85."
+    },
+    {
+      "url": "https://corpus.quran.com/grammar.jsp?chapter=40&verse=78",
+      "use": "Conditional judgment construction, infinitival an/yati as the subject of kana, and permission phrase."
+    }
+  ],
+  "review": [
+    {
+      "ref": "40:1",
+      "reviewedWordRange": [
+        1,
+        1
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read the disconnected letters as Ha Mim. Kept the explicit note that no definite hidden meaning is asserted; one canonical Arabic token is intentional."
+    },
+    {
+      "ref": "40:2",
+      "reviewedWordRange": [
+        1,
+        6
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked the revelation noun, its book genitive, min source relation and both divine attributes. Linked the Hindi relative jo to Allah, the referent of the following attributes."
+    },
+    {
+      "ref": "40:3",
+      "reviewedWordRange": [
+        1,
+        14
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed forgiveness, accepting repentance, severe punishment and bounty. Kept dhi al-tawl as a compound with distinct possessor and bounty meanings; separated illa from huwa so siva never owns uske."
+    },
+    {
+      "ref": "40:4",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read ma as negation with illa, not a relative or question. Corrected unke from illa to alladhina, with jinhonne remaining on that same relative; travel and deceptive prosperity clause retained."
+    },
+    {
+      "ref": "40:5",
+      "reviewedWordRange": [
+        1,
+        21
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked Noah, later confederates, each community seizing its own messenger, false argument and destruction. Retained min baadihim only as a temporal compound with separate preposition and after-them meanings."
+    },
+    {
+      "ref": "40:6",
+      "reviewedWordRange": [
+        1,
+        10
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "The verdict concerns the people who rejected. Hindi un is the correlative of jinhonne and now belongs to alladhina, while par stays with ala."
+    },
+    {
+      "ref": "40:7",
+      "reviewedWordRange": [
+        1,
+        27
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read the complete angelic prayer and its pronouns. Split wasiʿta kulla shayin rahmatan wa-ilman into each contribution, retaining a note about the Hindi change of grammatical subject. Linked the one unhen jointly to the repentance relative and the object suffix of save-them."
+    },
+    {
+      "ref": "40:8",
+      "reviewedWordRange": [
+        1,
+        16
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed the promised gardens and the righteousness condition on relatives, spouses and descendants. Linked unhen bhi to wa-man. In innaka anta the one Hindi tu belongs to both pronouns; hi remains on the emphatic anta."
+    },
+    {
+      "ref": "40:9",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read both sayyiat occurrences in the Judgment prayer. Supplied the literal evils base separately from the contextual evil consequences, with the same interpretation for both repeated tokens; success and mercy clause retained."
+    },
+    {
+      "ref": "40:10",
+      "reviewedWordRange": [
+        1,
+        15
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked Allah’s intense displeasure against their later self-loathing and the earlier call to faith. The temporal contrast, comparative min and passive call are represented; no new claim about the speakers was added."
+    },
+    {
+      "ref": "40:11",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read two deaths and two lives with the existing explanatory sequence and internal 2:28 reference. Distinguished interrogative min emphasizing any possible exit from the separate ila goal relation; fixed note punctuation."
+    },
+    {
+      "ref": "40:12",
+      "reviewedWordRange": [
+        1,
+        15
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked the contrast between rejecting Allah alone and accepting association with Him. Linked jo to the same Allah named in the final decision clause; retained both supreme attributes without reassigning the conditional."
+    },
+    {
+      "ref": "40:13",
+      "reviewedWordRange": [
+        1,
+        14
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "The descending provision note correctly explains rain as a means of provision. Split the returning person’s uske from illa siva and identified wa-ma as negation, preserving the relative man and returning verb."
+    },
+    {
+      "ref": "40:14",
+      "reviewedWordRange": [
+        1,
+        8
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked the imperative, exclusive devotion, sincerity participle and concessive wa-law. The disbelievers’ dislike does not change the instruction; existing prose and owners retained."
+    },
+    {
+      "ref": "40:15",
+      "reviewedWordRange": [
+        1,
+        16
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed lofty degrees, throne ownership, revelation as ruh, divine command and the messenger’s warning of meeting day. The retained rafiʿ al-darajat compound now has distinct height and degrees entries and a concise combined explanation."
+    },
+    {
+      "ref": "40:16",
+      "reviewedWordRange": [
+        1,
+        15
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read exposure, nothing hidden, and the question of today’s sovereignty. The Hindi jo after Allah identifies the same referent for the two attributes and now links there; the question word remains liman."
+    },
+    {
+      "ref": "40:17",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked each soul receiving its earned recompense, absence of injustice and rapid reckoning. Bima correctly supplies uska/jo, separate from earned and recompense verbs. Existing wording retained."
+    },
+    {
+      "ref": "40:18",
+      "reviewedWordRange": [
+        1,
+        15
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Split hearts, throats and the locative lada. Explained that reaching the throat is the Hindi description of the fearful state, not a separate Arabic verb. Linked the circumstantial and-they to kazimin and whose-word-is-heeded to the passive yutaʿu; reviewed negative ma and emphatic min."
+    },
+    {
+      "ref": "40:19",
+      "reviewedWordRange": [
+        1,
+        6
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Kept the idiom of deceitful glances with literal dishonesty/stealth meaning; the note rules out physically stolen eyes. Linked use bhi back to wa-ma, which introduces the hidden contents of the breasts."
+    },
+    {
+      "ref": "40:20",
+      "reviewedWordRange": [
+        1,
+        15
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked truthful judgment by Allah against inability of invoked others. Retained min dunihi with min meaning se and dunihi meaning besides Him; the whole besides-Him phrase is not taught as the meaning of each member."
+    },
+    {
+      "ref": "40:21",
+      "reviewedWordRange": [
+        1,
+        30
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Reviewed previous peoples, their comparative strength and earthly remains, sin-based seizure and absence of protection. Linked unka to the relative; rendered athar as left-behind traces, parallel with verse82. Temporal and negative min cases are individually explained."
+    },
+    {
+      "ref": "40:22",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked that messengers had been repeatedly coming with evidence before denial and seizure. Existing shared past auxiliary for kanat/tatihim is justified; power and severe punishment attributes retained."
+    },
+    {
+      "ref": "40:23",
+      "reviewedWordRange": [
+        1,
+        6
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Split the sign/evidence/adjective group into bi-ayatina, wa-sultan and mubin. Ke sath is shared by the signs and the coordinated evidence; saf belongs only to mubin."
+    },
+    {
+      "ref": "40:24",
+      "reviewedWordRange": [
+        1,
+        7
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read the preceding mission as directed to Pharaoh, Haman and Qarun. Hindi yah introduces the understood subject of their false accusation and belongs with sahir; the note makes clear that this is their accusation, not the narrator’s conclusion."
+    },
+    {
+      "ref": "40:25",
+      "reviewedWordRange": [
+        1,
+        19
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked the persecution command, believers-with-Moses relative and the saving-alive of women. Unke now belongs to that relative. Preserved the negative-plus-exception emphasis and supplied separate fi and dalal entries for the failing-plot idiom."
+    },
+    {
+      "ref": "40:26",
+      "reviewedWordRange": [
+        1,
+        18
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Reworded the request to let Pharaoh kill Moses as mujhe Musa ko mar dalne do. The let-me verb owns mujhe/do and the kill verb owns mar dalne; removed the formerly unlinked ki without inventing an Arabic conjunction."
+    },
+    {
+      "ref": "40:27",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read Moses’ refuge in his and their Lord from every arrogant person denying reckoning. The Hindi relative jo is the explicit form of the following descriptive clause attached to mutakabbir."
+    },
+    {
+      "ref": "40:28",
+      "reviewedWordRange": [
+        1,
+        39
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read the entire believing man’s argument, concealment, murder question, clear signs, conditional truth/falsehood and final warning. Ek now belongs to the indefinite rajul, not the believing adjective. Added the descriptive jo and relative uska, and split man huwa into relative/pronominal contributions."
+    },
+    {
+      "ref": "40:29",
+      "reviewedWordRange": [
+        1,
+        26
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed the warning about power and divine punishment and Pharaoh’s two restrictive claims. Split ma/uri/illa/ma and wa-ma/ahdi/illa; bas and sirf preserve their respective negative-plus-exception combinations. Usse also refers back to punishment, so the pronoun relation is shared with baʾs."
+    },
+    {
+      "ref": "40:30",
+      "reviewedWordRange": [
+        1,
+        10
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read the believing speaker’s warning of a day like those of earlier groups. Hindi repeats day for the comparison; both occurrences now belong to yawm and only jaise belongs to mithl."
+    },
+    {
+      "ref": "40:31",
+      "reviewedWordRange": [
+        1,
+        14
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Made the joined Noah/Aad/Thamud/later-peoples comparison natural without an orphan collective unke. Kept min baadihim as an individually explained time compound; the denial of injustice remains wa-ma, not a new assertion."
+    },
+    {
+      "ref": "40:32",
+      "reviewedWordRange": [
+        1,
+        6
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked the continuing address and fear of the day of mutual calling. The existing note explains the Judgment reference; each address, fear, person and day contribution is correctly separate."
+    },
+    {
+      "ref": "40:33",
+      "reviewedWordRange": [
+        1,
+        16
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read turning away, retreating, and no defender or guide against Allah’s decision. Specified negative ma and the two emphatic min uses; the established guide/astray wording and its subject are retained."
+    },
+    {
+      "ref": "40:34",
+      "reviewedWordRange": [
+        1,
+        30
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed Yusuf’s earlier evidence, persistent doubt and their false no-future-messenger claim. Split ma ziltum while sharing the continuing-state Hindi on both negation and cease/remain verb. Reattached the relative and resumptive bihi; separated man huwa and retained both temporal compounds with individual entries."
+    },
+    {
+      "ref": "40:35",
+      "reviewedWordRange": [
+        1,
+        23
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "The unlicensed disputing is the understood subject of kabura, so Hindi yah belongs there. Kept the intensifying adjective distinct from maqt. Checked the heart/genitive phrase so every arrogant oppressor’s heart, not an unrelated object, receives the seal."
+    },
+    {
+      "ref": "40:36",
+      "reviewedWordRange": [
+        1,
+        9
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read Pharaoh’s address to Haman, the tower request, beneficiary and hope of reaching the ways. Existing concrete Hindi for sarh and the hope marker is adequate; no unsupported engineering description added."
+    },
+    {
+      "ref": "40:37",
+      "reviewedWordRange": [
+        1,
+        23
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked the continuation about heavenly ways, looking toward Moses’ God, Pharaoh’s claim, passive adornment and being barred from the path. Retained the destruction idiom with separate fi and tabab meanings and correct negative-plus-exception hi sharing."
+    },
+    {
+      "ref": "40:38",
+      "reviewedWordRange": [
+        1,
+        8
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read the believing man’s command to follow him and his promised guidance to the sound path. The speech attribution and second-person objects are correct; no changes needed."
+    },
+    {
+      "ref": "40:39",
+      "reviewedWordRange": [
+        1,
+        11
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read innama’s restriction on worldly enjoyment, transient provision and the lasting abode. Hi comes from the emphatic pronoun in the final clause; existing translation distinguishes the two abodes."
+    },
+    {
+      "ref": "40:40",
+      "reviewedWordRange": [
+        1,
+        23
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Split the negative/compensation/exception cluster without making the negative a positive verb. Split the gender specification into chahe, man, or, woman while preserving the faith condition for both; unchecked abundance is expressed by without reckoning."
+    },
+    {
+      "ref": "40:41",
+      "reviewedWordRange": [
+        1,
+        9
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read ma li as an idiomatic question about the speaker’s situation. Ki introduces that same question’s explanatory clause and now has its true source; the two opposite calls to salvation and fire remain separate."
+    },
+    {
+      "ref": "40:42",
+      "reviewedWordRange": [
+        1,
+        15
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked rejecting Allah, associating an unknowable object with Him, and the counter-call to the Mighty Forgiver. Fused Hindi jiske is shared by the relative ma and the resumptive pronoun in bihi; bare mein remains on bihi."
+    },
+    {
+      "ref": "40:43",
+      "reviewedWordRange": [
+        1,
+        22
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Preserved the certainty idiom la jarama. After independent review, rejected treating jarama alone as a lexical synonym of doubt; documented one classical noun analysis using restraint/cutting with the whole certainty meaning in the note. Reviewed the no-effective-call interpretation against the Arabic commentary and shared jiski with ilayhi’s pronoun."
+    },
+    {
+      "ref": "40:44",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "The entrusted affair, memory warning and divine sight were checked. Corrected havale from the preposition ila to ufawwidu, leaving ke as the target relation; linked use to relative ma. The full translation itself did not need changing."
+    },
+    {
+      "ref": "40:45",
+      "reviewedWordRange": [
+        1,
+        10
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "The protected person remains the believing speaker, as the existing contextual note says. Linked uski to the relative ma governing the plotted evil; checked the surrounding severe punishment for Pharaoh’s people."
+    },
+    {
+      "ref": "40:46",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read exposure to fire morning/evening and the distinct command at the coming of the Hour. The Hindi speech introduction belongs to the imperative adkhilu with an explicit ellipsis note; no invented speaker identity or new event added."
+    },
+    {
+      "ref": "40:47",
+      "reviewedWordRange": [
+        1,
+        19
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read the future dispute, weak followers’ past loyalty and plea for partial relief. The partitive min, from-us object and possible removal of punishment are separately and correctly linked."
+    },
+    {
+      "ref": "40:48",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked the arrogant group’s reply that all share the same fire and judgment is already made. A singular Arabic verb before a plural subject correctly becomes plural future speech in Hindi; existing grammar retained."
+    },
+    {
+      "ref": "40:49",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read the request to the guards for one day of lighter punishment. Ki belongs to the requested-result verb yukhaffif, explained as the content of the prayer; it does not select a neighboring noun."
+    },
+    {
+      "ref": "40:50",
+      "reviewedWordRange": [
+        1,
+        16
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed the negative question, affirmative bala, failed prayer and restrictive conclusion. Individual fi/dalal entries distinguish the preposition from futility; the hi restriction remains shared with wa-ma and illa."
+    },
+    {
+      "ref": "40:51",
+      "reviewedWordRange": [
+        1,
+        11
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read assured help for messengers and believers in worldly life and on witnesses’ rising day. The coordinated recipients, temporal wa-yawm and witness subject are correct; no change required."
+    },
+    {
+      "ref": "40:52",
+      "reviewedWordRange": [
+        1,
+        10
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked the day clause, ineffectual excuse, curse and bad abode. Negation belongs to la and benefit to yanfaʿu; possessive pronouns and both wa-lahum repetitions remain distinct."
+    },
+    {
+      "ref": "40:53",
+      "reviewedWordRange": [
+        1,
+        8
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Separated Bani and Israel as distinct Arabic words while retaining the familiar community name. Bani has its literal sons/descendants base and owns the object case ko; Israel owns only the name."
+    },
+    {
+      "ref": "40:54",
+      "reviewedWordRange": [
+        1,
+        4
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked the purpose/result of the book from the previous verse: guidance and reminder for people of understanding. The possessor expression li-uli and al-albab are already separate and accurate."
+    },
+    {
+      "ref": "40:55",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read patience, the true promise, seeking forgiveness, and praise/glorification in evening and morning. The commands, object relation of sin and praising-with relation all remain correctly owned."
+    },
+    {
+      "ref": "40:56",
+      "reviewedWordRange": [
+        1,
+        23
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Distinguished in as negative, ma as negative, and the unattainable self-important aim. In innahu huwa the single Hindi vahi now includes both pronouns with an explicit meaning note; the refuge command and divine hearing/sight remain intact."
+    },
+    {
+      "ref": "40:57",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked the emphatic creation comparison, comparative min and the majority’s ignorance. The heavens/earth object and human creation are distinct, and the negative is correctly separate."
+    },
+    {
+      "ref": "40:58",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Repaired the clumsy second comparison using the same equal-to verb already governing the first. Linked ve to the believer relative and bhi nahin to wa-la. Ma after qalilan is emphatic hi, not an interrogative or negative."
+    },
+    {
+      "ref": "40:59",
+      "reviewedWordRange": [
+        1,
+        11
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read the certainly coming Hour, absence of doubt, and most people’s lack of faith. Both independent negations and the future/emphasis marker are represented; existing prose retained."
+    },
+    {
+      "ref": "40:60",
+      "reviewedWordRange": [
+        1,
+        13
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Split astajib lakum so tumhari belongs to lakum and the speaker/answering action to astajib. The prayer being answered is the object understood from the previous call; arrogance and humiliated entry remain correctly mapped."
+    },
+    {
+      "ref": "40:61",
+      "reviewedWordRange": [
+        1,
+        20
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked the night’s purpose, rest in it, day’s visibility, divine bounty and missing gratitude. The make verb appropriately supplies both coordinated predicates; no incorrect literal seeing-person was imposed on the daylight adjective."
+    },
+    {
+      "ref": "40:62",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed the demonstrative, Lord, creator of everything, sole worship and rhetorical turning away. Split illa huwa into siva and uske, avoiding a shared two-word group where exact Hindi exists."
+    },
+    {
+      "ref": "40:63",
+      "reviewedWordRange": [
+        1,
+        7
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read the passive turning away and habitual denial of Allah’s signs. The existing shared past marker for kanu/yajhadun is justified; no change needed."
+    },
+    {
+      "ref": "40:64",
+      "reviewedWordRange": [
+        1,
+        21
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked earthly settlement, sky as covering/building, formed good shapes, wholesome provision and blessed Lord of all worlds. Repetition of shaping followed by making the shapes good is present in Arabic and retained."
+    },
+    {
+      "ref": "40:65",
+      "reviewedWordRange": [
+        1,
+        14
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read everlasting life, exclusive worship, sincere devotion and final praise. Split illa huwa into separate siva and uske while preserving the one deity negation."
+    },
+    {
+      "ref": "40:66",
+      "reviewedWordRange": [
+        1,
+        20
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked the prohibition after clear evidence and the order to submit. The min duni compound retains individually reviewed preposition and besides meanings; no extra prohibition on a different action introduced."
+    },
+    {
+      "ref": "40:67",
+      "reviewedWordRange": [
+        1,
+        30
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Read all stages from earth to fluid to clinging form, infancy, maturity, old age and earlier death. Checked the omitted verb in the primary grammar: he keeps you alive so that you reach. Changed explanatory palta hai to zinda rakhta hai, linked it to the purpose clause and stated the ellipsis. Ek belongs to ajal and tay to musamma."
+    },
+    {
+      "ref": "40:68",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read giving life/death and the conditional decree, say-be/result-becomes sequence. The decree is not mistaken for an ordinary human process; each word and restrictive innama is correctly linked."
+    },
+    {
+      "ref": "40:69",
+      "reviewedWordRange": [
+        1,
+        10
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed the negative rhetorical attention question and turning away. Hindi un is the correlative of the opening alladhina and now selects that word, while par remains ila."
+    },
+    {
+      "ref": "40:70",
+      "reviewedWordRange": [
+        1,
+        9
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked rejection of the book and what was sent with messengers, followed by the threat of eventual knowledge. Jise now includes the resumed object in bihi as well as the relative; dekar explains sending the message with them."
+    },
+    {
+      "ref": "40:71",
+      "reviewedWordRange": [
+        1,
+        6
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read neck restraints, chains and passive dragging. Kept the existing explicit note avoiding an invented metal name for aghlal; the location and its possessor are correct."
+    },
+    {
+      "ref": "40:72",
+      "reviewedWordRange": [
+        1,
+        6
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read the continuing boiling-water location and then fire confinement/burning. The two fi prepositions and subsequent passive punishment verb have distinct spans; no unrelated cold-water meaning of hamim."
+    },
+    {
+      "ref": "40:73",
+      "reviewedWordRange": [
+        1,
+        7
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Checked the passive question about former associates, with relative ma rather than negation. The shared past of kuntum/tushrikun is appropriate; the sentence continues into the next verse."
+    },
+    {
+      "ref": "40:74",
+      "reviewedWordRange": [
+        1,
+        17
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read the completion besides Allah, disappearance of invoked partners and their denial of former invocation. Split lam/nakun/nadʿu; subject/past auxiliary are shared where genuinely contributed. Both retained min compounds have separate entries."
+    },
+    {
+      "ref": "40:75",
+      "reviewedWordRange": [
+        1,
+        11
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Checked the stated reason for punishment: unjust worldly rejoicing and boastful exultation. Kept the single Hindi idiom nahaq with separate without and truth/right bases for bi-ghayr/al-haqq and a short combined explanation."
+    },
+    {
+      "ref": "40:76",
+      "reviewedWordRange": [
+        1,
+        8
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Aligned the repeated doorway command with natural Hindi through the gates, as in39:72. Darvazon se remains entirely with abwab; permanence, bad abode and arrogant occupants remain unchanged."
+    },
+    {
+      "ref": "40:77",
+      "reviewedWordRange": [
+        1,
+        14
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Reworded the awkward promised-punishment relative as jis baat ki chetavani ... uska kuch hissa. The threat sense is contextualized in the naʿidu note; both possible outcomes for the Prophet lead to the opponents’ return to Allah."
+    },
+    {
+      "ref": "40:78",
+      "reviewedWordRange": [
+        1,
+        32
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Read former messengers, both kinds of narrated/unnarrated stories, permission-only signs and final judgment. Linked each jin-ke to its relative and qasas verbs to stories, split possibility/negation and the infinitival an/yati. Used coherent future Hindi for the conditional arrival/judgment/loss sequence."
+    },
+    {
+      "ref": "40:79",
+      "reviewedWordRange": [
+        1,
+        9
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Separated the riding purpose from the coordinated eating statement to remove the mood mismatch. Restored the second min-ha’s among-them contribution in natural Hindi; each animal-use relation is accurately linked."
+    },
+    {
+      "ref": "40:80",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Reviewed benefits, attaining a desired need by riding the animals and carriage on them and ships. Svar hokar explains the contextual on-them relation, and jo expresses the following locative attribute of the need; both have explicit notes rather than nearest-word assignments."
+    },
+    {
+      "ref": "40:81",
+      "reviewedWordRange": [
+        1,
+        6
+      ],
+      "changed": false,
+      "translationChanged": false,
+      "conclusion": "Read showing His signs and the rhetorical question about which of Allah’s signs can be denied. Sign noun and question adjective are separate; all possessives and object relation retained."
+    },
+    {
+      "ref": "40:82",
+      "reviewedWordRange": [
+        1,
+        25
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Reviewed previous peoples’ numbers separately from strength and earthly traces. Linked unka to the relative and ve to kanu, clarified athar as left-behind traces, and retained the futility of their earnings and the shared past auxiliary."
+    },
+    {
+      "ref": "40:83",
+      "reviewedWordRange": [
+        1,
+        15
+      ],
+      "changed": true,
+      "translationChanged": false,
+      "conclusion": "Read their pride in possessed knowledge and the encircling of what they mocked. Linked temporal to to falamma, split the large relative/auxiliary/preposition/mockery group, and kept the thing that surrounds them as the subject of haq."
+    },
+    {
+      "ref": "40:84",
+      "reviewedWordRange": [
+        1,
+        12
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Split the prior broad association clause, restoring the explicitly resumed Allah reference of bihi as uska. Distinct relative, past first-person auxiliary and association participle now own their exact Hindi; the confession remains after seeing punishment."
+    },
+    {
+      "ref": "40:85",
+      "reviewedWordRange": [
+        1,
+        17
+      ],
+      "changed": true,
+      "translationChanged": true,
+      "conclusion": "Split the negative auxiliary/benefit/faith group and the already-preceded pair. Kept the past inability interpretation transparent in the note, and changed hunalika from the vague place word vahan to the contextual time us waqt."
+    }
+  ],
+  "localVerification": {
+    "sourceEnrichedRefinedExpandedRows": 85,
+    "literalSelectionCases": 135,
+    "meaningCases": 24,
+    "unlinkedHindiLexicalSpans": 0,
+    "retainedGroups": 19,
+    "retainedGroupMembersWithIndividualMeanings": 38,
+    "result": "PASS; native Android execution is performed separately by the root/technical reviewer"
+  },
+  "independentReviewResolution": [
+    "Root identified the danger of teaching jarama as doubt: researched primary classical analysis and changed the individual meanings, retaining certainty as the whole idiom.",
+    "Root identified the indefinite ek in 40:67: moved it to ajal27, leaving tay on musamma28."
+  ]
+}

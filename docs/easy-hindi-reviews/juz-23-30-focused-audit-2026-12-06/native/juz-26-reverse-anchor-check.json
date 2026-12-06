@@ -1,0 +1,2279 @@
+{
+  "reviewer": "semantic_b",
+  "juz": 26,
+  "scope": [
+    "47:1–47:38",
+    "48:1–48:29"
+  ],
+  "check": "Every reverse anchor must occur exactly once in its full ayah and wholly within exactly one actual source clause; selected fragment must occur once in the anchor and every meaningful character must retain the independently authored primary owner.",
+  "checkedCases": 140,
+  "originalCrossingCases": 1,
+  "changedAnchors": [
+    {
+      "before": {
+        "ref": "47:2",
+        "anchor": "सच है, अल्लाह ने उनसे",
+        "text": "अल्लाह",
+        "word": 14
+      },
+      "after": {
+        "ref": "47:2",
+        "anchor": "अल्लाह ने उनसे",
+        "text": "अल्लाह",
+        "word": 14
+      },
+      "reason": "Original anchor crossed between source clauses 1 and 2. The new anchor is unique and wholly inside source clause 2; selected Hindi and expected Arabic word remain unchanged."
+    }
+  ],
+  "expectedOwnersOrFragmentsChanged": 0,
+  "remainingCrossingCases": 0,
+  "remainingNonUniqueCases": 0,
+  "sourceFilesUnchanged": true,
+  "sourceSha256": {
+    "47": "203c2375eb6419f3dab86f8082eaa16b20e54284b986ab98ca0e52f50aa8dedb",
+    "48": "955dadc32ad7ac0e05282529c86da769cee6e69868bbec9f9e05b33b61f4073f"
+  },
+  "status": "PASS",
+  "cases": [
+    {
+      "caseIndex": 0,
+      "ref": "47:1",
+      "anchor": "रोका, अल्लाह ने उनके काम",
+      "text": "अल्लाह",
+      "word": 7,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        8
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 1,
+      "ref": "47:2",
+      "anchor": "अल्लाह ने उनसे",
+      "text": "अल्लाह",
+      "word": 14,
+      "sourceClauseIndex": 1,
+      "sourceClauseWordRange": [
+        14,
+        18
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 2,
+      "ref": "47:3",
+      "anchor": "झूठी बात के पीछे",
+      "text": "के",
+      "word": 5,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        18
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 3,
+      "ref": "47:3",
+      "anchor": "सच के पीछे",
+      "text": "सच",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        18
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 4,
+      "ref": "47:4",
+      "anchor": "तो जब जंग में इनकार",
+      "text": "जंग",
+      "word": 2,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        38
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 5,
+      "ref": "47:4",
+      "anchor": "इनकार करने वालों से मुकाबला",
+      "text": "वालों",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        38
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 6,
+      "ref": "47:4",
+      "anchor": "इनकार करने वालों से मुकाबला",
+      "text": "इनकार",
+      "word": 4,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        38
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 7,
+      "ref": "47:4",
+      "anchor": "एहसान करके छोड़ दो",
+      "text": "छोड़",
+      "word": 13,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        38
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 8,
+      "ref": "47:4",
+      "anchor": "या फ़िदया लेकर",
+      "text": "फ़िदया",
+      "word": 16,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        38
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 9,
+      "ref": "47:4",
+      "anchor": "यही हुक्म है",
+      "text": "हुक्म",
+      "word": 21,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        38
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 10,
+      "ref": "47:4",
+      "anchor": "चाहता, तो उनसे",
+      "text": "तो",
+      "word": 25,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        38
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 11,
+      "ref": "47:4",
+      "anchor": "रास्ते में मारे गए",
+      "text": "मारे",
+      "word": 32,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        38
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 12,
+      "ref": "47:6",
+      "anchor": "दाखिल करेगा, जिसकी उन्हें",
+      "text": "जिसकी",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        4
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 13,
+      "ref": "47:7",
+      "anchor": "ऐ ईमान लाने वालो",
+      "text": "वालो",
+      "word": 2,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        9
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 14,
+      "ref": "47:7",
+      "anchor": "ऐ ईमान लाने वालो",
+      "text": "ईमान",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        9
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 15,
+      "ref": "47:10",
+      "anchor": "उनसे पहले",
+      "text": "उन",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        16
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 16,
+      "ref": "47:10",
+      "anchor": "उनसे पहले",
+      "text": "से",
+      "word": 10,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        16
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 17,
+      "ref": "47:10",
+      "anchor": "उनसे पहले",
+      "text": "पहले",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        16
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 18,
+      "ref": "47:11",
+      "anchor": "वालों का कोई मददगार",
+      "text": "का",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        11
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 19,
+      "ref": "47:12",
+      "anchor": "जिनके नीचे से नहरें",
+      "text": "से",
+      "word": 10,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        22
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 20,
+      "ref": "47:12",
+      "anchor": "नहरें बहती हैं",
+      "text": "नहरें",
+      "word": 12,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        22
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 21,
+      "ref": "47:13",
+      "anchor": "कितनी ही बस्तियाँ थीं",
+      "text": "बस्तियाँ",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 22,
+      "ref": "47:13",
+      "anchor": "ताक़त में बढ़कर थीं",
+      "text": "ताक़त",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 23,
+      "ref": "47:14",
+      "anchor": "उनका बुरा काम",
+      "text": "बुरा",
+      "word": 10,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        13
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 24,
+      "ref": "47:14",
+      "anchor": "उनका बुरा काम",
+      "text": "काम",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        13
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 25,
+      "ref": "47:14",
+      "anchor": "अपनी चाहतों के पीछे",
+      "text": "के",
+      "word": 12,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        13
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 26,
+      "ref": "47:15",
+      "anchor": "जन्नत का हाल यह है",
+      "text": "हाल",
+      "word": 1,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 27,
+      "ref": "47:15",
+      "anchor": "ऐसे पानी की नहरें",
+      "text": "की",
+      "word": 8,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 28,
+      "ref": "47:15",
+      "anchor": "ऐसे पानी की नहरें",
+      "text": "पानी",
+      "word": 9,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 29,
+      "ref": "47:15",
+      "anchor": "दूध की नहरें",
+      "text": "की",
+      "word": 13,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 30,
+      "ref": "47:15",
+      "anchor": "दूध की नहरें",
+      "text": "दूध",
+      "word": 14,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 31,
+      "ref": "47:15",
+      "anchor": "शराब की नहरें",
+      "text": "की",
+      "word": 19,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 32,
+      "ref": "47:15",
+      "anchor": "शराब की नहरें",
+      "text": "शराब",
+      "word": 20,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 33,
+      "ref": "47:15",
+      "anchor": "हर तरह के फल हैं",
+      "text": "फल",
+      "word": 31,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 34,
+      "ref": "47:15",
+      "anchor": "क्या ये उन जैसे हैं जो आग",
+      "text": "जो",
+      "word": 35,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        44
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 35,
+      "ref": "47:17",
+      "anchor": "उन्हें सही राह पर और",
+      "text": "राह",
+      "word": 4,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        6
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 36,
+      "ref": "47:17",
+      "anchor": "और आगे बढ़ाया",
+      "text": "बढ़ाया",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        6
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 37,
+      "ref": "47:17",
+      "anchor": "बचने का गुण दिया",
+      "text": "गुण",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        6
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 38,
+      "ref": "47:18",
+      "anchor": "के सिवा किसी और बात का",
+      "text": "किसी",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        10
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 39,
+      "ref": "47:18",
+      "anchor": "कहाँ काम आएगा",
+      "text": "काम",
+      "word": 11,
+      "sourceClauseIndex": 1,
+      "sourceClauseWordRange": [
+        11,
+        15
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 40,
+      "ref": "47:19",
+      "anchor": "औरतों के लिए माफ़ी",
+      "text": "के",
+      "word": 9,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 41,
+      "ref": "47:20",
+      "anchor": "मौत की बेहोशी",
+      "text": "मौत",
+      "word": 25,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        27
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 42,
+      "ref": "47:20",
+      "anchor": "मौत की बेहोशी",
+      "text": "की",
+      "word": 24,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        27
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 43,
+      "ref": "47:20",
+      "anchor": "मौत की बेहोशी",
+      "text": "बेहोशी",
+      "word": 22,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        27
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 44,
+      "ref": "47:21",
+      "anchor": "भली बात चाहिए",
+      "text": "चाहिए",
+      "word": 1,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        12
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 45,
+      "ref": "47:21",
+      "anchor": "मामला पक्का हो गया",
+      "text": "पक्का",
+      "word": 5,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        12
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 46,
+      "ref": "47:23",
+      "anchor": "जिन पर अल्लाह ने",
+      "text": "पर",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        7
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 47,
+      "ref": "47:24",
+      "anchor": "क़ुरआन पर सोच-विचार",
+      "text": "पर",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        7
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 48,
+      "ref": "47:25",
+      "anchor": "पीठ फेरकर लौट गए",
+      "text": "पीठ",
+      "word": 5,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        16
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 49,
+      "ref": "47:25",
+      "anchor": "पीठ फेरकर लौट गए",
+      "text": "फेरकर",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        16
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 50,
+      "ref": "47:25",
+      "anchor": "हो जाने के बाद",
+      "text": "के",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        16
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 51,
+      "ref": "47:25",
+      "anchor": "हो जाने के बाद",
+      "text": "बाद",
+      "word": 7,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        16
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 52,
+      "ref": "47:25",
+      "anchor": "साफ़ हो जाने के बाद",
+      "text": "जाने",
+      "word": 9,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        16
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 53,
+      "ref": "47:27",
+      "anchor": "पीठों पर मारते",
+      "text": "पर",
+      "word": 7,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        7
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 54,
+      "ref": "47:31",
+      "anchor": "सब्र करने वालों को पहचानकर",
+      "text": "को",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        8
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 55,
+      "ref": "47:32",
+      "anchor": "हो जाने के बाद",
+      "text": "के",
+      "word": 10,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        21
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 56,
+      "ref": "47:32",
+      "anchor": "हो जाने के बाद",
+      "text": "बाद",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        21
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 57,
+      "ref": "47:38",
+      "anchor": "अपना ही नुकसान",
+      "text": "अपना",
+      "word": 16,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        29
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 58,
+      "ref": "47:38",
+      "anchor": "अपना ही नुकसान",
+      "text": "नुकसान",
+      "word": 14,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        29
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 59,
+      "ref": "47:38",
+      "anchor": "तुम्हारी जगह दूसरे",
+      "text": "तुम्हारी",
+      "word": 25,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        29
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 60,
+      "ref": "47:38",
+      "anchor": "तुम्हारी जगह दूसरे",
+      "text": "जगह",
+      "word": 23,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        29
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 61,
+      "ref": "48:1",
+      "anchor": "बेशक हमने तुम्हें",
+      "text": "हमने",
+      "word": 1,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        5
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 62,
+      "ref": "48:2",
+      "anchor": "बाद के गुनाह माफ़",
+      "text": "गुनाह",
+      "word": 7,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        15
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 63,
+      "ref": "48:5",
+      "anchor": "औरतों को बाग़ों",
+      "text": "को",
+      "word": 3,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        19
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 64,
+      "ref": "48:5",
+      "anchor": "नहरें बहती हैं",
+      "text": "नहरें",
+      "word": 8,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        19
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 65,
+      "ref": "48:6",
+      "anchor": "बुरी मुसीबत उन्हीं",
+      "text": "बुरी",
+      "word": 12,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        21
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 66,
+      "ref": "48:6",
+      "anchor": "बुरी मुसीबत उन्हीं",
+      "text": "मुसीबत",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        21
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 67,
+      "ref": "48:6",
+      "anchor": "मुसीबत उन्हीं को घेरेगी",
+      "text": "उन्हीं",
+      "word": 10,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        21
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 68,
+      "ref": "48:6",
+      "anchor": "लौटने की बुरी जगह है",
+      "text": "बुरी",
+      "word": 20,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        21
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 69,
+      "ref": "48:6",
+      "anchor": "लौटने की बुरी जगह है",
+      "text": "जगह",
+      "word": 21,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        21
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 70,
+      "ref": "48:8",
+      "anchor": "बनाकर भेजा है",
+      "text": "बनाकर",
+      "word": 2,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        5
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 71,
+      "ref": "48:9",
+      "anchor": "रसूल पर ईमान लाओ",
+      "text": "पर",
+      "word": 2,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        8
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 72,
+      "ref": "48:9",
+      "anchor": "शाम अल्लाह की पाकी",
+      "text": "अल्लाह",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        8
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 73,
+      "ref": "48:10",
+      "anchor": "अल्लाह का हाथ उनके",
+      "text": "हाथ",
+      "word": 7,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        25
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 74,
+      "ref": "48:10",
+      "anchor": "अपना ही नुकसान",
+      "text": "अपना",
+      "word": 16,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        25
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 75,
+      "ref": "48:10",
+      "anchor": "अपना ही नुकसान",
+      "text": "नुकसान",
+      "word": 14,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        25
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 76,
+      "ref": "48:10",
+      "anchor": "जिसके बारे में अल्लाह",
+      "text": "बारे",
+      "word": 21,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        25
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 77,
+      "ref": "48:10",
+      "anchor": "अल्लाह से वादा किया है",
+      "text": "वादा",
+      "word": 20,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        25
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 78,
+      "ref": "48:11",
+      "anchor": "घर वालों ने हमें",
+      "text": "ने",
+      "word": 8,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        37
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 79,
+      "ref": "48:11",
+      "anchor": "तुम्हारे कामों की पूरी खबर",
+      "text": "कामों",
+      "word": 36,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        37
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 80,
+      "ref": "48:11",
+      "anchor": "कामों की पूरी खबर",
+      "text": "की",
+      "word": 35,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        37
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 81,
+      "ref": "48:13",
+      "anchor": "रसूल पर ईमान",
+      "text": "पर",
+      "word": 4,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        9
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 82,
+      "ref": "48:15",
+      "anchor": "तुम ग़नीमतें लेने",
+      "text": "ग़नीमतें",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        31
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 83,
+      "ref": "48:15",
+      "anchor": "लेने के लिए निकलोगे",
+      "text": "के",
+      "word": 7,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        31
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 84,
+      "ref": "48:15",
+      "anchor": "बहुत कम ही समझते थे",
+      "text": "ही",
+      "word": 30,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        31
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 85,
+      "ref": "48:15",
+      "anchor": "बहुत कम ही समझते थे",
+      "text": "समझते",
+      "word": 29,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        31
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 86,
+      "ref": "48:15",
+      "anchor": "बहुत कम ही समझते थे",
+      "text": "थे",
+      "word": 27,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        31
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 87,
+      "ref": "48:16",
+      "anchor": "बहुत ताक़तवर एक कौम",
+      "text": "ताक़तवर",
+      "word": 9,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 88,
+      "ref": "48:16",
+      "anchor": "लड़ाई में बहुत ताक़तवर",
+      "text": "बहुत",
+      "word": 10,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 89,
+      "ref": "48:17",
+      "anchor": "रसूल की बात मानेगा",
+      "text": "की",
+      "word": 16,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        27
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 90,
+      "ref": "48:17",
+      "anchor": "मानेगा, अल्लाह उसे बाग़ों",
+      "text": "अल्लाह",
+      "word": 17,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        27
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 91,
+      "ref": "48:17",
+      "anchor": "नहरें बहती हैं",
+      "text": "नहरें",
+      "word": 22,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        27
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 92,
+      "ref": "48:20",
+      "anchor": "जो तुम लोगे",
+      "text": "जो",
+      "word": 5,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        12
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 93,
+      "ref": "48:20",
+      "anchor": "और यह इसलिए हुआ ताकि",
+      "text": "इसलिए",
+      "word": 13,
+      "sourceClauseIndex": 1,
+      "sourceClauseWordRange": [
+        13,
+        18
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 94,
+      "ref": "48:21",
+      "anchor": "और दूसरी भी ग़नीमतें हैं",
+      "text": "ग़नीमतें",
+      "word": 1,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 95,
+      "ref": "48:21",
+      "anchor": "जिन पर तुम्हारा बस",
+      "text": "जिन",
+      "word": 4,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 96,
+      "ref": "48:21",
+      "anchor": "तुम्हारा बस नहीं चला",
+      "text": "नहीं",
+      "word": 2,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 97,
+      "ref": "48:23",
+      "anchor": "पहले से ही चला",
+      "text": "से",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        12
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 98,
+      "ref": "48:24",
+      "anchor": "देने के बाद मक्का",
+      "text": "के",
+      "word": 10,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        19
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 99,
+      "ref": "48:24",
+      "anchor": "देने के बाद मक्का",
+      "text": "बाद",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        19
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 100,
+      "ref": "48:24",
+      "anchor": "बढ़त देने के बाद",
+      "text": "देने",
+      "word": 13,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        19
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 101,
+      "ref": "48:24",
+      "anchor": "तुम्हारे कामों को देखने",
+      "text": "कामों",
+      "word": 18,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        19
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 102,
+      "ref": "48:24",
+      "anchor": "कामों को देखने",
+      "text": "को",
+      "word": 17,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        19
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 103,
+      "ref": "48:25",
+      "anchor": "मस्जिदे-हराम से",
+      "text": "मस्जिदे",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 104,
+      "ref": "48:25",
+      "anchor": "मस्जिदे-हराम से",
+      "text": "हराम",
+      "word": 7,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 105,
+      "ref": "48:25",
+      "anchor": "जगह तक पहुँचने से",
+      "text": "पहुँचने",
+      "word": 11,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 106,
+      "ref": "48:25",
+      "anchor": "जानते नहीं थे",
+      "text": "थे",
+      "word": 18,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 107,
+      "ref": "48:25",
+      "anchor": "यह डर न होता कि",
+      "text": "डर",
+      "word": 20,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 108,
+      "ref": "48:25",
+      "anchor": "यह डर न होता कि",
+      "text": "न",
+      "word": 13,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 109,
+      "ref": "48:25",
+      "anchor": "और अनजाने में उनकी वजह",
+      "text": "अनजाने",
+      "word": 26,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 110,
+      "ref": "48:25",
+      "anchor": "और अनजाने में उनकी वजह",
+      "text": "में",
+      "word": 25,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 111,
+      "ref": "48:25",
+      "anchor": "रोका इसलिए गया ताकि",
+      "text": "इसलिए",
+      "word": 27,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        40
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 112,
+      "ref": "48:26",
+      "anchor": "घमंड भरी ज़िद रखी",
+      "text": "घमंड",
+      "word": 7,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 113,
+      "ref": "48:26",
+      "anchor": "हर चीज़ को खूब",
+      "text": "चीज़",
+      "word": 27,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 114,
+      "ref": "48:26",
+      "anchor": "हर चीज़ को खूब",
+      "text": "को",
+      "word": 26,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 115,
+      "ref": "48:27",
+      "anchor": "सपना सच्चा साबित किया",
+      "text": "सच्चा",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 116,
+      "ref": "48:27",
+      "anchor": "सपना सच्चा साबित किया",
+      "text": "साबित",
+      "word": 2,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 117,
+      "ref": "48:27",
+      "anchor": "मस्जिदे-हराम में",
+      "text": "मस्जिदे",
+      "word": 8,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 118,
+      "ref": "48:27",
+      "anchor": "मस्जिदे-हराम में",
+      "text": "हराम",
+      "word": 9,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 119,
+      "ref": "48:27",
+      "anchor": "मस्जिदे-हराम में",
+      "text": "में",
+      "word": 8,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 120,
+      "ref": "48:27",
+      "anchor": "बिना डरे",
+      "text": "बिना",
+      "word": 17,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 121,
+      "ref": "48:27",
+      "anchor": "बिना डरे",
+      "text": "डरे",
+      "word": 18,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 122,
+      "ref": "48:27",
+      "anchor": "तुम जानते नहीं थे",
+      "text": "थे",
+      "word": 21,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 123,
+      "ref": "48:27",
+      "anchor": "उससे पहले",
+      "text": "उस",
+      "word": 26,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 124,
+      "ref": "48:27",
+      "anchor": "उससे पहले",
+      "text": "से",
+      "word": 24,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 125,
+      "ref": "48:27",
+      "anchor": "उससे पहले",
+      "text": "पहले",
+      "word": 25,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 126,
+      "ref": "48:27",
+      "anchor": "एक नज़दीक की जीत",
+      "text": "एक",
+      "word": 27,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 127,
+      "ref": "48:27",
+      "anchor": "एक नज़दीक की जीत",
+      "text": "नज़दीक",
+      "word": 28,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 128,
+      "ref": "48:27",
+      "anchor": "एक नज़दीक की जीत",
+      "text": "जीत",
+      "word": 27,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        28
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 129,
+      "ref": "48:28",
+      "anchor": "दीन के साथ भेजा",
+      "text": "के",
+      "word": 5,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 130,
+      "ref": "48:28",
+      "anchor": "दीन के साथ भेजा",
+      "text": "दीन",
+      "word": 6,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 131,
+      "ref": "48:28",
+      "anchor": "दीनों पर बढ़त दे",
+      "text": "बढ़त",
+      "word": 8,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        14
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 132,
+      "ref": "48:29",
+      "anchor": "चेहरों पर है",
+      "text": "पर",
+      "word": 20,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        54
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 133,
+      "ref": "48:29",
+      "anchor": "एक पौधे जैसी है",
+      "text": "पौधे",
+      "word": 32,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        54
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 134,
+      "ref": "48:29",
+      "anchor": "जिसने अपना अंकुर निकाला",
+      "text": "जिसने",
+      "word": 33,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        54
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 135,
+      "ref": "48:29",
+      "anchor": "जिसने अपना अंकुर निकाला",
+      "text": "अंकुर",
+      "word": 34,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        54
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 136,
+      "ref": "48:29",
+      "anchor": "अपने तनों पर सीधा",
+      "text": "तनों",
+      "word": 39,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        54
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 137,
+      "ref": "48:29",
+      "anchor": "ताकि अल्लाह उनके ज़रिए",
+      "text": "अल्लाह",
+      "word": 42,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        54
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 138,
+      "ref": "48:29",
+      "anchor": "ताकि अल्लाह उनके ज़रिए",
+      "text": "उनके",
+      "word": 43,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        54
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    },
+    {
+      "caseIndex": 139,
+      "ref": "48:29",
+      "anchor": "इनाम का वादा",
+      "text": "का",
+      "word": 53,
+      "sourceClauseIndex": 0,
+      "sourceClauseWordRange": [
+        1,
+        54
+      ],
+      "fullAyahAnchorOccurrences": 1,
+      "clauseAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "primaryOwnerResult": "PASS"
+    }
+  ]
+}

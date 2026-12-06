@@ -33,6 +33,7 @@ BANNED = ('तथा','यद्यपि','तनिक','किंतु','प
           'पश्चात','क्षमा','दयालु','संदेह','परोक्ष निंदा','संबंधी','अग्नि','गगन','ग्रंथ')
 HEAVY = re.compile(r'(?<![\w\u0900-\u097f])(?:'+'|'.join(map(re.escape,BANNED))+r')(?![\w\u0900-\u097f])')
 COLOR = re.compile(r'#[0-9A-Fa-f]{6}')
+REVIEW_MARKER = re.compile(r'\{\s*\d+(?:\s*[-+,]\s*\d+)*\s*\}')
 
 class InvalidContent(ValueError):
     pass
@@ -45,6 +46,7 @@ def text(value, where, *, empty=False):
     require(isinstance(value,str),where,'expected text')
     require(empty or bool(value.strip()),where,'empty text')
     require(not any(c in value for c in '()[]'),where,'brackets or footnote markers in reading text')
+    require(REVIEW_MARKER.search(value) is None,where,'unresolved reviewer word-link marker in reading text')
     require('MISSING' not in value and '\ufffd' not in value,where,'missing-source placeholder or broken Unicode')
     match=HEAVY.search(value)
     require(match is None,where,'heavy word: '+(match.group() if match else ''))

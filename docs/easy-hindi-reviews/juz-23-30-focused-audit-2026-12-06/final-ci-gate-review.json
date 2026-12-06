@@ -1,0 +1,137 @@
+{
+  "status": "READ_ONLY_CI_CONFIGURATION_REVIEW_COMPLETE",
+  "reviewDate": "2026-12-06",
+  "executionStatus": "No CI, build, signing, upload or native execution performed by this review. Actual final results pending.",
+  "reviewedSha256": {
+    ".github/workflows/verify-offline-content.yml": "c5bbd45f819a43078a78f604af3d4d0671ff6fa4bc14af568ce2f727b5a5e71c",
+    ".github/workflows/release-build.yml": "c8299e9d29964f7bd4fb7845bae1ce4b22ce07c74af1a26840e68badec87301a",
+    "app/build.gradle": "ef882dec6fdc30f724d7cd2bb2de8b462afb3f8b58233c455ab6b15e8026f821",
+    "core/build.gradle": "604beba14ba1fb78ae5eafa2afff8abdf71f46dcae7630345c873e0907752452",
+    "docs/easy-hindi-reviews/native-reader/pom.xml": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "a6688a7bb75f13975d5f6915e1af66c9531893cfc362f88abd68c81841f67306",
+    "tools/build_content.py": "a44e2e34d096f7fc456d80282d6862ab16e0fa5cdcb23b1f47e0ca55a76d8478",
+    "tools/test_easy_hindi_validation.py": "c8d390dbb813fd725b860cbfa23a9fd87e70d40b4f308d0c27ffe8d4b423fda3"
+  },
+  "automaticTriggers": {
+    "pullRequestBase": "main",
+    "pushBranches": [
+      "main",
+      "upgrade/**",
+      "audit/**",
+      "fix/**",
+      "change/**",
+      "cleanup/**"
+    ],
+    "sameRequiredPathsOnPushAndPullRequest": true,
+    "newAuditDirectoryGlob": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/**",
+    "newFixturePathsCovered": [
+      "literal-cases.json",
+      "note-cases.json",
+      "reverse-cases.json"
+    ],
+    "otherRelevantCoveredPaths": [
+      "source-vault/easy-hindi/**",
+      "app/src/main/assets/easy-hindi/**",
+      "app/src/main/assets/fatiha-hindi.json",
+      "data/easy-hindi/**",
+      "docs/easy-hindi-reviews/native-reader/**",
+      "tools/**",
+      "app/src/main/java/com/aaris/quran/**"
+    ],
+    "concurrency": "Branch push and PR share the head-branch concurrency group; cancel-in-progress=true. Inspect the latest completed run for the final commit; a superseded cancelled run is not a PASS."
+  },
+  "readerTapsJob": {
+    "runner": "ubuntu-latest",
+    "jdk": "Temurin 17",
+    "timeoutMinutes": 30,
+    "preparation": "Fresh RUNNER_TEMP/native-reader via committed prepare.py, copying current production Java/test/POM and verifying pinned AndroidX AARs.",
+    "command": "mvn -B --no-transfer-progress -f \"$work/pom.xml\" -Daaris.repo=\"$PWD\" -Dtest=ReaderHitTest test",
+    "wholeCurrentClassRuns": true,
+    "currentDistinctTestMethods": 78,
+    "ignoreAnnotations": 0,
+    "runtime": "Robolectric 4.16.1; @Config(sdk=35); native graphics; configured traversal widths 360/510 px.",
+    "failureHandling": "set -euo pipefail; no continue-on-error or testFailureIgnore.",
+    "countLimit": "The workflow invokes the complete class but does not itself assert an exact XML count of 78; the separate final frozen runner supplies that exact-name/count evidence."
+  },
+  "verifyJob": {
+    "runner": "ubuntu-latest",
+    "jdk": "Temurin 17",
+    "timeoutMinutes": 35,
+    "offlineContentCommands": [
+      "python3 tools/build_content.py",
+      "python3 tools/validate_easy_hindi.py",
+      "python3 tools/test_easy_hindi_validation.py",
+      "python3 tools/prepare_open_hadith_data.py",
+      "python3 tools/build_hadith.py --source build/generated/hadith-source",
+      "python3 tools/check.py [optional available Android jar/aapt2 arguments]",
+      "python3 tools/check_hadith.py",
+      "python3 tools/check_hadith_runtime.py --dependencies \"$RUNNER_TEMP/hadith-host-search\""
+    ],
+    "hindiBuilderIncluded": "build_content.py __main__ unconditionally calls build_easy_hindi.main() after the Quran and translation builders.",
+    "pythonTestModule": "unittest.main(), unfiltered: 62 current methods = 44 AlignmentReleaseGate +14 LearningMeaningRegression +4 FinalEightJuzGate; no skipped-test decorators found.",
+    "networkIsolation": "Evidence/content commands run in a new network namespace after pinned host-test dependencies are bootstrapped.",
+    "gradlePhases": [
+      [
+        ":app:assembleDebug"
+      ],
+      [
+        ":app:assembleRelease"
+      ],
+      [
+        ":core:lint",
+        ":app:lintDebug",
+        ":app:lintRelease"
+      ],
+      [
+        ":app:bundleRelease"
+      ]
+    ],
+    "gradleFlags": [
+      "--no-daemon",
+      "--no-parallel",
+      "--max-workers=1",
+      "--stacktrace"
+    ],
+    "lint": "Application abortOnError=true and checkDependencies=true; app lintDebug and lintRelease plus core standalone lint are explicitly invoked.",
+    "contentFreshness": "Gradle preBuild also depends on prepareContentPack and offline-contract checks."
+  },
+  "buildAndArtifactState": {
+    "applicationId": "com.aaris.quran",
+    "compileSdk": 35,
+    "targetSdk": 35,
+    "minSdk": 26,
+    "observedVersionName": "0.5.0",
+    "observedVersionCode": 6,
+    "normalVerificationSigning": "No private keystore file is tracked, and the automatic workflow injects no AARIS signing values or requireReleaseSigning=true. A fresh standard runner therefore builds debug-key-signed debug APK and unsigned release APK/AAB verification outputs.",
+    "expectedDefaultPaths": {
+      "debugApk": "app/build/outputs/apk/debug/app-debug.apk",
+      "unsignedReleaseApk": "app/build/outputs/apk/release/app-release-unsigned.apk",
+      "unsignedReleaseAab": "app/build/outputs/bundle/release/app-release.aab"
+    },
+    "automaticWorkflowUploadsPackages": false,
+    "signedWorkflow": {
+      "name": "Build signed release APK and AAB",
+      "trigger": "workflow_dispatch only",
+      "requirements": "Configured private repository signing secrets; assembleRelease and bundleRelease both use -PrequireReleaseSigning=true; production Gradle verifies the permanent expected certificate fingerprint.",
+      "packageVerification": [
+        "apksigner verify --verbose --print-certs on APK",
+        "jarsigner -verify on AAB",
+        "sha256sum on both outputs"
+      ],
+      "signedPaths": [
+        "app/build/outputs/apk/release/app-release.apk",
+        "app/build/outputs/bundle/release/app-release.aab"
+      ],
+      "uploadedArtifactName": "aaris-quran-signed-release-${{ github.sha }}",
+      "retentionDays": 30,
+      "executionOrSecretsAvailabilityVerified": false
+    }
+  },
+  "concreteLimits": [
+    "reader-taps reads committed generated assets, while the independent verify job rebuilds assets. No git-diff freshness assertion links those two job inputs. Final local rebuild, committed asset hashes and frozen-input native evidence must establish that they are the same intended content.",
+    "The automatic workflow verifies release packaging, not publishable signing or downloadable artifact availability. Do not describe automatic release packaging as a signed distributable release.",
+    "This static review cannot establish branch-protection requirements, completed GitHub checks, signatures or artifact sizes; inspect actual final commit runs."
+  ],
+  "blockingGapsForRequestedAutomaticGates": [],
+  "conclusion": "All requested automatic simulation, Hindi, lint, debug APK, release APK and release AAB commands are configured for this PR and its main push. New fixture changes trigger them. Preserve the stated unsigned-verification and committed-versus-rebuilt input distinctions in the final report."
+}

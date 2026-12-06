@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "67:1–10;67:11–15;67:16–20;67:21–25;67:26–30;68:1–7;68:8–16;68:17–25;68:26–34;68:35–41;68:42–47;68:48–52;69:1–10;69:11–18;69:19–24;69:25–31;69:32–37;69:38–45;69:46–52",
+  "reviewedRows": 134,
+  "literalCases": 688,
+  "noteCases": 533,
+  "reverseCases": 772,
+  "fixtureAyahs": 134,
+  "checks": [
+    "independently authored complete visible highlight sets",
+    "exact expanded individual base and context",
+    "semantic note substring",
+    "unique clause-local reverse anchor including prefatory Bismillah",
+    "independently authored primary owner for every target character",
+    "all completed secondary-reviewed row snapshots unchanged"
+  ],
+  "nativeTestsRun": false,
+  "errors": [],
+  "effectivePipelineOrder": [
+    "refine",
+    "enrich",
+    "expanded"
+  ]
+}

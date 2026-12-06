@@ -1,0 +1,139 @@
+{
+  "status": "INTEGRATED_LOCAL_DATA_AND_NATIVE_VALIDATION_PASS",
+  "previousMain": "a3eca8bb56d9e4b74e98eca3863b1ba4926708d9",
+  "integratedMain": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+  "upstreamPullRequest": 113,
+  "sourceRowsInIncomingScopeAlreadyIdentical": 532,
+  "all113SourceFilesUnchangedDuringIntegration": true,
+  "allPrior127RuntimeAndFixtureInputsUnchanged": true,
+  "restoredUpstreamDocuments": [
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/j23-a-review.json",
+      "blobSha": "4dba8e400717ee375c51c995c05f6d531b8a93d6",
+      "sha256": "4eedaf666cf4e2379f6491fb2f0ce521c6cc8670f604817d22d6df9784ebd80c"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/j23-b-review.json",
+      "blobSha": "9832130919e0035385bcb5fe503670bb7c557b8f",
+      "sha256": "6234d4f68025f8316596f0a13f360e94df44ca3f1b35c4b537cac007ce71d837"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/j23-root36-review.json",
+      "blobSha": "30c30f0e0caa4fe65e8841e598dff5a1354facc6",
+      "sha256": "c323f165453ff619e759ca4602e47bf7c9333ace21628f0df502570f4fab6134"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/j23-root39-review.json",
+      "blobSha": "9d470f8268c140e5c1bafb3f9bfa4119977a4e38",
+      "sha256": "2a70ea434d743ae016c429d1ea04cdf4a1e6081701ae0d7dfa61ad7ee581b1e7"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/j24-a-review.json",
+      "blobSha": "e7ce5b6ad3282033b1be75dd794c5af6ce3d9e59",
+      "sha256": "781b1db8ae96904ed07286222a4f403c72ac1a7013d1eedd6a76437375bd6bef"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/j24-b-review.json",
+      "blobSha": "b9abff5fc853e439e8b918570ab017d500c6650f",
+      "sha256": "c4483c362031c344c916d4a93b785b2dab9f4076888fcde4eb7a62a8a4351cff"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/j24-root-cross-review.json",
+      "blobSha": "8ad0630d535fd350fdb53bfdc4eb6100120978ff",
+      "sha256": "e4de97fc9f5577043ac3685caec098fee1fd6fe0c3d834d3c541b67dfe66b33b"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/j24-root-review.json",
+      "blobSha": "e7b282e971d3d17f7abf5cfeb33ad086f34366a9",
+      "sha256": "7939f2a2581d53b59a9193bdb6e17f8731c05ca3e345c4bcb79a228944781863"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+      "blobSha": "b478ccf600568b503b7a2f399ee30848ff3a3b09",
+      "sha256": "f3b6b5a1c02e983d45450f033e0adebb0585710d25b65e0ee4542a02f6b735f6"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+      "blobSha": "ae9c8b83a55314246031d6a954e6653f6c718095",
+      "sha256": "6c308e7675e9d0e8a17f65debee584cef5d6e80ca4c4e186b578bf8ba97ccd0b"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json",
+      "blobSha": "ccef5bba2ab481f0128102b5fc2fc69a4ece2445",
+      "sha256": "756eeae54014dc684deb49bed4efb9ce6b41560c269433150fa890545ba91961"
+    }
+  ],
+  "candidateChanges": {
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": {
+      "preimageSha256": "a6688a7bb75f13975d5f6915e1af66c9531893cfc362f88abd68c81841f67306",
+      "incomingSha256": "d8f10b6480314761f566cbe889e69129378c45368d0d742f0d6762e74a00e153",
+      "candidateSha256": "935e5df48f45fcf26b13ce7e30d2d5d580f249b380bc3681e70d90707ab02d09",
+      "candidatePath": "/tmp/quran-integration113/docs/easy-hindi-reviews/native-reader/ReaderHitTest.java"
+    },
+    "tools/test_easy_hindi_validation.py": {
+      "preimageSha256": "c8d390dbb813fd725b860cbfa23a9fd87e70d40b4f308d0c27ffe8d4b423fda3",
+      "incomingSha256": "24b2180e629215d2edf47d18e51c076ed632100b8a59b01c008f521a6a0d1ca5",
+      "candidateSha256": "d0228f8c23a66e8d69fec944312dcfbd93683453a53057373c53e65739d87d9c",
+      "candidatePath": "/tmp/quran-integration113/tools/test_easy_hindi_validation.py"
+    },
+    ".github/workflows/verify-offline-content.yml": {
+      "preimageSha256": "c5bbd45f819a43078a78f604af3d4d0671ff6fa4bc14af568ce2f727b5a5e71c",
+      "incomingSha256": "f3376fd9a37705f47721ed8c3b0ae09f50929a8c92a289abb8d4076166f5642e",
+      "candidateSha256": "c2303317aceb3622f299ce06ac71fa84a5a9d2c8871ef21e51db869ccfb6767a",
+      "candidatePath": "/tmp/quran-integration113/.github/workflows/verify-offline-content.yml"
+    }
+  },
+  "nativeMethodCount": 82,
+  "pythonTestCount": 66,
+  "finalNativeInputCount": 130,
+  "priorFull78": {
+    "status": "FAILED",
+    "failures": 2,
+    "seconds": 667.281,
+    "receipt": "native/final-reader-verification.json"
+  },
+  "pending": [
+    "PR and all GitHub Android lint/APK/AAB gates,merge and main checks"
+  ],
+  "legacyLiteralCorrection": {
+    "oldCases": 35,
+    "newCases": 55,
+    "changedOldTargets": 13,
+    "unchangedOldTargets": 22,
+    "additionalPartnerTargets": 20,
+    "sourceAndCumulativeFixtureMutation": false,
+    "basis": [
+      "legacy-literal-reconciliation-a.json",
+      "legacy-literal-reconciliation-b.json",
+      "legacy-literal-reconciliation-root.json"
+    ],
+    "finalTestSha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b",
+    "status": "PASS_TARGETED_2_METHOD_RECHECK"
+  },
+  "targetedRecheck": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 99.75,
+    "literalCasesAtBothWidths": 6021,
+    "legacyCasesAt510Px": 55,
+    "inputCount": 130,
+    "receipt": "native/upstream113-failure-recheck-verification.json"
+  },
+  "finalDataGate": {
+    "status": "PASS",
+    "pythonTests": 66,
+    "receipt": "final-data-after-upstream113-verification.json"
+  },
+  "finalNativeGate": {
+    "status": "PASS",
+    "tests": 82,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 737.192,
+    "receipt": "native/final-reader-attempt-2-verification.json",
+    "inputCount": 130
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "67:1–30;68:1–52;69:1–52",
+  "reviewedAyahs": 134,
+  "reviewedArabicBodyWords": 891,
+  "literalCases": 688,
+  "noteCases": 533,
+  "reverseCases": 772,
+  "semanticRowSnapshotsAllUnchanged": true,
+  "effectivePipelineOrder": [
+    "refine",
+    "enrich",
+    "expanded"
+  ],
+  "sourceAndAuthoredFixtureHashes": {
+    "/tmp/quran-app-advance/source-vault/easy-hindi/surah-067.json": "fd2cf91ac08f6fad5d0e78acc9725f41d7fd577e0f6dbb57672bba591d6734ec",
+    "/tmp/quran-app-advance/source-vault/easy-hindi/surah-068.json": "3e7e773915f4fcc79aaebe6e43bc1ad56acccea7723fc40adcea3e7a2c1d2c28",
+    "/tmp/quran-app-advance/source-vault/easy-hindi/surah-069.json": "1104f741e65c1d561cd17082dca3e2095c2aa967a40739665ef10a57c0a81a17",
+    "/tmp/quran-review/j29-root-literal.json": "09e54312ab98d830bbe4c8c87131654300330abf5e207a051ae6c4c323bf3825",
+    "/tmp/quran-review/j29-root-notes.json": "3c317bdfaa4ce7cd64e134bb602b7ca0c1be38504d7bdee18d1defda3ffeb44f",
+    "/tmp/quran-review/j29-root-reverse.json": "749ce6ec346ace043bea99288814a4af675e0c46c00ae495654850b8102a4bf3",
+    "/tmp/quran-review/j29-reader-cross-root.json": "89345bc2a7d8919c911f91024a143e8299f02b6dad9e5db2f1b25f0e6f92df44",
+    "/tmp/quran-review/j29-root-fixture-check.json": "59ffe636a61cf5e92af4df30864240efca7b5ed9b981cd02ccb73a1baa1787f7",
+    "/tmp/quran-review/root29_fixtures.py": "518b78568575deadbfe62b939a81342808addbb8f2c971f520735b356c4eb3c7",
+    "/tmp/quran-review/check_fixtures29root.py": "52e32d455e878a327a51137a736aa66691a4112ac3049c36379f645289c18a50",
+    "/tmp/quran-review/record_root29_secondary.py": "537d63aae4b6e62da6043bf9bab3a87eceeb2c8cf9ea2c5c50a883af8c8fb161"
+  },
+  "nativeJuz29": "PENDING explicit parent freeze",
+  "scopeLimit": "Final semantic source/fixture snapshot only; not a frozen native runtime-input receipt.",
+  "helperOrderComparisonEvidence": {
+    "path": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/review-helper-order-verification.json",
+    "sha256": "117a0470c661dea61f65c43adb08735005b8fda71b06525cd2da2c93ef21b8a9"
+  }
+}

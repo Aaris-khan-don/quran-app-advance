@@ -1,0 +1,144 @@
+{
+  "status": "READ_ONLY_POST_INTEGRATION_CI_AND_RUNNING_HARNESS_SNAPSHOT_COMPLETE",
+  "head": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+  "noNewRunsOrLiveChanges": true,
+  "nativeCompletionStatus": "Full82 run still owned by root; this snapshot is not a completion/PASS receipt.",
+  "nativeNames": {
+    "upstreamCount": 72,
+    "currentCount": 82,
+    "currentDistinct": 82,
+    "missingUpstreamNames": [],
+    "all72UpstreamRetained": true,
+    "testSha256": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b",
+    "additionalNames": [
+      "productionTapsForEveryJuzThirtyWord",
+      "productionTapsForEveryJuzTwentyEightWord",
+      "productionTapsForEveryJuzTwentyFiveWord",
+      "productionTapsForEveryJuzTwentyNineWord",
+      "productionTapsForEveryJuzTwentySevenWord",
+      "productionTapsForEveryJuzTwentySixWord",
+      "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+      "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+      "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths",
+      "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths"
+    ]
+  },
+  "currentTestFollowup": "Difference from candidate935e5df4 is the independently reviewed55-selection legacy compound-oracle update in one existing test method: former grouped phrases now have separate noun/pronoun/negation/auxiliary companion expectations. No method name changed; incoming matcher/helper/four new methods remain intact.",
+  "pythonConfiguredCounts": {
+    "AlignmentReleaseGate": 44,
+    "LearningMeaningRegression": 14,
+    "FinalEightJuzGate": 4,
+    "JuzTwentyThreeAndFourGate": 4
+  },
+  "pythonConfiguredTotal": 66,
+  "observedPythonEvidence": {
+    "receipt": "/tmp/quran-app-advance/docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/final-data-after-upstream113-verification.json",
+    "receiptSha256": "3c178885886c9d77d7f2a8cb381a462e1853139dd65f1b467a558e0b53673bee",
+    "status": "PASS",
+    "pythonTests": 66,
+    "pythonLogReports66AndBareOk": true,
+    "steps": [
+      {
+        "name": "build",
+        "command": [
+          "python3",
+          "tools/build_easy_hindi.py"
+        ],
+        "exitCode": 0,
+        "seconds": 4.64,
+        "log": "validation/after-upstream113-build.log"
+      },
+      {
+        "name": "validation",
+        "command": [
+          "python3",
+          "tools/validate_easy_hindi.py"
+        ],
+        "exitCode": 0,
+        "seconds": 0.874,
+        "log": "validation/after-upstream113-validation.log"
+      },
+      {
+        "name": "python-tests",
+        "command": [
+          "python3",
+          "tools/test_easy_hindi_validation.py"
+        ],
+        "exitCode": 0,
+        "seconds": 9.136,
+        "log": "validation/after-upstream113-python-tests.log"
+      }
+    ],
+    "scopeNote": "Actual completed data-gate evidence read; not a new run. Final Java oracle-only update is checked by the separately running fresh82 harness."
+  },
+  "ciConfiguration": {
+    "workflowSha256": "c2303317aceb3622f299ce06ac71fa84a5a9d2c8871ef21e51db869ccfb6767a",
+    "prToMainAndMainPushStillConfigured": true,
+    "auditGlobs": {
+      "docs/easy-hindi-reviews/juz-23-24-review/**": 2,
+      "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/**": 2
+    },
+    "nativeCommand": "mvn ... -Dtest=ReaderHitTest test; fresh prepare.py copies current82-method class",
+    "hindiCommands": [
+      "tools/build_content.py (calls build_easy_hindi)",
+      "tools/validate_easy_hindi.py",
+      "tools/test_easy_hindi_validation.py (all66)"
+    ],
+    "packagingAndLint": [
+      ":app:assembleDebug",
+      ":app:assembleRelease",
+      ":core:lint",
+      ":app:lintDebug",
+      ":app:lintRelease",
+      ":app:bundleRelease"
+    ],
+    "jobBodiesMatchReviewedCandidate": true,
+    "releaseAndBuildConfigsUnchangedFromPriorReview": {
+      ".github/workflows/release-build.yml": true,
+      "app/build.gradle": true,
+      "core/build.gradle": true,
+      "docs/easy-hindi-reviews/native-reader/pom.xml": true
+    },
+    "signingLimit": "Automatic verification supplies no signing inputs and creates unsigned release packaging outputs; signed APK/AAB upload remains the separate manual workflow.",
+    "actualGithubGateResults": "Pending separate final-commit inspection; no GitHub checks claimed passed here."
+  },
+  "runningHarness": {
+    "phase": "Snapshot during running final82, not completion proof",
+    "workdir": "/tmp/quran-native-final82",
+    "productionCount": 30,
+    "productionMismatches": [],
+    "testAndPom": {
+      "test": {
+        "live": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b",
+        "copied": "ebf5446575dcb2007b0bc667131df11018781d06148e8fbdcfea9c183eafbe6b"
+      },
+      "pom": {
+        "live": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b",
+        "copied": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b"
+      }
+    },
+    "frozenInputCount": 130,
+    "inputMismatchesAtInspection": [],
+    "externalFixturePaths": [
+      "docs/easy-hindi-reviews/juz-04-focused-audit-2026-12-05/literal-cases.json",
+      "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/literal-cases.json",
+      "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/meaning-cases.json",
+      "docs/easy-hindi-reviews/juz-06-focused-audit-2026-12-05/literal-cases.json",
+      "docs/easy-hindi-reviews/juz-06-focused-audit-2026-12-05/note-cases.json",
+      "docs/easy-hindi-reviews/juz-17-20-literal-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+      "docs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json",
+      "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/literal-cases.json",
+      "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/note-cases.json",
+      "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/reverse-cases.json"
+    ],
+    "beforeHashManifestSha256": "3c330283c081d5be323fd634030abf3460976397ab54d98cc18555423f98333b"
+  },
+  "detailedProductionCopyEvidence": {
+    "path": "/tmp/quran-review/post-upstream113-harness-snapshot.json",
+    "sha256": "31f7d9635619a96074980131835da81b790d43f9fab006a72168d17ecbaeb20a"
+  },
+  "findings": [],
+  "conclusion": "All72 upstream methods are present in current82; CI still executes the full class and all66 Python methods. Both audit fixture paths trigger both events. All30 production copies plus current test/POM and all130 captured inputs match at this running snapshot. Await actual final82 result and final after-run hashes."
+}

@@ -1,0 +1,324 @@
+{
+  "status": "SEMANTIC_RECONCILIATION_COMPLETE_SOURCE_UNCHANGED",
+  "reviewer": "audit_design",
+  "method": "Read-only independent Arabic/Hindi contextual review in separate Juz25→26→27 order; full source rows and every actual production refine→enrich→expanded popup were read, alongside earlier handwritten literal fixtures and the actual legacy hardcoded expectations. Proposed correctness is based on grammar, context and the prior independent record, not copied solely from runtime ownership.",
+  "legacyMethod": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+  "legacyFile": "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+  "reviewedAyahs": 5,
+  "reviewedBodyWords": 55,
+  "legacyTargetCases": 7,
+  "targetExpectationsNeedingChange": 6,
+  "targetExpectationsAlreadyCorrect": 1,
+  "companionWordWitnesses": 7,
+  "proposedTotalTargetAndCompanionEntries": 14,
+  "readings": [
+    {
+      "juz": 25,
+      "ref": "43:57",
+      "actualBodyWordsRead": 9,
+      "conclusion": "Read full Arabic/Hindi context, summary, all9 actual base/context/note popups and every owner. The example-giving verb/noun split is linguistically correct, and the canonical yasiddun/context popup describes the crowd’s noisy response. Retain source unchanged.",
+      "preauthoredLiteralEvidence": "j25-a-literal.json already explicitly gives word2 दी गई and word5 मिसाल.",
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura43-aya57.html"
+      ],
+      "reviewedRowSha256": "8dcc6b5792166ac32cc91b98cdc34e61542a4845313c529107ddc0697137e240",
+      "fullHindiActuallyRead": "और जब मरयम के बेटे की मिसाल दी गई, तो अचानक तुम्हारी क़ौम उस पर चिल्लाने लगी।"
+    },
+    {
+      "juz": 25,
+      "ref": "43:72",
+      "actualBodyWordsRead": 7,
+      "conclusion": "Read the complete inheritance-of-Paradise clause and all7 actual popups. Causal bi-ma, nominalized action, shared subject and explicit past auxiliary are correctly separated. Ibn Kathir explains the role of good deeds; QAC attaches bi-ma to being made inheritors. Retain the source and update only the obsolete legacy oracle.",
+      "preauthoredLiteralEvidence": "j25-a-literal.json already independently records exact word5, word6 and word7 selections proposed here.",
+      "sources": [
+        "https://corpus.quran.com/grammar.jsp?chapter=43&verse=72",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura43-aya72.html"
+      ],
+      "reviewedRowSha256": "26b127a177a2b423eb55149208f60c3a79d6f31063a4ece25aec2d5c6985f9ac",
+      "fullHindiActuallyRead": "और यह वह जन्नत है जिसका तुम्हें वारिस बनाया गया है, उन कामों की वजह से जो तुम करते थे।"
+    },
+    {
+      "juz": 26,
+      "ref": "46:3",
+      "actualBodyWordsRead": 15,
+      "conclusion": "Read both source clauses, full Arabic/Hindi, summary, all15 actual popups and owners. The final object को applies to heavens, earth and intervening things. The negative-except construction yields the shared restrictive ही; word7’s old selection is already correct.",
+      "preauthoredLiteralEvidence": "j26-a-literal.json already witnesses ma1 and illa7 as ही; j26-a-review.json explicitly records shared को for all three objects. No word3 literal case appears in that earlier A fixture file, so the newly specified को piece is independently justified by this rereading rather than claimed as a pre-existing oracle.",
+      "sources": [
+        "https://corpus.quran.com/grammar.jsp?chapter=46&verse=3",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura46-aya3.html"
+      ],
+      "reviewedRowSha256": "430b59905452d46680f42ef5fc80fe6736714e36558ddbabbbd0c259871ed50e",
+      "fullHindiActuallyRead": "हमने आसमानों, ज़मीन और उनके बीच की चीज़ों को सच्चाई के साथ और एक तय समय के लिए ही बनाया है। और जिन्होंने इनकार किया, वे उस बात से मुँह फेरते हैं जिससे उन्हें खबरदार किया गया।"
+    },
+    {
+      "juz": 26,
+      "ref": "46:16",
+      "actualBodyWordsRead": 18,
+      "conclusion": "Read all18 words, the accepted-work/forgiven-wrongs/Paradise/promise context, actual popups and owners. The explicit past kana is distinct from the passive promising verb. The earlier source change deliberately removed the incorrect था sharing. No source change is warranted.",
+      "preauthoredLiteralEvidence": "j26-a-literal.json explicitly records word17 था and word18 वादा plus उनसे किया जाता; the earlier A ledger explains this exact correction.",
+      "sources": [
+        "https://corpus.quran.com/grammar.jsp?chapter=46&verse=16"
+      ],
+      "reviewedRowSha256": "039586264f7a92043e990c3a5f1f766cc6e24721e78f405800757a6fdd60e7d7",
+      "fullHindiActuallyRead": "यही वे हैं जिनसे हम उनके किए हुए सबसे अच्छे काम क़बूल करेंगे और उनकी बुराइयों को माफ़ करेंगे। वे जन्नत वालों में होंगे। सच्चा वादा है जो उनसे किया जाता था।"
+    },
+    {
+      "juz": 27,
+      "ref": "52:14",
+      "actualBodyWordsRead": 6,
+      "conclusion": "Read the whole rebuke, all6 actual popups and each primary/shared owner. The relative and resumed object, explicit kana subject/past, and main denial verb are all distinct. QAC confirms bi-ha links to denial and identifies kuntum as a perfect verb plus plural subject; Ibn Kathir confirms the rebuke context.",
+      "preauthoredLiteralEvidence": "j27-root-literal.json already explicitly records exactly word3/5 जिसे, word4 तुम+थे, word6 तुम झुठलाते; the root ledger records separating the old bi-ha/tukadhdhibun group.",
+      "sources": [
+        "https://corpus.quran.com/grammar.jsp?chapter=52&verse=14",
+        "https://corpus.quran.com/wordmorphology.jsp?location=(52:14:4)",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura52-aya14.html"
+      ],
+      "reviewedRowSha256": "5973f619ab7c6d0169c5e0113a96f99f58659ef77ee8050f7474b4801a6ef9af",
+      "fullHindiActuallyRead": "यही वह आग है जिसे तुम झुठलाते थे।"
+    }
+  ],
+  "cases": [
+    {
+      "ref": "43:57",
+      "word": 2,
+      "oldExpectedPieces": [
+        {
+          "anchor": "मिसाल दी गई",
+          "text": "मिसाल दी गई"
+        }
+      ],
+      "needsChange": true,
+      "expectedPieces": [
+        {
+          "anchor": "मिसाल दी गई",
+          "text": "दी गई"
+        }
+      ],
+      "partnerWitnesses": [
+        {
+          "ref": "43:57",
+          "word": 5,
+          "pieces": [
+            {
+              "anchor": "मिसाल दी गई",
+              "text": "मिसाल"
+            }
+          ]
+        }
+      ],
+      "rationale": "D uriba is the passive verb in the example-giving idiom; mathalan5 is the separately printed example noun. The old whole phrase wrongly attributes the noun to the verb. Both new entries retain every letter of the old phrase."
+    },
+    {
+      "ref": "43:72",
+      "word": 5,
+      "oldExpectedPieces": [
+        {
+          "anchor": "उन कामों की वजह से जो",
+          "text": "उन कामों की वजह से जो"
+        }
+      ],
+      "needsChange": true,
+      "expectedPieces": [
+        {
+          "anchor": "उन कामों की वजह से जो",
+          "text": "उन"
+        },
+        {
+          "anchor": "उन कामों की वजह से जो",
+          "text": "की वजह से जो"
+        }
+      ],
+      "partnerWitnesses": [],
+      "partnerCoverageFromOtherReconciledEntry": "43:72 word7 explicitly selects कामों.",
+      "rationale": "Bi-ma gives the cause and relative/correlative link. कामों is the Hindi nominal recast of actual action taamalun7, not the lexical meaning of bi-ma5."
+    },
+    {
+      "ref": "43:72",
+      "word": 7,
+      "oldExpectedPieces": [
+        {
+          "anchor": "तुम करते थे",
+          "text": "तुम करते थे"
+        }
+      ],
+      "needsChange": true,
+      "expectedPieces": [
+        {
+          "anchor": "उन कामों की वजह",
+          "text": "कामों"
+        },
+        {
+          "anchor": "जो तुम करते थे",
+          "text": "तुम करते"
+        }
+      ],
+      "partnerWitnesses": [
+        {
+          "ref": "43:72",
+          "word": 6,
+          "pieces": [
+            {
+              "anchor": "जो तुम करते थे",
+              "text": "तुम"
+            },
+            {
+              "anchor": "जो तुम करते थे",
+              "text": "थे"
+            }
+          ]
+        }
+      ],
+      "rationale": "Taamalun carries doing and its plural subject, expressed here by कामों and तुम करते. The actual kana verb kuntum6 supplies past थे; तुम is shared between both finite forms. The companion retains the removed past auxiliary as an explicit tested expectation."
+    },
+    {
+      "ref": "46:3",
+      "word": 3,
+      "oldExpectedPieces": [
+        {
+          "anchor": "आसमानों",
+          "text": "आसमानों"
+        }
+      ],
+      "needsChange": true,
+      "expectedPieces": [
+        {
+          "anchor": "आसमानों",
+          "text": "आसमानों"
+        },
+        {
+          "anchor": "चीज़ों को",
+          "text": "को"
+        }
+      ],
+      "partnerWitnesses": [],
+      "rationale": "Heavens is one of three coordinated creation objects. Hindi writes the object postposition once after the final item, so को also contributes to the heavens noun. This addition makes the old expectation complete; it removes no old phrase coverage."
+    },
+    {
+      "ref": "46:3",
+      "word": 7,
+      "oldExpectedPieces": [
+        {
+          "anchor": "ही बनाया है",
+          "text": "ही"
+        }
+      ],
+      "needsChange": false,
+      "expectedPieces": [
+        {
+          "anchor": "ही बनाया है",
+          "text": "ही"
+        }
+      ],
+      "partnerWitnesses": [
+        {
+          "ref": "46:3",
+          "word": 1,
+          "pieces": [
+            {
+              "anchor": "ही बनाया है",
+              "text": "ही"
+            }
+          ]
+        }
+      ],
+      "rationale": "The existing word7 expectation is still correct. Negative ma1 plus illa7 jointly express restriction as ही; their distinct base meanings remain नहीं and सिवा. The companion explicitly witnesses the other member of the already reviewed construction."
+    },
+    {
+      "ref": "46:16",
+      "word": 18,
+      "oldExpectedPieces": [
+        {
+          "anchor": "सच्चा वादा",
+          "text": "वादा"
+        },
+        {
+          "anchor": "उनसे किया जाता था",
+          "text": "उनसे किया जाता था"
+        }
+      ],
+      "needsChange": true,
+      "expectedPieces": [
+        {
+          "anchor": "सच्चा वादा",
+          "text": "वादा"
+        },
+        {
+          "anchor": "जो उनसे किया जाता था",
+          "text": "उनसे किया जाता"
+        }
+      ],
+      "partnerWitnesses": [
+        {
+          "ref": "46:16",
+          "word": 17,
+          "pieces": [
+            {
+              "anchor": "जो उनसे किया जाता था",
+              "text": "था"
+            }
+          ]
+        }
+      ],
+      "rationale": "Passive yuadun18 gives promising and its recipients; Hindi वादा is shared with the explicit promise noun14. The separately printed kanu17 supplies past था, which must not be included in word18. The word17 companion preserves the old past-tense coverage."
+    },
+    {
+      "ref": "52:14",
+      "word": 6,
+      "oldExpectedPieces": [
+        {
+          "anchor": "जिसे तुम झुठलाते थे",
+          "text": "जिसे तुम झुठलाते थे"
+        }
+      ],
+      "needsChange": true,
+      "expectedPieces": [
+        {
+          "anchor": "तुम झुठलाते थे",
+          "text": "तुम झुठलाते"
+        }
+      ],
+      "partnerWitnesses": [
+        {
+          "ref": "52:14",
+          "word": 3,
+          "pieces": [
+            {
+              "anchor": "जिसे तुम झुठलाते",
+              "text": "जिसे"
+            }
+          ]
+        },
+        {
+          "ref": "52:14",
+          "word": 5,
+          "pieces": [
+            {
+              "anchor": "जिसे तुम झुठलाते",
+              "text": "जिसे"
+            }
+          ]
+        },
+        {
+          "ref": "52:14",
+          "word": 4,
+          "pieces": [
+            {
+              "anchor": "तुम झुठलाते थे",
+              "text": "तुम"
+            },
+            {
+              "anchor": "तुम झुठलाते थे",
+              "text": "थे"
+            }
+          ]
+        }
+      ],
+      "rationale": "Tukadhdhibun6 gives denying and the plural subject. The relative object जिसे belongs jointly to allati3 and resumptive bi-ha5. Kuntum4 carries past थे and the same plural subject तुम. The three companions retain the complete old phrase and assert the correct individual word contributions."
+    }
+  ],
+  "proposedJavaReplacementEntries": "o(43,57,2,p(\"मिसाल दी गई\",\"दी गई\")),\no(43,57,5,p(\"मिसाल दी गई\",\"मिसाल\")),\no(43,72,5,p(\"उन कामों की वजह से जो\",\"उन\"),p(\"उन कामों की वजह से जो\",\"की वजह से जो\")),\no(43,72,7,p(\"उन कामों की वजह\",\"कामों\"),p(\"जो तुम करते थे\",\"तुम करते\")),\no(43,72,6,p(\"जो तुम करते थे\",\"तुम\"),p(\"जो तुम करते थे\",\"थे\")),\no(46,3,3,p(\"आसमानों\"),p(\"चीज़ों को\",\"को\")),\no(46,3,7,p(\"ही बनाया है\",\"ही\")),\no(46,3,1,p(\"ही बनाया है\",\"ही\")),\no(46,16,18,p(\"सच्चा वादा\",\"वादा\"),p(\"जो उनसे किया जाता था\",\"उनसे किया जाता\")),\no(46,16,17,p(\"जो उनसे किया जाता था\",\"था\")),\no(52,14,6,p(\"तुम झुठलाते थे\",\"तुम झुठलाते\")),\no(52,14,3,p(\"जिसे तुम झुठलाते\",\"जिसे\")),\no(52,14,5,p(\"जिसे तुम झुठलाते\",\"जिसे\")),\no(52,14,4,p(\"तुम झुठलाते थे\",\"तुम\"),p(\"तुम झुठलाते थे\",\"थे\"))",
+  "sourceChangesRecommended": [],
+  "sourceOrFixtureOrTestMutation": false,
+  "testsOrBuildsExecuted": false,
+  "limits": "This reports semantic expectations for the listed legacy cases only. Root must integrate the exact oracle changes and execute the targeted and full native gates; this report does not claim either run passed."
+}

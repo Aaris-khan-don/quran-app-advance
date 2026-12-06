@@ -1,0 +1,642 @@
+{
+  "reviewer": "reader_tests independent cross-review",
+  "reviewDateUserTimezone": "2026-12-06",
+  "juz": 26,
+  "mode": "READ_ONLY: no source, generated data, fixtures, or production code changed",
+  "scope": "Only the 41 parent-selected high-risk rows in current Juz26; not a new review of other rows or of Juz27.",
+  "method": "Manually read numbered Tanzil Arabic, full Hindi, every displayed clause/link, individual word meaning, teacher note, and summary in small read.py batches. Checked syntax, discourse references, idiomatic scope and meaningful primary tap owners. Consulted primary tafsir and QAC where interpretive/grammatical doubt remained. Serialization/hash code does not make semantic judgments.",
+  "reviewedAyahs": 41,
+  "reviewedCountsBySurah": {
+    "50": 23,
+    "51": 18
+  },
+  "conclusion": "No proven Arabic mistranslation, incorrect shared primary tap owner, or substantively stale clause note in the 41 selected rows. Two minor Hindi clarity/grammar findings were accepted and fixed by the parent; the affected current text and word1 note were re-read after correction.",
+  "nativeStatus": "Not run: awaiting final Juz26 freeze. These are source-level semantic conclusions, not runtime passes.",
+  "sourceFilesAtReportCapture": [
+    {
+      "path": "source-vault/easy-hindi/surah-050.json",
+      "sha256AtReportCapture": "a09a372b10e486df4f3438ce8c7108cd9dfede29670efbb9b37f76f3cf58ef0c"
+    },
+    {
+      "path": "source-vault/easy-hindi/surah-051.json",
+      "sha256AtReportCapture": "a19faa191ae3c4f6edd971006e5f96f4a0257df48eadba474151af2d63d895e6"
+    }
+  ],
+  "blockingSemanticOrOwnerFindings": [],
+  "findings": [
+    {
+      "id": "R26-01",
+      "ref": "50:43",
+      "severity": "minor_hindi_grammar",
+      "field": "teacherSummary (and any matching clause note)",
+      "observed": "हम ही ज़िंदा करते, मौत देते और हमारी ही ओर सबका लौटना है।",
+      "reason": "The first coordinated predicates need their own plural auxiliary; the final singular है belongs to लौटना and does not complete करते/देते naturally.",
+      "suggested": "हम ही ज़िंदा करते हैं और मौत देते हैं; सबको हमारी ही ओर लौटना है।",
+      "impact": "No full translation or Arabic/Hindi ownership change is needed.",
+      "resolution": "ACCEPTED_AND_FIXED_BY_PARENT; affected text rechecked, no broad rerun",
+      "appliedText": "हम ही ज़िंदा करते हैं और मौत देते हैं, और हमारी ही ओर सबको लौटना है।"
+    },
+    {
+      "id": "R26-02",
+      "ref": "51:26",
+      "severity": "minor_context_clarity_optional",
+      "field": "fullAyahEasy, matching Hindi clause, first link/context, summary if adopted",
+      "observed": "फिर वे चुपके से अपने घरवालों की ओर गए और मोटा बछड़ा ले आए।",
+      "reason": "फराग़ is singular and its subject is Ibrahim; the prior verse has also used वे for the plural guests. Honorific वे is valid, but an explicit name removes a possible referent hesitation for everyday readers.",
+      "suggested": "फिर इब्राहीम चुपके से अपने घरवालों की ओर गए और मोटा बछड़ा ले आए।",
+      "ownershipIfAdopted": "इब्राहीम is the contextually understood subject of Arabic word1, not a separately present proper noun; retain a brief note explaining that.",
+      "notClaimed": "The existing honorific singular rendering is not classified as a demonstrated mistranslation.",
+      "sources": [
+        "katheer51_26"
+      ],
+      "resolution": "ACCEPTED_AND_FIXED_BY_PARENT; affected text rechecked, no broad rerun",
+      "appliedText": "फिर इब्राहीम चुपके से अपने घरवालों की ओर गए और मोटा बछड़ा ले आए।"
+    }
+  ],
+  "rows": [
+    {
+      "ref": "50:3",
+      "status": "accepted",
+      "conclusion": "The interrogative adverb introduces an elliptical resurrection question. The added Hindi तो फिर जी उठेंगे is explicitly explained as an understood clause rather than a separately present Arabic verb. The shared हम belongs to both first-person-plural verbs; primary word2 is defensible. बईद preserves the deniers' far-fetched claim.",
+      "sources": [],
+      "rowSha256AtReportCapture": "30972cd93ea802e8b1cef969b49ef09fa0a8241077fd92499abea7f20ba95578",
+      "fullAyahEasyAtReportCapture": "क्या जब हम मर जाएँगे और मिट्टी हो जाएँगे, तो फिर जी उठेंगे? यह लौटना बहुत दूर की बात है।”",
+      "teacherSummaryAtReportCapture": "वे कहते हैं कि मरकर मिट्टी हो जाने के बाद लौटना बहुत दूर की बात है।"
+    },
+    {
+      "ref": "50:4",
+      "status": "accepted",
+      "conclusion": "तनकुस describes the earth diminishing their bodies; गला देती है is a contextually justified natural rendering and the base meaning still says घटाती है. मिन्हुम supplies the partitive/possessive reference; शरीरों is honestly identified as contextual clarification. मा owns both जो कुछ and its Hindi resumptive उसे.",
+      "sources": [],
+      "rowSha256AtReportCapture": "8db2dd3f021b3546ac2adaf6982c22ac17ea7b620182d38dd0062f2374ff85cd",
+      "fullAyahEasyAtReportCapture": "उनके शरीरों में से ज़मीन जो कुछ गला देती है, उसे हम यक़ीनन जानते हैं। और हमारे पास सब सँभालकर रखने वाली एक किताब है।",
+      "teacherSummaryAtReportCapture": "शरीरों का मिट्टी में गलकर कम होना भी अल्लाह के ज्ञान में है; सब सँभालने वाली किताब उसके पास है।"
+    },
+    {
+      "ref": "50:5",
+      "status": "accepted",
+      "conclusion": "The truth is the object of their denial, so सच्चाई and उसे both correctly belong to बिलहक़. Temporal लम्मा supports जब/तो; the subsequent causal फहुम has its separate इसलिए वे. مريج is correctly confused/mixed, not a new unrelated condition.",
+      "sources": [],
+      "rowSha256AtReportCapture": "458caff6178cf238d550c7bf468df14cf225194d945fcc26aa272892dd6ec2c5",
+      "fullAyahEasyAtReportCapture": "बल्कि जब सच्चाई उनके पास आई, तो उन्होंने उसे झुठलाया। इसलिए वे उलझे हुए मामले में हैं।",
+      "teacherSummaryAtReportCapture": "सच्चाई आने पर उन्होंने झुठलाया, इसलिए उलझन में पड़े हैं।"
+    },
+    {
+      "ref": "50:6",
+      "status": "accepted",
+      "conclusion": "The interrogative negative is split from the seeing verb. ऊपर के belongs to फ़ौक़हुम; कैसे and its Hindi embedding कि belong to कैफ़. Under the negative, मिन gives the any/कोई force while दरार remains owned by फ़ुरूज. No conjunction or negation steals the sky or fissure noun.",
+      "sources": [],
+      "rowSha256AtReportCapture": "4ec0ce2506020376e7083a3dd16a818e3dcd255ed14f7e130dd88b16d29abc18",
+      "fullAyahEasyAtReportCapture": "तो क्या उन्होंने अपने ऊपर के आसमान की तरफ देखा नहीं कि हमने उसे कैसे बनाया और उसे सजाया, और उसमें कोई दरार नहीं है?",
+      "teacherSummaryAtReportCapture": "क्या उन्होंने ऊपर का आसमान नहीं देखा कि कैसे बनाया, सजाया और उसमें दरार नहीं है?"
+    },
+    {
+      "ref": "50:7",
+      "status": "accepted",
+      "conclusion": "मिन कुल्लि ज़ौज is rendered हर तरह के with separate relation, universal, and kind. पौधे is a contextual object of causing growth, openly explained in the अनबतना note. The primary noun तरह remains ज़ौज, while पौधे उगाए remains the growing verb. The shared हमने covers the three first-person-plural actions.",
+      "sources": [],
+      "rowSha256AtReportCapture": "4ee5a023d7205a33b409fc3e6edd2a911af8e51bcf4d7276fd479c7547f42cbd",
+      "fullAyahEasyAtReportCapture": "और ज़मीन को हमने फैलाया, और उसमें जमे हुए पहाड़ रखे, और उसमें हर तरह के सुंदर पौधे उगाए।",
+      "teacherSummaryAtReportCapture": "ज़मीन को फैलाया, उसमें जमे पहाड़ रखे और हर तरह के सुंदर पौधे उगाए।"
+    },
+    {
+      "ref": "50:8",
+      "status": "accepted",
+      "conclusion": "Two purpose nouns explain the preceding signs. मुनीब means the servant turning back to God; the target of return is contextual and stated in the note. हर and के लिए stay with लिकुल्लि, and बंदे with अब्द. No stale note conflicts with the purpose construction.",
+      "sources": [],
+      "rowSha256AtReportCapture": "92e02d2c1091cdc8d13f3657c98b2355ba28e2aed7ab233bbfd95251bb183f89",
+      "fullAyahEasyAtReportCapture": "अल्लाह की ओर लौटने वाले हर बंदे के लिए समझ देने और याद दिलाने को।",
+      "teacherSummaryAtReportCapture": "ये निशानियाँ अल्लाह की ओर लौटने वाले हर बंदे को समझ और याद दिलाने के लिए हैं।"
+    },
+    {
+      "ref": "50:10",
+      "status": "accepted",
+      "conclusion": "बासिकात describes the palms as tall, लहा refers back to them, तलअ is the emerging date cluster and नज़ीद its layered arrangement. Current Hindi separates tree, height, fruit cluster, and arrangement without assigning the fruit noun to the adjective.",
+      "sources": [],
+      "rowSha256AtReportCapture": "634739d121cdb2ccf1b6b0b0b9dcd1c4dd33d5f802fb0b6aeb2489ba982bf393",
+      "fullAyahEasyAtReportCapture": "और ऊँचे-ऊँचे खजूर के पेड़, जिनके फल के गुच्छे एक-दूसरे पर लगे होते हैं,",
+      "teacherSummaryAtReportCapture": "ऊँचे खजूर के पेड़ उगाए जिनके फल के गुच्छे एक-दूसरे पर लगे हैं।"
+    },
+    {
+      "ref": "50:11",
+      "status": "accepted",
+      "conclusion": "The provision/purpose construction, servants relation, water referent, dead-land metaphor, and resurrection exit are all retained. जान डाल दी is a natural idiom for revived land, and मुर्दों in the final clause is explicitly marked as inferred context for ख़ुरूज.",
+      "sources": [],
+      "rowSha256AtReportCapture": "3c6733fcf2d5322ec40c1e17a9cede4241db5b84e0cd372e4178ac303684c462",
+      "fullAyahEasyAtReportCapture": "बंदों की रोज़ी के लिए। और हमने उससे बेजान इलाके में जान डाल दी। इसी तरह मुर्दों का निकलना होगा।",
+      "teacherSummaryAtReportCapture": "ये बंदों की रोज़ी हैं; पानी से बेजान इलाके में जान डाली जाती है। इसी तरह मुर्दे फिर उठकर निकलेंगे।"
+    },
+    {
+      "ref": "50:16",
+      "status": "accepted",
+      "conclusion": "मा and the resumptive बिही correctly share the whispered matters; नफ़्स is the person's inward self. The comparison retains both references to that person. हबल/वरीद are explained as the linked jugular-vein expression and नस is primarily the noun word13. Reopened both Tabari and Ibn Kathir: the notes accurately distinguish knowledge/power and angelic-proximity interpretations without changing the verse text.",
+      "sources": [
+        "tabari50_16",
+        "katheer50_16"
+      ],
+      "rowSha256AtReportCapture": "6a81beaa6d1638718636371d00dde87a2b7197086ac9c310f855114eee2fd07f",
+      "fullAyahEasyAtReportCapture": "और यक़ीनन हमने इंसान को पैदा किया, और हम वे बातें जानते हैं जो उसका मन फुसफुसाता है। और हम उसके गले की नस से भी ज़्यादा उसके करीब हैं।",
+      "teacherSummaryAtReportCapture": "अल्लाह ने इंसान को बनाया और उसके मन की छिपी बातें जानता है; उसके गले की नस से भी अधिक पास होने का वर्णन है।"
+    },
+    {
+      "ref": "50:17",
+      "status": "accepted",
+      "conclusion": "मुतलक्क़ियान is explicitly dual; यतलक्क़ा keeps its base receive/record sense and the contextual writing role. The right/left prepositional relations are separately owned. Singular क़ईद describing the attendant on either side is naturally conveyed by बैठे हुए for the pair.",
+      "sources": [],
+      "rowSha256AtReportCapture": "0bfce7fbe3fddcfdce17a3e1e4033a3fbbece5033253b86ed76bf71dbb79ca6a",
+      "fullAyahEasyAtReportCapture": "जब दो लिखने वाले लिख लेते हैं, दाईं तरफ और बाईं तरफ बैठे हुए।",
+      "teacherSummaryAtReportCapture": "दो लिखने वाले दाएँ और बाएँ बैठकर लिखते हैं।"
+    },
+    {
+      "ref": "50:18",
+      "status": "accepted",
+      "conclusion": "The negative-plus-exception construction becomes जब भी without losing universal monitoring. Individual base meanings remain नहीं and सिवा; their shared contribution is explained rather than each being mislabeled as a literal when. मिन owns कोई, क़ौल owns बात, and the implicit human speaker is identified in the verb note.",
+      "sources": [],
+      "rowSha256AtReportCapture": "5763521d95cbadaceea639c27b7f55281ccd7e59e80650521866b152f9f420dd",
+      "fullAyahEasyAtReportCapture": "इंसान जब भी कोई बात कहता है, उसके पास एक निगरानी करने वाला तैयार रहता है।",
+      "teacherSummaryAtReportCapture": "इंसान जब भी कोई बात कहता है, उसे दर्ज करने के लिए निगरानी करने वाला तैयार रहता है।"
+    },
+    {
+      "ref": "50:19",
+      "status": "accepted",
+      "conclusion": "The stupor/intense state of death and its coming with truth are preserved. जिस is primarily relative मा with the resumptive reference shared, while से stays with मिन्हु. तुम is shared by कुन्त and तहीद, but the past auxiliary थे correctly stays with कुन्त.",
+      "sources": [],
+      "rowSha256AtReportCapture": "81f6ae8a5009b21311f63be56a94f4c68b7a6ff322556990f586590634153033",
+      "fullAyahEasyAtReportCapture": "और मौत की बेहोशी सच्चाई लेकर आ पहुँची। यही वह है जिससे तुम भागते थे।",
+      "teacherSummaryAtReportCapture": "मौत की बेहोशी सच्चाई लेकर आ पहुँची; यही वह चीज़ है जिससे तुम भागते थे।"
+    },
+    {
+      "ref": "50:22",
+      "status": "accepted",
+      "conclusion": "फ़ी ग़फ़लतिन describes a state; the Hindi adjective बेखबर therefore shares the preposition but selects the content noun ग़फ़लत as primary word4. The removal is from the addressee; हदीद is sharp sight in context, not metal. Full translation and summary agree.",
+      "sources": [],
+      "rowSha256AtReportCapture": "78843e6ed34f1278e740ce76cea6c27de1b46b04bd83f101ec4c9a7f57184a8a",
+      "fullAyahEasyAtReportCapture": "यक़ीनन तुम इस से बेखबर थे, तो हमने तुम पर से तुम्हारा परदा हटा दिया। इसलिए तुम्हारी नज़र आज तेज़ है।",
+      "teacherSummaryAtReportCapture": "इस दिन से तुम बेखबर थे; अब परदा हटने पर तुम्हारी नज़र तेज़ है।"
+    },
+    {
+      "ref": "50:32",
+      "status": "accepted",
+      "conclusion": "The promise is addressed to each repeatedly returning, preserving person. व्यक्ति is an honestly inferred head after हर. The narrower covenant-preserving explanation of हफ़ीज़ is directly supported by Ibn Kathir and remains identified as that interpretation. No misplaced resumptive pronoun.",
+      "sources": [
+        "katheer50_32"
+      ],
+      "rowSha256AtReportCapture": "cb7bcaaf7075209719be2416fe6c125f94ff2e70fc1b2b94ff013d3e3284eada",
+      "fullAyahEasyAtReportCapture": "“यही वह है जिसका तुमसे वादा किया जाता था—अल्लाह की ओर बार-बार लौटने वाले, वचन की हिफ़ाज़त करने वाले हर व्यक्ति के लिए,",
+      "teacherSummaryAtReportCapture": "जन्नत का वादा अल्लाह की ओर बार-बार लौटने और अपने वचन की हिफ़ाज़त करने वालों से है।"
+    },
+    {
+      "ref": "50:33",
+      "status": "accepted",
+      "conclusion": "The chosen unseen-fear reading and the alternative private/alone reading are both actually present in Qurtubi. The Godward/inclined heart rendering of मुनीब is idiomatic and its literal turning sense is retained. दिल लेकर correctly belongs to बिक़ल्ब, not the following modifier.",
+      "sources": [
+        "qortobi50_33"
+      ],
+      "rowSha256AtReportCapture": "29336ebdf3054faacee5cdbb21f4fd072cdb4376dafb2bb046d5a7e8f5f886ba",
+      "fullAyahEasyAtReportCapture": "जो रहमान से बिना देखे डरा और उसी की ओर झुका हुआ दिल लेकर आया।",
+      "teacherSummaryAtReportCapture": "वह रहमान से बिना देखे डरा और अपने रब की ओर झुका हुआ दिल लेकर आया।"
+    },
+    {
+      "ref": "50:36",
+      "status": "accepted",
+      "conclusion": "The earlier generations are the object destroyed and the stronger parties in the comparison. कौमों को correctly selects क़र्न word5, with मिन secondary; बढ़कर and ताक़त में retain separate roles. The travel is past reach before destruction, which the note makes explicit. The final escape question has separate कोई and place/escape ownership.",
+      "sources": [],
+      "rowSha256AtReportCapture": "4436fd87c5305a07f4824b5f812c7abe0420b80ab2e0cd2a02257615fc7b0418",
+      "fullAyahEasyAtReportCapture": "और कितनी ही कौमों को हमने इनसे पहले तबाह किया, जो ताक़त में इनसे बढ़कर थीं। वे देशों में खूब घूमे-फिरे थे। क्या बच निकलने की कोई जगह थी?",
+      "teacherSummaryAtReportCapture": "इनसे पहले ज़्यादा ताक़तवर कौमें देशों में खूब घूमीं, फिर भी अल्लाह की सज़ा से बच न सकीं।"
+    },
+    {
+      "ref": "50:37",
+      "status": "accepted",
+      "conclusion": "The hearing idiom is decomposed into putting/listening and hearing, with explicit combined explanation. In the circumstantial वहुवा शहीद phrase, पूरे ध्यान से correctly selects the meaningful predicate शहीद word13, while word12 is secondary. शहीद means attentive/present here. Ibn Kathir confirms the inward attentive-hearing reading.",
+      "sources": [
+        "katheer50_37"
+      ],
+      "rowSha256AtReportCapture": "c055809cf225abaf5c5b60de4dd54545ed096cc951984d853a1b12bfdb36ec58",
+      "fullAyahEasyAtReportCapture": "बेशक इस में उसके लिए ज़रूर सीख है जिसके पास दिल हो, या जो कान लगाकर पूरे ध्यान से सुने।",
+      "teacherSummaryAtReportCapture": "दिल से समझने वाले या ध्यान देकर सुनने वाले के लिए इसमें सीख है।"
+    },
+    {
+      "ref": "50:38",
+      "status": "accepted",
+      "conclusion": "Both coordinated objects retain the shared Hindi को. The two negatives are not conflated with the first relative मा. Touching fatigue becomes Hindi fatigue occurring; मिन under the negative correctly owns ज़रा भी and the fatigue noun stays with लुग़ूब.",
+      "sources": [],
+      "rowSha256AtReportCapture": "3b7b3ea7d6b0c7e2f358553618ca88ec4537953dc2867a1b45097bec34d2d97a",
+      "fullAyahEasyAtReportCapture": "और यक़ीनन हमने आसमानों और ज़मीन को और जो कुछ उन दोनों के बीच है, छह दिनों में पैदा किया; और हमें ज़रा भी थकान नहीं हुई।",
+      "teacherSummaryAtReportCapture": "आसमान, ज़मीन और उनके बीच की चीज़ें छह दिन में बनाईं; हमें ज़रा भी थकान नहीं हुई।"
+    },
+    {
+      "ref": "50:39",
+      "status": "accepted",
+      "conclusion": "The relative utterance and its Hindi resumptive उस belong to मा, while पर stays with अला. Sunrise and sunset timing are separately linked. Added उसकी correctly resumes the named Lord word7; the praise/preposition and glorification verb are not assigned that possessive suffix.",
+      "sources": [],
+      "rowSha256AtReportCapture": "cf7f5f7a14df9278b42b610396a1687c2a27286630ee4d5a1901096becc3bbee",
+      "fullAyahEasyAtReportCapture": "तो जो कुछ वे कहते हैं, उस पर सब्र करो, और सूरज के निकलने से पहले और डूबने से पहले अपने रब की तारीफ़ के साथ उसकी तस्बीह करो।",
+      "teacherSummaryAtReportCapture": "उनकी बातों पर सब्र करो और सूरज निकलने व डूबने से पहले रब की तारीफ़ के साथ तस्बीह करो।"
+    },
+    {
+      "ref": "50:42",
+      "status": "accepted",
+      "conclusion": "बिलहक़ qualifies the truthful/reality-bringing cry; the current adjective सच्ची and its note make that relationship explicit rather than describing the manner of hearing. The separate day, cry, hearing and emergence words remain distinct.",
+      "sources": [],
+      "rowSha256AtReportCapture": "9b303975dcf239b7d18ab556ce6dbfde246f1a5914f88cf4d459ea046c08b74a",
+      "fullAyahEasyAtReportCapture": "जिस दिन वे उस सच्ची तेज़ पुकार को सुनेंगे, वही निकलने का दिन होगा।",
+      "teacherSummaryAtReportCapture": "हक़ लेकर आने वाली तेज़ पुकार सुनी जाएगी; वही मुर्दों के कब्रों से निकलने का दिन होगा।"
+    },
+    {
+      "ref": "50:43",
+      "status": "accepted_after_parent_fixed_minor_finding",
+      "conclusion": "Full verse translation and shared हम mapping are sound: explicit नह्नु is primary and इन्ना plus both finite verbs are secondary. Only the teacherSummary drops the plural finite auxiliary after the first two predicates; see finding R26-01. Parent subsequently applied the correction, and the affected final text was rechecked.",
+      "sources": [],
+      "rowSha256AtReportCapture": "02b98f68b8fcd4d95669939a27468f3f7a9e8602b8f128d813a83e560af8a9ac",
+      "fullAyahEasyAtReportCapture": "बेशक हम ही ज़िंदा करते हैं और मौत देते हैं, और हमारी ही ओर लौटना है।",
+      "teacherSummaryAtReportCapture": "हम ही ज़िंदा करते हैं और मौत देते हैं, और हमारी ही ओर सबको लौटना है।"
+    },
+    {
+      "ref": "50:44",
+      "status": "accepted",
+      "conclusion": "The earth splitting off them and the people's haste remain separate. वे correctly resumes अनहुम rather than pretending सिराअन contains a subject pronoun. The note openly explains the implied emergence verb in Hindi. Our easy-gathering predicate preserves the divine speaker.",
+      "sources": [],
+      "rowSha256AtReportCapture": "64eb155c3c76cf8087eb84f0079935a261cf66351676db84dafcc6de1422afe4",
+      "fullAyahEasyAtReportCapture": "जिस दिन ज़मीन उन पर से फट जाएगी, वे तेज़ी से निकलेंगे। यह जमा करना हमारे लिए आसान है।",
+      "teacherSummaryAtReportCapture": "ज़मीन फटेगी और वे तेज़ी से निकलेंगे; उन्हें जमा करना हमारे लिए आसान है।"
+    },
+    {
+      "ref": "50:45",
+      "status": "accepted",
+      "conclusion": "The relative utterance, divine knowledge, lack of coercion, Quran as instrument, and warning-fearing recipient retain their roles. The first उसे belongs to बिमा word3; the later उसे/जो belongs to मन word11. No arbitrary actor is inserted into the fear verb.",
+      "sources": [],
+      "rowSha256AtReportCapture": "5893342246952f21f9798949060b1f0011846d73cf8bc206b72ed742262a38d5",
+      "fullAyahEasyAtReportCapture": "जो कुछ वे कहते हैं, उसे हम सबसे अच्छी तरह जानते हैं। और तुम उन पर ज़बरदस्ती करने वाले नहीं हो। तो क़ुरआन के ज़रिए उसे याद दिलाओ जो मेरी चेतावनी से डरता है।",
+      "teacherSummaryAtReportCapture": "अल्लाह उनकी बातें सबसे अच्छी तरह जानता है। रसूल को ज़बरदस्ती करने के बजाय क़ुरआन से याद दिलाने का काम दिया गया है।"
+    },
+    {
+      "ref": "51:1",
+      "status": "accepted",
+      "conclusion": "The oath-waw remains with the scatterers. The cognate accusative supplies emphatic scattering rather than a second independent actor. The wind interpretation attributed to Ali is present in Ibn Kathir; literal wording and interpretive note are kept distinct.",
+      "sources": [
+        "katheer51_1"
+      ],
+      "rowSha256AtReportCapture": "7e0e4ff26010dffa44d1fc0fa6cd6ee374f30b618cee2993d5a1934249848a8c",
+      "fullAyahEasyAtReportCapture": "उड़ाकर बिखेरने वालियों की क़सम, जो खूब बिखेर देती हैं,",
+      "teacherSummaryAtReportCapture": "उड़ाकर बिखेर देने वालियों की क़सम।"
+    },
+    {
+      "ref": "51:2",
+      "status": "accepted",
+      "conclusion": "The carrying participle and its load object are separated, with बोझ belonging only to विक़्रन. The cloud/water interpretation is contextual explanatory material, not an added object in the Arabic text. The continuing oath construction is maintained.",
+      "sources": [],
+      "rowSha256AtReportCapture": "63f82852978f2efb4b60efd4552aedec22d3be7e593ae011d096085501c88ba4",
+      "fullAyahEasyAtReportCapture": "फिर बोझ उठाने वालियों की,",
+      "teacherSummaryAtReportCapture": "फिर बोझ उठाने वालियों की क़सम।"
+    },
+    {
+      "ref": "51:3",
+      "status": "accepted",
+      "conclusion": "The moving participle and ease adverb are distinct; आसानी से stays with युस्रन. The vessel interpretation is placed in the note, while the full line keeps the Arabic oath's general feminine-plural formulation.",
+      "sources": [],
+      "rowSha256AtReportCapture": "7e5c3c25c36c2b2d9d4e9c49559396f6a96052a3522347c7ad1b1ffd7e07a80d",
+      "fullAyahEasyAtReportCapture": "फिर आसानी से चलने वालियों की,",
+      "teacherSummaryAtReportCapture": "फिर आसानी से चलने वालियों की क़सम।"
+    },
+    {
+      "ref": "51:4",
+      "status": "accepted",
+      "conclusion": "Distributing is the participle's action and काम is the separate affair/object noun अम्रन. The angelic execution of divine commands is explanation of the oath, not a claim that काम comes from the participle itself.",
+      "sources": [],
+      "rowSha256AtReportCapture": "94bda8ca3c45db269a88d6d4d4cf408a898ac45e164086645f23fb72e73e6f43",
+      "fullAyahEasyAtReportCapture": "फिर काम बाँटने वालियों की,",
+      "teacherSummaryAtReportCapture": "फिर काम बाँटने वालियों की क़सम।"
+    },
+    {
+      "ref": "51:5",
+      "status": "accepted",
+      "conclusion": "इन्नमा here is emphatic इन्न plus relative मा, not restrictive only. The resumptive वह correctly returns to word1; it is not wrongly owned by the truthful predicate word3. Feminine सच्ची agrees with the Hindi supplied चीज़.",
+      "sources": [],
+      "rowSha256AtReportCapture": "317764eb776e65671a51bbf85ecee2eadee6faeebe0b42640203300a7edcb14c",
+      "fullAyahEasyAtReportCapture": "बेशक जिस चीज़ का तुमसे वादा किया जाता है, वह ज़रूर सच्ची है,",
+      "teacherSummaryAtReportCapture": "जिस चीज़ का तुमसे वादा है, वह सच है।"
+    },
+    {
+      "ref": "51:9",
+      "status": "accepted",
+      "conclusion": "Both verbs are passive and the source does not invent an active chooser or name a separate agent. Tabari supports turning away from belief in the Quran; the note also acknowledges a different antecedent/causal reading. वही/जिसे correctly belongs to relative मन word3.",
+      "sources": [
+        "tabari51_9"
+      ],
+      "rowSha256AtReportCapture": "a943a17a4f4852ff95f8733176239aa9593214ebe1791dda8a3f8877f6481307",
+      "fullAyahEasyAtReportCapture": "इस सच्चाई से वही दूर कर दिया जाता है जिसे भटका दिया गया हो।",
+      "teacherSummaryAtReportCapture": "क़ुरआन की सच्चाई से वही दूर किया जाता है जिसे भटका दिया गया हो।"
+    },
+    {
+      "ref": "51:14",
+      "status": "accepted",
+      "conclusion": "फ़ित्नतकुम is the addressees' experienced torment in the fire context. The relative जिस and prepositional के लिए are correctly separated. कुन्तुम supplies थे and shares तुम with the haste verb, avoiding reassignment of the past auxiliary.",
+      "sources": [],
+      "rowSha256AtReportCapture": "658ce22ea070fa9fdc73557c81a12c8fec3d599f7223e260854c586104524f9c",
+      "fullAyahEasyAtReportCapture": "अपनी सज़ा चखो। यही वह है जिसके लिए तुम जल्दी मचाते थे।",
+      "teacherSummaryAtReportCapture": "अपनी सज़ा चखो; इसी को तुम जल्दी लाने को कहते थे।"
+    },
+    {
+      "ref": "51:16",
+      "status": "accepted",
+      "conclusion": "The receiving participle is a state of the righteous in the preceding gardens passage. जो कुछ and उसे belong to relative मा, while the divine-giver subject and recipient suffix remain अलग. Shared वे correctly covers इन्नहुम and कानू; the past good-doing description is retained.",
+      "sources": [],
+      "rowSha256AtReportCapture": "640e1d2d483ccab39c587fe648def84c93f3028e4d44a121a35deac660453f89",
+      "fullAyahEasyAtReportCapture": "जो कुछ उनके रब ने उन्हें दिया होगा, उसे लेते हुए। बेशक वे इससे पहले नेक काम करने वाले थे।",
+      "teacherSummaryAtReportCapture": "रब की दी हुई चीज़ें ले रहे होंगे; इससे पहले वे नेक काम करते थे।"
+    },
+    {
+      "ref": "51:17",
+      "status": "accepted_with_documented_parse_alternative",
+      "conclusion": "The finite past comes from कानू; little extent, partitive relation, night, and sleep remain distinct. QAC word-by-word morphology labels मा relative, while its separate Arabic i'rab/grammar page explicitly calls it supplementary (زائدة) and directly supports the chosen analysis. Qurtubi also documents this analysis among alternatives, and Tabari supports the low-sleep reading. The note's इस व्याकरणिक व्याख्या में remains appropriately qualified; no false negation or claim of never sleeping is introduced.",
+      "sources": [
+        "qac51_17",
+        "tabari51_17",
+        "qortobi51_17",
+        "qac_grammar51_17"
+      ],
+      "rowSha256AtReportCapture": "1f212b54c5a99597ebf06832bc2d0d1a8e0025db8a4de8aa3d9830a2471c43d1",
+      "fullAyahEasyAtReportCapture": "वे रात के थोड़े ही हिस्से में सोते थे।",
+      "teacherSummaryAtReportCapture": "वे रात के थोड़े ही हिस्से में सोते थे।"
+    },
+    {
+      "ref": "51:18",
+      "status": "accepted",
+      "conclusion": "असहार is the final predawn periods, not daylight morning. The explicit हुम pronoun owns वे; the habitual past of seeking forgiveness is transparently inherited from the preceding description. The note correctly explains that time relation.",
+      "sources": [],
+      "rowSha256AtReportCapture": "a19b28290da3b2bcb8de24d4fcc6efa5c526ea85be75b8f7c8c322d6de1d13b3",
+      "fullAyahEasyAtReportCapture": "और सुबह होने से पहले वे माफ़ी माँगते थे।",
+      "teacherSummaryAtReportCapture": "सुबह होने से पहले वे माफ़ी माँगते थे।"
+    },
+    {
+      "ref": "51:19",
+      "status": "accepted",
+      "conclusion": "The wealth-location relation, due/right noun, needy petitioner, and deprived person remain separately owned. वंचित need not mean exclusively someone who never asks; the note correctly says that such a person is included rather than treating that as the sole lexical meaning.",
+      "sources": [],
+      "rowSha256AtReportCapture": "c638dd1c03da4909e80a257a948da95ceabbbb5b8eef29d629739b02826f2928",
+      "fullAyahEasyAtReportCapture": "और उनके माल में माँगने वाले और रोज़ी से वंचित लोगों के लिए हक़ था।",
+      "teacherSummaryAtReportCapture": "उनके माल में माँगने वाले और रोज़ी से वंचित लोगों का हक़ था।"
+    },
+    {
+      "ref": "51:23",
+      "status": "accepted_with_documented_parse_alternative",
+      "conclusion": "The oath relation covers heaven and earth. The comparison speaks of certainty, not equivalent subject matter. Its primary Hindi owner is मिस्ल word6; मा shares the emphasis. QAC word morphology labels मा relative, but QAC's separate Arabic i'rab/grammar page explicitly calls it supplementary (زائدة), directly supporting the chosen parse; Qurtubi independently supports that analysis. This is a difference between QAC source layers, not an absence of QAC support. तुम primarily belongs to अन्नकुम and is shared with the speaking verb.",
+      "sources": [
+        "katheer51_23",
+        "qortobi51_23",
+        "qac51_23_7",
+        "qac_grammar51_23"
+      ],
+      "rowSha256AtReportCapture": "978f909d6738c4bc0f502daab053191689680c22d2aa9a722842911eb64b522e",
+      "fullAyahEasyAtReportCapture": "तो आसमान और ज़मीन के रब की क़सम! बेशक यह ज़रूर सच है, उसी तरह जैसे तुम बोलते हो।",
+      "teacherSummaryAtReportCapture": "आसमान और ज़मीन के रब की क़सम, यह तुम्हारे बोलने जितना ही पक्का सच है।"
+    },
+    {
+      "ref": "51:25",
+      "status": "accepted",
+      "conclusion": "Entry and greeting belong to the guests, the answering singular verb to Ibrahim. Both सलाम occurrences keep their own exact words. अनजान correctly renders unrecognized people, not morally bad people. The note explains the understood nominal-clause subject; the narrative rendering is defensible.",
+      "sources": [],
+      "rowSha256AtReportCapture": "7c75beb6f3334bd14cbf996e5ccf8a0fac3041fbe66127c209cc21830c61ef03",
+      "fullAyahEasyAtReportCapture": "जब वे उनके पास आए, तो कहा, “सलाम।” उन्होंने कहा, “सलाम।” अनजान लोग थे।",
+      "teacherSummaryAtReportCapture": "मेहमानों ने सलाम कहा, इब्राहीम ने जवाब दिया और उन्हें अनजान लोग पाया।"
+    },
+    {
+      "ref": "51:26",
+      "status": "accepted_after_parent_fixed_minor_finding",
+      "conclusion": "The Arabic singular subject of फ़राग़ is Ibrahim. The current honorific वे can express him, so it is not a demonstrated mistranslation, but immediately after the guests narrative the reference could be clearer. बछड़ा ले correctly belongs to the bi-plus-noun relation and आए to the coming verb. See optional clarity finding R26-02. Parent subsequently applied the correction, and the affected final text was rechecked.",
+      "sources": [
+        "katheer51_26"
+      ],
+      "rowSha256AtReportCapture": "497f250f734372c13313879c8856e097fa3a586b21b1c0dcbadb6f6dcfe6338a",
+      "fullAyahEasyAtReportCapture": "फिर इब्राहीम चुपके से अपने घरवालों की ओर गए और मोटा बछड़ा ले आए।",
+      "teacherSummaryAtReportCapture": "इब्राहीम चुपके से अपने घरवालों के पास गए और मोटा बछड़ा ले आए।"
+    },
+    {
+      "ref": "51:27",
+      "status": "accepted",
+      "conclusion": "The calf object suffix is in फ़क़र्रबहु and the guest relation is इलैहिम. अला is correctly interrogative plus negative here, not a bare attention marker. The wording क्या तुम खाते नहीं is contextually acceptable. A clause-note trailing space is cosmetic, not stale content.",
+      "sources": [],
+      "rowSha256AtReportCapture": "04b1b3f3e07a43d071b9ab402e32e356975eb8937608b19fb0bcd2e3e0fda4be",
+      "fullAyahEasyAtReportCapture": "फिर उसे उनके पास रख दिया। कहा, “क्या तुम खाते नहीं?”",
+      "teacherSummaryAtReportCapture": "मेहमानों के सामने खाना रखकर कहा, क्या खाते नहीं?"
+    },
+    {
+      "ref": "51:28",
+      "status": "accepted",
+      "conclusion": "The inferred subject is explicitly named Ibrahim, while the plural speakers are identified as the guests. Fear remains its own noun, and the negative imperative has separate डरो/मत ownership. The future child's knowledge is the adjective, not an altered meaning of boy.",
+      "sources": [],
+      "rowSha256AtReportCapture": "a14ae3bdfd813b9999fbcd63cdb32291ae3176e286a62f256b83fec00cbe7376",
+      "fullAyahEasyAtReportCapture": "तो इब्राहीम ने उनसे डर महसूस किया। मेहमानों ने कहा, “डरो मत,” और उन्हें जानकार लड़के की खुशखबरी दी।",
+      "teacherSummaryAtReportCapture": "इब्राहीम को डर लगा; मेहमानों ने दिलासा दिया और जानकार बेटे की खुशखबरी सुनाई।"
+    },
+    {
+      "ref": "51:29",
+      "status": "accepted",
+      "conclusion": "The wife approaches in a cry and strikes her face; hand in the Hindi idiom is contextual. The two nominal predicates बूढ़ी and बाँझ share their understood मैं/हूँ, with meaningful primary owners. The note makes this ellipsis explicit rather than claiming an Arabic first-person verb is present.",
+      "sources": [],
+      "rowSha256AtReportCapture": "c8a26c43c4e413a53e93a60f79aa6c67830a98c8676070b014642d60c4ceb1b4",
+      "fullAyahEasyAtReportCapture": "तब उनकी पत्नी चीख के साथ आई, फिर अपने चेहरे पर हाथ मारा और कहा, “मैं बूढ़ी, बाँझ हूँ!”",
+      "teacherSummaryAtReportCapture": "उनकी पत्नी चिल्लाती आई, चेहरे पर हाथ मारा और कहा कि मैं बूढ़ी, बाँझ हूँ।"
+    },
+    {
+      "ref": "51:30",
+      "status": "accepted",
+      "conclusion": "The feminine address in कज़ालिकि and रब्बुकि refers to the wife. The repeated divine pronouns share वही, with explicit हुवा as the correct primary word6. Wisdom and knowledge keep their own predicate words; no stale note conflicts with the address.",
+      "sources": [],
+      "rowSha256AtReportCapture": "0f952ceabb65c537adf5d19bb955bedbcfb4e3511f07846e2a6be1870eb24506",
+      "fullAyahEasyAtReportCapture": "उन्होंने कहा, “तुम्हारे रब ने इसी तरह कहा है। बेशक वही हिकमत वाला, खूब जानने वाला है।”",
+      "teacherSummaryAtReportCapture": "मेहमानों ने कहा कि तुम्हारे रब ने यही कहा है; वही हिकमत वाला और जानने वाला है।"
+    }
+  ],
+  "independentlyAuthoredPrimaryExpectations": [
+    {
+      "ref": "50:7",
+      "anchor": "हर तरह के सुंदर पौधे",
+      "text": "तरह",
+      "word": 10
+    },
+    {
+      "ref": "50:7",
+      "anchor": "हर तरह के सुंदर पौधे",
+      "text": "के",
+      "word": 8
+    },
+    {
+      "ref": "50:16",
+      "anchor": "वे बातें जानते हैं",
+      "text": "वे बातें",
+      "word": 5
+    },
+    {
+      "ref": "50:16",
+      "anchor": "गले की नस",
+      "text": "नस",
+      "word": 13
+    },
+    {
+      "ref": "50:19",
+      "anchor": "जिससे तुम भागते थे",
+      "text": "जिस",
+      "word": 6
+    },
+    {
+      "ref": "50:19",
+      "anchor": "जिससे तुम भागते थे",
+      "text": "से",
+      "word": 8
+    },
+    {
+      "ref": "50:22",
+      "anchor": "इस से बेखबर",
+      "text": "बेखबर",
+      "word": 4
+    },
+    {
+      "ref": "50:36",
+      "anchor": "कौमों को",
+      "text": "कौमों",
+      "word": 5
+    },
+    {
+      "ref": "50:37",
+      "anchor": "पूरे ध्यान से",
+      "text": "ध्यान",
+      "word": 13
+    },
+    {
+      "ref": "50:38",
+      "anchor": "ज़रा भी थकान",
+      "text": "थकान",
+      "word": 13
+    },
+    {
+      "ref": "50:39",
+      "anchor": "उसकी तस्बीह",
+      "text": "उसकी",
+      "word": 7
+    },
+    {
+      "ref": "50:42",
+      "anchor": "उस सच्ची तेज़ पुकार को",
+      "text": "सच्ची",
+      "word": 4
+    },
+    {
+      "ref": "50:43",
+      "anchor": "बेशक हम ही",
+      "text": "हम",
+      "word": 2
+    },
+    {
+      "ref": "50:44",
+      "anchor": "वे तेज़ी से",
+      "text": "वे",
+      "word": 4
+    },
+    {
+      "ref": "50:45",
+      "anchor": "उसे हम सबसे",
+      "text": "उसे",
+      "word": 3
+    },
+    {
+      "ref": "50:45",
+      "anchor": "उसे याद दिलाओ",
+      "text": "उसे",
+      "word": 11
+    },
+    {
+      "ref": "51:5",
+      "anchor": "वह ज़रूर सच्ची है",
+      "text": "वह",
+      "word": 1
+    },
+    {
+      "ref": "51:9",
+      "anchor": "वही दूर कर दिया जाता है",
+      "text": "वही",
+      "word": 3
+    },
+    {
+      "ref": "51:14",
+      "anchor": "जिसके लिए",
+      "text": "जिस",
+      "word": 4
+    },
+    {
+      "ref": "51:14",
+      "anchor": "जिसके लिए",
+      "text": "के लिए",
+      "word": 6
+    },
+    {
+      "ref": "51:16",
+      "anchor": "उसे लेते हुए",
+      "text": "उसे",
+      "word": 2
+    },
+    {
+      "ref": "51:17",
+      "anchor": "थोड़े ही हिस्से में",
+      "text": "ही",
+      "word": 5
+    },
+    {
+      "ref": "51:23",
+      "anchor": "उसी तरह जैसे",
+      "text": "तरह",
+      "word": 6
+    },
+    {
+      "ref": "51:23",
+      "anchor": "तुम बोलते हो",
+      "text": "तुम",
+      "word": 8
+    },
+    {
+      "ref": "51:26",
+      "anchor": "बछड़ा ले आए",
+      "text": "ले",
+      "word": 5
+    },
+    {
+      "ref": "51:26",
+      "anchor": "बछड़ा ले आए",
+      "text": "आए",
+      "word": 4
+    },
+    {
+      "ref": "51:29",
+      "anchor": "मैं बूढ़ी, बाँझ हूँ",
+      "text": "बाँझ",
+      "word": 9
+    },
+    {
+      "ref": "51:30",
+      "anchor": "बेशक वही हिकमत",
+      "text": "वही",
+      "word": 6
+    }
+  ],
+  "expectationStatus": "Semantic expectations only; not inserted into the committed reverse fixture and not yet simulated. Parent may choose or deduplicate these after any source edits.",
+  "sources": {
+    "tabari50_16": "https://quran.ksu.edu.sa/tafseer/tabary/sura50-aya16.html",
+    "katheer50_16": "https://quran.ksu.edu.sa/tafseer/katheer/sura50-aya16.html",
+    "katheer50_32": "https://quran.ksu.edu.sa/tafseer/katheer/sura50-aya32.html",
+    "qortobi50_33": "https://quran.ksu.edu.sa/tafseer/qortobi/sura50-aya33.html",
+    "katheer50_37": "https://quran.ksu.edu.sa/tafseer/katheer/sura50-aya37.html",
+    "katheer51_1": "https://quran.ksu.edu.sa/tafseer/katheer/sura51-aya1.html",
+    "tabari51_9": "https://quran.ksu.edu.sa/tafseer/tabary/sura51-aya9.html",
+    "qac51_17": "https://corpus.quran.com/wordbyword.jsp?chapter=51&verse=17",
+    "tabari51_17": "https://quran.ksu.edu.sa/tafseer/tabary/sura51-aya17.html",
+    "qortobi51_17": "https://quran.ksu.edu.sa/tafseer/qortobi/sura51-aya17.html",
+    "katheer51_23": "https://quran.ksu.edu.sa/tafseer/katheer/sura51-aya23.html",
+    "qortobi51_23": "https://quran.ksu.edu.sa/tafseer/qortobi/sura51-aya23.html",
+    "qac51_23_7": "https://corpus.quran.com/wordmorphology.jsp?location=(51:23:7)",
+    "katheer51_26": "https://quran.ksu.edu.sa/tafseer/katheer/sura51-aya26.html",
+    "qac_grammar51_17": "https://corpus.quran.com/grammar.jsp?chapter=51&verse=17",
+    "qac_grammar51_23": "https://corpus.quran.com/grammar.jsp?chapter=51&verse=23"
+  },
+  "sourceUseCaution": "Distinguish QAC source layers: the word-by-word/morphology pages label ma in51:17 and51:23 relative, while the Arabic i'rab/grammar pages explicitly analyze it as supplementary (زائدة) in both verses. The QAC grammar pages DO directly support the chosen supplementary parse. Qurtubi independently documents the same analysis and relevant alternatives. Both grammar URLs were reopened and read to correct the earlier incomplete source-layer characterization. All source summaries here are paraphrases, not extended quotations."
+}

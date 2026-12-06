@@ -1,0 +1,76 @@
+{
+  "status": "PASS: SEGMENT_ONLY_CHANGE_AND_TARGETED_NATIVE_VERIFIED",
+  "template": "app/src/main/assets/fatiha-hindi.json",
+  "paragraphUnchanged": true,
+  "paragraph": "अल्लाह के नाम से, जो बहुत मेहरबान, बेहद रहम करने वाला है।",
+  "allOtherTemplateFieldsUnchanged": true,
+  "linksGlossesBasesContextsNotesUnchanged": true,
+  "templateBeforeSha256": "ab48be4060cb1cfa3418b30808b141e29782da67f1a6a89f8ce395b92c35366f",
+  "templateAfterSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91",
+  "word3Forward": [
+    "जो बहुत मेहरबान",
+    "है"
+  ],
+  "word4Forward": [
+    "जो",
+    "बेहद रहम करने वाला है"
+  ],
+  "joPrimary": 3,
+  "joShared": [
+    4
+  ],
+  "haiPrimary": 4,
+  "haiShared": [
+    3
+  ],
+  "methodCount": 78,
+  "allExistingMethodNamesAndOrderPreserved": true,
+  "testBeforeSha256": "c8338e80cb739f8c66418ec35f1069318b5deae1c9e458eed852fddae9907332",
+  "testAfterSha256": "d8c9f02ed438cceb9a4670b386f42c857f435c912cd2c205209499a04a467a88",
+  "testMethodsChanged": [
+    "juzThirteenAndFourteenSelectPreciseHindiPhrases",
+    "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths"
+  ],
+  "plannedChecks": {
+    "shortSurahOpenings": 48,
+    "widthsPx": [
+      360,
+      510
+    ],
+    "layouts": [
+      "collapsed",
+      "expanded"
+    ],
+    "widthLayoutInstances": 192,
+    "arabicTaps": 768,
+    "freshHindiTapHold": 3264,
+    "explicitJoHaiTapHold": 768
+  },
+  "actualNativeTestsRun": true,
+  "generatedAssetsRebuiltByThisWorker": false,
+  "nativeEvidence": "native/bismillah-shared-verification.json",
+  "generatedExportSharedOwnersVerified": true,
+  "exportFieldsOtherThan1_1HindiTokensUnchangedFromHead": true,
+  "nativeTests": 2,
+  "nativeFailures": 0,
+  "nativeErrors": 0,
+  "nativeSkipped": 0,
+  "nativeSeconds": 16.432,
+  "actualChecks": {
+    "shortSurahOpenings": 48,
+    "widthsPx": [
+      360,
+      510
+    ],
+    "layouts": [
+      "collapsed",
+      "expanded"
+    ],
+    "widthLayoutInstances": 192,
+    "arabicTaps": 768,
+    "freshHindiTapHold": 3264,
+    "explicitJoHaiTapHold": 768,
+    "priorLiteralSelectionsAt510Px": 39
+  },
+  "scopeLimit": "Common opening and affected prior literal assertions only. Ongoing source-vault Juz29 edits are not regenerated during this run and are not claimed as reviewed or fully traversed here."
+}

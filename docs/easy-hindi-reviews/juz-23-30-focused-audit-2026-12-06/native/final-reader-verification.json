@@ -1,0 +1,445 @@
+{
+  "status": "FAILED",
+  "sdk": 35,
+  "widthsPx": [
+    360,
+    510
+  ],
+  "simulation": "Robolectric 4.16.1 native graphics; fresh production class copies and packaged Hindi assets",
+  "mavenExitCode": 1,
+  "tests": 78,
+  "failures": 2,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 667.281,
+  "exact78DistinctMethodNamesMatch": true,
+  "issues": [
+    {
+      "method": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+      "kind": "failure",
+      "message": "Exact independently reviewed Hindi characters Q:43:57:W:2; actual=[दी गई, ] expected:<[32, 22, 23, 24, 25, 26, 28, 29, 31]> but was:<[32, 28, 29, 31]>"
+    },
+    {
+      "method": "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+      "kind": "failure",
+      "message": "Missing independent oracle anchor Q:41:5:W:11: बोझ है। और हमारे"
+    }
+  ],
+  "runtimeAndFixtureInputCount": 127,
+  "inputsChangedDuringRun": [],
+  "all30ExecutedProductionCopiesMatchBeforeAndAfter": true,
+  "testAndPomMatchBeforeAndAfter": true,
+  "executedTestSha256": "a6688a7bb75f13975d5f6915e1af66c9531893cfc362f88abd68c81841f67306",
+  "command": [
+    "python3",
+    "/tmp/quran-reader-tools/mvn.py",
+    "-f",
+    "/tmp/quran-native-final78/pom.xml",
+    "-Daaris.repo=/tmp/quran-app-advance",
+    "-Dtest=ReaderHitTest",
+    "test"
+  ],
+  "methods": [
+    {
+      "name": "productionTapsForEveryJuzElevenAndTwelveWord",
+      "seconds": 36.191,
+      "stdout": "Native Android reader at 360 px checked 151 ayahs, 2,657 exact Arabic body touch targets, 8 opening touch targets, 5,848 Hindi touch targets, and 176 group member meanings\nNative Android reader at 360 px checked 170 ayahs, 2,693 exact Arabic body touch targets, 4 opening touch targets, 5,850 Hindi touch targets, and 169 group member meanings\nNative Android reader at 510 px checked 151 ayahs, 2,657 exact Arabic body touch targets, 8 opening touch targets, 5,848 Hindi touch targets, and 176 group member meanings\nNative Android reader at 510 px checked 170 ayahs, 2,693 exact Arabic body touch targets, 4 opening touch targets, 5,850 Hindi touch targets, and 169 group member meanings"
+    },
+    {
+      "name": "regressionTapsForJuzSeventeenThroughTwenty",
+      "seconds": 40.503,
+      "stdout": "Native Android reader at 360 px checked 902 ayahs, 10,249 exact Arabic body touch targets, 36 opening touch targets, 21,485 Hindi touch targets, and 159 group member meanings\nNative Android reader at 510 px checked 902 ayahs, 10,249 exact Arabic body touch targets, 36 opening touch targets, 21,485 Hindi touch targets, and 159 group member meanings"
+    },
+    {
+      "name": "juzFourReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+      "seconds": 1.336,
+      "stdout": "Independent Para 4 base and context examples checked: 11"
+    },
+    {
+      "name": "juzTwentyOneAndTwentyTwoSelectReviewedHindiWords",
+      "seconds": 1.266,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 11"
+    },
+    {
+      "name": "juzFiveAdjacentHindiPartsAndHoldKeepExactTargets",
+      "seconds": 1.19,
+      "stdout": ""
+    },
+    {
+      "name": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+      "seconds": 1.386,
+      "stdout": ""
+    },
+    {
+      "name": "productionTapsForEveryJuzSixWord",
+      "seconds": 19.293,
+      "stdout": "Native Android reader at 510 px checked 110 ayahs, 2,503 exact Arabic body touch targets, 4 opening touch targets, 5,436 Hindi touch targets, and 1 group member meanings\nNative Android reader at 360 px checked 110 ayahs, 2,503 exact Arabic body touch targets, 4 opening touch targets, 5,436 Hindi touch targets, and 1 group member meanings"
+    },
+    {
+      "name": "productionTapAndLinkedSpansForEveryJuzOneWordAtNarrowWidth",
+      "seconds": 8.032,
+      "stdout": "Native Android reader at 360 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,361 Hindi touch targets, and 5 group member meanings"
+    },
+    {
+      "name": "surahSajdahKeepsNaturalIsmeinWithSeparateReverseTapTargets",
+      "seconds": 1.148,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 2"
+    },
+    {
+      "name": "juzFiveRoutingKeepsNeighboringRangesUnchanged",
+      "seconds": 0.181,
+      "stdout": ""
+    },
+    {
+      "name": "productionTapsForEveryJuzEightWord",
+      "seconds": 12.635,
+      "stdout": "Native Android reader at 360 px checked 142 ayahs, 2,566 exact Arabic body touch targets, 4 opening touch targets, 5,591 Hindi touch targets, and 5 group member meanings\nNative Android reader at 510 px checked 142 ayahs, 2,566 exact Arabic body touch targets, 4 opening touch targets, 5,591 Hindi touch targets, and 5 group member meanings"
+    },
+    {
+      "name": "reviewedJuzSixLiteralTargetsKeepCompleteContext",
+      "seconds": 1.477,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 118"
+    },
+    {
+      "name": "productionTapsForEveryJuzNineteenWord",
+      "seconds": 12.227,
+      "stdout": "Starting para 19 at 360 px: 25:21 through 27:55\nNative Android reader at 360 px checked 339 ayahs, 2,611 exact Arabic body touch targets, 8 opening touch targets, 5,608 Hindi touch targets, and 31 group member meanings\nAll 5,608 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 19 at 510 px: 25:21 through 27:55\nNative Android reader at 510 px checked 339 ayahs, 2,611 exact Arabic body touch targets, 8 opening touch targets, 5,608 Hindi touch targets, and 31 group member meanings\nAll 5,608 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "productionTapsForEveryJuzFifteenAndSixteenWord",
+      "seconds": 19.08,
+      "stdout": "Native Android reader at 360 px checked 185 ayahs, 2,684 exact Arabic body touch targets, 8 opening touch targets, 5,734 Hindi touch targets, and 30 group member meanings\nNative Android reader at 360 px checked 269 ayahs, 2,747 exact Arabic body touch targets, 8 opening touch targets, 5,882 Hindi touch targets, and 42 group member meanings\nNative Android reader at 510 px checked 185 ayahs, 2,684 exact Arabic body touch targets, 8 opening touch targets, 5,734 Hindi touch targets, and 30 group member meanings\nNative Android reader at 510 px checked 269 ayahs, 2,747 exact Arabic body touch targets, 8 opening touch targets, 5,882 Hindi touch targets, and 42 group member meanings"
+    },
+    {
+      "name": "productionTapAndLinkedSpansForEveryJuzTwentyToThirtyWordAtNarrowWidth",
+      "seconds": 14.959,
+      "stdout": "Native Android reader at 360 px checked 3,022 ayahs, 28,317 exact Arabic body touch targets, 348 opening touch targets, 0 Hindi touch targets, and 191 group member meanings"
+    },
+    {
+      "name": "reviewedBaseMeaningsAndOriginalNotesStayVisible",
+      "seconds": 1.049,
+      "stdout": "Independent contextual note/base oracles checked: 20"
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentyEightWord",
+      "seconds": 16.553,
+      "stdout": "Starting para 28 at 360 px: 58:1 through 66:12\nNative Android reader at 360 px checked 137 ayahs, 2,618 exact Arabic body touch targets, 36 opening touch targets, 5,826 Hindi touch targets, and 0 group member meanings\nAll 5,826 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 28 at 510 px: 58:1 through 66:12\nNative Android reader at 510 px checked 137 ayahs, 2,618 exact Arabic body touch targets, 36 opening touch targets, 5,826 Hindi touch targets, and 0 group member meanings\nAll 5,826 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "remainingJuzReviewedLiteralTargetsStayExactAtBothWidths",
+      "seconds": 3.006,
+      "stdout": ""
+    },
+    {
+      "name": "finalGlyphOfFirstFatihaWordSelectsTheWordAndWhitespaceDoesNot",
+      "seconds": 0.036,
+      "stdout": ""
+    },
+    {
+      "name": "productionTapAndLinkedSpansForEveryJuzTenToTwentyBodyAndOpeningWord",
+      "seconds": 16.661,
+      "stdout": "Native Android reader at 510 px checked 2,185 ayahs, 28,532 exact Arabic body touch targets, 80 opening touch targets, 0 Hindi touch targets, and 744 group member meanings"
+    },
+    {
+      "name": "productionTapAndLinkedSpansForEveryJuzTwentyToThirtyBodyAndOpeningWord",
+      "seconds": 20.26,
+      "stdout": "Native Android reader at 510 px checked 3,022 ayahs, 28,317 exact Arabic body touch targets, 348 opening touch targets, 0 Hindi touch targets, and 191 group member meanings"
+    },
+    {
+      "name": "firstTenParasFollowupPhrasesHighlightOnlyTheirMeaning",
+      "seconds": 0.932,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 12"
+    },
+    {
+      "name": "productionTapsForEveryJuzTenWord",
+      "seconds": 9.329,
+      "stdout": "Native Android reader at 360 px checked 127 ayahs, 2,389 exact Arabic body touch targets, 0 opening touch targets, 5,347 Hindi touch targets, and 79 group member meanings\nNative Android reader at 510 px checked 127 ayahs, 2,389 exact Arabic body touch targets, 0 opening touch targets, 5,347 Hindi touch targets, and 79 group member meanings"
+    },
+    {
+      "name": "juzThreeAdjacentHindiPartsAndHoldKeepExactTargets",
+      "seconds": 0.884,
+      "stdout": ""
+    },
+    {
+      "name": "juzTenToTwentyFollowupKeepsCompletePredicatesAndSharedWords",
+      "seconds": 1.188,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 33"
+    },
+    {
+      "name": "reviewedJuzFourLiteralTargetsKeepCompleteContext",
+      "seconds": 1.251,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 85"
+    },
+    {
+      "name": "juzSevenSelectsPreciseHindiPhrases",
+      "seconds": 1.013,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 20"
+    },
+    {
+      "name": "juzTenSelectsPreciseHindiPhrases",
+      "seconds": 0.993,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 26"
+    },
+    {
+      "name": "productionTapsForEveryJuzThirtyWord",
+      "seconds": 11.72,
+      "stdout": "Starting para 30 at 360 px: 78:1 through 114:6\nNative Android reader at 360 px checked 564 ayahs, 2,308 exact Arabic body touch targets, 148 opening touch targets, 5,624 Hindi touch targets, and 0 group member meanings\nAll 5,624 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 30 at 510 px: 78:1 through 114:6\nNative Android reader at 510 px checked 564 ayahs, 2,308 exact Arabic body touch targets, 148 opening touch targets, 5,624 Hindi touch targets, and 0 group member meanings\nAll 5,624 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "productionTapsForEveryJuzTwoWord",
+      "seconds": 12.845,
+      "stdout": "Native Android reader at 510 px checked 111 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,504 Hindi touch targets, and 10 group member meanings\nNative Android reader at 360 px checked 111 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,504 Hindi touch targets, and 10 group member meanings"
+    },
+    {
+      "name": "juzElevenAndTwelveSelectPreciseHindiPhrases",
+      "seconds": 1.082,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 17"
+    },
+    {
+      "name": "sharedExactFragmentsKeepArabicMeaningNotesAndHindiReverseTarget",
+      "seconds": 0.03,
+      "stdout": ""
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentyOneAndTwentyTwoWord",
+      "seconds": 19.335,
+      "stdout": "Native Android reader at 360 px checked 178 ayahs, 2,582 exact Arabic body touch targets, 16 opening touch targets, 5,452 Hindi touch targets, and 6 group member meanings\nNative Android reader at 360 px checked 169 ayahs, 2,638 exact Arabic body touch targets, 12 opening touch targets, 5,510 Hindi touch targets, and 4 group member meanings\nNative Android reader at 510 px checked 178 ayahs, 2,582 exact Arabic body touch targets, 16 opening touch targets, 5,452 Hindi touch targets, and 6 group member meanings\nNative Android reader at 510 px checked 169 ayahs, 2,638 exact Arabic body touch targets, 12 opening touch targets, 5,510 Hindi touch targets, and 4 group member meanings"
+    },
+    {
+      "name": "juzTwentyOneAndTwentyTwoUsePreciseHindiTouchesWithinTanzilBoundaries",
+      "seconds": 0.097,
+      "stdout": ""
+    },
+    {
+      "name": "juzSixShortHindiWordTapAndHoldKeepExactTargets",
+      "seconds": 0.91,
+      "stdout": ""
+    },
+    {
+      "name": "juzNineSelectsPreciseHindiPhrases",
+      "seconds": 1.074,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 35"
+    },
+    {
+      "name": "arabicMemberNotesSurviveHindiSelectionAndKeepTheGroupNote",
+      "seconds": 0.027,
+      "stdout": ""
+    },
+    {
+      "name": "productionTapAndLinkedSpansForEveryJuzOneWord",
+      "seconds": 5.786,
+      "stdout": "Native Android reader at 510 px checked 148 ayahs, 2,522 exact Arabic body touch targets, 4 opening touch targets, 5,361 Hindi touch targets, and 5 group member meanings"
+    },
+    {
+      "name": "surahSajdahGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline",
+      "seconds": 0.879,
+      "stdout": ""
+    },
+    {
+      "name": "reviewedJuzTenToTwentyPhrasesKeepCompleteMeanings",
+      "seconds": 1.913,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 74"
+    },
+    {
+      "name": "openingBismillahAndAyahBodyKeepTheirExactIdentities",
+      "seconds": 0.027,
+      "stdout": ""
+    },
+    {
+      "name": "reviewedJuzTwoPhrasesSelectTheirHindiWords",
+      "seconds": 1.202,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 17"
+    },
+    {
+      "name": "surahLuqmanKeepsNaturalIsmeinWithSeparateReverseTapTargets",
+      "seconds": 0.885,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 2"
+    },
+    {
+      "name": "juzTwentyThreeShortHindiTapAndHoldKeepExactTarget",
+      "seconds": 0.865,
+      "stdout": ""
+    },
+    {
+      "name": "juzSixReviewedBaseMeaningsAndNotesStayVisible",
+      "seconds": 0.909,
+      "stdout": "Independent Para 6 base and context examples checked: 6"
+    },
+    {
+      "name": "productionTapsForEveryJuzFiveWord",
+      "seconds": 11.074,
+      "stdout": "Native Android reader at 510 px checked 124 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,393 Hindi touch targets, and 6 group member meanings\nNative Android reader at 360 px checked 124 ayahs, 2,579 exact Arabic body touch targets, 0 opening touch targets, 5,393 Hindi touch targets, and 6 group member meanings"
+    },
+    {
+      "name": "juzSeventeenToTwentyTouchScopePreservesReviewedNeighboringParas",
+      "seconds": 0.147,
+      "stdout": ""
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentyWord",
+      "seconds": 13.098,
+      "stdout": "Starting para 20 at 360 px: 27:56 through 29:45\nNative Android reader at 360 px checked 171 ayahs, 2,554 exact Arabic body touch targets, 8 opening touch targets, 5,328 Hindi touch targets, and 44 group member meanings\nAll 5,328 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 20 at 510 px: 27:56 through 29:45\nNative Android reader at 510 px checked 171 ayahs, 2,554 exact Arabic body touch targets, 8 opening touch targets, 5,328 Hindi touch targets, and 44 group member meanings\nAll 5,328 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentyFiveWord",
+      "seconds": 12.97,
+      "stdout": "Starting para 25 at 360 px: 41:47 through 45:37\nNative Android reader at 360 px checked 246 ayahs, 2,668 exact Arabic body touch targets, 16 opening touch targets, 5,747 Hindi touch targets, and 4 group member meanings\nAll 5,747 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 25 at 510 px: 41:47 through 45:37\nNative Android reader at 510 px checked 246 ayahs, 2,668 exact Arabic body touch targets, 16 opening touch targets, 5,747 Hindi touch targets, and 4 group member meanings\nAll 5,747 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "productionTapsForEveryJuzThirteenAndFourteenWord",
+      "seconds": 18.95,
+      "stdout": "Native Android reader at 360 px checked 154 ayahs, 2,614 exact Arabic body touch targets, 8 opening touch targets, 5,747 Hindi touch targets, and 51 group member meanings\nNative Android reader at 360 px checked 227 ayahs, 2,499 exact Arabic body touch targets, 8 opening touch targets, 5,621 Hindi touch targets, and 38 group member meanings\nNative Android reader at 510 px checked 154 ayahs, 2,614 exact Arabic body touch targets, 8 opening touch targets, 5,747 Hindi touch targets, and 51 group member meanings\nNative Android reader at 510 px checked 227 ayahs, 2,499 exact Arabic body touch targets, 8 opening touch targets, 5,621 Hindi touch targets, and 38 group member meanings"
+    },
+    {
+      "name": "juzThreeReviewedBaseMeaningsStayVisibleOnTheirExactWords",
+      "seconds": 0.923,
+      "stdout": "Independent Para 3 base and context examples checked: 5"
+    },
+    {
+      "name": "productionTapsForEveryJuzThreeWord",
+      "seconds": 13.072,
+      "stdout": "Native Android reader at 510 px checked 126 ayahs, 2,622 exact Arabic body touch targets, 4 opening touch targets, 5,720 Hindi touch targets, and 6 group member meanings\nNative Android reader at 360 px checked 126 ayahs, 2,622 exact Arabic body touch targets, 4 opening touch targets, 5,720 Hindi touch targets, and 6 group member meanings"
+    },
+    {
+      "name": "productionTapsForEveryJuzSevenWord",
+      "seconds": 10.595,
+      "stdout": "Native Android reader at 360 px checked 149 ayahs, 2,774 exact Arabic body touch targets, 4 opening touch targets, 6,040 Hindi touch targets, and 18 group member meanings\nNative Android reader at 510 px checked 149 ayahs, 2,774 exact Arabic body touch targets, 4 opening touch targets, 6,040 Hindi touch targets, and 18 group member meanings"
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentyThreeWord",
+      "seconds": 11.869,
+      "stdout": "Starting para 23 at 360 px: 36:28 through 39:31\nNative Android reader at 360 px checked 357 ayahs, 2,628 exact Arabic body touch targets, 12 opening touch targets, 5,655 Hindi touch targets, and 63 group member meanings\nAll 5,655 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 23 at 510 px: 36:28 through 39:31\nNative Android reader at 510 px checked 357 ayahs, 2,628 exact Arabic body touch targets, 12 opening touch targets, 5,655 Hindi touch targets, and 63 group member meanings\nAll 5,655 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "surahLuqmanGroupedArabicMemberShowsOnlyItsOwnMeaningAndUnderline",
+      "seconds": 0.854,
+      "stdout": ""
+    },
+    {
+      "name": "malformedSharedOwnersAreRejectedByProductionParser",
+      "seconds": 0.014,
+      "stdout": ""
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentySevenWord",
+      "seconds": 12.052,
+      "stdout": "Starting para 27 at 360 px: 51:31 through 57:29\nNative Android reader at 360 px checked 399 ayahs, 2,528 exact Arabic body touch targets, 24 opening touch targets, 5,811 Hindi touch targets, and 0 group member meanings\nAll 5,811 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 27 at 510 px: 51:31 through 57:29\nNative Android reader at 510 px checked 399 ayahs, 2,528 exact Arabic body touch targets, 24 opening touch targets, 5,811 Hindi touch targets, and 0 group member meanings\nAll 5,811 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "juzThirteenAndFourteenSelectPreciseHindiPhrases",
+      "seconds": 1.066,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 39"
+    },
+    {
+      "name": "productionTapsForEveryJuzNineWord",
+      "seconds": 9.432,
+      "stdout": "Native Android reader at 360 px checked 159 ayahs, 2,487 exact Arabic body touch targets, 4 opening touch targets, 5,487 Hindi touch targets, and 37 group member meanings\nNative Android reader at 510 px checked 159 ayahs, 2,487 exact Arabic body touch targets, 4 opening touch targets, 5,487 Hindi touch targets, and 37 group member meanings"
+    },
+    {
+      "name": "reviewedJuzOneLiteralTargetsKeepCompleteContext",
+      "seconds": 1.14,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 89"
+    },
+    {
+      "name": "reviewedLiteralPhraseOraclesRetainEveryMeaningWord",
+      "seconds": 1.303,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 86"
+    },
+    {
+      "name": "productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord",
+      "seconds": 13.586,
+      "stdout": "Native Android reader at 510 px checked 1,327 ayahs, 25,527 exact Arabic body touch targets, 28 opening touch targets, 0 Hindi touch targets, and 169 group member meanings"
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentyNineWord",
+      "seconds": 12.452,
+      "stdout": "Starting para 29 at 360 px: 67:1 through 77:50\nNative Android reader at 360 px checked 431 ayahs, 2,661 exact Arabic body touch targets, 44 opening touch targets, 5,877 Hindi touch targets, and 0 group member meanings\nAll 5,877 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 29 at 510 px: 67:1 through 77:50\nNative Android reader at 510 px checked 431 ayahs, 2,661 exact Arabic body touch targets, 44 opening touch targets, 5,877 Hindi touch targets, and 0 group member meanings\nAll 5,877 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "productionTapsForEveryJuzFourWord",
+      "seconds": 10.388,
+      "stdout": "Native Android reader at 510 px checked 131 ayahs, 2,506 exact Arabic body touch targets, 4 opening touch targets, 5,531 Hindi touch targets, and 2 group member meanings\nNative Android reader at 360 px checked 131 ayahs, 2,506 exact Arabic body touch targets, 4 opening touch targets, 5,531 Hindi touch targets, and 2 group member meanings"
+    },
+    {
+      "name": "remainingJuzReviewedWordMeaningsAreVisibleAtBothWidths",
+      "seconds": 43.87,
+      "stdout": "Independent visible base/context/note cases at both widths: 3406"
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentySixWord",
+      "seconds": 13.876,
+      "stdout": "Starting para 26 at 360 px: 46:1 through 51:30\nNative Android reader at 360 px checked 195 ayahs, 2,612 exact Arabic body touch targets, 24 opening touch targets, 5,786 Hindi touch targets, and 0 group member meanings\nAll 5,786 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 26 at 510 px: 46:1 through 51:30\nNative Android reader at 510 px checked 195 ayahs, 2,612 exact Arabic body touch targets, 24 opening touch targets, 5,786 Hindi touch targets, and 0 group member meanings\nAll 5,786 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "productionTapsForEveryJuzTwentyFourWord",
+      "seconds": 11.983,
+      "stdout": "Starting para 24 at 360 px: 39:32 through 41:46\nNative Android reader at 360 px checked 175 ayahs, 2,520 exact Arabic body touch targets, 8 opening touch targets, 5,302 Hindi touch targets, and 70 group member meanings\nAll 5,302 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 24 at 510 px: 39:32 through 41:46\nNative Android reader at 510 px checked 175 ayahs, 2,520 exact Arabic body touch targets, 8 opening touch targets, 5,302 Hindi touch targets, and 70 group member meanings\nAll 5,302 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "juzFourHindiBoundaryTapsAndHoldKeepExactTargets",
+      "seconds": 0.876,
+      "stdout": ""
+    },
+    {
+      "name": "productionTapsForEveryJuzSeventeenWord",
+      "seconds": 12.192,
+      "stdout": "Starting para 17 at 360 px: 21:1 through 22:78\nNative Android reader at 360 px checked 190 ayahs, 2,443 exact Arabic body touch targets, 8 opening touch targets, 5,081 Hindi touch targets, and 54 group member meanings\nAll 5,081 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 17 at 510 px: 21:1 through 22:78\nNative Android reader at 510 px checked 190 ayahs, 2,443 exact Arabic body touch targets, 8 opening touch targets, 5,081 Hindi touch targets, and 54 group member meanings\nAll 5,081 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "reviewedJuzFiveLiteralTargetsKeepCompleteContext",
+      "seconds": 1.313,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 113"
+    },
+    {
+      "name": "shortSurahBismillahKeepsFourExactWordMeaningsAtBothWidths",
+      "seconds": 3.053,
+      "stdout": "Independent Bismillah checks: 48 surah openings, 192 width/layout instances, 768 Arabic taps, 3264 fresh Hindi tap/hold checks, 768 shared jo/hai checks; both widths and both layouts"
+    },
+    {
+      "name": "juzSeventeenToTwentyIndependentMeaningsAndHindiHolds",
+      "seconds": 29.498,
+      "stdout": "Independent para 17–20 literals at 360 px: 1464 Arabic selections, 13512 Hindi tap/hold checks in both layouts\nIndependently specified Hindi-to-Arabic targets at 360 px: 2796 tap/hold checks in both layouts\nIndependent para 17–20 literals at 510 px: 1464 Arabic selections, 13512 Hindi tap/hold checks in both layouts\nIndependently specified Hindi-to-Arabic targets at 510 px: 2796 tap/hold checks in both layouts"
+    },
+    {
+      "name": "juzFifteenAndSixteenSelectPreciseHindiPhrases",
+      "seconds": 1.049,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 18"
+    },
+    {
+      "name": "productionTapsForEveryJuzEighteenWord",
+      "seconds": 14.052,
+      "stdout": "Starting para 18 at 360 px: 23:1 through 25:20\nNative Android reader at 360 px checked 202 ayahs, 2,641 exact Arabic body touch targets, 12 opening touch targets, 5,468 Hindi touch targets, and 30 group member meanings\nAll 5,468 Hindi targets also passed expanded-clause taps at 360 px\nStarting para 18 at 510 px: 23:1 through 25:20\nNative Android reader at 510 px checked 202 ayahs, 2,641 exact Arabic body touch targets, 12 opening touch targets, 5,468 Hindi touch targets, and 30 group member meanings\nAll 5,468 Hindi targets also passed expanded-clause taps at 510 px"
+    },
+    {
+      "name": "juzEightSelectsPreciseHindiPhrases",
+      "seconds": 0.968,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 25"
+    },
+    {
+      "name": "reviewedJuzThreeLiteralTargetsKeepCompleteContext",
+      "seconds": 1.116,
+      "stdout": "Independent literal phrase oracles at 510 px checked: 66"
+    },
+    {
+      "name": "juzFiveReviewedMeaningsStayVisibleOnTheirExactWords",
+      "seconds": 1.112,
+      "stdout": "Independent Para 5 visible meaning/note examples checked: 71"
+    },
+    {
+      "name": "remainingJuzIndependentHindiReverseTargetsAtBothWidths",
+      "seconds": 72.962,
+      "stdout": "Independent Juz23–30 reverse fixtures at 360 px: 4714 cases, 20624 fresh tap/hold checks in both layouts\nIndependent Juz23–30 reverse fixtures at 510 px: 4714 cases, 20624 fresh tap/hold checks in both layouts"
+    }
+  ],
+  "evidence": [
+    "final-reader.log",
+    "final-reader.xml",
+    "final-reader-input-hashes.json",
+    "final-reader-executed-copies.json"
+  ],
+  "limits": [
+    "Token-center and specified boundary gestures; not every pixel or physical device.",
+    "Arabic forward targets are tapped from cleared state; Hindi traversal uses declared collapsed/expanded scopes.",
+    "Prior meaningful unlinked Hindi spans remain inventoried; no new semantic audit of Juz1–22 claimed."
+  ]
+}

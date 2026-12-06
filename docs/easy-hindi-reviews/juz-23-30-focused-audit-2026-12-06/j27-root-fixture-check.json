@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "51:31–60;52:1–49;53:1–62",
+  "reviewedRows": 141,
+  "literalCases": 305,
+  "noteCases": 119,
+  "reverseCases": 186,
+  "fixtureAyahs": 122,
+  "checks": [
+    "independently authored complete visible highlight sets",
+    "exact expanded individual base and context",
+    "semantic note substring",
+    "unique clause-local reverse anchor",
+    "independently authored primary owner for every target character",
+    "all141 secondary-reviewed row snapshots unchanged"
+  ],
+  "nativeTestsRun": false,
+  "errors": []
+}

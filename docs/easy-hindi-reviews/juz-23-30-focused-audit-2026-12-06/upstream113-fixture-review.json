@@ -1,0 +1,372 @@
+{
+  "reviewer": "semantic_b",
+  "task": "Read-only PR113 fixture/oracle and review-document integration comparison",
+  "upstreamCommit": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+  "integratedLocalBase": "a3eca8bb56d9e4b74e98eca3863b1ba4926708d9",
+  "observedLocalHead": "a3eca8bb56d9e4b74e98eca3863b1ba4926708d9",
+  "status": "PASS_EXACT_COMPATIBILITY",
+  "method": "Compared Git blob bytes and parsed JSON only. Exact fixture membership uses canonical JSON object-key ordering while retaining arrays, strings, anchors, selected fragments and primary owners exactly; multiset multiplicity and23–24 ordered equality are reported. Additional same-word base/context and exact anchored reverse-owner conflicts were checked between incoming and current fixture documents. No source semantic row was opened or interpreted in this task, and no tests or builds were run.",
+  "fixtureFamilies": [
+    {
+      "family": "literal",
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+      "currentPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/literal-cases.json",
+      "incomingCases": 443,
+      "incomingDistinctCases": 443,
+      "currentCumulativeCases": 6021,
+      "currentJuz23And24Cases": 443,
+      "exactSetSubset": true,
+      "exactMultisetSubset": true,
+      "exactJuz23And24MultisetEquality": true,
+      "exactJuz23And24OrderedEquality": true,
+      "exactWholeFilePrefix": true,
+      "globalAdditionalCases": 5578,
+      "additionalCasesInsideJuz23And24": 0,
+      "incomingUniqueAyahs": 166,
+      "currentJuz23And24UniqueAyahs": 166,
+      "perJuz": {
+        "23": {
+          "incoming": 159,
+          "current": 159
+        },
+        "24": {
+          "incoming": 284,
+          "current": 284
+        }
+      },
+      "missingExactExpectations": [],
+      "incomingOutOfScopeCases": [],
+      "conflictingExactTargetExpectations": [],
+      "otherLiteralCasesForSameArabicTarget": [],
+      "incomingSha256": "f3b6b5a1c02e983d45450f033e0adebb0585710d25b65e0ee4542a02f6b735f6",
+      "currentSha256": "c74dd9ac91c3d6a5a7d61ae8e4a76af78d28291e05ea2f875d4643fbb2e0e6a6",
+      "conclusion": "Every incoming expectation is retained exactly. Current23–24 oracle coverage is identical; the cumulative files additionally cover later Juz. No upstream expectation is superseded or contradicted."
+    },
+    {
+      "family": "note",
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+      "currentPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/note-cases.json",
+      "incomingCases": 83,
+      "incomingDistinctCases": 83,
+      "currentCumulativeCases": 3406,
+      "currentJuz23And24Cases": 83,
+      "exactSetSubset": true,
+      "exactMultisetSubset": true,
+      "exactJuz23And24MultisetEquality": true,
+      "exactJuz23And24OrderedEquality": true,
+      "exactWholeFilePrefix": true,
+      "globalAdditionalCases": 3323,
+      "additionalCasesInsideJuz23And24": 0,
+      "incomingUniqueAyahs": 67,
+      "currentJuz23And24UniqueAyahs": 67,
+      "perJuz": {
+        "23": {
+          "incoming": 34,
+          "current": 34
+        },
+        "24": {
+          "incoming": 49,
+          "current": 49
+        }
+      },
+      "missingExactExpectations": [],
+      "incomingOutOfScopeCases": [],
+      "conflictingExactTargetExpectations": [],
+      "otherLiteralCasesForSameArabicTarget": [],
+      "incomingSha256": "6c308e7675e9d0e8a17f65debee584cef5d6e80ca4c4e186b578bf8ba97ccd0b",
+      "currentSha256": "dbf6965a0bcdde85e8bae6397a43581e1e5429c5cef667796259c07348a74a78",
+      "conclusion": "Every incoming expectation is retained exactly. Current23–24 oracle coverage is identical; the cumulative files additionally cover later Juz. No upstream expectation is superseded or contradicted."
+    },
+    {
+      "family": "reverse",
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json",
+      "currentPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/reverse-cases.json",
+      "incomingCases": 2,
+      "incomingDistinctCases": 2,
+      "currentCumulativeCases": 4714,
+      "currentJuz23And24Cases": 2,
+      "exactSetSubset": true,
+      "exactMultisetSubset": true,
+      "exactJuz23And24MultisetEquality": true,
+      "exactJuz23And24OrderedEquality": true,
+      "exactWholeFilePrefix": true,
+      "globalAdditionalCases": 4712,
+      "additionalCasesInsideJuz23And24": 0,
+      "incomingUniqueAyahs": 2,
+      "currentJuz23And24UniqueAyahs": 2,
+      "perJuz": {
+        "23": {
+          "incoming": 1,
+          "current": 1
+        },
+        "24": {
+          "incoming": 1,
+          "current": 1
+        }
+      },
+      "missingExactExpectations": [],
+      "incomingOutOfScopeCases": [],
+      "conflictingExactTargetExpectations": [],
+      "otherLiteralCasesForSameArabicTarget": [],
+      "incomingSha256": "756eeae54014dc684deb49bed4efb9ce6b41560c269433150fa890545ba91961",
+      "currentSha256": "d17fac2222c41f1a3f313eb62726223d0ec55c4e56525a977d27bc929408a214",
+      "conclusion": "Every incoming expectation is retained exactly. Current23–24 oracle coverage is identical; the cumulative files additionally cover later Juz. No upstream expectation is superseded or contradicted."
+    }
+  ],
+  "reviewLedgers": [
+    {
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/j23-a-review.json",
+      "currentAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j23-a-review.json",
+      "byteIdenticalToCurrentAudit": true,
+      "jsonIdenticalToCurrentAudit": true,
+      "incomingSha256": "4eedaf666cf4e2379f6491fb2f0ce521c6cc8670f604817d22d6df9784ebd80c",
+      "currentSha256": "4eedaf666cf4e2379f6491fb2f0ce521c6cc8670f604817d22d6df9784ebd80c",
+      "scratchLedgerPath": "/tmp/quran-review/j23-a-review.json",
+      "scratchLedgerExists": true,
+      "byteIdenticalToScratchLedger": true,
+      "scratchLedgerSha256": "4eedaf666cf4e2379f6491fb2f0ce521c6cc8670f604817d22d6df9784ebd80c"
+    },
+    {
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/j23-b-review.json",
+      "currentAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j23-b-review.json",
+      "byteIdenticalToCurrentAudit": true,
+      "jsonIdenticalToCurrentAudit": true,
+      "incomingSha256": "6234d4f68025f8316596f0a13f360e94df44ca3f1b35c4b537cac007ce71d837",
+      "currentSha256": "6234d4f68025f8316596f0a13f360e94df44ca3f1b35c4b537cac007ce71d837",
+      "scratchLedgerPath": "/tmp/quran-review/j23-b-review.json",
+      "scratchLedgerExists": true,
+      "byteIdenticalToScratchLedger": true,
+      "scratchLedgerSha256": "6234d4f68025f8316596f0a13f360e94df44ca3f1b35c4b537cac007ce71d837"
+    },
+    {
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/j23-root36-review.json",
+      "currentAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j23-root36-review.json",
+      "byteIdenticalToCurrentAudit": true,
+      "jsonIdenticalToCurrentAudit": true,
+      "incomingSha256": "c323f165453ff619e759ca4602e47bf7c9333ace21628f0df502570f4fab6134",
+      "currentSha256": "c323f165453ff619e759ca4602e47bf7c9333ace21628f0df502570f4fab6134",
+      "scratchLedgerPath": "/tmp/quran-review/j23-root36-review.json",
+      "scratchLedgerExists": true,
+      "byteIdenticalToScratchLedger": true,
+      "scratchLedgerSha256": "c323f165453ff619e759ca4602e47bf7c9333ace21628f0df502570f4fab6134"
+    },
+    {
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/j23-root39-review.json",
+      "currentAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j23-root39-review.json",
+      "byteIdenticalToCurrentAudit": true,
+      "jsonIdenticalToCurrentAudit": true,
+      "incomingSha256": "2a70ea434d743ae016c429d1ea04cdf4a1e6081701ae0d7dfa61ad7ee581b1e7",
+      "currentSha256": "2a70ea434d743ae016c429d1ea04cdf4a1e6081701ae0d7dfa61ad7ee581b1e7",
+      "scratchLedgerPath": "/tmp/quran-review/j23-root39-review.json",
+      "scratchLedgerExists": true,
+      "byteIdenticalToScratchLedger": true,
+      "scratchLedgerSha256": "2a70ea434d743ae016c429d1ea04cdf4a1e6081701ae0d7dfa61ad7ee581b1e7"
+    },
+    {
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/j24-a-review.json",
+      "currentAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j24-a-review.json",
+      "byteIdenticalToCurrentAudit": true,
+      "jsonIdenticalToCurrentAudit": true,
+      "incomingSha256": "781b1db8ae96904ed07286222a4f403c72ac1a7013d1eedd6a76437375bd6bef",
+      "currentSha256": "781b1db8ae96904ed07286222a4f403c72ac1a7013d1eedd6a76437375bd6bef",
+      "scratchLedgerPath": "/tmp/quran-review/j24-a-review.json",
+      "scratchLedgerExists": true,
+      "byteIdenticalToScratchLedger": true,
+      "scratchLedgerSha256": "781b1db8ae96904ed07286222a4f403c72ac1a7013d1eedd6a76437375bd6bef"
+    },
+    {
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/j24-b-review.json",
+      "currentAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j24-b-review.json",
+      "byteIdenticalToCurrentAudit": true,
+      "jsonIdenticalToCurrentAudit": true,
+      "incomingSha256": "c4483c362031c344c916d4a93b785b2dab9f4076888fcde4eb7a62a8a4351cff",
+      "currentSha256": "c4483c362031c344c916d4a93b785b2dab9f4076888fcde4eb7a62a8a4351cff",
+      "scratchLedgerPath": "/tmp/quran-review/j24-b-review.json",
+      "scratchLedgerExists": true,
+      "byteIdenticalToScratchLedger": true,
+      "scratchLedgerSha256": "c4483c362031c344c916d4a93b785b2dab9f4076888fcde4eb7a62a8a4351cff"
+    },
+    {
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/j24-root-cross-review.json",
+      "currentAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j24-root-cross-review.json",
+      "byteIdenticalToCurrentAudit": true,
+      "jsonIdenticalToCurrentAudit": true,
+      "incomingSha256": "e4de97fc9f5577043ac3685caec098fee1fd6fe0c3d834d3c541b67dfe66b33b",
+      "currentSha256": "e4de97fc9f5577043ac3685caec098fee1fd6fe0c3d834d3c541b67dfe66b33b",
+      "scratchLedgerPath": "/tmp/quran-review/j24-root-cross-review.json",
+      "scratchLedgerExists": true,
+      "byteIdenticalToScratchLedger": true,
+      "scratchLedgerSha256": "e4de97fc9f5577043ac3685caec098fee1fd6fe0c3d834d3c541b67dfe66b33b"
+    },
+    {
+      "incomingPath": "docs/easy-hindi-reviews/juz-23-24-review/j24-root-review.json",
+      "currentAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j24-root-review.json",
+      "byteIdenticalToCurrentAudit": true,
+      "jsonIdenticalToCurrentAudit": true,
+      "incomingSha256": "7939f2a2581d53b59a9193bdb6e17f8731c05ca3e345c4bcb79a228944781863",
+      "currentSha256": "7939f2a2581d53b59a9193bdb6e17f8731c05ca3e345c4bcb79a228944781863",
+      "scratchLedgerPath": "/tmp/quran-review/j24-root-review.json",
+      "scratchLedgerExists": true,
+      "byteIdenticalToScratchLedger": true,
+      "scratchLedgerSha256": "7939f2a2581d53b59a9193bdb6e17f8731c05ca3e345c4bcb79a228944781863"
+    }
+  ],
+  "documentsToPreserveUnchanged": [
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/j23-a-review.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "4dba8e400717ee375c51c995c05f6d531b8a93d6",
+      "upstreamSha256": "4eedaf666cf4e2379f6491fb2f0ce521c6cc8670f604817d22d6df9784ebd80c",
+      "upstreamBytes": 59178,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j23-a-review.json",
+      "currentCorrespondingAuditSha256": "4eedaf666cf4e2379f6491fb2f0ce521c6cc8670f604817d22d6df9784ebd80c",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/j23-b-review.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "9832130919e0035385bcb5fe503670bb7c557b8f",
+      "upstreamSha256": "6234d4f68025f8316596f0a13f360e94df44ca3f1b35c4b537cac007ce71d837",
+      "upstreamBytes": 22172,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j23-b-review.json",
+      "currentCorrespondingAuditSha256": "6234d4f68025f8316596f0a13f360e94df44ca3f1b35c4b537cac007ce71d837",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/j23-root36-review.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "30c30f0e0caa4fe65e8841e598dff5a1354facc6",
+      "upstreamSha256": "c323f165453ff619e759ca4602e47bf7c9333ace21628f0df502570f4fab6134",
+      "upstreamBytes": 6195,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j23-root36-review.json",
+      "currentCorrespondingAuditSha256": "c323f165453ff619e759ca4602e47bf7c9333ace21628f0df502570f4fab6134",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/j23-root39-review.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "9d470f8268c140e5c1bafb3f9bfa4119977a4e38",
+      "upstreamSha256": "2a70ea434d743ae016c429d1ea04cdf4a1e6081701ae0d7dfa61ad7ee581b1e7",
+      "upstreamBytes": 3508,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j23-root39-review.json",
+      "currentCorrespondingAuditSha256": "2a70ea434d743ae016c429d1ea04cdf4a1e6081701ae0d7dfa61ad7ee581b1e7",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/j24-a-review.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "e7ce5b6ad3282033b1be75dd794c5af6ce3d9e59",
+      "upstreamSha256": "781b1db8ae96904ed07286222a4f403c72ac1a7013d1eedd6a76437375bd6bef",
+      "upstreamBytes": 24780,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j24-a-review.json",
+      "currentCorrespondingAuditSha256": "781b1db8ae96904ed07286222a4f403c72ac1a7013d1eedd6a76437375bd6bef",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/j24-b-review.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "b9abff5fc853e439e8b918570ab017d500c6650f",
+      "upstreamSha256": "c4483c362031c344c916d4a93b785b2dab9f4076888fcde4eb7a62a8a4351cff",
+      "upstreamBytes": 36777,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j24-b-review.json",
+      "currentCorrespondingAuditSha256": "c4483c362031c344c916d4a93b785b2dab9f4076888fcde4eb7a62a8a4351cff",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/j24-root-cross-review.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "8ad0630d535fd350fdb53bfdc4eb6100120978ff",
+      "upstreamSha256": "e4de97fc9f5577043ac3685caec098fee1fd6fe0c3d834d3c541b67dfe66b33b",
+      "upstreamBytes": 2609,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j24-root-cross-review.json",
+      "currentCorrespondingAuditSha256": "e4de97fc9f5577043ac3685caec098fee1fd6fe0c3d834d3c541b67dfe66b33b",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/j24-root-review.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "e7b282e971d3d17f7abf5cfeb33ad086f34366a9",
+      "upstreamSha256": "7939f2a2581d53b59a9193bdb6e17f8731c05ca3e345c4bcb79a228944781863",
+      "upstreamBytes": 7015,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/j24-root-review.json",
+      "currentCorrespondingAuditSha256": "7939f2a2581d53b59a9193bdb6e17f8731c05ca3e345c4bcb79a228944781863",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "b478ccf600568b503b7a2f399ee30848ff3a3b09",
+      "upstreamSha256": "f3b6b5a1c02e983d45450f033e0adebb0585710d25b65e0ee4542a02f6b735f6",
+      "upstreamBytes": 104856,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/literal-cases.json",
+      "currentCorrespondingAuditSha256": "c74dd9ac91c3d6a5a7d61ae8e4a76af78d28291e05ea2f875d4643fbb2e0e6a6",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "ae9c8b83a55314246031d6a954e6653f6c718095",
+      "upstreamSha256": "6c308e7675e9d0e8a17f65debee584cef5d6e80ca4c4e186b578bf8ba97ccd0b",
+      "upstreamBytes": 15606,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/note-cases.json",
+      "currentCorrespondingAuditSha256": "dbf6965a0bcdde85e8bae6397a43581e1e5429c5cef667796259c07348a74a78",
+      "alreadyPresentAtUpstreamPath": false
+    },
+    {
+      "upstreamPath": "docs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json",
+      "gitMode": "100644",
+      "upstreamGitBlob": "ccef5bba2ab481f0128102b5fc2fc69a4ece2445",
+      "upstreamSha256": "756eeae54014dc684deb49bed4efb9ce6b41560c269433150fa890545ba91961",
+      "upstreamBytes": 241,
+      "statusAgainstIntegratedBase": "ADDED",
+      "preserveAtExactPathUnchanged": true,
+      "currentCorrespondingAuditPath": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/reverse-cases.json",
+      "currentCorrespondingAuditSha256": "d17fac2222c41f1a3f313eb62726223d0ec55c4e56525a977d27bc929408a214",
+      "alreadyPresentAtUpstreamPath": false
+    }
+  ],
+  "preservationDecision": "Preserve all11 new upstream files at docs/easy-hindi-reviews/juz-23-24-review/ byte-for-byte. Their historical23–24 path and snapshots should remain present even though8 ledgers duplicate the current full-audit archive and all3 fixture arrays are already retained exactly inside the cumulative files. Leave the current6021/3406/4714 cumulative files intact.",
+  "otherChangedAuditDocument": {
+    "path": "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+    "change": "MODIFIED, not a new immutable review snapshot",
+    "handling": "Technical integration is owned by root/reader_tests. This content review does not recommend replacing the current strengthened helper with the upstream snapshot. reader_tests reported newline-aware literal anchoring and explicit37–41 Bismillah assertions as separate technical additions."
+  },
+  "upstreamAuditDocumentChangeList": [
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/j23-a-review.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/j23-b-review.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/j23-root36-review.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/j23-root39-review.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/j24-a-review.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/j24-b-review.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/j24-root-cross-review.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/j24-root-review.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/literal-cases.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/note-cases.json",
+    "A\tdocs/easy-hindi-reviews/juz-23-24-review/reverse-cases.json",
+    "M\tdocs/easy-hindi-reviews/native-reader/ReaderHitTest.java"
+  ],
+  "discrepancies": [],
+  "sourceSemanticRowsRead": false,
+  "sourceOrFixtureFilesEdited": false,
+  "testsOrBuildsRun": false
+}

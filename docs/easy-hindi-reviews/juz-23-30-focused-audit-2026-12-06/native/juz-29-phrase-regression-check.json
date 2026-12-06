@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "testMethod": "AlignmentReleaseGate.test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word",
+  "reason": "A legacy regression required grouped metadata for71:4w3 and73:10w5–7. Reviewed data now has independent words; the same unconditional regression asserts exact bases, contexts, semantic notes, individual-word metadata and actual primary/shared Hindi IDs.",
+  "originalFailure": {
+    "methods": 61,
+    "errors": 1,
+    "seconds": 7.604,
+    "reason": "KeyError: meaningScope at old71:4 grouped assertion",
+    "log": "juz-29-phrase-regression-before.log"
+  },
+  "updatedFocusedRun": {
+    "methods": 1,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 0.237,
+    "log": "juz-29-phrase-regression-after.log"
+  },
+  "negativeControls": [
+    {
+      "ref": "71:4",
+      "word": "w3",
+      "inMemoryWrongBase": "माफ़ कर देना",
+      "expected": "assertion failure",
+      "actualMethods": 1,
+      "actualFailures": 2,
+      "actualErrors": 0,
+      "log": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/juz-29-phrase-regression-negative-71-4.log"
+    },
+    {
+      "ref": "73:10",
+      "word": "w6",
+      "inMemoryWrongBase": "ढंग से",
+      "expected": "assertion failure",
+      "actualMethods": 1,
+      "actualFailures": 2,
+      "actualErrors": 0,
+      "log": "docs/easy-hindi-reviews/juz-23-30-focused-audit-2026-12-06/native/juz-29-phrase-regression-negative-73-10.log"
+    }
+  ],
+  "protectedFileHashesBefore": {
+    "data/easy-hindi/071.json": "02b5fa57de99ecca8082d8a4e9688ae1f5b47ef043d5f8b8c06cd347458a8868",
+    "data/easy-hindi/073.json": "9a7e8e12a57c7517c9e9cc0193cbef0c414a7e73ef13cb23597975349a75b54c",
+    "app/src/main/assets/easy-hindi/071.json": "b67b08ac3c024561c4b8a6a46f7d3f91b0b848ac42172cf79d7e3ac2cca6ad34",
+    "app/src/main/assets/easy-hindi/073.json": "d8ab114aa4d52535cd136bedd1b81ec81e32fa7ec66039e090c0bd5e3d0c0d60",
+    "source-vault/easy-hindi/surah-071.json": "9e063b2bd918307a35ebb8671bb06d41e10a725079123e4d46d5e20ec1056494",
+    "source-vault/easy-hindi/surah-073.json": "7edafe4d6ee5f6e5d6559e8912905874762e9a28c123fca3b5a8cbba3fa19a90",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "d8c9f02ed438cceb9a4670b386f42c857f435c912cd2c205209499a04a467a88",
+    "docs/easy-hindi-reviews/native-reader/pom.xml": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b",
+    "app/src/main/java/com/aaris/quran/QuranText.java": "5d0ea6b8cc091636d61a18c5c9450ee8c9a1cf304a18cc00865da961f2df78fb"
+  },
+  "protectedFileHashesAfter": {
+    "data/easy-hindi/071.json": "02b5fa57de99ecca8082d8a4e9688ae1f5b47ef043d5f8b8c06cd347458a8868",
+    "data/easy-hindi/073.json": "9a7e8e12a57c7517c9e9cc0193cbef0c414a7e73ef13cb23597975349a75b54c",
+    "app/src/main/assets/easy-hindi/071.json": "b67b08ac3c024561c4b8a6a46f7d3f91b0b848ac42172cf79d7e3ac2cca6ad34",
+    "app/src/main/assets/easy-hindi/073.json": "d8ab114aa4d52535cd136bedd1b81ec81e32fa7ec66039e090c0bd5e3d0c0d60",
+    "source-vault/easy-hindi/surah-071.json": "9e063b2bd918307a35ebb8671bb06d41e10a725079123e4d46d5e20ec1056494",
+    "source-vault/easy-hindi/surah-073.json": "7edafe4d6ee5f6e5d6559e8912905874762e9a28c123fca3b5a8cbba3fa19a90",
+    "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java": "d8c9f02ed438cceb9a4670b386f42c857f435c912cd2c205209499a04a467a88",
+    "docs/easy-hindi-reviews/native-reader/pom.xml": "6e76e9f4771d496e4dfd77b916eb91496cef07cc2f41b8e6d5401a09ff78b85b",
+    "app/src/main/java/com/aaris/quran/QuranText.java": "5d0ea6b8cc091636d61a18c5c9450ee8c9a1cf304a18cc00865da961f2df78fb"
+  },
+  "nativeHardcodedInspection": "No hardcoded71:4/73:10 or g5_7 assertion in ReaderHitTest.java; Java unchanged and prepared copy still exact.",
+  "nativeRun": false,
+  "sourceAssetsFixturesMutated": false,
+  "testMethodAdded": false,
+  "fullApplicable61Run": "Pending parent rerun",
+  "testFileSha256": "c8d390dbb813fd725b860cbfa23a9fd87e70d40b4f308d0c27ffe8d4b423fda3"
+}

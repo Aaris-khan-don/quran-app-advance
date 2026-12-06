@@ -1,0 +1,76 @@
+{
+  "surahs": [
+    74,
+    75,
+    76,
+    77
+  ],
+  "canonicalOpeningWordsPerSurah": 4,
+  "totalOpeningWords": 16,
+  "canonicalWordsBySurah": {
+    "74": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ],
+    "75": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ],
+    "76": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ],
+    "77": [
+      "بِسْمِ",
+      "ٱللَّهِ",
+      "ٱلرَّحْمَٰنِ",
+      "ٱلرَّحِيمِ"
+    ]
+  },
+  "sharedOpeningSource": "app/src/main/assets/fatiha-hindi.json",
+  "sharedOpeningSha256": "aa7157cf3e3cff4e9d3b01b795207b6a85e192e52046eae12607b616344c1a91",
+  "actualReview": "चारों सूरहों के canonical शुरुआती चार पद अलग पढ़े। वर्तमान साझा opening के सभी चार अर्थ/नोट और प्रत्येक हिंदी खंड फिर पढ़ा: बि-इस्म का नाम से, अल्लाह के का नाम-संबंध, रहमान और रहीम के दो अलग विशेषण; जो primary3/shared4 और है primary4/shared3 दोनों विशेषणों का संयुक्त हिंदी कथन हैं। केवल विराम-चिह्न बिना अरबी लिंक हैं।",
+  "expectedPrimarySelections": [
+    {
+      "word": 1,
+      "pieces": [
+        "नाम से"
+      ]
+    },
+    {
+      "word": 2,
+      "pieces": [
+        "अल्लाह के"
+      ]
+    },
+    {
+      "word": 3,
+      "pieces": [
+        "जो",
+        "बहुत मेहरबान"
+      ],
+      "sharedPieces": [
+        "है"
+      ]
+    },
+    {
+      "word": 4,
+      "pieces": [
+        "बेहद रहम करने वाला",
+        "है"
+      ],
+      "sharedPieces": [
+        "जो"
+      ]
+    }
+  ],
+  "openingAwareReverseAnchorPreflight": "PASS; all 291 independent reverse cases checked in source/refined/expanded against clause-local text and opening-prefixed first ayah where applicable.",
+  "nativeTapOrWidthPassClaim": false,
+  "globalImplementationOwner": "root/reader; semantic_b did not mutate shared opening implementation."
+}
