@@ -1,0 +1,1491 @@
+{
+  "reviewer": "semantic_a",
+  "scope": [
+    "4:86",
+    "4:147"
+  ],
+  "inputSnapshot": "/workspace/scratch/bbc5a345b31d/para5-round4-input",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "effbfcf988c3829d100357c582dd8214c6e68317a6d8dc0e624952982b5082cd",
+    "app/src/main/assets/easy-hindi/004.json": "d5ae905007187e1c0f4836100e424f6294dde991df04988091397de5a8dd87aa",
+    "data/easy-hindi/004.json": "d2ab891eea877925bb05077a84b45fb0385b6d3c25b02da7e3748fe9d5df514d"
+  },
+  "scopeSha256": "d33bec1eec559bdde7d1d8653feeb025826d688d2a57d79480189205d55b814f",
+  "scopeHashEncoding": "UTF-8 canonical JSON of actual runtime verse map 86..147, ensure_ascii=False, sorted keys, compact separators",
+  "method": "Full sequential semantic reading of all 62 actual Android runtime ayahs, all 1301 Arabic words and their own base/context/note, summaries, every clause note and every primary/shared Hindi owner. Complete archived English verse compared each time; archived Hindi/Urdu and primary Corpus checked for new refinements. Repeated identical already-read notes shown as references; lost 4:101–102 tool output was fully reread through a fresh note cache before proceeding.",
+  "ayahCount": 62,
+  "wordCount": 1301,
+  "runtimeClauseCount": 177,
+  "hindiSpanCount": 1516,
+  "previousBReview": {
+    "cardProposalsReviewed": 20,
+    "selectionProposalsReviewed": 9,
+    "allAccepted": true,
+    "particularChecks": [
+      "4:91 paired safety भी",
+      "4:94 comparison भी",
+      "4:95 shared own/means",
+      "4:96 source pronoun",
+      "4:102 own precaution possessive",
+      "4:104 comparison भी",
+      "4:126 explicit بِ relation",
+      "4:127 additive command clauses",
+      "4:135 repeated explicit खिलाफ़",
+      "4:136 inherited belief case"
+    ]
+  },
+  "proposals": [
+    {
+      "ref": "4:95",
+      "word": 1,
+      "arabic": "لَّا",
+      "category": "alignment_note_update",
+      "before": {
+        "baseMeaning": "नहीं या मत",
+        "contextMeaning": "नहीं हैं",
+        "teacherNote": "कहीं किसी बात से इनकार है और कहीं किसी काम से रोक है। हिंदी में उसी के हिसाब से नहीं या मत होगा।"
+      },
+      "baseMeaning": "नहीं या मत",
+      "contextMeaning": "नहीं",
+      "teacherNote": "لَا यहाँ नहीं का नकार है। बराबर हैं में बराबरी और हैं, दोनों अगली क्रिया يَسْتَوِي के हिंदी रूप हैं।",
+      "rationale": "Remove the equality copula from the negator’s contextual meaning and align the note with the precise split.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:95",
+      "word": 2,
+      "arabic": "يَسْتَوِى",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "बराबर",
+        "contextMeaning": "बराबर",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: बराबर।"
+      },
+      "baseMeaning": "बराबर होता है",
+      "contextMeaning": "बराबर हैं",
+      "teacherNote": "يَسْتَوِي बराबर होने की क्रिया है। यहाँ बैठे रहने वालों और लड़ने वालों की तुलना है, इसलिए हिंदी में बराबर हैं कहा गया है। नहीं पिछले لَا से आता है।",
+      "rationale": "Restore the finite equality verb; हैं should be selected with this verb rather than the preceding negator.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:98",
+      "word": 11,
+      "arabic": "يَهْتَدُونَ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "जानते हैं",
+        "contextMeaning": "जानते हैं",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: जानते हैं।"
+      },
+      "baseMeaning": "वे राह पाते हैं",
+      "contextMeaning": "जानते हैं",
+      "teacherNote": "يَهْتَدُونَ का अर्थ वे राह पाते हैं है। यहाँ बेबस लोगों को निकलने का रास्ता न मिलने की बात है; सहज हिंदी में रास्ता जानते हैं कहा गया है। न पिछले शब्द से आता है।",
+      "rationale": "Preserve the accepted running paraphrase but expose the H-D-Y guidance/path-finding sense and plural actor in the own card.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:102",
+      "word": 22,
+      "arabic": "يُصَلُّوا۟",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "जिसने नमाज़ पढ़ी",
+        "contextMeaning": "जिसने नमाज़ पढ़ी",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: जिसने नमाज़ पढ़ी।"
+      },
+      "baseMeaning": "उन्होंने नमाज़ पढ़ी",
+      "contextMeaning": "जिसने नमाज़ पढ़ी",
+      "teacherNote": "يُصَلُّوا नमाज़ पढ़ने की बहुवचन क्रिया है। पिछले لَمْ के साथ नमाज़ नहीं पढ़ी का अर्थ बनता है। अरबी में टोली के लोगों के लिए बहुवचन है; हिंदी में टोली के लिए जिसने कहा गया है।",
+      "rationale": "Do not teach the contextual relative जिसने as an intrinsic part of this plural verb. Past contextual form follows preceding لَمْ, just as the settled أَلَمْ تَرَ cards retain a past contextual base.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:102",
+      "word": 53,
+      "arabic": "تَضَعُوٓا۟",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "रख देने",
+        "contextMeaning": "रख देने",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: रख देने।"
+      },
+      "baseMeaning": "तुम रख दो",
+      "contextMeaning": "रख देने",
+      "teacherNote": "تَضَعُوا का अपना अर्थ तुम रख दो है। पिछले أَنْ के साथ हथियार रख देने का काम बताया गया है; सहज हिंदी में रख देने कहा गया है।",
+      "rationale": "Restore second-person finite verb behind the infinitive formed with preceding أَنْ.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:135",
+      "word": 21,
+      "arabic": "أَوْلَىٰ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "भला तुमसे बढ़कर चाहता है",
+        "contextMeaning": "भला तुमसे बढ़कर चाहता है",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: भला तुमसे बढ़कर चाहता है।"
+      },
+      "baseMeaning": "ज़्यादा हक़दार / बढ़कर",
+      "contextMeaning": "भला तुमसे बढ़कर चाहता है",
+      "teacherNote": "أَوْلَى तुलना में ज़्यादा हक़दार या बढ़कर होने का भाव देता है। यहाँ अमीर और ग़रीब, दोनों के हित का अल्लाह तुमसे बढ़कर खयाल रखता है; हिंदी में भला तुमसे बढ़कर चाहता है कहा गया है।",
+      "rationale": "Keep the valid caring-for-both interpretation while exposing the comparative own sense rather than teaching चाहना as a lexical verb.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:137",
+      "word": 16,
+      "arabic": "لِيَغْفِرَ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "माफ़ करने वाला",
+        "contextMeaning": "माफ़ करने वाला",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: माफ़ करने वाला।"
+      },
+      "baseMeaning": "माफ़ करे",
+      "contextMeaning": "माफ़ करने वाला",
+      "teacherNote": "لِيَغْفِرَ में माफ़ करने की क्रिया है। पिछले لَمْ يَكُنْ के साथ माफ़ करने वाला नहीं है का ज़ोरदार नकार बनता है। नहीं को अकेली इस क्रिया का अर्थ न समझें।",
+      "rationale": "Restore the subjunctive verb inside the preceding negative construction; retain idiomatic Hindi nominal predicate as contextual meaning.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:138",
+      "word": 1,
+      "arabic": "بَشِّرِ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "ख़बर दे दो",
+        "contextMeaning": "ख़बर दे दो",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: ख़बर दे दो।"
+      },
+      "baseMeaning": "ख़ुशख़बरी दो",
+      "contextMeaning": "ख़बर दे दो",
+      "teacherNote": "بَشِّرِ का मूल अर्थ ख़ुशख़बरी दो है। यहाँ अज़ाब की खबर को इस तरह कहकर तीखी चेतावनी दी गई है; यह खुशी का वादा नहीं है। सहज हिंदी में ख़बर दे दो रखा गया है।",
+      "rationale": "Preserve the warning interpretation and expose the rhetorical use of the ordinary glad-tidings verb in the own card.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:140",
+      "word": 28,
+      "arabic": "جَامِعُ",
+      "category": "individual_card_completeness",
+      "before": {
+        "baseMeaning": "जमा करेगा",
+        "contextMeaning": "जमा करेगा",
+        "teacherNote": "यहाँ इस शब्द का मतलब है: जमा करेगा।"
+      },
+      "baseMeaning": "जमा करने वाला",
+      "contextMeaning": "जमा करेगा",
+      "teacherNote": "جَامِعُ का अपना रूप जमा करने वाला है। यहाँ आगे होने वाले अंजाम की बात है, इसलिए सहज हिंदी में अल्लाह जमा करेगा कहा गया है।",
+      "rationale": "Explain the active participle’s own form while keeping its valid future contextual predication; no running-text change.",
+      "confidence": "high",
+      "mainParagraphChange": false
+    }
+  ],
+  "selectionProposals": [
+    {
+      "ref": "4:95",
+      "category": "reverse_predicate_owner",
+      "operation": "replace_hindi_token",
+      "before": [
+        1,
+        "नहीं हैं।"
+      ],
+      "after": [
+        [
+          1,
+          "नहीं "
+        ],
+        [
+          2,
+          "हैं।"
+        ]
+      ],
+      "reason": "The equality verb يَسْتَوِي supplies बराबर हैं. لَا contributes only negation, so हैं must not reverse-select the negator.",
+      "confidence": "high"
+    }
+  ],
+  "mainProposals": [],
+  "summaryProposals": [],
+  "perAyah": [
+    {
+      "ref": "4:86",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Passive salutation, better-or-equivalent response and shared salutation noun checked; final accounting is inclusive, not a changed actor.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:87",
+      "arabicWords": 17,
+      "runtimeClauses": 3,
+      "hindiSpans": 19,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Gathering is emphatic and the day clause has no doubt; group individual إِلَى note and comparative truthful card preserve their own contributions.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:88",
+      "arabicWords": 22,
+      "runtimeClauses": 3,
+      "hindiSpans": 24,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Two opposing positions, earned-deed causal reversal and guidance condition checked; the new perfect plural earned base is accurate.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:89",
+      "arabicWords": 28,
+      "runtimeClauses": 4,
+      "hindiSpans": 36,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Their desired equal rejection, migration condition, turning-away response and attached object shares are intact; contextual migration paraphrase retained.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:90",
+      "arabicWords": 36,
+      "runtimeClauses": 4,
+      "hindiSpans": 42,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Treaty connection and unwilling-to-fight exceptions checked clause by clause; counterfactual power, withdrawal, peace and no-authority condition all remain distinct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:91",
+      "arabicWords": 32,
+      "runtimeClauses": 4,
+      "hindiSpans": 46,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Paired safety clauses correctly place both additive भी on وَيَأْمَنُوا; repeated trial, three conditions under one negative and explicit authority conclusion read correctly.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:92",
+      "arabicWords": 60,
+      "runtimeClauses": 7,
+      "hindiSpans": 66,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "All accidental-killing branches, believing slave release, blood money, pardon exception, treaty/enemy cases and consecutive fasting condition read fully; grouped own fields preserve persons and nouns.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:93",
+      "arabicWords": 16,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Intentional killing, recompense, lasting dwelling, divine anger/cursing and prepared punishment keep their actors and conditions.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:94",
+      "arabicWords": 39,
+      "runtimeClauses": 7,
+      "hindiSpans": 48,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Verification, greeting, mistaken denial, worldly desire and prior-similarity comparison read; B’s भी moved to كَذَٰلِكَ is correct, and doing-base distinction remains sound.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:95",
+      "arabicWords": 33,
+      "runtimeClauses": 3,
+      "hindiSpans": 37,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": true
+      },
+      "semanticAssessment": "Exception for inability, first equality comparison, rank, promise to both and greater reward all read; summary and B’s possessive/means shares accepted. New issue: हैं belongs to equality verb, not negator.",
+      "proposals": [
+        {
+          "word": 1,
+          "category": "alignment_note_update"
+        },
+        {
+          "word": 2,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": [
+        "reverse_predicate_owner"
+      ]
+    },
+    {
+      "ref": "4:96",
+      "arabicWords": 8,
+      "runtimeClauses": 2,
+      "hindiSpans": 9,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Ranks, pardon, mercy and their source are coherent; B’s مِنْهُ own his/from-him versus contextual own-side clarification accepted.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:97",
+      "arabicWords": 27,
+      "runtimeClauses": 4,
+      "hindiSpans": 31,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Angel dialogue and persons checked; migration question and the unsatisfactory oppressed excuse remain distinct from the following genuine exception.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:98",
+      "arabicWords": 12,
+      "runtimeClauses": 1,
+      "hindiSpans": 13,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": true
+      },
+      "semanticAssessment": "Genuine inability, lack of means and no route remain intact. New own-card refinement: يَهْتَدُونَ should expose finding a path, while contextual जानते हैं stays.",
+      "proposals": [
+        {
+          "word": 11,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:99",
+      "arabicWords": 10,
+      "runtimeClauses": 2,
+      "hindiSpans": 11,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Expected divine pardon is expressed as hope, not an unconditional human guarantee; pardoning and forgiving predicates sound.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:100",
+      "arabicWords": 31,
+      "runtimeClauses": 3,
+      "hindiSpans": 34,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Migration promise, leaving home, being overtaken by death and reward’s becoming due checked; destination and actor/pronouns remain correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:101",
+      "arabicWords": 23,
+      "runtimeClauses": 2,
+      "hindiSpans": 22,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Travel-shortening condition, potential hostile attack and ongoing enmity checked; all group members have individual meanings. Continuing كانوا meaning retained.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:102",
+      "arabicWords": 62,
+      "runtimeClauses": 7,
+      "hindiSpans": 77,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": true
+      },
+      "semanticAssessment": "Every prayer-security stage, both groups, pronouns, arms/precaution, attack wish, illness/rain exception and final punishment read. B’s possessive precaution card accepted; refine two own verbs without changing their relative/infinitival contextual Hindi.",
+      "proposals": [
+        {
+          "word": 22,
+          "category": "individual_card_completeness"
+        },
+        {
+          "word": 53,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:103",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 21,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Completion of prayer, all remembrance postures, security/restoration and timed duty checked; continuous كانت and Hindi posture paraphrases retained.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:104",
+      "arabicWords": 22,
+      "runtimeClauses": 4,
+      "hindiSpans": 33,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Enemy pursuit, matched suffering and distinct hope checked. B’s comparison भी correctly selects كَمَا; shared suffering/hope nouns and actors are complete.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:105",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 19,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Revelation, truthful judgment, what Allah showed and prohibition on advocacy for betrayal checked; shared first-person revealer is correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:106",
+      "arabicWords": 7,
+      "runtimeClauses": 2,
+      "hindiSpans": 8,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Command to seek forgiveness and divine forgiving/merciful predicates correct, with contextual case supplied naturally in Hindi.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:107",
+      "arabicWords": 14,
+      "runtimeClauses": 2,
+      "hindiSpans": 20,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Do not plead for those harming themselves; scope of negation and habitual treachery/sin descriptors checked. No actor reversal.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:108",
+      "arabicWords": 21,
+      "runtimeClauses": 3,
+      "hindiSpans": 26,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Concealment from people versus Allah, night planning, displeasing speech and encompassing knowledge checked; finite doing base and contextual deeds remain distinct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:109",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Deictic you/these group individual meanings, worldly advocacy and two future rhetorical questions checked; no mistaken divine actor.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:110",
+      "arabicWords": 13,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Wrongdoing or self-wronging followed by seeking forgiveness gives the finding-result condition; own/reflexive and divine predicates sound.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:111",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Sin’s acquisition falls only on one’s own self; restriction and reflexive recipient are correctly separated.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:112",
+      "arabicWords": 14,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Offense/sin, accusation of the innocent and resulting slander-plus-sin burden checked; attached object and blame recipient correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:113",
+      "arabicWords": 33,
+      "runtimeClauses": 4,
+      "hindiSpans": 43,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Counterfactual divine favor, attempted misguidance, only self-harm, no harm at all, revelation and teaching what was unknown checked; grouped min-emphasis and past knowledge forms complete.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:114",
+      "arabicWords": 26,
+      "runtimeClauses": 2,
+      "hindiSpans": 27,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Private conversation’s limited good, three exceptions, intended divine approval and promised future reward read; future particle share correctly reaches देंगे.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:115",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 22,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Clear guidance followed by opposition and alternative path, being left to chosen direction, punishment and bad destination checked; time and nominalizing groups remain individual.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:116",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 22,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Association versus other forgiven sins, divine will and severe deviation read; passive association and cognate deviation group valid with existing repentance qualification.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:117",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 12,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Both negative-exception structures and female-deity contextual explanation read; individual from/besides group entries accurate.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:118",
+      "arabicWords": 8,
+      "runtimeClauses": 2,
+      "hindiSpans": 9,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Divine curse and Satan’s quoted first-person emphatic claim keep speakers distinct; fixed share/portion accurate.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:119",
+      "arabicWords": 21,
+      "runtimeClauses": 2,
+      "hindiSpans": 27,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Every emphatic first-person quoted act and two commands checked; shared मैं/ज़रूर reach the correct distinct verbs, cattle/creation effects remain ordered, cognate loss share correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:120",
+      "arabicWords": 7,
+      "runtimeClauses": 1,
+      "hindiSpans": 8,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Promises/desires versus delusion checked; own finite promise card distinguishes the contextual nominal Hindi without changing restriction.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:121",
+      "arabicWords": 7,
+      "runtimeClauses": 1,
+      "hindiSpans": 10,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Refuge and no escape checked; pronoun refers to Hell and negative future scope correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:122",
+      "arabicWords": 21,
+      "runtimeClauses": 4,
+      "hindiSpans": 27,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Faith/deeds, admission, rivers, enduring residence, true promise and truthful comparative checked; always sharing and active-participle permanence correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:123",
+      "arabicWords": 20,
+      "runtimeClauses": 2,
+      "hindiSpans": 21,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Both wishful expectations denied; bad deed is passively recompensed and no protector/helper besides Allah. Individual besides-group meanings accurate.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:124",
+      "arabicWords": 16,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Gender inclusion, faith qualification, good deeds, entry and minute-rights protection checked; group member bases and passive injustice correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:125",
+      "arabicWords": 17,
+      "runtimeClauses": 2,
+      "hindiSpans": 20,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Comparative religion, self-submission, good works, Abraham’s upright way and divine friendship checked; contextual self/face idiom retained.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:126",
+      "arabicWords": 12,
+      "runtimeClauses": 2,
+      "hindiSpans": 16,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Universal ownership and encompassing all things checked; B’s بِكُلِّ split owns हर and को, with चीज़ left to its noun, correctly.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:127",
+      "arabicWords": 40,
+      "runtimeClauses": 6,
+      "hindiSpans": 50,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Women’s ruling, orphan girls’ withheld rights, accepted marriage-desire reading, weak children and justice clauses read; B’s additive भी and explanatory हुक्म notes correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:128",
+      "arabicWords": 29,
+      "runtimeClauses": 4,
+      "hindiSpans": 31,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Wife’s concern, husband’s misconduct/evasion, mutual settlement, preference, possessiveness and conditional goodness/piety checked; passive presented-ness and doing-base are preserved accurately.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:129",
+      "arabicWords": 22,
+      "runtimeClauses": 3,
+      "hindiSpans": 25,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Unable to equalize feelings, prohibition on total leaning, suspended-wife metaphor and conditional amendment/piety checked; whole-inclination group remains a legitimate idiom.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:130",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Separation of both parties, each being provided for and broad divine giving/wisdom checked; dual and each meanings sound.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:131",
+      "arabicWords": 32,
+      "runtimeClauses": 4,
+      "hindiSpans": 37,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Both ownership formulas, earlier scripture recipients and current audience, piety instruction and conditional rejection checked; pronouns, time group and self-sufficiency complete.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:132",
+      "arabicWords": 10,
+      "runtimeClauses": 2,
+      "hindiSpans": 13,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Ownership and Allah’s sufficiency as disposer checked; contextual for-disposal infinitive remains distinct from own agent noun.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:133",
+      "arabicWords": 12,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Conditional removal and replacement of people, vocative and divine ability checked; no missing recipient or reversed condition.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:134",
+      "arabicWords": 14,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Desire for worldly reward compared with both rewards being with Allah checked; possessive coordination and hearing/seeing correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:135",
+      "arabicWords": 37,
+      "runtimeClauses": 5,
+      "hindiSpans": 42,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": true
+      },
+      "semanticAssessment": "Justice/witness command, adversity to self/parents/kin, wealth/poverty, desires and distorted testimony checked. B’s repeated खिलाफ़ explicitly belongs to عَلَى; new comparative own-base clarification for أَوْلَى.",
+      "proposals": [
+        {
+          "word": 21,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:136",
+      "arabicWords": 28,
+      "runtimeClauses": 3,
+      "hindiSpans": 28,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Belief list, current revelation versus prior scripture, denial list and severe deviation checked. Inherited belief-case पर remains with coordinated noun phrases; separate revelation عَلَى explicitly distinguished.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:137",
+      "arabicWords": 20,
+      "runtimeClauses": 2,
+      "hindiSpans": 22,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": true
+      },
+      "semanticAssessment": "Both alternating belief/rejection cycles and increasing rejection checked; negative forgiveness/guidance and cognate shared path sound. Refine finite forgiveness own base, retaining contextual nominal predicate.",
+      "proposals": [
+        {
+          "word": 16,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:138",
+      "arabicWords": 6,
+      "runtimeClauses": 1,
+      "hindiSpans": 6,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": true
+      },
+      "semanticAssessment": "Address to hypocrites and painful punishment checked; existing clause correctly identifies ironic warning. Add the glad-tidings lexical sense and irony to own imperative card.",
+      "proposals": [
+        {
+          "word": 1,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:139",
+      "arabicWords": 14,
+      "runtimeClauses": 3,
+      "hindiSpans": 14,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Allies instead of believers and rhetorical honor-seeking checked; honor belongs entirely to Allah and group own meanings remain distinct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:140",
+      "arabicWords": 33,
+      "runtimeClauses": 3,
+      "hindiSpans": 38,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": true
+      },
+      "semanticAssessment": "Already-revealed prohibition, passive rejection/mockery, both attached pronouns, until-topic-change and consequent likeness checked; future gathering is valid, own participial form can be made explicit.",
+      "proposals": [
+        {
+          "word": 28,
+          "category": "individual_card_completeness"
+        }
+      ],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:141",
+      "arabicWords": 36,
+      "runtimeClauses": 5,
+      "hindiSpans": 44,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Both conditional victories, hypocrites’ two quoted appeals, shared first-person protection and doubled negation checked; final judgment and denied authority correct.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:142",
+      "arabicWords": 19,
+      "runtimeClauses": 2,
+      "hindiSpans": 21,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Deceiving attempt and divine reversal, lazy prayer, ostentation, and little-remembrance negative-exception structure checked; own group fields and shared ही preserve the combined scope.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:143",
+      "arabicWords": 16,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Wavering between both parties, paired neither/nor and divine-misguidance consequence checked; demonstratives intentionally distinguish sides in Hindi.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:144",
+      "arabicWords": 17,
+      "runtimeClauses": 3,
+      "hindiSpans": 15,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Belief address, ally prohibition, rhetorical will and own-evidence-against-self question checked; give/make group individual meanings accurate.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:145",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 13,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Lowest fire layer and no helper checked; future copula in nominal location sentence remains legitimate.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:146",
+      "arabicWords": 18,
+      "runtimeClauses": 3,
+      "hindiSpans": 19,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Exception to prior warning includes repentance, reform, holding fast and sincere exclusive devotion; believers’ company and promised future reward checked, including future-marker share.",
+      "proposals": [],
+      "selectionFindings": []
+    },
+    {
+      "ref": "4:147",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "read": {
+        "everyArabicWord": true,
+        "wholeHindiParagraph": true,
+        "summary": true,
+        "clauseNotes": true,
+        "actualAndroidBaseContextNote": true,
+        "allPrimarySharedHindiOwners": true,
+        "englishSaheehFullVerse": true,
+        "archivedHindiUrduTargeted": false
+      },
+      "semanticAssessment": "Gratitude/faith condition and rhetorical punishment question checked; if/then split, appreciation and knowledge correct.",
+      "proposals": [],
+      "selectionFindings": []
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:135:21)",
+      "ref": "turn359899210view0"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:98:11)",
+      "ref": "turn359899210view1"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:102:53)",
+      "ref": "turn359899210view2"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:102:22)",
+      "ref": "turn359899210view3"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:137:16)",
+      "ref": "turn752409539view0"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:138:1)",
+      "ref": "turn752409539view1"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:140:28)",
+      "ref": "turn752409539view2"
+    }
+  ],
+  "archiveHashes": {
+    "source-vault/translations/english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439",
+    "source-vault/translations/hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a",
+    "source-vault/translations/urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9"
+  },
+  "interpretationsRetained": [
+    "Do not mechanically turn contextual continuing كان/كانت/كانوا into Hindi past tense.",
+    "4:98 knowing the path is an accepted running paraphrase; own guidance/path-finding base needs clarification only.",
+    "4:135 lexical खिलाफ़ maps to explicit عَلَى; 4:136 repeated belief पर remains the inherited case on each coordinated noun, with a note explaining its source.",
+    "4:129 whole inclination and 4:142 negative-exception little-only are legitimate grouped structures, with individual runtime meanings already complete.",
+    "4:137 negative construction and 4:140 future active participle have valid running Hindi; proposals distinguish own card form only."
+  ],
+  "qualifications": [
+    "This is the fourth full pass for this assigned half; it is not a claim that pass 5 has happened.",
+    "No authored or generated repository file edited.",
+    "This is semantic/runtime-data reading, not a claim of physical tapping on an Android device. Parent owns native interaction verification.",
+    "Per-ayah ledger was authored from the actual sequential reading; computed counts and hashes document scope, not replace semantic reading."
+  ],
+  "pass": 4
+}

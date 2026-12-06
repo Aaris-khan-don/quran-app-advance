@@ -1,0 +1,30 @@
+{
+  "baselineCommit": "819caac41a7699a1491c2bf80323c45bbbab43cc",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "719f74317bffd13ebae05da20d20e761bf21bf9cdc56e5dec3b64487da99fbf1",
+    "app/src/main/assets/easy-hindi/004.json": "2307134ec8c27cc5324a75a0f7a0c0a04240d8bec468e16e2af72d8d8ff9432c",
+    "data/easy-hindi/004.json": "661aeb53eb815b8c41c2e10dfc7b8f0a8a1e1a9eb3939030d57e1ff5a7360074"
+  },
+  "counts": {
+    "ayahs": 124,
+    "arabicWords": 2579,
+    "runtimeClauses": 366,
+    "changedSourceAyahs": 94,
+    "changedMainParagraphs": 6,
+    "changedSummaries": 1,
+    "changedRuntimeWordCards": 382,
+    "groupCount": 102,
+    "groupMembersWithCompleteOwnRuntimeMeaning": 219,
+    "actualRuntimeWordsWithNonemptyOwnMeanings": 2579,
+    "sourceHindiClauseArraysChanged": 41,
+    "outOfScopeSourceRuntimeExportChanges": 0
+  },
+  "assertions": {
+    "unchangedOutsidePara5": true,
+    "canonicalArabicUnchanged": true,
+    "sourceRuntimeExportParagraphParity": true,
+    "runtimeExportOwnMeaningParity": true,
+    "allRuntimeWordsHaveBaseContextNote": true,
+    "allGroupedMembersHaveExplicitOwnMeanings": true
+  }
+}

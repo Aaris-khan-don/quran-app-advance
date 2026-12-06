@@ -1,0 +1,135 @@
+{
+  "scope": [
+    "4:24",
+    "4:147"
+  ],
+  "completeSequentialPasses": 5,
+  "passes": [
+    {
+      "pass": 1,
+      "ayahCount": 124,
+      "wordCount": 2579,
+      "reviewFiles": [
+        {
+          "file": "para5-pass1-a.json",
+          "sha256": "1a6aa26d1ff64cfb7a5e8fdd3bead0d72c74970ebb2fc677fb8bca33f7464100",
+          "refs": [
+            "4:24",
+            "4:85"
+          ],
+          "ayahs": 62
+        },
+        {
+          "file": "para5-pass1-b.json",
+          "sha256": "7f07317edb72f09ea2523ffb6c962b413506d6a96bd94742fe9bb5b5712c92c5",
+          "refs": [
+            "4:86",
+            "4:147"
+          ],
+          "ayahs": 62
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "ayahCount": 124,
+      "wordCount": 2579,
+      "reviewFiles": [
+        {
+          "file": "para5-pass2-a.json",
+          "sha256": "0fa97980f5af84be124ae6a792b4152504e1ee38eafc58907698fe6c6a3da8b4",
+          "refs": [
+            "4:86",
+            "4:147"
+          ],
+          "ayahs": 62
+        },
+        {
+          "file": "para5-pass2-b.json",
+          "sha256": "88f1a25afe19582f9eaa2d7fbe4db93e31b956e85f8c91f3940e55911deff954",
+          "refs": [
+            "4:24",
+            "4:85"
+          ],
+          "ayahs": 62
+        }
+      ]
+    },
+    {
+      "pass": 3,
+      "ayahCount": 124,
+      "wordCount": 2579,
+      "reviewFiles": [
+        {
+          "file": "para5-pass3-a.json",
+          "sha256": "2418aa90d4e386f639590662050798c161e5b19ce7159733d1986476f8471022",
+          "refs": [
+            "4:24",
+            "4:85"
+          ],
+          "ayahs": 62
+        },
+        {
+          "file": "para5-pass3-b.json",
+          "sha256": "b31a14a8bcc3e055567b9defeabdbebb4fdc5ae6186a891f7a57a0c821ed807b",
+          "refs": [
+            "4:86",
+            "4:147"
+          ],
+          "ayahs": 62
+        }
+      ]
+    },
+    {
+      "pass": 4,
+      "ayahCount": 124,
+      "wordCount": 2579,
+      "reviewFiles": [
+        {
+          "file": "para5-pass4-a.json",
+          "sha256": "43429970e3be70a086518b9291e248fb3003fb81d8df5b5663c9f8edc314563a",
+          "refs": [
+            "4:86",
+            "4:147"
+          ],
+          "ayahs": 62
+        },
+        {
+          "file": "para5-pass4-b.json",
+          "sha256": "9862c572376b7358a0262fb2885204d8003abcce83c8729d5e86af0a8ce6da6b",
+          "refs": [
+            "4:24",
+            "4:85"
+          ],
+          "ayahs": 62
+        }
+      ]
+    },
+    {
+      "pass": 5,
+      "ayahCount": 124,
+      "wordCount": 2579,
+      "reviewFiles": [
+        {
+          "file": "para5-pass5-a.json",
+          "sha256": "6466de95a4669daa106bb394061bdc7ac9734ab607ed79f44c048a4209b110bb",
+          "refs": [
+            "4:24",
+            "4:85"
+          ],
+          "ayahs": 62
+        },
+        {
+          "file": "para5-pass5-b.json",
+          "sha256": "286e2e54b831f020e9596d27640b56ab75f7f1e84ba67b2b261a1b1cf1af1b7b",
+          "refs": [
+            "4:86",
+            "4:147"
+          ],
+          "ayahs": 62
+        }
+      ]
+    }
+  ],
+  "note": "Semantic reading evidence is in reviewer ledgers; these assertions only verify combined scope and do not substitute for reading."
+}

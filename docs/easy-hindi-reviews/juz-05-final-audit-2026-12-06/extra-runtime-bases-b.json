@@ -1,0 +1,478 @@
+{
+  "reviewer": "semantic_b",
+  "round": 2,
+  "scope": "4:24–85",
+  "inputSnapshot": "/workspace/scratch/bbc5a345b31d/para5-round2-input",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "e6533e80111db36bc9d85c05eb58945cef5b30c6d470c991e2401250f3f2a4c8",
+    "app/src/main/assets/easy-hindi/004.json": "32ee39e3df94808ca0958ca7fe7a655ed4c2c4956b050f2f0fa3d2e8427747f1",
+    "data/easy-hindi/004.json": "4c3ecd4b6d26d9e57d463d3c8f71a2f4f8f3b25293ca8f6cbb4a1d8986853eb4"
+  },
+  "count": 44,
+  "proposals": [
+    {
+      "ref": "4:24",
+      "word": 2,
+      "arabic": "مِنَ",
+      "groupId": "g2_3",
+      "baseMeaning": "में से",
+      "contextMeaning": "में से",
+      "teacherNote": "مِنَ यहाँ औरतों के वर्ग में से होने का संबंध जोड़ता है। الْمُحْصَنَاتُ مِنَ النِّسَاءِ में पहले से निकाह में बँधी औरतें बताई गई हैं; भी को अकेले مِنَ का अर्थ न समझें।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:24",
+      "word": 5,
+      "arabic": "مَا",
+      "groupId": "g5_7",
+      "baseMeaning": "जो",
+      "contextMeaning": "जो",
+      "teacherNote": "مَا यहाँ संबंध बताने वाला जो है। مَا مَلَكَتْ أَيْمَانُكُمْ पूरा वाक्यांश उस समय के अधिकार में आए गुलामों के लिए है; केवल مَا का अर्थ गुलाम औरतें नहीं है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:24",
+      "word": 13,
+      "arabic": "مَّا",
+      "groupId": "g13_15",
+      "baseMeaning": "जो",
+      "contextMeaning": "जो",
+      "teacherNote": "مَا यहाँ जो का संबंध है। مَا وَرَاءَ ذَٰلِكُمْ पूरे भाग में पहले बताए रिश्तों के अलावा जो औरतें हों, वे मुराद हैं।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:24",
+      "word": 35,
+      "arabic": "مِنۢ",
+      "groupId": "g35_36",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن समय का संबंध जोड़ता है। بَعْدِ के साथ مِن بَعْدِ का पूरा अर्थ के बाद है; अकेले इस शब्द का अर्थ बाद नहीं है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:24",
+      "word": 36,
+      "arabic": "بَعْدِ",
+      "groupId": "g35_36",
+      "baseMeaning": "बाद",
+      "contextMeaning": "बाद",
+      "teacherNote": "بَعْدِ बाद का समय बताता है। पिछले مِن के साथ यहाँ मेहर तय होने के बाद कहा गया है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:26",
+      "word": 8,
+      "arabic": "مِن",
+      "groupId": "g8_9",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن यहाँ पिछले समय का संबंध जोड़ता है। مِن قَبْلِكُمْ पूरा वाक्यांश तुमसे पहले के लोगों की ओर इशारा करता है; पहले का अर्थ अगले शब्द में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:29",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g2_3",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ लोगों का संबंध बताता है। अगले آمَنُوا के साथ वे लोग जो ईमान लाए हैं का समूह बनता है; पुकार में हिंदी ईमान वालो है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:33",
+      "word": 17,
+      "arabic": "كُلِّ",
+      "groupId": "g17_18",
+      "baseMeaning": "हर",
+      "contextMeaning": "हर",
+      "teacherNote": "كُلِّ हर को शामिल करता है। अगले شَيْءٍ के साथ हर चीज़ बनता है; चीज़ का अर्थ अगले शब्द में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:42",
+      "word": 3,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g3_4",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ संबंध बताने वाला जो लोग है। अगले كَفَرُوا के साथ यहाँ इनकार करने वाले लोग बनता है; इनकार की क्रिया अगले शब्द में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:43",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g2_3",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ लोगों का संबंध बताता है। آمَنُوا के साथ पूरा समूह ईमान लाने वाले लोग है; पुकार में हिंदी ईमान वालो कहा गया है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:43",
+      "word": 13,
+      "arabic": "وَلَا",
+      "groupId": "g13_14",
+      "baseMeaning": "और नहीं",
+      "contextMeaning": "और नहीं",
+      "teacherNote": "وَلَا पिछले रोकने वाले हुक्म से जुड़ा और नहीं है। आगे नापाकी की हालत और बाद में नहाने तक की सीमा आती है; पूरा विस्तृत हिंदी वाक्य केवल इस छोटे शब्द का अर्थ नहीं है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:44",
+      "word": 3,
+      "arabic": "إِلَى",
+      "groupId": "g2_3",
+      "baseMeaning": "की ओर",
+      "contextMeaning": "की ओर",
+      "teacherNote": "إِلَى देखने का रुख जोड़ता है। أَلَمْ تَرَ إِلَى को सहज हिंदी में क्या तुमने नहीं देखा कहा गया है; देखने की क्रिया تَرَ में और नकार أَلَمْ में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:46",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g2_3",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अपना अर्थ जो लोग है। अगले هَادُوا के साथ यह उन लोगों का समूह बताता है जो यहूदी हुए; हिंदी में यहूदियों कहा गया है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:46",
+      "word": 37,
+      "arabic": "إِلَّا",
+      "groupId": "g35_38",
+      "baseMeaning": "सिवाय",
+      "contextMeaning": "सिवाय",
+      "teacherNote": "إِلَّا नकार के बाद अपवाद जोड़ता है। لَا يُؤْمِنُونَ إِلَّا قَلِيلًا में थोड़ा होने की बात अगले قَلِيلًا से आती है; पूरे भाव को हिंदी में बहुत कम ईमान लाते हैं कहा गया है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:47",
+      "word": 11,
+      "arabic": "مِّن",
+      "groupId": "g11_13",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن यहाँ समय के संबंध की शुरुआत करता है। مِن قَبْلِ أَنْ का पूरा भाव इससे पहले कि है; पहले अगले قَبْلِ और कि उसके बाद أَنْ से आता है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:47",
+      "word": 12,
+      "arabic": "قَبْلِ",
+      "groupId": "g11_13",
+      "baseMeaning": "पहले",
+      "contextMeaning": "पहले",
+      "teacherNote": "قَبْلِ पहले का समय बताता है। مِن قَبْلِ أَنْ पूरा समूह इससे पहले कि बनता है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:48",
+      "word": 9,
+      "arabic": "مَا",
+      "groupId": "g9_11",
+      "baseMeaning": "जो कुछ",
+      "contextMeaning": "जो कुछ",
+      "teacherNote": "مَا यहाँ जो कुछ का संबंध है। مَا دُونَ ذَٰلِكَ में पहले बताए शिर्क के अलावा या उससे कम दूसरे गुनाह मुराद हैं; गुनाह अकेले مَا का शब्दार्थ नहीं है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:48",
+      "word": 11,
+      "arabic": "ذَٰلِكَ",
+      "groupId": "g9_11",
+      "baseMeaning": "वह",
+      "contextMeaning": "यह शिर्क",
+      "teacherNote": "ذَٰلِكَ पहले बताई बात की ओर संकेत करता है। यहाँ अल्लाह के साथ किसी को साझी ठहराने की बात की ओर लौटता है; हिंदी में इसके अलावा कहा गया है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:49",
+      "word": 3,
+      "arabic": "إِلَى",
+      "groupId": "g2_3",
+      "baseMeaning": "की ओर",
+      "contextMeaning": "की ओर",
+      "teacherNote": "إِلَى देखने का रुख जोड़ता है। أَلَمْ تَرَ إِلَى को सहज हिंदी में क्या तुमने नहीं देखा कहा गया है; देखने की क्रिया تَرَ में और नकार أَلَمْ में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:51",
+      "word": 3,
+      "arabic": "إِلَى",
+      "groupId": "g2_3",
+      "baseMeaning": "की ओर",
+      "contextMeaning": "की ओर",
+      "teacherNote": "إِلَى देखने का रुख जोड़ता है। أَلَمْ تَرَ إِلَى को सहज हिंदी में क्या तुमने नहीं देखा कहा गया है; देखने की क्रिया تَرَ में और नकार أَلَمْ में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:51",
+      "word": 18,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g18_19",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ यहाँ जिन लोगों की तुलना की जा रही है उनका संबंध बताता है। آمَنُوا के साथ ईमान वाले लोग बनता है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:59",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g2_3",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अपना अर्थ जो लोग है। آمَنُوا के साथ ईमान लाने वाले लोग और पुकार में ईमान वालो बनता है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:60",
+      "word": 3,
+      "arabic": "إِلَى",
+      "groupId": "g2_3",
+      "baseMeaning": "की ओर",
+      "contextMeaning": "की ओर",
+      "teacherNote": "إِلَى देखने का रुख जोड़ता है। أَلَمْ تَرَ إِلَى को सहज हिंदी में क्या तुमने नहीं देखा कहा गया है; देखने की क्रिया تَرَ में और नकार أَلَمْ में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:60",
+      "word": 13,
+      "arabic": "مِن",
+      "groupId": "g13_14",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن यहाँ पिछले समय का संबंध जोड़ता है। مِن قَبْلِكَ का पूरा अर्थ तुमसे पहले है; पहले और तुम्हारा संबंध अगले قَبْلِكَ में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:64",
+      "word": 3,
+      "arabic": "مِن",
+      "groupId": "g3_4",
+      "baseMeaning": "कोई भी",
+      "contextMeaning": "कोई भी",
+      "teacherNote": "مِن यहाँ नकार के बाद किसी भी रसूल को शामिल करने पर ज़ोर देता है: हमने कोई रसूल नहीं भेजा सिवाय इस मकसद के। उसी पूरी बात को हिंदी में हर रसूल को इसीलिए भेजा कहा गया है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:66",
+      "word": 14,
+      "arabic": "إِلَّا",
+      "groupId": "g14_15",
+      "baseMeaning": "सिवाय / छोड़कर",
+      "contextMeaning": "छोड़कर",
+      "teacherNote": "إِلَّا अपवाद बताता है। अगले قَلِيلٌ के साथ थोड़े लोगों को छोड़कर है; थोड़े का अर्थ अगले शब्द में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:71",
+      "word": 2,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g2_3",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अपना अर्थ जो लोग है। آمَنُوا के साथ ईमान लाने वाले लोगों को पुकारा गया है; हिंदी में ईमान वालो है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:76",
+      "word": 1,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g1_2",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ लोगों का संबंध बताता है। آمَنُوا के साथ ईमान वाले लोग बनता है; ईमान लाने की क्रिया अगले शब्द में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:76",
+      "word": 7,
+      "arabic": "وَٱلَّذِينَ",
+      "groupId": "g7_8",
+      "baseMeaning": "और जो लोग",
+      "contextMeaning": "और जो लोग",
+      "teacherNote": "وَالَّذِينَ में और के साथ जो लोग जुड़ा है। अगले كَفَرُوا से इनकार करने की बात आती है; दोनों को साथ पढ़ने पर और इनकार करने वाले है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:77",
+      "word": 3,
+      "arabic": "إِلَى",
+      "groupId": "g2_3",
+      "baseMeaning": "की ओर",
+      "contextMeaning": "की ओर",
+      "teacherNote": "إِلَى देखने का रुख जोड़ता है। أَلَمْ تَرَ إِلَى को सहज हिंदी में क्या तुमने नहीं देखा कहा गया है; देखने की क्रिया تَرَ में और नकार أَلَمْ में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:77",
+      "word": 35,
+      "arabic": "إِلَىٰٓ",
+      "groupId": "g35_37",
+      "baseMeaning": "तक",
+      "contextMeaning": "तक",
+      "teacherNote": "إِلَى यहाँ समय की अंतिम सीमा बताता है। अगले أَجَلٍ قَرِيبٍ के साथ थोड़े समय तक बनता है; अवधि और थोड़े का अर्थ अगले शब्दों में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:78",
+      "word": 15,
+      "arabic": "مِنْ",
+      "groupId": "g15_16",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن यहाँ किसी बात के स्रोत का संबंध जोड़ता है। عِنْدِ के साथ مِنْ عِنْدِ का पूरा भाव की तरफ़ से है; दोनों छोटे शब्दों को साथ पढ़ो।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:78",
+      "word": 16,
+      "arabic": "عِندِ",
+      "groupId": "g15_16",
+      "baseMeaning": "के पास",
+      "contextMeaning": "की तरफ़",
+      "teacherNote": "عِنْدِ का मूल अर्थ के पास है। पिछले مِن के साथ यहाँ स्रोत का भाव की तरफ़ से बनता है; अकेले इस शब्द का अर्थ से नहीं है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:78",
+      "word": 27,
+      "arabic": "مِّنْ",
+      "groupId": "g27_28",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن यहाँ किसी बात के स्रोत का संबंध जोड़ता है। عِنْدِ के साथ مِنْ عِنْدِ का पूरा भाव की तरफ़ से है; दोनों छोटे शब्दों को साथ पढ़ो।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:78",
+      "word": 28,
+      "arabic": "عِندِ",
+      "groupId": "g27_28",
+      "baseMeaning": "के पास",
+      "contextMeaning": "की तरफ़",
+      "teacherNote": "عِنْدِ का मूल अर्थ के पास है। पिछले مِن के साथ यहाँ स्रोत का भाव की तरफ़ से बनता है; अकेले इस शब्द का अर्थ से नहीं है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:78",
+      "word": 33,
+      "arabic": "لَا",
+      "groupId": "g33_35",
+      "baseMeaning": "नहीं",
+      "contextMeaning": "नहीं",
+      "teacherNote": "لَا यहाँ नकार है। لَا يَكَادُونَ يَفْقَهُونَ पूरा समूह मुश्किल से समझते हैं का भाव देता है; मुश्किल से को अकेले لَا का शब्दार्थ न मानें।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:79",
+      "word": 3,
+      "arabic": "مِنْ",
+      "groupId": "g3_4",
+      "baseMeaning": "में से",
+      "contextMeaning": "किसी भी तरह की",
+      "teacherNote": "مِن यहाँ आने वाली भलाई का प्रकार स्पष्ट करता है। مَا أَصَابَكَ مِنْ حَسَنَةٍ के पूरे ढाँचे का भाव जो भी भलाई तुम्हें पहुँचे है; इसे कारण बताने वाले से की तरह न पढ़ें।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:79",
+      "word": 9,
+      "arabic": "مِن",
+      "groupId": "g9_10",
+      "baseMeaning": "में से",
+      "contextMeaning": "किसी भी तरह की",
+      "teacherNote": "مِن यहाँ आने वाली बुराई का प्रकार स्पष्ट करता है। مَا أَصَابَكَ مِنْ سَيِّئَةٍ के पूरे ढाँचे का भाव जो भी बुराई तुम्हें पहुँचे है; इसके बाद ही उस बुराई के कारण की बात आती है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:81",
+      "word": 11,
+      "arabic": "ٱلَّذِى",
+      "groupId": "g11_12",
+      "baseMeaning": "जो",
+      "contextMeaning": "जो",
+      "teacherNote": "الَّذِي संबंध बताने वाला जो है। अगले تَقُولُ के साथ जो तुम कहते हो बनता है; हिंदी में पूरे समूह को तुम्हारी कही बात कहा गया है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:82",
+      "word": 6,
+      "arabic": "مِنْ",
+      "groupId": "g6_7",
+      "baseMeaning": "से",
+      "contextMeaning": "से",
+      "teacherNote": "مِن यहाँ किसी बात के स्रोत का संबंध जोड़ता है। عِنْدِ के साथ مِنْ عِنْدِ का पूरा भाव की तरफ़ से है; दोनों छोटे शब्दों को साथ पढ़ो।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:82",
+      "word": 7,
+      "arabic": "عِندِ",
+      "groupId": "g6_7",
+      "baseMeaning": "के पास",
+      "contextMeaning": "की तरफ़",
+      "teacherNote": "عِنْدِ का मूल अर्थ के पास है। पिछले مِن के साथ यहाँ स्रोत का भाव की तरफ़ से बनता है; अकेले इस शब्द का अर्थ से नहीं है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:83",
+      "word": 29,
+      "arabic": "إِلَّا",
+      "groupId": "g29_30",
+      "baseMeaning": "सिवाय / छोड़कर",
+      "contextMeaning": "छोड़कर",
+      "teacherNote": "إِلَّا अपवाद बताता है। अगले قَلِيلًا के साथ थोड़े लोगों को छोड़कर बनता है; थोड़े लोग अगले शब्द से समझे जाते हैं।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:84",
+      "word": 16,
+      "arabic": "ٱلَّذِينَ",
+      "groupId": "g16_17",
+      "baseMeaning": "जो लोग",
+      "contextMeaning": "जो लोग",
+      "teacherNote": "الَّذِينَ का अपना अर्थ जो लोग है। अगले كَفَرُوا के साथ इनकार करने वाले लोग बनता है; हिंदी में उनके ज़ोर के संबंध में इनकार करने वालों का कहा गया है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    },
+    {
+      "ref": "4:85",
+      "word": 20,
+      "arabic": "كُلِّ",
+      "groupId": "g20_21",
+      "baseMeaning": "हर",
+      "contextMeaning": "हर",
+      "teacherNote": "كُلِّ हर को शामिल करता है। अगले شَيْءٍ के साथ हर चीज़ बनता है; चीज़ का अर्थ अगले शब्द में है।",
+      "rationale": "Explicit authored per-word override required by Android grouped-word detail and Recall; preserve original group and its bidirectional selection."
+    }
+  ],
+  "selectionChange": false,
+  "method": "Each missing runtime grouped-word override checked against already-read full round2 ayah and Arabic. Explicit own base/context/note authored; whole group kept in note rather than substituted for individual meanings. مِن negative/quantity uses and إِلَّا exception uses reviewed separately.",
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:64:3)",
+      "ref": "turn997092133view0",
+      "support": "min under negation has contextual any sense"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:79:3)",
+      "ref": "turn997092133view1",
+      "support": "min relation to good"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:79:9)",
+      "ref": "turn997092133view2",
+      "support": "min relation to evil"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:46:37)",
+      "ref": "turn997092133view3",
+      "support": "illa exception in negative clause"
+    }
+  ]
+}

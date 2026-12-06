@@ -1,0 +1,2653 @@
+{
+  "reviewer": "semantic_a",
+  "pass": 1,
+  "range": [
+    "4:24",
+    "4:85"
+  ],
+  "baselineCommit": "819caac41a7699a1491c2bf80323c45bbbab43cc",
+  "sourceFileSha256": "831f1628ed28e416ab1a4b77b87a7222bf1b7f6be6c4af0c9ad5e20f460f29a2",
+  "scopeSha256": "6215e38d4c17affc4e815ddfee8b99f9106c25016284841508c272f06be43cf9",
+  "method": "Complete sequential semantic read; no schema-count substitute; source proposals only, no repository edits.",
+  "coverage": [
+    {
+      "ref": "4:24",
+      "arabicWordsRead": 42,
+      "runtimeClausesRead": 6,
+      "hindiFragmentsRead": 43,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 6
+    },
+    {
+      "ref": "4:25",
+      "arabicWordsRead": 58,
+      "runtimeClausesRead": 9,
+      "hindiFragmentsRead": 59,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 8
+    },
+    {
+      "ref": "4:26",
+      "arabicWordsRead": 14,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 16,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:27",
+      "arabicWordsRead": 13,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 15,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:28",
+      "arabicWordsRead": 8,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 10,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:29",
+      "arabicWordsRead": 23,
+      "runtimeClausesRead": 5,
+      "hindiFragmentsRead": 24,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 3
+    },
+    {
+      "ref": "4:30",
+      "arabicWordsRead": 13,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 16,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:31",
+      "arabicWordsRead": 12,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 14,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 3
+    },
+    {
+      "ref": "4:32",
+      "arabicWordsRead": 27,
+      "runtimeClausesRead": 4,
+      "hindiFragmentsRead": 28,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 7
+    },
+    {
+      "ref": "4:33",
+      "arabicWordsRead": 19,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 20,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:34",
+      "arabicWordsRead": 40,
+      "runtimeClausesRead": 5,
+      "hindiFragmentsRead": 42,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:35",
+      "arabicWordsRead": 22,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 27,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:36",
+      "arabicWordsRead": 32,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 29,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 14
+    },
+    {
+      "ref": "4:37",
+      "arabicWordsRead": 15,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 18,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:38",
+      "arabicWordsRead": 18,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 17,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:39",
+      "arabicWordsRead": 15,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 18,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 4
+    },
+    {
+      "ref": "4:40",
+      "arabicWordsRead": 15,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 17,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:41",
+      "arabicWordsRead": 12,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 14,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:42",
+      "arabicWordsRead": 14,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 16,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:43",
+      "arabicWordsRead": 48,
+      "runtimeClausesRead": 6,
+      "hindiFragmentsRead": 57,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 4
+    },
+    {
+      "ref": "4:44",
+      "arabicWordsRead": 14,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 17,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:45",
+      "arabicWordsRead": 9,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 10,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:46",
+      "arabicWordsRead": 38,
+      "runtimeClausesRead": 7,
+      "hindiFragmentsRead": 37,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 6
+    },
+    {
+      "ref": "4:47",
+      "arabicWordsRead": 28,
+      "runtimeClausesRead": 4,
+      "hindiFragmentsRead": 31,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 7
+    },
+    {
+      "ref": "4:48",
+      "arabicWordsRead": 20,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 23,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:49",
+      "arabicWordsRead": 14,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 18,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:50",
+      "arabicWordsRead": 10,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 12,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:51",
+      "arabicWordsRead": 20,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 23,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 4
+    },
+    {
+      "ref": "4:52",
+      "arabicWordsRead": 11,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 12,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:53",
+      "arabicWordsRead": 10,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 11,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:54",
+      "arabicWordsRead": 18,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 21,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:55",
+      "arabicWordsRead": 11,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 12,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:56",
+      "arabicWordsRead": 20,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 24,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:57",
+      "arabicWordsRead": 20,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 24,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:58",
+      "arabicWordsRead": 25,
+      "runtimeClausesRead": 4,
+      "hindiFragmentsRead": 27,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:59",
+      "arabicWordsRead": 28,
+      "runtimeClausesRead": 4,
+      "hindiFragmentsRead": 33,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 3
+    },
+    {
+      "ref": "4:60",
+      "arabicWordsRead": 30,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 34,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:61",
+      "arabicWordsRead": 15,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 18,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:62",
+      "arabicWordsRead": 16,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 17,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:63",
+      "arabicWordsRead": 16,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 19,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:64",
+      "arabicWordsRead": 23,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 25,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:65",
+      "arabicWordsRead": 19,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 23,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 5
+    },
+    {
+      "ref": "4:66",
+      "arabicWordsRead": 27,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 30,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:67",
+      "arabicWordsRead": 6,
+      "runtimeClausesRead": 1,
+      "hindiFragmentsRead": 7,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:68",
+      "arabicWordsRead": 3,
+      "runtimeClausesRead": 1,
+      "hindiFragmentsRead": 4,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:69",
+      "arabicWordsRead": 18,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 20,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:70",
+      "arabicWordsRead": 7,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 8,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:71",
+      "arabicWordsRead": 10,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 10,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:72",
+      "arabicWordsRead": 17,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 19,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:73",
+      "arabicWordsRead": 18,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 21,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:74",
+      "arabicWordsRead": 21,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 24,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:75",
+      "arabicWordsRead": 31,
+      "runtimeClausesRead": 4,
+      "hindiFragmentsRead": 34,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:76",
+      "arabicWordsRead": 20,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 19,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:77",
+      "arabicWordsRead": 48,
+      "runtimeClausesRead": 7,
+      "hindiFragmentsRead": 53,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 4
+    },
+    {
+      "ref": "4:78",
+      "arabicWordsRead": 36,
+      "runtimeClausesRead": 5,
+      "hindiFragmentsRead": 33,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 4
+    },
+    {
+      "ref": "4:79",
+      "arabicWordsRead": 18,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 19,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:80",
+      "arabicWordsRead": 12,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 15,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:81",
+      "arabicWordsRead": 24,
+      "runtimeClausesRead": 5,
+      "hindiFragmentsRead": 27,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 2
+    },
+    {
+      "ref": "4:82",
+      "arabicWordsRead": 13,
+      "runtimeClausesRead": 2,
+      "hindiFragmentsRead": 15,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "no_confirmed_defect",
+      "findingCount": 0
+    },
+    {
+      "ref": "4:83",
+      "arabicWordsRead": 30,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 36,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 3
+    },
+    {
+      "ref": "4:84",
+      "arabicWordsRead": 22,
+      "runtimeClausesRead": 5,
+      "hindiFragmentsRead": 26,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    },
+    {
+      "ref": "4:85",
+      "arabicWordsRead": 22,
+      "runtimeClausesRead": 3,
+      "hindiFragmentsRead": 22,
+      "surfacesRead": [
+        "Arabic each word",
+        "full Hindi paragraph",
+        "teacher summary",
+        "all runtime base/context meanings",
+        "every primary/shared Hindi span",
+        "source clause and custom word notes",
+        "archived English Saheeh",
+        "archived Urdu Jalandhari"
+      ],
+      "status": "fixes_proposed",
+      "findingCount": 1
+    }
+  ],
+  "counts": {
+    "ayahs": 62,
+    "words": 1278,
+    "runtimeClauses": 189,
+    "hindiFragments": 1413,
+    "groupMemberProposals": 93,
+    "singleCardProposals": 21
+  },
+  "findings": [
+    {
+      "ref": "4:24",
+      "word": 3,
+      "arabic": "ٱلنِّسَآءِ",
+      "kind": "group_member_card_completeness",
+      "before": "औरतें भी",
+      "proposedWordMeaning": {
+        "baseMeaning": "औरतें"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:24",
+      "word": 6,
+      "arabic": "مَلَكَتْ",
+      "kind": "group_member_card_completeness",
+      "before": "उन गुलाम औरतों के जिनके तुम मालिक हो",
+      "proposedWordMeaning": {
+        "baseMeaning": "अधिकार में लिया",
+        "teacherNote": "यह अधिकार में लेने की क्रिया है। मَا مَلَكَتْ أَيْمَانُكُمْ पूरा वाक्यांश उस समय के गुलामों के लिए आया है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:24",
+      "word": 7,
+      "arabic": "أَيْمَٰنُكُمْ",
+      "kind": "group_member_card_completeness",
+      "before": "उन गुलाम औरतों के जिनके तुम मालिक हो",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुम्हारे दाहिने हाथ",
+        "teacherNote": "शब्द का मूल अर्थ तुम्हारे दाहिने हाथ है। पूरे वाक्यांश में यह उस समय की गुलामी के अधिकार-संबंध को बताता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:24",
+      "word": 14,
+      "arabic": "وَرَآءَ",
+      "kind": "group_member_card_completeness",
+      "before": "इनके अलावा दूसरी औरतों से",
+      "proposedWordMeaning": {
+        "baseMeaning": "पीछे / अलावा",
+        "teacherNote": "यहाँ وَرَاءَ का मतलब इन बताई गई औरतों के अलावा है; पूरा वाक्यांश साथ पढ़ो।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:24",
+      "word": 15,
+      "arabic": "ذَٰلِكُمْ",
+      "kind": "group_member_card_completeness",
+      "before": "इनके अलावा दूसरी औरतों से",
+      "proposedWordMeaning": {
+        "baseMeaning": "वह सब",
+        "teacherNote": "यह पहले बताए रिश्तों की ओर इशारा है; हिंदी में पूरे समूह के लिए इनके कहा गया है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "word": 6,
+      "arabic": "أَن",
+      "kind": "group_member_card_completeness",
+      "before": "निकाह का",
+      "proposedWordMeaning": {
+        "baseMeaning": "कि",
+        "teacherNote": "أَنْ आगे की क्रिया को निकाह करना वाले भाव में जोड़ता है। यह अकेले निकाह का अर्थ नहीं है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "word": 7,
+      "arabic": "يَنكِحَ",
+      "kind": "group_member_card_completeness",
+      "before": "निकाह का",
+      "proposedWordMeaning": {
+        "baseMeaning": "वह निकाह करे",
+        "teacherNote": "यह निकाह करने की क्रिया है। पिछले أَنْ के साथ सहज हिंदी में निकाह करना बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "word": 12,
+      "arabic": "مَلَكَتْ",
+      "kind": "group_member_card_completeness",
+      "before": "जो तुम लोगों के अधिकार में हैं",
+      "proposedWordMeaning": {
+        "baseMeaning": "अधिकार में लिया",
+        "teacherNote": "यह अधिकार में लेने की क्रिया है। पूरा वाक्यांश उस समय की दासियों के बारे में है; आगे उनके मालिकों की इजाज़त का ज़िक्र है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "word": 13,
+      "arabic": "أَيْمَٰنُكُم",
+      "kind": "group_member_card_completeness",
+      "before": "जो तुम लोगों के अधिकार में हैं",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुम्हारे दाहिने हाथ",
+        "teacherNote": "मूल अर्थ तुम्हारे दाहिने हाथ है। यहाँ पूरे वाक्यांश में दासियों के अधिकार-संबंध और पूरे समाज के संबोधन की बात है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "word": 15,
+      "arabic": "فَتَيَٰتِكُمُ",
+      "kind": "group_member_card_completeness",
+      "before": "उन गुलाम औरतों",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुम्हारी दासियाँ",
+        "teacherNote": "فَتَيَاتِكُمْ का शब्दगत भाव तुम्हारी युवतियाँ है; इस संदर्भ में ईमान वाली दासियाँ मुराद हैं।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "word": 33,
+      "arabic": "مُتَّخِذَٰتِ",
+      "kind": "group_member_card_completeness",
+      "before": "छिपे प्रेमी रखने वाली",
+      "proposedWordMeaning": {
+        "baseMeaning": "रखने वाली",
+        "teacherNote": "यह रखने या बना लेने वाली का भाव है। किसे रखने की बात है, वह अगले أَخْدَانٍ से आता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "word": 34,
+      "arabic": "أَخْدَانٍ",
+      "kind": "group_member_card_completeness",
+      "before": "छिपे प्रेमी रखने वाली",
+      "proposedWordMeaning": {
+        "baseMeaning": "छिपे प्रेमी",
+        "teacherNote": "यह छिपे हुए प्रेम-संबंध के साथी हैं। रखने वाली का भाव पिछले शब्द से आता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:26",
+      "word": 9,
+      "arabic": "قَبْلِكُمْ",
+      "kind": "group_member_card_completeness",
+      "before": "तुमसे पहले के",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमसे पहले"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:29",
+      "word": 3,
+      "arabic": "ءَامَنُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "ईमान वालो",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे ईमान लाए"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:29",
+      "word": 9,
+      "arabic": "إِلَّآ",
+      "kind": "group_member_card_completeness",
+      "before": "हाँ",
+      "proposedWordMeaning": {
+        "baseMeaning": "सिवाय",
+        "teacherNote": "यह अपवाद है। إِلَّا أَنْ का पूरा संबंध सहज हिंदी में हाँ … हो, तो ठीक है से समझाया गया है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:29",
+      "word": 10,
+      "arabic": "أَن",
+      "kind": "group_member_card_completeness",
+      "before": "हाँ",
+      "proposedWordMeaning": {
+        "baseMeaning": "कि",
+        "teacherNote": "यह आगे की क्रिया को जोड़ता है। إِلَّا أَنْ के समूह में कारोबार होने की अलग स्थिति बताई गई है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:31",
+      "word": 7,
+      "arabic": "نُكَفِّرْ",
+      "kind": "group_member_card_completeness",
+      "before": "तो हम मिटा देंगे",
+      "proposedWordMeaning": {
+        "baseMeaning": "हम मिटा देंगे",
+        "teacherNote": "यह गुनाहों को मिटाने की क्रिया है। तुमसे का संबंध अगले عَنْكُمْ से आता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:31",
+      "word": 8,
+      "arabic": "عَنكُمْ",
+      "kind": "group_member_card_completeness",
+      "before": "तो हम मिटा देंगे",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमसे / तुम पर से",
+        "teacherNote": "عَنْكُمْ में तुमसे या तुम पर से का संबंध है। पूरा समूह तुम्हारी बुराइयाँ मिटाने की बात करता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:32",
+      "word": 12,
+      "arabic": "مِّمَّا",
+      "kind": "group_member_card_completeness",
+      "before": "उनकी कमाई का",
+      "proposedWordMeaning": {
+        "baseMeaning": "जो कुछ … उसमें से"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:32",
+      "word": 13,
+      "arabic": "ٱكْتَسَبُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "उनकी कमाई का",
+      "proposedWordMeaning": {
+        "baseMeaning": "उन्होंने कमाया",
+        "teacherNote": "यह पुरुषवाचक बहुवचन रूप है। यहाँ मर्दों की कमाई की बात है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:32",
+      "word": 16,
+      "arabic": "مِّمَّا",
+      "kind": "group_member_card_completeness",
+      "before": "उनकी कमाई का",
+      "proposedWordMeaning": {
+        "baseMeaning": "जो कुछ … उसमें से"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:32",
+      "word": 17,
+      "arabic": "ٱكْتَسَبْنَ",
+      "kind": "group_member_card_completeness",
+      "before": "उनकी कमाई का",
+      "proposedWordMeaning": {
+        "baseMeaning": "उन्होंने कमाया",
+        "teacherNote": "यह स्त्रीवाचक बहुवचन रूप है। यहाँ औरतों की कमाई की बात है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:32",
+      "word": 25,
+      "arabic": "بِكُلِّ",
+      "kind": "group_member_card_completeness",
+      "before": "हर चीज़",
+      "proposedWordMeaning": {
+        "baseMeaning": "हर एक के बारे में"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:32",
+      "word": 26,
+      "arabic": "شَىْءٍ",
+      "kind": "group_member_card_completeness",
+      "before": "हर चीज़",
+      "proposedWordMeaning": {
+        "baseMeaning": "चीज़"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:33",
+      "word": 18,
+      "arabic": "شَىْءٍ",
+      "kind": "group_member_card_completeness",
+      "before": "हर चीज़",
+      "proposedWordMeaning": {
+        "baseMeaning": "चीज़"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 9,
+      "arabic": "وَبِذِى",
+      "kind": "group_member_card_completeness",
+      "before": "रिश्तेदारों",
+      "proposedWordMeaning": {
+        "baseMeaning": "और …वाले के साथ",
+        "teacherNote": "وَبِذِي الْقُرْبَى का पूरा अर्थ रिश्तेदारों के साथ है। ذِي वाला या संबंध रखने वाला का भाव देता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 10,
+      "arabic": "ٱلْقُرْبَىٰ",
+      "kind": "group_member_card_completeness",
+      "before": "रिश्तेदारों",
+      "proposedWordMeaning": {
+        "baseMeaning": "क़रीबी रिश्ता",
+        "teacherNote": "यह क़रीबी रिश्ते का शब्द है। पिछले ذِي के साथ रिश्तेदार का अर्थ बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 13,
+      "arabic": "وَٱلْجَارِ",
+      "kind": "group_member_card_completeness",
+      "before": "रिश्तेदार पड़ोसी",
+      "proposedWordMeaning": {
+        "baseMeaning": "और पड़ोसी"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 14,
+      "arabic": "ذِى",
+      "kind": "group_member_card_completeness",
+      "before": "रिश्तेदार पड़ोसी",
+      "proposedWordMeaning": {
+        "baseMeaning": "…वाला",
+        "teacherNote": "ذِي का अर्थ वाला है। अगले الْقُرْبَى के साथ रिश्ते वाला और पिछले पड़ोसी के साथ रिश्तेदार पड़ोसी बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 15,
+      "arabic": "ٱلْقُرْبَىٰ",
+      "kind": "group_member_card_completeness",
+      "before": "रिश्तेदार पड़ोसी",
+      "proposedWordMeaning": {
+        "baseMeaning": "क़रीबी रिश्ता",
+        "teacherNote": "यह क़रीबी रिश्ता बताता है। पूरे समूह में रिश्तेदार पड़ोसी का ज़िक्र है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 16,
+      "arabic": "وَٱلْجَارِ",
+      "kind": "group_member_card_completeness",
+      "before": "दूसरे पड़ोसी",
+      "proposedWordMeaning": {
+        "baseMeaning": "और पड़ोसी"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 17,
+      "arabic": "ٱلْجُنُبِ",
+      "kind": "group_member_card_completeness",
+      "before": "दूसरे पड़ोसी",
+      "proposedWordMeaning": {
+        "baseMeaning": "दूर का / अपरिचित",
+        "teacherNote": "यहाँ रिश्तेदार पड़ोसी के बाद दूसरे या दूर के पड़ोसी की बात है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 18,
+      "arabic": "وَٱلصَّاحِبِ",
+      "kind": "group_member_card_completeness",
+      "before": "पास रहने वाले साथी",
+      "proposedWordMeaning": {
+        "baseMeaning": "और साथी"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 19,
+      "arabic": "بِٱلْجَنۢبِ",
+      "kind": "group_member_card_completeness",
+      "before": "पास रहने वाले साथी",
+      "proposedWordMeaning": {
+        "baseMeaning": "पास / बग़ल में",
+        "teacherNote": "यह पास या बग़ल में होने का संबंध है। पिछले साथी के साथ पूरा वाक्यांश पास रहने वाले साथी बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 20,
+      "arabic": "وَٱبْنِ",
+      "kind": "group_member_card_completeness",
+      "before": "मुसाफिर",
+      "proposedWordMeaning": {
+        "baseMeaning": "और बेटा",
+        "teacherNote": "ابن का मूल अर्थ बेटा है, लेकिन ابن السبيل पूरा मुहावरा मुसाफ़िर के लिए है; इसे शाब्दिक रिश्ते की तरह न समझें।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 21,
+      "arabic": "ٱلسَّبِيلِ",
+      "kind": "group_member_card_completeness",
+      "before": "मुसाफिर",
+      "proposedWordMeaning": {
+        "baseMeaning": "रास्ता",
+        "teacherNote": "السَّبِيل का अर्थ रास्ता है। ابن السبيل पूरा मुहावरा मुसाफ़िर के लिए है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 22,
+      "arabic": "وَمَا",
+      "kind": "group_member_card_completeness",
+      "before": "और अपने गुलामों",
+      "proposedWordMeaning": {
+        "baseMeaning": "और जो",
+        "teacherNote": "यह और के साथ जो का संबंध जोड़ता है। पूरा वाक्यांश उस समय के गुलामों के बारे में है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 23,
+      "arabic": "مَلَكَتْ",
+      "kind": "group_member_card_completeness",
+      "before": "और अपने गुलामों",
+      "proposedWordMeaning": {
+        "baseMeaning": "अधिकार में लिया",
+        "teacherNote": "यह अधिकार में लेने की क्रिया है। पूरे वाक्यांश में उस समय के गुलाम मुराद हैं।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:36",
+      "word": 24,
+      "arabic": "أَيْمَٰنُكُمْ",
+      "kind": "group_member_card_completeness",
+      "before": "और अपने गुलामों",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुम्हारे दाहिने हाथ",
+        "teacherNote": "मूल अर्थ तुम्हारे दाहिने हाथ है। पूरा वाक्यांश गुलामी के ऐतिहासिक अधिकार-संबंध को बताता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:38",
+      "word": 10,
+      "arabic": "بِٱلْيَوْمِ",
+      "kind": "group_member_card_completeness",
+      "before": "आख़िरत के दिन पर",
+      "proposedWordMeaning": {
+        "baseMeaning": "दिन पर"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:38",
+      "word": 11,
+      "arabic": "ٱلْـَٔاخِرِ",
+      "kind": "group_member_card_completeness",
+      "before": "आख़िरत के दिन पर",
+      "proposedWordMeaning": {
+        "baseMeaning": "आख़िरी"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:39",
+      "word": 1,
+      "arabic": "وَمَاذَا",
+      "kind": "group_member_card_completeness",
+      "before": "उनका क्या नुकसान होता",
+      "proposedWordMeaning": {
+        "baseMeaning": "और क्या",
+        "teacherNote": "وَمَاذَا सवाल का और क्या वाला भाग है। عَلَيْهِمْ के साथ यहाँ उनका क्या नुकसान होता का भाव बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:39",
+      "word": 2,
+      "arabic": "عَلَيْهِمْ",
+      "kind": "group_member_card_completeness",
+      "before": "उनका क्या नुकसान होता",
+      "proposedWordMeaning": {
+        "baseMeaning": "उन पर",
+        "teacherNote": "عَلَيْهِمْ का मूल संबंध उन पर है। सवाल के पूरे वाक्यांश में इसे उनका क्या नुकसान होता कहा गया है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:39",
+      "word": 6,
+      "arabic": "وَٱلْيَوْمِ",
+      "kind": "group_member_card_completeness",
+      "before": "और आख़िरत के दिन पर",
+      "proposedWordMeaning": {
+        "baseMeaning": "और दिन"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:39",
+      "word": 7,
+      "arabic": "ٱلْـَٔاخِرِ",
+      "kind": "group_member_card_completeness",
+      "before": "और आख़िरत के दिन पर",
+      "proposedWordMeaning": {
+        "baseMeaning": "आख़िरी"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:42",
+      "word": 4,
+      "arabic": "كَفَرُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "इनकार करने वाले",
+      "proposedWordMeaning": {
+        "baseMeaning": "उन्होंने इनकार किया"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:43",
+      "word": 3,
+      "arabic": "ءَامَنُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "ईमान वालो",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे ईमान लाए"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:43",
+      "word": 14,
+      "arabic": "جُنُبًا",
+      "kind": "group_member_card_completeness",
+      "before": "और जब ऐसी नापाकी हो जिसमें नहाना ज़रूरी है नमाज़ की जगह के करीब न जाओ",
+      "proposedWordMeaning": {
+        "baseMeaning": "ऐसी नापाकी की हालत में जिसमें नहाना ज़रूरी है",
+        "teacherNote": "यह जनाबत की हालत है जिसमें पूरा शरीर धोना ज़रूरी होता है। नमाज़ की जगह के पास न जाने की पूरी मनाही वाक्य के दूसरे शब्दों से मिलती है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:43",
+      "word": 16,
+      "arabic": "عَابِرِى",
+      "kind": "group_member_card_completeness",
+      "before": "वहाँ से होकर गुज़रने के",
+      "proposedWordMeaning": {
+        "baseMeaning": "गुज़रने वाले",
+        "teacherNote": "यह रास्ता पार करने या होकर गुज़रने वालों का रूप है। अगले سَبِيلٍ के साथ यहाँ वहाँ से होकर गुज़रने का अर्थ बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:43",
+      "word": 17,
+      "arabic": "سَبِيلٍ",
+      "kind": "group_member_card_completeness",
+      "before": "वहाँ से होकर गुज़रने के",
+      "proposedWordMeaning": {
+        "baseMeaning": "रास्ता",
+        "teacherNote": "यह रास्ते का शब्द है। पिछले عَابِرِي के साथ होकर गुज़रने वाले का वाक्यांश बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:44",
+      "word": 2,
+      "arabic": "تَرَ",
+      "kind": "group_member_card_completeness",
+      "before": "तुमने देखा",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमने देखा",
+        "teacherNote": "यह देखने की क्रिया है। पिछले أَلَمْ के नकार वाले सवाल के साथ पूरा भाव क्या तुमने नहीं देखा बनता है; إِلَى देखने का रुख जोड़ता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:46",
+      "word": 3,
+      "arabic": "هَادُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "यहूदियों",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे यहूदी हुए",
+        "teacherNote": "यह यहूदी होने या यहूदी धर्म अपनाने की क्रिया है। ٱلَّذِينَ هَادُوا का पूरा समूह यहूदियों के लिए आता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:46",
+      "word": 12,
+      "arabic": "غَيْرَ",
+      "kind": "group_member_card_completeness",
+      "before": "तुम्हें कुछ सुनना न नसीब हो",
+      "proposedWordMeaning": {
+        "baseMeaning": "बिना / नहीं",
+        "teacherNote": "यह नकार या किसी बात के बिना होने का भाव देता है। अगले مُسْمَعٍ के साथ अपमान की बात कही गई है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:46",
+      "word": 13,
+      "arabic": "مُسْمَعٍ",
+      "kind": "group_member_card_completeness",
+      "before": "तुम्हें कुछ सुनना न नसीब हो",
+      "proposedWordMeaning": {
+        "baseMeaning": "जिसे सुनाया जाए",
+        "teacherNote": "यह सुनाए जाने वाला निष्क्रिय रूप है। पिछले غَيْرَ का नकार मिलाकर यहाँ तुम्हें कुछ सुनना न नसीब हो की अपमानजनक बात बनती है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:46",
+      "word": 35,
+      "arabic": "فَلَا",
+      "kind": "group_member_card_completeness",
+      "before": "इसलिए वे बहुत कम ईमान लाते हैं",
+      "proposedWordMeaning": {
+        "baseMeaning": "इसलिए नहीं",
+        "teacherNote": "इसमें इसलिए और नहीं हैं। आगे إِلَّا قَلِيلًا के साथ पूरा अर्थ बहुत कम ईमान लाते हैं बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:46",
+      "word": 36,
+      "arabic": "يُؤْمِنُونَ",
+      "kind": "group_member_card_completeness",
+      "before": "इसलिए वे बहुत कम ईमान लाते हैं",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे ईमान लाते हैं",
+        "teacherNote": "यह ईमान लाने की क्रिया है। नहीं और बहुत कम का भाव आसपास के शब्दों से आता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:46",
+      "word": 38,
+      "arabic": "قَلِيلًا",
+      "kind": "group_member_card_completeness",
+      "before": "इसलिए वे बहुत कम ईमान लाते हैं",
+      "proposedWordMeaning": {
+        "baseMeaning": "थोड़ा",
+        "teacherNote": "यह थोड़े का शब्द है। पूरे नकार और अपवाद वाले समूह में बहुत कम ईमान लाने की बात है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:47",
+      "word": 13,
+      "arabic": "أَن",
+      "kind": "group_member_card_completeness",
+      "before": "इससे पहले कि",
+      "proposedWordMeaning": {
+        "baseMeaning": "कि",
+        "teacherNote": "मِن قَبْلِ أَنْ पूरा समूह इससे पहले कि बनता है; أَنْ उस आगे की क्रिया को जोड़ता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:47",
+      "word": 23,
+      "arabic": "أَصْحَٰبَ",
+      "kind": "group_member_card_completeness",
+      "before": "शनिवार के नियम तोड़ने वालों को",
+      "proposedWordMeaning": {
+        "baseMeaning": "…वाले / साथी",
+        "teacherNote": "أَصْحَاب का मूल भाव साथी या किसी बात से जुड़े लोग है। أَصْحَاب السَّبْت पूरे समूह में शनिवार के नियम तोड़ने वालों की ओर इशारा है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:47",
+      "word": 24,
+      "arabic": "ٱلسَّبْتِ",
+      "kind": "group_member_card_completeness",
+      "before": "शनिवार के नियम तोड़ने वालों को",
+      "proposedWordMeaning": {
+        "baseMeaning": "शनिवार",
+        "teacherNote": "السَّبْت शनिवार के खास धार्मिक नियम का नाम है। पूरे समूह में उसके नियम तोड़ने वालों का ज़िक्र है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:48",
+      "word": 10,
+      "arabic": "دُونَ",
+      "kind": "group_member_card_completeness",
+      "before": "इसके अलावा के गुनाह",
+      "proposedWordMeaning": {
+        "baseMeaning": "अलावा / छोड़कर"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:49",
+      "word": 2,
+      "arabic": "تَرَ",
+      "kind": "group_member_card_completeness",
+      "before": "तुमने देखा",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमने देखा",
+        "teacherNote": "यह देखने की क्रिया है। पिछले أَلَمْ के नकार वाले सवाल के साथ पूरा भाव क्या तुमने नहीं देखा बनता है; إِلَى देखने का रुख जोड़ता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:51",
+      "word": 2,
+      "arabic": "تَرَ",
+      "kind": "group_member_card_completeness",
+      "before": "तुमने देखा",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमने देखा",
+        "teacherNote": "यह देखने की क्रिया है। पिछले أَلَمْ के नकार वाले सवाल के साथ पूरा भाव क्या तुमने नहीं देखा बनता है; إِلَى देखने का रुख जोड़ता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:51",
+      "word": 13,
+      "arabic": "لِلَّذِينَ",
+      "kind": "group_member_card_completeness",
+      "before": "इनकार करने वालों के बारे में",
+      "proposedWordMeaning": {
+        "baseMeaning": "उन लोगों के लिए जो",
+        "teacherNote": "यह उन लोगों के लिए जो का संबंध है। यहाँ पूरा वाक्यांश इनकार करने वालों के बारे में बोलने का है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:51",
+      "word": 14,
+      "arabic": "كَفَرُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "इनकार करने वालों के बारे में",
+      "proposedWordMeaning": {
+        "baseMeaning": "उन्होंने इनकार किया"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:51",
+      "word": 19,
+      "arabic": "ءَامَنُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "ईमान वालों",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे ईमान लाए"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:59",
+      "word": 3,
+      "arabic": "ءَامَنُوٓا۟",
+      "kind": "group_member_card_completeness",
+      "before": "ईमान वालो",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे ईमान लाए"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:59",
+      "word": 23,
+      "arabic": "وَٱلْيَوْمِ",
+      "kind": "group_member_card_completeness",
+      "before": "और आख़िरत के दिन पर",
+      "proposedWordMeaning": {
+        "baseMeaning": "और दिन"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:59",
+      "word": 24,
+      "arabic": "ٱلْـَٔاخِرِ",
+      "kind": "group_member_card_completeness",
+      "before": "और आख़िरत के दिन पर",
+      "proposedWordMeaning": {
+        "baseMeaning": "आख़िरी"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:60",
+      "word": 2,
+      "arabic": "تَرَ",
+      "kind": "group_member_card_completeness",
+      "before": "तुमने देखा",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमने देखा",
+        "teacherNote": "यह देखने की क्रिया है। पिछले أَلَمْ के नकार वाले सवाल के साथ पूरा भाव क्या तुमने नहीं देखा बनता है; إِلَى देखने का रुख जोड़ता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:60",
+      "word": 14,
+      "arabic": "قَبْلِكَ",
+      "kind": "group_member_card_completeness",
+      "before": "तुमसे पहले",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमसे पहले"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:62",
+      "word": 6,
+      "arabic": "قَدَّمَتْ",
+      "kind": "group_member_card_completeness",
+      "before": "अपने ही किए",
+      "proposedWordMeaning": {
+        "baseMeaning": "आगे भेजा",
+        "teacherNote": "यह आगे भेजने की क्रिया है। हाथों के साथ पूरा मुहावरा अपने किए हुए कामों के लिए आता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:62",
+      "word": 7,
+      "arabic": "أَيْدِيهِمْ",
+      "kind": "group_member_card_completeness",
+      "before": "अपने ही किए",
+      "proposedWordMeaning": {
+        "baseMeaning": "उनके हाथ",
+        "teacherNote": "मूल अर्थ उनके हाथ है। पूरे वाक्यांश में इससे उनके अपने किए हुए काम मुराद हैं।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:64",
+      "word": 4,
+      "arabic": "رَّسُولٍ",
+      "kind": "group_member_card_completeness",
+      "before": "हर रसूल को",
+      "proposedWordMeaning": {
+        "baseMeaning": "रसूल"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:66",
+      "word": 15,
+      "arabic": "قَلِيلٌ",
+      "kind": "group_member_card_completeness",
+      "before": "थोड़े लोगों को छोड़कर",
+      "proposedWordMeaning": {
+        "baseMeaning": "थोड़े"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:71",
+      "word": 3,
+      "arabic": "ءَامَنُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "ईमान वालो",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे ईमान लाए"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:76",
+      "word": 2,
+      "arabic": "ءَامَنُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "ईमान वाले",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे ईमान लाए"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:76",
+      "word": 8,
+      "arabic": "كَفَرُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "और इनकार करने वाले",
+      "proposedWordMeaning": {
+        "baseMeaning": "उन्होंने इनकार किया"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:77",
+      "word": 2,
+      "arabic": "تَرَ",
+      "kind": "group_member_card_completeness",
+      "before": "तुमने देखा",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमने देखा",
+        "teacherNote": "यह देखने की क्रिया है। पिछले أَلَمْ के नकार वाले सवाल के साथ पूरा भाव क्या तुमने नहीं देखा बनता है; إِلَى देखने का रुख जोड़ता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:77",
+      "word": 36,
+      "arabic": "أَجَلٍ",
+      "kind": "group_member_card_completeness",
+      "before": "थोड़े समय तक",
+      "proposedWordMeaning": {
+        "baseMeaning": "तय समय / अवधि",
+        "teacherNote": "यह अवधि या तय समय का शब्द है। अगले قَرِيبٍ से कम दूरी वाले समय की बात जुड़ती है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:77",
+      "word": 37,
+      "arabic": "قَرِيبٍ",
+      "kind": "group_member_card_completeness",
+      "before": "थोड़े समय तक",
+      "proposedWordMeaning": {
+        "baseMeaning": "क़रीब / थोड़ा",
+        "teacherNote": "यह क़रीबी बताता है। समय के साथ यहाँ थोड़ा समय या जल्द आने वाली अवधि का भाव है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:78",
+      "word": 31,
+      "arabic": "هَٰٓؤُلَآءِ",
+      "kind": "group_member_card_completeness",
+      "before": "इन लोगों को",
+      "proposedWordMeaning": {
+        "baseMeaning": "ये"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:78",
+      "word": 32,
+      "arabic": "ٱلْقَوْمِ",
+      "kind": "group_member_card_completeness",
+      "before": "इन लोगों को",
+      "proposedWordMeaning": {
+        "baseMeaning": "लोग"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:78",
+      "word": 34,
+      "arabic": "يَكَادُونَ",
+      "kind": "group_member_card_completeness",
+      "before": "मुश्किल से समझते हैं",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे क़रीब होते हैं",
+        "teacherNote": "يَكَادُونَ किसी काम के होने के क़रीब होने का सहायक क्रियारूप है। لَا يَكَادُونَ يَفْقَهُونَ पूरा समूह मुश्किल से समझते हैं बनता है; नकार को अकेले इस शब्द का अर्थ न मानें।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:78",
+      "word": 35,
+      "arabic": "يَفْقَهُونَ",
+      "kind": "group_member_card_completeness",
+      "before": "मुश्किल से समझते हैं",
+      "proposedWordMeaning": {
+        "baseMeaning": "वे समझते हैं",
+        "teacherNote": "यह समझने की क्रिया है। मुश्किल से का भाव पिछले नकार और सहायक क्रिया से आता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:79",
+      "word": 4,
+      "arabic": "حَسَنَةٍ",
+      "kind": "group_member_card_completeness",
+      "before": "भी भलाई",
+      "proposedWordMeaning": {
+        "baseMeaning": "भलाई"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:79",
+      "word": 10,
+      "arabic": "سَيِّئَةٍ",
+      "kind": "group_member_card_completeness",
+      "before": "भी बुराई",
+      "proposedWordMeaning": {
+        "baseMeaning": "बुराई"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:81",
+      "word": 12,
+      "arabic": "تَقُولُ",
+      "kind": "group_member_card_completeness",
+      "before": "तुम्हारी कही बात",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुम कहते हो",
+        "teacherNote": "यह तुम कहते हो की क्रिया है। ٱلَّذِي تَقُولُ पूरे वाक्यांश को सहज हिंदी में तुम्हारी कही बात कहा गया है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:83",
+      "word": 15,
+      "arabic": "أُو۟لِى",
+      "kind": "group_member_card_completeness",
+      "before": "ज़िम्मेदारी रखने वालों",
+      "proposedWordMeaning": {
+        "baseMeaning": "…वाले",
+        "teacherNote": "أُولِي का अर्थ वाले या रखने वाले है। अगले الْأَمْر के साथ अधिकार या ज़िम्मेदारी रखने वाले लोग बनता है।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:83",
+      "word": 16,
+      "arabic": "ٱلْأَمْرِ",
+      "kind": "group_member_card_completeness",
+      "before": "ज़िम्मेदारी रखने वालों",
+      "proposedWordMeaning": {
+        "baseMeaning": "काम / अधिकार",
+        "teacherNote": "यहाँ काम और अधिकार की ज़िम्मेदारी का भाव है। أُولِي الْأَمْر पूरे समूह में समाज की ज़िम्मेदारी रखने वाले लोग हैं।"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:83",
+      "word": 30,
+      "arabic": "قَلِيلًا",
+      "kind": "group_member_card_completeness",
+      "before": "थोड़े लोगों को छोड़कर",
+      "proposedWordMeaning": {
+        "baseMeaning": "थोड़ा"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:84",
+      "word": 17,
+      "arabic": "كَفَرُوا۟",
+      "kind": "group_member_card_completeness",
+      "before": "इनकार करने वालों का",
+      "proposedWordMeaning": {
+        "baseMeaning": "उन्होंने इनकार किया"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:85",
+      "word": 21,
+      "arabic": "شَىْءٍ",
+      "kind": "group_member_card_completeness",
+      "before": "हर चीज़",
+      "proposedWordMeaning": {
+        "baseMeaning": "चीज़"
+      },
+      "retainGroupSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:24",
+      "word": 24,
+      "arabic": "بِهِۦ",
+      "kind": "standalone_card_completeness",
+      "before": "से",
+      "proposedWordMeaning": {
+        "baseMeaning": "उससे / उसके ज़रिए",
+        "teacherNote": "बِهِ में उसके का सर्वनाम और ब का संबंध साथ हैं। हिंदी के जिस…से में सर्वनाम पिछली बात से जुड़ता है; अकेला से पूरा मूल अर्थ नहीं है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:25",
+      "word": 20,
+      "arabic": "بَعْضُكُم",
+      "kind": "standalone_card_completeness",
+      "before": "तुम सब",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुममें से कुछ",
+        "teacherNote": "بَعْضُكُمْ का अपना अर्थ तुममें से कुछ है। بَعْضُكُمْ مِنْ بَعْضٍ पूरा वाक्यांश एक-दूसरे से होने का रिश्ता बताता है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:27",
+      "word": 12,
+      "arabic": "مَيْلًا",
+      "kind": "standalone_card_completeness",
+      "before": "दूर",
+      "proposedWordMeaning": {
+        "baseMeaning": "झुकाव / भटकाव",
+        "teacherNote": "مَيْلًا झुकने या भटकने का नाम है। यहाँ भटकने की क्रिया पर ज़ोर देते हुए सहज हिंदी में बहुत दूर भटक जाओ कहा गया है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:31",
+      "word": 6,
+      "arabic": "عَنْهُ",
+      "kind": "standalone_card_completeness",
+      "before": "से",
+      "proposedWordMeaning": {
+        "baseMeaning": "उससे",
+        "teacherNote": "عَنْهُ में उस बात से दूर रहने का संबंध है। हिंदी के जिन…से में सर्वनाम पिछले जिन से समझा जाता है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:32",
+      "word": 6,
+      "arabic": "بِهِۦ",
+      "kind": "standalone_card_completeness",
+      "before": "से",
+      "proposedWordMeaning": {
+        "baseMeaning": "उससे / उसके ज़रिए",
+        "teacherNote": "بِهِ में उस चीज़ के ज़रिए का संबंध है। हिंदी के जिस चीज़…से में यह सर्वनाम पहले लिखी चीज़ को लौटाता है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:33",
+      "word": 4,
+      "arabic": "مِمَّا",
+      "kind": "standalone_card_completeness",
+      "before": "जो उसके लिए",
+      "proposedWordMeaning": {
+        "baseMeaning": "जो कुछ … उसमें से",
+        "teacherNote": "مِمَّا में مِن और مَا मिलकर जो कुछ … उसमें से का संबंध बनाते हैं। यहाँ विरासत के छोड़े हुए माल का ज़िक्र है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:40",
+      "word": 5,
+      "arabic": "مِثْقَالَ",
+      "kind": "standalone_card_completeness",
+      "before": "जितना भी",
+      "proposedWordMeaning": {
+        "baseMeaning": "वज़न के बराबर",
+        "teacherNote": "مِثْقَال किसी चीज़ के वज़न या उसके बराबर मात्रा को बताता है। यहाँ छोटे-से कण के बराबर भी ज़ुल्म न होने की बात है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:47",
+      "word": 9,
+      "arabic": "لِّمَا",
+      "kind": "standalone_card_completeness",
+      "before": "की किताब को",
+      "proposedWordMeaning": {
+        "baseMeaning": "उस चीज़ को जो",
+        "teacherNote": "لِمَا में लि का संबंध और मा का जो वाला अर्थ है। यहाँ उस किताब की ओर इशारा है जो उनके पास थी।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:47",
+      "word": 18,
+      "arabic": "أَدْبَارِهَآ",
+      "kind": "standalone_card_completeness",
+      "before": "पीछे",
+      "proposedWordMeaning": {
+        "baseMeaning": "उनकी पीठ की ओर / उनके पीछे",
+        "teacherNote": "أَدْبَارِهَا में पीछे के हिस्सों के साथ उनका सर्वनाम भी है। यहाँ पहले बताए चेहरों को पीछे फेरने का ज़िक्र है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:47",
+      "word": 28,
+      "arabic": "مَفْعُولًا",
+      "kind": "standalone_card_completeness",
+      "before": "पूरा होकर",
+      "proposedWordMeaning": {
+        "baseMeaning": "पूरा किया गया / पूरा होने वाला",
+        "teacherNote": "مَفْعُولًا किया गया का रूप है। यहाँ अल्लाह का हुक्म पूरा होकर रहने की बात है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:48",
+      "word": 18,
+      "arabic": "ٱفْتَرَىٰٓ",
+      "kind": "standalone_card_completeness",
+      "before": "उसने झूठ गढ़कर किया",
+      "proposedWordMeaning": {
+        "baseMeaning": "उसने झूठ गढ़ा",
+        "teacherNote": "ٱفْتَرَى का अर्थ झूठ गढ़ना है। हिंदी के उसने झूठ गढ़कर … गुनाह किया में क्रिया को वाक्य के अनुसार बाँटा गया है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:56",
+      "word": 11,
+      "arabic": "بَدَّلْنَٰهُمْ",
+      "kind": "standalone_card_completeness",
+      "before": "हम उनकी जगह दे देंगे",
+      "proposedWordMeaning": {
+        "baseMeaning": "हम उनके लिए बदल देंगे",
+        "teacherNote": "بَدَّلْنَاهُمْ में बदल देने की क्रिया और उनके लिए का संबंध है। यहाँ जली हुई खालों की जगह दूसरी खालें देने की बात है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:57",
+      "word": 11,
+      "arabic": "خَٰلِدِينَ",
+      "kind": "standalone_card_completeness",
+      "before": "वे रहेंगे",
+      "proposedWordMeaning": {
+        "baseMeaning": "हमेशा रहने वाले",
+        "teacherNote": "خَالِدِينَ हमेशा ठहरे रहने का भाव देता है। आगे أَبَدًا इस हमेशा रहने को और साफ़ करता है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:61",
+      "word": 15,
+      "arabic": "صُدُودًا",
+      "kind": "standalone_card_completeness",
+      "before": "पूरी तरह",
+      "proposedWordMeaning": {
+        "baseMeaning": "मुँह मोड़ना",
+        "teacherNote": "صُدُودًا मुँह मोड़ने का नाम है। यहाँ उसी क्रिया पर ज़ोर दिया गया है, जिसे हिंदी में पूरी तरह मुँह मोड़ते हैं कहा गया है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:65",
+      "word": 7,
+      "arabic": "فِيمَا",
+      "kind": "standalone_card_completeness",
+      "before": "में",
+      "proposedWordMeaning": {
+        "baseMeaning": "उस मामले में जो",
+        "teacherNote": "فِيمَا में में और जो का संबंध है। यहाँ उनके बीच उठे झगड़ों के मामले की बात है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:65",
+      "word": 16,
+      "arabic": "مِّمَّا",
+      "kind": "standalone_card_completeness",
+      "before": "से",
+      "proposedWordMeaning": {
+        "baseMeaning": "जो कुछ … उससे",
+        "teacherNote": "مِمَّا में से और जो का संबंध है। यहाँ रसूल ने जो फ़ैसला किया, उससे दिल में तंगी न होने की बात है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:65",
+      "word": 17,
+      "arabic": "قَضَيْتَ",
+      "kind": "standalone_card_completeness",
+      "before": "तुम्हारे फैसले",
+      "proposedWordMeaning": {
+        "baseMeaning": "तुमने फ़ैसला किया",
+        "teacherNote": "قَضَيْتَ तुमने फ़ैसला किया की क्रिया है। पिछले مِمَّا के साथ सहज हिंदी में तुम्हारे फ़ैसले से कहा गया है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:65",
+      "word": 19,
+      "arabic": "تَسْلِيمًا",
+      "kind": "standalone_card_completeness",
+      "before": "पूरी तरह",
+      "proposedWordMeaning": {
+        "baseMeaning": "पूरी तरह मान लेना",
+        "teacherNote": "تَسْلِيمًا मान लेने का नाम है। यह पिछली क्रिया को ज़ोर देकर बताता है; अकेले पूरी तरह इसका पूरा मूल अर्थ नहीं है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:66",
+      "word": 22,
+      "arabic": "بِهِۦ",
+      "kind": "standalone_card_completeness",
+      "before": "पर",
+      "proposedWordMeaning": {
+        "baseMeaning": "उस पर",
+        "teacherNote": "بِهِ का सर्वनाम उसी दी हुई सीख की ओर लौटता है। हिंदी में उस दी हुई सीख पर कहकर उसे एक बार व्यक्त किया गया है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:77",
+      "word": 26,
+      "arabic": "خَشْيَةً",
+      "kind": "standalone_card_completeness",
+      "before": "डरने लगा",
+      "proposedWordMeaning": {
+        "baseMeaning": "डर",
+        "teacherNote": "خَشْيَةً डर का नाम है। यहाँ पहले बताए डर से भी अधिक डरने की तुलना है।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:81",
+      "word": 3,
+      "arabic": "فَإِذَا",
+      "kind": "standalone_card_completeness",
+      "before": "फिर जब तो",
+      "proposedWordMeaning": {
+        "baseMeaning": "फिर जब … तो",
+        "teacherNote": "فَإِذَا में फिर और जब का संबंध है। हिंदी में शर्त और उसका आगे का परिणाम अलग जगह आते हैं।"
+      },
+      "retainContextSelection": true,
+      "confidence": "high"
+    },
+    {
+      "ref": "4:47",
+      "kind": "sentence_punctuation",
+      "before": "सच ठहराता है। इससे पहले कि",
+      "after": "सच ठहराता है, इससे पहले कि",
+      "reason": "Keep the warning attached to the command to believe; no independent imperative is supplied after full stop.",
+      "confidence": "high"
+    },
+    {
+      "ref": "4:58",
+      "word": 13,
+      "kind": "reverse_hindi_owner",
+      "before": "तो→أَنْ w13",
+      "after": "तो→وَإِذَا w9; second फैसला करो w14 shared with w13 أَنْ",
+      "reason": "أَنْ nominalizes/joins the second ruling clause, not a result particle.",
+      "confidence": "high"
+    },
+    {
+      "ref": "4:65",
+      "kind": "sentence_punctuation",
+      "before": "न मानें। फिर",
+      "after": "न मानें, फिर",
+      "reason": "Keep the no-discomfort and full-submission conditions under जब तक.",
+      "confidence": "high"
+    }
+  ],
+  "primaryWebChecks": [
+    {
+      "ref": "4:25:20",
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:25:20)",
+      "webRef": "turn461565112view0"
+    },
+    {
+      "ref": "4:33:4",
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:33:4)",
+      "webRef": "turn461565112view1"
+    },
+    {
+      "ref": "4:27:12",
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:27:12)",
+      "webRef": "turn461565112view2"
+    },
+    {
+      "ref": "4:46:13",
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:46:13)",
+      "webRef": "turn747919043view0"
+    },
+    {
+      "ref": "4:61:15",
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:61:15)",
+      "webRef": "turn747919043view1"
+    },
+    {
+      "ref": "4:65:19",
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:65:19)",
+      "webRef": "turn747919043view2"
+    },
+    {
+      "ref": "4:78:34",
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:78:34)",
+      "webRef": "turn747919043view3"
+    }
+  ],
+  "qualifications": [
+    "Grouped selections are valid phrase translations; 93 member proposals supply individual meanings and are not 93 wrong verse translations.",
+    "Contextual case/tense shifts in Hindi were retained when justified by the complete sentence.",
+    "No additional definite wrong primary Hindi tap owner beyond recovered4:58 was found in this half."
+  ]
+}

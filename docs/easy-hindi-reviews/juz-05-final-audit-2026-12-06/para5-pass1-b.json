@@ -1,0 +1,2241 @@
+{
+  "pass": 1,
+  "reviewer": "semantic_b",
+  "scope": [
+    "4:86",
+    "4:147"
+  ],
+  "baselineCommit": "819caac41a7699a1491c2bf80323c45bbbab43cc",
+  "inputHashes": {
+    "semantic-b-source-vault-004.json": "831f1628ed28e416ab1a4b77b87a7222bf1b7f6be6c4af0c9ad5e20f460f29a2",
+    "semantic-b-data-004.json": "a4d1ab3e7d6898946a2e93877b39249dbd079104c77e19de55468d9a82cdaf81",
+    "semantic-b-app-004.json": "820ae47e5e3a3d1e5b7296d18e072983ef4f3eaf8f41b6c1f81ef2cb85f55e96",
+    "semantic-b-english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439",
+    "semantic-b-hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a",
+    "semantic-b-urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9"
+  },
+  "reviewMethod": "Complete sequential reading of all 62 ayahs including every exported Arabic token, own base/context/note, complete source Hindi paragraph, clause boundaries, all primary/shared Hindi owners, and three archived reference translations. Generic repeated explanatory notes read on first occurrence and their word applications checked throughout.",
+  "ayahCount": 62,
+  "wordCount": 1301,
+  "groupMemberProposals": 49,
+  "individualCardProposals": 27,
+  "proposals": [
+    {
+      "ref": "4:87",
+      "word": 8,
+      "category": "group_member_card_completion",
+      "arabic": "يَوْمِ",
+      "before": "के दिन",
+      "baseMeaning": "दिन",
+      "contextMeaning": "दिन",
+      "teacherNote": "इस शब्द का अलग अर्थ दिन है। जुड़े हुए शब्दों का पूरा हिंदी पद के दिन है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:88",
+      "word": 11,
+      "category": "group_member_card_completion",
+      "arabic": "أَن",
+      "before": "रास्ते पर लाना",
+      "baseMeaning": "कि",
+      "contextMeaning": "कि",
+      "teacherNote": "अَنْ अगली क्रिया को जोड़कर रास्ते पर लाना जैसा क्रियार्थक पद बनाता है; अकेले इसका अर्थ रास्ता दिखाना नहीं है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:88",
+      "word": 12,
+      "category": "group_member_card_completion",
+      "arabic": "تَهْدُوا۟",
+      "before": "रास्ते पर लाना",
+      "baseMeaning": "तुम रास्ता दिखाओ",
+      "contextMeaning": "तुम रास्ता दिखाओ",
+      "teacherNote": "इस शब्द का अलग अर्थ तुम रास्ता दिखाओ है। जुड़े हुए शब्दों का पूरा हिंदी पद रास्ते पर लाना है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:92",
+      "word": 20,
+      "category": "group_member_card_completion",
+      "arabic": "إِلَّآ",
+      "before": "जब तक वे खुद माफ़ न कर दें",
+      "baseMeaning": "सिवाय / मगर",
+      "contextMeaning": "सिवाय / मगर",
+      "teacherNote": "إِلَّا अपवाद बताता है। यहाँ परिवार अपना मुआवज़ा छोड़ दे तो उसे देने से अपवाद है; पूरी हिंदी बनावट जब तक … न से कही गई है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:92",
+      "word": 21,
+      "category": "group_member_card_completion",
+      "arabic": "أَن",
+      "before": "जब तक वे खुद माफ़ न कर दें",
+      "baseMeaning": "कि",
+      "contextMeaning": "कि",
+      "teacherNote": "أَنْ अगले काम को जोड़ता है। यहाँ परिवार के मुआवज़ा छोड़ देने की बात है; पूरा वाक्य इस अकेले शब्द का अर्थ नहीं है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:92",
+      "word": 22,
+      "category": "group_member_card_completion",
+      "arabic": "يَصَّدَّقُوا۟",
+      "before": "जब तक वे खुद माफ़ न कर दें",
+      "baseMeaning": "वे दान कर दें / अपना हक़ छोड़ दें",
+      "contextMeaning": "वे दान कर दें / अपना हक़ छोड़ दें",
+      "teacherNote": "يَصَّدَّقُوا का मूल भाव दान कर देना है। यहाँ मारे गए व्यक्ति के परिवार का अपना मुआवज़ा माफ़ कर देना मुराद है। नकार इस क्रिया में नहीं है; हिंदी में जब तक … न पूरी अपवाद-बनावट है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:92",
+      "word": 48,
+      "category": "group_member_card_completion",
+      "arabic": "فَمَن",
+      "before": "फिर जो गुलाम आज़ाद न कर सके वह",
+      "baseMeaning": "फिर जो",
+      "contextMeaning": "फिर जो",
+      "teacherNote": "فَمَنْ में फिर और जो है। गुलाम आज़ाद न कर सकना आगे की नकार और पाने वाली क्रिया से मिलकर समझा जाता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:92",
+      "word": 50,
+      "category": "group_member_card_completion",
+      "arabic": "يَجِدْ",
+      "before": "फिर जो गुलाम आज़ाद न कर सके वह",
+      "baseMeaning": "पाए",
+      "contextMeaning": "पाए",
+      "teacherNote": "يَجِدْ का अर्थ पाए है। इससे पहले لَّمْ का नहीं मिलकर न पाने की बात बनाता है; यहाँ गुलाम या उसे आज़ाद करने का साधन न पा सकना मुराद है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:94",
+      "word": 3,
+      "category": "group_member_card_completion",
+      "arabic": "ءَامَنُوٓا۟",
+      "before": "ईमान वालो",
+      "baseMeaning": "ईमान लाए",
+      "contextMeaning": "ईमान लाए",
+      "teacherNote": "इस शब्द का अलग अर्थ ईमान लाए है। जुड़े हुए शब्दों का पूरा हिंदी पद ईमान वालो है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:95",
+      "word": 6,
+      "category": "group_member_card_completion",
+      "arabic": "غَيْرُ",
+      "before": "बिना किसी मजबूरी के",
+      "baseMeaning": "के अलावा / छोड़कर",
+      "contextMeaning": "के अलावा / छोड़कर",
+      "teacherNote": "غَيْرُ अपवाद बताता है। पूरे समूह में शारीरिक असमर्थता वाले बैठे रहने वालों को तुलना से अलग रखा गया है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:95",
+      "word": 7,
+      "category": "group_member_card_completion",
+      "arabic": "أُو۟لِى",
+      "before": "बिना किसी मजबूरी के",
+      "baseMeaning": "वाले / रखने वाले",
+      "contextMeaning": "वाले / रखने वाले",
+      "teacherNote": "أُولِي का अर्थ वाले या रखने वाले है। इसके बाद الضرر आने से शारीरिक तकलीफ़ या असमर्थता वाले समझे जाते हैं।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:95",
+      "word": 8,
+      "category": "group_member_card_completion",
+      "arabic": "ٱلضَّرَرِ",
+      "before": "बिना किसी मजबूरी के",
+      "baseMeaning": "शारीरिक तकलीफ़ / असमर्थता",
+      "contextMeaning": "शारीरिक तकलीफ़ / असमर्थता",
+      "teacherNote": "الضَّرَر यहाँ ऐसी शारीरिक तकलीफ़ या असमर्थता है जो निकलने में बाधा हो। बिना किसी मजबूरी के पूरी तीन-शब्द की हिंदी बनावट है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:101",
+      "word": 8,
+      "category": "group_member_card_completion",
+      "arabic": "أَن",
+      "before": "छोटी करने में",
+      "baseMeaning": "कि",
+      "contextMeaning": "कि",
+      "teacherNote": "أَنْ अगले काम को क्रियार्थक बनाता है। छोटी करने में पूरे समूह का हिंदी रूप है; कम करना अगली क्रिया का अर्थ है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:101",
+      "word": 9,
+      "category": "group_member_card_completion",
+      "arabic": "تَقْصُرُوا۟",
+      "before": "छोटी करने में",
+      "baseMeaning": "तुम कम करो / छोटा करो",
+      "contextMeaning": "तुम कम करो / छोटा करो",
+      "teacherNote": "इस शब्द का अलग अर्थ तुम कम करो / छोटा करो है। जुड़े हुए शब्दों का पूरा हिंदी पद छोटी करने में है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:101",
+      "word": 17,
+      "category": "group_member_card_completion",
+      "arabic": "كَفَرُوٓا۟",
+      "before": "इनकार करने वाले",
+      "baseMeaning": "उन्होंने इनकार किया",
+      "contextMeaning": "उन्होंने इनकार किया",
+      "teacherNote": "इस शब्द का अलग अर्थ उन्होंने इनकार किया है। जुड़े हुए शब्दों का पूरा हिंदी पद इनकार करने वाले है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:102",
+      "word": 17,
+      "category": "group_member_card_completion",
+      "arabic": "وَرَآئِكُمْ",
+      "before": "तुम्हारे पीछे",
+      "baseMeaning": "तुम्हारे पीछे",
+      "contextMeaning": "तुम्हारे पीछे",
+      "teacherNote": "इस शब्द का अलग अर्थ तुम्हारे पीछे है। जुड़े हुए शब्दों का पूरा हिंदी पद तुम्हारे पीछे है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:102",
+      "word": 30,
+      "category": "group_member_card_completion",
+      "arabic": "كَفَرُوا۟",
+      "before": "इनकार करने वाले",
+      "baseMeaning": "उन्होंने इनकार किया",
+      "contextMeaning": "उन्होंने इनकार किया",
+      "teacherNote": "इस शब्द का अलग अर्थ उन्होंने इनकार किया है। जुड़े हुए शब्दों का पूरा हिंदी पद इनकार करने वाले है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:103",
+      "word": 8,
+      "category": "group_member_card_completion",
+      "arabic": "وَعَلَىٰ",
+      "before": "और करवट पर लेटे हुए",
+      "baseMeaning": "और … पर",
+      "contextMeaning": "और … पर",
+      "teacherNote": "وَعَلَىٰ में और तथा पर है। अगला शब्द तुम्हारी करवटें जोड़कर करवटों पर, यानी लेटे हुए होने की हालत बनाता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:103",
+      "word": 9,
+      "category": "group_member_card_completion",
+      "arabic": "جُنُوبِكُمْ",
+      "before": "और करवट पर लेटे हुए",
+      "baseMeaning": "तुम्हारी करवटें",
+      "contextMeaning": "तुम्हारी करवटें",
+      "teacherNote": "جُنُوبِكُمْ का अर्थ तुम्हारी करवटें या पहलू है। عَلَىٰ के साथ अपनी करवटों पर होना, यानी लेटना मुराद है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:109",
+      "word": 1,
+      "category": "group_member_card_completion",
+      "arabic": "هَٰٓأَنتُمْ",
+      "before": "देखो, तुम ही",
+      "baseMeaning": "देखो, तुम",
+      "contextMeaning": "देखो, तुम",
+      "teacherNote": "هَا أَنْتُمْ में ध्यान दिलाने का देखो और तुम है। आगे هَؤُلَاءِ के साथ मिलकर हिंदी में देखो, तुम ही कहा गया है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:109",
+      "word": 2,
+      "category": "group_member_card_completion",
+      "arabic": "هَٰٓؤُلَآءِ",
+      "before": "देखो, तुम ही",
+      "baseMeaning": "ये लोग",
+      "contextMeaning": "ये लोग",
+      "teacherNote": "هَؤُلَاءِ यहाँ सामने संबोधित लोगों की ओर इशारा करता है। पिछले तुम के साथ मिलकर यह उन्हीं लोगों पर ज़ोर देता है; पूरे समूह का हिंदी रूप देखो, तुम ही है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:113",
+      "word": 9,
+      "category": "group_member_card_completion",
+      "arabic": "أَن",
+      "before": "तुम्हें भटकाने पर",
+      "baseMeaning": "कि",
+      "contextMeaning": "कि",
+      "teacherNote": "أَنْ अगली क्रिया को जोड़ता है। पूरे समूह का हिंदी रूप तुम्हें भटकाने पर है; भटकाने का अर्थ अगले शब्द में है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:113",
+      "word": 10,
+      "category": "group_member_card_completion",
+      "arabic": "يُضِلُّوكَ",
+      "before": "तुम्हें भटकाने पर",
+      "baseMeaning": "वे तुम्हें भटकाएँ",
+      "contextMeaning": "वे तुम्हें भटकाएँ",
+      "teacherNote": "इस शब्द का अलग अर्थ वे तुम्हें भटकाएँ है। जुड़े हुए शब्दों का पूरा हिंदी पद तुम्हें भटकाने पर है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:115",
+      "word": 7,
+      "category": "group_member_card_completion",
+      "arabic": "تَبَيَّنَ",
+      "before": "साफ़ हो जाने",
+      "baseMeaning": "साफ़ हो गया",
+      "contextMeaning": "साफ़ हो गया",
+      "teacherNote": "इस शब्द का अलग अर्थ साफ़ हो गया है। जुड़े हुए शब्दों का पूरा हिंदी पद साफ़ हो जाने है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:116",
+      "word": 18,
+      "category": "group_member_card_completion",
+      "arabic": "ضَلَّ",
+      "before": "वह भटक गया",
+      "baseMeaning": "वह भटक गया",
+      "contextMeaning": "वह भटक गया",
+      "teacherNote": "इस शब्द का अलग अर्थ वह भटक गया है। जुड़े हुए शब्दों का पूरा हिंदी पद वह भटक गया है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:116",
+      "word": 19,
+      "category": "group_member_card_completion",
+      "arabic": "ضَلَٰلًۢا",
+      "before": "वह भटक गया",
+      "baseMeaning": "भटकाव / गुमराही",
+      "contextMeaning": "भटकाव / गुमराही",
+      "teacherNote": "ضَلَالًا भटकाव का नाम है। पहले की भटकने वाली क्रिया के साथ उसी काम पर ज़ोर देता है; यह अलग दूसरी क्रिया नहीं है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:117",
+      "word": 4,
+      "category": "group_member_card_completion",
+      "arabic": "دُونِهِۦٓ",
+      "before": "अल्लाह को छोड़कर",
+      "baseMeaning": "उसके अलावा / उसको छोड़कर",
+      "contextMeaning": "उसके अलावा / उसको छोड़कर",
+      "teacherNote": "دُونِهِ में उसके अलावा या उसे छोड़कर है। यहाँ उसके का संदर्भ अल्लाह है; पहले مِن के साथ एक पदबंध बनता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:119",
+      "word": 16,
+      "category": "group_member_card_completion",
+      "arabic": "دُونِ",
+      "before": "को छोड़कर",
+      "baseMeaning": "के अलावा / छोड़कर",
+      "contextMeaning": "के अलावा / छोड़कर",
+      "teacherNote": "इस शब्द का अलग अर्थ के अलावा / छोड़कर है। जुड़े हुए शब्दों का पूरा हिंदी पद को छोड़कर है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:123",
+      "word": 16,
+      "category": "group_member_card_completion",
+      "arabic": "دُونِ",
+      "before": "के अलावा",
+      "baseMeaning": "के अलावा",
+      "contextMeaning": "के अलावा",
+      "teacherNote": "इस शब्द का अलग अर्थ के अलावा है। जुड़े हुए शब्दों का पूरा हिंदी पद के अलावा है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:124",
+      "word": 4,
+      "category": "group_member_card_completion",
+      "arabic": "ٱلصَّٰلِحَٰتِ",
+      "before": "अच्छे काम",
+      "baseMeaning": "अच्छे काम",
+      "contextMeaning": "अच्छे काम",
+      "teacherNote": "इस शब्द का अलग अर्थ अच्छे काम है। जुड़े हुए शब्दों का पूरा हिंदी पद अच्छे काम है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:124",
+      "word": 6,
+      "category": "group_member_card_completion",
+      "arabic": "ذَكَرٍ",
+      "before": "मर्द हो",
+      "baseMeaning": "मर्द / पुरुष",
+      "contextMeaning": "मर्द / पुरुष",
+      "teacherNote": "इस शब्द का अलग अर्थ मर्द / पुरुष है। जुड़े हुए शब्दों का पूरा हिंदी पद मर्द हो है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:127",
+      "word": 14,
+      "category": "group_member_card_completion",
+      "arabic": "يَتَٰمَى",
+      "before": "उन यतीम लड़कियों",
+      "baseMeaning": "यतीम / अनाथ",
+      "contextMeaning": "यतीम / अनाथ",
+      "teacherNote": "يَتَامَى का अर्थ यतीम या अनाथ है। अगले औरतों वाले शब्द के साथ यतीम लड़कियों का संयुक्त पद बनता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:127",
+      "word": 15,
+      "category": "group_member_card_completion",
+      "arabic": "ٱلنِّسَآءِ",
+      "before": "उन यतीम लड़कियों",
+      "baseMeaning": "औरतें",
+      "contextMeaning": "औरतें",
+      "teacherNote": "النِّسَاءِ औरतों का शब्द है। यहाँ पहले यतीम वाले शब्द के साथ उन यतीम लड़कियों की बात है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:127",
+      "word": 23,
+      "category": "group_member_card_completion",
+      "arabic": "أَن",
+      "before": "उनसे निकाह करना",
+      "baseMeaning": "कि",
+      "contextMeaning": "कि",
+      "teacherNote": "أَنْ अगले काम को जोड़कर निकाह करना जैसा क्रियार्थक पद बनाता है। उनसे निकाह करना दोनों शब्दों का समूह है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:127",
+      "word": 24,
+      "category": "group_member_card_completion",
+      "arabic": "تَنكِحُوهُنَّ",
+      "before": "उनसे निकाह करना",
+      "baseMeaning": "तुम उनसे निकाह करो",
+      "contextMeaning": "तुम उनसे निकाह करो",
+      "teacherNote": "इस शब्द का अलग अर्थ तुम उनसे निकाह करो है। जुड़े हुए शब्दों का पूरा हिंदी पद उनसे निकाह करना है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:129",
+      "word": 3,
+      "category": "group_member_card_completion",
+      "arabic": "أَن",
+      "before": "पूरी बराबरी",
+      "baseMeaning": "कि",
+      "contextMeaning": "कि",
+      "teacherNote": "أَنْ अगली बराबरी करने की क्रिया को जोड़ता है। पूरी बराबरी दोनों शब्दों का हिंदी पद है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:129",
+      "word": 4,
+      "category": "group_member_card_completion",
+      "arabic": "تَعْدِلُوا۟",
+      "before": "पूरी बराबरी",
+      "baseMeaning": "तुम बराबरी करो",
+      "contextMeaning": "तुम बराबरी करो",
+      "teacherNote": "इस शब्द का अलग अर्थ तुम बराबरी करो है। जुड़े हुए शब्दों का पूरा हिंदी पद पूरी बराबरी है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:129",
+      "word": 12,
+      "category": "group_member_card_completion",
+      "arabic": "ٱلْمَيْلِ",
+      "before": "पूरी तरह",
+      "baseMeaning": "झुकाव",
+      "contextMeaning": "झुकाव",
+      "teacherNote": "الْمَيْل झुकाव है। كُلَّ الْمَيْل का पूरा भाव पूरी तरह झुक जाना है; अकेले الْمَيْل का अर्थ पूरी तरह नहीं है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:131",
+      "word": 14,
+      "category": "group_member_card_completion",
+      "arabic": "قَبْلِكُمْ",
+      "before": "तुमसे पहले",
+      "baseMeaning": "तुमसे पहले",
+      "contextMeaning": "तुमसे पहले",
+      "teacherNote": "इस शब्द का अलग अर्थ तुमसे पहले है। जुड़े हुए शब्दों का पूरा हिंदी पद तुमसे पहले है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:135",
+      "word": 3,
+      "category": "group_member_card_completion",
+      "arabic": "ءَامَنُوا۟",
+      "before": "ईमान वालो",
+      "baseMeaning": "ईमान लाए",
+      "contextMeaning": "ईमान लाए",
+      "teacherNote": "इस शब्द का अलग अर्थ ईमान लाए है। जुड़े हुए शब्दों का पूरा हिंदी पद ईमान वालो है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:136",
+      "word": 3,
+      "category": "group_member_card_completion",
+      "arabic": "ءَامَنُوٓا۟",
+      "before": "ईमान वालो",
+      "baseMeaning": "ईमान लाए",
+      "contextMeaning": "ईमान लाए",
+      "teacherNote": "इस शब्द का अलग अर्थ ईमान लाए है। जुड़े हुए शब्दों का पूरा हिंदी पद ईमान वालो है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:136",
+      "word": 26,
+      "category": "group_member_card_completion",
+      "arabic": "ضَلَّ",
+      "before": "वह भटक गया",
+      "baseMeaning": "वह भटक गया",
+      "contextMeaning": "वह भटक गया",
+      "teacherNote": "इस शब्द का अलग अर्थ वह भटक गया है। जुड़े हुए शब्दों का पूरा हिंदी पद वह भटक गया है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:136",
+      "word": 27,
+      "category": "group_member_card_completion",
+      "arabic": "ضَلَٰلًۢا",
+      "before": "वह भटक गया",
+      "baseMeaning": "भटकाव / गुमराही",
+      "contextMeaning": "भटकाव / गुमराही",
+      "teacherNote": "ضَلَالًا भटकाव का नाम है। पहले की भटकने वाली क्रिया के साथ जोर देता है; यह अलग दूसरी क्रिया नहीं है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:139",
+      "word": 6,
+      "category": "group_member_card_completion",
+      "arabic": "دُونِ",
+      "before": "को छोड़कर",
+      "baseMeaning": "के अलावा / छोड़कर",
+      "contextMeaning": "के अलावा / छोड़कर",
+      "teacherNote": "इस शब्द का अलग अर्थ के अलावा / छोड़कर है। जुड़े हुए शब्दों का पूरा हिंदी पद को छोड़कर है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:142",
+      "word": 19,
+      "category": "group_member_card_completion",
+      "arabic": "قَلِيلًا",
+      "before": "बहुत थोड़ा ही",
+      "baseMeaning": "थोड़ा / कम",
+      "contextMeaning": "थोड़ा / कम",
+      "teacherNote": "قَلِيلًا थोड़ा या कम है। पिछले नकार और إِلَّا के साथ पूरी हिंदी बनावट बहुत थोड़ा ही बनती है; ही अकेले इस शब्द का अर्थ नहीं है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:144",
+      "word": 3,
+      "category": "group_member_card_completion",
+      "arabic": "ءَامَنُوا۟",
+      "before": "ईमान वालो",
+      "baseMeaning": "ईमान लाए",
+      "contextMeaning": "ईमान लाए",
+      "teacherNote": "इस शब्द का अलग अर्थ ईमान लाए है। जुड़े हुए शब्दों का पूरा हिंदी पद ईमान वालो है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:144",
+      "word": 9,
+      "category": "group_member_card_completion",
+      "arabic": "دُونِ",
+      "before": "को छोड़कर",
+      "baseMeaning": "के अलावा / छोड़कर",
+      "contextMeaning": "के अलावा / छोड़कर",
+      "teacherNote": "इस शब्द का अलग अर्थ के अलावा / छोड़कर है। जुड़े हुए शब्दों का पूरा हिंदी पद को छोड़कर है; समूह का चयन साथ रह सकता है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:144",
+      "word": 12,
+      "category": "group_member_card_completion",
+      "arabic": "أَن",
+      "before": "देना",
+      "baseMeaning": "कि",
+      "contextMeaning": "कि",
+      "teacherNote": "أَنْ अगले काम को जोड़कर देना जैसा क्रियार्थक पद बनाता है। अकेले इसका अर्थ देना नहीं है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:144",
+      "word": 13,
+      "category": "group_member_card_completion",
+      "arabic": "تَجْعَلُوا۟",
+      "before": "देना",
+      "baseMeaning": "तुम बना दो / रख दो",
+      "contextMeaning": "तुम बना दो / रख दो",
+      "teacherNote": "تَجْعَلُوا का मूल भाव तुम बनाओ या रखो है। यहाँ अपने खिलाफ़ अल्लाह के लिए स्पष्ट सबूत बना देने की बात है।",
+      "rationale": "The exported card currently declares aligned_phrase scope; retain the phrase selection but provide this member’s own meaning."
+    },
+    {
+      "ref": "4:87",
+      "word": 14,
+      "category": "broken_composed_card",
+      "arabic": "أَصْدَقُ",
+      "before": "बढ़कर सच्ची कहने वाला",
+      "baseMeaning": "ज़्यादा सच्चा",
+      "contextMeaning": "बढ़कर सच्ची … कहने वाला",
+      "teacherNote": "أَصْدَقُ का अर्थ ज़्यादा सच्चा है। यहाँ बात कहने में सच्चाई की तुलना है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:88",
+      "word": 2,
+      "category": "card_clarity",
+      "arabic": "لَكُمْ",
+      "before": "तुम",
+      "baseMeaning": "तुम्हारे लिए",
+      "contextMeaning": "तुम",
+      "teacherNote": "لَكُمْ का मूल अर्थ तुम्हारे लिए है। فَمَا لَكُمْ मिलकर तुम्हें क्या हुआ या तुम क्यों जैसे सवाल बनाता है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:88",
+      "word": 5,
+      "category": "card_clarity",
+      "arabic": "فِئَتَيْنِ",
+      "before": "दो दलों में बँट गए",
+      "baseMeaning": "दो दल / दो समूह",
+      "contextMeaning": "दो दलों में बँट गए",
+      "teacherNote": "فِئَتَيْنِ का अर्थ दो दल है। यहाँ सवाल लोगों के दो दलों में बँटने के बारे में है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:88",
+      "word": 8,
+      "category": "incomplete_relative_card",
+      "arabic": "بِمَا",
+      "before": "की वजह से",
+      "baseMeaning": "उसके कारण जो",
+      "contextMeaning": "की वजह से",
+      "teacherNote": "بِمَا में कारण का बि और जो का मा है। आगे उनके किए कामों का ज़िक्र है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:92",
+      "word": 2,
+      "category": "fragment_as_base",
+      "arabic": "كَانَ",
+      "before": "का काम",
+      "baseMeaning": "होना / है",
+      "contextMeaning": "का काम",
+      "teacherNote": "كَانَ होना की क्रिया है। इस नकार वाले वाक्य में किसी ईमान वाले के लिए यह उचित न होने की बात बनती है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:92",
+      "word": 13,
+      "category": "fragment_as_base",
+      "arabic": "فَتَحْرِيرُ",
+      "before": "वह एक आज़ाद करे",
+      "baseMeaning": "तो आज़ाद करना",
+      "contextMeaning": "वह एक … आज़ाद करे",
+      "teacherNote": "تَحْرِيرُ आज़ाद करने का नाम है। यहाँ एक ईमान वाला गुलाम आज़ाद करने की जिम्मेदारी बताई गई है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:92",
+      "word": 17,
+      "category": "fragment_as_base",
+      "arabic": "مُّسَلَّمَةٌ",
+      "before": "दे",
+      "baseMeaning": "सौंपा गया / पहुँचाया गया",
+      "contextMeaning": "दे",
+      "teacherNote": "مُسَلَّمَةٌ में मुआवज़ा परिवार को सौंपे जाने की बात है। हिंदी वाक्य इसे जिम्मेदारी के रूप में दे कहता है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:92",
+      "word": 31,
+      "category": "fragment_as_base",
+      "arabic": "فَتَحْرِيرُ",
+      "before": "तो एक आज़ाद करना है",
+      "baseMeaning": "तो आज़ाद करना",
+      "contextMeaning": "तो एक … आज़ाद करना है",
+      "teacherNote": "تَحْرِيرُ आज़ाद करने का नाम है। एक गुलाम अगले शब्द से जुड़कर पूरा अर्थ देता है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:92",
+      "word": 42,
+      "category": "fragment_as_base",
+      "arabic": "مُّسَلَّمَةٌ",
+      "before": "देना",
+      "baseMeaning": "सौंपा गया / पहुँचाया गया",
+      "contextMeaning": "देना",
+      "teacherNote": "مُسَلَّمَةٌ मुआवज़े का परिवार को सौंपा जाना बताता है; यह अकेला देने का आदेश नहीं है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:92",
+      "word": 45,
+      "category": "fragment_as_base",
+      "arabic": "وَتَحْرِيرُ",
+      "before": "और एक आज़ाद करना है",
+      "baseMeaning": "और आज़ाद करना",
+      "contextMeaning": "और एक … आज़ाद करना है",
+      "teacherNote": "وَتَحْرِيرُ में और तथा आज़ाद करने की क्रिया का नाम है। गुलाम अगले शब्द में है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:94",
+      "word": 12,
+      "category": "broken_composed_card",
+      "arabic": "لِمَنْ",
+      "before": "जो उससे",
+      "baseMeaning": "उसके लिए जो / जिसे",
+      "contextMeaning": "जो … उससे",
+      "teacherNote": "لِمَنْ में जिसके लिए या जिसे का भाव है। यहाँ सलाम करने वाले से कही जाने वाली बात का संबंध है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:94",
+      "word": 18,
+      "category": "fragment_as_base",
+      "arabic": "تَبْتَغُونَ",
+      "before": "इस इरादे से कि पा लो",
+      "baseMeaning": "तुम चाहते हो / तलाश करते हो",
+      "contextMeaning": "इस इरादे से कि … पा लो",
+      "teacherNote": "تَبْتَغُونَ चाहने या पाने की तलाश करने की क्रिया है। यहाँ सांसारिक सामान की चाह मुराद है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:94",
+      "word": 22,
+      "category": "broken_composed_card",
+      "arabic": "فَعِندَ",
+      "before": "तो के पास",
+      "baseMeaning": "तो … के पास",
+      "contextMeaning": "तो … के पास",
+      "teacherNote": "فَعِندَ में तो और के पास का संबंध है; बीच में अल्लाह का नाम आता है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:94",
+      "word": 37,
+      "category": "incomplete_relative_card",
+      "arabic": "بِمَا",
+      "before": "की",
+      "baseMeaning": "उसके बारे में जो",
+      "contextMeaning": "की",
+      "teacherNote": "بِمَا में जो का संबंध भी है। यहाँ तुम्हारे किए कामों की जानकारी की बात है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:102",
+      "word": 25,
+      "category": "broken_composed_card",
+      "arabic": "وَلْيَأْخُذُوا۟",
+      "before": "और वह बरते साथ रखे",
+      "baseMeaning": "और वे लें / साथ रखें",
+      "contextMeaning": "और वह … बरते … साथ रखे",
+      "teacherNote": "وَلْيَأْخُذُوا में उन्हें लेने या साथ रखने का निर्देश है। हिंदी में सावधानी बरतना और हथियार साथ रखना इसी क्रिया के दो संदर्भानुसार रूप हैं।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:102",
+      "word": 38,
+      "category": "incomplete_noun_card",
+      "arabic": "مَّيْلَةً",
+      "before": "बार में",
+      "baseMeaning": "धावा / हमला",
+      "contextMeaning": "बार में",
+      "teacherNote": "مَيْلَةً यहाँ धावा या हमला है। مَيْلَةً وَاحِدَةً मिलकर एक ही हमले में टूट पड़ने की बात है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:102",
+      "word": 52,
+      "category": "incomplete_particle_card",
+      "arabic": "أَن",
+      "before": "में",
+      "baseMeaning": "कि",
+      "contextMeaning": "में",
+      "teacherNote": "أَنْ अगले काम को जोड़ता है। हथियार रख देने में पूरे क्रियार्थक पद का हिंदी रूप है; अकेले أَنْ साधारण स्थान का में नहीं है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:104",
+      "word": 12,
+      "category": "broken_composed_card",
+      "arabic": "تَأْلَمُونَ",
+      "before": "तकलीफ़ तुम पाते हो",
+      "baseMeaning": "तुम तकलीफ़ पाते हो",
+      "contextMeaning": "तुम तकलीफ़ पाते हो",
+      "teacherNote": "تَأْلَمُونَ तकलीफ़ पाने की क्रिया है। हिंदी में पहले लिखी तकलीफ़ आगे की तुलना में भी समझी जाती है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:108",
+      "word": 19,
+      "category": "incomplete_relative_card",
+      "arabic": "بِمَا",
+      "before": "को",
+      "baseMeaning": "उसके बारे में जो",
+      "contextMeaning": "को",
+      "teacherNote": "بِمَا आगे उनके किए कामों को जोड़ता है। मा से जो का संबंध बनता है; पूरी बात उनके सारे काम अल्लाह की जानकारी में होने की है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:111",
+      "word": 7,
+      "category": "incomplete_noun_card",
+      "arabic": "نَفْسِهِۦ",
+      "before": "अपने",
+      "baseMeaning": "अपना आप / स्वयं",
+      "contextMeaning": "अपने",
+      "teacherNote": "نَفْسِهِ का अर्थ उसका अपना आप है। عَلَىٰ نَفْسِهِ मिलकर खुद अपने ऊपर होता है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:122",
+      "word": 11,
+      "category": "missing_permanence",
+      "arabic": "خَٰلِدِينَ",
+      "before": "वे रहेंगे",
+      "baseMeaning": "हमेशा रहने वाले",
+      "contextMeaning": "वे हमेशा रहेंगे",
+      "teacherNote": "خَالِدِينَ में टिके रहने का अर्थ है। आगे أَبَدًا हमेशा रहने पर और ज़ोर देता है; हिंदी का हमेशा दोनों को पूरा करता है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:128",
+      "word": 27,
+      "category": "incomplete_relative_card",
+      "arabic": "بِمَا",
+      "before": "की",
+      "baseMeaning": "उसके बारे में जो",
+      "contextMeaning": "की",
+      "teacherNote": "بِمَا आगे तुम्हारे किए कामों को जोड़ता है। केवल की इसके संबंधवाचक मा का पूरा अलग अर्थ नहीं है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:130",
+      "word": 5,
+      "category": "card_clarity",
+      "arabic": "كُلًّا",
+      "before": "दोनों की",
+      "baseMeaning": "हर एक को",
+      "contextMeaning": "दोनों की",
+      "teacherNote": "كُلًّا का अर्थ हर एक को है। यहाँ अलग होने वाले दोनों में से हर एक की बात है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:131",
+      "word": 31,
+      "category": "broken_composed_card",
+      "arabic": "غَنِيًّا",
+      "before": "को किसी की ज़रूरत नहीं",
+      "baseMeaning": "किसी का मोहताज नहीं / बेनियाज़",
+      "contextMeaning": "को किसी की ज़रूरत नहीं",
+      "teacherNote": "غَنِيًّا यहाँ जरूरत से मुक्त होना है। अल्लाह किसी का मोहताज नहीं।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:132",
+      "word": 10,
+      "category": "fragment_as_base",
+      "arabic": "وَكِيلًا",
+      "before": "काम सँभालने के लिए",
+      "baseMeaning": "काम सँभालने वाला",
+      "contextMeaning": "काम सँभालने के लिए",
+      "teacherNote": "وَكِيلًا मामलों को सँभालने वाले का अर्थ देता है। काफ़ी है के साथ हिंदी में काम सँभालने के लिए बनता है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:135",
+      "word": 35,
+      "category": "incomplete_relative_card",
+      "arabic": "بِمَا",
+      "before": "की",
+      "baseMeaning": "उसके बारे में जो",
+      "contextMeaning": "की",
+      "teacherNote": "بِمَا में जो का संबंध आगे तुम्हारे किए कामों से है। हिंदी में वही संबंध की से पूरा हुआ है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    },
+    {
+      "ref": "4:136",
+      "word": 23,
+      "category": "broken_composed_card",
+      "arabic": "وَٱلْيَوْمِ",
+      "before": "और के दिन को",
+      "baseMeaning": "और दिन",
+      "contextMeaning": "और … के दिन को",
+      "teacherNote": "وَالْيَوْمِ में और तथा दिन है। आगे आख़िरत का शब्द जुड़ने पर आख़िरत के दिन का पूरा अर्थ बनता है।",
+      "rationale": "Standalone card currently reproduces a sentence fragment or drops a distinct lexical component; paragraph itself remains valid.",
+      "priority": "recommended"
+    }
+  ],
+  "mainTextConfirmed": [
+    {
+      "ref": "4:90",
+      "word": 21,
+      "before": "ज़ोर दे देता",
+      "after": "हावी कर देता",
+      "reason": "لَسَلَّطَهُمْ gives power over, not urging/pressure; all three archived references agree."
+    },
+    {
+      "ref": "4:97",
+      "word": 21,
+      "before": "कहीं और चले जाते",
+      "after": "हिजरत कर जाते",
+      "reason": "Preserve migration rather than ordinary movement; all three archived references agree."
+    },
+    {
+      "ref": "4:100",
+      "word": 16,
+      "before": "जाने के लिए",
+      "after": "हिजरत करने के लिए",
+      "reason": "مُهَاجِرًا denotes an emigrant/migrating, not merely going."
+    }
+  ],
+  "selectionProposals": [
+    {
+      "ref": "4:122",
+      "word": 11,
+      "action": "In Hindi span [13,\"हमेशा \"] add shared owner 11, retaining primary13. Then word11 highlights वे … हमेशा … रहेंगे; word13 still only हमेशा.",
+      "reason": "خَالِدِينَ lexical permanence is currently absent from its highlighted span and base. Full paragraph already says always."
+    },
+    {
+      "ref": "4:102",
+      "word": 38,
+      "action": "In Hindi span [36,\"टूट पड़ें।\"] add shared owner38, retaining primary36. Keep बार में primary38 and एक ही primary39.",
+      "reason": "مَيْلَةً names the same attack expressed in فَيَمِيلُونَ; sharing the attack predicate restores the noun meaning without moving any Hindi reverse primary target."
+    }
+  ],
+  "unchangedNuanceChecks": [
+    {
+      "ref": "4:135",
+      "word": 27,
+      "decision": "keep",
+      "reason": "تَعْدِلُوا can mean deviate here; current इंसाफ़ से हट जाओ is supported by Corpus and archived translations."
+    },
+    {
+      "ref": "4:127",
+      "decision": "keep",
+      "reason": "Wanting to marry orphan girls is an accepted reading in all three archived references; do not reverse it to avoid marriage."
+    },
+    {
+      "ref": "4:142",
+      "decision": "keep",
+      "reason": "The divine response to deception is presented as returning their deceit upon them; conventional explanatory rendering, not a new error."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:102:38)",
+      "ref": "turn367247831view0",
+      "support": "maylatan as attack"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:109:1)",
+      "ref": "turn367247831view1",
+      "support": "attention/vocative prefix and 2nd-person plural pronoun"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:109:2)",
+      "ref": "turn367247831view2",
+      "support": "those people/relative use; page comments and grammar note demonstrative nuance"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:95:8)",
+      "ref": "turn923293626view1",
+      "support": "darar as disability"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:92:22)",
+      "ref": "turn923293626view2",
+      "support": "remitting the compensation as charity"
+    },
+    {
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(4:135:27)",
+      "ref": "turn923293626view0",
+      "support": "taʿdilū in this context may mean deviate; KEEP current base here"
+    }
+  ],
+  "perAyah": [
+    {
+      "ref": "4:86",
+      "arabicWords": 15,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:87",
+      "arabicWords": 17,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 8,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 14,
+          "category": "broken_composed_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:88",
+      "arabicWords": 22,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 11,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 12,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 2,
+          "category": "card_clarity"
+        },
+        {
+          "word": 5,
+          "category": "card_clarity"
+        },
+        {
+          "word": 8,
+          "category": "incomplete_relative_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:89",
+      "arabicWords": 28,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:90",
+      "arabicWords": 36,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "repair_reported_migration_or_dominance",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:91",
+      "arabicWords": 32,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:92",
+      "arabicWords": 60,
+      "clauses": 7,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 20,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 21,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 22,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 48,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 50,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 2,
+          "category": "fragment_as_base"
+        },
+        {
+          "word": 13,
+          "category": "fragment_as_base"
+        },
+        {
+          "word": 17,
+          "category": "fragment_as_base"
+        },
+        {
+          "word": 31,
+          "category": "fragment_as_base"
+        },
+        {
+          "word": 42,
+          "category": "fragment_as_base"
+        },
+        {
+          "word": 45,
+          "category": "fragment_as_base"
+        }
+      ]
+    },
+    {
+      "ref": "4:93",
+      "arabicWords": 16,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:94",
+      "arabicWords": 39,
+      "clauses": 7,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 3,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 12,
+          "category": "broken_composed_card"
+        },
+        {
+          "word": 18,
+          "category": "fragment_as_base"
+        },
+        {
+          "word": 22,
+          "category": "broken_composed_card"
+        },
+        {
+          "word": 37,
+          "category": "incomplete_relative_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:95",
+      "arabicWords": 33,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 6,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 7,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 8,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:96",
+      "arabicWords": 8,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:97",
+      "arabicWords": 27,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "repair_reported_migration_or_dominance",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:98",
+      "arabicWords": 12,
+      "clauses": 1,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:99",
+      "arabicWords": 10,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:100",
+      "arabicWords": 31,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "repair_reported_migration_or_dominance",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:101",
+      "arabicWords": 23,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 8,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 9,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 17,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:102",
+      "arabicWords": 62,
+      "clauses": 7,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 17,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 30,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 25,
+          "category": "broken_composed_card"
+        },
+        {
+          "word": 38,
+          "category": "incomplete_noun_card"
+        },
+        {
+          "word": 52,
+          "category": "incomplete_particle_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:103",
+      "arabicWords": 20,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 8,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 9,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:104",
+      "arabicWords": 22,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 12,
+          "category": "broken_composed_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:105",
+      "arabicWords": 15,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:106",
+      "arabicWords": 7,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:107",
+      "arabicWords": 14,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:108",
+      "arabicWords": 21,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 19,
+          "category": "incomplete_relative_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:109",
+      "arabicWords": 18,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 1,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 2,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:110",
+      "arabicWords": 13,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:111",
+      "arabicWords": 11,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 7,
+          "category": "incomplete_noun_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:112",
+      "arabicWords": 14,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:113",
+      "arabicWords": 33,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 9,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 10,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:114",
+      "arabicWords": 26,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:115",
+      "arabicWords": 20,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 7,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:116",
+      "arabicWords": 20,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 18,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 19,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:117",
+      "arabicWords": 11,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 4,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:118",
+      "arabicWords": 8,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:119",
+      "arabicWords": 21,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 16,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:120",
+      "arabicWords": 7,
+      "clauses": 1,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:121",
+      "arabicWords": 7,
+      "clauses": 1,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:122",
+      "arabicWords": 21,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 11,
+          "category": "missing_permanence"
+        }
+      ]
+    },
+    {
+      "ref": "4:123",
+      "arabicWords": 20,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 16,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:124",
+      "arabicWords": 16,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 4,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 6,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:125",
+      "arabicWords": 17,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:126",
+      "arabicWords": 12,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:127",
+      "arabicWords": 40,
+      "clauses": 6,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 14,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 15,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 23,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 24,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:128",
+      "arabicWords": 29,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 27,
+          "category": "incomplete_relative_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:129",
+      "arabicWords": 22,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 3,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 4,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 12,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:130",
+      "arabicWords": 11,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 5,
+          "category": "card_clarity"
+        }
+      ]
+    },
+    {
+      "ref": "4:131",
+      "arabicWords": 32,
+      "clauses": 4,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 14,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 31,
+          "category": "broken_composed_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:132",
+      "arabicWords": 10,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 10,
+          "category": "fragment_as_base"
+        }
+      ]
+    },
+    {
+      "ref": "4:133",
+      "arabicWords": 12,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:134",
+      "arabicWords": 14,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:135",
+      "arabicWords": 37,
+      "clauses": 5,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 3,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 35,
+          "category": "incomplete_relative_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:136",
+      "arabicWords": 28,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 3,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 26,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 27,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 23,
+          "category": "broken_composed_card"
+        }
+      ]
+    },
+    {
+      "ref": "4:137",
+      "arabicWords": 20,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:138",
+      "arabicWords": 6,
+      "clauses": 1,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:139",
+      "arabicWords": 14,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 6,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:140",
+      "arabicWords": 33,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:141",
+      "arabicWords": 36,
+      "clauses": 5,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:142",
+      "arabicWords": 19,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 19,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:143",
+      "arabicWords": 16,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:144",
+      "arabicWords": 17,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": [
+        {
+          "word": 3,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 9,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 12,
+          "category": "group_member_card_completion"
+        },
+        {
+          "word": 13,
+          "category": "group_member_card_completion"
+        }
+      ]
+    },
+    {
+      "ref": "4:145",
+      "arabicWords": 11,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:146",
+      "arabicWords": 18,
+      "clauses": 3,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    },
+    {
+      "ref": "4:147",
+      "arabicWords": 11,
+      "clauses": 2,
+      "read": {
+        "arabicEveryWord": true,
+        "easyHindiParagraph": true,
+        "clausesAndNotes": true,
+        "everyBaseAndContextCard": true,
+        "forwardAndReverseOwners": true,
+        "archivedOmariSaheehJalandhari": true
+      },
+      "paragraphAssessment": "meaning_consistent_with_arabic_and_references",
+      "cardProposals": []
+    }
+  ]
+}

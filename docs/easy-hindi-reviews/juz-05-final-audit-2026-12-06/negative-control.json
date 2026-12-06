@@ -1,0 +1,90 @@
+{
+  "baseline_commit": "819caac41a7699a1491c2bf80323c45bbbab43cc",
+  "baseline_asset_sha256": "820ae47e5e3a3d1e5b7296d18e072983ef4f3eaf8f41b6c1f81ef2cb85f55e96",
+  "harness_sha256": "8eb72e1d5d28b57083f0c4ccef660ffb6495d2fe207254f8b077ed881d105fb1",
+  "snapshot_note": "Frozen baseline runtime with the independently reviewed historical fixtures. Baseline failures intentionally stop each test at the first original defect. This is not the final suite result.",
+  "counts": {
+    "tests": 4,
+    "failures": 4,
+    "errors": 0,
+    "skipped": 0
+  },
+  "methods": [
+    {
+      "method": "paraFiveConditionalParticleKeepsIndependentReverseOwnerAndSharedVerb",
+      "failure_message": "Explicit reverse Q:4:58:W:9 at 360 expanded=false: expected Q:4:58:W:9, selected Q:4:58:W:13 expected same:<com.aaris.quran.ContentStore$Word@2f5adc06> was not:<com.aaris.quran.ContentStore$Word@9355da3>",
+      "time_seconds": 7.465
+    },
+    {
+      "method": "paraFiveHijrahWordingKeepsItsOwnArabicVerbs",
+      "failure_message": "Missing independent oracle anchor Q:4:97:W:21: हिजरत कर जाते",
+      "time_seconds": 1.13
+    },
+    {
+      "method": "paraFiveInsertedConjunctionsRemainNeutral",
+      "failure_message": "The added Hindi conjunction has no Arabic selection callback expected:<0> but was:<1>",
+      "time_seconds": 2.074
+    },
+    {
+      "method": "paraFiveFinalLexicalBasesStayVisibleAtBothWidths",
+      "failure_message": "Exact reviewed base meaning Q:4:24:W:16 expected:<[कि / … करना]> but was:<[जब]>",
+      "time_seconds": 1.13
+    }
+  ],
+  "positive_control": {
+    "scope": "historical-report corrections before later reading refinements",
+    "asset_sha256": "fba445ef7cbd91221a9e62df7f395b456b5caf5e95342d7aa7c416a002c58a2d",
+    "manifest_sha256": "4686238e5613e549caf401cb21d44321bcddbd7a3134d7aa376c88a48f550b8e",
+    "fixture_hashes": {
+      "base-cases.json": "8103f5e084fb1dea76b7015915d71ca46885549f4aa00d349ed943b241919b43",
+      "literal-cases.json": "844f478c7b1b3f88a36ddffe66bcb1a6188cb96483710a43f3582c77f32353a5",
+      "neutral-cases.json": "78c9d4ee6333cf2b1ae1580aacf929016faeda95936b1688a868996744ab0535",
+      "note-cases.json": "8ff295f94c729a4be7bd2559ff25ee6bfe988698440dcb89a4ffc60924044b92",
+      "reverse-cases.json": "2a08e9fc234e923f02c394c2430ee2bca295be1963705a350a4ea41f621132b1"
+    },
+    "harness_sha256": "8eb72e1d5d28b57083f0c4ccef660ffb6495d2fe207254f8b077ed881d105fb1",
+    "counts": {
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "methods": [
+      {
+        "method": "paraFiveFinalLiteralSelectionsStayExactAtBothWidths",
+        "time_seconds": 10.578,
+        "result": "PASS"
+      },
+      {
+        "method": "paraFiveConditionalParticleKeepsIndependentReverseOwnerAndSharedVerb",
+        "time_seconds": 5.079,
+        "result": "PASS"
+      },
+      {
+        "method": "paraFiveFinalIndependentReverseTargetsAtBothWidths",
+        "time_seconds": 3.406,
+        "result": "PASS"
+      },
+      {
+        "method": "paraFiveHijrahWordingKeepsItsOwnArabicVerbs",
+        "time_seconds": 4.627,
+        "result": "PASS"
+      },
+      {
+        "method": "paraFiveFinalContextNotesExplainMorphologyAndPronouns",
+        "time_seconds": 1.261,
+        "result": "PASS"
+      },
+      {
+        "method": "paraFiveInsertedConjunctionsRemainNeutral",
+        "time_seconds": 9.246,
+        "result": "PASS"
+      },
+      {
+        "method": "paraFiveFinalLexicalBasesStayVisibleAtBothWidths",
+        "time_seconds": 1.99,
+        "result": "PASS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1509 @@
+{
+  "pass": 4,
+  "reviewer": "semantic_b",
+  "scope": [
+    "4:24",
+    "4:85"
+  ],
+  "inputDirectory": "/workspace/scratch/bbc5a345b31d/para5-round4-input",
+  "inputHashes": {
+    "source-vault/easy-hindi/surah-004.json": "effbfcf988c3829d100357c582dd8214c6e68317a6d8dc0e624952982b5082cd",
+    "app/src/main/assets/easy-hindi/004.json": "d5ae905007187e1c0f4836100e424f6294dde991df04988091397de5a8dd87aa",
+    "data/easy-hindi/004.json": "d2ab891eea877925bb05077a84b45fb0385b6d3c25b02da7e3748fe9d5df514d"
+  },
+  "scopeSha256": "3aeec4eee8e2218dd971143e2fb88f8cadf0f7c64343b2cf0aa7ec2feb98f1d6",
+  "scopeHashFormat": "UTF-8 JSON of source rows 4:24–85 in order, ensure_ascii=False, sort_keys=True, separators=(comma,colon)",
+  "referenceHashes": {
+    "semantic-b-english_saheeh.json": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439",
+    "semantic-b-hindi_omari.json": "ce5463c940e83f6a8e3cefa4d49fac2e30f8aecc1e9805ab7d8daebfe25a0a1a",
+    "semantic-b-urdu_jalandhari.json": "48ba38d004f990c27cb15743b87ebdaa775ebd2f1bf5d70ada89d825b4b739e9"
+  },
+  "ayahCount": 62,
+  "wordCount": 1278,
+  "runtimeClauseCount": 189,
+  "hindiSpanCount": 1421,
+  "runtimeGroupedMemberCount": 139,
+  "reviewMethod": "Fourth sequential full semantic reading of corrected frozen input, cross-reading the other reviewer's prior range. Read every Arabic token, complete Hindi paragraph/summary/clause notes, actual compact-runtime base/context/note after per-word override resolution, and all primary/shared selection spans in both directions. Read the archived Saheeh translation for all 62 ayahs; reread Hindi Omari and Urdu Jalandhari only for the 12 explicitly marked ayahs, not falsely claiming another complete reference reread. Repeated default teacher note is represented by its identical displayed base text. Counts, all own-field presence and source/runtime/export value/owner equality checked only after actual reading. This is pass4 only. No native app UI taps by this reviewer.",
+  "priorPass3CrossReview": {
+    "cards": [
+      {
+        "ref": "4:24",
+        "word": 1,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:24",
+        "word": 2,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:24",
+        "word": 3,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:25",
+        "word": 52,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:25",
+        "word": 53,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:26",
+        "word": 5,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:33",
+        "word": 8,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:33",
+        "word": 11,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:34",
+        "word": 8,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:34",
+        "word": 24,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:36",
+        "word": 7,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:36",
+        "word": 8,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:38",
+        "word": 4,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:42",
+        "word": 5,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:43",
+        "word": 19,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:44",
+        "word": 13,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:46",
+        "word": 21,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:54",
+        "word": 5,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:56",
+        "word": 13,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:57",
+        "word": 18,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:62",
+        "word": 5,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:64",
+        "word": 10,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:66",
+        "word": 18,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:66",
+        "word": 19,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:77",
+        "word": 20,
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:77",
+        "word": 22,
+        "verdict": "accepted"
+      }
+    ],
+    "selectionSites": [
+      {
+        "ref": "4:24",
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:25",
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:33",
+        "verdict": "accepted"
+      },
+      {
+        "ref": "4:36",
+        "verdict": "accepted"
+      }
+    ],
+    "restored4_25Notes": "accepted; retain historical ownership/community address and implied marriage context",
+    "4_25Nominalizer": "Full nominalized predicate sharing is legitimate; keep verb53 primary and an52 shared, with independent own cards rather than mechanically splitting Hindi करना.",
+    "4_36Preposition": "Explicit lexical के साथ belongs to prefixed بِ in7, shared with explicit repeated بِ in9; preserve group9_10 as legitimate phrase.",
+    "4_44ContextualBhi": "Retain contextual comparison within predicate13, whose base excludes भी and note expressly explains its cross-clause contribution. No explicit comparison token exists to justify forced remap."
+  },
+  "mainProposals": [],
+  "summaryProposals": [],
+  "proposals": [],
+  "selectionProposals": [],
+  "findings": [],
+  "perAyah": [
+    {
+      "ref": "4:24",
+      "arabicWords": 42,
+      "runtimeClauses": 6,
+      "hindiSpans": 44,
+      "groupedMembersWithExplicitOwnFields": 10,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Married-women restriction, exception, property/marriage and dower clauses read; wa1 owns additive भी, group2_3 keeps women only; participle own cards correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:25",
+      "arabicWords": 58,
+      "runtimeClauses": 9,
+      "hindiSpans": 59,
+      "groupedMembersWithExplicitOwnFields": 9,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Capacity condition, community ownership/marriage context, consent/dower and half-punishment read; restored notes retain implied marriage. Nominalized सब्र करना legitimately primary53/shared52 with distinct own cards.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:26",
+      "arabicWords": 14,
+      "runtimeClauses": 2,
+      "hindiSpans": 16,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Divine wish, prior ways and repentance coordinated correctly; A guide-card preserves and, direction and second-person object.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:27",
+      "arabicWords": 13,
+      "runtimeClauses": 2,
+      "hindiSpans": 15,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Repentance versus passions contrast and second-person deviation read; cognate masdar shares भटक जाओ without changing primary verb.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:28",
+      "arabicWords": 8,
+      "runtimeClauses": 2,
+      "hindiSpans": 10,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Lightening burden and passive creation distinguish actor correctly; removal preposition context note preserves relation.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:29",
+      "arabicWords": 23,
+      "runtimeClauses": 5,
+      "hindiSpans": 24,
+      "groupedMembersWithExplicitOwnFields": 4,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Negative property rule, consent-trade exception and killing prohibition read; valid exception group and own members; killing predicate shares जानें.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:30",
+      "arabicWords": 13,
+      "runtimeClauses": 2,
+      "hindiSpans": 16,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Conditional wrongdoing, future punishment and divine ease read; shared instrumental से supports both aggression and wrong.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:31",
+      "arabicWords": 12,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Major-sin avoidance condition, passive prohibition, wiping out minor offences and honorable entrance coherent; group own fields complete.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:32",
+      "arabicWords": 27,
+      "runtimeClauses": 4,
+      "hindiSpans": 28,
+      "groupedMembersWithExplicitOwnFields": 6,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Prohibition of coveting, gendered earning groups, request and knowledge read; gender contributions and relative/pronoun relationships clear.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:33",
+      "arabicWords": 19,
+      "runtimeClauses": 3,
+      "hindiSpans": 21,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Inheritance, oath-linked recipient class and divine witness read; A additive भी belongs wa8 and giving card retains fa/recipient.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:34",
+      "arabicWords": 40,
+      "runtimeClauses": 5,
+      "hindiSpans": 42,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Responsibility, marriage fidelity, escalation and obedience condition all read; A partitive possessive and feminine attached pronoun cards correct; contextual notes preserved.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:35",
+      "arabicWords": 22,
+      "runtimeClauses": 3,
+      "hindiSpans": 27,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Fear of division, two mediators and dual wish/result read; Hindi plural वे legitimately covers Arabic dual.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:36",
+      "arabicWords": 32,
+      "runtimeClauses": 3,
+      "hindiSpans": 30,
+      "groupedMembersWithExplicitOwnFields": 14,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "All beneficiary groups and disapproval of arrogance read; lexical के साथ correctly primary7/shared9 group, good-conduct noun no longer owns relation.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:37",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Stinginess, instruction, concealment and prepared punishment read; noncontiguous relative pronoun spans distinguish bounty giver and recipients.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:38",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Ostentation, paired faith negations and evil-companion condition read; A दिखावा noun card correct; relative/possessive sharing appropriate.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:39",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "groupedMembersWithExplicitOwnFields": 4,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Counterfactual faith/spending question and divine knowledge read; coordinated case पर and provision relative spans coherent.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:40",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Negated smallest injustice and multiplied good deed read; quantity भी valid, condition and emphatic reward subject preserved.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:41",
+      "arabicWords": 12,
+      "runtimeClauses": 2,
+      "hindiSpans": 14,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Future witnessing, each community and prophet as witness read; prepositions and actors correctly mapped.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:42",
+      "arabicWords": 14,
+      "runtimeClauses": 2,
+      "hindiSpans": 16,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Disbelief/disobedience, earth-leveling wish and inability to hide read; A perfect disobedience card and passive explanatory notes correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:43",
+      "arabicWords": 48,
+      "runtimeClauses": 6,
+      "hindiSpans": 57,
+      "groupedMembersWithExplicitOwnFields": 6,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Intoxication, purification, passage exception and illness/travel/contact alternatives read; tayammum subject/possessive shares coherent; A bathing verb is distinct from Hindi nominalized context.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:44",
+      "arabicWords": 14,
+      "runtimeClauses": 3,
+      "hindiSpans": 17,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Given scripture, purchased error and desired deviation read; contextual तुम भी comparison supported by both Hindi/Urdu archives and expressly qualified in own-note, no forced wa remap.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:45",
+      "arabicWords": 9,
+      "runtimeClauses": 2,
+      "hindiSpans": 11,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Knowledge of enemies, protector and helper read; previous additive split uses second wa-kafa and role nouns stay independent.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:46",
+      "arabicWords": 38,
+      "runtimeClauses": 7,
+      "hindiSpans": 37,
+      "groupedMembersWithExplicitOwnFields": 8,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Distorted speech, insulting phrases, alternative obedience and curse read; A anna+pronoun card correct; little-belief interpretation supported by archived Hindi/Urdu.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:47",
+      "arabicWords": 28,
+      "runtimeClauses": 4,
+      "hindiSpans": 31,
+      "groupedMembersWithExplicitOwnFields": 5,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Revelation confirmation, prior-to condition and warning read; shared first-person subject and anaphoric faces/curse phrase correctly cover repeated predicates.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:48",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 23,
+      "groupedMembersWithExplicitOwnFields": 3,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Association passive, negative-exception forgiveness and fabricated sin read; grouping preserves individual ma/duna/dhalika cards and active fabrication contribution.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:49",
+      "arabicWords": 14,
+      "runtimeClauses": 3,
+      "hindiSpans": 18,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Self-purity claims, divine purification and negated tiny injustice read; valid quantity भी retained with date-thread phrase.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:50",
+      "arabicWords": 10,
+      "runtimeClauses": 2,
+      "hindiSpans": 12,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Fabrication verb and lie noun share Hindi झूठ with noun primary; statement of manifest sin and instrumental pronoun correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:51",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 23,
+      "groupedMembersWithExplicitOwnFields": 6,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Scripture portion, false objects and comparative guidance claim read; idols interpretation supported by Hindi/Urdu archives; comparative relation and subject correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:52",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 12,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Curse/object pronoun and no-helper consequence read; shared relative recipient correctly follows curse verb.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:53",
+      "arabicWords": 10,
+      "runtimeClauses": 2,
+      "hindiSpans": 11,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Rhetorical dominion question and hypothetical withholding read; tiny-quantity negative expression correctly mapped.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:54",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 22,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Envy for given bounty and Ibrahim household gifts read; A relative ma contribution correct; giving verb owns additive भी and shared first-person subject.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:55",
+      "arabicWords": 11,
+      "runtimeClauses": 2,
+      "hindiSpans": 12,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Different belief responses, turning-away relation and sufficiency of blaze read; no changed referent or polarity.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:56",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 24,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Disbelief punishment, repeated skin replacement and tasting purpose read; A other-than-them card retains skin referent; temporal जब भी correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:57",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 24,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Admission, flowing rivers, permanent stay and shade read; permanent participle shares always; A own admission verb distinct from natural रखेंगे context.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:58",
+      "arabicWords": 25,
+      "runtimeClauses": 4,
+      "hindiSpans": 27,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Trust recipients, justice condition and instruction read; when/then owner9 and nominalizing shared13 with predicate14 remain semantically sound.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:59",
+      "arabicWords": 28,
+      "runtimeClauses": 4,
+      "hindiSpans": 34,
+      "groupedMembersWithExplicitOwnFields": 4,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Obedience, authority, dispute referral and faith condition read; coordinated belief case retained; outcome noun excludes additive from own meaning.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:60",
+      "arabicWords": 30,
+      "runtimeClauses": 3,
+      "hindiSpans": 34,
+      "groupedMembersWithExplicitOwnFields": 4,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Claimed belief, contrary arbitration and Satan purpose read; relative/revelation groups, passive command and causative/cognate sharing coherent.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:61",
+      "arabicWords": 15,
+      "runtimeClauses": 2,
+      "hindiSpans": 18,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Revelation/rasul invitation and hypocrite aversion read; relative and repeated direction markers correct; aversion masdar shares full predicate.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:62",
+      "arabicWords": 16,
+      "runtimeClauses": 2,
+      "hindiSpans": 17,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Disaster from prior conduct and oath/negative-exception claim read; A causal-relative bima card correct; hands/deeds idiom preserved.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:63",
+      "arabicWords": 16,
+      "runtimeClauses": 2,
+      "hindiSpans": 19,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Divine inner knowledge and effective speech command read; relative possessive sharing and figurative reaching-the-heart note appropriate.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:64",
+      "arabicWords": 23,
+      "runtimeClauses": 3,
+      "hindiSpans": 26,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Universal messenger purpose and counterfactual repentance read; corrected prior wrongdoing remains past, later return remains hypothetical; A anna pronoun and additive rasul mapping correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:65",
+      "arabicWords": 19,
+      "runtimeClauses": 3,
+      "hindiSpans": 23,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Oath, negative-until judge acceptance and inward submission read; dispute verb and judgment nominalization clear; cognate submission sharing intact.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:66",
+      "arabicWords": 27,
+      "runtimeClauses": 2,
+      "hindiSpans": 30,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Hypothetical severe commands, few-person exception and following instruction read; A anna and perfect-doing card correct, passive advice own meaning preserved.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:67",
+      "arabicWords": 6,
+      "runtimeClauses": 1,
+      "hindiSpans": 7,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Counterfactual promised reward continues preceding condition; first-person giver and recipients correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:68",
+      "arabicWords": 3,
+      "runtimeClauses": 1,
+      "hindiSpans": 4,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Conditional guidance result read; own verb includes guidance and first-person/third-person objects, natural path चलाते preserved.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:69",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 20,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Obedience and company of favored groups read; singular Hindi relative versus Arabic plural explicitly explained, referential sharing correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:70",
+      "arabicWords": 7,
+      "runtimeClauses": 2,
+      "hindiSpans": 8,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Bounty from Allah and sufficient knowledge read; source relation and noun role clear.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:71",
+      "arabicWords": 10,
+      "runtimeClauses": 3,
+      "hindiSpans": 10,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Precaution and alternatives of detachments/together read; imperative addressees and grouping correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:72",
+      "arabicWords": 17,
+      "runtimeClauses": 2,
+      "hindiSpans": 19,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Deliberate laggard and disaster-triggered claim read; existential ऐसा भी है जो supported by Hindi/Urdu, no mechanical additive transfer warranted.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:73",
+      "arabicWords": 18,
+      "runtimeClauses": 2,
+      "hindiSpans": 21,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Bounty condition, absence-of-affection comparison and counterfactual wish read; shared between/I/success contributions coherent.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:74",
+      "arabicWords": 21,
+      "runtimeClauses": 2,
+      "hindiSpans": 24,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Worldly-life exchange, fighting condition and death/victory alternatives read; passive killed versus active victory and reward actor clear.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:75",
+      "arabicWords": 31,
+      "runtimeClauses": 4,
+      "hindiSpans": 34,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Appeal for oppressed, rescue prayer and repeated protector/helper petitions read; objects, source and first-person recipients coherent.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:76",
+      "arabicWords": 20,
+      "runtimeClauses": 3,
+      "hindiSpans": 19,
+      "groupedMembersWithExplicitOwnFields": 4,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Opposed causes, fight command and weak plot read; belief/disbelief groups retain independent member cards and polarity.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:77",
+      "arabicWords": 48,
+      "runtimeClauses": 7,
+      "hindiSpans": 53,
+      "groupedMembersWithExplicitOwnFields": 5,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Earlier restraint versus prescribed battle, fear comparison, delayed-term request and afterlife read; A plural-fear and comparison-noun cards correctly separated from Hindi collective singular.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:78",
+      "arabicWords": 36,
+      "runtimeClauses": 5,
+      "hindiSpans": 33,
+      "groupedMembersWithExplicitOwnFields": 9,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Universal death, attributed good/evil and comprehension negation read; group min/inda own meanings and auxiliary near/not-understand idiom clear.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:79",
+      "arabicWords": 18,
+      "runtimeClauses": 3,
+      "hindiSpans": 19,
+      "groupedMembersWithExplicitOwnFields": 4,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Any-good/evil conditions, responsibility and messenger role read; min type groups and conditional ma notes justify existing भी ownership; witness role noun correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:80",
+      "arabicWords": 12,
+      "runtimeClauses": 2,
+      "hindiSpans": 15,
+      "groupedMembersWithExplicitOwnFields": 0,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Messenger obedience, turning away and negated guardianship read; addressee/object relations coherent.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:81",
+      "arabicWords": 24,
+      "runtimeClauses": 5,
+      "hindiSpans": 27,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Quoted obedience, nocturnal plotting, recording and reliance read; role noun own meaning, relative content group and conditional when/then correct.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:82",
+      "arabicWords": 13,
+      "runtimeClauses": 2,
+      "hindiSpans": 15,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Reflection question and counterfactual contradiction read; source group and positive result under hypothetical premise coherent.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:83",
+      "arabicWords": 30,
+      "runtimeClauses": 3,
+      "hindiSpans": 36,
+      "groupedMembersWithExplicitOwnFields": 4,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Unverified security reports, referral, inference and absent-grace counterfactual read; exception group and recipients correct; archived translations support natural inference wording.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:84",
+      "arabicWords": 22,
+      "runtimeClauses": 5,
+      "hindiSpans": 27,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": false,
+        "archivedJalandhari": false
+      },
+      "observation": "Prophetic responsibility, encouragement and hoped restraint read; no false collective command subject; additive in second strength comparison remains wa21.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    },
+    {
+      "ref": "4:85",
+      "arabicWords": 22,
+      "runtimeClauses": 3,
+      "hindiSpans": 22,
+      "groupedMembersWithExplicitOwnFields": 2,
+      "read": {
+        "completeArabic": true,
+        "completeHindiParagraph": true,
+        "teacherSummary": true,
+        "allActualRuntimeBaseContextNotes": true,
+        "allClauseNotes": true,
+        "allPrimarySharedForwardReverseOwners": true,
+        "archivedSaheeh": true,
+        "archivedOmari": true,
+        "archivedJalandhari": true
+      },
+      "observation": "Good/bad intercession and corresponding shares read; each same-root pair has separate correct sharing. Divine power rendering supported by Jalandhari, no change required.",
+      "findingCount": 0,
+      "mainParagraphChange": false
+    }
+  ],
+  "supplementaryVerification": {
+    "frozenInputHashesMatch": true,
+    "sourceRuntimeHindiOwnerArraysEqualAfterTrimmingClauseBoundaryWhitespace": true,
+    "runtimeExpandedPrimaryAndSharedOwnerMapsEqual": true,
+    "runtimeExpandedOwnBaseContextNotesEqual": true,
+    "allGroupedRuntimeMembersHaveExplicitOwnFields": true,
+    "allExpandedBaseScopesWord": true
+  },
+  "interpretationsRetained": {
+    "4:43": "Place-of-prayer passage exception supported by archived Omari and Saheeh; Jalandhari alternate interpretation is not a reason to replace a valid one.",
+    "4:46": "Very little belief wording supported by archived Hindi/Urdu despite English few-person formulation.",
+    "4:51": "Idols as jibt is supported by Hindi/Urdu references.",
+    "4:72": "Existential additive ऐसा भी is contextually natural and archived; no mechanical भी split.",
+    "4:85": "Power/capability rendering of muqit supported by Jalandhari; English keeper formulation does not make it erroneous."
+  },
+  "noAuthoredFilesEdited": true,
+  "nextStep": "Parent combines other half of pass4, integrates any actual findings, and supplies corrected frozen pass5 input."
+}
