@@ -152,7 +152,8 @@ def contentPack = tasks.register('prepareContentPack', Exec) {
         rootProject.file('app/src/main/assets/fatiha-hindi.json')
     inputs.dir rootProject.file('source-vault/tanzil')
     inputs.dir rootProject.file('source-vault/data-quran')
-    inputs.files rootProject.file('tools/build_content.py'), rootProject.file('tools/source-lock.json')
+    inputs.files rootProject.file('tools/build_content.py'), rootProject.file('tools/source-lock.json'),
+        rootProject.file('tools/quran_source_gloss_review.json')
     outputs.files file('src/main/assets/quran.sqlite'), file('src/main/assets/content-manifest.json'), file('src/main/assets/translations.sqlite'), file('src/main/assets/translations-manifest.json')
     outputs.dir file('src/main/assets/easy-hindi')
     outputs.dir rootProject.file('data/easy-hindi')

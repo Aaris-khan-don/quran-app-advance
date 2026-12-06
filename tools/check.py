@@ -92,7 +92,13 @@ def main():
     assets = ROOT / 'app/src/main/assets'
     easy_hindi = check_runtime_pack(ROOT)
     print(f"PASS: easy Hindi shipped hashes, canonical links and exports ({easy_hindi['ayahs']} ayahs)")
+    subprocess.run([sys.executable, str(ROOT / 'tools/test_quran_gloss_mapping.py')], check=True, cwd=ROOT)
     manifest = json.loads((assets / 'content-manifest.json').read_text())
+    assert manifest.get('schema_version') == 2, 'Quran phrase gloss schema is missing'
+    assert manifest.get('word_gloss_review_sha256') == hashlib.sha256(
+        (ROOT / 'tools/quran_source_gloss_review.json').read_bytes()).hexdigest(), 'Source gloss review metadata is stale'
+    assert "rootProject.file('tools/quran_source_gloss_review.json')" in (
+        ROOT / 'app/build.gradle').read_text(), 'Gradle must rebuild the content pack when reviewed gloss spans change'
     pack = assets / 'quran.sqlite'
     assert hashlib.sha256(pack.read_bytes()).hexdigest() == manifest['sqlite_sha256']
     db = sqlite3.connect(f'file:{pack}?mode=ro', uri=True)
@@ -459,7 +465,7 @@ def main():
     assert 'if(Build.VERSION.SDK_INT<35){window.setStatusBarColor(appearance.background);window.setNavigationBarColor(appearance.background);}' in main_activity_text, 'Android 15 edge-to-edge must not depend on disabled system-bar color setters'
     assert 'entry.setContentDescription(title+", "+recordCount+(arabicName==null?"":", "+arabicName));' in main_activity_text and 'hadithCatalogRow(bookLabel,book.nameAr,book.count' in main_activity_text, 'Hadith book rows must expose the name and count to TalkBack'
     assert 'row.setContentDescription(word.arabic+". "+gloss+(remembered?". Remembered":". Add to memory"))' in main_activity_text and 'row.setContentDescription(word.arabic+". "+gloss+". Remembered")' in main_activity_text, 'Ambient memory rows must expose and refresh their semantic action state'
-    assert 'row.setContentDescription(word.arabic+". "+meaning+". Open word details")' in main_activity_text, 'Word-by-word detail rows must expose a TalkBack action label'
+    assert 'row.setContentDescription(word.arabic+". "+meaning+". "+word.glossAttribution(language)+". Open word details")' in main_activity_text, 'Word-by-word detail rows must expose their meaning, attribution and TalkBack action label'
     assert 'private void updateHighContrast(boolean enabled)' in main_activity_text and 'contrast.setOnCheckedChangeListener((b,v)->updateHighContrast(v));' in main_activity_text, 'High-contrast setting must use the live surface refresh path'
     assert 'highContrast=enabled;learning.set("contrast",""+enabled);\n        show();settings();' in main_activity_text, 'High-contrast changes must rebuild both the underlying screen and the open settings sheet immediately'
     assert 'state.putStringArrayList("hadith_evidence",new ArrayList<>(selectedHadith))' in main_activity_text, 'Selected Hadith evidence must survive Activity recreation'

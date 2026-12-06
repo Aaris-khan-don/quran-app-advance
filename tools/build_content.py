@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 VAULT = ROOT / 'source-vault'
 ASSETS = ROOT / 'app/src/main/assets'
 RAW_SHA = '4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f'
+GLOSS_REVIEW = ROOT / 'tools/quran_source_gloss_review.json'
 
 
 def digest(path):
@@ -30,6 +31,39 @@ def source_words(text):
     # Waqf/sajdah markers are retained in the display string, excluded from word IDs.
     return [(m.start(), m.end(), m.group()) for m in re.finditer(r'\S+', text)
             if any('\u0621' <= c <= '\u064a' or c == 'ٱ' for c in m.group())]
+
+
+def usable_source_value(value):
+    """A publisher's absence marker is not a translation or a recall answer."""
+    if value is None or not value.strip() or value.strip() == '[[MISSING]]':
+        return None
+    return value
+
+
+def align_source_words(body, candidates, arabic, reviewed=None):
+    """Return verified canonical spans, never infer a shifted positional mapping."""
+    if reviewed is None:
+        if len(body) != len(candidates) or not all(
+                shadow(token[2]) == shadow(arabic.get(key, ''))
+                for token, (_, key) in zip(body, candidates)):
+            return None
+        return [(i, i, key) for i, (_, key) in enumerate(candidates, 1)]
+    if ([token[2] for token in body] != reviewed['canonicalWords']
+            or len(candidates) != reviewed['sourceWordCount']
+            or len(reviewed['spans']) != len(candidates)):
+        raise ValueError('Reviewed source span coordinates changed: ' + reviewed['ref'])
+    result, next_word = [], 1
+    for (first, last), (_, key) in zip(reviewed['spans'], candidates):
+        if first != next_word or last < first or last > len(body):
+            raise ValueError('Non-contiguous reviewed source span: ' + reviewed['ref'])
+        canonical = ' '.join(token[2] for token in body[first - 1:last])
+        if shadow(canonical) != shadow(arabic.get(key, '')):
+            raise ValueError('Reviewed source Arabic mismatch: ' + reviewed['ref'])
+        result.append((first, last, key))
+        next_word = last + 1
+    if next_word != len(body) + 1:
+        raise ValueError('Incomplete reviewed source span coverage: ' + reviewed['ref'])
+    return result
 
 
 def build():
@@ -77,6 +111,18 @@ def build():
     arabic = data('word-text/uthmani-qurancom.json')
     glosses = {lang: data(f'word-translation/{lang}-qurancom.json') for lang in ('en', 'hi', 'ur')}
     translit = data('word-transliteration/en-qurancom.json')
+    review = json.loads(GLOSS_REVIEW.read_text())
+    if (review.get('schema') != 1
+            or review.get('sourceCommit') != '023b2f59edcf5cea0f4218a50039c6e6fc7154bc'):
+        raise ValueError('Source gloss review has an unsupported schema or source identity')
+    reviewed_alignments = {item['ref']: item for item in review['alignments']}
+    if len(reviewed_alignments) != len(review['alignments']):
+        raise ValueError('Duplicate reviewed source alignment')
+    reviewed_phrases = defaultdict(list)
+    for phrase in review['phrases']:
+        reviewed_phrases[phrase['ref']].append(phrase)
+    withheld = {(item['ref'], item['language'], word)
+                for item in review['withheld'] for word in item['words']}
     by_ayah = defaultdict(list)
     for key, m in mapping.items():
         by_ayah[(m['surah'], m['ayah'])].append((m['position'], key))
@@ -89,7 +135,7 @@ def build():
     db = sqlite3.connect(temporary)
     db.executescript('''
     PRAGMA page_size=4096;
-    PRAGMA user_version=1;
+    PRAGMA user_version=2;
     CREATE TABLE surah(id INTEGER PRIMARY KEY, arabic TEXT NOT NULL, name TEXT NOT NULL,
                       meaning TEXT NOT NULL, count INTEGER NOT NULL, revelation TEXT NOT NULL);
     CREATE TABLE ayah(id TEXT PRIMARY KEY, surah INTEGER NOT NULL, number INTEGER NOT NULL,
@@ -102,6 +148,13 @@ def build():
                       FOREIGN KEY(ayah_id) REFERENCES ayah(id));
     CREATE INDEX words_by_ayah ON word(ayah_id,position);
     CREATE INDEX words_by_surface ON word(surface_key);
+    CREATE TABLE source_gloss_span(
+        ayah_id TEXT NOT NULL, language TEXT NOT NULL,
+        first_word INTEGER NOT NULL, last_word INTEGER NOT NULL,
+        arabic TEXT NOT NULL, gloss TEXT NOT NULL, source TEXT NOT NULL,
+        PRIMARY KEY(ayah_id,language,first_word,last_word),
+        FOREIGN KEY(ayah_id) REFERENCES ayah(id),
+        CHECK(first_word > 0 AND last_word > first_word));
     CREATE TABLE provenance(key TEXT PRIMARY KEY, value TEXT NOT NULL);
     CREATE TABLE hadith_record(id TEXT PRIMARY KEY, collection TEXT NOT NULL, edition TEXT NOT NULL,
                      numbering_scheme TEXT NOT NULL, number TEXT NOT NULL, arabic TEXT NOT NULL,
@@ -111,6 +164,10 @@ def build():
     ''')
     db.executemany('INSERT INTO surah VALUES(?,?,?,?,?,?)', suras)
     unmatched, mapped, word_count, backup_verified_ayahs = [], 0, 0, 0
+    reviewed_alignment_count = 0
+    applied_phrase_count = 0
+    applied_withheld = set()
+    phrase_count = 0
     bismillah = rows[0][2]
     bismillah_shadow = [shadow(token[2]) for token in source_words(bismillah)]
     if len(bismillah_shadow) != 4:
@@ -135,9 +192,44 @@ def build():
         prefix_count = 4 if prefatory else 0
         candidates = by_ayah.get((s, a), [])
         body = tokens[prefix_count:]
-        valid = len(body) == len(candidates) and all(
-            shadow(tok[2]) == shadow(arabic.get(key, ''))
-            for tok, (_, key) in zip(body, candidates))
+        ref = f'{s}:{a}'
+        spans = align_source_words(body, candidates, arabic, reviewed_alignments.get(ref))
+        valid = spans is not None
+        by_position, phrase_words = {}, set()
+        if valid:
+            for first, last, key in spans:
+                for position in range(first, last + 1):
+                    by_position[position] = (key, first, last)
+                if first != last:
+                    phrase_words.update(range(first, last + 1))
+                    source_arabic = ' '.join(token[2] for token in body[first - 1:last])
+                    for lang in ('en', 'hi', 'ur'):
+                        value = usable_source_value(glosses[lang].get(key))
+                        if value is not None:
+                            db.execute('INSERT INTO source_gloss_span VALUES(?,?,?,?,?,?,?)',
+                                       (aid, lang, first, last, source_arabic, value,
+                                        f'data-quran:023b2f59:{key}'))
+                            phrase_count += 1
+            if ref in reviewed_alignments:
+                reviewed_alignment_count += 1
+        phrase_gloss_words = set()
+        for phrase in reviewed_phrases.get(ref, []):
+            first, last, position = phrase['firstWord'], phrase['lastWord'], phrase['sourceWord']
+            lang = phrase['language']
+            if (not valid or position not in by_position or not 1 <= first < last <= len(body)
+                    or not first <= position <= last):
+                raise ValueError('Reviewed source phrase has no aligned span: ' + ref)
+            key = by_position[position][0]
+            source_arabic = ' '.join(token[2] for token in body[first - 1:last])
+            if (shadow(source_arabic) != shadow(phrase['arabic'])
+                    or glosses[lang].get(key) != phrase['gloss']):
+                raise ValueError('Reviewed source phrase changed: ' + ref)
+            db.execute('INSERT INTO source_gloss_span VALUES(?,?,?,?,?,?,?)',
+                       (aid, lang, first, last, source_arabic, phrase['gloss'],
+                        f'data-quran:023b2f59:{key}'))
+            phrase_gloss_words.add((lang, position))
+            phrase_count += 1
+            applied_phrase_count += 1
         if valid:
             # Second-source verification lane: the hash-locked Quran.com/Data-Quran
             # Uthmani word coordinates agree with this Tanzil ayah body after comparison-only
@@ -149,20 +241,30 @@ def build():
         for i, (start, end, token) in enumerate(tokens):
             # Prefatory IDs are separate from canonical ayah word coordinates.
             pre = i < prefix_count
-            key = str(i + 1) if pre else (candidates[i-prefix_count][1] if valid else None)
             position = i + 1 - prefix_count
+            key = str(i + 1) if pre else (by_position[position][0] if valid else None)
             wid = f'{aid}:B:{i+1}' if pre else f'{aid}:W:{position}'
-            g = [glosses[lang].get(key) if key else None for lang in ('en', 'hi', 'ur')]
+            shared_source = not pre and position in phrase_words
+            if not pre and key:
+                for lang in ('en', 'hi', 'ur'):
+                    if (ref, lang, position) in withheld:
+                        applied_withheld.add((ref, lang, position))
+            g = [usable_source_value(glosses[lang].get(key))
+                 if key and not shared_source and (lang, position) not in phrase_gloss_words
+                 and (ref, lang, position) not in withheld else None
+                 for lang in ('en', 'hi', 'ur')]
             if key:
                 mapped += 1
             mapping_state = 'UNMAPPED'
             if key:
-                mapping_state = ('SOURCE_ALIGNED_TEXT_ONLY'
-                                 if not pre and (s, a) in text_only_audio_ayahs
+                mapping_state = ('SOURCE_ALIGNED_PHRASE_TEXT_ONLY' if shared_source else
+                                 'SOURCE_ALIGNED_TEXT_ONLY'
+                                 if not pre and ((s, a) in text_only_audio_ayahs
+                                                 or ref in reviewed_alignments)
                                  else 'SOURCE_ALIGNED')
             db.execute('INSERT INTO word VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)',
                        (wid, aid, position, start, end, token, shadow(token), *g,
-                        translit.get(key) if key else None,
+                        usable_source_value(translit.get(key)) if key and not shared_source else None,
                         f'data-quran:023b2f59:{key}' if key else None,
                         mapping_state))
             word_count += 1
@@ -171,6 +273,12 @@ def build():
             f'Quran second-source accounting failed: '
             f'{backup_verified_ayahs}+{len(unmatched)} != 6236'
         )
+    if reviewed_alignment_count != len(reviewed_alignments):
+        raise ValueError('Not every reviewed source alignment was applied')
+    if applied_phrase_count != len(review['phrases']):
+        raise ValueError('Not every reviewed source phrase was applied')
+    if applied_withheld != withheld:
+        raise ValueError('Not every reviewed unreliable source gloss was withheld')
     (ASSETS/'licenses').mkdir(exist_ok=True)
     copyright_start = raw.read_text().index('#  Tanzil Quran Text')
     notice = '\n'.join(line.removeprefix('#').removeprefix(' ') for line in raw.read_text()[copyright_start:].splitlines()
@@ -191,6 +299,8 @@ def build():
                  'backup_quran_policy':'SECOND_SOURCE_VERIFICATION_ONLY; TANZIL_REMAINS_CANONICAL',
                  'backup_quran_verified_ayahs':str(backup_verified_ayahs),
                  'backup_quran_unverified_ayahs':str(len(unmatched)),
+                 'word_gloss_review_sha256':digest(GLOSS_REVIEW),
+                 'word_gloss_policy':'MISSING_IS_NULL; REVIEWED_PHRASES_HAVE_EXPLICIT_SPANS',
                  'distribution':'NON_COMMERCIAL_PREVIEW','attribution':attribution}.items():
         db.execute('INSERT INTO provenance VALUES(?,?)', (k, v))
     db.commit()
@@ -208,10 +318,11 @@ def build():
         raise ValueError(f'Canonical Quran audio word identities changed: {audio_words}')
     audio_alignment_sha256=audio_alignment.hexdigest()
     text_only_audio_words=db.execute(
-        "SELECT count(*) FROM word WHERE mapping_state='SOURCE_ALIGNED_TEXT_ONLY'"
+        "SELECT count(*) FROM word WHERE mapping_state IN "
+        "('SOURCE_ALIGNED_TEXT_ONLY','SOURCE_ALIGNED_PHRASE_TEXT_ONLY')"
     ).fetchone()[0]
-    if text_only_audio_words != 7:
-        raise ValueError(f'Expected seven text-aligned words deferred from audio v1, found {text_only_audio_words}')
+    if text_only_audio_words != 21:
+        raise ValueError(f'Expected 21 text-aligned words deferred from audio v1, found {text_only_audio_words}')
     if db.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
         raise ValueError('SQLite integrity validation failed')
     if db.execute('PRAGMA foreign_key_check').fetchall():
@@ -219,7 +330,7 @@ def build():
     db.execute('VACUUM')
     db.close()
     temporary.replace(output)
-    manifest = {'schema_version':1,'pack_id':'quran-core-1','content_version':'1.0.0',
+    manifest = {'schema_version':2,'pack_id':'quran-core-1','content_version':'1.1.0',
                 'quran_source_sha256':RAW_SHA,'sqlite_sha256':digest(output),
                 'audio_alignment_sha256':audio_alignment_sha256,'audio_alignment_words':audio_words,
                 'audio_deferred_text_aligned_words':text_only_audio_words,
@@ -233,20 +344,25 @@ def build():
                 'backup_quran_verified_ayahs':backup_verified_ayahs,
                 'backup_quran_unverified_ayahs':len(unmatched),
                 'backup_quran_policy':'SECOND_SOURCE_VERIFICATION_ONLY; TANZIL_REMAINS_CANONICAL',
-                'builder_version':'2','signature':None,'update_policy':'APK_BUNDLED_ONLY',
+                'word_gloss_review_sha256':digest(GLOSS_REVIEW),
+                'source_gloss_spans':phrase_count,
+                'reviewed_source_alignment_ayahs':reviewed_alignment_count,
+                'builder_version':'3','signature':None,'update_policy':'APK_BUNDLED_ONLY',
                 'sources':{relative:digest(VAULT/relative) for relative in sorted(lock['source_sha256'])}}
     (ASSETS/'content-manifest.json').write_text(json.dumps(manifest, indent=2)+'\n')
     report = {'summary':{k:manifest[k] for k in (
                   'surahs','ayahs','words','source_aligned_words','audio_alignment_words',
                   'audio_deferred_text_aligned_words','unmapped_ayah_count',
-                  'backup_quran_verified_ayahs','backup_quran_unverified_ayahs')},
+                  'backup_quran_verified_ayahs','backup_quran_unverified_ayahs',
+                  'source_gloss_spans','reviewed_source_alignment_ayahs')},
               'backup_source':{
                   'name':manifest['backup_quran_source'],
                   'commit':manifest['backup_quran_source_commit'],
                   'sha256':manifest['backup_quran_word_text_sha256'],
                   'policy':manifest['backup_quran_policy']},
               'unmapped':unmatched,
-              'policy':'Fail closed per ayah; never shift word mappings after a mismatch. The Quran.com/Data-Quran word text is a second-source verification lane only and never overwrites canonical Tanzil display text. Text-aligned words excluded from the pinned audio v1 identity remain explicitly marked until replacement audio containers are published.'}
+              'word_gloss_review': review,
+              'policy':'Fail closed per ayah; never infer shifted word mappings. Explicit reviewed spans must cover and match the complete canonical Arabic sequence. Source phrase glosses remain separate from individual word meanings. The Quran.com/Data-Quran word text is a second-source verification lane only and never overwrites canonical Tanzil display text. Text-aligned words excluded from the pinned audio v1 identity remain explicitly marked until replacement audio containers are published.'}
     (ROOT/'docs/content-validation.json').write_text(json.dumps(report, indent=2)+'\n')
     print(json.dumps(report['summary']))
     print('Pack SHA-256:', manifest['sqlite_sha256'])

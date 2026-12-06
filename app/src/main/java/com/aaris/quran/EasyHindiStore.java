@@ -92,6 +92,21 @@ final class EasyHindiStore {
         return data == null ? Collections.emptyList() : data.verse(ayah);
     }
 
+    ReadingAlignment.WordMeaning wordMeaning(String wordId, String ayahId, int position) {
+        if (wordId == null || ayahId == null) return null;
+        try {
+            int opening = wordId.lastIndexOf(":B:");
+            if (opening >= 0) {
+                ReadingAlignment data = surah(1);
+                return data == null ? null : data.wordMeaning(1, Integer.parseInt(wordId.substring(opening + 3)));
+            }
+            String[] coordinates = ayahId.split(":");
+            if (coordinates.length != 3 || !"Q".equals(coordinates[0]) || position < 1) return null;
+            ReadingAlignment data = surah(Integer.parseInt(coordinates[1]));
+            return data == null ? null : data.wordMeaning(Integer.parseInt(coordinates[2]), position);
+        } catch (NumberFormatException invalid) { return null; }
+    }
+
     String text(String ayahId) {
         if (ayahId == null || !ayahId.matches("Q:[0-9]+:[0-9]+")) return null;
         String[] parts = ayahId.split(":");

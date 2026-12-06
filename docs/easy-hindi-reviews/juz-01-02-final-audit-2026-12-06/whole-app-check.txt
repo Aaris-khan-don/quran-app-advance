@@ -1,0 +1,25 @@
+PASS: isolated word clips and optional whole-ayah audio have separate boundaries; base content stays offline; audio/staging binaries stay out of the APK
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.506s
+
+OK
+Core checks: 163 passed
+Reference, corpus routing, normalization and audio boundary regressions: PASS
+Arabic corpus query: PASS; expected rank=1, candidates=241
+Arabic corpus query: PASS; expected rank=1, candidates=241
+Arabic phrase: 643 exact matches, 50 rows/page; typo candidates bounded at 1201: PASS
+Indexed Arabic candidate + JVM check: 1.021s
+Indexed Arabic candidate + JVM check: 0.626s
+Real Hadith pack: Arabic-only search, scoped references, suffixes and vocalized/plain Arabic: PASS
+Whole-ayah audio coordinates: all 6,236 one-based addresses verified
+Full-corpus mixed quotation + unmatched negation: PASS
+Source-token mappings: 6,236 checked; consecutive ayah transitions: 6122
+Corpus checks: 6,236 coordinates; 15/15 retrieval cases; 20 absent queries; MRR@10 0.967; JVM p95 571.6 ms; total 8.4 s
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+PASS: easy Hindi shipped hashes, canonical links and exports (6236 ayahs)
+Translation source identity: all 31,180 texts and footnotes match their archived coordinates
+Android resource compile and manifest link: PASS (not an installable APK)
+Android Java compile: PASS (API jar; not a device or APK test)
+Content hashes, 6,236 ayahs, 77,881 word ranges, startup manifest, exact isolated-word Surah audio boundary and verified local Hadith pack: PASS

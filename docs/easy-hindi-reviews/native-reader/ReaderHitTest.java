@@ -575,7 +575,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, view, words,
                     store.clauses(oracle.surah, oracle.ayah), List.of(), theme, false,
                     (owner, w, fromArabic, hold) -> owner.select(w, fromArabic, hold),
-                    w -> fail("Unexpected details " + w.id));
+                    w -> fail("Unexpected details " + w.words.get(0).id));
             Layout layout = view.getLayout();
             int first = start(ayah, word), line = layout.getLineForOffset(first);
             int last = Math.min(end(ayah, word), layout.getLineVisibleEnd(line));
@@ -616,7 +616,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, view, words,
                     store.clauses(2, oracle.ayah), List.of(), theme, false,
                     (owner, w, fromArabic, hold) -> owner.select(w, fromArabic, hold),
-                    w -> fail("Unexpected details " + w.id));
+                    w -> fail("Unexpected details " + w.words.get(0).id));
             assertNotNull(expectedId, linked);
             Layout layout = view.getLayout();
             int first = start(ayah, word), line = layout.getLineForOffset(first);
@@ -660,7 +660,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, view, words,
                     store.clauses(oracle.surah, oracle.ayah), List.of(), theme, false,
                     (owner, w, fromArabic, hold) -> owner.select(w, fromArabic, hold),
-                    w -> fail("Unexpected details " + w.id));
+                    w -> fail("Unexpected details " + w.words.get(0).id));
             assertNotNull(word.id, linked);
             Layout layout = view.getLayout();
             int first = start(ayah, word), line = layout.getLineForOffset(first);
@@ -991,6 +991,208 @@ public class ReaderHitTest {
         verifyTraversal(2, 142, 2, 252, 111, 2579, 0, 360);
     }
 
+    @Test public void paraOneAndTwoReportedReverseTargetsKeepPrimaryAndSharedWords() throws Exception {
+        // Literal Arabic positions and Hindi anchors are independent of the generated owner arrays.
+        int[][] refs = {{9,7,5},{20,25,22},{106,19,16},{109,33,30},{128,3,2},{143,19,13},
+                {148,19,16},{177,20,22},{213,23,20},{235,4,6},{196,64,62},{229,33,34}};
+        String[] anchors = {"ख़ुद को ही","कर सकता है","कर सकता है","कर सकता है","हम दोनों",
+                "बस इसलिए","कर सकता है","माल से मोहब्बत","किताब पाए हुए लोग ही","जो बात",
+                "नहीं रहते","देकर"};
+        String[] fragments = {"ही","कर","कर","कर","दोनों","बस","कर","माल","ही","बात","रहते","देकर"};
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        int checks = 0;
+        for (int width : new int[] {360,510}) for (int i = 0; i < refs.length; i++) {
+            int[] ref = refs[i];Ayah ayah = ayah(2,ref[0]);List<ContentStore.Word> words = words(ayah);
+            QuranText arabic = reader(ayah,words,(word,owner)->{},width);
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context,arabic,words,
+                    store.clauses(2,ref[0]),List.of(),new Appearance(),false,
+                    (owner,word,fromArabic,hold)->owner.select(word,fromArabic,hold),
+                    selection->fail("Unexpected details action"));
+            assertNotNull(linked);TextView hindi = (TextView)privateField(linked,"translation");
+            for (boolean expanded : new boolean[] {false,true}) for (boolean hold : new boolean[] {false,true}) {
+                linked.clearSelection();if(expanded)linked.select(words.get(0),true,true);
+                touchHindiFragment(hindi,anchors[i],fragments[i],hold,width);
+                ContentStore.Word expected = words.get(ref[1]-1);
+                assertSame("Independent primary target "+expected.id+" at "+width+" hold="+hold+" expanded="+expanded,
+                        expected,privateField(linked,"selectedWord"));
+                assertSame(expected,linked.detailsSelection().words.get(0));
+                // The old owner remains a shared highlight for its contribution to the same phrase.
+                linked.select(words.get(ref[2]-1),true,true);
+                int from = hindiFragmentStart(hindi,anchors[i],fragments[i]);
+                Set<Integer> expectedCharacters = new HashSet<>();
+                addMeaningCharacters(expectedCharacters,hindi.getText().toString(),from,from+fragments[i].length());
+                assertTrue("Shared owner retained at 2:"+ref[0]+" w"+ref[2],selectedHindiCharacters(linked).containsAll(expectedCharacters));
+                checks++;
+            }
+            linked.clearSelection();
+        }
+        assertEquals(96,checks);
+        System.out.println("Independent Para 1/2 reverse targets: 12 literal repairs, 96 real taps/holds at both widths and layouts, with shared owners retained.");
+    }
+
+    @Test public void groupDetailsKeepFullHindiSelectionAndExactArabicMembers() throws Exception {
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        int[][] coordinates = {{22,14,15}, {60,11,12}, {229,11,12}};
+        String[] anchors = {"फल", "बारह", "वापस लेना"};
+        String[] fragments = {"फल", "बारह", "वापस"};
+        int checks = 0;
+        for (int width : new int[] {360,510}) for (int index = 0; index < coordinates.length; index++) {
+            int[] ref = coordinates[index];
+            Ayah ayah = ayah(2,ref[0]);
+            List<ContentStore.Word> words = words(ayah);
+            QuranText arabic = reader(ayah,words,(word,owner)->{},width);
+            AtomicReference<LinkedAyahTranslation.DetailsSelection> opened = new AtomicReference<>();
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context,arabic,words,
+                    store.clauses(2,ref[0]),List.of(),new Appearance(),false,
+                    (owner,word,fromArabic,hold)->owner.select(word,fromArabic,hold),opened::set);
+            assertNotNull(linked);
+            TextView hindi = (TextView) privateField(linked,"translation");
+            TextView details = (TextView) privateField(linked,"details");
+            for (boolean expanded : new boolean[] {false,true}) {
+                linked.clearSelection();
+                if (expanded) linked.select(words.get(ref[2]-1),true,true);
+                touchHindiFragment(hindi,anchors[index],fragments[index],true,width);
+                assertEquals("A Hindi hold exposes details",TextView.VISIBLE,details.getVisibility());
+                assertTrue(details.performClick());
+                LinkedAyahTranslation.DetailsSelection group = opened.get();
+                assertEquals("The complete source phrase survives Understand More",2,group.words.size());
+                assertEquals("Q:2:"+ref[0]+":W:"+ref[1],group.words.get(0).id);
+                assertEquals("Q:2:"+ref[0]+":W:"+ref[2],group.words.get(1).id);
+                assertEquals("Group keeps its authored Hindi, rather than its first member's gloss",anchors[index],group.contextMeaning);
+                assertFalse(group.teacherNote.isEmpty());
+                for (int position = ref[1]; position <= ref[2]; position++) {
+                    ContentStore.Word member = words.get(position-1);
+                    linked.select(member,true,true);
+                    details.performClick();
+                    assertEquals("An Arabic member must not inherit the prior Hindi group",1,opened.get().words.size());
+                    assertSame("Notes and Recall actions receive the exact member ID",member,opened.get().words.get(0));
+                    checks++;
+                }
+                // Re-opening an unrelated word after a pinned phrase must not reuse its first member.
+                linked.select(words.get(0),true,true);
+                details.performClick();
+                assertSame(words.get(0),opened.get().words.get(0));
+                linked.clearSelection();
+                assertNull(linked.detailsSelection());
+            }
+        }
+        System.out.println("Group details: 12 real Hindi holds across both widths/layouts; " + checks + " exact Arabic member actions; stale selection cleared.");
+        int groups = 0, members = 0;
+        for (int surah = 1; surah <= 2; surah++) for (int number = 1; number <= (surah==1?7:252); number++) {
+            List<ReadingAlignment.Clause> clauses = store.clauses(surah,number);
+            boolean hasGroup = clauses.stream().anyMatch(c->c.links.stream().anyMatch(l->l.firstWord<l.lastWord));
+            if(!hasGroup)continue;
+            Ayah ayah = ayah(surah,number);List<ContentStore.Word> body = words(ayah);
+            body.removeIf(word->word.position<1);
+            QuranText arabic = reader(ayah,body,(word,owner)->{},510);
+            AtomicReference<LinkedAyahTranslation.DetailsSelection> opened = new AtomicReference<>();
+            LinkedAyahTranslation linked = LinkedAyahTranslation.create(context,arabic,body,clauses,List.of(),new Appearance(),false,
+                    (owner,word,fromArabic,hold)->owner.select(word,fromArabic,hold),opened::set);
+            TextView details = (TextView)privateField(linked,"details");
+            for(ReadingAlignment.Clause clause:clauses)for(ReadingAlignment.Link link:clause.links){
+                if(link.firstWord==link.lastWord)continue;
+                linked.select(body.get(link.firstWord-1),false,true);details.performClick();
+                assertEquals(ayah.id+" full phrase width",link.lastWord-link.firstWord+1,opened.get().words.size());
+                for(int position=link.firstWord;position<=link.lastWord;position++){
+                    ContentStore.Word member=body.get(position-1);
+                    assertSame(member,opened.get().words.get(position-link.firstWord));
+                    members++;
+                }
+                groups++;
+            }
+            linked.clearSelection();
+        }
+        assertEquals("All previously reported tappable multiword groups are covered",144,groups);
+        System.out.println("Complete Para 1/2 group-detail traversal: "+groups+" groups and "+members+" retained member identities.");
+    }
+
+    private static Context contextWithContentAssets() throws Exception {
+        Context context = contextWithAssets();
+        Path pack = Files.createTempFile("aaris-source-pack-", ".apk");
+        try (ZipOutputStream out = new ZipOutputStream(Files.newOutputStream(pack))) {
+            for (String path : List.of("quran.sqlite","content-manifest.json")) {
+                out.putNextEntry(new ZipEntry("assets/"+path));
+                Files.copy(REPO.resolve("app/src/main/assets/"+path),out);
+                out.closeEntry();
+            }
+        }
+        Method add = android.content.res.AssetManager.class.getDeclaredMethod("addAssetPath",String.class);
+        add.setAccessible(true);
+        assertTrue((Integer)add.invoke(context.getAssets(),pack.toString()) > 0);
+        pack.toFile().deleteOnExit();
+        return context;
+    }
+
+    @Test public void reviewedHindiDetailsAndRecallShareAuthoredMeaningsAndScopedSources() throws Exception {
+        try (ContentStore content = new ContentStore(contextWithContentAssets())) {
+            int count = 0;
+            Set<String> spans = new HashSet<>();
+            for (int surah = 1; surah <= 2; surah++) for (int ayah = 1; ayah <= (surah==1?7:252); ayah++) {
+                for (ContentStore.Word word : content.words("Q:"+surah+":"+ayah)) {
+                    if (word.position < 1) continue;
+                    assertTrue("Every reviewed individual word is available: "+word.id,word.hasGloss("hi"));
+                    assertTrue("Authored meanings retain Aaris attribution: "+word.id,word.usesAuthoredHindi("hi"));
+                    assertEquals("आसान हिंदी · Aaris",word.glossAttribution("hi"));
+                    assertFalse(word.id,word.gloss("hi").contains("[["));
+                    assertFalse(word.id,word.gloss("hi").contains("तुम शुक्र अदा को"));
+                    for (ContentStore.SourceGlossSpan span : content.sourceGlossSpans(word,"hi")) {
+                        assertTrue(span.firstWord < span.lastWord);
+                        assertTrue(span.firstWord <= word.position && span.lastWord >= word.position);
+                        assertFalse(span.arabic.isEmpty());assertFalse(span.gloss.isEmpty());
+                        spans.add(word.ayahId+":"+span.firstWord+":"+span.lastWord);
+                    }
+                    count++;
+                }
+            }
+            assertEquals(5101,count);
+            assertEquals("27 negations and one explicit after-what source phrase",28,spans.size());
+            ContentStore.Word negative = content.word("Q:2:190:W:11");
+            ContentStore.Word verb = content.word("Q:2:190:W:12");
+            assertEquals("नहीं",negative.gloss("hi"));
+            assertEquals("पसंद करता",verb.gloss("hi"));
+            assertNull("The full negative phrase is not an isolated-verb source gloss",verb.sourceGloss("hi"));
+            ContentStore.SourceGlossSpan phrase = content.sourceGlossSpans(verb,"hi").get(0);
+            assertEquals(11,phrase.firstWord);assertEquals(12,phrase.lastWord);
+            assertEquals("नहीं पसंद करता",phrase.gloss);
+            ContentStore.Word typo = content.word("Q:2:185:W:44");
+            assertEquals("Source archive stays unchanged", "तुम शुक्र अदा को",typo.hi);
+            assertEquals("Primary detail and Recall use reviewed Hindi", "शुक्र करो",typo.gloss("hi"));
+            for (int position : new int[] {3,4}) {
+                ContentStore.Word member = content.word("Q:2:181:W:"+position);
+                assertTrue(member.hasGloss("hi"));assertFalse(member.hasGloss("en"));
+                assertNull(member.sourceGloss("hi"));assertNull(member.sourceGloss("en"));
+                for (String lang : List.of("hi","en","ur")) {
+                    List<ContentStore.SourceGlossSpan> sources = content.sourceGlossSpans(member,lang);
+                    assertEquals(1,sources.size());assertEquals(3,sources.get(0).firstWord);assertEquals(4,sources.get(0).lastWord);
+                }
+                assertTrue("A missing individual English gloss must not crash related-context lookup",content.related(member).isEmpty());
+            }
+            assertEquals("उसने उसे सुना",content.word("Q:2:181:W:5").gloss("hi"));
+            System.out.println("Verified 5,101 authored Hindi word meanings, 28 explicitly scoped Hindi source phrases, source typo preservation, and 2:181 details without shifted identities.");
+        }
+    }
+
+    @Test public void placeholdersAndPhraseScopedSourceCannotBecomeIndividualRecallAnswers() {
+        for (String value : new String[] {null,"","  ","[[MISSING]]","  [[MISSING]]  "}) {
+            try (MatrixCursor cursor = new MatrixCursor(WORD_COLUMNS)) {
+                cursor.addRow(new Object[] {"Q:2:22:W:14","Q:2:22",14,0,1,"مِنَ","من",value,value,value,null,"source","SOURCE_ALIGNED"});
+                cursor.moveToFirst();ContentStore.Word word = new ContentStore.Word(cursor);
+                for (String lang : List.of("hi","en","ur")) {
+                    assertFalse(word.hasGloss(lang));assertNull(word.sourceGloss(lang));
+                    assertFalse(word.gloss(lang).contains("[[MISSING]]"));
+                }
+                assertEquals("इस शब्द का अलग हिंदी अर्थ अभी उपलब्ध नहीं है।",word.gloss("hi"));
+            }
+        }
+        try (MatrixCursor cursor = new MatrixCursor(WORD_COLUMNS)) {
+            cursor.addRow(new Object[] {"Q:2:181:W:3","Q:2:181",3,0,1,"بَعْدَ","بعد","after what","बाद इसके","بعد اس کے",null,"source","SOURCE_ALIGNED_PHRASE_TEXT_ONLY"});
+            cursor.moveToFirst();ContentStore.Word word = new ContentStore.Word(cursor);
+            for (String lang : List.of("hi","en","ur")) assertFalse(word.hasGloss(lang));
+        }
+    }
+
     private static int hindiFragmentStart(TextView view, String anchor, String fragment) {
         String text = view.getText().toString();
         int first = text.indexOf(anchor);
@@ -1052,7 +1254,7 @@ public class ReaderHitTest {
         LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                 store.clauses(3, 13), List.of(), theme, false,
                 (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
-                word -> fail("Unexpected details " + word.id));
+                word -> fail("Unexpected details " + word.words.get(0).id));
         assertNotNull(linked);
         TextView hindi = (TextView) privateField(linked, "translation");
         String anchor = "बेशक इसमें देखने";
@@ -1181,7 +1383,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                     store.clauses(3, 101), List.of(), theme, false,
                     (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
-                    word -> fail("Unexpected details " + word.id));
+                    word -> fail("Unexpected details " + word.words.get(0).id));
             assertNotNull(linked);
             TextView hindi = (TextView) privateField(linked, "translation");
             String anchor = "तो उसे सचमुच";
@@ -1271,7 +1473,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, view, words,
                     store.clauses(oracle.surah, oracle.ayah), List.of(), theme, false,
                     (owner, w, fromArabic, hold) -> owner.select(w, fromArabic, hold),
-                    w -> fail("Unexpected details " + w.id));
+                    w -> fail("Unexpected details " + w.words.get(0).id));
             assertNotNull(word.id, linked);
             Layout layout = view.getLayout();
             int first = start(ayah, word), line = layout.getLineForOffset(first);
@@ -1313,7 +1515,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                     store.clauses(4, 24), List.of(), theme, false,
                     (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
-                    word -> fail("Unexpected details " + word.id));
+                    word -> fail("Unexpected details " + word.words.get(0).id));
             assertNotNull(linked);
             TextView hindi = (TextView) privateField(linked, "translation");
             TextView gloss = (TextView) privateField(linked, "gloss");
@@ -1422,7 +1624,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                     store.clauses(ayah.surah, ayah.number), List.of(), theme, false,
                     (owner, w, fromArabic, hold) -> owner.select(w, fromArabic, hold),
-                    w -> fail("Unexpected details " + w.id));
+                    w -> fail("Unexpected details " + w.words.get(0).id));
             assertNotNull(word.id, linked);
             Layout layout = arabic.getLayout();
             int first = start(ayah, word), line = layout.getLineForOffset(first);
@@ -1509,7 +1711,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                     store.clauses(4, 148), List.of(), theme, false,
                     (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
-                    word -> fail("Unexpected details " + word.id));
+                    word -> fail("Unexpected details " + word.words.get(0).id));
             assertNotNull(linked);
             TextView hindi = (TextView) privateField(linked, "translation");
             // Independent literal source association: مِنَ / الْقَوْلِ = को / बात.
@@ -1594,7 +1796,7 @@ public class ReaderHitTest {
             QuranText view = reader(ayah, words, (w, owner) -> fail("Unexpected fallback " + w.id), 510);
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, view, words, body, opening, theme, false,
                     (owner, w, fromArabic, hold) -> owner.select(w, fromArabic, hold),
-                    w -> fail("Unexpected details " + w.id));
+                    w -> fail("Unexpected details " + w.words.get(0).id));
             assertNotNull(word.id, linked);
             Layout layout = view.getLayout();
             int first = start(ayah, word), line = layout.getLineForOffset(first);
@@ -1889,7 +2091,7 @@ public class ReaderHitTest {
                 HindiSelectionProbe hindiSelection = new HindiSelectionProbe();
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words, clauses,
                         List.of(), theme, false, hindiSelection,
-                        w -> fail("Unexpected details " + w.id));
+                        w -> fail("Unexpected details " + w.words.get(0).id));
                 assertNotNull(word.id, linked);
                 Layout layout = arabic.getLayout();
                 int from = start(ayah, word), line = layout.getLineForOffset(from);
@@ -2130,7 +2332,7 @@ public class ReaderHitTest {
         LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                 store.clauses(31, 6), List.of(), theme, false,
                 (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
-                word -> fail("Unexpected details " + word.id));
+                word -> fail("Unexpected details " + word.words.get(0).id));
         assertNotNull(linked);
         ContentStore.Word amusement = words.stream().filter(word -> word.position == 5).findFirst().orElseThrow();
         assertTrue(linked.select(amusement, true, false));
@@ -2159,7 +2361,7 @@ public class ReaderHitTest {
         LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                 store.clauses(32, 7), List.of(), theme, false,
                 (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
-                word -> fail("Unexpected details " + word.id));
+                word -> fail("Unexpected details " + word.words.get(0).id));
         assertNotNull(linked);
         ContentStore.Word thing = words.stream().filter(word -> word.position == 4).findFirst().orElseThrow();
         assertTrue(linked.select(thing, true, false));
@@ -2300,7 +2502,7 @@ public class ReaderHitTest {
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                     store.clauses(36, 28), List.of(), theme, false,
                     (owner, word, fromArabic, hold) -> owner.select(word, fromArabic, hold),
-                    word -> fail("Unexpected details " + word.id));
+                    word -> fail("Unexpected details " + word.words.get(0).id));
             assertNotNull(linked);
             TextView hindi = (TextView) privateField(linked, "translation");
             for (boolean expanded : new boolean[] {false, true}) {
@@ -2346,7 +2548,7 @@ public class ReaderHitTest {
             HindiSelectionProbe selection = new HindiSelectionProbe();
             LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                     store.clauses(41, 47), List.of(), theme, false, selection,
-                    word -> fail("Unexpected details " + word.id));
+                    word -> fail("Unexpected details " + word.words.get(0).id));
             assertNotNull(linked);
             TextView hindi = (TextView) privateField(linked, "translation");
             for (boolean expanded : new boolean[] {false, true}) {
@@ -2443,7 +2645,7 @@ public class ReaderHitTest {
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                         store.clauses(surah, 1), store.clauses(1, 1), theme, false,
                         selection,
-                        word -> fail("Unexpected details " + word.id));
+                        word -> fail("Unexpected details " + word.words.get(0).id));
                 assertNotNull(ayah.id, linked);
                 TextView hindi = (TextView) privateField(linked, "translation");
                 assertTrue("Opening Hindi text is complete " + ayah.id, hindi.getText().toString().startsWith(openingText));
@@ -2609,7 +2811,7 @@ public class ReaderHitTest {
                         ? store.clauses(1, 1) : List.of();
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                         store.clauses(surah, number), opening, theme, false, selection,
-                        word -> fail("Unexpected details " + word.id));
+                        word -> fail("Unexpected details " + word.words.get(0).id));
                 assertNotNull(oracle.getString("ref"), linked);
                 for (boolean expanded : new boolean[] {false, true}) {
                     for (boolean hold : new boolean[] {false, true}) {
@@ -2676,7 +2878,7 @@ public class ReaderHitTest {
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
                         clauses, List.of(), theme, false,
                         (owner, w, fromArabic, hold) -> owner.select(w, fromArabic, hold),
-                        w -> fail("Unexpected details " + w.id));
+                        w -> fail("Unexpected details " + w.words.get(0).id));
                 assertNotNull(word.id, linked);
                 Layout layout = arabic.getLayout();
                 int start = start(ayah, word), line = layout.getLineForOffset(start);
@@ -2820,7 +3022,7 @@ public class ReaderHitTest {
                 Layout layout = text.getLayout();
                 List<ReadingAlignment.Clause> body = store.clauses(surah, number);
                 List<ReadingAlignment.Clause> opening = number == 1 && surah != 1 && surah != 9 ? store.clauses(1, 1) : List.of();
-                Consumer<ContentStore.Word> badFallback = word -> fail("Unexpected word sheet " + word.id);
+                Consumer<LinkedAyahTranslation.DetailsSelection> badFallback = selection -> fail("Unexpected word sheet " + selection.words.get(0).id);
                 HindiSelectionProbe hindiSelection = new HindiSelectionProbe();
                 LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, text, words, body, opening, theme,
                         false, hindiSelection, badFallback);
@@ -2911,8 +3113,10 @@ public class ReaderHitTest {
                 }
             }
         }
-        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5443, hindiTouches);
-        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5543, hindiTouches);
+        // Reviewed sentence repairs change the token totals: 2:14 -1 and 2:83 +3;
+        // 2:196 adds the addressed "तुम" (+1), and 2:210 restores the predicate (+3).
+        if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5445, hindiTouches);
+        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5547, hindiTouches);
         if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5720, hindiTouches);
         if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5531, hindiTouches);
         if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5393, hindiTouches);

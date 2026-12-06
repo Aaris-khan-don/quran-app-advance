@@ -293,7 +293,7 @@ class AlignmentReleaseGate(unittest.TestCase):
         verses = json.loads((ROOT / 'app/src/main/assets/fatiha-hindi.json').read_text())['verses']
         for clauses in verses.values():
             for clause in clauses:
-                for first, last, gloss, note in clause['links']:
+                for first, last, gloss, note, *_ in clause['links']:
                     self.assertEqual(first, last)
                     self.assertTrue(note.strip())
         praise, _, sustainer, _ = verses['2'][0]['links']

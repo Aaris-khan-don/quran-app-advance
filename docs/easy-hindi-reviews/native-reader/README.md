@@ -8,6 +8,7 @@ traversals cover the ranges below. Some ayahs appear in two traversals.
 | Juz | Ayahs | Ayah count | Body words | Opening words | Reader width |
 | --- | --- | ---: | ---: | ---: | --- |
 | 1 (focused audit) | 1:1–2:141 | 148 | 2,522 | 4 | 360 and 510 px |
+| 2 (final audit) | 2:142–2:252 | 111 | 2,579 | 0 | 360 and 510 px |
 | 3 (focused audit) | 2:253–3:92 | 126 | 2,622 | 4 | 360 and 510 px |
 | 4 (focused audit) | 3:93–4:23 | 131 | 2,506 | 4 | 360 and 510 px |
 | 5 (focused audit) | 4:24–4:147 | 124 | 2,579 | 0 | 360 and 510 px |
@@ -49,6 +50,19 @@ prepared harness with this Maven test selection.
 ```
 
 ## What was checked
+
+### Final paras 1–2
+
+The [final Para 1–2 review](../juz-01-02-final-audit-2026-12-06/README.md)
+records the recovered findings, complete semantic rereads and exact native inputs.
+The focused ten-method run covers both complete paras, all 144 group selections,
+all 5,101 authored individual meanings and all 28 Hindi source phrase spans.
+Independent expectations exercise the twelve corrected Hindi owners through
+96 tap/hold actions at both widths and layouts. Group detail callbacks retain
+every member; source phrase glosses cannot become individual Recall answers.
+The database-backed checks require `tools/build_content.py`, including in the
+independent CI reader job.
+The [complete retained 98-method run](../juz-01-02-final-audit-2026-12-06/native-full-suite-verification.json) also passes with zero failures, errors or skipped tests, preserving all 172 recorded executed inputs.
 
 ### Continued paras 27–28
 
@@ -219,7 +233,7 @@ as local system dependencies. Dependency binaries are not stored in this folder.
 From the repository root, after generating the current runtime assets:
 
 ```bash
-python3 tools/build_easy_hindi.py
+python3 tools/build_content.py
 export AARIS_REPO="$(pwd)"
 export AARIS_NATIVE_WORK="$(mktemp -d)"
 python3 docs/easy-hindi-reviews/native-reader/prepare.py \

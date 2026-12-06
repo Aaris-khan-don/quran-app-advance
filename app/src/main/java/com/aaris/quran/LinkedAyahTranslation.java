@@ -27,6 +27,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import java.util.HashMap;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -36,6 +37,22 @@ import java.util.function.Consumer;
 final class LinkedAyahTranslation extends LinearLayout {
     interface Selection {
         void choose(LinkedAyahTranslation owner, ContentStore.Word word, boolean fromArabic, boolean hold);
+    }
+
+    /** The detail sheet keeps the exact selection scope, including every phrase member. */
+    static final class DetailsSelection {
+        final List<ContentStore.Word> words;
+        final String contextMeaning, teacherNote;
+
+        DetailsSelection(List<ContentStore.Word> words, String contextMeaning, String teacherNote) {
+            this.words = Collections.unmodifiableList(new ArrayList<>(words));
+            this.contextMeaning = contextMeaning;
+            this.teacherNote = teacherNote;
+        }
+
+        static DetailsSelection single(ContentStore.Word word) {
+            return new DetailsSelection(Collections.singletonList(word), "", "");
+        }
     }
 
     private static final int HIGHLIGHT_MILLIS = 3200;
@@ -85,7 +102,7 @@ final class LinkedAyahTranslation extends LinearLayout {
     static LinkedAyahTranslation create(Context context, QuranText arabic, List<ContentStore.Word> words,
                                        List<ReadingAlignment.Clause> clauses, List<ReadingAlignment.Clause> opening,
                                        Appearance appearance,
-                                       boolean highContrast, Selection selection, Consumer<ContentStore.Word> openDetails) {
+                                       boolean highContrast, Selection selection, Consumer<DetailsSelection> openDetails) {
         List<ContentStore.Word> body = new ArrayList<>();
         List<ContentStore.Word> prefix = new ArrayList<>();
         for (ContentStore.Word word : words) {
@@ -109,7 +126,7 @@ final class LinkedAyahTranslation extends LinearLayout {
     }
 
     private LinkedAyahTranslation(Context context, QuranText arabic, List<Passage> passages, Appearance appearance,
-                                  boolean highContrast, Selection selection, Consumer<ContentStore.Word> openDetails) {
+                                  boolean highContrast, Selection selection, Consumer<DetailsSelection> openDetails) {
         super(context);
         this.arabic = arabic;
         this.passages = passages;
@@ -196,15 +213,18 @@ final class LinkedAyahTranslation extends LinearLayout {
         details.setMinHeight(Glass.dp(context, 48));
         details.setGravity(Gravity.CENTER_VERTICAL | Gravity.START);
         details.setFocusable(true);
-        details.setOnClickListener(view -> { if (selectedWord != null) openDetails.accept(selectedWord); });
+        details.setOnClickListener(view -> {
+            DetailsSelection value = detailsSelection();
+            if (value != null) openDetails.accept(value);
+        });
         explanation.addView(details);
         explanation.setVisibility(GONE);
 
         arabic.setWordListeners((word, view) -> {
-            if (!targets.containsKey(word.id)) { clearSelection(); openDetails.accept(word); }
+            if (!targets.containsKey(word.id)) { clearSelection(); openDetails.accept(DetailsSelection.single(word)); }
             else selection.choose(this, word, true, false);
         }, (word, view) -> {
-            if (!targets.containsKey(word.id)) { clearSelection(); openDetails.accept(word); }
+            if (!targets.containsKey(word.id)) { clearSelection(); openDetails.accept(DetailsSelection.single(word)); }
             else selection.choose(this, word, true, true);
         });
     }
@@ -434,6 +454,19 @@ final class LinkedAyahTranslation extends LinearLayout {
     }
 
     boolean hasSelection() { return selected != null; }
+
+    DetailsSelection detailsSelection() {
+        if (selected == null || selectedWord == null) return null;
+        if (selectedFromArabic || selected.link.firstWord == selected.link.lastWord) {
+            return DetailsSelection.single(selectedWord);
+        }
+        List<ContentStore.Word> members = new ArrayList<>();
+        for (int position = selected.link.firstWord; position <= selected.link.lastWord; position++) {
+            members.add(selected.passage.wordAt(position));
+        }
+        String groupNote = selected.link.teacherNote.isEmpty() ? selected.passage.clause.note : selected.link.teacherNote;
+        return new DetailsSelection(members, selected.link.gloss, groupNote);
+    }
 
     void clearSelection() {
         removeCallbacks(endSelection);
