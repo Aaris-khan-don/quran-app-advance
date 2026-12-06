@@ -1,0 +1,101 @@
+{
+  "scope": "Independent native-reader fixture maintenance only; data-level parity validation, no native UI execution",
+  "candidate": "/tmp/para5-candidate-review.json",
+  "candidateSha256": "0ccd07fc71a58f67251d83c8e9f2e29175f96a08614287552b45011b962429cf",
+  "changedFiles": [
+    {
+      "path": "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/literal-cases.json",
+      "sha256": "a3c9ffd6bfd69cb97c1afc338e06f84f2d90295cc4edd3aa59b69d87822f44a0"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-05-focused-audit-2026-12-05/meaning-cases.json",
+      "sha256": "2b596c4e5394102df0805e7985c85340b10dc508bc7a49a1499d88f0f2218265"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/literal-cases.json",
+      "sha256": "a1a7e67536451624f48c68eb4867d6679408ed9c073a359a1d0ca9bc25accc7d"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/note-cases.json",
+      "sha256": "ee978f84f2c5ff408a1e07a2a24134cdc9512c19d4e9c09554ed523b229b4fc1"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/juz-05-final-audit-2026-12-06/reverse-cases.json",
+      "sha256": "d6a6fe4e4758c2b5653d65af1c48d21c821231b2eeaced51ce0c4de8511b78be"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+      "sha256": "44c20e38092cc76a5c326df6d3653a4a112fa22c2fd10c8821c96473d4fbe51c"
+    }
+  ],
+  "existingCasesUpdated": 11,
+  "newCases": 23,
+  "newCasesByType": {
+    "notesBaseContext": 9,
+    "literalSelections": 7,
+    "reversePrimaryOwners": 7
+  },
+  "finalFixtureCounts": {
+    "juz-05-focused-audit-2026-12-05/literal-cases.json": 113,
+    "juz-05-focused-audit-2026-12-05/meaning-cases.json": 71,
+    "juz-05-final-audit-2026-12-06/base-cases.json": 97,
+    "juz-05-final-audit-2026-12-06/literal-cases.json": 95,
+    "juz-05-final-audit-2026-12-06/neutral-cases.json": 8,
+    "juz-05-final-audit-2026-12-06/note-cases.json": 25,
+    "juz-05-final-audit-2026-12-06/reverse-cases.json": 66
+  },
+  "totalFinalJsonCases": 475,
+  "finalFailureCount": 0,
+  "javaHardcodedFixtures": {
+    "literal": 10,
+    "reverse": 9,
+    "failureCount": 0,
+    "changedAnchors": 1
+  },
+  "baselineNegativeControl": {
+    "failureCount": 33,
+    "failingRefs": [
+      "4:39",
+      "4:42",
+      "4:43",
+      "4:51",
+      "4:58",
+      "4:59",
+      "4:72",
+      "4:84",
+      "4:104",
+      "4:125",
+      "4:127",
+      "4:134",
+      "4:142",
+      "4:145"
+    ],
+    "details": "/tmp/para5-fixture-baseline-check.json"
+  },
+  "builtRuntimeMatchesCandidateAll124Verses": true,
+  "gitDiffCheck": "passed",
+  "nativeTools": {
+    "java": "/usr/bin/java",
+    "javac": null,
+    "mvn": null,
+    "gradle": null,
+    "adb": null
+  },
+  "limitations": [
+    "No Android/Robolectric/native tap or hold was executed in this environment.",
+    "Python parity compares independently authored fixtures with current generated content; it does not establish UI touch geometry."
+  ],
+  "editorialRationale": [
+    "Retain shared preposition ownership in 4:39 and 4:59 after explicit subject insertion; change anchors only.",
+    "Retain 4:72 adjective/predicate ownership after natural Hindi word-order correction.",
+    "Update 4:142 showing-off predicate and nearby conjunction anchor, retaining shared negative/exception ही expectations.",
+    "Use adjectival निचले in 4:145 without changing Arabic ownership.",
+    "Retain jibt contextual मूर्तियों पर while asserting its broader lexical base and explanatory note in 4:51.",
+    "Retain 4:127 plural subject assertion and assert both noted interpretations.",
+    "Correct 4:58 infinitival connector context; its separate literal/reverse verb/conditional ownership tests remain unchanged.",
+    "Protect 4:42 one-subject wording and separate relative/verb selections.",
+    "Protect explicit lexical/contextual distinctions at 4:43,4:51,4:84,4:104,4:125,4:134 and 4:142.",
+    "Protect 4:59 dispute-resolution explanation.",
+    "Protect 4:134 इनाम selection and shared दोनों का membership; select world word9 as deterministic primary owner for reverse selection."
+  ]
+}

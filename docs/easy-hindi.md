@@ -6,6 +6,19 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.28 completes a fresh, verse-by-verse **Para 5** Hindi review of
+**4:24–147**: 124 ayahs, 2,579 Arabic word cards and 366 runtime clauses.
+Every word's base meaning, contextual meaning and teaching note was read in
+both an editorial pass and a complete independent second pass, in contiguous
+verse ranges. All 40 findings in the newly recovered report are resolved or
+clarified. This update changes 62 ayah records, 104 word cards, 24 full Hindi
+paragraphs and two summaries. Valid contextual and tafsir readings are retained;
+literal meanings and alternate interpretations are explained in visible notes.
+Arabic text and content outside Para 5 are unchanged. Independent fixtures
+protect the corrected meanings and Hindi selections; the existing Android
+reader and packaging workflow remains the native release gate.
+[Fresh readings, before/after changes and verification](easy-hindi-reviews/juz-05-hindi-reread-2026-12-06/README.md).
+
 Version 1.3.27 includes the preceding 1.3.26 resolution of all 64 findings in the three recovered **Para 5** reports
 and completes five sequential full readings of **4:24–147**: 124 ayahs and 2,579
 Arabic words. A final three-pass reread adds six precise conditional owners,
