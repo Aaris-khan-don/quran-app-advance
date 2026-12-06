@@ -1077,15 +1077,6 @@ class JuzTwentyThreeAndFourGate(unittest.TestCase):
                 self.assertEqual({owners[i] for i in wanted}, {case['word']})
 
 
-class JuzTwentyFiveAndSixGate(JuzTwentyThreeAndFourGate):
-    AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-25-26-review'
-    JUZ = (25, 26)
-    BOUNDARIES = [(41, 47), (46, 1), (51, 31)]
-    AYAH_TOTALS = [246, 195]
-
-    def test_reviewed_literal_base_meanings_reach_the_reader(self):
-        self.assert_meaning_cases('base-cases.json', base_only=True)
-
     def test_every_reviewed_popup_matches_its_exported_word_meaning(self):
         # A singleton editorial context used to reach the export while the
         # Android popup still showed a stale link gloss. Check all reviewed words.
@@ -1110,6 +1101,17 @@ class JuzTwentyFiveAndSixGate(JuzTwentyThreeAndFourGate):
                                     for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
                                         self.assertTrue(actual[key].strip(), key)
                                         self.assertEqual(actual[key], exported[word][key], key)
+
+
+class JuzTwentyFiveAndSixGate(JuzTwentyThreeAndFourGate):
+    AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-25-26-review'
+    JUZ = (25, 26)
+    BOUNDARIES = [(41, 47), (46, 1), (51, 31)]
+    AYAH_TOTALS = [246, 195]
+
+    def test_reviewed_literal_base_meanings_reach_the_reader(self):
+        self.assert_meaning_cases('base-cases.json', base_only=True)
+
 
 
 class JuzTwentyNineAndThirtyGate(JuzTwentyThreeAndFourGate):
