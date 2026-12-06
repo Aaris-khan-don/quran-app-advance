@@ -1,0 +1,67 @@
+{
+  "reviewer": "/root/juz25_c_review",
+  "mode": "Independent read-only technical diff review; no project mutations and no second native/Gradle run",
+  "result": "PASS_NO_ACTIONABLE_ISSUES",
+  "files": [
+    {
+      "path": "app/src/main/java/com/aaris/quran/QuranText.java",
+      "sha256": "ae8e58f0c4c84c2ced14be2a29e33832056cc93f8994863fc32df0e89fa2f6e6"
+    },
+    {
+      "path": "docs/easy-hindi-reviews/native-reader/ReaderHitTest.java",
+      "sha256": "2c1a5055b308605e2a95c787c888229a669d3bc40b16b519b73a86c21423fea1"
+    },
+    {
+      "path": "tools/test_easy_hindi_validation.py",
+      "sha256": "83a1b377b2581204a468eb1f5035a8fe8ec749b036087ed64091762bba33cb53"
+    },
+    {
+      "path": "tools/build_easy_hindi.py",
+      "sha256": "69e15a04fc3e9f3f813fed64c185833612a7b84a400c7638616d0ecad2f8554a"
+    },
+    {
+      "path": ".github/workflows/verify-offline-content.yml",
+      "sha256": "97f70c7194b66e7e6d02a4e6ed795d58ae6857db7ebc5a652c908936b0b25c69"
+    }
+  ],
+  "checks": [
+    {
+      "area": "Routing",
+      "finding": "Valid ayahs through 51:30 use precise Hindi glyph-bound touches. 51:31+ keeps the previous route. Existing through-41:46 behavior is retained; explicit boundary cases cover both sides at 360 and 510 px."
+    },
+    {
+      "area": "Tanzil scope/counts",
+      "finding": "Native traversal reads the app Juz table and streams canonical verses. Juz25 covers 41:47-45:37, 246 ayahs, 2668 body words and 16 opening words; Juz26 covers46:1-51:30,195 ayahs,2612 body words and24 opening words. Python bounds use the same inclusive start/exclusive next para rule."
+    },
+    {
+      "area": "Gesture independence",
+      "finding": "Fresh Hindi callback count must increase exactly once, selected identity and tap/hold identity must match. Complete reverse taps cover both widths and collapsed/expanded layouts; independent reverse fixtures add hold coverage. The reproduced41:47 short-se regression preselects a neighbor and checks exact identity/highlights."
+    },
+    {
+      "area": "Regression preservation",
+      "finding": "All72 prior Java test methods remain, with9 additions for81 total; no Python test method was removed. The23/24 wrappers retain their own fixtures and assertions. Changed43:72 and46:16 oracles follow corrected Arabic word ownership;46:16 retains separate word17-tha and word18-wada/unse assertions."
+    },
+    {
+      "area": "Base-only fixtures",
+      "finding": "Expected base is mandatory and exact. Context/note requirements remain mandatory for the old note fixtures. Base-only fixtures allow their omission while runtime/export equality still checks all three fields. Where base equals context, full native per-word traversal checks visible gloss; differing bases must appear in notes."
+    },
+    {
+      "area": "Runtime/export parity",
+      "finding": "The new all-word gate covers all441 reviewed ayahs and compares nonempty base/context/note for singleton links and grouped members against expanded export. Singleton runtime context still intentionally comes from link gloss; source synchronization is protected by this gate, without unrelated generator behavior changes."
+    },
+    {
+      "area": "Bismillah",
+      "finding": "Existing37-41 coverage is preserved by the parameterized helper and new42-51 coverage adds10 openings/40 Arabic words, checking all four exact opening meanings plus shared Hindi particles in both layouts and widths."
+    },
+    {
+      "area": "Manifest",
+      "finding": "Only edition/audit metadata changed in builder; latest audit441/5280/40 matches the two reviewed paras and former audit metadata is retained."
+    },
+    {
+      "area": "Workflow",
+      "finding": "New review directory is included in both PR and push path filters. Existing source/tools/runtime/native filters and complete API35, content, lint, debug/release APK and AAB steps remain intact."
+    }
+  ],
+  "issues": [],
+  "validationNote": "Static independent review and test-inventory comparison; final full test/build outcomes belong to the parent ongoing verification run."
+}

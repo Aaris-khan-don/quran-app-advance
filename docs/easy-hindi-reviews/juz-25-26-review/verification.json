@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-06",
+  "baselineCommit": "baf5c01bc8aa9f0ffd1673d3ff5fe90ae997964c",
+  "scopeInputRecord": "quran-final-scope.json",
+  "runtime": "Production Android reader through Robolectric API35 native text/graphics with bundled AmiriQuran.ttf; widths360/510px, collapsed and expanded Hindi. Local Java21 compiles Java17 target; CI uses JDK17.",
+  "negativeControl": {
+    "ref": "41:47",
+    "hindi": "से",
+    "anchor": "अपने खोलों से",
+    "widthPx": 360,
+    "layout": "collapsed",
+    "expected": "Q:41:47:W:9",
+    "observedBeforeFix": "Q:41:47:W:10",
+    "result": "EXPECTED_FAILURE_REPRODUCED"
+  },
+  "fixRegression": {
+    "method": "juzTwentyFiveShortHindiTapAndHoldKeepExactTarget",
+    "widths": [
+      360,
+      510
+    ],
+    "layouts": [
+      "collapsed",
+      "expanded"
+    ],
+    "gestures": [
+      "tap",
+      "hold"
+    ],
+    "freshCallbackAndUnderlineAndHindiHighlightAndPin": "PASS"
+  },
+  "focusedNative": [
+    {
+      "juz": 25,
+      "ayahs": 246,
+      "bodyWords": 2668,
+      "openingWords": 16,
+      "hindiTargetsPerWidth": 5737,
+      "groupMemberMeanings": 64,
+      "widths": [
+        360,
+        510
+      ],
+      "collapsedAndExpanded": "PASS"
+    },
+    {
+      "juz": 26,
+      "ayahs": 195,
+      "bodyWords": 2612,
+      "openingWords": 24,
+      "hindiTargetsPerWidth": 5755,
+      "groupMemberMeanings": 55,
+      "widths": [
+        360,
+        510
+      ],
+      "collapsedAndExpanded": "PASS"
+    }
+  ],
+  "independentNative": {
+    "literalCases": 804,
+    "reverseCases": 242,
+    "freshReverseTapHoldChecksPerWidth": 992,
+    "fullNoteCases": 188,
+    "baseCases": 310,
+    "bothWidths": "PASS"
+  },
+  "openings": {
+    "surahs": [
+      42,
+      51
+    ],
+    "openingCount": 10,
+    "widthLayoutInstances": 40,
+    "arabicTaps": 160,
+    "freshHindiTapHoldChecks": 680,
+    "sharedJoHaiChecks": 160,
+    "result": "PASS"
+  },
+  "localFullSuite": {
+    "methods": 81,
+    "firstRunPasses": 80,
+    "firstRunFailures": 1,
+    "errors": 0,
+    "skips": 0,
+    "failure": "A pre-audit 46:16 literal oracle incorrectly included the separate kana auxiliary था in passive promise word18. Production selection already excluded it correctly.",
+    "correction": "Keep all old methods; assert word17 selects था alone and word18 selects shared वादा plus उनसे किया जाता, excluding था.",
+    "correctedMethod": "juzTwentyToThirtyKeepsCompleteHindiMeanings",
+    "correctedMethodRerun": {
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "independentLiteralOracles": 37
+    },
+    "finalCleanWholeSuiteGate": "GitHub reader-taps runs all81 methods from the immutable PR head, and again after merge on main."
+  },
+  "data": {
+    "hindiBuilder": "PASS:6229 authored +7 accepted Fatiha ayahs",
+    "structuralValidator": "PASS;zero pending clauses",
+    "pythonTests": 67,
+    "pythonResult": "PASS",
+    "runtimeExportAllReviewedWordParity": "PASS",
+    "gitDiffWhitespace": "PASS"
+  },
+  "requiredGitHubGates": {
+    "workflow": ".github/workflows/verify-offline-content.yml",
+    "jobs": [
+      "reader-taps",
+      "verify"
+    ],
+    "packaging": [
+      ":app:assembleDebug",
+      ":app:assembleRelease",
+      ":core:lint :app:lintDebug :app:lintRelease",
+      ":app:bundleRelease"
+    ],
+    "mergePolicy": "Require successful final-head checks, merge with expected head SHA, then verify the main push run. Exact SHA-bound CI results live in GitHub Checks and Actions."
+  },
+  "localLogSha256": {
+    "quran-baseline-tap-detailed.log": "ab7ed11347ef3aa2e204aec050a86c38954377164a5c53d5a2331032d877290a",
+    "quran-fixed-route.log": "e8c6b8a0dda89de024b80e2c6f6328c6bb6d8a1820c9023e78078a88c1e01487",
+    "quran-final-reader-tests.log": "bfd8babfdb98dc06087b993e375fba66e80b1d5ae9958887e0f6d564c59607d8",
+    "quran-final-corrected-regression.log": "e408db6916f4de2fb264294a9ecd1520c900642144f6dff9bde8b9e1e43a7054",
+    "quran-final-data-tests.log": "ce8cc6ca4aec310871d9107c1fcd93ffd446f633f64a68efd5cde7002db484cc",
+    "quran-final-hindi-build.log": "02bb376c41fb20c53f99e7e20b8a81ec51b4699569a3dfc16b220e683948bab3",
+    "quran-final-validation.log": "8aefc0e2eac2d902cb2735d6183b4ca8c0988b9952218ece1c6501c2c8005593"
+  }
+}

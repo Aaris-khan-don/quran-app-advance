@@ -1,0 +1,2596 @@
+{
+  "scope": "Juz26 part B: Al-Fath48:1–29 and Al-Hujurat49:1–18",
+  "reviewedAyahs": 47,
+  "reviewedBodyWords": 907,
+  "openingWordCount": 8,
+  "method": "Every ayah read in bounded 1–5 ayah outputs, including all expanded Arabic words and popups; canonical text streamed only for the current surah. All Hindi Al-Omari, English Saheeh and Urdu Jalandhari comparisons streamed per-surah with the corrected top-level-key helper. No all-Quran JSON was loaded. Independent literal, popup and reverse expectations were then manually authored and checked against the edited source; root owns full Android verification.",
+  "sourceBeforeSha256": {
+    "48": "60d0a0db649a8034b02a9cc26ef74cd6515ffc9a5c507198a7ccb0d119fdf1b3",
+    "49": "a8388c007c095173e344b1425cec1a18836010a2f19e3f4d808b02d54230b142"
+  },
+  "sourceAfterSha256": {
+    "48": "5421d09d2647cf0c61adce15d1374d4135e3d77a213df29ed4dbd621c008be6e",
+    "49": "cd54afeeae0cfc065705e20cde3eee45877aff3fef662ca6f8dcb5869f43d1bc"
+  },
+  "changedAyahs": 39,
+  "changedParagraphs": [
+    {
+      "ref": "48:16",
+      "before": "बदू अरबों में से पीछे रह गए लोगों से कहो, तुम लड़ाई में बहुत ताक़तवर एक कौम की ओर बुलाए जाओगे। तुम उनसे लड़ोगे या वे इस्लाम क़बूल करेंगे। तो अगर बात मानोगे, अल्लाह तुम्हें अच्छा इनाम देगा। और अगर मुँह फेरोगे जैसे पहले मुँह फेरा था, तो तुम्हें दुख देने वाली सज़ा देगा।",
+      "after": "बदू अरबों में से पीछे रह गए लोगों से कहो, तुम लड़ाई में बड़ी ताक़त रखने वाली एक कौम की ओर बुलाए जाओगे। तुम उनसे लड़ोगे या वे इस्लाम क़बूल करेंगे। तो अगर बात मानोगे, अल्लाह तुम्हें अच्छा इनाम देगा। और अगर मुँह फेरोगे जैसे पहले मुँह फेरा था, तो तुम्हें दुख देने वाली सज़ा देगा।"
+    },
+    {
+      "ref": "48:24",
+      "before": "और वही है जिसने तुम्हें उन पर बढ़त देने के बाद मक्का की घाटी में उनके हाथ तुमसे और तुम्हारे हाथ उनसे रोक दिए। और अल्लाह तुम्हारे कामों को देखने वाला है।",
+      "after": "और वही है जिसने तुम्हें उन पर जीत दिलाने के बाद मक्का की घाटी में उनके हाथ तुमसे और तुम्हारे हाथ उनसे रोक दिए। और अल्लाह तुम्हारे कामों को देखने वाला है।"
+    },
+    {
+      "ref": "48:28",
+      "before": "वही है जिसने अपने रसूल को सही राह और सच्चे दीन के साथ भेजा, ताकि उसे सारे दीनों पर ऊपर करे। और गवाह के तौर पर अल्लाह काफी है।",
+      "after": "वही है जिसने अपने रसूल को सही राह और सच्चे दीन के साथ भेजा, ताकि उसे सारे दीनों पर हावी कर दे। और गवाह के तौर पर अल्लाह काफी है।"
+    },
+    {
+      "ref": "48:29",
+      "before": "मुहम्मद अल्लाह के रसूल हैं। और जो उनके साथ हैं, इनकार करने वालों पर सख़्त हैं, आपस में रहम करने वाले। तुम उन्हें रुकू में झुके, सजदा करते देखते हो, अल्लाह की ओर से मेहरबानी और रज़ामंदी चाहते हैं। सजदे के असर से उनकी निशानी उनके चेहरों में है। तौरात में यह उनकी मिसाल है, और इंजील में उनकी मिसाल एक खेती जैसी है, जिसने अपना अंकुर निकाला, फिर उसे मज़बूत किया, फिर वह मोटी हुई, फिर अपने तनों पर सीधी खड़ी हो गई, किसानों को अच्छी लगती हुई, ताकि उनके ज़रिए इनकार करने वालों को गुस्सा दिलाए। अल्लाह ने उनमें से जो ईमान लाए और नेक काम किए, उनसे माफ़ी और बहुत बड़े इनाम का वादा किया है।",
+      "after": "मुहम्मद अल्लाह के रसूल हैं। और जो उनके साथ हैं, इनकार करने वालों पर सख़्त हैं, आपस में रहम करने वाले। तुम उन्हें रुकू में झुके, सजदा करते देखते हो, अल्लाह की ओर से मेहरबानी और रज़ामंदी चाहते हैं। सजदे के असर से उनकी निशानी उनके चेहरों में है। तौरात में यह उनकी मिसाल है, और इंजील में उनकी मिसाल एक पौधे जैसी है, जिसने अपना अंकुर निकाला, फिर उसे मज़बूत किया, फिर वह मोटा हुआ, फिर अपने तनों पर सीधा खड़ा हो गया, किसानों को अच्छा लगता हुआ, ताकि उनके ज़रिए इनकार करने वालों को गुस्सा दिलाए। अल्लाह ने उनमें से जो ईमान लाए और नेक काम किए, उनसे माफ़ी और बहुत बड़े इनाम का वादा किया है।"
+    },
+    {
+      "ref": "49:14",
+      "before": "बदू अरबों ने कहा, “हम ईमान लाए।” कह दो, “तुम ईमान नहीं लाए; लेकिन कहो, ‘हम इस्लाम क़बूल कर चुके हैं।’ और अभी ईमान तुम्हारे दिलों में दाखिल नहीं हुआ। और अगर अल्लाह और उसके रसूल की बात मानोगे, तो अल्लाह तुम्हारे लिए तुम्हारे कामों में से कुछ भी कम नहीं करेगा। बेशक अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।”",
+      "after": "बदू अरबों ने कहा, “हम ईमान लाए।” कह दो, “तुम ईमान नहीं लाए; लेकिन कहो, ‘हम इस्लाम क़बूल कर चुके हैं।’ और अभी ईमान तुम्हारे दिलों में दाखिल नहीं हुआ। और अगर अल्लाह और उसके रसूल की बात मानोगे, तो अल्लाह तुम्हारे कामों के बदले में कुछ भी कम नहीं करेगा। बेशक अल्लाह बहुत माफ़ करने वाला, बहुत रहम करने वाला है।”"
+    }
+  ],
+  "review": [
+    {
+      "ref": "48:1",
+      "bodyWordCount": 5,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "reviewed_no_correction_needed",
+      "conclusion": "Explicit emphasis, opening victory and clarity, and the introductory Bismillah/body split are sound."
+    },
+    {
+      "ref": "48:2",
+      "bodyWordCount": 15,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split wa-ma/taakhkhara into conjunction-relative and later; retained ma-taqaddama and min-dhanbika now teach each member separately."
+    },
+    {
+      "ref": "48:3",
+      "bodyWordCount": 4,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "reviewed_no_correction_needed",
+      "conclusion": "Support verb and cognate help noun remain distinct; strong support preserves the optative purpose from preceding ayah."
+    },
+    {
+      "ref": "48:4",
+      "bodyWordCount": 19,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "reviewed_no_correction_needed",
+      "conclusion": "Tranquillity, increase of faith, divine armies and knowledge/wisdom all agree with Arabic and comparison editions."
+    },
+    {
+      "ref": "48:5",
+      "bodyWordCount": 19,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split flowing/below/from/rivers into four precise owners; preserve relative-pronoun explanation."
+    },
+    {
+      "ref": "48:6",
+      "bodyWordCount": 21,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Own implicit relative जो; correct about-God preposition popup; split bad/encircling-misfortune/upon-them and explain the idiom."
+    },
+    {
+      "ref": "48:7",
+      "bodyWordCount": 8,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "reviewed_no_correction_needed",
+      "conclusion": "Armies of heavens/earth and mighty/wise descriptions are complete, with separate ownership."
+    },
+    {
+      "ref": "48:8",
+      "bodyWordCount": 5,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Attach role-forming बनाकर to the sending predicate so it does not appear to belong only to the final role."
+    },
+    {
+      "ref": "48:9",
+      "bodyWordCount": 8,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Route the shared faith preposition पर primarily to explicit bi-Allah, with the coordinated messenger noun also sharing it. Own the explicitly resolved Allah pronoun by tusabbihuhu and preserve the documented pronoun distinction."
+    },
+    {
+      "ref": "48:10",
+      "bodyWordCount": 25,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split promise relative, promise verb and upon-it relation; explain self-directed harm rather than a physical ऊपर meaning."
+    },
+    {
+      "ref": "48:11",
+      "bodyWordCount": 37,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Separate your-doing from bi-ma relation; disambiguate relative ma and the who-can-avail-against-God construction."
+    },
+    {
+      "ref": "48:12",
+      "bodyWordCount": 20,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "reviewed_no_correction_needed",
+      "conclusion": "Never-return negation, apparent attractiveness of the assumption, evil thought and ruined-people conclusion are accurate."
+    },
+    {
+      "ref": "48:13",
+      "bodyWordCount": 9,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Route the shared faith preposition पर primarily to explicit bi-Allah, with the coordinated messenger noun also sharing it."
+    },
+    {
+      "ref": "48:14",
+      "bodyWordCount": 14,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "reviewed_no_correction_needed",
+      "conclusion": "Sovereignty, whom-He-wills alternatives and forgiving/merciful close preserve Arabic syntax and meaning."
+    },
+    {
+      "ref": "48:15",
+      "bodyWordCount": 31,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split the restrictive negation/understanding/exception/quantity; reserve past थे to kanu; give each retained purpose and min-qabl member its own note."
+    },
+    {
+      "ref": "48:16",
+      "bodyWordCount": 28,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Smooth and split owners/military strength/intensity; own the conditional result and separately explain retained min-qabl."
+    },
+    {
+      "ref": "48:17",
+      "bodyWordCount": 27,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Own nominal-predicate auxiliaries and the resolved divine subject; split all four river words."
+    },
+    {
+      "ref": "48:18",
+      "bodyWordCount": 19,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Correct local relation for رضى عن and clarify near-in-time victory and relative ma."
+    },
+    {
+      "ref": "48:19",
+      "bodyWordCount": 7,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "reviewed_no_correction_needed",
+      "conclusion": "Many gains, their taking and mighty/wise close are accurate; no correction needed."
+    },
+    {
+      "ref": "48:20",
+      "bodyWordCount": 18,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Own the descriptive relative and explicit purpose completion; explain restraining hands idiom."
+    },
+    {
+      "ref": "48:21",
+      "bodyWordCount": 14,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split negation/ability/upon-them; own the carried-over booty noun and explain divine encompassing."
+    },
+    {
+      "ref": "48:22",
+      "bodyWordCount": 12,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Own conditional तो and explain turn-backs idiom with distinct literal noun."
+    },
+    {
+      "ref": "48:23",
+      "bodyWordCount": 12,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split clearly separable पहले/से rather than keeping a phrase group."
+    },
+    {
+      "ref": "48:24",
+      "bodyWordCount": 19,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Clarify victory rather than vague advantage; isolate nominalizing an, retain explained min-after fusion, split bi-ma/work, and explain geographical batn."
+    },
+    {
+      "ref": "48:25",
+      "bodyWordCount": 40,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split sacred-mosque adjective, prevented/reach/destination, negation/knowing and relative/disbelieving; give explicit heads and nonliteral notes to all conditional/purpose completions; explain both ignorance-idiom members."
+    },
+    {
+      "ref": "48:26",
+      "bodyWordCount": 28,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Move knowledge relation को to explicit bi-kulli; explain hamiyyah as arrogant partisan obstinacy."
+    },
+    {
+      "ref": "48:27",
+      "bodyWordCount": 28,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split sacred-mosque words and from-before-that; own conditional तो; move indefinite एक to victory noun; clarify near-in-time and relative ma."
+    },
+    {
+      "ref": "48:28",
+      "bodyWordCount": 14,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Replace awkward physical ऊपर with prevail; restore explicit bi ownership for के साथ; correct bi-Allah popup in sufficient-as-witness construction."
+    },
+    {
+      "ref": "48:29",
+      "bodyWordCount": 54,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Use a plant with consistent Hindi gender instead of thick/female farming; own implicit relative and explain stem rather than market homograph."
+    },
+    {
+      "ref": "49:1",
+      "bodyWordCount": 15,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split the believer address into faith verb and addressed people; retain each literal meaning. Keep genuine bayna-yaday idiom but explain both words and the no-preempting context individually."
+    },
+    {
+      "ref": "49:2",
+      "bodyWordCount": 22,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split the believer address into faith verb and addressed people; retain each literal meaning. Share only ऊँची with raising verb, keep comparative से on fawq, and explain lest rather than bare कि."
+    },
+    {
+      "ref": "49:3",
+      "bodyWordCount": 17,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split fused जिनके so relative जिन and possessive के select their precise Arabic tokens."
+    },
+    {
+      "ref": "49:4",
+      "bodyWordCount": 9,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split outside/from and explain local chamber context."
+    },
+    {
+      "ref": "49:5",
+      "bodyWordCount": 12,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Own conditional result तो by la-kana."
+    },
+    {
+      "ref": "49:6",
+      "bodyWordCount": 17,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split the believer address into faith verb and addressed people; retain each literal meaning. Clarify investigative condition, lest clause and relative ma without changing the instruction."
+    },
+    {
+      "ref": "49:7",
+      "bodyWordCount": 28,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split quantity/partitive/matters instead of assigning the whole phrase to each word."
+    },
+    {
+      "ref": "49:8",
+      "bodyWordCount": 7,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Own the nominal-predicate है jointly by bounty and favor rather than leaving it untappable."
+    },
+    {
+      "ref": "49:9",
+      "bodyWordCount": 30,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "reviewed_no_correction_needed",
+      "conclusion": "Both conditional stages, oppressive party, return-until boundary and just reconciliation are preserved word by word."
+    },
+    {
+      "ref": "49:10",
+      "bodyWordCount": 10,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Distinguish restrictive innama from an unrelated conditional तो."
+    },
+    {
+      "ref": "49:11",
+      "bodyWordCount": 39,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split the believer address into faith verb and addressed people; retain each literal meaning. Connect repeated women-clause mockery to actual yas-khar through one source clause and explicit ellipsis note; fix verb-specific min gloss and move emphatic ही to hum."
+    },
+    {
+      "ref": "49:12",
+      "bodyWordCount": 31,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split the believer address into faith verb and addressed people; retain each literal meaning. Split quantity/partitive/assumptions and distinguish the two Hindi से: partitive min versus avoidance verb relation."
+    },
+    {
+      "ref": "49:13",
+      "bodyWordCount": 20,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split making/peoples/tribes and explain ethical God-consciousness without hereditary ranking."
+    },
+    {
+      "ref": "49:14",
+      "bodyWordCount": 27,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Make the already-documented reward sense explicit in natural Hindi, eliminate repeated तुम्हारे, and own conditional/resolved-subject words with an honest contextual-expansion note."
+    },
+    {
+      "ref": "49:15",
+      "bodyWordCount": 18,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Route the shared faith preposition पर primarily to explicit bi-Allah, with the coordinated messenger noun also sharing it. Distinguish restrictive innama from an unrelated conditional तो. Route shared instrumental से primarily to explicit bi-amwal, preserving its scope over lives too."
+    },
+    {
+      "ref": "49:16",
+      "bodyWordCount": 16,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Disambiguate relative ma and acquaint-God rhetorical question; move को from thing noun to explicit bi-kulli."
+    },
+    {
+      "ref": "49:17",
+      "bodyWordCount": 19,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Restore first-person suffix in alayya popup and explain present conditional kuntum without false past tense."
+    },
+    {
+      "ref": "49:18",
+      "bodyWordCount": 10,
+      "reviewed": "Canonical Arabic, entire Hindi sentence, every Arabic word/base/context/note/link, nearby context, and all three stored comparison editions",
+      "status": "corrected",
+      "conclusion": "Split your-doing from bi-ma object relation instead of highlighting the whole phrase for both."
+    }
+  ],
+  "literalCases": [
+    {
+      "ref": "48:2",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "पहले और बाद के गुनाह",
+          "text": "और"
+        },
+        {
+          "anchor": "पहले और बाद के गुनाह",
+          "text": "के"
+        }
+      ]
+    },
+    {
+      "ref": "48:2",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "पहले और बाद के गुनाह",
+          "text": "बाद"
+        }
+      ]
+    },
+    {
+      "ref": "48:5",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "जिनके नीचे से नहरें बहती हैं",
+          "text": "बहती हैं"
+        }
+      ]
+    },
+    {
+      "ref": "48:5",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "नीचे से नहरें",
+          "text": "से"
+        }
+      ]
+    },
+    {
+      "ref": "48:5",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "जिनके नीचे से नहरें",
+          "text": "जिनके नीचे"
+        }
+      ]
+    },
+    {
+      "ref": "48:5",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "जिनके नीचे से नहरें",
+          "text": "नहरें"
+        }
+      ]
+    },
+    {
+      "ref": "48:6",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "जो अल्लाह के बारे में बुरा गुमान रखते हैं",
+          "text": "जो"
+        },
+        {
+          "anchor": "जो अल्लाह के बारे में बुरा गुमान रखते हैं",
+          "text": "रखते हैं"
+        }
+      ]
+    },
+    {
+      "ref": "48:6",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "जो अल्लाह के बारे में बुरा गुमान रखते हैं",
+          "text": "अल्लाह के बारे में"
+        }
+      ]
+    },
+    {
+      "ref": "48:6",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "बुरी मुसीबत उन्हीं को घेरेगी",
+          "text": "उन्हीं को"
+        }
+      ]
+    },
+    {
+      "ref": "48:6",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "बुरी मुसीबत उन्हीं को घेरेगी",
+          "text": "मुसीबत"
+        },
+        {
+          "anchor": "बुरी मुसीबत उन्हीं को घेरेगी",
+          "text": "घेरेगी"
+        }
+      ]
+    },
+    {
+      "ref": "48:6",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "बुरी मुसीबत उन्हीं को घेरेगी",
+          "text": "बुरी"
+        }
+      ]
+    },
+    {
+      "ref": "48:8",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "बेशक हमने तुम्हें गवाह",
+          "text": "तुम्हें"
+        },
+        {
+          "anchor": "खबरदार करने वाला बनाकर भेजा है",
+          "text": "बनाकर भेजा है"
+        }
+      ]
+    },
+    {
+      "ref": "48:9",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "ताकि तुम अल्लाह और उसके रसूल पर ईमान लाओ",
+          "text": "अल्लाह"
+        },
+        {
+          "anchor": "उसके रसूल पर ईमान लाओ",
+          "text": "पर"
+        }
+      ]
+    },
+    {
+      "ref": "48:9",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "अल्लाह और उसके रसूल पर ईमान लाओ",
+          "text": "और उसके रसूल पर"
+        }
+      ]
+    },
+    {
+      "ref": "48:9",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "और सुबह",
+          "text": "और"
+        },
+        {
+          "anchor": "और सुबह और शाम अल्लाह की पाकी बयान करो",
+          "text": "अल्लाह की पाकी बयान करो"
+        }
+      ]
+    },
+    {
+      "ref": "48:10",
+      "word": 19,
+      "pieces": [
+        {
+          "anchor": "और जो उस बात को पूरा करे जिसके बारे में",
+          "text": "उस बात को"
+        },
+        {
+          "anchor": "पूरा करे जिसके बारे में",
+          "text": "जिस"
+        }
+      ]
+    },
+    {
+      "ref": "48:10",
+      "word": 20,
+      "pieces": [
+        {
+          "anchor": "अल्लाह से वादा किया है",
+          "text": "वादा किया है"
+        }
+      ]
+    },
+    {
+      "ref": "48:10",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "जिसके बारे में अल्लाह से",
+          "text": "के बारे में"
+        }
+      ]
+    },
+    {
+      "ref": "48:11",
+      "word": 35,
+      "pieces": [
+        {
+          "anchor": "अल्लाह तुम्हारे कामों की पूरी खबर रखने वाला है",
+          "text": "की"
+        }
+      ]
+    },
+    {
+      "ref": "48:11",
+      "word": 36,
+      "pieces": [
+        {
+          "anchor": "अल्लाह तुम्हारे कामों की पूरी खबर रखने वाला है",
+          "text": "तुम्हारे कामों"
+        }
+      ]
+    },
+    {
+      "ref": "48:13",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "अल्लाह और उसके रसूल पर ईमान",
+          "text": "अल्लाह"
+        },
+        {
+          "anchor": "उसके रसूल पर ईमान",
+          "text": "पर"
+        }
+      ]
+    },
+    {
+      "ref": "48:15",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "हमें इजाज़त दो कि तुम्हारे साथ चलें",
+          "text": "कि तुम्हारे साथ चलें"
+        }
+      ]
+    },
+    {
+      "ref": "48:15",
+      "word": 27,
+      "pieces": [
+        {
+          "anchor": "वे बहुत कम ही समझते थे",
+          "text": "वे"
+        },
+        {
+          "anchor": "वे बहुत कम ही समझते थे",
+          "text": "थे"
+        }
+      ]
+    },
+    {
+      "ref": "48:15",
+      "word": 28,
+      "pieces": [
+        {
+          "anchor": "वे बहुत कम ही समझते थे",
+          "text": "ही"
+        }
+      ]
+    },
+    {
+      "ref": "48:15",
+      "word": 29,
+      "pieces": [
+        {
+          "anchor": "वे बहुत कम ही समझते थे",
+          "text": "वे"
+        },
+        {
+          "anchor": "वे बहुत कम ही समझते थे",
+          "text": "समझते"
+        }
+      ]
+    },
+    {
+      "ref": "48:15",
+      "word": 30,
+      "pieces": [
+        {
+          "anchor": "वे बहुत कम ही समझते थे",
+          "text": "ही"
+        }
+      ]
+    },
+    {
+      "ref": "48:15",
+      "word": 31,
+      "pieces": [
+        {
+          "anchor": "वे बहुत कम ही समझते थे",
+          "text": "बहुत कम"
+        }
+      ]
+    },
+    {
+      "ref": "48:16",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "लड़ाई में बड़ी ताक़त रखने वाली एक कौम",
+          "text": "रखने वाली"
+        }
+      ]
+    },
+    {
+      "ref": "48:16",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "लड़ाई में बड़ी ताक़त रखने वाली एक कौम",
+          "text": "लड़ाई में"
+        },
+        {
+          "anchor": "लड़ाई में बड़ी ताक़त रखने वाली एक कौम",
+          "text": "ताक़त"
+        }
+      ]
+    },
+    {
+      "ref": "48:16",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "लड़ाई में बड़ी ताक़त रखने वाली एक कौम",
+          "text": "बड़ी"
+        }
+      ]
+    },
+    {
+      "ref": "48:16",
+      "word": 26,
+      "pieces": [
+        {
+          "anchor": "तो तुम्हें दुख देने वाली सज़ा देगा",
+          "text": "तो तुम्हें"
+        },
+        {
+          "anchor": "तो तुम्हें दुख देने वाली सज़ा देगा",
+          "text": "देगा"
+        }
+      ]
+    },
+    {
+      "ref": "48:17",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "लँगड़े पर कोई गुनाह है",
+          "text": "कोई गुनाह है"
+        }
+      ]
+    },
+    {
+      "ref": "48:17",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "बीमार पर कोई गुनाह है",
+          "text": "कोई गुनाह है"
+        }
+      ]
+    },
+    {
+      "ref": "48:17",
+      "word": 17,
+      "pieces": [
+        {
+          "anchor": "बात मानेगा, अल्लाह उसे बाग़ों में दाखिल करेगा",
+          "text": "अल्लाह उसे"
+        },
+        {
+          "anchor": "बात मानेगा, अल्लाह उसे बाग़ों में दाखिल करेगा",
+          "text": "दाखिल करेगा"
+        }
+      ]
+    },
+    {
+      "ref": "48:17",
+      "word": 20,
+      "pieces": [
+        {
+          "anchor": "जिनके नीचे से नहरें बहती हैं",
+          "text": "से"
+        }
+      ]
+    },
+    {
+      "ref": "48:17",
+      "word": 22,
+      "pieces": [
+        {
+          "anchor": "जिनके नीचे से नहरें बहती हैं",
+          "text": "नहरें"
+        }
+      ]
+    },
+    {
+      "ref": "48:18",
+      "word": 19,
+      "pieces": [
+        {
+          "anchor": "नज़दीक की जीत दी",
+          "text": "नज़दीक की"
+        }
+      ]
+    },
+    {
+      "ref": "48:20",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "वादा किया जो तुम लोगे",
+          "text": "जो तुम लोगे"
+        }
+      ]
+    },
+    {
+      "ref": "48:20",
+      "word": 13,
+      "pieces": [
+        {
+          "anchor": "और यह इसलिए हुआ ताकि यह ईमान वालों के लिए निशानी हो",
+          "text": "और यह इसलिए हुआ ताकि यह"
+        },
+        {
+          "anchor": "ईमान वालों के लिए निशानी हो",
+          "text": "हो"
+        }
+      ]
+    },
+    {
+      "ref": "48:21",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "और दूसरी भी ग़नीमतें हैं",
+          "text": "और दूसरी भी ग़नीमतें हैं"
+        }
+      ]
+    },
+    {
+      "ref": "48:21",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "जिन पर तुम्हारा बस नहीं चला",
+          "text": "नहीं"
+        }
+      ]
+    },
+    {
+      "ref": "48:21",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "जिन पर तुम्हारा बस नहीं चला",
+          "text": "तुम्हारा बस"
+        },
+        {
+          "anchor": "जिन पर तुम्हारा बस नहीं चला",
+          "text": "चला"
+        }
+      ]
+    },
+    {
+      "ref": "48:21",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "जिन पर तुम्हारा बस नहीं चला",
+          "text": "जिन पर"
+        }
+      ]
+    },
+    {
+      "ref": "48:22",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "तो पीठ फेर देते",
+          "text": "तो"
+        },
+        {
+          "anchor": "तो पीठ फेर देते",
+          "text": "फेर देते"
+        }
+      ]
+    },
+    {
+      "ref": "48:23",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "जो पहले से ही चला आया है",
+          "text": "से"
+        }
+      ]
+    },
+    {
+      "ref": "48:23",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "जो पहले से ही चला आया है",
+          "text": "पहले"
+        }
+      ]
+    },
+    {
+      "ref": "48:24",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "तुम्हें उन पर जीत दिलाने के बाद",
+          "text": "जीत दिलाने"
+        }
+      ]
+    },
+    {
+      "ref": "48:24",
+      "word": 13,
+      "pieces": [
+        {
+          "anchor": "तुम्हें उन पर जीत दिलाने के बाद",
+          "text": "तुम्हें"
+        },
+        {
+          "anchor": "तुम्हें उन पर जीत दिलाने के बाद",
+          "text": "जीत दिलाने"
+        }
+      ]
+    },
+    {
+      "ref": "48:24",
+      "word": 17,
+      "pieces": [
+        {
+          "anchor": "अल्लाह तुम्हारे कामों को देखने वाला है",
+          "text": "को"
+        }
+      ]
+    },
+    {
+      "ref": "48:24",
+      "word": 18,
+      "pieces": [
+        {
+          "anchor": "अल्लाह तुम्हारे कामों को देखने वाला है",
+          "text": "तुम्हारे कामों"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "मस्जिदे-हराम से रोका",
+          "text": "मस्जिदे"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "मस्जिदे-हराम से रोका",
+          "text": "हराम"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "उनकी तय जगह तक पहुँचने से रोके रखा",
+          "text": "से रोके रखा"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "उनकी तय जगह तक पहुँचने से रोके रखा",
+          "text": "पहुँचने"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "उनकी तय जगह तक पहुँचने से रोके रखा",
+          "text": "तक पहुँचने"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "उनकी तय जगह तक पहुँचने से रोके रखा",
+          "text": "उनकी तय जगह"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 13,
+      "pieces": [
+        {
+          "anchor": "और अगर ईमान वाले मर्द",
+          "text": "और अगर"
+        },
+        {
+          "anchor": "औरतें न होते",
+          "text": "न होते"
+        },
+        {
+          "anchor": "और यह डर न होता कि",
+          "text": "और यह डर न होता"
+        },
+        {
+          "anchor": "तो तुम्हें लड़ाई से न रोका जाता",
+          "text": "तो तुम्हें लड़ाई से न रोका जाता"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 18,
+      "pieces": [
+        {
+          "anchor": "जिन्हें तुम जानते नहीं थे",
+          "text": "नहीं थे"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 19,
+      "pieces": [
+        {
+          "anchor": "जिन्हें तुम जानते नहीं थे",
+          "text": "जिन्हें तुम जानते"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 27,
+      "pieces": [
+        {
+          "anchor": "रोका इसलिए गया ताकि अल्लाह",
+          "text": "रोका इसलिए गया ताकि"
+        },
+        {
+          "anchor": "अपनी रहमत में दाखिल करे",
+          "text": "दाखिल करे"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 36,
+      "pieces": [
+        {
+          "anchor": "उनमें से इनकार करने वालों को",
+          "text": "वालों को"
+        }
+      ]
+    },
+    {
+      "ref": "48:25",
+      "word": 37,
+      "pieces": [
+        {
+          "anchor": "उनमें से इनकार करने वालों को",
+          "text": "इनकार करने"
+        }
+      ]
+    },
+    {
+      "ref": "48:26",
+      "word": 26,
+      "pieces": [
+        {
+          "anchor": "अल्लाह हर चीज़ को खूब जानने वाला है",
+          "text": "हर"
+        },
+        {
+          "anchor": "अल्लाह हर चीज़ को खूब जानने वाला है",
+          "text": "को"
+        }
+      ]
+    },
+    {
+      "ref": "48:26",
+      "word": 27,
+      "pieces": [
+        {
+          "anchor": "अल्लाह हर चीज़ को खूब जानने वाला है",
+          "text": "चीज़"
+        }
+      ]
+    },
+    {
+      "ref": "48:27",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "चाहा, तो तुम अमन के साथ",
+          "text": "तो तुम"
+        },
+        {
+          "anchor": "मस्जिदे-हराम में ज़रूर दाखिल होगे",
+          "text": "ज़रूर दाखिल होगे"
+        }
+      ]
+    },
+    {
+      "ref": "48:27",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "मस्जिदे-हराम में ज़रूर",
+          "text": "मस्जिदे"
+        },
+        {
+          "anchor": "मस्जिदे-हराम में ज़रूर",
+          "text": "में"
+        }
+      ]
+    },
+    {
+      "ref": "48:27",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "मस्जिदे-हराम में ज़रूर",
+          "text": "हराम"
+        }
+      ]
+    },
+    {
+      "ref": "48:27",
+      "word": 24,
+      "pieces": [
+        {
+          "anchor": "उससे पहले एक नज़दीक की जीत",
+          "text": "से"
+        }
+      ]
+    },
+    {
+      "ref": "48:27",
+      "word": 25,
+      "pieces": [
+        {
+          "anchor": "उससे पहले एक नज़दीक की जीत",
+          "text": "पहले"
+        }
+      ]
+    },
+    {
+      "ref": "48:27",
+      "word": 26,
+      "pieces": [
+        {
+          "anchor": "उससे पहले एक नज़दीक की जीत",
+          "text": "उस"
+        }
+      ]
+    },
+    {
+      "ref": "48:27",
+      "word": 27,
+      "pieces": [
+        {
+          "anchor": "उससे पहले एक नज़दीक की जीत",
+          "text": "एक"
+        },
+        {
+          "anchor": "उससे पहले एक नज़दीक की जीत",
+          "text": "जीत"
+        }
+      ]
+    },
+    {
+      "ref": "48:28",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "सही राह और सच्चे दीन के साथ",
+          "text": "सही राह"
+        },
+        {
+          "anchor": "सही राह और सच्चे दीन के साथ",
+          "text": "के साथ"
+        }
+      ]
+    },
+    {
+      "ref": "48:28",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "सही राह और सच्चे दीन के साथ",
+          "text": "और"
+        },
+        {
+          "anchor": "सही राह और सच्चे दीन के साथ",
+          "text": "दीन के साथ"
+        }
+      ]
+    },
+    {
+      "ref": "48:28",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "ताकि उसे सारे दीनों पर हावी कर दे",
+          "text": "ताकि उसे"
+        },
+        {
+          "anchor": "ताकि उसे सारे दीनों पर हावी कर दे",
+          "text": "हावी कर दे"
+        }
+      ]
+    },
+    {
+      "ref": "48:28",
+      "word": 13,
+      "pieces": [
+        {
+          "anchor": "गवाह के तौर पर अल्लाह काफी है",
+          "text": "अल्लाह"
+        }
+      ]
+    },
+    {
+      "ref": "48:29",
+      "word": 32,
+      "pieces": [
+        {
+          "anchor": "उनकी मिसाल एक पौधे जैसी है",
+          "text": "एक पौधे जैसी है"
+        }
+      ]
+    },
+    {
+      "ref": "48:29",
+      "word": 33,
+      "pieces": [
+        {
+          "anchor": "जिसने अपना अंकुर निकाला",
+          "text": "जिसने"
+        },
+        {
+          "anchor": "जिसने अपना अंकुर निकाला",
+          "text": "निकाला"
+        }
+      ]
+    },
+    {
+      "ref": "48:29",
+      "word": 36,
+      "pieces": [
+        {
+          "anchor": "फिर वह मोटा हुआ",
+          "text": "फिर वह मोटा हुआ"
+        }
+      ]
+    },
+    {
+      "ref": "48:29",
+      "word": 37,
+      "pieces": [
+        {
+          "anchor": "फिर अपने तनों पर सीधा खड़ा हो गया",
+          "text": "फिर"
+        },
+        {
+          "anchor": "फिर अपने तनों पर सीधा खड़ा हो गया",
+          "text": "सीधा खड़ा हो गया"
+        }
+      ]
+    },
+    {
+      "ref": "49:1",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "ऐ ईमान लाने वालो",
+          "text": "वालो"
+        }
+      ]
+    },
+    {
+      "ref": "49:1",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "ऐ ईमान लाने वालो",
+          "text": "ईमान लाने"
+        }
+      ]
+    },
+    {
+      "ref": "49:2",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "आवाज़ से ऊँची मत करो",
+          "text": "ऊँची"
+        },
+        {
+          "anchor": "आवाज़ से ऊँची मत करो",
+          "text": "करो"
+        }
+      ]
+    },
+    {
+      "ref": "49:2",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "आवाज़ से ऊँची मत करो",
+          "text": "से ऊँची"
+        }
+      ]
+    },
+    {
+      "ref": "49:2",
+      "word": 17,
+      "pieces": [
+        {
+          "anchor": "कहीं ऐसा न हो कि तुम्हारे काम",
+          "text": "कहीं ऐसा न हो कि"
+        }
+      ]
+    },
+    {
+      "ref": "49:3",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "यही वे हैं जिनके दिलों को",
+          "text": "वे हैं जिन"
+        }
+      ]
+    },
+    {
+      "ref": "49:3",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "जिनके दिलों को अल्लाह ने",
+          "text": "के दिलों को"
+        }
+      ]
+    },
+    {
+      "ref": "49:4",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "कमरों के बाहर से तुम्हें",
+          "text": "से"
+        }
+      ]
+    },
+    {
+      "ref": "49:4",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "कमरों के बाहर से तुम्हें",
+          "text": "के बाहर"
+        }
+      ]
+    },
+    {
+      "ref": "49:5",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "तो उनके लिए बेहतर होता",
+          "text": "तो"
+        },
+        {
+          "anchor": "तो उनके लिए बेहतर होता",
+          "text": "होता"
+        }
+      ]
+    },
+    {
+      "ref": "49:6",
+      "word": 2,
+      "pieces": [
+        {
+          "anchor": "ऐ ईमान लाने वालो",
+          "text": "वालो"
+        }
+      ]
+    },
+    {
+      "ref": "49:6",
+      "word": 3,
+      "pieces": [
+        {
+          "anchor": "ऐ ईमान लाने वालो",
+          "text": "ईमान लाने"
+        }
+      ]
+    },
+    {
+      "ref": "49:7",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "बहुत से मामलों में तुम्हारी",
+          "text": "बहुत"
+        }
+      ]
+    },
+    {
+      "ref": "49:7",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "बहुत से मामलों में तुम्हारी",
+          "text": "से"
+        }
+      ]
+    },
+    {
+      "ref": "49:7",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "बहुत से मामलों में तुम्हारी",
+          "text": "मामलों"
+        }
+      ]
+    },
+    {
+      "ref": "49:8",
+      "word": 1,
+      "pieces": [
+        {
+          "anchor": "मेहरबानी और नेमत है",
+          "text": "मेहरबानी"
+        },
+        {
+          "anchor": "मेहरबानी और नेमत है",
+          "text": "है"
+        }
+      ]
+    },
+    {
+      "ref": "49:8",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "मेहरबानी और नेमत है",
+          "text": "और नेमत है"
+        }
+      ]
+    },
+    {
+      "ref": "49:11",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "दूसरे दल का मज़ाक़ न उड़ाए",
+          "text": "मज़ाक़"
+        },
+        {
+          "anchor": "दूसरे दल का मज़ाक़ न उड़ाए",
+          "text": "उड़ाए"
+        },
+        {
+          "anchor": "दूसरी औरतों का मज़ाक़ उड़ाएँ",
+          "text": "मज़ाक़ उड़ाएँ"
+        }
+      ]
+    },
+    {
+      "ref": "49:11",
+      "word": 38,
+      "pieces": [
+        {
+          "anchor": "तो ऐसे लोग ही ज़ुल्म करने वाले हैं",
+          "text": "ही"
+        },
+        {
+          "anchor": "तो ऐसे लोग ही ज़ुल्म करने वाले हैं",
+          "text": "हैं"
+        }
+      ]
+    },
+    {
+      "ref": "49:12",
+      "word": 4,
+      "pieces": [
+        {
+          "anchor": "बहुत से गुमानों से बचो",
+          "text": "से बचो"
+        }
+      ]
+    },
+    {
+      "ref": "49:12",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "बहुत से गुमानों से बचो",
+          "text": "बहुत"
+        }
+      ]
+    },
+    {
+      "ref": "49:12",
+      "word": 6,
+      "pieces": [
+        {
+          "anchor": "बहुत से गुमानों",
+          "text": "से"
+        }
+      ]
+    },
+    {
+      "ref": "49:12",
+      "word": 7,
+      "pieces": [
+        {
+          "anchor": "बहुत से गुमानों से बचो",
+          "text": "गुमानों"
+        }
+      ]
+    },
+    {
+      "ref": "49:13",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "और तुम्हारी कौमें और क़बीले बनाए",
+          "text": "और तुम्हारी"
+        },
+        {
+          "anchor": "और तुम्हारी कौमें और क़बीले बनाए",
+          "text": "बनाए"
+        }
+      ]
+    },
+    {
+      "ref": "49:13",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "और तुम्हारी कौमें और क़बीले बनाए",
+          "text": "कौमें"
+        }
+      ]
+    },
+    {
+      "ref": "49:13",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "और तुम्हारी कौमें और क़बीले बनाए",
+          "text": "और क़बीले"
+        }
+      ]
+    },
+    {
+      "ref": "49:14",
+      "word": 20,
+      "pieces": [
+        {
+          "anchor": "तो अल्लाह तुम्हारे कामों के बदले में कुछ भी कम नहीं करेगा",
+          "text": "तो अल्लाह"
+        },
+        {
+          "anchor": "कुछ भी कम नहीं करेगा",
+          "text": "कम"
+        },
+        {
+          "anchor": "कुछ भी कम नहीं करेगा",
+          "text": "करेगा"
+        }
+      ]
+    },
+    {
+      "ref": "49:14",
+      "word": 21,
+      "pieces": [
+        {
+          "anchor": "कामों के बदले में कुछ भी",
+          "text": "में"
+        }
+      ]
+    },
+    {
+      "ref": "49:14",
+      "word": 22,
+      "pieces": [
+        {
+          "anchor": "तुम्हारे कामों के बदले में कुछ भी",
+          "text": "तुम्हारे कामों के बदले"
+        }
+      ]
+    },
+    {
+      "ref": "49:15",
+      "word": 5,
+      "pieces": [
+        {
+          "anchor": "अल्लाह और उसके रसूल पर ईमान लाए",
+          "text": "अल्लाह"
+        },
+        {
+          "anchor": "उसके रसूल पर ईमान लाए",
+          "text": "पर"
+        }
+      ]
+    },
+    {
+      "ref": "49:15",
+      "word": 11,
+      "pieces": [
+        {
+          "anchor": "अपने माल और अपनी जानों से अल्लाह",
+          "text": "अपने माल"
+        },
+        {
+          "anchor": "अपनी जानों से अल्लाह",
+          "text": "से"
+        }
+      ]
+    },
+    {
+      "ref": "49:15",
+      "word": 12,
+      "pieces": [
+        {
+          "anchor": "अपने माल और अपनी जानों से अल्लाह",
+          "text": "और अपनी जानों से"
+        }
+      ]
+    },
+    {
+      "ref": "49:16",
+      "word": 14,
+      "pieces": [
+        {
+          "anchor": "अल्लाह हर चीज़ को खूब जानने वाला है",
+          "text": "हर"
+        },
+        {
+          "anchor": "अल्लाह हर चीज़ को खूब जानने वाला है",
+          "text": "को"
+        }
+      ]
+    },
+    {
+      "ref": "49:16",
+      "word": 15,
+      "pieces": [
+        {
+          "anchor": "अल्लाह हर चीज़ को खूब जानने वाला है",
+          "text": "चीज़"
+        }
+      ]
+    },
+    {
+      "ref": "49:17",
+      "word": 8,
+      "pieces": [
+        {
+          "anchor": "अपने इस्लाम लाने का मुझ पर एहसान",
+          "text": "मुझ पर"
+        }
+      ]
+    },
+    {
+      "ref": "49:18",
+      "word": 9,
+      "pieces": [
+        {
+          "anchor": "अल्लाह तुम्हारे कामों को देखने वाला है",
+          "text": "को"
+        }
+      ]
+    },
+    {
+      "ref": "49:18",
+      "word": 10,
+      "pieces": [
+        {
+          "anchor": "अल्लाह तुम्हारे कामों को देखने वाला है",
+          "text": "तुम्हारे कामों"
+        }
+      ]
+    }
+  ],
+  "noteCases": [
+    {
+      "ref": "48:2",
+      "word": 4,
+      "base": "जो",
+      "context": "जो",
+      "noteContains": "मा संबंधवाचक जो है"
+    },
+    {
+      "ref": "48:2",
+      "word": 6,
+      "base": "में से / का संबंध",
+      "context": "तुम्हारे गुनाह का संबंध",
+      "noteContains": "उसका अलग से नहीं आता"
+    },
+    {
+      "ref": "48:6",
+      "word": 7,
+      "base": "अल्लाह के बारे में",
+      "context": "अल्लाह के बारे में",
+      "noteContains": "गुमान के विषय"
+    },
+    {
+      "ref": "48:6",
+      "word": 11,
+      "base": "घेरा / विपत्ति का चक्कर",
+      "context": "मुसीबत घेरेगी",
+      "noteContains": "बुरी विपत्ति"
+    },
+    {
+      "ref": "48:9",
+      "word": 6,
+      "base": "और उसकी पाकी बयान करो",
+      "context": "और अल्लाह की पाकी बयान करो",
+      "noteContains": "हू अल्लाह की ओर लौटता है"
+    },
+    {
+      "ref": "48:10",
+      "word": 15,
+      "base": "पर",
+      "context": "के खिलाफ़",
+      "noteContains": "नुकसान अपने ही ऊपर"
+    },
+    {
+      "ref": "48:10",
+      "word": 21,
+      "base": "उस पर / उसके बारे में",
+      "context": "के बारे में",
+      "noteContains": "जिस पिछले मा से आता है"
+    },
+    {
+      "ref": "48:11",
+      "word": 21,
+      "base": "से / के मुक़ाबले",
+      "context": "के सामने",
+      "noteContains": "अल्लाह की इच्छा"
+    },
+    {
+      "ref": "48:15",
+      "word": 5,
+      "base": "की ओर",
+      "context": "ग़नीमतें लेने जाने की दिशा",
+      "noteContains": "इला ग़नीमतों की ओर"
+    },
+    {
+      "ref": "48:15",
+      "word": 6,
+      "base": "ग़नीमतें",
+      "context": "ग़नीमतें",
+      "noteContains": "लेना अलग अगली क्रिया"
+    },
+    {
+      "ref": "48:15",
+      "word": 7,
+      "base": "ताकि तुम उन्हें ले लो",
+      "context": "लेने",
+      "noteContains": "उद्देश्य"
+    },
+    {
+      "ref": "48:15",
+      "word": 28,
+      "base": "नहीं",
+      "context": "कम ही समझने का नकार",
+      "noteContains": "नकार अलग नहीं आता"
+    },
+    {
+      "ref": "48:15",
+      "word": 29,
+      "base": "वे समझते हैं",
+      "context": "वे समझते",
+      "noteContains": "थे अलग कानू"
+    },
+    {
+      "ref": "48:15",
+      "word": 30,
+      "base": "के सिवा / केवल",
+      "context": "ही",
+      "noteContains": "नकार के बाद अपवाद"
+    },
+    {
+      "ref": "48:16",
+      "word": 8,
+      "base": "वाले / रखने वाले",
+      "context": "रखने वाली",
+      "noteContains": "कौम स्त्रीलिंग"
+    },
+    {
+      "ref": "48:16",
+      "word": 9,
+      "base": "लड़ाई की शक्ति",
+      "context": "लड़ाई में ताक़त",
+      "noteContains": "युद्ध में ताक़त"
+    },
+    {
+      "ref": "48:17",
+      "word": 17,
+      "base": "वह उसे दाखिल करेगा",
+      "context": "अल्लाह उसे दाखिल करेगा",
+      "noteContains": "छिपा हुआ कर्ता अल्लाह"
+    },
+    {
+      "ref": "48:18",
+      "word": 4,
+      "base": "से / के बारे में",
+      "context": "से",
+      "noteContains": "राज़ी होने के साथ"
+    },
+    {
+      "ref": "48:18",
+      "word": 19,
+      "base": "नज़दीक / निकट",
+      "context": "नज़दीक की",
+      "noteContains": "समय के लिहाज़ से"
+    },
+    {
+      "ref": "48:20",
+      "word": 13,
+      "base": "और ताकि वह हो",
+      "context": "और यह इसलिए हुआ ताकि यह हो",
+      "noteContains": "अलग अरबी शब्द नहीं"
+    },
+    {
+      "ref": "48:21",
+      "word": 1,
+      "base": "और दूसरी",
+      "context": "और दूसरी भी ग़नीमतें हैं",
+      "noteContains": "पिछली आयत के मग़ानिम"
+    },
+    {
+      "ref": "48:21",
+      "word": 3,
+      "base": "तुम सक्षम हुए / पा सके",
+      "context": "तुम्हारा बस चला",
+      "noteContains": "सामर्थ्य"
+    },
+    {
+      "ref": "48:22",
+      "word": 6,
+      "base": "पीठें",
+      "context": "पीठ",
+      "noteContains": "भाग जाने की अभिव्यक्ति"
+    },
+    {
+      "ref": "48:24",
+      "word": 8,
+      "base": "भीतर / घाटी में",
+      "context": "की घाटी में",
+      "noteContains": "शारीरिक पेट नहीं"
+    },
+    {
+      "ref": "48:24",
+      "word": 11,
+      "base": "बाद",
+      "context": "के बाद",
+      "noteContains": "दूरी वाला बुअद नहीं"
+    },
+    {
+      "ref": "48:24",
+      "word": 12,
+      "base": "कि / किसी घटना को संज्ञा बनाना",
+      "context": "जीत दिलाने की घटना",
+      "noteContains": "अलग कि के बजाय"
+    },
+    {
+      "ref": "48:25",
+      "word": 7,
+      "base": "पवित्र / आदरयोग्य",
+      "context": "हराम यानी पवित्र",
+      "noteContains": "निषिद्ध काम नहीं"
+    },
+    {
+      "ref": "48:25",
+      "word": 13,
+      "base": "और यदि न होते",
+      "context": "और अगर न होते; शर्त की स्पष्ट पूर्ति",
+      "noteContains": "अलग अरबी शब्द नहीं"
+    },
+    {
+      "ref": "48:25",
+      "word": 18,
+      "base": "पहले नहीं",
+      "context": "नहीं थे",
+      "noteContains": "भूतकालीन नकार"
+    },
+    {
+      "ref": "48:25",
+      "word": 25,
+      "base": "बिना",
+      "context": "बिना जाने",
+      "noteContains": "बिना जानकारी के"
+    },
+    {
+      "ref": "48:25",
+      "word": 26,
+      "base": "ज्ञान / जानकारी",
+      "context": "जाने",
+      "noteContains": "इल्म ज्ञान या जानकारी"
+    },
+    {
+      "ref": "48:25",
+      "word": 27,
+      "base": "ताकि वह दाखिल करे",
+      "context": "रोका इसलिए गया ताकि दाखिल करे",
+      "noteContains": "अलग अरबी रोकने की क्रिया नहीं"
+    },
+    {
+      "ref": "48:26",
+      "word": 7,
+      "base": "घमंड भरी ज़िद / पक्षपाती हठ",
+      "context": "ज़िद",
+      "noteContains": "घमंड और पक्षपात"
+    },
+    {
+      "ref": "48:27",
+      "word": 25,
+      "base": "इसके पहले / इसके बिना अभी",
+      "context": "पहले",
+      "noteContains": "वादे के पूरे होने से पहले"
+    },
+    {
+      "ref": "48:28",
+      "word": 13,
+      "base": "अल्लाह",
+      "context": "अल्लाह",
+      "noteContains": "अल्लाह पर या अल्लाह से कहना इसका अर्थ नहीं"
+    },
+    {
+      "ref": "48:29",
+      "word": 32,
+      "base": "खेती के पौधे जैसा",
+      "context": "एक पौधे जैसी है",
+      "noteContains": "पौधे का वर्णन"
+    },
+    {
+      "ref": "48:29",
+      "word": 39,
+      "base": "उसके तने",
+      "context": "अपने तनों",
+      "noteContains": "बाज़ार वाला सूक़ नहीं"
+    },
+    {
+      "ref": "49:1",
+      "word": 6,
+      "base": "बीच",
+      "context": "से आगे का संबंध",
+      "noteContains": "दोनों हाथों के बीच"
+    },
+    {
+      "ref": "49:1",
+      "word": 7,
+      "base": "दोनों हाथ",
+      "context": "सामने / से आगे",
+      "noteContains": "हाथों का शारीरिक स्थान"
+    },
+    {
+      "ref": "49:2",
+      "word": 17,
+      "base": "कि",
+      "context": "कहीं ऐसा न हो कि",
+      "noteContains": "आशंकित परिणाम"
+    },
+    {
+      "ref": "49:3",
+      "word": 12,
+      "base": "उनके दिल",
+      "context": "के दिलों को",
+      "noteContains": "के उसी स्वामित्व"
+    },
+    {
+      "ref": "49:4",
+      "word": 5,
+      "base": "पीछे / परे",
+      "context": "के बाहर",
+      "noteContains": "कमरों के संदर्भ"
+    },
+    {
+      "ref": "49:10",
+      "word": 1,
+      "base": "केवल / वास्तव में वही",
+      "context": "तो",
+      "noteContains": "अगर-तो वाला परिणाम नहीं"
+    },
+    {
+      "ref": "49:11",
+      "word": 5,
+      "base": "मज़ाक़ उड़ाना",
+      "context": "मज़ाक़ उड़ाए / उड़ाएँ",
+      "noteContains": "नया अरबी शब्द नहीं"
+    },
+    {
+      "ref": "49:12",
+      "word": 4,
+      "base": "बचो / दूर रहो",
+      "context": "से बचो",
+      "noteContains": "पहला से अलग मिन"
+    },
+    {
+      "ref": "49:13",
+      "word": 16,
+      "base": "तुममें सबसे अधिक तक़वा वाला",
+      "context": "वह है जो सबसे ज़्यादा उससे डरकर चलता है",
+      "noteContains": "बुराई से बचना और सही आचरण"
+    },
+    {
+      "ref": "49:14",
+      "word": 22,
+      "base": "तुम्हारे काम",
+      "context": "तुम्हारे कामों के बदले",
+      "noteContains": "बदला अलग अरबी संज्ञा नहीं"
+    },
+    {
+      "ref": "49:17",
+      "word": 8,
+      "base": "मुझ पर",
+      "context": "मुझ पर",
+      "noteContains": "प्रथम-पुरुष सर्वनाम"
+    },
+    {
+      "ref": "49:17",
+      "word": 18,
+      "base": "तुम हो",
+      "context": "हो",
+      "noteContains": "पिछली घटना का थे आवश्यक नहीं"
+    }
+  ],
+  "reverseCases": [
+    {
+      "ref": "48:2",
+      "anchor": "और बाद के गुनाह",
+      "text": "और",
+      "word": 8
+    },
+    {
+      "ref": "48:2",
+      "anchor": "बाद के गुनाह",
+      "text": "के",
+      "word": 8
+    },
+    {
+      "ref": "48:5",
+      "anchor": "नीचे से नहरें",
+      "text": "से",
+      "word": 6
+    },
+    {
+      "ref": "48:6",
+      "anchor": "उन्हीं को घेरेगी",
+      "text": "को",
+      "word": 10
+    },
+    {
+      "ref": "48:9",
+      "anchor": "उसके रसूल पर ईमान",
+      "text": "पर",
+      "word": 2
+    },
+    {
+      "ref": "48:9",
+      "anchor": "अल्लाह की",
+      "text": "की",
+      "word": 6
+    },
+    {
+      "ref": "48:10",
+      "anchor": "जिसके बारे में",
+      "text": "जिस",
+      "word": 19
+    },
+    {
+      "ref": "48:10",
+      "anchor": "जिसके बारे में",
+      "text": "के",
+      "word": 21
+    },
+    {
+      "ref": "48:10",
+      "anchor": "जिसके बारे में",
+      "text": "में",
+      "word": 21
+    },
+    {
+      "ref": "48:11",
+      "anchor": "कामों की पूरी खबर",
+      "text": "की",
+      "word": 35
+    },
+    {
+      "ref": "48:13",
+      "anchor": "उसके रसूल पर ईमान",
+      "text": "पर",
+      "word": 4
+    },
+    {
+      "ref": "48:15",
+      "anchor": "इजाज़त दो कि तुम्हारे",
+      "text": "कि",
+      "word": 9
+    },
+    {
+      "ref": "48:15",
+      "anchor": "बहुत कम ही समझते",
+      "text": "ही",
+      "word": 30
+    },
+    {
+      "ref": "48:15",
+      "anchor": "समझते थे",
+      "text": "थे",
+      "word": 27
+    },
+    {
+      "ref": "48:16",
+      "anchor": "तो तुम्हें दुख देने वाली सज़ा देगा",
+      "text": "तो",
+      "word": 26
+    },
+    {
+      "ref": "48:17",
+      "anchor": "बात मानेगा, अल्लाह उसे",
+      "text": "अल्लाह",
+      "word": 17
+    },
+    {
+      "ref": "48:17",
+      "anchor": "नीचे से नहरें",
+      "text": "से",
+      "word": 20
+    },
+    {
+      "ref": "48:20",
+      "anchor": "वादा किया जो तुम लोगे",
+      "text": "जो",
+      "word": 5
+    },
+    {
+      "ref": "48:20",
+      "anchor": "यह इसलिए हुआ ताकि यह",
+      "text": "ताकि",
+      "word": 13
+    },
+    {
+      "ref": "48:21",
+      "anchor": "तुम्हारा बस नहीं चला",
+      "text": "नहीं",
+      "word": 2
+    },
+    {
+      "ref": "48:22",
+      "anchor": "तो पीठ फेर देते",
+      "text": "तो",
+      "word": 5
+    },
+    {
+      "ref": "48:23",
+      "anchor": "पहले से ही चला",
+      "text": "से",
+      "word": 6
+    },
+    {
+      "ref": "48:24",
+      "anchor": "कामों को देखने वाला",
+      "text": "को",
+      "word": 17
+    },
+    {
+      "ref": "48:25",
+      "anchor": "मस्जिदे-हराम से रोका",
+      "text": "मस्जिदे",
+      "word": 6
+    },
+    {
+      "ref": "48:25",
+      "anchor": "मस्जिदे-हराम से रोका",
+      "text": "हराम",
+      "word": 7
+    },
+    {
+      "ref": "48:25",
+      "anchor": "जगह तक पहुँचने",
+      "text": "तक",
+      "word": 11
+    },
+    {
+      "ref": "48:25",
+      "anchor": "जगह तक पहुँचने",
+      "text": "पहुँचने",
+      "word": 11
+    },
+    {
+      "ref": "48:25",
+      "anchor": "जानते नहीं थे",
+      "text": "नहीं",
+      "word": 18
+    },
+    {
+      "ref": "48:25",
+      "anchor": "तो तुम्हें लड़ाई से न रोका जाता",
+      "text": "तो",
+      "word": 13
+    },
+    {
+      "ref": "48:25",
+      "anchor": "रोका इसलिए गया ताकि",
+      "text": "ताकि",
+      "word": 27
+    },
+    {
+      "ref": "48:25",
+      "anchor": "इनकार करने वालों को",
+      "text": "वालों",
+      "word": 36
+    },
+    {
+      "ref": "48:26",
+      "anchor": "हर चीज़ को खूब",
+      "text": "को",
+      "word": 26
+    },
+    {
+      "ref": "48:27",
+      "anchor": "मस्जिदे-हराम में ज़रूर",
+      "text": "में",
+      "word": 8
+    },
+    {
+      "ref": "48:27",
+      "anchor": "उससे पहले एक",
+      "text": "से",
+      "word": 24
+    },
+    {
+      "ref": "48:27",
+      "anchor": "उससे पहले एक",
+      "text": "उस",
+      "word": 26
+    },
+    {
+      "ref": "48:27",
+      "anchor": "एक नज़दीक की जीत",
+      "text": "एक",
+      "word": 27
+    },
+    {
+      "ref": "48:28",
+      "anchor": "दीन के साथ भेजा",
+      "text": "के",
+      "word": 5
+    },
+    {
+      "ref": "48:28",
+      "anchor": "दीन के साथ भेजा",
+      "text": "साथ",
+      "word": 5
+    },
+    {
+      "ref": "48:28",
+      "anchor": "दीनों पर हावी कर दे",
+      "text": "हावी",
+      "word": 8
+    },
+    {
+      "ref": "48:29",
+      "anchor": "जिसने अपना अंकुर निकाला",
+      "text": "जिसने",
+      "word": 33
+    },
+    {
+      "ref": "49:1",
+      "anchor": "ऐ ईमान लाने वालो",
+      "text": "वालो",
+      "word": 2
+    },
+    {
+      "ref": "49:2",
+      "anchor": "आवाज़ से ऊँची मत करो",
+      "text": "से",
+      "word": 7
+    },
+    {
+      "ref": "49:2",
+      "anchor": "ऊँची मत करो",
+      "text": "मत",
+      "word": 4
+    },
+    {
+      "ref": "49:3",
+      "anchor": "जिनके दिलों को",
+      "text": "जिन",
+      "word": 9
+    },
+    {
+      "ref": "49:3",
+      "anchor": "जिनके दिलों को",
+      "text": "के",
+      "word": 12
+    },
+    {
+      "ref": "49:4",
+      "anchor": "बाहर से तुम्हें",
+      "text": "से",
+      "word": 4
+    },
+    {
+      "ref": "49:5",
+      "anchor": "तो उनके लिए बेहतर होता",
+      "text": "तो",
+      "word": 7
+    },
+    {
+      "ref": "49:7",
+      "anchor": "बहुत से मामलों",
+      "text": "से",
+      "word": 10
+    },
+    {
+      "ref": "49:8",
+      "anchor": "मेहरबानी और नेमत है",
+      "text": "है",
+      "word": 4
+    },
+    {
+      "ref": "49:11",
+      "anchor": "दूसरी औरतों का मज़ाक़ उड़ाएँ",
+      "text": "मज़ाक़",
+      "word": 5
+    },
+    {
+      "ref": "49:11",
+      "anchor": "ऐसे लोग ही ज़ुल्म",
+      "text": "ही",
+      "word": 38
+    },
+    {
+      "ref": "49:12",
+      "anchor": "बहुत से गुमानों",
+      "text": "से",
+      "word": 6
+    },
+    {
+      "ref": "49:12",
+      "anchor": "गुमानों से बचो",
+      "text": "से",
+      "word": 4
+    },
+    {
+      "ref": "49:13",
+      "anchor": "कौमें और क़बीले बनाए",
+      "text": "और",
+      "word": 10
+    },
+    {
+      "ref": "49:14",
+      "anchor": "तो अल्लाह तुम्हारे कामों",
+      "text": "तो",
+      "word": 20
+    },
+    {
+      "ref": "49:14",
+      "anchor": "बदले में कुछ भी",
+      "text": "में",
+      "word": 21
+    },
+    {
+      "ref": "49:14",
+      "anchor": "कुछ भी कम नहीं करेगा",
+      "text": "नहीं",
+      "word": 19
+    },
+    {
+      "ref": "49:15",
+      "anchor": "उसके रसूल पर ईमान",
+      "text": "पर",
+      "word": 5
+    },
+    {
+      "ref": "49:15",
+      "anchor": "अपनी जानों से अल्लाह",
+      "text": "से",
+      "word": 11
+    },
+    {
+      "ref": "49:16",
+      "anchor": "हर चीज़ को खूब",
+      "text": "को",
+      "word": 14
+    },
+    {
+      "ref": "49:17",
+      "anchor": "मुझ पर एहसान मत",
+      "text": "मुझ",
+      "word": 8
+    },
+    {
+      "ref": "49:17",
+      "anchor": "एहसान मत जताओ",
+      "text": "मत",
+      "word": 6
+    },
+    {
+      "ref": "49:18",
+      "anchor": "कामों को देखने वाला",
+      "text": "को",
+      "word": 9
+    }
+  ],
+  "remainingGroups": [
+    {
+      "ref": "48:2",
+      "range": [
+        4,
+        5
+      ],
+      "meaning": "पहले हो चुका",
+      "reason": "Relative ma and past-time verb collapse naturally to पहले in this nominal Hindi formulation.",
+      "allMembersHaveOwnMeanings": true
+    },
+    {
+      "ref": "48:2",
+      "range": [
+        6,
+        7
+      ],
+      "meaning": "तुम्हारे गुनाह",
+      "reason": "Partitive/relation min plus your-sin has no separate natural Hindi from token in the adopted sentence.",
+      "allMembersHaveOwnMeanings": true
+    },
+    {
+      "ref": "48:15",
+      "range": [
+        5,
+        7
+      ],
+      "meaning": "ग़नीमतें लेने",
+      "reason": "Destination and take-them purpose jointly become the short natural Hindi booty-taking phrase.",
+      "allMembersHaveOwnMeanings": true
+    },
+    {
+      "ref": "48:15",
+      "range": [
+        21,
+        22
+      ],
+      "meaning": "पहले",
+      "reason": "Min-qabl appears as the single temporal adverb पहले.",
+      "allMembersHaveOwnMeanings": true
+    },
+    {
+      "ref": "48:16",
+      "range": [
+        24,
+        25
+      ],
+      "meaning": "पहले",
+      "reason": "Min-qabl appears as the single temporal adverb पहले.",
+      "allMembersHaveOwnMeanings": true
+    },
+    {
+      "ref": "48:24",
+      "range": [
+        10,
+        11
+      ],
+      "meaning": "के बाद",
+      "reason": "Short min-baadi temporal relation becomes के बाद; nominalizing an is separated.",
+      "allMembersHaveOwnMeanings": true
+    },
+    {
+      "ref": "48:25",
+      "range": [
+        25,
+        26
+      ],
+      "meaning": "अनजाने में",
+      "reason": "Without knowledge is naturally fused as अनजाने में.",
+      "allMembersHaveOwnMeanings": true
+    },
+    {
+      "ref": "49:1",
+      "range": [
+        6,
+        7
+      ],
+      "meaning": "से आगे",
+      "reason": "Bayna-yaday is an idiom for before/in-front, not two physical-hands predicates.",
+      "allMembersHaveOwnMeanings": true
+    }
+  ],
+  "remainingUnlinked": [],
+  "primaryChecks": [
+    {
+      "ref": "48:29",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(48:29:32)",
+      "finding": "Read masculine crop/plant construction and plant/stalk rendering; supports natural Hindi पौधे with predicate gender agreement."
+    },
+    {
+      "ref": "48:29",
+      "source": "https://quran.ksu.edu.sa/tafseer/tabary/sura48-aya29.html",
+      "finding": "Read shoot growth, plant thickening and suq plural of saq, the supporting stem; preserved the explanatory simile."
+    },
+    {
+      "ref": "49:14",
+      "source": "https://quran.ksu.edu.sa/tafseer/katheer/sura49-aya14.html",
+      "finding": "Directly read the paragraph explaining no reduction of rewards, and Islam/faith distinction; made existing context sense clear in the Hindi while marking reward as contextual expansion."
+    }
+  ],
+  "sourceComparisons": {
+    "48": {
+      "ayahs": 29,
+      "editions": [
+        "Tanzil ur.jalandhry",
+        "Archived Hindi Al-Omari",
+        "Archived English Saheeh"
+      ]
+    },
+    "49": {
+      "ayahs": 18,
+      "editions": [
+        "Tanzil ur.jalandhry",
+        "Archived Hindi Al-Omari",
+        "Archived English Saheeh"
+      ]
+    }
+  },
+  "validation": {
+    "scope": "Source and in-memory enriched/refined/expanded data only; no generated file write, global tests or builds run by this reviewer",
+    "sourceAndExpandedRows": 47,
+    "completeLiteralCases": 116,
+    "noteCases": 49,
+    "reverseCases": 63,
+    "allSubstantiveHindiLinked": true,
+    "singletonRuntimeContextSynced": true,
+    "retainedGroupMembersWithOwnMeanings": 17,
+    "sourceSerialization": "One compact JSON object per ayah, original 31/20-line file layout; content equality verified on reserialization.",
+    "fixtureAnchorUniqueness": {
+      "literalCases": 116,
+      "reverseCases": 63,
+      "piecesChecked": 221,
+      "bodyAnchorOccurrences": 1,
+      "fragmentOccurrencesInsideAnchor": 1,
+      "refinedClauseOccurrences": 1,
+      "openingInclusiveOccurrences": 1,
+      "normalizedWhitespaceChecked": true,
+      "absoluteSelectionOffsetsUnchanged": true,
+      "changes": [
+        {
+          "ref": "48:9",
+          "word": 6,
+          "kind": "literal",
+          "fragment": "और",
+          "anchor": "और सुबह"
+        },
+        {
+          "ref": "48:9",
+          "word": 6,
+          "kind": "reverse",
+          "fragment": "की",
+          "anchor": "अल्लाह की"
+        }
+      ]
+    }
+  },
+  "independentMainParagraphReview": "C independently reviewed all five main paragraphs and passed them; report /tmp/j26-c-cross-review-b.json.",
+  "openingReview": {
+    "refs": [
+      "48:1",
+      "49:1"
+    ],
+    "canonicalPrefix": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+    "wordCount": 8,
+    "source": "app/src/main/assets/fatiha-hindi.json verses.1",
+    "finding": "Read both canonical four-word prefixes and the shared Al-Fatihah1:1 opening Hindi/links/notes. Name-with, Allah genitive, Merciful and Compassionate are separately owned; relative जो and copula है correctly shared by both descriptions. LinkedAyahTranslation uses a separate opening passage/prefix, keeping its four positions distinct from each surah body. No correction needed."
+  }
+}
