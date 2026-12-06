@@ -2520,6 +2520,58 @@ public class ReaderHitTest {
                 o(35, 21, 2, p("छाँव")), o(36, 15, 11, p("कुछ"))));
     }
 
+    @Test public void juzTwentySevenAndTwentyEightBidirectionalWordTaps() throws Exception {
+        verifyTanzilJuz(27, 399, 2528, 24);
+        verifyTanzilJuz(28, 137, 2618, 36);
+    }
+
+    @Test public void juzTwentySevenAndTwentyEightReverseParticles() throws Exception {
+        record Target(int surah, int ayah, int position, String phrase, String part) {}
+        List<Target> targets = List.of(
+                new Target(51, 35, 5, "ईमान वालों में से", "से"),
+                new Target(52, 45, 6, "जिसमें", "में"),
+                new Target(58, 3, 13, "इससे पहले कि", "कि"),
+                new Target(59, 9, 5, "उनसे पहले", "से"),
+                new Target(59, 6, 18, "जिस पर चाहता", "पर"));
+        Context context = contextWithAssets();
+        EasyHindiStore store = new EasyHindiStore(context);
+        Appearance theme = new Appearance();
+        theme.reducedEffects = true;
+        for (Target target : targets) {
+            Ayah ayah = ayah(target.surah(), target.ayah());
+            List<ContentStore.Word> words = words(ayah);
+            ContentStore.Word expected = words.stream().filter(word -> word.position == target.position()
+                    && word.id.contains(":W:")).findFirst().orElseThrow();
+            for (int width : new int[] {360, 510}) {
+                HindiSelectionProbe selection = new HindiSelectionProbe();
+                QuranText arabic = reader(ayah, words, (word, owner) -> fail(word.id), width);
+                LinkedAyahTranslation linked = LinkedAyahTranslation.create(context, arabic, words,
+                        store.clauses(target.surah(), target.ayah()), List.of(), theme, false, selection,
+                        word -> fail(word.id));
+                TextView hindi = (TextView) privateField(linked, "translation");
+                for (boolean expanded : new boolean[] {false, true}) {
+                    for (boolean hold : new boolean[] {false, true}) {
+                        linked.clearSelection();
+                        if (expanded) linked.select(words.get(0), true, false);
+                        int before = selection.callbacks;
+                        touchHindiFragment(hindi, target.phrase(), target.part(), hold, width);
+                        selection.assertGesture(before, expected, hold, expected.id);
+                    }
+                }
+            }
+        }
+    }
+
+    @Test public void juzTwentySevenAndTwentyEightIndependentTargets() throws Exception {
+        for (int width : new int[] {360, 510}) {
+            verifyLiteralPhrases(List.of(
+                    o(51, 35, 5, p("में से")), o(51, 35, 6, p("ईमान वालों")),
+                    o(53, 45, 4, p("नर")), o(53, 45, 5, p("और मादा")),
+                    o(58, 3, 13, p("कि")), o(59, 2, 7, p("किताब वालों में से", "वालों")),
+                    o(61, 14, 26, p("इसराईल"))), width);
+        }
+    }
+
     @Test public void productionTapAndLinkedSpansForEveryJuzOneToTenBodyAndOpeningWord() throws Exception {
         verifyTraversal(1, 1, 9, 92, 1327, 25527, 28, 510);
     }
