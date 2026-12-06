@@ -197,6 +197,21 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertEqual(clause['wordMeanings']['16']['contextMeaning'], 'भटक गया')
         self.assertIn('भटक गया', clause['wordMeanings']['16']['teacherNote'])
 
+    def test_first_two_paras_clause_notes_follow_the_displayed_range(self):
+        pack = json.loads((ROOT / 'app/src/main/assets/easy-hindi/002.json').read_text())
+        prefix = 'इस हिस्से को साथ पढ़ो: '
+        for number in range(1, 253):
+            for clause in pack['verses'][str(number)]['clauses']:
+                if clause['note'].startswith(prefix):
+                    with self.subTest(ayah=number, start=clause['links'][0][0]):
+                        self.assertEqual(clause['note'][len(prefix):],
+                                         ''.join(part[1] for part in clause['hindi']))
+        first, second = pack['verses']['79']['clauses'][-2:]
+        self.assertEqual((first['links'][0][0], first['links'][-1][1]), (16, 20))
+        self.assertEqual((second['links'][0][0], second['links'][-1][1]), (21, 24))
+        self.assertIn('लिखने', first['note'])
+        self.assertIn('कमाई', second['note'])
+
     def test_juz_ten_has_word_meanings_and_no_unselectable_hindi_words(self):
         assets = ROOT / 'app/src/main/assets/easy-hindi'
         for surah, first, last in ((8, 41, 75), (9, 1, 92)):

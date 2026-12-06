@@ -937,7 +937,8 @@ public class ReaderHitTest {
                 o(2,202,4,p("के बदले")),
                 o(2,213,18,p("वे अलग-अलग थे")), o(2,213,19,p("जिन बातों पर", "पर")),
                 o(2,233,38,p("रज़ामंदी")), o(2,233,39,p("आपसी")),
-                o(2,235,5,p("तुम इशारे में कहो")), o(2,235,6,p("उसमें"))
+                o(2,235,5,p("तुम इशारे में कहो")), o(2,235,6,p("जो बात", "बात")),
+                o(2,235,4,p("जो बात"),p("उसमें")), o(2,235,8,p("शादी के प्रस्ताव"))
         );
         for (int width : new int[]{360, 510}) verifyLiteralPhrases(cases, width);
     }
@@ -2898,7 +2899,7 @@ public class ReaderHitTest {
             }
         }
         if (firstJuzOnly) assertEquals("Linked Hindi words in the first juz", 5367, hindiTouches);
-        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5505, hindiTouches);
+        if (secondJuzOnly) assertEquals("Linked Hindi words in the second juz", 5507, hindiTouches);
         if (thirdJuzOnly) assertEquals("Linked Hindi words in the third juz", 5720, hindiTouches);
         if (fourthJuzOnly) assertEquals("Linked Hindi words in the fourth juz", 5531, hindiTouches);
         if (fifthJuzOnly) assertEquals("Linked Hindi words in the fifth juz", 5393, hindiTouches);
