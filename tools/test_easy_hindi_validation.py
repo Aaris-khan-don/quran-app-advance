@@ -107,6 +107,34 @@ class AlignmentReleaseGate(unittest.TestCase):
         with self.assertRaisesRegex(InvalidContent, 'reconstruct fullAyahEasy'):
             check_row(row, self.canonical)
 
+    def test_reviewer_marker_is_rejected_even_when_reading_text_reconstructs(self):
+        # A malformed shared-owner marker actually leaked into 69:33. All
+        # source IDs and paragraph/span reconstruction still passed the gate.
+        clause = parse_clause(
+            '{1}बेशक वह {6}महान {5}अल्लाह पर {4}ईमान {3}नहीं {4}रखता {2}था,', 1, 6)
+        clause.update(startWord=1, endWord=6, connector=None,
+                      note='वह महान अल्लाह पर ईमान नहीं रखता था।')
+        row = {'ref':'69:33', 'fullAyahEasy':clause['clauseHindi'],
+               'teacherSummary':'वह महान अल्लाह पर ईमान नहीं रखता था।',
+               'clauses':[clause]}
+        check_row(row, self.canonical)
+        check_row(expanded(copy.deepcopy(row), self.canonical[row['ref']]), self.canonical)
+
+        clause['hindi'][0][1] = 'बेशक {1+2+4}वह '
+        clause['clauseHindi'] = ''.join(part[1] for part in clause['hindi'])
+        row['fullAyahEasy'] = clause['clauseHindi']
+        for form in ('compact', 'expanded'):
+            with self.subTest(form=form):
+                candidate = (copy.deepcopy(row) if form == 'compact' else
+                             expanded(copy.deepcopy(row), self.canonical[row['ref']]))
+                candidate_clause = candidate['clauses'][0]
+                fragments = ([part[1] for part in candidate_clause['hindi']] if form == 'compact'
+                             else [part['text'] for part in candidate_clause['hiTokens']])
+                self.assertEqual(''.join(fragments), candidate_clause['clauseHindi'])
+                self.assertEqual(candidate_clause['clauseHindi'], candidate['fullAyahEasy'])
+                with self.assertRaisesRegex(InvalidContent, 'reviewer word-link marker'):
+                    check_row(candidate, self.canonical)
+
     def test_expanded_arabic_text_cannot_be_normalized_or_replaced(self):
         row = self.fixture(); out = expanded(row, self.canonical[row['ref']])
         out['clauses'][0]['arTokens'][0]['text'] = 'اياك'
@@ -124,7 +152,8 @@ class AlignmentReleaseGate(unittest.TestCase):
             check_row(out, self.canonical)
 
     def test_reader_text_rejects_notes_and_heavy_words(self):
-        for bad in ('तथा', 'निश्चय ही', '(यहाँ अर्थ)', '[12]'):
+        for bad in ('तथा', 'निश्चय ही', '(यहाँ अर्थ)', '[12]',
+                    '{1}अर्थ', '{1-3}अर्थ', '{1+2,4}अर्थ', '{1+2+4}अर्थ'):
             row = self.fixture(); row['teacherSummary'] = bad
             with self.assertRaises(InvalidContent):
                 check_row(row, self.canonical)
@@ -464,17 +493,66 @@ class AlignmentReleaseGate(unittest.TestCase):
         self.assertIn('कितना कम', ma[3])
 
     def test_juz20_30_phrase_meanings_do_not_masquerade_as_one_word(self):
+        # The focused review split these former groups into individual words.
+        # Keep the original semantic guard: min is not the forgiveness verb,
+        # and the cognate noun hajran is not the good-manner adjective.
         rows = json.loads((ROOT/'data/easy-hindi/071.json').read_text())
-        token = next(t for c in rows[3]['clauses'] for t in c['arTokens'] if t['id']=='w3')
-        self.assertEqual(token['meaningScope'], 'aligned_phrase')
-        self.assertEqual(token['contextMeaning'], token['groupMeaning'])
-        self.assertNotIn('माफ़', token['baseMeaning'])
+        row = next(row for row in rows if row['ref'] == '71:4')
+        tokens = {t['id']:t for c in row['clauses'] for t in c['arTokens']}
+        for word, base, context, note in (
+            ('w1', 'वह माफ़ करे', 'अल्लाह माफ़ कर देगा', 'कर्ता अल्लाह है, नूह नहीं'),
+            ('w2', 'तुम्हारे लिए', 'तुम्हारे', 'माफ़ी तुम्हारे लिए'),
+            ('w3', 'से / में से', 'गुनाहों की माफ़ी का संबंध', 'अकेले इसका अर्थ गुनाह नहीं'),
+            ('w4', 'तुम्हारे गुनाह', 'तुम्हारे गुनाह', 'गुनाहों का माफ़ी से संबंध मिन'),
+        ):
+            with self.subTest(ref='71:4', word=word):
+                token = tokens[word]
+                self.assertEqual(token['baseMeaning'], base)
+                self.assertEqual(token['contextMeaning'], context)
+                self.assertIn(note, token['teacherNote'])
+                self.assertEqual(token['baseMeaningScope'], 'word')
+                for field in ('groupId', 'meaningScope', 'groupMeaning'):
+                    self.assertNotIn(field, token)
+        self.assertNotIn('माफ़', tokens['w3']['baseMeaning'])
+        hindi = {t['text'].strip():t for c in row['clauses'] for t in c['hiTokens']}
+        for text, primary, shared in (
+            ('तुम्हारे', 'w4', ['w2']),
+            ('गुनाह', 'w4', ['w3']),
+            ('माफ़ कर देगा', 'w1', []),
+        ):
+            with self.subTest(ref='71:4', hindi=text):
+                self.assertEqual(hindi[text]['linkId'], primary)
+                self.assertEqual(hindi[text].get('sharedLinkIds', []), shared)
+                self.assertEqual(hindi[text].get('sharedWordIds', []), shared)
+
         rows = json.loads((ROOT/'data/easy-hindi/073.json').read_text())
-        tokens = {t['id']:t for c in rows[9]['clauses'] for t in c['arTokens']}
-        self.assertEqual({tokens[f'w{i}']['groupId'] for i in (5,6,7)}, {'g5_7'})
-        self.assertEqual(tokens['w6']['meaningScope'], 'aligned_phrase')
-        self.assertIn('अलग', tokens['w6']['baseMeaning'])
+        row = next(row for row in rows if row['ref'] == '73:10')
+        tokens = {t['id']:t for c in row['clauses'] for t in c['arTokens']}
+        for word, base, context, note in (
+            ('w5', 'और उन्हें छोड़ दो', 'और उनसे अलग हो जाओ', 'उनसे अलग होने का हुक्म'),
+            ('w6', 'अलग होना', 'अलग होना', 'हो जाओ का हुक्म केवल उह्जुर वाली क्रिया'),
+            ('w7', 'अच्छा / सुंदर', 'अच्छे ढंग से', 'व्यवहार अच्छा रहे'),
+        ):
+            with self.subTest(ref='73:10', word=word):
+                token = tokens[word]
+                self.assertEqual(token['baseMeaning'], base)
+                self.assertEqual(token['contextMeaning'], context)
+                self.assertIn(note, token['teacherNote'])
+                self.assertEqual(token['baseMeaningScope'], 'word')
+                for field in ('groupId', 'meaningScope', 'groupMeaning'):
+                    self.assertNotIn(field, token)
         self.assertNotEqual(tokens['w6']['baseMeaning'], 'ढंग से')
+        hindi = {t['text'].strip():t for c in row['clauses'] for t in c['hiTokens']}
+        for text, primary, shared in (
+            ('और उनसे', 'w5', []),
+            ('अलग', 'w6', ['w5']),
+            ('अच्छे ढंग से', 'w7', []),
+            ('हो जाओ।', 'w5', []),
+        ):
+            with self.subTest(ref='73:10', hindi=text):
+                self.assertEqual(hindi[text]['linkId'], primary)
+                self.assertEqual(hindi[text].get('sharedLinkIds', []), shared)
+                self.assertEqual(hindi[text].get('sharedWordIds', []), shared)
 
     def test_juz20_keeps_both_deed_conditions_and_the_observation(self):
         # The old paragraph omitted the second explicit condition in 28:84,
@@ -999,15 +1077,6 @@ class JuzTwentyThreeAndFourGate(unittest.TestCase):
                 self.assertEqual({owners[i] for i in wanted}, {case['word']})
 
 
-class JuzTwentyFiveAndSixGate(JuzTwentyThreeAndFourGate):
-    AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-25-26-review'
-    JUZ = (25, 26)
-    BOUNDARIES = [(41, 47), (46, 1), (51, 31)]
-    AYAH_TOTALS = [246, 195]
-
-    def test_reviewed_literal_base_meanings_reach_the_reader(self):
-        self.assert_meaning_cases('base-cases.json', base_only=True)
-
     def test_every_reviewed_popup_matches_its_exported_word_meaning(self):
         # A singleton editorial context used to reach the export while the
         # Android popup still showed a stale link gloss. Check all reviewed words.
@@ -1032,6 +1101,24 @@ class JuzTwentyFiveAndSixGate(JuzTwentyThreeAndFourGate):
                                     for key in ('baseMeaning', 'contextMeaning', 'teacherNote'):
                                         self.assertTrue(actual[key].strip(), key)
                                         self.assertEqual(actual[key], exported[word][key], key)
+
+
+class JuzTwentyFiveAndSixGate(JuzTwentyThreeAndFourGate):
+    AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-25-26-review'
+    JUZ = (25, 26)
+    BOUNDARIES = [(41, 47), (46, 1), (51, 31)]
+    AYAH_TOTALS = [246, 195]
+
+    def test_reviewed_literal_base_meanings_reach_the_reader(self):
+        self.assert_meaning_cases('base-cases.json', base_only=True)
+
+
+
+class JuzTwentyNineAndThirtyGate(JuzTwentyThreeAndFourGate):
+    AUDIT = ROOT / 'docs/easy-hindi-reviews/juz-29-30-review'
+    JUZ = (29, 30)
+    BOUNDARIES = [(67, 1), (78, 1), (115, 1)]
+    AYAH_TOTALS = [431, 564]
 
 
 class JuzTwentySevenAndEightGate(JuzTwentyThreeAndFourGate):

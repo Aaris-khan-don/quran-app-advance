@@ -6,6 +6,8 @@ Version 1.3.0 preserves all 3,469 accepted ayahs in surahs 1–30 and completes 
 remaining 2,767 ayahs in surahs 31–114. Coverage ends at An-Nas 114:6, with no
 untranslated remainder in this edition.
 
+Version 1.3.22 covers 995 ayahs in Juz 29 and 30, from 67:1 to 114:6. See the [word meanings, translation changes and exact tap checks](easy-hindi-reviews/juz-29-30-review/README.md).
+
 Version 1.3.21 completes the interrupted **Juz 27–28** review, **51:31–66:12**:
 536 ayahs, 5,146 Arabic body words and 60 opening words. It improves 467 source
 ayahs, including 202 full Hindi paragraphs, and resolves all 91 meaningful
