@@ -931,6 +931,15 @@ public class ReaderHitTest {
                 o(1,4,1,p("वह"),p("का मालिक है")),
                 o(2,57,6,p("मन्न नाम का मीठा खाना")),
                 o(2,79,21,p("और जो वे कमाते", "और"),p("कमाते हैं, उसकी वजह से उनके लिए तबाही है", "तबाही है")),
+                o(2,24,12,p("वह इनकार करने वालों", "वह"),p("तैयार की गई है")),
+                o(2,60,18,p("पानी पीने की अपनी जगह")),
+                o(2,100,4,p("उसे ठुकरा देता है")),
+                o(2,102,1,p("और वे उन बातों", "और वे"),p("पीछे लग गए"),
+                        p("वे उन बातों के भी", "वे"),p("पीछे लगे")),
+                o(2,148,5,p("तो तुम"),p("एक-दूसरे से आगे बढ़ने की कोशिश करो")),
+                o(2,167,7,p("लौटने का एक और मौक़ा")),
+                o(2,220,1,p("के बारे में।", "के बारे में")),
+                o(2,236,23,p("यह ज़िम्मेदारी है")), o(2,241,4,p("यह ज़िम्मेदारी है")),
                 o(2,105,6,p("किताब वालों", "वालों")), o(2,105,7,p("किताब वालों", "किताब")),
                 o(2,144,13,p("मस्जिदे-हराम", "मस्जिदे")), o(2,144,14,p("मस्जिदे-हराम", "हराम")),
                 o(2,148,7,p("जहाँ भी", "जहाँ")), o(2,148,8,p("जहाँ भी", "भी")),
@@ -2815,11 +2824,11 @@ public class ReaderHitTest {
                 if (firstJuzOnly || secondJuzOnly || thirdJuzOnly || fourthJuzOnly || fifthJuzOnly || sixthJuzOnly || seventhJuzOnly || eighthJuzOnly || ninthJuzOnly || tenthJuzOnly
                         || eleventhJuzOnly || twelfthJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz17through20 || juz21or22 || juz23or24 || exhaustiveHindi) {
                     int collapsedTouches = verifyHindiTouches(linked, body, opening, words, width,
-                            thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz17through20 || juz21or22 || juz23or24 || exhaustiveHindi, hindiSelection);
+                            firstJuzOnly || secondJuzOnly || thirteenthJuzOnly || fourteenthJuzOnly || fifteenOrSixteen || juz17through20 || juz21or22 || juz23or24 || exhaustiveHindi, hindiSelection);
                     hindiTouches += collapsedTouches;
                     if (exhaustiveHindi || firstJuzOnly || secondJuzOnly) {
                         assertEquals("Every Hindi target also works with expanded reading clauses " + ayah.id,
-                                collapsedTouches, verifyHindiTouches(linked, body, opening, words, width, exhaustiveHindi, true, hindiSelection));
+                                collapsedTouches, verifyHindiTouches(linked, body, opening, words, width, exhaustiveHindi || firstJuzOnly || secondJuzOnly, true, hindiSelection));
                     }
                 }
                 TextView note = (TextView) privateField(linked, "note");
